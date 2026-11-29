@@ -20,9 +20,8 @@
 <link rel="preload" href="fonts/big-shoulders-display.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="calendar/app.css">
 <style>
-/* Music home screen: one tile per app. Tiles are plain white (light theme) or
-   black (dark theme) with the app's line-art icon drawn in the app's own color
-   (shared/icons.js). The app list comes from apps.js. */
+/* Music home screen: one tile per app. Tiles are plain white with black line art (light theme)
+   or black with white line art (dark theme), no colour (icons from shared/icons.js). The app list comes from apps.js. */
 @font-face{
   font-family:"Big Shoulders Display";font-style:normal;font-weight:100 900;font-display:swap;
   src:url(fonts/big-shoulders-display.woff2) format("woff2");
@@ -39,7 +38,7 @@
   --gut-l:max(16px, env(safe-area-inset-left, 0px));
   --gut-r:max(16px, env(safe-area-inset-right, 0px));
   --acc-teal:#0F766E; --acc-blue:#1D5BC9; --acc-violet:#6A3DC2; --acc-graphite:#2A2F36;
-  --tile-bg:#FFFFFF; --tile-rim:rgb(20 24 44 / .06); --line-lift:0%; --mark:#B76A00;
+  --tile-bg:#FFFFFF; --tile-rim:rgb(20 24 44 / .06); --tile-line:#000000; --mark:#000000;
   color-scheme:light;
 }
 @media (prefers-color-scheme: dark){
@@ -47,7 +46,7 @@
     --paper:#0D0E12; --surface:#181A20; --ink:#ECEEF4; --muted:#9BA1B0; --rule:#292D38; --sh:0 0 0 1px rgb(255 255 255 / .06); --focus:#F5A93B; --ok:#52CC88; --bad:#FF8A7A;
     --panel:#121419; --panel-ink:#ECEEF2; --panel-muted:#A0A6B1; --panel-track:#2A2E36;
     --acc-teal:#2DD4BF; --acc-blue:#5C9BFF; --acc-violet:#A987FA; --acc-graphite:#E3E6EA;
-    --tile-bg:#000000; --tile-rim:rgb(255 255 255 / .09); --line-lift:30%; --mark:#F5A93B;
+    --tile-bg:#000000; --tile-rim:rgb(255 255 255 / .09); --tile-line:#FFFFFF; --mark:#FFFFFF;
     color-scheme:dark;
   }
 }
@@ -55,7 +54,7 @@
   --paper:#0D0E12; --surface:#181A20; --ink:#ECEEF4; --muted:#9BA1B0; --rule:#292D38; --sh:0 0 0 1px rgb(255 255 255 / .06); --focus:#F5A93B; --ok:#52CC88; --bad:#FF8A7A;
   --panel:#121419; --panel-ink:#ECEEF2; --panel-muted:#A0A6B1; --panel-track:#2A2E36;
   --acc-teal:#2DD4BF; --acc-blue:#5C9BFF; --acc-violet:#A987FA; --acc-graphite:#E3E6EA;
-  --tile-bg:#000000; --tile-rim:rgb(255 255 255 / .09); --line-lift:30%; --mark:#F5A93B;
+  --tile-bg:#000000; --tile-rim:rgb(255 255 255 / .09); --tile-line:#FFFFFF; --mark:#FFFFFF;
   color-scheme:dark;
 }
 /* Fade between the home screen and an app instead of a hard page flash. */
@@ -110,7 +109,7 @@ main{flex:1;padding-top:1rem;padding-bottom:1.5rem}
 .tile-open{display:flex;flex-direction:column;align-items:center;gap:.5rem;width:100%;max-width:6.5rem;
   text-decoration:none;color:var(--text);-webkit-tap-highlight-color:transparent}
 .tile-icon{display:grid;place-items:center;width:min(4.25rem, 100%);height:auto;aspect-ratio:1;border-radius:22.5%;
-  background:var(--tile-bg);color:var(--line);color:color-mix(in oklab, var(--line), #fff var(--line-lift));
+  background:var(--tile-bg);color:var(--tile-line);
   box-shadow:0 0 0 1px var(--tile-rim), 0 1px 2px rgb(20 24 44 / .08), 0 6px 14px -8px rgb(20 24 44 / .22);
   transition:transform .12s ease-out}
 .tile-icon svg{display:block;width:58%;height:58%}
@@ -342,7 +341,6 @@ dialog h2{margin:0 0 .75rem;font:800 1.75rem/1 var(--display)}
         const open = el("a", "tile-open");
         open.href = app.href || app.id + "/";
         const img = el("span", "tile-icon");
-        img.style.setProperty("--line", app.color || "#2A2F36");
         img.innerHTML = window.MusicIcons ? (app.href ? MusicIcons.svg(app.icon, "shelf") : MusicIcons.svg(app.id)) : "";
         open.appendChild(img);
         open.appendChild(el("span", "tile-name", app.name));
