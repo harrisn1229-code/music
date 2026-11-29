@@ -109,7 +109,7 @@
       ? [["maj", p], ["min", P(p - 1)], ["min", P(p + 1)], ["maj", P(p - 1)], ["maj", P(p + 1)], ["min", p], ["min", P(p + 2)]]
       : [["min", p], ["min", P(p + 2)], ["maj", p], ["min", P(p - 1)], ["min", P(p + 1)], ["maj", P(p - 1)], ["maj", P(p + 1)]];
   }
-  var DEGCLS = ["d-r", "d-n", "d-3", "d-4", "d-5", "d-n", "d-7"];   // colour of the degree the chord's root is on
+  var DEGCLS = ["d-r", "d-n", "d-3", "d-n", "d-5", "d-n", "d-7"];   // colour of the degree the chord's root is on
 
   var PROGS = {
     major: [

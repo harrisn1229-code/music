@@ -1,6 +1,7 @@
 /* Ear Training: light or dark with the rest of Music (theme from shared/settings.js), one orange accent.
-   Degree colours are tokens --c0..--c11 (by semitone): 1 / 3 / 5 / 7 are Library's root orange, blue,
-   green and pink (4 is white, 6 neutral grey); altered degrees are rings of the hue they alter. */
+   Degree colours are tokens --c0..--c11 (by semitone): only 1 / 3 / 5 / 7 have a hue — Library's root
+   orange, blue, bluish green and pink (Okabe-Ito, colour-blind safe; a shade deeper in light so they
+   also read as text). 2, 4 and 6 are neutral grey; altered degrees are rings of the hue they alter. */
 :root{
   /* light, like every Music tool; dark below follows Music's theme setting or the device */
   --bg:#F2F3F6; --glow:rgb(255 255 255 / .9);
@@ -8,8 +9,8 @@
   --hl:20 23 31; --hair:0 0 0 1px rgb(20 24 44 / .07), 0 1px 2px rgb(22 26 52 / .05);
   --text:#14171F; --text2:#5F6675; --text3:#8A91A0;
   --accent:#C2570C; --on-accent:#FFFFFF; --focus:#C2570C; --bad:#B3261E; --opt-bg:#FFFFFF;
-  --c0:#E06A12; --c1:#A86F12; --c2:#B88A00; --c3:#4F5FE0; --c4:#2F6FE8; --c5:#14171F;
-  --c6:#1E8EA6; --c7:#1F8F4E; --c8:#6E7584; --c9:#6E7584; --c10:#C22A63; --c11:#DB3F78;
+  --c0:#C46A00; --c1:#6E7584; --c2:#6E7584; --c3:#0072B2; --c4:#0072B2; --c5:#6E7584;
+  --c6:#6E7584; --c7:#00805D; --c8:#6E7584; --c9:#6E7584; --c10:#B5528A; --c11:#B5528A;
   --r:1.25rem; --r-md:.875rem;
   --font:-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,Roboto,"Segoe UI",sans-serif;
   --gut-l:max(16px, env(safe-area-inset-left, 0px));
@@ -24,8 +25,8 @@
     --hl:255 255 255; --hair:inset 0 0 0 1px rgb(255 255 255 / .07);
     --text:#ECEEF4; --text2:#A3A8BD; --text3:#6E748A;
     --accent:#E26A1E; --on-accent:#14151C; --focus:#FFB27A; --bad:#FF7070; --opt-bg:#1B1E2B;
-    --c0:#FF9F4A; --c1:#C98A2B; --c2:#F2CB4B; --c3:#6E7FF5; --c4:#71A5FF; --c5:#F1F2F8;
-    --c6:#8FD3E0; --c7:#52CC88; --c8:#A3A8BD; --c9:#A3A8BD; --c10:#D93A76; --c11:#FF7AA8;
+    --c0:#E69F00; --c1:#A3A8BD; --c2:#A3A8BD; --c3:#56B4E9; --c4:#56B4E9; --c5:#A3A8BD;
+    --c6:#A3A8BD; --c7:#19B087; --c8:#A3A8BD; --c9:#A3A8BD; --c10:#D98DB8; --c11:#D98DB8;
     color-scheme:dark;
   }
 }
@@ -35,8 +36,8 @@
   --hl:255 255 255; --hair:inset 0 0 0 1px rgb(255 255 255 / .07);
   --text:#ECEEF4; --text2:#A3A8BD; --text3:#6E748A;
   --accent:#E26A1E; --on-accent:#14151C; --focus:#FFB27A; --bad:#FF7070; --opt-bg:#1B1E2B;
-  --c0:#FF9F4A; --c1:#C98A2B; --c2:#F2CB4B; --c3:#6E7FF5; --c4:#71A5FF; --c5:#F1F2F8;
-  --c6:#8FD3E0; --c7:#52CC88; --c8:#A3A8BD; --c9:#A3A8BD; --c10:#D93A76; --c11:#FF7AA8;
+  --c0:#E69F00; --c1:#A3A8BD; --c2:#A3A8BD; --c3:#56B4E9; --c4:#56B4E9; --c5:#A3A8BD;
+  --c6:#A3A8BD; --c7:#19B087; --c8:#A3A8BD; --c9:#A3A8BD; --c10:#D98DB8; --c11:#D98DB8;
   color-scheme:dark;
 }
 @media (prefers-reduced-motion: no-preference){ @view-transition{navigation:auto} }
