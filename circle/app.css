@@ -7,9 +7,8 @@
   --d-3:#2F6BDB; --d-3-text:#FFFFFF;
   --d-5:#1F8F4E; --d-5-text:#FFFFFF; --ct-5:#1B8548; /* tile green, a touch deeper so white text clears 4.5:1 */
   --d-7:#D6336C; --d-7-text:#FFFFFF;
-  --d-6:#7C4DDB; --d-6-text:#FFFFFF;
   --d-4:#FFFFFF; --d-4-text:#14171F; --d-4-edge:#B9BECC;
-  --tx-r:#C2620A; --tx-3:#2F6BDB; --tx-5:#1B7F46; --tx-6:#7C4DDB; --tx-7:#D6336C;
+  --tx-r:#C2620A; --tx-3:#2F6BDB; --tx-5:#1B7F46; --tx-7:#D6336C;
   --d-nk:#BAC1D1; --dot-edge:rgb(20 24 40 / .22);
   --mark:#FFFFFF; --mark-edge:#14161B;
   --key-w:#FFFFFF; --key-b:#1E2128; --key-edge:#B7BECB; --fretline:#9AA2B1;
@@ -28,7 +27,7 @@
     --d-r:#FF9F4A; --d-r-text:#1F1305;
     --d-3:#71A5FF; --d-3-text:#0C1426;
     --d-5:#52CC88; --d-5-text:#0A1B12; --ct-5:#52CC88;
-    --d-7:#FF7AA8; --d-7-text:#2A0A16; --d-6:#B58CFF; --d-6-text:#140A2A; --d-4:#F1F2F8; --d-4-text:#14151C; --d-4-edge:#F1F2F8; --tx-r:#FF9F4A; --tx-3:#71A5FF; --tx-5:#52CC88; --tx-6:#B58CFF; --tx-7:#FF7AA8;
+    --d-7:#FF7AA8; --d-7-text:#2A0A16; --d-4:#F1F2F8; --d-4-text:#14151C; --d-4-edge:#F1F2F8; --tx-r:#FF9F4A; --tx-3:#71A5FF; --tx-5:#52CC88; --tx-7:#FF7AA8;
     --d-nk:#78829A; --dot-edge:rgb(0 0 0 / .4);
     --mark:#FFFFFF; --mark-edge:#0B0C0F;
     --key-w:#D8DCE4; --key-b:#0B0C0F; --key-edge:#5B6271; --fretline:#4E5666;
@@ -43,7 +42,7 @@
   --d-r:#FF9F4A; --d-r-text:#1F1305;
   --d-3:#71A5FF; --d-3-text:#0C1426;
   --d-5:#52CC88; --d-5-text:#0A1B12; --ct-5:#52CC88;
-  --d-7:#FF7AA8; --d-7-text:#2A0A16; --d-6:#B58CFF; --d-6-text:#140A2A; --d-4:#F1F2F8; --d-4-text:#14151C; --d-4-edge:#F1F2F8; --tx-r:#FF9F4A; --tx-3:#71A5FF; --tx-5:#52CC88; --tx-6:#B58CFF; --tx-7:#FF7AA8;
+  --d-7:#FF7AA8; --d-7-text:#2A0A16; --d-4:#F1F2F8; --d-4-text:#14151C; --d-4-edge:#F1F2F8; --tx-r:#FF9F4A; --tx-3:#71A5FF; --tx-5:#52CC88; --tx-7:#FF7AA8;
   --d-nk:#78829A; --dot-edge:rgb(0 0 0 / .4);
   --mark:#FFFFFF; --mark-edge:#0B0C0F;
   --key-w:#D8DCE4; --key-b:#0B0C0F; --key-edge:#5B6271; --fretline:#4E5666;
@@ -130,12 +129,11 @@ main{padding-top:.25rem;padding-bottom:calc(2.5rem + env(safe-area-inset-bottom,
 .hub-n{font-family:var(--ui);font-size:30px;font-weight:800;fill:var(--text);text-anchor:middle;dominant-baseline:central;letter-spacing:-.02em}
 .hub-m{font-family:var(--ui);font-size:14px;font-weight:700;fill:var(--muted);text-anchor:middle;dominant-baseline:central}
 
-/* degree colours: root orange, 3rd blue, 5th green, 7th pink, 6th purple, 4th white, other tones outlined (as Library) */
+/* degree colours: root orange, 3rd blue, 5th green, 7th pink, 4th white, other tones outlined (as Library) */
 .d-r{--dc:var(--d-r);--dt:var(--d-r-text)}
 .d-3{--dc:var(--d-3);--dt:var(--d-3-text)}
 .d-5{--dc:var(--d-5);--dt:var(--d-5-text)}
 .d-7{--dc:var(--d-7);--dt:var(--d-7-text)}
-.d-6{--dc:var(--d-6);--dt:var(--d-6-text)}
 .d-4{--dc:var(--d-4);--dt:var(--d-4-text);--db:var(--d-4-edge)}
 .deg.d-4,.pill.d-4 rect{filter:drop-shadow(0 1px 1px rgb(20 24 40 / .18))}
 .d-n{--dc:transparent;--dt:var(--text);--db:var(--text)}

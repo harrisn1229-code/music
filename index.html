@@ -121,6 +121,15 @@ main{flex:1;padding-top:1rem;padding-bottom:1.5rem}
 .tile-name{font-size:.8125rem;font-weight:600;line-height:1.2;text-align:center;
   max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 
+/* ---------- Library tab: a plain menu, one line per shelf ---------- */
+.rows{list-style:none;margin:0;padding:0;background:var(--surface);border-radius:1rem;box-shadow:var(--sh);overflow:hidden}
+.rows li + li .row{box-shadow:inset 0 1px 0 var(--rule)}
+.row{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:3.25rem;padding:0 1rem;
+  font-size:1.0625rem;font-weight:500;color:var(--ink);text-decoration:none;-webkit-tap-highlight-color:transparent}
+.row::after{content:"";width:.5rem;height:.5rem;flex:none;border:solid var(--muted);border-width:2px 2px 0 0;transform:rotate(45deg);opacity:.6}
+.row:active{background:var(--rule)}
+.row:focus-visible{outline:3px solid var(--focus);outline-offset:-3px}
+
 /* ---------- foot ---------- */
 .foot{padding-top:.25rem;padding-bottom:1.25rem;display:flex;flex-wrap:wrap;gap:.25rem 1rem;justify-content:space-between;font-size:.8125rem;color:var(--muted)}
 .foot p{margin:0}
@@ -314,6 +323,20 @@ dialog h2{margin:0 0 .75rem;font:800 1.75rem/1 var(--display)}
       const wrap = el("section", "sec");
       if (sec.name) wrap.appendChild(el("h2", "sec-h", sec.name));
       const list = el("ul", "tiles");
+      if (sec.tab === "library") {
+        // The Library tab is a plain menu: one line per shelf, no icons.
+        list.className = "rows";
+        these.forEach((app) => {
+          const li = el("li");
+          const open = el("a", "row", app.name);
+          open.href = app.href || app.id + "/";
+          li.appendChild(open);
+          list.appendChild(li);
+        });
+        wrap.appendChild(list);
+        box.appendChild(wrap);
+        return;
+      }
       these.forEach((app) => {
         const li = el("li", "tile");
         const open = el("a", "tile-open");
@@ -378,7 +401,7 @@ dialog h2{margin:0 0 .75rem;font:800 1.75rem/1 var(--display)}
   if (!location.hash && back && back !== "home" && TABS.indexOf(back) >= 0) showTab(back); else openLink();
   window.addEventListener("hashchange", openLink);
   document.addEventListener("click", (e) => {
-    if (e.target.closest && e.target.closest(".tile-open")) try { sessionStorage.setItem(BACK, tab); } catch (err) {}
+    if (e.target.closest && e.target.closest(".tile-open, .row")) try { sessionStorage.setItem(BACK, tab); } catch (err) {}
   });
   // Back here with the page as it was (back gesture): it is already on the right tab.
   window.addEventListener("pageshow", (e) => { if (e.persisted) try { sessionStorage.removeItem(BACK); } catch (err) {} });

@@ -11,11 +11,11 @@ Live at <https://harrisn1229-code.github.io/music/> (GitHub Pages, deployed from
 | --- | --- | --- |
 | Calendar (Activity) | `calendar/` | The Practice Log: time spent in each tool and what was done, recorded on its own (no timers to start), in the home screen's Calendar tab. `log/` only forwards old links there |
 | Timer | `timer/` | Pomodoro, timer and stopwatch for time outside the other tools (production sessions), and time added by hand; logs to the Practice Log by activity |
-| Originals | `originals/` | Your own songs: ideas, lyrics, a notes thread, and Barline charts filed in Originals (a tile in the Library tab) |
+| Originals | `originals/` | Your own songs: ideas, lyrics, a notes thread, and Barline charts filed in Originals (a line in the Library tab) |
 | Scratchpad | `scratchpad/` | A daily brain dump; the assistant sorts it into piles and sends song ideas on to Originals |
 | Barline | `barline/` | Chord charts with a click track |
 | Note Cards | `note-cards/` | Flashcards for modes, arpeggios, triads and 7th chords, plus scale degrees, intervals and progressions on the neck |
-| Library | `library/` | No tile of its own: its shelves (Modes, Chords, Arpeggios, Chains, Drills, My files) are each a tile in the Library tab |
+| Library | `library/` | No tile of its own: its shelves (Modes, Chords, Arpeggios, Chains, Drills, My files) are each a line in the Library tab's menu |
 | School | `school/` | The curriculum and your progress: classes, lessons, quizzes and tests |
 | Ear Training | `ear/` | Scale degrees over a drone: degrees, melodies, singing and hands-free listening |
 | Tuner | `tuner/` | Microphone tuner for guitar, bass and ukulele, with reference tones |
@@ -33,7 +33,7 @@ older GitHub sync on devices that have not signed in yet.
 ## What's in here
 
 ```
-index.html             Home screen: one app icon per tool, in the sections of apps.js, and its Calendar and Library tabs
+index.html             Home screen: one app icon per tool, in the sections of apps.js, and its Calendar and Library tabs (Library is a plain menu, one line per shelf)
 calendar/              The home screen's Calendar tab (app.js, app.css), loaded into index.html
 apps.js                The list of tools (read by the home screen and by sw.js)
 sw.js                  Service worker: keeps every file available offline
@@ -106,9 +106,9 @@ The bar along the bottom (`shared/tabbar.js`) is on the home screen and on Schoo
 else: the tools are opened from Home or Library and go back to it. Home, Calendar and Library are
 views of the home page, switched in place; School is its own page (`school/`), so its tab is a link, and School's
 Calendar tab links to `../#tab=calendar` (Calendar in whichever view was used last) and its Library
-tab to `../#library`. Library is tiles like Home, in two sections: Songs (Originals, Covers) and
+tab to `../#library`. Library is a plain menu (one line per item, no icons), in two sections: Songs (Originals, Covers) and
 Reference (Circle of Fifths and Library's shelves). A tool's Home button is a plain link to `../`; the home
-page brings you back to the tab whose tile opened it (noted for that one return in `sessionStorage`). The bar
+page brings you back to the tab whose tile or line opened it (noted for that one return in `sessionStorage`). The bar
 carries its own colours and draws nothing inside a frame. Every page with it must run edge to edge
 (`viewport-fit=cover` in its viewport tag), or the bar loses its strip over the phone's home
 indicator there and shrinks when you switch to that tab. School has no tile on Home (`home: false`
@@ -205,7 +205,7 @@ it too; School's own progress (`school:progress`) no longer holds it, and any co
 older device, an old backup) is folded in on load.
 
 Library has no front page of its own (`library/` with no shelf opens the home screen's Library tab): each
-shelf is its own tile in that tab's Reference section (`shortcuts` in `apps.js`): Modes, Chords and Arpeggios (`library/#/modes`
+shelf is its own line in that tab's Reference section (`shortcuts` in `apps.js`): Modes, Chords and Arpeggios (`library/#/modes`
 etc.), Production chains, Drills and My files.
 Each page's bar shows that shelf's name and icon, with Home. All of them, and School, share one look — School's
 is `school/music-skin.css`, built from `school-src/Machine/Scripts/school-artifact/app-shell/music-skin.css`.
