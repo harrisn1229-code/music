@@ -1,4 +1,5 @@
 ---
+short: "5-Minute Tapping"
 type: drill
 instrument: guitar
 category: tapping

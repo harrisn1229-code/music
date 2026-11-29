@@ -1,4 +1,5 @@
 ---
+short: "Legato Strength"
 type: drill
 instrument: guitar
 category: technique

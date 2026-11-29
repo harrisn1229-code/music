@@ -1,4 +1,5 @@
 ---
+short: "6 Chords You've Never Played"
 type: yt-note
 date: 2026-08-23
 source: youtube

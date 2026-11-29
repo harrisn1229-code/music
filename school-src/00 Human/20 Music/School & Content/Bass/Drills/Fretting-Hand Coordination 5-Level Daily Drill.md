@@ -1,4 +1,5 @@
 ---
+short: "Fretting-Hand Coordination"
 type: drill
 instrument: bass
 category: technique

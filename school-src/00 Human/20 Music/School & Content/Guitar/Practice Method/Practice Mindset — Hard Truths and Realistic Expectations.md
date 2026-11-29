@@ -1,4 +1,5 @@
 ---
+short: "Practice Mindset"
 type: practice-routine
 tags: [guitar, practice, methodology, mindset]
 created: 2026-08-22

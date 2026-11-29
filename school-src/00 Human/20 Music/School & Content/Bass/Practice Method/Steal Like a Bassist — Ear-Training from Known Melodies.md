@@ -1,4 +1,5 @@
 ---
+short: "Steal Like a Bassist"
 type: practice-routine
 title: Steal Like a Bassist — Ear-Training from Known Melodies
 tags: [bass, eartraining, scales, improvisation, technique, practice, beginner]

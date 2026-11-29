@@ -1,4 +1,5 @@
 ---
+short: "Five-Tier Theory"
 type: practice-routine
 title: The Five-Tier Bass Theory Curriculum
 tags: [bass, theory, practice, methodology, goals, curriculum]

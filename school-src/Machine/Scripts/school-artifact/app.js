@@ -5261,6 +5261,21 @@ function practiceLog(u) {
   // carries one, so this is 0 there — same shape as `target` above.
   const planned = +u.minutes || 0;
   const mark = n => `<span class="bpm">&#9833;=${n}</span>`;
+  /* The drill page's log (drillPage passes `compact`): three fields and a button, then the sessions
+     as plain lines. The homework page keeps the full table below. */
+  if (u.compact) {
+    const hist = log.slice(0, 8).map((e, i) => `<li><span class="plc-d">${esc(shortDate(e.date || TODAY))}</span>
+      <span class="plc-b">${e.tempo ? `&#9833; ${esc(e.tempo)}` : ''}</span><span class="plc-m">${e.mins ? esc(e.mins) + ' min' : ''}</span>
+      <span class="plc-n">${esc(e.note || '')}</span>${readonly ? '' : `<button class="pl-x" data-plogdel="${esc(key)}:${i}"
+      aria-label="Delete this entry">&times;</button>`}</li>`).join('');
+    return `<div class="plc">${readonly ? '' : `<div class="plc-form">
+        <input type="date" id="pl-date" value="${esc(TODAY)}" aria-label="Date">
+        <input type="number" id="pl-tempo" min="20" max="260" step="1" inputmode="numeric" placeholder="BPM" aria-label="Tempo" value="">
+        <input type="number" id="pl-mins" min="1" max="600" step="1" inputmode="numeric" placeholder="${planned ? planned + ' min' : 'Min'}" aria-label="Minutes" value="">
+        <input type="text" id="pl-note" maxlength="140" placeholder="Note" aria-label="Note" class="plc-wide">
+        <button class="btn btn-go plc-wide" data-plog="${esc(key)}:${target}">Log session</button></div>`}
+      ${hist ? `<ul class="plc-hist">${hist}</ul>` : ''}</div>`;
+  }
   const rows = log.slice(0, 8).map((e, i) => `<tr>
     <td class="pl-d">${esc(shortDate(e.date || TODAY))}</td>
     <td class="pl-b">${e.tempo ? mark(e.tempo) : '<span class="pl-none">—</span>'}</td>
@@ -6054,60 +6069,54 @@ const drillOut = () => drillBack && !DRILL_PAGE.test(drillBack) ? drillBack : 'd
    log, and reading how to run it is the thing you do BEFORE you come here, not after you arrive. */
 function drillPage(d, kind) {
   const st = ds(d.id), log = drillLog(d.id);
-  const cur = st.tempo_current, start = d.tempo_start;
-  const pct = (cur && start) ? Math.round(((cur - start) / start) * 100) : null;
+  const cur = st.tempo_current, target = d.tempo_target, start = d.tempo_start;
   const chips = kind === 'routine' ? (d.reinforces || []).map(id => CONCEPTS[id]
     ? `<button type="button" class="xlink xlink-concept" data-goto="concept:${esc(id)}">${
         esc(CONCEPTS[id].short)}</button>` : '').filter(Boolean) : [];
-  /* PATCH-126 — Nate: "the drill pages look very html like. formate it better."
-     Fair: the page was a heading, then whatever markup the drill note happened to carry, then a
-     form — three unrelated blocks stacked, with the numbers that matter buried in a meta line as
-     prose. The facts are a STAT STRIP now (each figure with its own label, tabular, scannable),
-     the note's prose sits in a card of its own so it reads as the instructions rather than as page
-     chrome, and the log keeps the last card. Nothing about the data changed. */
-  const stat = (k, v, sub) => v === '' || v === null || v === undefined ? ''
-    : `<div class="dstat"><span class="ds-k">${k}</span><span class="ds-v">${v}</span>${
-        sub ? `<span class="ds-s">${sub}</span>` : ''}</div>`;
+  /* Nate, 2026-11-29: "simplify drills titles and pages … limit text and make look more like an
+     app." One big number (where you are), the goal beside it and a bar between, the one button
+     the page is for, the log, and the instructions folded shut. The pills, the four-box stat
+     strip with a caption under every box, and the sentence pointing at the whole note are gone. */
   const back = drillOut();
-  return `<div class="view" data-domain="instrument">
-    <div class="row" style="gap:8px"><button class="btn btn-quiet" data-nav="${esc(back)}">${
-      back === 'drills' ? '← Drills' : '← Back'}</button>
-      ${d.instrument ? `<span class="pill">${esc(d.instrument)}</span>` : ''}
-      ${d.source ? `<span class="pill">${esc(String(d.source).replace(/\s*\((music_enrich|video_enrich)[^)]*\)/i, ''))}</span>` : ''}
-      ${d.minutes ? `<span class="pill">${d.minutes} min</span>` : ''}</div>
-    <h2 class="vh">${esc(d.title)}</h2>
+  const shelf = /^drills:(.+)$/.exec(back);
+  const backLabel = back === 'drills' ? 'Drills'
+    : shelf ? ((DRILL_SHELVES.find(x => x[0] === shelf[1]) || [])[1] || 'Drills') : 'Back';
+  const src = String(d.source || '').replace(/\s*\((music_enrich|video_enrich)[^)]*\)/i, '')
+    .replace(/\s+—\s+.*$/, '').trim();
+  const sub = [d.minutes ? `${d.minutes} min` : '', src].filter(Boolean).join(' · ');
+  const from = start || 0;
+  const pct = cur && target && target > from ? Math.max(0, Math.min(100, Math.round((cur - from) / (target - from) * 100))) : null;
+  const mins = log.reduce((n, e) => n + (+e.mins || 0), 0);
+  const foot = log.length ? [`${log.length} session${log.length === 1 ? '' : 's'}`, mins ? `${mins} min` : '',
+    `last ${esc(shortDate(log[0].date))}`].filter(Boolean).join(' · ') : '';
+  const how = d.read && READING[d.read];
+  const full = SRC_INDEX[(d.title || '').toLowerCase()];
+  return `<div class="view dpage" data-domain="instrument">
+    <div class="row"><button class="btn btn-quiet" data-nav="${esc(back)}">&larr; ${esc(backLabel)}</button></div>
+    <div class="dp-head"><h2 class="vh">${esc(dname(d))}</h2>${sub ? `<p class="dp-sub">${esc(sub)}</p>` : ''}</div>
 
-    <div class="dstats">
-      ${stat('Current', cur ? `&#9833;=${cur}` : '—', cur ? '' : 'not logged yet')}
-      ${stat('Target', d.tempo_target ? `&#9833;=${d.tempo_target}` : '—',
-             d.tempo_target ? '' : 'no printed mark')}
-      ${stat('Change', pct === null ? '—' : `${pct >= 0 ? '+' : ''}${pct}%`,
-             start ? `from &#9833;=${start}` : '')}
-      ${/* PATCH-160 — total minutes, summed across the WHOLE stored log (up to 40 sessions),
-            not the 8 practiceLog() shows in its table. Omitted when nothing logged carries
-            `mins` — a bare "0 min" would read as a fact rather than as missing data. */''}
-      ${stat('Last run', log.length ? esc(shortDate(log[0].date)) : '—',
-             log.length ? `${log.length} session${log.length === 1 ? '' : 's'}${
-               log.reduce((s, e) => s + (+e.mins || 0), 0)
-                 ? ` · ${log.reduce((s, e) => s + (+e.mins || 0), 0)} min` : ''}` : 'never')}
-    </div>
+    ${cur || target || log.length ? `<div class="dp-hero">
+      <div class="dp-nums"><span class="dp-now">${cur || '—'}</span><span class="dp-unit">BPM</span>${
+        target ? `<span class="dp-goal">&rarr; ${target}</span>` : ''}</div>
+      ${pct !== null ? `<div class="dp-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}"
+        aria-label="Progress to target"><i style="width:${pct}%"></i></div>` : ''}
+      ${foot ? `<p class="dp-foot">${foot}</p>` : ''}
+    </div>` : ''}
 
     ${/* Nate, 2026-11-22: drills are "ways I'd be practicing stuff with the metronome". Music's
           Metronome loads a drill from its address (`#drill=<id>`): its ladder on the speed
           trainer, its length on the timer, and every run of 30 s or more logged back into this
           page's practice log. App only; the artifact page has no metronome to open. */''}
-    ${LOCAL ? `<div class="row"><a class="btn btn-go dmetro" href="../metronome/#drill=${
-      esc(encodeURIComponent(d.id))}">Practise with metronome</a></div>` : ''}
+    ${LOCAL ? `<a class="btn btn-go dp-go" href="../metronome/#drill=${
+      esc(encodeURIComponent(d.id))}">Practise with metronome</a>` : ''}
 
-    ${practiceLog({drill: d.id, tempo_target: d.tempo_target || 0, minutes: d.minutes || 0})}
+    ${practiceLog({drill: d.id, tempo_target: target || 0, minutes: d.minutes || 0, compact: true})}
 
-    ${chips.length ? `<div><p class="eyebrow">Reinforces</p><div class="dchips">${
-      chips.join('')}</div></div>` : ''}
-    ${d.read ? `<div class="card dread"><div class="lbl">How to run it</div>${readFold(d.read)}</div>` : ''}
-    ${SRC_INDEX[(d.title || '').toLowerCase()]
-      ? `<p class="calnote" style="margin:0">The whole note, including everything this page does
-          not show: <button type="button" class="xlink xlink-read" data-goto="source:${
-          esc(SRC_INDEX[d.title.toLowerCase()])}">${esc(d.title)}</button></p>` : ''}</div>`;
+    ${how ? `<details class="rd dp-how" data-read="${esc(d.read)}"${readOpen.has(d.read) ? ' open' : ''}>
+      <summary><span class="rd-t">How to run it</span></summary>
+      <div class="rd-b"><div class="prose">${how.html}</div></div></details>` : ''}
+    ${chips.length ? `<div class="dchips">${chips.join('')}</div>` : ''}
+    ${full ? lgroup('', [{title: 'Full note', go: 'source:' + full}]) : ''}</div>`;
 }
 
 const drillNotFound = (id, what) => `<div class="view"><h2 class="vh">${what} not found</h2>
@@ -6518,68 +6527,65 @@ const durShort = d => {
   const mins = (+m[1] || 0) * 60 + (+m[2]) + (+m[3] >= 30 ? 1 : 0);
   return mins >= 60 ? `${Math.floor(mins / 60)} h ${mins % 60 ? (mins % 60) + ' min' : ''}`.trim() : `${Math.max(1, mins)} min`;
 };
+/* A drill's name on the shelf and its page: the note's `short:` (Nate, 2026-11-29: "simplify drills
+   titles … they're really busy and hard to read"), else the note's own title. */
+const dname = d => (d && (d.short || d.title)) || '';
 function drillItems(shelf) {
   const DR = C.drills || {};
   const out = [];
-  const tempo = d => { const cur = ds(d.id).tempo_current;
-    return cur ? `&#9833;=${cur}${d.tempo_target ? ` of ${d.tempo_target}` : ''}` : ''; };
-  ((DR.technique || {})[shelf] || []).forEach(d => out.push({kind: 'drill', title: d.title, go: 'technique:' + d.id, meta: tempo(d)}));
+  const tempo = d => { const cur = ds(d.id).tempo_current; return cur ? `&#9833; ${cur}` : ''; };
+  ((DR.technique || {})[shelf] || []).forEach(d => out.push({kind: 'drill', title: dname(d), go: 'technique:' + d.id, meta: tempo(d)}));
   (DR.routines || []).filter(r => r.instrument === shelf)
-    .forEach(r => out.push({kind: 'drill', title: r.title, go: 'routine:' + r.id, meta: tempo(r)}));
+    .forEach(r => out.push({kind: 'drill', title: dname(r), go: 'routine:' + r.id, meta: tempo(r)}));
   (DR.watch || []).filter(w => (w.instrument || 'theory') === shelf)
-    .forEach(w => out.push({kind: 'video', title: w.title, go: 'watch:' + w.id, meta: durShort(w.duration),
+    .forEach(w => out.push({kind: 'video', title: dname(w), go: 'watch:' + w.id, meta: durShort(w.duration),
       pic: w.thumb ? 'data:image/webp;base64,' + w.thumb
          : (LOCAL && ytId(w.url)) ? `https://i.ytimg.com/vi/${ytId(w.url)}/mqdefault.jpg` : ''}));
   (DR.methodology || []).filter(m => (m.instrument || 'theory') === shelf)
-    .forEach(m => out.push({kind: 'read', title: m.title, go: 'method:' + m.id, meta: ''}));
+    .forEach(m => out.push({kind: 'read', title: dname(m), go: 'method:' + m.id, meta: ''}));
   const rank = {drill: 0, video: 1, read: 2};
   return out.sort((a, b) => rank[a.kind] - rank[b.kind]
     || a.title.localeCompare(b.title, undefined, {numeric: true, sensitivity: 'base'}));
 }
-const KIND_MARK = {drill: '', video: '&#9654; Video', read: 'Read'};
+/* Nate, 2026-11-29: "simplify drills titles and pages … redesign to limit text and make look more
+   like an app." The shelves are plain grouped lists now, one line per item — the instrument list,
+   then inside an instrument its drills, videos (a small thumbnail kept, as he asked on 2026-11-11)
+   and reading, each under a one-word heading. A line carries its name and at most one number. */
+const lrow = i => `<li><${i.href ? `a href="${esc(i.href)}"` : `button type="button" data-goto="${esc(i.go)}"`} class="lrow">${
+    i.pic !== undefined ? `<span class="lrow-pic">${i.pic ? `<img data-ytt="1" alt="" width="96" height="54" decoding="async" loading="lazy" src="${esc(i.pic)}">` : ''}</span>` : ''}<span class="lrow-t">${esc(i.title)}</span>${
+    i.meta ? `<span class="lrow-m">${i.meta}</span>` : ''}</${i.href ? 'a' : 'button'}></li>`;
+const lgroup = (head, items) => items.length ? `<section class="lgroup">${head ? `<h3 class="lgroup-h">${head}</h3>` : ''}
+    <ul class="lrows">${items.map(lrow).join('')}</ul></section>` : '';
 function drillsView(shelf) {
   const earSet = AUDIO_OK && EAR.length;
   if (!shelf) {
-    const tiles = DRILL_SHELVES.map(([k, label]) => {
+    const rows = DRILL_SHELVES.map(([k, label]) => {
       const n = drillItems(k).length + (k === 'ear' && earSet ? 1 : 0);
-      return n ? `<button class="shelf-tile" data-goto="drills:${k}"><span class="shelf-n">${label}</span>
-        <span class="shelf-c">${n}</span></button>` : '';
-    }).join('');
-    return `<div class="view drillsview"><h2 class="vh">Drills</h2>
-      <div class="shelf-tiles">${tiles}</div></div>`;
+      return n ? {title: label, go: 'drills:' + k, meta: String(n)} : null;
+    }).filter(Boolean);
+    return `<div class="view drillsview">${LIBMODE ? '' : '<h2 class="vh">Drills</h2>'}${lgroup('', rows)}</div>`;
   }
   const label = (DRILL_SHELVES.find(x => x[0] === shelf) || [])[1] || shelf;
   const all = drillItems(shelf);
   const kinds = ['drill', 'video', 'read'].filter(k => all.some(i => i.kind === k));
   if (drillKind !== 'all' && !kinds.includes(drillKind)) drillKind = 'all';
-  const shown = drillKind === 'all' ? all : all.filter(i => i.kind === drillKind);
   const KL = {all: 'All', drill: 'Drills', video: 'Videos', read: 'Reading'};
-  const chips = kinds.length > 1 ? `<div class="chips">${['all', ...kinds].map(k =>
+  const chips = kinds.length > 1 ? `<div class="chips seg">${['all', ...kinds].map(k =>
     `<button type="button" class="chip" data-drillkind="${k}" aria-pressed="${drillKind === k}">${KL[k]}</button>`).join('')}</div>` : '';
-  const tile = i => `<button class="dtile" data-goto="${esc(i.go)}">
-      <span class="dtile-t">${esc(i.title)}</span>${
-      (KIND_MARK[i.kind] || i.meta) ? `<span class="dtile-b">${[KIND_MARK[i.kind], i.meta].filter(Boolean).join(' · ')}</span>` : ''}</button>`;
-  /* A video keeps its thumbnail (Nate: "I want video thumbnails to still show"). A picture tile and
-     a text tile do not sit well in one grid, so the page runs drills, then the videos as a grid of
-     thumbnails, then the reading — one flow, no headings; the chips still narrow it. The picture
-     comes straight from YouTube; if it cannot load (offline) the tile falls back to its name. */
-  const vtile = i => `<button class="vtile" data-goto="${esc(i.go)}">
-      <span class="vthumb"><img data-ytt="1" alt="" width="320" height="180" decoding="async" src="${esc(i.pic)}"><span class="vplay" aria-hidden="true">&#9654;</span>${
-        i.meta ? `<span class="vdur">${i.meta}</span>` : ''}</span>
-      <span class="vtile-t">${esc(i.title)}</span></button>`;
-  const vids = shown.filter(i => i.kind === 'video' && i.pic);
-  const plain = shown.filter(i => !(i.kind === 'video' && i.pic));
-  const reads = plain.filter(i => i.kind === 'read');
-  const earTile = shelf === 'ear' && earSet && drillKind === 'all' ? (LOCAL ? `<a class="dtile" href="../ear/">
-      <span class="dtile-t">Ear Training app</span></a>` : `<button class="dtile" data-nav="ear">
-      <span class="dtile-t">Ear training set</span><span class="dtile-b">${EAR.length} clips</span></button>`) : '';
+  const earRow = shelf === 'ear' && earSet ? [LOCAL ? {title: 'Ear Training app', href: '../ear/'}
+    : {title: 'Ear training set', go: 'ear', meta: String(EAR.length)}] : [];
+  const show = k => drillKind === 'all' || drillKind === k;
+  const of = k => all.filter(i => i.kind === k);
+  // A heading only where there is more than one group on the page.
+  const head = k => drillKind === 'all' && kinds.length > 1 ? KL[k] : '';
   return `<div class="view drillsview">
-    <div class="row" style="gap:8px"><button class="btn btn-quiet" data-nav="drills">&larr; Drills</button></div>
+    <div class="row"><button class="btn btn-quiet" data-nav="drills">&larr; Drills</button></div>
     <h2 class="vh">${esc(label)}</h2>
     ${chips}
-    ${earTile || plain.length ? `<div class="dtiles">${earTile}${plain.filter(i => i.kind !== 'read').map(tile).join('')}</div>` : ''}
-    ${vids.length ? `<div class="vtiles">${vids.map(vtile).join('')}</div>` : ''}
-    ${reads.length ? `<div class="dtiles">${reads.map(tile).join('')}</div>` : ''}</div>`;
+    ${show('drill') ? lgroup(head('drill'), [...(drillKind === 'all' ? earRow : []), ...of('drill')]) : ''}
+    ${!kinds.length && earRow.length ? lgroup('', earRow) : ''}
+    ${show('video') ? lgroup(head('video'), of('video').map(i => ({...i, pic: i.pic || ''}))) : ''}
+    ${show('read') ? lgroup(head('read'), of('read')) : ''}</div>`;
 }
 
 /* A video to watch and play along with, on a page of its own. In the app the player is on the
@@ -6593,7 +6599,7 @@ function watchView(id) {
     <div class="row" style="gap:8px"><button class="btn btn-quiet" data-nav="${esc(back)}">&larr; Back</button>
       ${w.channel ? `<span class="pill">${esc(w.channel)}</span>` : ''}
       ${durShort(w.duration) ? `<span class="pill">${durShort(w.duration)}</span>` : ''}</div>
-    <h2 class="vh">${esc(w.title)}</h2>
+    <h2 class="vh">${esc(dname(w))}</h2>
     ${LOCAL && vid ? `<div class="ytbox"><iframe src="https://www.youtube-nocookie.com/embed/${vid}?enablejsapi=1&origin=${encodeURIComponent(location.origin)}" data-ytlog="1" title="${esc(w.title)}"
         loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"></iframe></div>` : ''}
@@ -6608,7 +6614,7 @@ function methodView(id) {
   const back = drillOut(), r = READING[m.read];
   return `<div class="view">
     <div class="row" style="gap:8px"><button class="btn btn-quiet" data-nav="${esc(back)}">&larr; Back</button></div>
-    <h2 class="vh">${esc(m.title)}</h2>
+    <h2 class="vh">${esc(dname(m))}</h2>
     ${r ? `<div class="card dread"><div class="prose">${r.html}</div></div>`
         : m.lede ? `<div class="card dread"><div class="prose"><p>${esc(m.lede)}</p></div></div>` : ''}
     ${SRC_INDEX[(m.title || '').toLowerCase()] ? `<p class="calnote" style="margin:0">The whole note:
@@ -7388,7 +7394,7 @@ if (LOCAL) {
   app.addEventListener('error', e => {
     const t = e.target;
     if (t && t.tagName === 'IMG' && t.dataset.yt) { const a = t.closest('.wthumb'); if (a) a.remove(); }
-    if (t && t.tagName === 'IMG' && t.dataset.ytt) { const a = t.closest('.vthumb'); if (a) a.classList.add('nopic'); }
+    if (t && t.tagName === 'IMG' && t.dataset.ytt) { const a = t.closest('.vthumb, .lrow-pic'); if (a) a.classList.add('nopic'); }
   }, true);
   document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') syncSoon(800); });
   window.addEventListener('popstate', e => {
@@ -7677,7 +7683,7 @@ function slogDrillTitle(key) {
     const DR = C.drills || {};
     const all = [].concat(...Object.values(DR).map(v => Array.isArray(v) ? v : (v && typeof v === 'object') ? [].concat(...Object.values(v)) : []));
     const d = all.find(x => x && x.id === key && x.title);
-    if (d) return d.title;
+    if (d) return d.short || d.title;
   } catch (e) {}
   return String(key).replace(/[-_:]+/g, ' ').trim();
 }

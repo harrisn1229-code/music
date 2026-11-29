@@ -1,4 +1,5 @@
 ---
+short: "Modes in 1 Minute"
 type: yt-note
 date: 2026-08-23
 source: youtube

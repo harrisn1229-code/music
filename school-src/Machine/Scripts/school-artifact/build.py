@@ -1548,7 +1548,7 @@ for _instrument, _d in DRILL_DIRS.items():
         if ts is not None and tt is not None and tt < ts:
             DRILL_LINT.append(f"{p.stem}: tempo_target ({tt}) is below tempo_start ({ts})")
         TECHNIQUE[_instrument].append({
-            "id": p.stem, "title": p.stem, "instrument": _instrument,
+            "id": p.stem, "title": p.stem, "short": str(fm.get("short", "") or ""), "instrument": _instrument,
             # [[wikilink]] brackets stripped to plain text, same convention CONCEPTS["source"]
             # already uses -- this is a metadata line, not a place to grow a second xlink path.
             "source": re.sub(r"[\[\]]", "", str(fm.get("source", "") or "")),
@@ -1595,7 +1595,7 @@ for _instrument, _d in ROUTINE_DIRS.items():
             # interval ladder dril page and i dont see a way to log progress."* A routine is a
             # drill that also reinforces concepts, not a drill with the tempo track taken out.
             ROUTINES.append({
-                "id": p.stem, "title": p.stem, "instrument": _instrument,
+                "id": p.stem, "title": p.stem, "short": str(fm.get("short", "") or ""), "instrument": _instrument,
                 "reinforces": reinf, "classes": cls, "course_id": course_id, "lesson": lesson_n,
                 "difficulty": posint(fm.get("difficulty"), 0), "minutes": posint(fm.get("minutes"), 0),
                 "source": re.sub(r"[\[\]]", "", str(fm.get("source", "") or "")),
@@ -1606,7 +1606,7 @@ for _instrument, _d in ROUTINE_DIRS.items():
         else:
             rid = _drill_read(p.stem)
             METHODOLOGY.append({
-                "id": p.stem, "title": p.stem, "instrument": _instrument,
+                "id": p.stem, "title": p.stem, "short": str(fm.get("short", "") or ""), "instrument": _instrument,
                 "lede": READING[rid]["lede"] if rid and rid in READING else "", "read": rid,
             })
 ROUTINES.sort(key=lambda r: r["title"])
@@ -1681,7 +1681,7 @@ for _d in WATCH_DIRS:
                   else "production" if "production" in _tg else "theory")
         WATCH.append({
             "instrument": _instr,
-            "id": p.stem, "title": p.stem, "url": url, "channel": str(fm.get("channel", "") or ""),
+            "id": p.stem, "title": p.stem, "short": str(fm.get("short", "") or ""), "url": url, "channel": str(fm.get("channel", "") or ""),
             "duration": str(fm.get("duration", "") or ""), "drill": bool(fm.get("drill", False)),
             "video_type": str(fm.get("video_type", "") or ""), "thumb": thumb,
             "read": _drill_read(p.stem, "What to watch for"),

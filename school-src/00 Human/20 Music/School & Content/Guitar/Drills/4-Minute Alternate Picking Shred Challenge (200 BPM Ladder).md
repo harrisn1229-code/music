@@ -1,4 +1,5 @@
 ---
+short: "200 BPM Shred Ladder"
 type: drill
 instrument: guitar
 category: picking

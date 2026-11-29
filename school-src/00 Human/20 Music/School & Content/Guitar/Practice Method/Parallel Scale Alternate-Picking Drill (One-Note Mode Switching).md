@@ -1,4 +1,5 @@
 ---
+short: "Parallel Modes"
 type: practice-routine
 instrument: guitar
 category: scales

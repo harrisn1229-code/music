@@ -1,4 +1,5 @@
 ---
+short: "Beating a Plateau"
 type: practice-routine
 tags: [music, guitar, practice, methodology, deliberate-practice, plateau]
 created: 2026-08-11

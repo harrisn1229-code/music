@@ -1,4 +1,5 @@
 ---
+short: "Fade the Beat"
 type: drill
 instrument: bass
 category: technique

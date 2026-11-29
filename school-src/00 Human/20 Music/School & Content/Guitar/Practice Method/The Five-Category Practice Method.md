@@ -1,4 +1,5 @@
 ---
+short: "Five-Category Method"
 type: practice-routine
 tags: [guitar, practice, methodology, rhythm, theory, fretboard, improvisation, sweep-picking]
 created: 2026-08-22

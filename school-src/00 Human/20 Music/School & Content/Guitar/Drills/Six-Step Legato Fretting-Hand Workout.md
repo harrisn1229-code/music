@@ -1,4 +1,5 @@
 ---
+short: "Six-Step Legato"
 type: drill
 instrument: guitar
 category: legato

@@ -1,4 +1,5 @@
 ---
+short: "Interleaving & Chunking"
 type: practice-routine
 tags: [music, guitar, practice, deliberate-practice, interleaving, chunking, neuroscience, methodology]
 created: 2026-08-11

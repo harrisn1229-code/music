@@ -1,4 +1,5 @@
 ---
+short: "Theory on the Fretboard"
 type: practice-routine
 tags: [guitar, theory, practice, methodology, fretboard]
 created: 2026-08-23

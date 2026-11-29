@@ -1,4 +1,5 @@
 ---
+short: "Finger Technique"
 type: drill
 instrument: guitar
 category: dexterity

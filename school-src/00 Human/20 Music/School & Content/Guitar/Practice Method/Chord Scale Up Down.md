@@ -1,4 +1,5 @@
 ---
+short: "Chord Scale Up & Down"
 type: practice-routine
 instrument: guitar
 category: scales

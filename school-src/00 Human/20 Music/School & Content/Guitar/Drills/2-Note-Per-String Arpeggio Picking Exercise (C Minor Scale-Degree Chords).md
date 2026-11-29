@@ -1,4 +1,5 @@
 ---
+short: "2-Note Arpeggios"
 type: drill
 instrument: guitar
 category: picking

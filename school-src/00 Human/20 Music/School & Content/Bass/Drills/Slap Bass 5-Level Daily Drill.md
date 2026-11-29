@@ -1,4 +1,5 @@
 ---
+short: "Slap Levels"
 type: drill
 instrument: bass
 category: technique

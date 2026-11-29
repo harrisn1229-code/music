@@ -1,4 +1,5 @@
 ---
+short: "Fretboard Gliding"
 type: drill
 instrument: guitar
 category: dexterity

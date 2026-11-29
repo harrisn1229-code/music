@@ -1,4 +1,5 @@
 ---
+short: "30-Day Sweep Challenge"
 type: drill
 instrument: guitar
 category: sweep-picking

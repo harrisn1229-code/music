@@ -1,4 +1,5 @@
 ---
+short: "Five Essentials"
 type: practice-routine
 tags: [guitar, practice, methodology, rhythm, ear-training, scales, theory, embellishment, improvisation]
 created: 2026-08-11

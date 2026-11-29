@@ -1,4 +1,5 @@
 ---
+short: "Star Wars Modes"
 type: yt-note
 watch_only: true
 transcript_source: none

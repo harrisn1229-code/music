@@ -1,4 +1,5 @@
 ---
+short: "Pinky Control"
 type: drill
 instrument: guitar
 category: fretting-hand

@@ -1,4 +1,5 @@
 ---
+short: "Seven Practice Debates"
 type: practice-routine
 tags: [guitar, practice, methodology, technique, theory]
 created: 2026-08-22

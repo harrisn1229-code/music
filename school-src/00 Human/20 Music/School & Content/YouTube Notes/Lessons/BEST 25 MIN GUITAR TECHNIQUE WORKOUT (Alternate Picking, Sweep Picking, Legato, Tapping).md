@@ -1,4 +1,5 @@
 ---
+short: "25-Minute Technique Workout"
 type: yt-note
 watch_only: true
 transcript_source: none

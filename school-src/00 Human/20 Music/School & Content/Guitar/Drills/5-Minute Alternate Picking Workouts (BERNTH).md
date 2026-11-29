@@ -1,4 +1,5 @@
 ---
+short: "5-Minute Picking"
 type: drill
 instrument: guitar
 category: picking

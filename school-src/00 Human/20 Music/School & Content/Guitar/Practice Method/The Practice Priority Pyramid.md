@@ -1,4 +1,5 @@
 ---
+short: "Priority Pyramid"
 type: practice-routine
 tags: [music, guitar, practice, methodology, deliberate-practice, philosophy]
 created: 2026-08-11

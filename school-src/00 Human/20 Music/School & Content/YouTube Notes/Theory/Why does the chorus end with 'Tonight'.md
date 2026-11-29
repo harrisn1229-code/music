@@ -1,4 +1,5 @@
 ---
+short: "Why the Chorus Ends on Tonight"
 type: yt-note
 watch_only: true
 date: 2026-08-30

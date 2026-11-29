@@ -1,4 +1,5 @@
 ---
+short: "Beyond-Linear Scales"
 type: technique
 tags: [music, guitar, scales, practice, harmony, sweep-picking, ear-training, fretboard]
 created: 2026-08-22

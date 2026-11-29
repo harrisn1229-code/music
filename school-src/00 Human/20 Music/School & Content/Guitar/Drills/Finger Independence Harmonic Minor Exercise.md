@@ -1,4 +1,5 @@
 ---
+short: "Harmonic Minor Independence"
 type: drill
 instrument: guitar
 category: fretting-hand

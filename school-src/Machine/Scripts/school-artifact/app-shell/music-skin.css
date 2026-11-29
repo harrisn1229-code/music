@@ -178,23 +178,11 @@ main{padding:calc(1.25rem + env(safe-area-inset-top,0px)) max(1.5rem, env(safe-a
 .view h2.vh ~ .calnote{display:none;}
 .songhead-b .eyebrow{display:block !important;}
 
-/* ---------------------------------------------------------------- shelves of tiles */
-.shelf-tile{border:0;border-radius:var(--r-lg);box-shadow:var(--sh);min-height:6.5rem;padding:1rem 1.125rem;}
-.shelf-tile:hover{background:var(--surface);}
-.shelf-tile:active,.dtile:active{transform:scale(.97);}
-.shelf-n{font-size:1.125rem;font-weight:800;letter-spacing:-.01em;}
-.shelf-c{font-size:.8125rem;font-weight:600;}
+/* ---------------------------------------------------------------- shelves */
 .chip{border:0;box-shadow:var(--sh);font-size:.875rem;padding:.45rem .95rem;}
 .chip[aria-pressed="true"]{box-shadow:none;}
-.dtile{border:0;border-radius:var(--r-md);box-shadow:var(--sh);background:var(--surface);}
-.dtile:hover{background:var(--surface);}
-a.dtile{text-decoration:none;color:inherit;}
-.drillsview .dtile-t{font-size:.875rem;font-weight:700;line-height:1.3;}
 .ytbox{border-radius:var(--r-lg);}
 
-.vthumb{border:0;border-radius:var(--r-md);box-shadow:var(--sh);}
-.vtile:active .vthumb{transform:scale(.97);}
-.vtile-t{font-size:.875rem;font-weight:700;}
 
 /* The app's song page (songPage in app.js): sleeve, chart, then the note folded by section. */
 .songs-top{align-items:center;margin-bottom:12px;}
@@ -360,3 +348,14 @@ hr,.rule{border-color:var(--line);}
 .view>.ovsec{border-top:0;padding-top:.5rem;}
 .tsec{border-top:0;}
 .rd-f,.bk-f,.bk-b:not(:empty){border-top:0;}
+
+/* The Drills shelf's lists and a drill's page (app.css) in Music's shape: no hairlines, a soft
+   shadow, Music's radii; the big tempo in the heavy display weight. */
+.lrows,.plc-hist,.dp-hero{border:0;border-radius:var(--r-lg);box-shadow:var(--sh);}
+.lrow{font-size:1.0625rem;}
+.lgroup-h{font-size:.8125rem;}
+.plc-form input{border:0;box-shadow:inset 0 0 0 1px var(--line-2);border-radius:.75rem;}
+.plc-form input:focus-visible{outline:3px solid var(--focus);outline-offset:2px;}
+.chips.seg{border-radius:.875rem;background:var(--surface-3);}
+.chips.seg .chip{border-radius:.65rem;}
+.dp-now{font-size:3.25rem;}

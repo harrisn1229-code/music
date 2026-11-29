@@ -1,4 +1,5 @@
 ---
+short: "Jazz Practice Pillars"
 type: practice-routine
 tags: [music, guitar, jazz, practice, methodology, ear-training, vocabulary, technique, theory, repertoire]
 created: 2026-08-11

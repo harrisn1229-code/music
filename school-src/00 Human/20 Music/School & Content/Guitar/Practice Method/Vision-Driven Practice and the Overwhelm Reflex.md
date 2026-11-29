@@ -1,4 +1,5 @@
 ---
+short: "Beating Overwhelm"
 type: practice-routine
 tags: [music, guitar, practice, methodology, goals, overwhelm, motivation]
 created: 2026-08-11

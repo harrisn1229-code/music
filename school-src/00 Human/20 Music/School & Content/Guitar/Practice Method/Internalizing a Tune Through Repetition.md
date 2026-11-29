@@ -1,4 +1,5 @@
 ---
+short: "Internalizing a Tune"
 type: practice-routine
 tags: [music, guitar, practice, repertoire, methodology, deliberate-practice]
 created: 2026-08-10

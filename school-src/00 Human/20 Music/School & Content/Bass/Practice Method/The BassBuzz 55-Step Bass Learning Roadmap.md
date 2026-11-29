@@ -1,4 +1,5 @@
 ---
+short: "55-Step Roadmap"
 type: practice-routine
 title: The BassBuzz 55-Step Bass Learning Roadmap
 tags: [bass, curriculum, roadmap, methodology, practice, goals, index]

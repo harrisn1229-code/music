@@ -1,4 +1,5 @@
 ---
+short: "String Jumping"
 type: drill
 instrument: guitar
 category: picking

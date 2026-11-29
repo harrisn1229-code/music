@@ -37,7 +37,7 @@
       if (!d || !d.id) return;
       var r = R[d.read];
       out.push({
-        id: String(d.id), kind: kind, title: String(d.title || d.id), inst: String(d.instrument || "guitar"),
+        id: String(d.id), kind: kind, title: String(d.short || d.title || d.id), inst: String(d.instrument || "guitar"),
         start: +d.tempo_start || 0, target: +d.tempo_target || 0, mins: +d.minutes || 0,
         src: source(d.source), how: r && r.html ? String(r.html) : ""
       });

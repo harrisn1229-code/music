@@ -1,4 +1,5 @@
 ---
+short: "15-Minute Play-Along"
 type: drill
 instrument: guitar
 category: technique

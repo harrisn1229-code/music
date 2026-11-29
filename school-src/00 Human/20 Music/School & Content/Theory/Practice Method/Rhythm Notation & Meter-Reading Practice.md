@@ -1,4 +1,5 @@
 ---
+short: "Rhythm Reading"
 type: practice-routine
 tags: [theory, rhythm, notation, practice, book-derived]
 created: 2026-08-13

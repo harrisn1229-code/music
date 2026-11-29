@@ -1,4 +1,5 @@
 ---
+short: "Check-Off Method"
 type: practice-routine
 tags: [music, guitar, practice, methodology, deliberate-practice, chunking, repertoire]
 created: 2026-08-11

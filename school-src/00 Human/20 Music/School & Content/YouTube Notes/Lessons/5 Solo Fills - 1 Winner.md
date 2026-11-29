@@ -1,4 +1,5 @@
 ---
+short: "5 Solo Fills"
 type: yt-note
 date: 2026-08-23
 source: youtube

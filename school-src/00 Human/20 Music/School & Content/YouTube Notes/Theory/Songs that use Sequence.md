@@ -1,4 +1,5 @@
 ---
+short: "Songs Using Sequence"
 type: yt-note
 watch_only: true
 transcript_source: none

@@ -1,4 +1,5 @@
 ---
+short: "Five Hard Exercises"
 type: drill
 instrument: guitar
 category: dexterity

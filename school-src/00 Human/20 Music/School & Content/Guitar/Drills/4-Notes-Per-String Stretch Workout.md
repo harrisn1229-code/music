@@ -1,4 +1,5 @@
 ---
+short: "4-Note Stretches"
 type: drill
 instrument: guitar
 category: picking

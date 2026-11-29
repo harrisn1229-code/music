@@ -1,4 +1,5 @@
 ---
+short: "The Beatles' Time Signatures"
 type: yt-note
 date: 2026-08-30
 source: youtube

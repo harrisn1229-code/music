@@ -1,4 +1,5 @@
 ---
+short: "Sweep Picking Basics"
 type: drill
 instrument: guitar
 category: sweep-picking

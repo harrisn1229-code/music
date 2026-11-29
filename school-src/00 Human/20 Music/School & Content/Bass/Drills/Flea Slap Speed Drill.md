@@ -1,4 +1,5 @@
 ---
+short: "Slap Speed"
 type: drill
 instrument: bass
 category: technique

@@ -1,4 +1,5 @@
 ---
+short: "No-Lift Fingers"
 type: drill
 instrument: guitar
 category: fretting-hand

@@ -1,4 +1,5 @@
 ---
+short: "Red-Flag Repair Loop"
 type: practice-routine
 tags: [music, guitar, practice, methodology, technique, improvisation, self-diagnosis]
 created: 2026-08-11

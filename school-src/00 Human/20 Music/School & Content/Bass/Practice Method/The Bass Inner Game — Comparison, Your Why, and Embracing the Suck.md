@@ -1,4 +1,5 @@
 ---
+short: "Bass Inner Game"
 type: practice-routine
 title: The Bass Inner Game — Comparison, Your Why, and Embracing the Suck
 tags: [bass, practice, methodology, motivation, mindset, mental-game]

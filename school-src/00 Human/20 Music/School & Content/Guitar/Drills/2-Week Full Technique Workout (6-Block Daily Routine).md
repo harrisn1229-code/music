@@ -1,4 +1,5 @@
 ---
+short: "2-Week Technique Plan"
 type: drill
 instrument: guitar
 category: mixed-technique

@@ -1,4 +1,5 @@
 ---
+short: "Grip Control"
 type: drill
 instrument: guitar
 category: finger-independence

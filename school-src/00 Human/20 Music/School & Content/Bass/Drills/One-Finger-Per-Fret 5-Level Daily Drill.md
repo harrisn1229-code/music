@@ -1,4 +1,5 @@
 ---
+short: "One Finger per Fret"
 type: drill
 instrument: bass
 category: technique

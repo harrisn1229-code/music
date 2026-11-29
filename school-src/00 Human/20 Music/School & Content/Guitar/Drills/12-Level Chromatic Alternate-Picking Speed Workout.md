@@ -1,4 +1,5 @@
 ---
+short: "Chromatic Speed Ladder"
 type: drill
 instrument: guitar
 category: picking

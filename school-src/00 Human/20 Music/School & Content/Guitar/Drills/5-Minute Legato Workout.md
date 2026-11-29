@@ -1,4 +1,5 @@
 ---
+short: "5-Minute Legato"
 type: drill
 instrument: guitar
 category: legato

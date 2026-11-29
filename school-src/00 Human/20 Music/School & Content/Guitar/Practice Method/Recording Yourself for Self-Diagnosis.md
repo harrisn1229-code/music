@@ -1,4 +1,5 @@
 ---
+short: "Record Yourself"
 type: practice-routine
 tags: [music, guitar, practice, methodology, self-assessment, ear-training, recording]
 created: 2026-08-11

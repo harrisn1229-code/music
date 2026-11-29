@@ -1,4 +1,5 @@
 ---
+short: "Downstrokes"
 type: drill
 instrument: guitar
 category: technique

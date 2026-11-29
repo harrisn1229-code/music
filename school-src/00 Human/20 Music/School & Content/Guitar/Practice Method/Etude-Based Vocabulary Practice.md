@@ -1,4 +1,5 @@
 ---
+short: "Etude Vocabulary"
 type: practice-routine
 tags: [music, guitar, jazz, practice, deliberate-practice, methodology]
 created: 2026-08-11

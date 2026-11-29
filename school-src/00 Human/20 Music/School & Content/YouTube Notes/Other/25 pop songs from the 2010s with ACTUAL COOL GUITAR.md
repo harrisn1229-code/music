@@ -1,4 +1,5 @@
 ---
+short: "Cool 2010s Pop Guitar"
 type: yt-note
 date: 2026-08-22
 source: youtube

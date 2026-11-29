@@ -1,4 +1,5 @@
 ---
+short: "Thriller Re-creation"
 type: yt-note
 watch_only: true
 transcript_source: none

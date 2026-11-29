@@ -1,4 +1,5 @@
 ---
+short: "Bebop Vocabulary"
 type: practice-routine
 tags: [guitar, jazz, bebop, vocabulary, transcription, blues, rhythm-changes]
 created: 2026-08-13

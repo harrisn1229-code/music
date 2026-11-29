@@ -1,4 +1,5 @@
 ---
+short: "Funk Rhythm & Muting"
 type: drill
 instrument: guitar
 category: rhythm

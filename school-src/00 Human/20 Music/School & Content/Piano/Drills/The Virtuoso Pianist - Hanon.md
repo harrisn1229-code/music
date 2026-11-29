@@ -1,4 +1,5 @@
 ---
+short: "Hanon"
 type: drill
 instrument: piano
 category: dexterity

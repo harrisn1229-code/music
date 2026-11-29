@@ -1,4 +1,5 @@
 ---
+short: "Speed Bursts"
 type: drill
 instrument: guitar
 category: picking

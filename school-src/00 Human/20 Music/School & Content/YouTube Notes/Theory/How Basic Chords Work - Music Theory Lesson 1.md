@@ -1,4 +1,5 @@
 ---
+short: "How Chords Work"
 type: yt-note
 date: 2026-09-01
 source: youtube

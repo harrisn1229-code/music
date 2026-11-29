@@ -1,4 +1,5 @@
 ---
+short: "Song-Reference Intervals"
 type: practice-routine
 tags: [theory, ear-training, intervals, practice]
 created: 2026-08-30

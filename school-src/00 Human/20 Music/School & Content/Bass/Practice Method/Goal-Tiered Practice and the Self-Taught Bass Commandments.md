@@ -1,4 +1,5 @@
 ---
+short: "Goal-Tiered Practice"
 type: practice-routine
 title: Goal-Tiered Practice and the Self-Taught Bass Commandments
 tags: [bass, practice, methodology, goals, beginner, self-taught, metal]

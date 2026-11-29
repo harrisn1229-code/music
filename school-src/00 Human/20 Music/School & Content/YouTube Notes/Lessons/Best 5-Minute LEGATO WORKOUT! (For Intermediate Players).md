@@ -1,4 +1,5 @@
 ---
+short: "5-Minute Legato Workout"
 type: yt-note
 watch_only: true
 transcript_source: none

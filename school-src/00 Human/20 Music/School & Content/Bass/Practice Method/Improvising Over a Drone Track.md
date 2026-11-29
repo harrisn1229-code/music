@@ -1,4 +1,5 @@
 ---
+short: "Drone Improv"
 type: practice-routine
 title: Improvising Over a Drone Track
 tags: [bass, improvisation, ear-training, technique, practice, cross-instrument]

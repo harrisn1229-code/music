@@ -1,4 +1,5 @@
 ---
+short: "Looper Woodshedding"
 type: practice-routine
 tags: [music, guitar, practice, deliberate-practice, looper, gear]
 created: 2026-08-10

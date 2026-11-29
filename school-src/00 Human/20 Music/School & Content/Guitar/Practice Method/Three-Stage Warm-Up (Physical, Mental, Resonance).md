@@ -1,4 +1,5 @@
 ---
+short: "Three-Stage Warm-Up"
 type: practice-routine
 tags: [music, guitar, practice, warm-up, deliberate-practice, singing, methodology]
 created: 2026-08-10

@@ -1,4 +1,5 @@
 ---
+short: "Backward Chaining"
 type: practice-routine
 tags: [music, guitar, practice, deliberate-practice, methodology]
 created: 2026-08-10

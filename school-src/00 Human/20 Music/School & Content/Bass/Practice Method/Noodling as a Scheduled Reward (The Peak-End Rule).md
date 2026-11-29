@@ -1,4 +1,5 @@
 ---
+short: "Noodling as Reward"
 type: practice-routine
 tags: [bass, guitar, practice, methodology, motivation, session-structure]
 created: 2026-08-11
