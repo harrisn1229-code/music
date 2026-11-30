@@ -564,6 +564,8 @@
 
   function render() {
     if (!S.root || !S.shown) return;
+    // Someone is typing in a practice block's Working on line: draw once they leave it.
+    if (self.MusicPlan && MusicPlan.busy && MusicPlan.busy()) return;
     var act = S.mode === "activity", L = act ? logData() : null, items = act ? {} : byDate(S.snap && S.snap.items);
     if (self.MusicPlan) MusicPlan.begin();
     S.root.innerHTML = head() + '<section class="cal-card">' + grid(L, items) + "</section>" +
@@ -660,6 +662,7 @@
   function mount(root) {
     S.root = root;
     root.addEventListener("click", onClick);
+    if (self.MusicPlan && MusicPlan.mount) MusicPlan.mount(root, render);
     root.addEventListener("toggle", function (e) { if (e.target.classList && e.target.classList.contains("ag-over")) S.overOpen = e.target.open; }, true);
     swipe(root);
     // shared/log.js arrives a moment after this page (settings.js loads it; until then MusicLog

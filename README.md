@@ -10,7 +10,7 @@ Live at <https://harrisn1229-code.github.io/music/> (GitHub Pages, deployed from
 | Tool | Folder | What it does |
 | --- | --- | --- |
 | Calendar (Activity) | `calendar/` | The Practice Log: time spent in each tool and what was done, recorded on its own (no timers to start), in the home screen's Calendar tab. `log/` only forwards old links there |
-| Plan | `calendar/plan.js` | The week's practice as a checklist (Guitar, Production, School, Bass, Piano by day), ticked off by the Practice Log, in the Calendar's Schedule view |
+| Plan | `calendar/plan.js`, `calendar/focus.js` | The week's practice as a checklist (Guitar, Production, School, Bass, Piano by day), ticked off by the Practice Log, in the Calendar's Schedule view; type what you're working on and it suggests drills, lessons and more from School and Library |
 | Timer | `timer/` | Pomodoro, timer and stopwatch for time outside the other tools (production sessions), and time added by hand; logs to the Practice Log by activity |
 | Originals | `originals/` | Your own songs: ideas, lyrics, a notes thread, and Barline charts filed in Originals (a line in the Library tab) |
 | Scratchpad | `scratchpad/` | A daily brain dump; the assistant sorts it into piles and sends song ideas on to Originals |
@@ -216,6 +216,16 @@ tick under each day of the month whose blocks were all done.
   wins), read when the Calendar opens and at most every 5 minutes. The Calendar's Schedule view also
   fetches other devices' practice (`MusicLog.sync`), so time logged on the Mac ticks the phone's list.
 - The Timer takes `timer/#tag=Guitar` to pick an activity (not while a block runs).
+- **Working on:** an opened block has a line for what you're working on in that kind (one per kind,
+  kept until changed, shown under the block's name, saved in the plan). As it is typed,
+  `calendar/focus.js` (`MusicFocus`) lists what would help: Library's drills, routines, videos and
+  methods, School's courses, lessons and concepts, Covers, production chains, your Originals, and the
+  tools and reference shelves whose purpose matches ("rushing" finds the Metronome). The kind of block
+  weighs in (a Guitar block puts guitar drills first). Each line opens where it lives. With an API key,
+  Ask Claude sends the focus and the candidates to Claude, which picks up to six and says why.
+  School's curriculum and the chains are boiled down once into a small index kept in Cache Storage
+  (`plan-index`), built again when School's copy of the curriculum changes. The Calendar doesn't
+  redraw while the line is being typed in.
 
 ### Library's shelves
 

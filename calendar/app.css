@@ -267,3 +267,19 @@
 .pl-del svg{width:.9rem;height:.9rem;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
 .pl-ed-add{justify-self:start;height:2rem;padding:0 .8rem;border-radius:999px;font-size:.875rem;font-weight:600;color:var(--muted);box-shadow:inset 0 0 0 1px var(--rule)}
 @media (max-width:23rem){ .pl-cat{grid-template-columns:5rem 1fr auto} .pl-acts{padding-left:.9rem} }
+/* Working on: a line per kind, and what in School and Library would help (calendar/focus.js) */
+.pl-it .ag-s{overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.pl-focus{display:grid;gap:.45rem}
+.pl-in{width:100%;height:2.5rem;padding:0 .8rem;border-radius:.75rem;border:0;box-shadow:inset 0 0 0 1px var(--rule);background:var(--paper);color:var(--ink);font:inherit;font-size:1rem}
+.pl-in:focus-visible{outline:2px solid var(--ink);outline-offset:1px}
+.pl-sug:empty{display:none}
+.pl-sgs{list-style:none;margin:0;padding:0;display:grid;gap:2px;border-radius:.75rem;overflow:hidden;background:var(--rule)}
+.pl-sg{display:grid;grid-template-columns:auto 1fr;column-gap:.55rem;row-gap:.05rem;align-items:baseline;padding:.5rem .7rem;background:var(--surface);color:var(--ink);text-decoration:none}
+.pl-sg:active{background:var(--paper)}
+.pl-sg .k{grid-row:1 / span 2;align-self:center;min-width:3.9rem;font-size:.6875rem;font-weight:700;letter-spacing:.03em;text-transform:uppercase;color:var(--muted)}
+.pl-sg .t{font-size:.9375rem;font-weight:600;line-height:1.3;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pl-sg .s{grid-column:2;font-size:.8125rem;color:var(--muted);line-height:1.3;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pl-sg-note{margin:.1rem .15rem 0;font-size:.8125rem;color:var(--muted)}
+.pl-sg-note.err{color:var(--cal-late)}
+.pl-ask{justify-self:start;margin-top:.15rem;height:2rem;padding:0 .85rem;border-radius:999px;font-size:.8125rem;font-weight:600;color:var(--ink);box-shadow:inset 0 0 0 1px var(--rule)}
+.pl-sug{display:grid;gap:.4rem}

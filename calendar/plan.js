@@ -20,9 +20,15 @@
    items, the week's totals by kind under them, and a tick on each day of the month whose blocks
    were all done. Edit plan is a sheet of its own.
 
+   Working on: an opened block has a line for what you're working on in that kind (one per kind,
+   kept until changed, shown under the block's name). As it is typed, calendar/focus.js lists what
+   in School and Library would help (drills, lessons, concepts, covers, chains, tools), and Ask
+   Claude has Claude pick from them. The line is saved as it is typed without redrawing the
+   Calendar, which waits until the line is left before it draws again.
+
    Saved under plan:v1 {v, at, days: {0..6 (Sunday = 0): [{id, cat, min}]}, weeks: {Monday
    "YYYY-MM-DD": {moved: {id: day}, skip: {id: 1}, done: {id: 1}, added: [{id, cat, min, day}]}},
-   playing: [{t, cat}]}. With a Music account it is also the "plan" document; whichever copy
+   playing: [{t, cat}], focus: {cat: text}}. With a Music account it is also the "plan" document; whichever copy
    was changed last wins. */
 (function () {
   "use strict";
@@ -72,7 +78,7 @@
     d[5] = [b("production", 120), b("piano", 60)];
     d[6] = [b("guitar", 60), b("production", 60), b("bass", 60)];
     d[0] = [b("guitar", 60), b("production", 60), b("school", 60)];
-    return { v: 1, at: 0, days: d, weeks: {}, playing: [] };
+    return { v: 1, at: 0, days: d, weeks: {}, playing: [], focus: {} };
   }
   function block(b) {
     if (!b || !BY[b.cat]) return null;
@@ -90,6 +96,8 @@
       if (Array.isArray(w.added)) o.added = w.added.map(function (b) { var x = block(b); if (x && /^\d{4}-\d\d-\d\d$/.test(b.day)) { x.day = b.day; return x; } return null; }).filter(Boolean);
       out.weeks[k] = o;
     });
+    out.focus = {};
+    if (p.focus && typeof p.focus === "object") CATS.forEach(function (c) { var f = p.focus[c.id]; if (typeof f === "string" && f.trim()) out.focus[c.id] = f.slice(0, 160); });
     out.playing = (Array.isArray(p.playing) ? p.playing : []).filter(function (x) { return x && BY[x.cat] && BY[x.cat].inst && +x.t; })
       .sort(function (a, b) { return a.t - b.t; }).slice(-60);
     return out;
@@ -251,6 +259,8 @@
     if (b.caught >= 60) bits.push("caught up");
     if (b.moved) bits.push("from " + short(b.home));
     if (b.added) bits.push("this week");
+    var f = focusOf(b.cat);
+    if (f) bits.push(f);
     return bits.join(" · ");
   }
   function startLink(b) {
@@ -262,7 +272,10 @@
     var moveTo = days.map(function (d) {
       return '<button type="button" class="pl-chip' + (d === t ? " now" : "") + '" data-plan="move" data-id="' + esc(b.id) + '" data-day="' + d + '" data-mon="' + W.mon + '">' + (d === t ? "Today" : short(d)) + "</button>";
     }).join("");
+    var f = focusOf(b.cat);
     return '<div class="pl-acts">' +
+      '<div class="pl-focus"><input class="pl-in" type="text" data-focus="' + b.cat + '" value="' + esc(f) + '" placeholder="Working on…" aria-label="Working on in ' + esc(BY[b.cat].name) + '" autocomplete="off" autocapitalize="sentences" enterkeyhint="done">' +
+        '<div class="pl-sug" data-sug="' + b.cat + '">' + sugHtml(b.cat, f) + "</div></div>" +
       '<div class="pl-row2">' + startLink(b) +
         '<button type="button" class="pl-btn" data-plan="tick" data-id="' + esc(b.id) + '" data-mon="' + W.mon + '">' + (b.hand ? "Untick" : "Tick") + "</button>" +
         '<button type="button" class="pl-btn" data-plan="' + (b.added ? "remove" : "skip") + '" data-id="' + esc(b.id) + '" data-mon="' + W.mon + '">' + (b.added ? "Remove" : "Skip") + "</button>" +
@@ -388,6 +401,78 @@
     drawSheet();
   }
 
+  /* ---------- Working on (calendar/focus.js finds what would help) ---------- */
+  function focusOf(cat) { var p = cache ? cache.p : read(); return (p.focus && p.focus[cat]) || ""; }
+  // Saved as it is typed, without telling the Calendar (a redraw would take the keyboard away).
+  function setFocus(cat, text) {
+    var p = read();
+    text = String(text || "").slice(0, 160);
+    if (text.trim()) p.focus[cat] = text; else delete p.focus[cat];
+    p.at = Date.now();
+    lsSet(KEY, JSON.stringify(clean(p)));
+    if (cache) cache.p = clean(p);
+    push();
+  }
+  var asking = {}, askErr = {};
+  function sugHtml(cat, text) {
+    var F = self.MusicFocus;
+    if (!F || !String(text || "").trim()) return "";
+    if (!F.loaded()) {
+      F.ready().then(refreshSug, refreshSug);
+      return '<p class="pl-sg-note">Looking through School…</p>';
+    }
+    var ai = F.cached(text, cat), list = ai || F.search(text, cat), rows = list.map(function (x) {
+      return '<li><a class="pl-sg" href="' + esc(x.go) + '"><span class="k">' + esc(x.k) + '</span><span class="t">' + esc(x.t) + "</span>" +
+        ((x.why || x.s) ? '<span class="s">' + esc(x.why || x.s) + "</span>" : "") + "</a></li>";
+    }).join("");
+    var out = rows ? '<ul class="pl-sgs">' + rows + "</ul>" : '<p class="pl-sg-note">Nothing in School or Library matches yet.</p>';
+    if (ai) out += '<p class="pl-sg-note">Picked by Claude</p>';
+    else if (asking[cat]) out += '<p class="pl-sg-note">Asking Claude…</p>';
+    else if (F.canAsk()) out += '<button type="button" class="pl-ask" data-plan="ask" data-cat="' + cat + '">Ask Claude</button>';
+    if (askErr[cat]) out += '<p class="pl-sg-note err">' + esc(askErr[cat]) + "</p>";
+    return out;
+  }
+  function refreshSug() {
+    if (!root) return;
+    Array.prototype.forEach.call(root.querySelectorAll(".pl-sug[data-sug]"), function (box) {
+      var cat = box.dataset.sug, inp = root.querySelector('.pl-in[data-focus="' + cat + '"]');
+      box.innerHTML = sugHtml(cat, inp ? inp.value : focusOf(cat));
+    });
+  }
+  var root = null, redraw = null, typing = false, missed = false, dirty = false, sugT = 0;
+  function mount(el, draw) {
+    root = el; redraw = draw;
+    el.addEventListener("input", function (e) {
+      var inp = e.target.closest && e.target.closest(".pl-in[data-focus]");
+      if (!inp) return;
+      setFocus(inp.dataset.focus, inp.value);
+      dirty = true; askErr[inp.dataset.focus] = "";
+      clearTimeout(sugT);
+      sugT = setTimeout(refreshSug, 120);
+    });
+    el.addEventListener("keydown", function (e) {
+      if (e.key === "Enter" && e.target.classList && e.target.classList.contains("pl-in")) { e.preventDefault(); e.target.blur(); }
+    });
+    el.addEventListener("focusin", function (e) { if (e.target.classList && e.target.classList.contains("pl-in")) typing = true; });
+    el.addEventListener("focusout", function (e) {
+      if (!e.target.classList || !e.target.classList.contains("pl-in")) return;
+      typing = false;
+      // Wait a moment: a tap on a suggestion lands before the list is drawn again.
+      setTimeout(function () { if (!typing && (missed || dirty) && redraw) { missed = dirty = false; redraw(); } }, 400);
+    });
+  }
+  // Asked by the Calendar before it draws: not while the line is being typed in.
+  function busy() { if (typing) missed = true; return typing; }
+  function askClaude(cat) {
+    var F = self.MusicFocus, inp = root && root.querySelector('.pl-in[data-focus="' + cat + '"]'), text = inp ? inp.value : focusOf(cat);
+    if (!F || !text.trim() || asking[cat]) return;
+    asking[cat] = true; askErr[cat] = "";
+    refreshSug();
+    F.ask(text, cat).then(function () { asking[cat] = false; refreshSug(); }, function (e) {
+      asking[cat] = false; askErr[cat] = (e && e.message) || "Couldn't ask Claude."; refreshSug();
+    });
+  }
+
   /* ---------- taps in the Calendar ---------- */
   function click(b) {
     var k = b.dataset.plan, id = b.dataset.id, mon = b.dataset.mon;
@@ -418,6 +503,7 @@
         if (b.dataset.sure !== "1") { b.dataset.sure = "1"; b.textContent = "Tap again to reset"; return false; }
         write(function (p) { delete p.weeks[mon]; }); ui.open = null; break;
       case "edit": openSheet(); return false;
+      case "ask": askClaude(b.dataset.cat); return false;
     }
     return true;
   }
@@ -427,7 +513,8 @@
     var W = weekOf(s || today()), day = W.days[s || today()] || [];
     var wkTxt = W.cats.map(function (c) { return c.name + " " + dur(c.got) + "/" + dur(c.target); }).join(", ");
     var dayTxt = day.map(function (b) { return BY[b.cat].name + " " + mins(b.min) + " (" + (b.full ? "done" : b.state === "missed" ? "missed" : dur(b.secs) + " so far") + ")"; }).join(", ");
-    return "Practice plan this week (done/planned): " + (wkTxt || "nothing planned") + "." + (dayTxt ? " That day: " + dayTxt + "." : "");
+    var p = cache ? cache.p : read(), foc = CATS.filter(function (c) { return p.focus[c.id]; }).map(function (c) { return c.name + ": " + p.focus[c.id]; }).join("; ");
+    return "Practice plan this week (done/planned): " + (wkTxt || "nothing planned") + "." + (dayTxt ? " That day: " + dayTxt + "." : "") + (foc ? " Working on — " + foc + "." : "");
   }
 
   window.addEventListener("storage", function (e) { if (e.key === KEY) { cache = null; emit(); } });
@@ -435,7 +522,7 @@
     CATS: CATS,
     read: read, week: function (s) { return week(monday(s)); },
     begin: begin, dayHtml: dayHtml, weekHtml: weekHtml, dayState: dayState,
-    click: click, context: context, pull: pull, edit: openSheet,
+    click: click, context: context, pull: pull, edit: openSheet, mount: mount, busy: busy,
     onChange: function (f) { listeners.push(f); }
   };
 })();
