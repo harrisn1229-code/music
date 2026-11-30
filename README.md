@@ -10,6 +10,7 @@ Live at <https://harrisn1229-code.github.io/music/> (GitHub Pages, deployed from
 | Tool | Folder | What it does |
 | --- | --- | --- |
 | Calendar (Activity) | `calendar/` | The Practice Log: time spent in each tool and what was done, recorded on its own (no timers to start), in the home screen's Calendar tab. `log/` only forwards old links there |
+| Plan | `calendar/plan.js` | The week's practice as a checklist (Guitar, Production, School, Bass, Piano by day), ticked off by the Practice Log, in the Calendar's Schedule view |
 | Timer | `timer/` | Pomodoro, timer and stopwatch for time outside the other tools (production sessions), and time added by hand; logs to the Practice Log by activity |
 | Originals | `originals/` | Your own songs: ideas, lyrics, a notes thread, and Barline charts filed in Originals (a line in the Library tab) |
 | Scratchpad | `scratchpad/` | A daily brain dump; the assistant sorts it into piles and sends song ideas on to Originals |
@@ -190,6 +191,31 @@ from the month grids `.cal .cmo` (in-term days are `.in`), which School draws on
 and read again when `school:progress` changes, on a new day, after 3 hours, or with Try again. Signed
 in, School may pull newer progress after it first draws, so the frame is read again on each redraw
 for 8 seconds.
+
+### Plan
+
+The week's practice, as a checklist the Practice Log ticks off on its own (`calendar/plan.js`,
+`MusicPlan`). Drawn in the Schedule view: the picked day's blocks above School's items (a ring that
+fills, a tick when done, Missed for a day gone by), the week's totals by kind under the day, and a
+tick under each day of the month whose blocks were all done.
+
+- **The default week** is set in Edit plan: for each weekday, blocks of a kind (Guitar,
+  Production, School, Bass, Piano) and a length. It starts as 17 hours, Guitar and Production 6
+  each. Weeks run Monday to Sunday, so the weekend can catch up.
+- **This week only:** tap a block to open the Timer on its activity (School opens School), tick it
+  by hand, skip it, or move it to another day; + beside Practice adds a block to that day. Reset
+  week (shown once a week has changes) puts the default back.
+- **What fills a block:** the Timer's blocks by activity (Production, Mixing and Songwriting are
+  Production); School and Ear Training count as School; Originals and Scratchpad as Production;
+  every other tool as the instrument picked under Playing at the session's start (Guitar until
+  changed). Time tools counted while a Timer block ran is left out, as the block holds it. A day's
+  blocks fill from that day's time first; time past them, from any day of the week, fills blocks
+  of the same kind missed on days already gone by (shown as caught up). Today and days to come are
+  never filled by other days' time.
+- Saved under `plan:v1`; signed in, it is also the account's `plan` document (the copy changed last
+  wins), read when the Calendar opens and at most every 5 minutes. The Calendar's Schedule view also
+  fetches other devices' practice (`MusicLog.sync`), so time logged on the Mac ticks the phone's list.
+- The Timer takes `timer/#tag=Guitar` to pick an activity (not while a block runs).
 
 ### Library's shelves
 

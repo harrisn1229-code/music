@@ -15,7 +15,7 @@
    See README.md for what an app's own page needs (home button, shared
    install and offline files). */
 self.MUSIC = {
-  version: "1.51.0",
+  version: "1.52.0",
   // Files more than one app uses. Kept available offline like everything else.
   shared: ["shared/theory.js", "shared/icons.js", "shared/feelings.js", "shared/account.js", "shared/ai.js", "shared/assistant.js", "shared/settings.js", "shared/log.js", "shared/timer.js", "shared/tabbar.js", "shared/cloud-config.js", "shared/cloud.js", "shared/vendor/supabase.js", "shared/vendor/marked.min.js"],
   // The home screen's own tabs along the bottom, besides Home itself (the bar is shared/tabbar.js: Home,
@@ -23,7 +23,7 @@ self.MUSIC = {
   // index.html loads its files and draws it in place of the tiles. Saved for offline like everything else.
   // Library has no files of its own: index.html draws the sections below marked tab: "library" as a plain menu, one line per shelf (Songs, Reference).
   tabs: [
-    { id: "calendar", name: "Calendar", files: ["calendar/app.js", "calendar/app.css"] },
+    { id: "calendar", name: "Calendar", files: ["calendar/plan.js", "calendar/app.js", "calendar/app.css"] },
     { id: "library", name: "Library", files: [] }
   ],
   // Tile sections, in order. Each app names its section. A section shows on Home unless it names

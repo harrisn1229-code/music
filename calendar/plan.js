@@ -1,0 +1,441 @@
+/* Plan: the week's practice, as a checklist the Practice Log ticks off on its own.
+
+   The plan is a default week: for each weekday, blocks of time for one kind of practice
+   (Guitar 60m, Production 60m, School, Bass, Piano). Every week starts from it, Monday to Sunday
+   so the weekend can catch up, and can be changed for that week alone: a block moved to another
+   day, skipped, ticked by hand, or one added. The default week changes only in Edit plan.
+
+   Nothing has to be ticked: shared/log.js's sessions say how long went to what.
+     - The Timer's blocks count by their activity: Guitar, Bass and Piano as themselves;
+       Production, Mixing and Songwriting as Production; an activity named School as School.
+     - School and Ear Training count as School; Originals and Scratchpad as Production.
+     - Every other tool (Barline, Metronome, Note Cards, Transcribe, Looper, Tuner, Library...)
+       counts toward the instrument picked under Playing at the time (Guitar until changed).
+     - Time tools counted while a Timer block ran is left out: the block already holds it.
+   A day's blocks fill from that day's time first. Time past them, from any day of the week,
+   fills blocks of the same kind that were missed on days already gone by (catch-up). A day still
+   to come is never filled ahead, and today only from today's own time.
+
+   The Calendar's Schedule view draws it (calendar/app.js): the picked day's blocks above School's
+   items, the week's totals by kind under them, and a tick on each day of the month whose blocks
+   were all done. Edit plan is a sheet of its own.
+
+   Saved under plan:v1 {v, at, days: {0..6 (Sunday = 0): [{id, cat, min}]}, weeks: {Monday
+   "YYYY-MM-DD": {moved: {id: day}, skip: {id: 1}, done: {id: 1}, added: [{id, cat, min, day}]}},
+   playing: [{t, cat}]}. With a Music account it is also the "plan" document; whichever copy
+   was changed last wins. */
+(function () {
+  "use strict";
+  var KEY = "plan:v1", DOC = "plan", PULL_EVERY = 5 * 60e3, KEEP_WEEKS = 16;
+  var CATS = [
+    { id: "guitar", name: "Guitar", color: "#C26A06", tags: ["guitar"], inst: true, start: "timer/#tag=Guitar" },
+    { id: "production", name: "Production", color: "#5B7F12", tags: ["production", "mixing", "songwriting"], start: "timer/#tag=Production" },
+    { id: "school", name: "School", color: "#33449E", tags: ["school"], start: "school/#overview" },
+    { id: "bass", name: "Bass", color: "#2C7BD6", tags: ["bass"], inst: true, start: "timer/#tag=Bass" },
+    { id: "piano", name: "Piano", color: "#7C4DCC", tags: ["piano"], inst: true, start: "timer/#tag=Piano" }
+  ];
+  var BY = {};
+  CATS.forEach(function (c) { BY[c.id] = c; });
+  var APP_CAT = { school: "school", ear: "school", originals: "production", scratchpad: "production" };
+  var NOT_TOOL = { timer: 1, log: 1 };          // the Timer counts through its blocks
+  var ORDER = [1, 2, 3, 4, 5, 6, 0];          // Monday first
+  var DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+  var MINS = [15, 30, 45, 60, 90, 120];
+
+  /* ---------- small helpers (dates are local days, YYYY-MM-DD, as in calendar/app.js) ---------- */
+  function lsGet(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function lsSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+  function pad(n) { return (n < 10 ? "0" : "") + n; }
+  function iso(d) { return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()); }
+  function parse(s) { var p = String(s).split("-").map(Number); return new Date(p[0], (p[1] || 1) - 1, p[2] || 1); }
+  function add(s, n) { var d = parse(s); d.setDate(d.getDate() + n); return iso(d); }
+  function today() { return iso(new Date()); }
+  function monday(s) { return add(s, -((parse(s).getDay() + 6) % 7)); }
+  function uid() { return Math.random().toString(36).slice(2, 8); }
+  function dur(secs) {
+    var m = Math.round((secs || 0) / 60), h = Math.floor(m / 60);
+    if (m < 1) return "0m";
+    return h ? h + "h" + (m % 60 ? " " + (m % 60) + "m" : "") : m + "m";
+  }
+  function mins(m) { return dur(m * 60); }
+  function short(s) { return parse(s).toLocaleDateString([], { weekday: "short" }); }
+
+  /* ---------- the saved plan ---------- */
+  function defaults() {
+    var d = {}, n = 0;
+    function b(cat, min) { return { id: "d" + (n++).toString(36), cat: cat, min: min }; }
+    d[1] = [b("guitar", 60), b("production", 60)];
+    d[2] = [b("guitar", 60), b("school", 60)];
+    d[3] = [b("guitar", 60), b("production", 60)];
+    d[4] = [b("guitar", 60), b("bass", 60)];
+    d[5] = [b("production", 120), b("piano", 60)];
+    d[6] = [b("guitar", 60), b("production", 60), b("bass", 60)];
+    d[0] = [b("guitar", 60), b("production", 60), b("school", 60)];
+    return { v: 1, at: 0, days: d, weeks: {}, playing: [] };
+  }
+  function block(b) {
+    if (!b || !BY[b.cat]) return null;
+    var m = Math.round(+b.min);
+    return { id: String(b.id || uid()).slice(0, 24), cat: b.cat, min: isFinite(m) ? Math.max(5, Math.min(480, m)) : 60 };
+  }
+  function clean(p) {
+    if (!p || typeof p !== "object" || !p.days) return defaults();
+    var out = { v: 1, at: +p.at || 0, days: {}, weeks: {}, playing: [] };
+    for (var i = 0; i < 7; i++) out.days[i] = (Array.isArray(p.days[i]) ? p.days[i] : []).map(block).filter(Boolean);
+    var wk = p.weeks && typeof p.weeks === "object" ? p.weeks : {};
+    Object.keys(wk).filter(function (k) { return /^\d{4}-\d\d-\d\d$/.test(k); }).sort().slice(-KEEP_WEEKS).forEach(function (k) {
+      var w = wk[k] || {}, o = {};
+      ["moved", "skip", "done"].forEach(function (f) { if (w[f] && typeof w[f] === "object") o[f] = w[f]; });
+      if (Array.isArray(w.added)) o.added = w.added.map(function (b) { var x = block(b); if (x && /^\d{4}-\d\d-\d\d$/.test(b.day)) { x.day = b.day; return x; } return null; }).filter(Boolean);
+      out.weeks[k] = o;
+    });
+    out.playing = (Array.isArray(p.playing) ? p.playing : []).filter(function (x) { return x && BY[x.cat] && BY[x.cat].inst && +x.t; })
+      .sort(function (a, b) { return a.t - b.t; }).slice(-60);
+    return out;
+  }
+  function read() { try { return clean(JSON.parse(lsGet(KEY) || "null")); } catch (e) { return defaults(); } }
+  var listeners = [];
+  function emit() { listeners.forEach(function (f) { try { f(); } catch (e) {} }); }
+  function write(fn) {
+    var p = read();
+    fn(p);
+    p.at = Date.now();
+    lsSet(KEY, JSON.stringify(clean(p)));
+    emit();
+    push();
+  }
+  function wk(p, mon) { return p.weeks[mon] || (p.weeks[mon] = {}); }
+
+  /* ---------- the account ---------- */
+  function signedIn() { var c = self.MusicCloud; return !!(c && c.configured && c.user && c.user()); }
+  var pushT = 0, lastPull = 0;
+  function push() {
+    clearTimeout(pushT);
+    pushT = setTimeout(function () { if (signedIn()) MusicCloud.save(DOC, read()).catch(function () {}); }, 1500);
+  }
+  function pull(force) {
+    var c = self.MusicCloud;
+    if (!c || !c.configured || (!force && Date.now() - lastPull < PULL_EVERY)) return;
+    lastPull = Date.now();
+    c.ready.then(function () {
+      if (!signedIn()) return;
+      return c.load(DOC).then(function (r) {
+        var mine = read(), theirs = r ? clean(r) : null;
+        if (theirs && theirs.at > mine.at) { lsSet(KEY, JSON.stringify(theirs)); emit(); }
+        else if (mine.at && (!theirs || theirs.at < mine.at)) c.save(DOC, mine).catch(function () {});
+      });
+    }).catch(function () {});
+  }
+
+  /* ---------- where the time went ---------- */
+  function tagCat(tag) {
+    tag = String(tag || "").trim().toLowerCase();
+    if (!tag) return null;
+    for (var i = 0; i < CATS.length; i++) if (CATS[i].tags.indexOf(tag) >= 0 || CATS[i].name.toLowerCase() === tag) return CATS[i].id;
+    return null;
+  }
+  function playingAt(p, t) {
+    var c = "guitar";
+    p.playing.forEach(function (x) { if (x.t <= t) c = x.cat; });
+    return c;
+  }
+  // Seconds by day and kind, from..to (both days included).
+  function spent(p, from, to) {
+    var out = {}, list = [];
+    try { list = (self.MusicLog && MusicLog.read ? MusicLog.read().sessions : []) || []; } catch (e) {}
+    var lo = parse(add(from, -1)).getTime(), hi = parse(add(to, 2)).getTime();
+    function put(day, c, secs) {
+      if (!c || !(secs > 0) || day < from || day > to) return;
+      var d = out[day] || (out[day] = {});
+      d[c] = (d[c] || 0) + secs;
+    }
+    list.forEach(function (s) {
+      if (!s || s.end < lo || s.start > hi) return;
+      var covered = 0, tools = 0, apps = s.apps || {}, a;
+      (s.events || []).forEach(function (e) {
+        if (e.app !== "timer" || !(e.secs > 0)) return;
+        covered += Math.max(0, e.secs - (e.add || 0));
+        put(iso(new Date(e.t)), tagCat(e.tag), e.secs);
+      });
+      for (a in apps) if (!NOT_TOOL[a]) tools += apps[a] || 0;
+      if (!tools) return;
+      var keep = Math.max(0, tools - covered) / tools, day = iso(new Date(s.start)), inst = playingAt(p, s.start);
+      for (a in apps) if (!NOT_TOOL[a] && apps[a]) put(day, APP_CAT[a] || inst, apps[a] * keep);
+    });
+    return out;
+  }
+
+  /* ---------- one week ---------- */
+  function week(mon, p) {
+    p = p || read();
+    var w = p.weeks[mon] || {}, days = {}, list = [], t = today(), i;
+    for (i = 0; i < 7; i++) days[add(mon, i)] = [];
+    for (i = 0; i < 7; i++) {
+      var home = add(mon, i);
+      (p.days[parse(home).getDay()] || []).forEach(function (b) {
+        if (w.skip && w.skip[b.id]) return;
+        var to = w.moved && w.moved[b.id], day = to && days[to] ? to : home;
+        var x = { id: b.id, cat: b.cat, min: b.min, day: day, home: home, moved: day !== home };
+        days[day].push(x); list.push(x);
+      });
+    }
+    (w.added || []).forEach(function (b) {
+      if (!days[b.day]) return;
+      var x = { id: b.id, cat: b.cat, min: b.min, day: b.day, added: true };
+      days[b.day].push(x); list.push(x);
+    });
+    var S = spent(p, mon, add(mon, 6)), hand = w.done || {};
+    list.forEach(function (b) { b.secs = 0; b.caught = 0; });
+    CATS.forEach(function (c) {
+      var pool = 0, j;
+      for (j = 0; j < 7; j++) {
+        var day = add(mon, j), have = (S[day] && S[day][c.id]) || 0;
+        days[day].forEach(function (b) {
+          if (b.cat !== c.id) return;
+          var take = Math.min(have, b.min * 60);
+          b.secs = take; have -= take;
+        });
+        pool += have;
+      }
+      // Catch-up: extra time goes to blocks missed on days already gone by, earliest first.
+      for (j = 0; j < 7 && pool > 0; j++) {
+        var d2 = add(mon, j);
+        if (d2 >= t) break;
+        days[d2].forEach(function (b) {
+          if (b.cat !== c.id || pool <= 0) return;
+          var need = b.min * 60 - b.secs;
+          if (need <= 0) return;
+          var take = Math.min(need, pool);
+          b.secs += take; b.caught += take; pool -= take;
+        });
+      }
+    });
+    list.forEach(function (b) {
+      b.hand = !!hand[b.id];
+      b.full = b.hand || b.secs >= b.min * 60 - 30;
+      b.state = b.full ? "done" : b.day < t ? "missed" : b.day === t ? "today" : "later";
+    });
+    var cats = CATS.map(function (c) {
+      var target = 0, got = 0, day;
+      list.forEach(function (b) { if (b.cat !== c.id) return; target += b.min * 60; if (b.hand) got += Math.max(0, b.min * 60 - b.secs); });
+      for (day in S) got += S[day][c.id] || 0;
+      return { id: c.id, name: c.name, color: c.color, target: target, got: got };
+    }).filter(function (c) { return c.target || c.got >= 60; });
+    var changed = !!(Object.keys(w.moved || {}).length || Object.keys(w.skip || {}).length || Object.keys(w.done || {}).length || (w.added || []).length);
+    return { mon: mon, days: days, list: list, cats: cats, spent: S, changed: changed };
+  }
+  // Weeks worked out once per drawing.
+  var cache = null;
+  function weekOf(s) {
+    var mon = monday(s);
+    if (!cache) cache = { p: read(), weeks: {} };
+    return cache.weeks[mon] || (cache.weeks[mon] = week(mon, cache.p));
+  }
+  function begin() { cache = null; }
+
+  /* ---------- drawing (inside the Calendar's Schedule view) ---------- */
+  var ui = { open: null, adding: null, addCat: "guitar", addMin: 30 };
+  var CHECK = '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 10.5 3.2 3.2L15 6.8"/></svg>';
+  function ring(b) {
+    var c = BY[b.cat].color, f = b.full ? 1 : Math.min(1, b.secs / (b.min * 60)), r = 9, len = 2 * Math.PI * r;
+    if (b.full) return '<span class="pl-ring full" style="--c:' + c + '">' + CHECK + "</span>";
+    return '<span class="pl-ring" style="--c:' + c + '"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="' + r + '" class="tr"/>' +
+      (f > 0 ? '<circle cx="12" cy="12" r="' + r + '" class="fl" stroke-dasharray="' + (len * f).toFixed(2) + " " + len.toFixed(2) + '"/>' : "") + "</svg></span>";
+  }
+  function note(b) {
+    var bits = [];
+    if (b.hand && b.secs < b.min * 60 - 30) bits.push("Ticked");
+    else if (b.full) bits.push(mins(b.min));
+    else bits.push((b.secs >= 60 ? dur(b.secs) + " of " : "") + mins(b.min));
+    if (b.caught >= 60) bits.push("caught up");
+    if (b.moved) bits.push("from " + short(b.home));
+    if (b.added) bits.push("this week");
+    return bits.join(" · ");
+  }
+  function startLink(b) {
+    var c = BY[b.cat];
+    return '<a class="pl-btn pri" href="' + c.start + '">' + (b.cat === "school" ? "Open School" : "Timer") + "</a>";
+  }
+  function actions(W, b) {
+    var t = today(), days = Object.keys(W.days).filter(function (d) { return d !== b.day; });
+    var moveTo = days.map(function (d) {
+      return '<button type="button" class="pl-chip' + (d === t ? " now" : "") + '" data-plan="move" data-id="' + esc(b.id) + '" data-day="' + d + '" data-mon="' + W.mon + '">' + (d === t ? "Today" : short(d)) + "</button>";
+    }).join("");
+    return '<div class="pl-acts">' +
+      '<div class="pl-row2">' + startLink(b) +
+        '<button type="button" class="pl-btn" data-plan="tick" data-id="' + esc(b.id) + '" data-mon="' + W.mon + '">' + (b.hand ? "Untick" : "Tick") + "</button>" +
+        '<button type="button" class="pl-btn" data-plan="' + (b.added ? "remove" : "skip") + '" data-id="' + esc(b.id) + '" data-mon="' + W.mon + '">' + (b.added ? "Remove" : "Skip") + "</button>" +
+      "</div>" +
+      '<div class="pl-move"><span>Move to</span><div class="pl-chips">' + moveTo + "</div></div>" +
+      "</div>";
+  }
+  function addForm(s, mon) {
+    return '<div class="pl-acts pl-addf">' +
+      '<div class="pl-chips">' + CATS.map(function (c) {
+        return '<button type="button" class="pl-chip" data-plan="add-cat" data-cat="' + c.id + '" aria-pressed="' + (ui.addCat === c.id) + '" style="--c:' + c.color + '"><i></i>' + c.name + "</button>";
+      }).join("") + "</div>" +
+      '<div class="pl-chips">' + MINS.map(function (m) {
+        return '<button type="button" class="pl-chip" data-plan="add-min" data-min="' + m + '" aria-pressed="' + (ui.addMin === m) + '">' + mins(m) + "</button>";
+      }).join("") + "</div>" +
+      '<div class="pl-row2"><button type="button" class="pl-btn pri" data-plan="add-go" data-day="' + s + '" data-mon="' + mon + '">Add</button>' +
+      '<button type="button" class="pl-btn" data-plan="add-x">Cancel</button></div></div>';
+  }
+  // The day's blocks, for the top of the Schedule view's day.
+  function dayHtml(s) {
+    var W = weekOf(s), blocks = W.days[s] || [], done = 0, want = 0, got = 0;
+    blocks.forEach(function (b) { want += b.min * 60; got += b.full ? b.min * 60 : b.secs; if (b.full) done++; });
+    var head = '<h4 class="ag-h pl-h"><span>Practice' + (blocks.length ? '<em>' + done + "/" + blocks.length + "</em>" : "") + "</span>" +
+      '<button type="button" class="pl-plus" data-plan="add" data-day="' + s + '" aria-label="Add practice to ' + esc(DAYS[parse(s).getDay()]) + '">+</button></h4>';
+    var rows = blocks.map(function (b) {
+      var c = BY[b.cat], open = ui.open === b.id + "@" + W.mon, right = b.state === "missed" ? "Missed" : "";
+      return '<li class="pl-it ' + b.state + (open ? " open" : "") + '"><button type="button" class="pl-top" data-plan="open" data-id="' + esc(b.id) + '" data-mon="' + W.mon + '" aria-expanded="' + open + '">' +
+        ring(b) + '<span class="ag-tx"><span class="ag-t">' + esc(c.name) + '</span><span class="ag-s">' + esc(note(b)) + "</span></span>" +
+        (right ? '<span class="ag-r">' + right + "</span>" : "") + "</button>" + (open ? actions(W, b) : "") + "</li>";
+    }).join("");
+    var body = rows ? '<ul class="ag-list pl-list">' + rows + "</ul>" : (ui.adding === s ? "" : '<p class="ag-empty pl-empty">Rest day</p>');
+    if (ui.adding === s) body += '<div class="pl-list ag-list pl-addwrap">' + addForm(s, W.mon) + "</div>";
+    return head + body;
+  }
+  // The week's totals by kind, under the day.
+  function weekHtml(s) {
+    var W = weekOf(s), t = today(), mon = W.mon, want = 0, got = 0;
+    W.cats.forEach(function (c) { want += c.target; got += Math.min(c.got, c.target || c.got); });
+    var label = mon === monday(t) ? "This week" : mon === monday(add(t, -7)) ? "Last week" : mon === monday(add(t, 7)) ? "Next week" : short(mon) + " " + parse(mon).getDate() + " – " + parse(add(mon, 6)).getDate();
+    var rows = W.cats.map(function (c) {
+      var f = c.target ? Math.min(1, c.got / c.target) : 1, over = c.target && c.got > c.target + 60;
+      return '<div class="pl-cat"><span class="n">' + esc(c.name) + '</span><span class="b"><i style="width:' + (100 * f).toFixed(1) + "%;background:" + c.color + '"></i></span>' +
+        '<span class="t">' + dur(c.got) + (c.target ? '<span> / ' + dur(c.target) + "</span>" : "") + (over ? " +" : "") + "</span></div>";
+    }).join("");
+    var p = cache ? cache.p : read(), now = playingAt(p, Date.now());
+    var play = '<div class="pl-play"><span class="lbl">Playing</span><div class="pl-seg" role="group" aria-label="Tool time counts as">' +
+      CATS.filter(function (c) { return c.inst; }).map(function (c) {
+        return '<button type="button" data-plan="playing" data-cat="' + c.id + '" aria-pressed="' + (now === c.id) + '">' + c.name + "</button>";
+      }).join("") + "</div></div>";
+    return '<section class="pl-week"><div class="pl-wh"><span class="lbl">' + esc(label) + '</span><span class="pl-tot">' + dur(got) + (want ? " / " + dur(want) : "") + "</span></div>" +
+      '<div class="pl-cats">' + rows + "</div>" + play +
+      '<div class="pl-foot"><button type="button" class="cal-pill" data-plan="edit">Edit plan</button>' +
+      (W.changed ? '<button type="button" class="cal-pill" data-plan="reset" data-mon="' + mon + '">Reset week</button>' : "") + "</div></section>";
+  }
+  // For the month grid: "done" when every block of the day is done, "part" when some are, "" otherwise.
+  function dayState(s) {
+    if (s > today()) return "";
+    var b = (weekOf(s).days[s] || []);
+    if (!b.length) return "";
+    var n = b.filter(function (x) { return x.full; }).length;
+    return n === b.length ? "done" : "";
+  }
+
+  /* ---------- Edit plan: the default week ---------- */
+  var sheet = null;
+  function sheetHtml() {
+    var p = read(), tot = {}, all = 0;
+    ORDER.forEach(function (d) { p.days[d].forEach(function (b) { tot[b.cat] = (tot[b.cat] || 0) + b.min; all += b.min; }); });
+    var sum = CATS.filter(function (c) { return tot[c.id]; }).map(function (c) {
+      return '<span class="pl-sumc" style="--c:' + c.color + '"><i></i>' + c.name + " <b>" + mins(tot[c.id]) + "</b></span>";
+    }).join("");
+    var days = ORDER.map(function (d) {
+      var list = p.days[d], day = 0;
+      list.forEach(function (b) { day += b.min; });
+      return '<section class="pl-ed-day"><div class="pl-ed-h"><b>' + DAYS[d] + "</b><span>" + (day ? mins(day) : "Rest") + "</span></div>" +
+        list.map(function (b, i) {
+          return '<div class="pl-ed-b"><i style="background:' + BY[b.cat].color + '"></i>' +
+            '<select data-ped="cat" data-dow="' + d + '" data-i="' + i + '" aria-label="Kind">' + CATS.map(function (c) { return '<option value="' + c.id + '"' + (c.id === b.cat ? " selected" : "") + ">" + c.name + "</option>"; }).join("") + "</select>" +
+            '<div class="pl-step"><button type="button" data-ped="less" data-dow="' + d + '" data-i="' + i + '" aria-label="Shorter">−</button><span>' + mins(b.min) + '</span><button type="button" data-ped="more" data-dow="' + d + '" data-i="' + i + '" aria-label="Longer">+</button></div>' +
+            '<button type="button" class="pl-del" data-ped="del" data-dow="' + d + '" data-i="' + i + '" aria-label="Remove"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg></button></div>';
+        }).join("") +
+        '<button type="button" class="pl-ed-add" data-ped="add" data-dow="' + d + '">+ Add</button></section>';
+    }).join("");
+    return '<div class="set-head"><h2 id="plan-title">Plan</h2><button class="set-x" type="button" data-ped="close" aria-label="Close"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/></svg></button></div>' +
+      '<div class="pl-sum">' + sum + '<span class="pl-sumc all">Week <b>' + mins(all) + "</b></span></div>" + days +
+      '<button type="button" class="sheet-plain" data-ped="defaults">Start over from the suggested week</button>';
+  }
+  function drawSheet() { if (sheet) { var y = sheet.scrollTop; sheet.innerHTML = sheetHtml(); sheet.scrollTop = y; } }
+  function openSheet() {
+    if (!sheet) {
+      sheet = document.createElement("dialog");
+      sheet.id = "plan-sheet"; sheet.setAttribute("aria-labelledby", "plan-title");
+      document.body.appendChild(sheet);
+      sheet.addEventListener("click", onSheet);
+      sheet.addEventListener("change", onSheet);
+      sheet.addEventListener("click", function (e) { if (e.target === sheet && sheet.close) sheet.close(); });
+    }
+    sheet.dataset.confirm = "";
+    sheet.innerHTML = sheetHtml();
+    if (sheet.showModal) sheet.showModal(); else sheet.setAttribute("open", "");
+  }
+  function onSheet(e) {
+    var b = e.target.closest("[data-ped]");
+    if (!b || !sheet.contains(b)) return;
+    var k = b.dataset.ped, d = +b.dataset.dow, i = +b.dataset.i;
+    if (e.type === "change" && k !== "cat") return;
+    if (e.type === "click" && k === "cat") return;
+    if (k === "close") { if (sheet.close) sheet.close(); else sheet.removeAttribute("open"); return; }
+    if (k === "defaults") {
+      if (sheet.dataset.confirm !== "1") { sheet.dataset.confirm = "1"; b.textContent = "Tap again to replace your week"; b.classList.add("warn"); return; }
+      write(function (p) { p.days = defaults().days; });
+      sheet.dataset.confirm = ""; drawSheet(); return;
+    }
+    write(function (p) {
+      var list = p.days[d] || (p.days[d] = []), x = list[i];
+      if (k === "add") { var last = list[list.length - 1]; list.push({ id: uid(), cat: last ? last.cat : "guitar", min: 60 }); }
+      else if (!x) return;
+      else if (k === "cat") x.cat = BY[b.value] ? b.value : x.cat;
+      else if (k === "less") x.min = Math.max(15, x.min - 15);
+      else if (k === "more") x.min = Math.min(240, x.min + 15);
+      else if (k === "del") list.splice(i, 1);
+    });
+    drawSheet();
+  }
+
+  /* ---------- taps in the Calendar ---------- */
+  function click(b) {
+    var k = b.dataset.plan, id = b.dataset.id, mon = b.dataset.mon;
+    switch (k) {
+      case "open": var o = id + "@" + mon; ui.open = ui.open === o ? null : o; ui.adding = null; break;
+      case "tick": write(function (p) { var w = wk(p, mon); w.done = w.done || {}; if (w.done[id]) delete w.done[id]; else w.done[id] = 1; }); break;
+      case "skip": write(function (p) { var w = wk(p, mon); w.skip = w.skip || {}; w.skip[id] = 1; if (w.moved) delete w.moved[id]; }); ui.open = null; break;
+      case "remove": write(function (p) { var w = wk(p, mon); w.added = (w.added || []).filter(function (x) { return x.id !== id; }); }); ui.open = null; break;
+      case "move":
+        write(function (p) {
+          var w = wk(p, mon), a = (w.added || []).filter(function (x) { return x.id === id; })[0];
+          if (a) { a.day = b.dataset.day; return; }
+          var home = null;
+          for (var i = 0; i < 7 && !home; i++) { var d = add(mon, i); if ((p.days[parse(d).getDay()] || []).some(function (x) { return x.id === id; })) home = d; }
+          w.moved = w.moved || {};
+          if (home === b.dataset.day) delete w.moved[id]; else w.moved[id] = b.dataset.day;
+        });
+        ui.open = null; break;
+      case "add": ui.adding = ui.adding === b.dataset.day ? null : b.dataset.day; ui.open = null; break;
+      case "add-cat": ui.addCat = b.dataset.cat; break;
+      case "add-min": ui.addMin = +b.dataset.min; break;
+      case "add-x": ui.adding = null; break;
+      case "add-go":
+        write(function (p) { var w = wk(p, b.dataset.mon); (w.added || (w.added = [])).push({ id: "a" + uid(), cat: ui.addCat, min: ui.addMin, day: b.dataset.day }); });
+        ui.adding = null; break;
+      case "playing": write(function (p) { p.playing.push({ t: Date.now(), cat: b.dataset.cat }); }); break;
+      case "reset":
+        if (b.dataset.sure !== "1") { b.dataset.sure = "1"; b.textContent = "Tap again to reset"; return false; }
+        write(function (p) { delete p.weeks[mon]; }); ui.open = null; break;
+      case "edit": openSheet(); return false;
+    }
+    return true;
+  }
+
+  // For the assistant: the week and the day, in a line or two.
+  function context(s) {
+    var W = weekOf(s || today()), day = W.days[s || today()] || [];
+    var wkTxt = W.cats.map(function (c) { return c.name + " " + dur(c.got) + "/" + dur(c.target); }).join(", ");
+    var dayTxt = day.map(function (b) { return BY[b.cat].name + " " + mins(b.min) + " (" + (b.full ? "done" : b.state === "missed" ? "missed" : dur(b.secs) + " so far") + ")"; }).join(", ");
+    return "Practice plan this week (done/planned): " + (wkTxt || "nothing planned") + "." + (dayTxt ? " That day: " + dayTxt + "." : "");
+  }
+
+  window.addEventListener("storage", function (e) { if (e.key === KEY) { cache = null; emit(); } });
+  self.MusicPlan = {
+    CATS: CATS,
+    read: read, week: function (s) { return week(monday(s)); },
+    begin: begin, dayHtml: dayHtml, weekHtml: weekHtml, dayState: dayState,
+    click: click, context: context, pull: pull, edit: openSheet,
+    onChange: function (f) { listeners.push(f); }
+  };
+})();

@@ -259,6 +259,9 @@
     h.split("&").forEach(function (kv) { var i = kv.indexOf("="); q[i < 0 ? kv : kv.slice(0, i)] = i < 0 ? "1" : decodeURIComponent(kv.slice(i + 1)); });
     try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
     ui.back = q.back === "calendar" || q.back === "log" ? "calendar" : null;
+    // The Calendar's practice plan opens the Timer on a block's activity (#tag=Guitar), ready to
+    // start; a block already running keeps its own.
+    if (q.tag && !T.run()) { T.setTag(q.tag); render(); }
     if (q.add) openEntry(null);
     else if (q.edit && find(q.edit)) openEntry(find(q.edit));
     else if (ui.back) goBack();

@@ -195,3 +195,75 @@
 .act-more{justify-self:center}
 .act .ag-empty{text-align:center;padding:1.5rem 1rem}
 @media (max-width:23rem){ .act-stats .big .num{font-size:2rem} .act-tools .tool{grid-template-columns:5.5rem 1fr auto} .cal-seg button{padding:0 .8rem} }
+
+/* ---------- Plan (calendar/plan.js): the week's practice, ticked off by the Practice Log ---------- */
+.dots i.pk{width:.55rem;height:.32rem;border-radius:0;background:none;border:solid var(--ok);border-width:0 0 2px 2px;transform:translateY(-.08rem) rotate(-45deg)}
+.pl-h{align-items:center}
+.pl-h em{margin-left:.4rem;font-style:normal;font-variant-numeric:tabular-nums}
+.pl-plus{width:1.75rem;height:1.75rem;margin:-.4rem 0;border-radius:50%;display:grid;place-items:center;background:var(--surface);box-shadow:var(--sh);color:var(--ink);font-size:1.15rem;font-weight:500;line-height:1}
+.pl-plus:active{transform:scale(.92)}
+.pl-empty{margin-bottom:.25rem}
+.pl-it .pl-top{display:flex;align-items:center;gap:.75rem;width:100%;padding:.65rem .9rem;text-align:left;color:var(--ink)}
+.pl-it .pl-top:active{background:var(--paper)}
+.pl-it.done .ag-t{color:var(--muted)}
+.pl-it.missed .ag-r{color:var(--cal-late)}
+.pl-ring{flex:none;width:1.75rem;height:1.75rem;display:grid;place-items:center;border-radius:50%}
+.pl-ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.pl-ring circle{fill:none;stroke-width:3}
+.pl-ring .tr{stroke:var(--cal-well)}
+.pl-ring .fl{stroke:var(--c);stroke-linecap:round}
+.pl-ring.full{background:var(--c)}
+.pl-ring.full svg{width:1.1rem;height:1.1rem;transform:none;fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.pl-acts{display:grid;gap:.6rem;padding:.1rem .9rem .85rem 3.4rem}
+.pl-addf{padding:.85rem .9rem}
+.pl-row2{display:flex;flex-wrap:wrap;gap:.4rem}
+.pl-btn{height:2.125rem;padding:0 .9rem;border-radius:999px;display:inline-flex;align-items:center;font-size:.875rem;font-weight:600;color:var(--ink);background:var(--cal-well);text-decoration:none}
+.pl-btn.pri{background:var(--ink);color:var(--paper)}
+.pl-btn:active,.pl-chip:active{transform:scale(.95)}
+.pl-move{display:grid;gap:.35rem}
+.pl-move > span{font-size:.75rem;font-weight:700;color:var(--muted)}
+.pl-chips{display:flex;flex-wrap:wrap;gap:.35rem}
+.pl-chip{height:1.875rem;padding:0 .7rem;border-radius:999px;display:inline-flex;align-items:center;gap:.35rem;font-size:.8125rem;font-weight:600;color:var(--ink);box-shadow:inset 0 0 0 1px var(--rule)}
+.pl-chip.now{box-shadow:inset 0 0 0 1.5px var(--ink)}
+.pl-chip i{width:.5rem;height:.5rem;border-radius:50%;background:var(--c)}
+.pl-chip[aria-pressed="true"]{background:var(--ink);color:var(--paper);box-shadow:none}
+/* the week's totals by kind */
+.pl-week{margin-top:1rem;padding:1rem;border-radius:1.25rem;background:var(--surface);box-shadow:var(--sh);display:grid;gap:.85rem}
+.pl-week .lbl{font-size:.75rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.pl-wh{display:flex;align-items:baseline;justify-content:space-between;gap:.5rem}
+.pl-tot{font-weight:800;font-variant-numeric:tabular-nums}
+.pl-cats{display:grid;gap:.55rem}
+.pl-cat{display:grid;grid-template-columns:6.25rem 1fr auto;gap:.6rem;align-items:center;font-size:.9375rem}
+.pl-cat .n{font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pl-cat .b{height:.55rem;border-radius:999px;background:var(--cal-well);overflow:hidden}
+.pl-cat .b i{display:block;height:100%;border-radius:999px}
+.pl-cat .t{min-width:5.5rem;text-align:right;font-size:.875rem;font-weight:700;font-variant-numeric:tabular-nums}
+.pl-cat .t span{font-weight:400;color:var(--muted)}
+.pl-play{display:flex;align-items:center;justify-content:space-between;gap:.75rem;padding-top:.75rem;border-top:1px solid var(--rule)}
+.pl-seg{display:inline-flex;padding:3px;border-radius:999px;background:var(--cal-well)}
+.pl-seg button{height:1.875rem;padding:0 .8rem;border-radius:999px;font-size:.8125rem;font-weight:600;color:var(--muted)}
+.pl-seg button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:var(--sh)}
+.pl-foot{display:flex;flex-wrap:wrap;gap:.5rem}
+.pl-foot .cal-pill{background:var(--cal-well);box-shadow:none}
+/* Edit plan */
+#plan-sheet{overflow-y:auto;overscroll-behavior:contain}
+.pl-sum{display:flex;flex-wrap:wrap;gap:.35rem;padding-bottom:.85rem}
+.pl-sumc{display:inline-flex;align-items:center;gap:.35rem;height:1.75rem;padding:0 .65rem;border-radius:999px;background:var(--paper);font-size:.8125rem;color:var(--muted)}
+.pl-sumc b{color:var(--ink);font-variant-numeric:tabular-nums}
+.pl-sumc i{width:.5rem;height:.5rem;border-radius:50%;background:var(--c)}
+.pl-sumc.all{background:var(--ink);color:var(--paper)}
+.pl-sumc.all b{color:var(--paper)}
+.pl-ed-day{padding:.75rem 0;border-top:1px solid var(--rule);display:grid;gap:.45rem}
+.pl-ed-h{display:flex;justify-content:space-between;align-items:baseline}
+.pl-ed-h b{font-weight:700}
+.pl-ed-h span{font-size:.875rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.pl-ed-b{display:flex;align-items:center;gap:.5rem}
+.pl-ed-b > i{width:.25rem;align-self:stretch;border-radius:999px;flex:none}
+.pl-ed-b select{flex:1;min-width:0;height:2.25rem;padding:0 .6rem;border-radius:.7rem;border:0;box-shadow:inset 0 0 0 1px var(--rule);background:var(--paper);color:var(--ink);font:inherit;font-size:.9375rem}
+.pl-step{display:flex;align-items:center;flex:none;border-radius:999px;background:var(--paper);box-shadow:inset 0 0 0 1px var(--rule)}
+.pl-step button{width:2.25rem;height:2.25rem;font-size:1.15rem;line-height:1}
+.pl-step span{min-width:3.6rem;text-align:center;font-size:.875rem;font-weight:700;font-variant-numeric:tabular-nums}
+.pl-del{width:2.25rem;height:2.25rem;border-radius:50%;display:grid;place-items:center;color:var(--muted);flex:none}
+.pl-del svg{width:.9rem;height:.9rem;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.pl-ed-add{justify-self:start;height:2rem;padding:0 .8rem;border-radius:999px;font-size:.875rem;font-weight:600;color:var(--muted);box-shadow:inset 0 0 0 1px var(--rule)}
+@media (max-width:23rem){ .pl-cat{grid-template-columns:5rem 1fr auto} .pl-acts{padding-left:.9rem} }
