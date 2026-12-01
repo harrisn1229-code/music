@@ -18,7 +18,7 @@ Live at <https://harrisn1229-code.github.io/music/> (GitHub Pages, deployed from
 | Note Cards | `note-cards/` | Flashcards for modes, arpeggios, triads and 7th chords, plus scale degrees, intervals and progressions on the neck |
 | Library | `library/` | No tile of its own: its shelves (Modes, Chords, Arpeggios, Chains, Drills, My files) are each a line in the Library tab's menu |
 | School | `school/` | The curriculum and your progress: classes, lessons, quizzes and tests |
-| Melody | `melody/` | A melody in any key and mode to hear, then play back in one position after another |
+| Melody & Harmony | `melody/` | Melodies over your chords, a second voice in thirds, sixths or counterpoint, and what each line is doing |
 | Ear Training | `ear/` | Scale degrees over a drone: degrees, melodies, singing and hands-free listening |
 | Tuner | `tuner/` | Microphone tuner for guitar, bass and ukulele, with reference tones |
 | Metronome | `metronome/` | Click with accents, subdivisions, swing, speed trainer, gap click, presets, and Library's drills to practise with it |
@@ -57,7 +57,7 @@ barline/               Barline, self-contained
 note-cards/            Note Cards (reads shared/theory.js)
 library/               Library (reads shared/theory.js; chains.json is built from the vault)
 ear/                   Ear Training (index.html, app.js, app.css; synthesizes all its sound)
-melody/                Melody (index.html, app.js, app.css; gen.js makes the melodies and the guitar positions; sound from playalong/samples.js)
+melody/                Melody & Harmony (index.html, app.js, app.css; gen.js, harmony.js and learn.js are pure; sound from playalong/samples.js)
 tuner/                 Tuner (index.html, app.js, app.css; pitch detection in the browser)
 metronome/             Metronome (index.html, app.js, app.css; look-ahead Web Audio scheduler; drills.js reads Library's drills)
 timer/                 Timer (index.html, app.js, app.css; the timing itself is shared/timer.js)
@@ -364,9 +364,9 @@ Mixing, Songwriting, Guitar, Bass, Piano, or your own), picked from a row of chi
   sound, keep the screen on (on by default, so a phone on the stand chimes), notifications, and the
   activity list. Tapping the time when stopped types its minutes.
 
-## Melody
+## Melody & Harmony
 
-Melody (`melody/`) makes a short melody in a key and scale, plays it, and shows where it sits on the neck, for the exercise
+Melody & Harmony (`melody/`; the folder and the `melody:` storage keys keep the old name) makes a short melody in a key and scale, plays it, and shows where it sits on the neck, for the exercise
 of hearing a line and then playing it on guitar in one position, another position, another octave.
 
 - Settings (kept in `melody:prefs`): key and scale (every entry of `MODES` and `SCALES` in `shared/theory.js`, or Random for either, re-rolled on each New),
@@ -389,7 +389,16 @@ of hearing a line and then playing it on guitar in one position, another positio
   Ask Claude (only with an API key) sends the key, chords and labelled notes and shows a short explanation.
 - Yours (collapsed): a melody typed as note names (`E4 q, G4 e, A4 e, B4 h, r q`; durations w h q e s, `.` dots, `r` rests) or played into the microphone (`PAListen.mic`, one bar of count-in, onsets quantized
   to 8ths or 16ths, the chords comping in Chords mode). It becomes the current melody; with Edit on, tap a chip to move it a semitone, change its length or delete it.
-- Saved and Recent keep the progression (`over`) and reload it into the Chords card.
+- Harmony card (`harmony.js`, pure, also runs in node; prefs `hkind`, `hpos`, `hsp`, `hstep`, `hsound`, `mm`, `hm`, `solo` in `melody:prefs`; the line is kept on the melody as `harm`): Off, 3rds, 6ths, Counterpoint or Chords, above or below.
+  3rds and 6ths are diatonic parallel lines, bent to a consonant chord tone on strong beats when the melody has chords. Counterpoint treats the melody as the cantus firmus and runs a seeded beam search
+  for species 1 (1:1), 2 (2:1), 3 (4:1), 4 (syncopated, suspensions resolving down by step) and 5 (florid): perfect consonances at the ends, a cadence by step, consonances on strong beats, dissonance only as passing or
+  neighbour notes (or prepared suspensions), no parallel or direct 5ths and 8ves, unisons only at the ends, limited leaps, no crossing. Melody notes too short to split stay note against note. If a rule cannot be kept it is
+  relaxed and named under the card. Chords harmonizes the melody with diatonic triads and 7ths, one per bar or half bar, with tonic, predominant, dominant, tonic motion and an end cadence; Use these chords makes them the melody's progression.
+  Sound per voice (melody Sound, harmony Voice) and Mute/Solo for M and H. A second chip row sits under the melody, aligned to each note; the Neck has a Melody | Harmony switch.
+  The Breakdown adds, per sonority, the interval and its class (perfect, imperfect, dissonance), the motion (parallel, similar, contrary, oblique), passing/neighbour/suspension treatment and rule flags, with a summary; Ask Claude gets the harmony line too.
+- Learn (`learn.js`): six short topics (intervals and their classes, the four motions, the species, harmony basics, cadences, non-chord tones), each with ▶ examples played in the current key, and up to three "In School"
+  links found by `MusicFocus` (`calendar/focus.js`, which now finds Music's root from its own script address so it works from this folder). The words are written for this app, not taken from a book.
+- Saved and Recent keep the progression (`over`) and the harmony, and reload them.
 - Sound comes from Transcribe's sample packs (`playalong/samples.js`), with a small synth until a pack has loaded. Practice Log: `MusicLog.playing("melody")` while it sounds, `MusicLog.event("melody")` for each new melody.
 
 ## Metronome drills

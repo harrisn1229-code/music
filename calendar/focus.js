@@ -27,8 +27,10 @@
 (function () {
   "use strict";
   var CACHE = "plan-index", IDX_URL = "plan-index.json", V = 3;
-  var CURR = new URL("school/data/curriculum.json", document.baseURI);
-  var CHAINS = new URL("library/chains.json", document.baseURI);
+  // Music's root, wherever the page that loaded this file lives (Melody & Harmony is one folder down).
+  var ROOT = document.currentScript && document.currentScript.src ? new URL("../", document.currentScript.src).href : document.baseURI;
+  var CURR = new URL("school/data/curriculum.json", ROOT);
+  var CHAINS = new URL("library/chains.json", ROOT);
   var SCHOOL_CACHE = "school-app";
 
   // Library's shelves and Music's tools, found by the words a focus would use.
@@ -40,7 +42,7 @@
     { k: "Library", t: "Production chains", go: "library/#/chains", d: "production", w: "chain chains plugin plugins fx effect effects mix mixing eq compression compressor reverb delay vocal vocals master mastering saturation" },
     { k: "Tool", t: "Note Cards", go: "note-cards/", w: "flashcards flashcard cards memorize memorise fretboard notes neck degrees intervals triads" },
     { k: "Tool", t: "Ear Training", go: "ear/", w: "ear hearing listening intervals degrees transcribing transcription singing pitch" },
-    { k: "Tool", t: "Melody", go: "melody/", w: "melody melodies phrase phrases position positions octave octaves echo call response play back by ear sight chord progression changes analysis analyze songwriting writing melody over chords" },
+    { k: "Tool", t: "Melody & Harmony", go: "melody/", w: "harmony harmonize harmonise counterpoint species cantus thirds sixths parallel contrary cadence suspension passing neighbor voice leading second voice melody melodies phrase phrases position positions octave octaves echo call response play back by ear sight chord progression changes analysis analyze songwriting writing melody over chords" },
     { k: "Tool", t: "Metronome", go: "metronome/", w: "tempo timing time rhythm rushing dragging speed bpm click groove subdivision subdivisions swing pocket" },
     { k: "Tool", t: "Barline", go: "barline/", w: "chart charts changes lead sheet progression form comping standard standards tune tunes" },
     { k: "Tool", t: "Transcribe", go: "playalong/", w: "sheet music notation reading sight read tab tablature play along etude" },

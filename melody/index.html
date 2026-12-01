@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Melody</title>
-<meta name="description" content="Melodies to hear and play back: any key and mode, one position at a time. Works offline.">
+<title>Melody &amp; Harmony</title>
+<meta name="description" content="Melodies and harmony: write over chords, add thirds, sixths or counterpoint, and learn how the lines fit together. Works offline.">
 <meta name="theme-color" content="#F2F3F6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0D0E12" media="(prefers-color-scheme: dark)">
 <meta name="mobile-web-app-capable" content="yes">
@@ -12,7 +12,7 @@
 <meta name="apple-mobile-web-app-title" content="Music">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="format-detection" content="telephone=no">
-<!-- Melody is one of the apps inside Music, so it installs and works offline through the files one folder up. -->
+<!-- Melody & Harmony is one of the apps inside Music, so it installs and works offline through the files one folder up. -->
 <link rel="manifest" href="../manifest.webmanifest">
 <link rel="icon" type="image/svg+xml" href="icon.svg">
 <link rel="icon" type="image/png" href="icon-192.png">
@@ -26,7 +26,7 @@
   <div class="bar-in wrap">
     <a class="icon-btn" id="nav" href="../" aria-label="Music home, all apps"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 9.2 10 3.6l6.5 5.6"/><path d="M5.2 8.2v7.3h9.6V8.2"/></svg></a>
     <svg class="logo" viewBox="0 0 512 512" aria-hidden="true"><style>.mlt{fill:#fff;stroke:rgb(20 24 44/.1);stroke-width:8}.mll{stroke:#2C7BD6}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .mlt{fill:#000;stroke:rgb(255 255 255/.14)}:root:not([data-theme="light"]) .mll{stroke:#5AA2EC}}:root[data-theme="dark"] .mlt{fill:#000;stroke:rgb(255 255 255/.14)}:root[data-theme="dark"] .mll{stroke:#5AA2EC}</style><rect class="mlt" x="4" y="4" width="504" height="504" rx="110"/><g class="mll" transform="translate(107.5 107.5) scale(12.04)" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="4.5" cy="17.5" r="1.9"/><circle cx="9.5" cy="11.5" r="1.9"/><circle cx="14.5" cy="14.5" r="1.9"/><circle cx="19.5" cy="6" r="1.9"/><path d="M5.7 16 8.3 13M11.1 12.5l1.8 1M15.5 12.9l3-5"/></g></svg>
-    <h1 class="brand">Melody</h1>
+    <h1 class="brand">Melody &amp; Harmony</h1>
     <div class="bar-r">
       <button class="icon-btn" id="b-ai" type="button" data-assistant aria-label="Assistant"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M9 2.5l1.7 4.8 4.8 1.7-4.8 1.7L9 15.5l-1.7-4.8L2.5 9l4.8-1.7z"/><path d="M15.5 12.5l.8 1.9 1.9.8-1.9.8-.8 1.9-.8-1.9-1.9-.8 1.9-.8z"/></svg></button>
     </div>
@@ -34,14 +34,17 @@
 </header>
 
 <main class="wrap" id="view"></main>
-<noscript><p class="wrap">Melody needs JavaScript turned on.</p></noscript>
+<noscript><p class="wrap">Melody &amp; Harmony needs JavaScript turned on.</p></noscript>
 
 <script src="../shared/theory.js"></script>
 <script src="../shared/ai.js"></script>
 <script src="../shared/assistant.js"></script>
 <script src="../playalong/samples.js"></script>
 <script src="../playalong/listen.js"></script>
+<script src="../calendar/focus.js"></script>
 <script src="chords.js"></script>
+<script src="harmony.js"></script>
+<script src="learn.js"></script>
 <script src="analyze.js"></script>
 <script src="gen.js"></script>
 <script src="app.js"></script>
