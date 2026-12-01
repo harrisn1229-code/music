@@ -177,6 +177,121 @@
   }
   function ordinal(n) { var s = ["th", "st", "nd", "rd"], v = n % 100; return n + (s[(v - 20) % 10] || s[v] || s[0]); }
 
-  var api = { generate: generate, positions: positions, rng: rng, ladder: ladder, OPEN: OPEN, MAXFRET: MAXFRET };
+
+  /* ---------- over a chord progression ----------
+     MelodyGen.generateOver({ pc, semis, tl (MelodyChords.timeline of the progression), rep, rhythm, motion, range, endRoot, seed, low, high })
+     -> { notes: [{m, i, t, d}], beats, lo, hi, seed }   i = index in semis, or -1 for a note outside the key (a chord tone or an approach note).
+     Strong beats (1, 3, every chord change and long notes) take chord tones, the 3rd and 7th most; weak beats may pass or neighbour
+     by step and resolve by step; a note just before a chord change may approach the next chord's first note; the last note is a chord tone
+     of the last chord (its root with endRoot). */
+  var mod12 = function (n) { return ((n % 12) + 12) % 12; };
+  var near = function (a, b) { return Math.abs(a - b) < 1e-6; };
+  function fillRhythm(rand, type, beats) {
+    var out = [], t = 0, forced = 0;
+    while (t < beats - 1e-9) {
+      var left = beats - t, slot;
+      if (type === "even") slot = 1;
+      else if (type === "eighths") slot = 0.5;
+      else {
+        var on = near(t, Math.round(t)), r = rand();
+        if (forced) { slot = forced; forced = 0; }
+        else if (!on) slot = r < 0.82 || left < 1.5 ? 0.5 : 1.5;
+        else if (r < 0.4) slot = 1;
+        else if (r < 0.74) { slot = 0.5; forced = 0.5; }
+        else if (r < 0.87) { slot = 1.5; forced = 0.5; }
+        else slot = near(t % 2, 0) ? 2 : 1;
+      }
+      slot = Math.min(slot, left);
+      var snd = slot;
+      if (type === "mixed" && slot === 1 && left > 1 && out.length && rand() < 0.06) snd = 0.5;
+      out.push({ t: t, d: snd, slot: slot }); t += slot;
+    }
+    return out;
+  }
+  function generateOver(o) {
+    o = Object.assign({ pc: 0, semis: [0, 2, 4, 5, 7, 9, 11], rep: 1, rhythm: "even", motion: "mixed", range: 1.5, endRoot: false, seed: 1, low: 52, high: 76 }, o);
+    var rand = rng(o.seed), tl = o.tl, total = tl[tl.length - 1].end, beats = total * (o.rep || 1);
+    var R = Math.round(o.range * 12), room = Math.max(0, (o.high - o.low) - R), lo = o.low + Math.floor(rand() * (room + 1)), hi = lo + R;
+    var scalePcs = {}; o.semis.forEach(function (s) { scalePcs[mod12(o.pc + s)] = 1; });
+    var allPcs = {}; Object.keys(scalePcs).forEach(function (k) { allPcs[k] = 1; });
+    tl.forEach(function (e) { e.chord.tones.forEach(function (t) { allPcs[mod12(e.chord.root + t.s)] = 1; }); });
+    var lad = []; for (var m = lo; m <= hi; m++) if (allPcs[mod12(m)]) lad.push(m);
+    var L = lad.length, mid = (L - 1) / 2, w = MOTION[o.motion] || MOTION.mixed;
+    function chordAt(t) {
+      var tp = t % total;
+      for (var j = 0; j < tl.length; j++) if (tp >= tl[j].start - 1e-6 && tp < tl[j].end - 1e-6) return { e: tl[j], start: near(tp, tl[j].start) };
+      return { e: tl[tl.length - 1], start: false };
+    }
+    function cls(mi, ch) {
+      var rel = mod12(mi - ch.root), tone = null;
+      ch.tones.forEach(function (t) { if (t.s === rel) tone = t; });
+      if (tone) return tone.ext ? "ext" : (tone.s === 3 || tone.s === 4 || tone.s === 10 || tone.s === 11 || tone.s === 9 && tone.l === "♭♭7") ? "guide" : "ct";
+      if (ch.tones.some(function (t) { return mod12(t.s + 1) === rel; })) return "avoid";
+      return scalePcs[mod12(mi)] ? "scale" : "out";
+    }
+    var lastCh = tl[tl.length - 1].chord, finals = lad.filter(function (x) { var kd = cls(x, lastCh); return o.endRoot ? mod12(x) === lastCh.root : (kd === "ct" || kd === "guide"); });
+    function attempt() {
+      var slots = fillRhythm(rand, o.rhythm, beats), n = slots.length, pitch = [], pend = false, k;
+      for (k = 0; k < n; k++) {
+        var s = slots[k], c = chordAt(s.t), ch = c.e.chord, strong = near(s.t % 2, 0) || c.start || s.slot >= 2, last = k === n - 1;
+        var prev = k ? lad.indexOf(pitch[k - 1]) : -1, mv = k > 1 ? prev - lad.indexOf(pitch[k - 2]) : 0, ws = [], tot = 0, j;
+        for (j = 0; j < L; j++) {
+          var kind = cls(lad[j], ch), size = prev < 0 ? 0 : Math.abs(j - prev), h, f;
+          if (k === 0 || last) h = kind === "guide" ? 2.2 : kind === "ct" ? 2 : kind === "ext" ? 0.3 : 0;
+          else if (strong) h = kind === "guide" ? 3.2 : kind === "ct" ? 2.2 : kind === "ext" ? 0.35 : kind === "scale" ? 0.08 : 0;
+          else h = kind === "guide" || kind === "ct" ? 1.5 : kind === "ext" ? 0.6 : kind === "scale" ? (size <= 1 ? 1 : 0.04) : kind === "avoid" ? (size <= 1 ? 0.12 : 0) : 0;
+          if (last && o.endRoot) h = kind !== "out" && mod12(lad[j]) === ch.root ? 3 : 0;
+          if (last && !o.endRoot && h === 0) h = 0;
+          if (k === 0) f = 1 - Math.abs(j - mid) / (L / 2) * 0.7;
+          else {
+            f = size === 0 ? w[0] : size === 1 ? w[1] : size === 2 ? w[2] : size <= 5 ? w[3] / 3 : 0.02;
+            if (size === 0 && k > 1 && pitch[k - 1] === pitch[k - 2]) f = 0;
+            if (Math.abs(mv) >= 3) f *= (size >= 1 && size <= 2 && (j - prev) * mv < 0) ? 5 : 0.3;
+            if (pend) f *= size === 1 ? 4 : 0.03;
+            var pDown = Math.min(0.85, Math.max(0.15, 0.5 + (prev - mid) / L * 0.7));
+            f *= ((j - prev) < 0 ? pDown : (1 - pDown)) * 2;
+            if (last) f = Math.exp(-Math.abs(lad[j] - pitch[k - 1]) / 3) * (Math.abs(lad[j] - pitch[k - 1]) > 5 ? 0.05 : 1);
+          }
+          if (k === n - 2 && finals.length && !finals.some(function (x) { return Math.abs(x - lad[j]) <= 5; })) h *= 0.02;
+          var wt = h * f; ws.push(wt); tot += wt;
+        }
+        if (tot <= 0) {                                   // nothing allowed: the nearest chord tone
+          var bj = -1; for (j = 0; j < L; j++) { var kd = cls(lad[j], ch); if ((kd === "ct" || kd === "guide") && (bj < 0 || Math.abs(j - prev) < Math.abs(bj - prev))) bj = j; }
+          if (bj < 0) return null;
+          pitch.push(lad[bj]); pend = false; continue;
+        }
+        var r = rand() * tot, pick = 0;
+        for (j = 0; j < L; j++) { r -= ws[j]; if (r <= 0) { pick = j; break; } }
+        pitch.push(lad[pick]);
+        var kd2 = cls(lad[pick], ch); pend = !strong && (kd2 === "scale" || kd2 === "avoid");
+      }
+      // approach the next chord: a weak note just before a change steps to the new chord's first note
+      for (k = 2; k < n; k++) {
+        var cc = chordAt(slots[k].t);
+        if (cc.start && slots[k].t > 0 && slots[k - 1].d <= 1 && !near(slots[k - 1].t % 2, 0) && rand() < 0.5) {
+          var ti = lad.indexOf(pitch[k]), cand = [];
+          if (ti > 0) cand.push(lad[ti - 1]); if (ti < L - 1) cand.push(lad[ti + 1]);
+          if (rand() < 0.25) cand = [pitch[k] - 1, pitch[k] + 1];
+          cand = cand.filter(function (x) { return x >= lo && x <= hi && Math.abs(x - pitch[k - 2]) <= 5 && !(x === pitch[k - 2] && k > 2 && pitch[k - 2] === pitch[k - 3]); });
+          if (cand.length) pitch[k - 1] = cand[Math.floor(rand() * cand.length)];
+        }
+      }
+      for (k = 2; k < n; k++) if (pitch[k] === pitch[k - 1] && pitch[k] === pitch[k - 2]) return null;
+      if (n > 1 && Math.abs(pitch[n - 1] - pitch[n - 2]) > 5) return null;
+      var sc = 0, st = 0;
+      for (k = 0; k < n; k++) { var c3 = chordAt(slots[k].t); if (near(slots[k].t % 2, 0) || c3.start) { st++; var kk = cls(pitch[k], c3.e.chord); if (kk === "ct" || kk === "guide" || kk === "ext") sc++; } }
+      if (st && sc / st < 0.8) return null;
+      return { slots: slots, pitch: pitch };
+    }
+    var res = null, tries = 0;
+    while (!res && tries++ < 80) res = attempt();
+    if (!res) res = attempt() || { slots: fillRhythm(rand, "even", beats), pitch: [] };
+    return {
+      notes: res.pitch.map(function (m, k) { var rel = mod12(m - o.pc), i = o.semis.map(mod12).indexOf(rel); return { m: m, i: i, t: res.slots[k].t, d: res.slots[k].d }; }),
+      beats: beats, lo: lo, hi: hi, seed: o.seed
+    };
+  }
+
+  var api = { generateOver: generateOver, generate: generate, positions: positions, rng: rng, ladder: ladder, OPEN: OPEN, MAXFRET: MAXFRET };
   if (typeof module !== "undefined" && module.exports) module.exports = api; else root.MelodyGen = api;
 })(typeof self !== "undefined" ? self : this);

@@ -15,7 +15,7 @@
    See README.md for what an app's own page needs (home button, shared
    install and offline files). */
 self.MUSIC = {
-  version: "1.54.0",
+  version: "1.55.0",
   // Files more than one app uses. Kept available offline like everything else.
   shared: ["shared/theory.js", "shared/icons.js", "shared/feelings.js", "shared/account.js", "shared/ai.js", "shared/assistant.js", "shared/settings.js", "shared/log.js", "shared/timer.js", "shared/tabbar.js", "shared/cloud-config.js", "shared/cloud.js", "shared/vendor/supabase.js", "shared/vendor/marked.min.js"],
   // The home screen's own tabs along the bottom, besides Home itself (the bar is shared/tabbar.js: Home,
@@ -153,8 +153,8 @@ self.MUSIC = {
       about: "A melody in any key and mode to hear, then play back in one position after another",
       color: "#2C7BD6",
       icon: "icon-192.png",
-      // Sound comes from Transcribe's sample packs (../playalong/samples.js and samples/*.bin), which Transcribe's own entry already saves offline.
-      files: ["index.html", "app.js", "gen.js", "app.css", "icon.svg", "icon-192.png"]
+      // Sound comes from Transcribe's sample packs (../playalong/samples.js and samples/*.bin) and the microphone reader ../playalong/listen.js, which Transcribe's own entry already saves offline.
+      files: ["index.html", "app.js", "gen.js", "chords.js", "analyze.js", "app.css", "icon.svg", "icon-192.png"]
     },
     {
       id: "tuner",

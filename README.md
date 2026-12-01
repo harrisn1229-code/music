@@ -379,6 +379,17 @@ of hearing a line and then playing it on guitar in one position, another positio
 - Neck (collapsed): position chips, the fretboard with the notes numbered in order (1, 3, 5 and 7 coloured like Library), Octave ↓ / ↑ (moves the melody 12 semitones when it stays on the neck, and replays),
   and a Played in checklist of ticks per position and octave version. The ticks reset on New.
 - A star saves the melody (settings and the explicit notes) under `melody:saved`; Saved lists them and the last 20 generated (`melody:recent`). The current melody is `melody:current`.
+- Chords mode (Scale | Chords at the top of the settings): the progression comes from typed chord symbols (`| Am7 | D7 | Gmaj7 Em7 |`; bars split on `|`, several chords share a bar,
+  without `|` each chord is a bar), Roman numerals in the chosen key (`ii V I vi`; case gives the quality, `°` `ø` `7` `maj7`, `bVII`, `V/V`; numerals are relative to the major scale of the key, as in Library),
+  or a Barline chart read live from `barline:charts:v1` (Originals first, whole chart or one section). The key and scale are suggested from the chords unless set by hand. `chords.js` parses the symbols.
+  The melody is as long as the progression (×1 or ×2): chord tones, the 3rd and 7th most, on beats 1 and 3 and every change, passing and neighbour tones on weak beats, an approach note before a change,
+  and an end on a chord tone of the last chord. The Chords toggle comps quiet block chords under the melody.
+- Breakdown (`analyze.js`, collapsed): per note the degree in the key, its interval over the current chord, chord tone / tension / non-chord tone (passing, neighbour, appoggiatura, escape tone, suspension,
+  retardation, anticipation, pedal, chromatic approach), beat and motion; and a summary (range, contour, chord tones on strong beats, steps and leaps, repeated bars, notes outside the key, the ending, the tensest notes).
+  Ask Claude (only with an API key) sends the key, chords and labelled notes and shows a short explanation.
+- Yours (collapsed): a melody typed as note names (`E4 q, G4 e, A4 e, B4 h, r q`; durations w h q e s, `.` dots, `r` rests) or played into the microphone (`PAListen.mic`, one bar of count-in, onsets quantized
+  to 8ths or 16ths, the chords comping in Chords mode). It becomes the current melody; with Edit on, tap a chip to move it a semitone, change its length or delete it.
+- Saved and Recent keep the progression (`over`) and reload it into the Chords card.
 - Sound comes from Transcribe's sample packs (`playalong/samples.js`), with a small synth until a pack has loaded. Practice Log: `MusicLog.playing("melody")` while it sounds, `MusicLog.event("melody")` for each new melody.
 
 ## Metronome drills
