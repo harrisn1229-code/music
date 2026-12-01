@@ -117,10 +117,144 @@
     var lo = o.low + Math.floor(rand() * (room + 1)), hi = lo + R, lad = ladder(o.pc, o.semis, lo, hi), idx = null, tries = 0;
     do { idx = walk(rand, lad.length, lad, o); tries++; } while (!valid(idx, o, lad) && tries < 60);
     var rh = rhythm(rand, o.rhythm, o.len);
-    return {
-      notes: idx.map(function (j, k) { return { m: lad[j].m, i: lad[j].i, t: rh.slots[k].t, d: rh.slots[k].d }; }),
-      beats: rh.beats, lo: lo, hi: hi, seed: o.seed
-    };
+    var notes = idx.map(function (j, k) { return { m: lad[j].m, i: lad[j].i, t: rh.slots[k].t, d: rh.slots[k].d }; });
+    var tg = o.target && o.target.length ? applyTarget(notes, rh.beats, { pc: o.pc, semis: o.semis, target: o.target, endRoot: o.endRoot, lean: true }, rand) : [];
+    return { notes: notes, beats: rh.beats, lo: lo, hi: hi, seed: o.seed, targets: tg };
+  }
+
+
+  /* ---------- target: a scale's characteristic tone ---------- */
+  var CHAR = { ionian: [11, 5], dorian: [9], phrygian: [1], lydian: [6], mixolydian: [10], aeolian: [8], locrian: [6, 1], melmin: [11, 9], harmmin: [11, 8],
+    dorianb2: [1, 9], lydianaug: [8, 6], lydiandom: [6, 10], mixob6: [8], locrian2: [2], altered: [1, 3, 6, 8], phrygdom: [1, 4], harmmaj: [8], blues: [6], wholetone: [6, 8], dim: [1, 3] };
+  /* The tones to target for a scale: the hand-tuned table, else the degrees that differ from Ionian (major 3rd) or Aeolian (minor 3rd), else from Mixolydian or Dorian. [] when nothing qualifies. */
+  function charTones(id, semis) {
+    if (CHAR[id]) return CHAR[id].slice();
+    var has = function (a, x) { return a.indexOf(x) >= 0; }, maj = has(semis, 4), min = has(semis, 3) && !maj;
+    var ref = maj ? [0, 2, 4, 5, 7, 9, 11] : [0, 2, 3, 5, 7, 8, 10], d = semis.filter(function (x) { return !has(ref, x); });
+    if (!d.length) { ref = maj ? [0, 2, 4, 5, 7, 9, 10] : [0, 2, 3, 5, 7, 9, 10]; d = semis.filter(function (x) { return !has(ref, x); }); }
+    return maj || min ? d : [];
+  }
+  var EXTRA = { 10: [9], 9: [10, 11] };                 // also fine to land on: 7 may fall to 6, 6 may rise to 7
+  /* Put the target into a finished melody: about once a bar (at least twice), one on a strong beat or long note, each reached by step and resolved by step to a stable tone;
+     the other notes lean on the tonic triad when o.lean. Returns the indices of the target notes. notes: [{m,i,t,d}] changed in place. */
+  function applyTarget(notes, beats, o, rand) {
+    var n = notes.length, T = o.target || [];
+    if (!T.length || n < 2) return [];
+    var semis = o.semis.map(mod12).sort(function (a, b) { return a - b; }), pc = o.pc, P = notes.map(function (x) { return x.m; }), orig = P.slice();
+    var slot = notes.map(function (x, k) { return (k < n - 1 ? notes[k + 1].t : beats) - x.t; });
+    var strongK = notes.map(function (x, k) { return near(x.t % 2, 0) || slot[k] >= 2; });
+    var third = semis.filter(function (x) { return x === 3 || x === 4; }), stable = [0, 7].concat(third);
+    var lastMax = Math.max(4, Math.abs(P[n - 1] - P[n - 2]));
+    function chordPcs(k) { if (!o.tl || !o.tl.length) return null; var total = o.tl[o.tl.length - 1].end, tp = notes[k].t % total, e = o.tl[o.tl.length - 1]; for (var j = 0; j < o.tl.length; j++) if (tp >= o.tl[j].start - 1e-6 && tp < o.tl[j].end - 1e-6) { e = o.tl[j]; break; } return e.chord.tones.map(function (t) { return mod12(e.chord.root + t.s); }); }
+    function nearestPc(m, rel, lim) { var best = null, b = mod12(pc + rel); for (var d = -lim; d <= lim; d++) if (mod12(m + d) === b && (best === null || Math.abs(d) < Math.abs(best))) best = d; return best === null ? null : m + best; }
+    var loose = 0;
+    function bad(Q) {
+      for (var k = 2; k < n; k++) if (Q[k] === Q[k - 1] && Q[k] === Q[k - 2]) return true;
+      if (loose === 2) return Math.abs(Q[n - 1] - Q[n - 2]) > 5;
+      if (Math.abs(Q[n - 1] - Q[n - 2]) > (loose ? 5 : lastMax)) return true;
+      if (!loose) for (k = 1; k < n; k++) if (Math.abs(Q[k] - Q[k - 1]) > Math.max(9, Math.abs(orig[k] - orig[k - 1]))) return true;
+      return false;
+    }
+    function neighbours(trel) {                           // the scale tones just below and above, as semitone offsets from the target
+      var below = null, above = null;
+      semis.forEach(function (x) { if (x < trel) below = x; if (x > trel && above === null) above = x; });
+      if (below === null) below = semis[semis.length - 1] - 12;
+      if (above === null) above = semis[0] + 12;
+      return { dn: below - trel, up: above - trel };
+    }
+    var used = {}, hits = [], count = Math.max(2, Math.round(beats / 4));
+    count = Math.max(1, Math.min(count, Math.floor(n / 2)));
+    function attempt(p, trel, wantRoot, dbl) {
+      var tm = nearestPc(P[p], trel, 6); if (tm === null) return false;
+      var nb = neighbours(trel), opts = [], pcs = chordPcs(p + 1);
+      [nb.dn, nb.up].forEach(function (dl) {
+        var rel = mod12(trel + dl), w = 0;
+        if (stable.indexOf(rel) >= 0) w = 1; else if ((EXTRA[trel] || []).indexOf(rel) >= 0) w = 0.6;
+        if (pcs && pcs.indexOf(mod12(pc + rel)) >= 0) w = Math.max(w, 1.1);
+        if (wantRoot && rel !== 0) w = 0;
+        if (w > 0) opts.push({ m: tm + dl, w: w, dl: dl });
+      });
+      if (!opts.length) {
+        for (var d = -3; d <= 3; d++) { var r2 = mod12(trel + d); if (d && semis.indexOf(r2) >= 0 && stable.indexOf(r2) >= 0 && (!wantRoot || r2 === 0)) opts.push({ m: tm + d, w: 0.3, dl: d }); }
+      }
+      if (!opts.length) return false;
+      var tot = opts.reduce(function (a, b2) { return a + b2.w; }, 0), r = rand() * tot, ch = opts[0];
+      for (var q = 0; q < opts.length; q++) { r -= opts[q].w; if (r <= 0) { ch = opts[q]; break; } }
+      var Q = P.slice(); Q[p] = tm; Q[p + 1] = ch.m; if (dbl) Q[p - 1] = tm;
+      if (!dbl && p > 0 && !used[p - 1] && Math.abs(Q[p - 1] - tm) > 2) {
+        var cands = [nb.dn, nb.up].filter(function (dl) { return dl !== ch.dl; }).map(function (dl) { return tm + dl; });
+        if (!cands.length) cands = [tm + nb.dn, tm + nb.up];
+        cands.sort(function (a, b2) { return Math.abs(a - P[p - 1]) - Math.abs(b2 - P[p - 1]); });
+        Q[p - 1] = cands[0];
+      }
+      if (bad(Q)) return false;
+      P = Q; used[p] = used[p + 1] = true; if (dbl) used[p - 1] = true; if (p > 0 && Q[p - 1] !== orig[p - 1]) used[p - 1] = true;
+      return true;
+    }
+    var tries = [], j, k, trel, want, order, p, pass, ord;
+    for (j = 0; j < count; j++) tries.push(Math.min(n - 2, Math.floor((j + 0.5) * n / count)));
+    var rawN = 0;
+    function heard() { return hits.some(function (h) { return strongK[h]; }); }
+    function place(dblFirst) {
+      P = orig.slice(); used = {}; hits = []; rawN = 0;
+    for (j = 0; j < count; j++) tries.push(Math.min(n - 2, Math.floor((j + 0.5) * n / count)));
+    if (dblFirst) {                                       // a short melody: the tone twice in a row, then one resolution
+      for (var pass0 = 0; pass0 < 3 && !hits.length; pass0++) { loose = pass0;
+        for (k = 1; k <= n - 2 && !hits.length; k++) if (attempt(k, T[0], o.endRoot && k + 1 === n - 1, true)) { hits.push(k - 1); hits.push(k); }
+      }
+    }
+    for (var pass = 0; pass < 3; pass++) { loose = pass;
+    for (j = hits.length; j < count; j++) {
+      trel = T[j % T.length], want = tries[j], order = [];
+      for (k = 0; k <= n - 2; k++) order.push(k);
+      order.sort(function (a, b2) { return (Math.abs(a - want) + (j === 0 && !strongK[a] ? 20 : 0)) - (Math.abs(b2 - want) + (j === 0 && !strongK[b2] ? 20 : 0)); });
+      for (k = 0; k < order.length; k++) {
+        p = order[k];
+        if (used[p] || used[p + 1] || hits.indexOf(p) >= 0 || hits.indexOf(p + 1) >= 0 || hits.indexOf(p - 1) >= 0) continue;
+        if (attempt(p, trel, o.endRoot && p + 1 === n - 1)) { hits.push(p); break; }
+      }
+    }
+    }
+    // not enough room for the spacing: the tone twice in a row, then one resolution
+    for (pass = 0; pass < 3 && hits.length < count; pass++) { loose = pass;
+      for (k = 1; k <= n - 2 && hits.length < count; k++) {
+        if (used[k] || used[k + 1] || used[k - 1] || hits.indexOf(k) >= 0) continue;
+        if (attempt(k, T[hits.length % T.length], o.endRoot && k + 1 === n - 1, true)) { hits.push(k - 1); hits.push(k); }
+      }
+    }
+    loose = 2;
+    for (k = 0; k <= n - 2 && (hits.length < count || !heard()); k++) {    // a short or crowded melody: any free place that takes the tone and its resolution, strong beats first
+      var ord = strongK[k] || heard() ? k : -1;
+      if (hits.length >= count && strongK[k] !== true) continue;
+      if (used[k] || used[k + 1] || hits.indexOf(k) >= 0) continue;
+      if (attempt(k, T[hits.length % T.length], o.endRoot && k + 1 === n - 1)) hits.push(k);
+    }
+    for (k = 0; k < n && hits.length < count; k++) {      // last resort in a very short melody: the tone itself, wherever it fits
+      if (hits.indexOf(k) >= 0 || (o.endRoot && k === n - 1)) continue;
+      var tm3 = nearestPc(P[k], T[hits.length % T.length], 4), Q3 = P.slice();
+      if (tm3 === null) continue;
+      Q3[k] = tm3;
+      if (!(k >= 2 && Q3[k] === Q3[k - 1] && Q3[k] === Q3[k - 2]) && !(k >= 1 && k < n - 1 && Q3[k] === Q3[k - 1] && Q3[k] === Q3[k + 1]) && !(k + 2 < n && Q3[k] === Q3[k + 1] && Q3[k] === Q3[k + 2])) { P = Q3; used[k] = true; hits.push(k); rawN++; }
+    }
+    }
+    place(false);
+    var score = function () { return (hits.length >= count ? 2 : 0) + (heard() ? 1 : 0) - rawN * 0.5; };
+    if (n <= 8 && score() < 3) {
+      var A = { P: P, used: used, hits: hits, raw: rawN }, scoreA = score();
+      place(true);
+      if (score() <= scoreA) { P = A.P; used = A.used; hits = A.hits; rawN = A.raw; }
+    }
+    if (o.lean) {
+      var tri = [0, 7].concat(third).filter(function (x) { return semis.indexOf(x) >= 0; });
+      for (k = 0; k < n; k++) {
+        if (used[k] || rand() > 0.4 || tri.indexOf(mod12(P[k] - pc)) >= 0) continue;
+        var best = null; tri.forEach(function (rel) { var m2 = nearestPc(P[k], rel, 2); if (m2 !== null && (best === null || Math.abs(m2 - P[k]) < Math.abs(best - P[k]))) best = m2; });
+        if (best !== null) { var Q2 = P.slice(); Q2[k] = best; if (!bad(Q2)) P = Q2; }
+      }
+    }
+    var sm = o.semis.map(mod12);
+    notes.forEach(function (x, i2) { x.m = P[i2]; x.i = sm.indexOf(mod12(P[i2] - pc)); });
+    return hits.sort(function (a, b2) { return a - b2; });
   }
 
   /* Where a melody can be played in one place on the neck. For each window of four frets (index finger on fret f, with one fret
@@ -286,12 +420,11 @@
     var res = null, tries = 0;
     while (!res && tries++ < 80) res = attempt();
     if (!res) res = attempt() || { slots: fillRhythm(rand, "even", beats), pitch: [] };
-    return {
-      notes: res.pitch.map(function (m, k) { var rel = mod12(m - o.pc), i = o.semis.map(mod12).indexOf(rel); return { m: m, i: i, t: res.slots[k].t, d: res.slots[k].d }; }),
-      beats: beats, lo: lo, hi: hi, seed: o.seed
-    };
+    var out = res.pitch.map(function (m, k) { var rel = mod12(m - o.pc), i = o.semis.map(mod12).indexOf(rel); return { m: m, i: i, t: res.slots[k].t, d: res.slots[k].d }; });
+    var tg = o.target && o.target.length ? applyTarget(out, beats, { pc: o.pc, semis: o.semis, target: o.target, endRoot: o.endRoot, lean: false, tl: tl }, rand) : [];
+    return { notes: out, beats: beats, lo: lo, hi: hi, seed: o.seed, targets: tg };
   }
 
-  var api = { generateOver: generateOver, generate: generate, positions: positions, rng: rng, ladder: ladder, OPEN: OPEN, MAXFRET: MAXFRET };
+  var api = { charTones: charTones, applyTarget: applyTarget, generateOver: generateOver, generate: generate, positions: positions, rng: rng, ladder: ladder, OPEN: OPEN, MAXFRET: MAXFRET };
   if (typeof module !== "undefined" && module.exports) module.exports = api; else root.MelodyGen = api;
 })(typeof self !== "undefined" ? self : this);

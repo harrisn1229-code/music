@@ -237,3 +237,13 @@ input[type=range]::-moz-range-thumb{width:1.625rem;height:1.625rem;border:0;bord
 .lk span:last-child{min-width:0}
 [aria-label="Harmony type"] .sg:nth-child(4){flex-grow:1.9}
 [aria-label="Harmony type"] .sg{padding:0 .15rem;font-size:.8125rem}
+
+/* target */
+.nchip{position:relative}
+.shown .nchip.tg{box-shadow:0 0 0 2px var(--accent)}
+.shown .nchip.tg::after{content:"";position:absolute;top:.25rem;right:.3rem;width:.4rem;height:.4rem;border-radius:50%;background:var(--accent)}
+.shown .nchip.tg.on::after{background:var(--on-accent)}
+.tgl > span{display:contents}
+#s-tsel{align-items:center}
+#s-tsel:empty{display:none}
+.shown .nchip.tg.on{box-shadow:none}

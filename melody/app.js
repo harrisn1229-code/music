@@ -41,6 +41,7 @@
       typeText: typeof p.typeText === "string" ? p.typeText.slice(0, 2000) : "", romanText: typeof p.romanText === "string" ? p.romanText.slice(0, 2000) : "",
       bl: p.bl && typeof p.bl.id === "string" ? { id: p.bl.id, sec: Math.round(num(p.bl.sec, -1, 99, -1)) } : null,
       comp: p.comp !== false, keyTouched: p.keyTouched === true, modeTouched: p.modeTouched === true,
+      target: p.target === true, tsel: /^(all|[0-9])$/.test(String(p.tsel)) ? String(p.tsel) : "0",
       hkind: pick(p.hkind, ["off", "3rds", "6ths", "cp", "chords"], "off"), hpos: p.hpos === "below" ? "below" : "above", hsp: Math.round(num(p.hsp, 1, 5, 1)), hstep: p.hstep === "2" ? "2" : "4",
       hsound: pick(p.hsound, SOUNDS.map((x) => x[0]), "piano"), mm: p.mm === true, hm: p.hm === true, solo: pick(p.solo, ["", "m", "h"], ""),
       ytab: p.ytab === "record" ? "record" : "type", yq: p.yq === "16" ? "16" : "8", ytext: typeof p.ytext === "string" ? p.ytext.slice(0, 2000) : ""
@@ -168,30 +169,39 @@
     prefs.rhythm = rnd(RHYTHMS)[0]; prefs.motion = rnd(MOTIONS)[0]; prefs.range = rnd(RANGES)[0];
     if (prefs.kind === "chords") { const pr = rnd(PROGS); prefs.mode = pr.m; prefs.src = "roman"; prefs.romanText = pr.t; ui.err = ""; }
     else { prefs.mode = rnd(SCALES).id; prefs.len = rnd(LENS); }
+    prefs.tsel = "0";
     if (prefs.hkind !== "off") { prefs.hkind = rnd(["3rds", "6ths", "cp", "chords"]); prefs.hpos = rnd(["above", "below"]); prefs.hsp = 1 + Math.floor(Math.random() * 5); }
     prefs = cleanPrefs(prefs); savePrefs();
     renderSettings(); renderChords(); renderHarm();
     if (prefs.kind === "chords") updateChordView(false);
     const m = makeMelody(); if (m) setCur(m);
   }
+  /* The scale's characteristic tones, and which of them Target is aiming at (the chips: one, or all). */
+  const charOf = (sc) => (sc ? MelodyGen.charTones(sc.id, sc.semis) : []);
+  const tgLabel = (sc, rel) => { const i = sc.semis.indexOf(rel); return i >= 0 ? degLabel(sc.steps[i], rel) : CHROM[rel]; };
+  const tgPick = (sc) => { const all = charOf(sc); return prefs.tsel === "all" ? all : all[+prefs.tsel] !== undefined ? [all[+prefs.tsel]] : all.slice(0, 1); };
+  const isTarget = (m, n) => !!(m && m.target && m.target.indexOf((((n.m - m.pc) % 12) + 12) % 12) >= 0);
   function makeMelody() {
     const seed = (Math.floor(Math.random() * 2147483646) + 1), over = prefs.kind === "chords";
-    let pc, sc, g, prog = null;
+    let pc, sc, g, prog = null, tg = [];
     if (over) {
       prog = ui.prog;
       if (!prog || !prog.bars.length || prog.errors.length) { ui.err = prog && prog.errors.length ? prog.errors[0] : "Add chords"; renderChords(); return null; }
       ui.err = "";
       const [w, f, l, bo] = progWeights(prog), km = resolveKM(w, f, l, bo); pc = km.pc; sc = km.sc;
-      g = MelodyGen.generateOver({ pc: pc, semis: sc.semis, tl: Ch.timeline(prog), rep: prefs.rep, rhythm: prefs.rhythm, motion: prefs.motion, range: +prefs.range, endRoot: prefs.endRoot, seed: seed });
+      tg = prefs.target ? tgPick(sc) : [];
+      g = MelodyGen.generateOver({ pc: pc, semis: sc.semis, tl: Ch.timeline(prog), rep: prefs.rep, rhythm: prefs.rhythm, motion: prefs.motion, range: +prefs.range, endRoot: prefs.endRoot, seed: seed, target: tg });
     } else {
       pc = prefs.key === "r" ? Math.floor(Math.random() * 12) : +prefs.key;
       sc = prefs.mode === "r" ? SCALES[Math.floor(Math.random() * SCALES.length)] : SCALE_BY[prefs.mode];
-      g = MelodyGen.generate({ pc: pc, semis: sc.semis, len: prefs.len, rhythm: prefs.rhythm, motion: prefs.motion, range: +prefs.range, startChord: prefs.startChord, endRoot: prefs.endRoot, seed: seed });
+      tg = prefs.target ? tgPick(sc) : [];
+      g = MelodyGen.generate({ pc: pc, semis: sc.semis, len: prefs.len, rhythm: prefs.rhythm, motion: prefs.motion, range: +prefs.range, startChord: prefs.startChord, endRoot: prefs.endRoot, seed: seed, target: tg });
     }
-    const mel = { id: "m" + Date.now().toString(36) + seed.toString(36), pc: pc, scale: sc.id, name: keyName(pc, sc) + " " + sc.name + " · " + (over ? (prog.bars.length * prefs.rep) + " bars" : prefs.len),
+    const mel = { id: "m" + Date.now().toString(36) + seed.toString(36), pc: pc, scale: sc.id, name: keyName(pc, sc) + " " + sc.name + (tg.length ? " · " + tg.map((r) => tgLabel(sc, r)).join("/") : "") + " · " + (over ? (prog.bars.length * prefs.rep) + " bars" : prefs.len),
       len: g.notes.length, rhythm: prefs.rhythm, motion: prefs.motion, range: prefs.range, tempo: prefs.tempo, seed: seed, src: "gen",
       notes: g.notes, beats: g.beats, oct: 0, done: {}, at: Date.now() };
     if (over) { mel.prog = { text: prog.text }; mel.over = overText(prog); }
+    if (tg.length) mel.target = tg;
     return mel;
   }
 
@@ -465,7 +475,7 @@
 
   /* ---------- the page ---------- */
   const view = $("view");
-  const ui = { neck: false, lib: false, tab: "saved", pos: [], sel: 0, played: false, ana: false, yours: false, prog: null, err: "", edit: false, esel: -1, ai: {}, rec: null, yerr: "", aiBusy: false, nv: "m", hopen: true, learn: false, lt: "", exOn: "", exCap: "", links: {} };
+  const ui = { neck: false, lib: false, tab: "saved", pos: [], sel: 0, played: false, ana: false, yours: false, prog: null, err: "", edit: false, esel: -1, ai: {}, rec: null, yerr: "", aiBusy: false, nv: "m", sf: "", hopen: true, learn: false, lt: "", exOn: "", exCap: "", links: {} };
   const ICON = {
     chev: '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg>',
     star: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="m12 3.5 2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9l-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z"/></svg>',
@@ -500,7 +510,7 @@
       const hv = hvoice(), lab = (inf) => (prefs.show === "degrees" ? inf.deg : prefs.show === "notes" ? inf.name : '<i class="dot"></i>');
       chips = cur.notes.map((n, k) => {
         const inf = noteInfo(cur, n), s = slotOf(cur, k);
-        const chip = '<button type="button" class="nchip ' + inf.cls + (inf.alt ? " alt" : "") + (ui.edit && ui.esel === k ? " sel" : "") + '" data-k="' + k + '" style="--s:' + s + '" aria-label="Note ' + (k + 1) + '">' + lab(inf) + "</button>";
+        const chip = '<button type="button" class="nchip ' + inf.cls + (inf.alt ? " alt" : "") + (isTarget(cur, n) ? " tg" : "") + (ui.edit && ui.esel === k ? " sel" : "") + '" data-k="' + k + '" style="--s:' + s + '" aria-label="Note ' + (k + 1) + '">' + lab(inf) + "</button>";
         if (!hv) return chip;
         const end = k < cur.notes.length - 1 ? cur.notes[k + 1].t : 1e9;
         const under = hv.notes.map((h, j) => ({ h: h, j: j })).filter((x) => x.h.t >= n.t - 1e-6 && x.h.t < end - 1e-6 && (k > 0 || x.h.t >= 0)).map((x) => {
@@ -570,8 +580,20 @@
       fld("Range", seg(RANGES, "range", prefs.range, "Range in octaves")) +
       fld("Sound", seg(SOUNDS, "sound", prefs.sound, "Sound")) +
       '<div class="fld"><label class="lbl" for="s-tempo">Tempo</label><div style="display:flex;align-items:center;gap:.5rem"><input type="range" id="s-tempo" min="40" max="200" step="1" value="' + prefs.tempo + '" aria-label="Tempo"><b class="lbl" id="s-tempo-v" style="min-width:2.25rem;text-align:right;color:var(--text);font-size:.9375rem">' + prefs.tempo + "</b></div></div>" +
-      '<div class="tgl">' + (ch ? "" : tog("startChord", "Chord start", prefs.startChord)) + tog("endRoot", "End on 1", prefs.endRoot) + tog("drone", "Drone", prefs.drone) + tog("countIn", "Count-in", prefs.countIn) + "</div>";
+      '<div class="tgl">' + (ch ? "" : tog("startChord", "Chord start", prefs.startChord)) + tog("endRoot", "End on 1", prefs.endRoot) + '<span id="s-target">' + targetHtml() + "</span>" + tog("drone", "Drone", prefs.drone) + tog("countIn", "Count-in", prefs.countIn) + "</div>" + '<div class="chips" id="s-tsel">' + tselHtml() + "</div>";
   }
+  function targetHtml() {
+    const sc = prefs.mode === "r" ? null : SCALE_BY[prefs.mode], all = charOf(sc);
+    if (sc && !all.length) return "";
+    return tog("target", "Target" + (sc && all.length === 1 ? " " + tgLabel(sc, all[0]) : ""), prefs.target);
+  }
+  function tselHtml() {
+    const sc = prefs.mode === "r" ? null : SCALE_BY[prefs.mode], all = charOf(sc);
+    if (!prefs.target || !sc || all.length < 2) return "";
+    const chip = (v, t) => '<button type="button" class="chip" data-tsel="' + v + '" aria-pressed="' + (prefs.tsel === v) + '">' + t + "</button>";
+    return '<span class="lbl">Aim at</span>' + all.map((r, i) => chip(String(i), tgLabel(sc, r))).join("") + chip("all", all.length === 2 ? "Both" : "All");
+  }
+  function renderTarget() { const a = $("s-target"), b = $("s-tsel"); if (a) a.innerHTML = targetHtml(); if (b) b.innerHTML = tselHtml(); }
 
   /* chords */
   const PH = { type: "| Am7 | D7 | Gmaj7 Em7 | Cmaj7 |", roman: "| ii | V | I | vi |" };
@@ -768,7 +790,7 @@
         sl("Ending", S.end.text) + S.tension.map((t) => sl("Tension", t.text)).join("") + "</div>";
       html += '<div class="arows">' + an.rows.map((r) => {
         const inf = noteInfo(cur, r);
-        return '<div class="arow" data-role="' + r.role + '"><span class="an">' + (r.k + 1) + '</span><div class="ab"><div class="l1"><b>' + esc(inf.name) + '</b><span class="dg">' + esc(r.deg) + "</span>" + (r.chord ? '<span class="ov">' + esc(r.chord) + " · " + esc(r.ivl) + "</span>" : "") + '</div><div class="l2"><span class="rl">' + esc(r.nct || ROLE[r.role]) + (r.role === "ct" && !r.inKey ? " · outside key" : "") + (r.avoid ? " · avoid" : "") + "</span> · bar " + r.bar + " beat " + r.beat + (r.strong ? " ●" : "") + " · " + esc(moveText(r.move)) + "</div></div></div>";
+        return '<div class="arow" data-role="' + r.role + '"><span class="an">' + (r.k + 1) + '</span><div class="ab"><div class="l1"><b>' + esc(inf.name) + '</b><span class="dg">' + esc(r.deg) + "</span>" + (r.chord ? '<span class="ov">' + esc(r.chord) + " · " + esc(r.ivl) + "</span>" : "") + '</div><div class="l2"><span class="rl">' + (isTarget(cur, r) ? "target · " : "") + esc(r.nct || ROLE[r.role]) + (r.role === "ct" && !r.inKey ? " · outside key" : "") + (r.avoid ? " · avoid" : "") + "</span> · bar " + r.bar + " beat " + r.beat + (r.strong ? " ●" : "") + " · " + esc(moveText(r.move)) + "</div></div></div>";
       }).join("") + "</div>";
       html += renderHarmAna();
       if (window.MusicAI && MusicAI.has()) html += '<div class="ctl"><button type="button" class="btn quiet" data-a="ask"' + (ui.aiBusy ? " disabled" : "") + ">" + (ui.aiBusy ? "Asking…" : "Ask Claude") + "</button></div>" + (ui.ai[cur.id] ? '<div class="aians">' + esc(ui.ai[cur.id]) + "</div>" : "");
@@ -838,12 +860,18 @@
 
   /* saved and recent */
   function renderLib() {
-    const el = $("lib-card"), list = ui.tab === "saved" ? saved : recent;
+    const el = $("lib-card"), base = ui.tab === "saved" ? saved : recent;
+    const counts = {}; saved.forEach((m) => { counts[m.scale] = (counts[m.scale] || 0) + 1; });
+    if (ui.sf && !counts[ui.sf]) ui.sf = "";
+    const list = ui.tab === "saved" && ui.sf ? base.filter((m) => m.scale === ui.sf) : base;
     let html = '<button type="button" class="hd" data-a="lib" aria-expanded="' + ui.lib + '"><span class="t">Saved</span><span class="n">' + (saved.length || "") + "</span>" + ICON.chev + "</button>";
     if (ui.lib) {
       html += '<div class="seg" role="group" aria-label="List"><button type="button" class="sg" data-tab="saved" aria-pressed="' + (ui.tab === "saved") + '">Saved</button><button type="button" class="sg" data-tab="recent" aria-pressed="' + (ui.tab === "recent") + '">Recent</button></div>';
-      html += list.length ? '<div class="rows">' + list.map((m, i) => '<div class="mrow"><button type="button" class="open" data-load="' + i + '"><span class="nm">' + esc(m.name) + '</span><span class="meta">' + esc((m.over ? "over " + m.over + " · " : "") + (m.rhythm ? (RHYTHMS.filter((r) => r[0] === m.rhythm)[0] || ["", ""])[1] + " · " : "") + m.tempo + " bpm" + (m.oct ? " · " + octSign(m.oct) : "") + (m.harm ? " · + " + ((HKINDS.filter((x) => x[0] === m.harm.kind)[0] || ["", ""])[1]).toLowerCase() : "")) + "</span></button>" +
-        (ui.tab === "saved" ? '<button type="button" class="del" data-del="' + i + '" aria-label="Delete">' + ICON.x + "</button>" : "") + "</div>").join("") + "</div>"
+      const ids = Object.keys(counts);
+      if (ui.tab === "saved" && ids.length > 1) html += '<div class="chips" role="group" aria-label="Filter by scale"><button type="button" class="chip" data-sf="" aria-pressed="' + !ui.sf + '">All ' + saved.length + "</button>" +
+        ids.sort((a, b) => counts[b] - counts[a] || (SCALE_BY[a] ? SCALE_BY[a].name : a).localeCompare(SCALE_BY[b] ? SCALE_BY[b].name : b)).map((id) => '<button type="button" class="chip" data-sf="' + id + '" aria-pressed="' + (ui.sf === id) + '">' + esc(SCALE_BY[id] ? SCALE_BY[id].name : id) + " " + counts[id] + "</button>").join("") + "</div>";
+      html += list.length ? '<div class="rows">' + list.map((m) => { const i = base.indexOf(m); return '<div class="mrow"><button type="button" class="open" data-load="' + i + '"><span class="nm">' + esc(m.name) + '</span><span class="meta">' + esc((m.over ? "over " + m.over + " · " : "") + (m.rhythm ? (RHYTHMS.filter((r) => r[0] === m.rhythm)[0] || ["", ""])[1] + " · " : "") + m.tempo + " bpm" + (m.oct ? " · " + octSign(m.oct) : "") + (m.harm ? " · + " + ((HKINDS.filter((x) => x[0] === m.harm.kind)[0] || ["", ""])[1]).toLowerCase() : "")) + "</span></button>" +
+        (ui.tab === "saved" ? '<button type="button" class="del" data-del="' + i + '" aria-label="Delete">' + ICON.x + "</button>" : "") + "</div>"; }).join("") + "</div>"
         : '<div class="none">—</div>';
     }
     el.innerHTML = html;
@@ -904,6 +932,8 @@
     else if (a === "learn") { ui.learn = !ui.learn; renderLearn(); const t = MelodyLearn.TOPICS.filter((x) => x.id === ui.lt)[0]; if (ui.learn && t) loadLinks(t); }
     else if (b.dataset.lt) { ui.lt = ui.lt === b.dataset.lt ? "" : b.dataset.lt; renderLearn(); const t = MelodyLearn.TOPICS.filter((x) => x.id === ui.lt)[0]; if (t) loadLinks(t); }
     else if (b.dataset.ex) { const p = b.dataset.ex.split(":"); playExample(+p[0], +p[1]); }
+    else if (b.dataset.tsel) { prefs.tsel = b.dataset.tsel; savePrefs(); renderTarget(); }
+    else if (b.dataset.sf !== undefined) { ui.sf = b.dataset.sf; renderLib(); }
     else if (b.dataset.mix) {
       const k = b.dataset.mix;
       if (k === "mm" || k === "hm") prefs[k] = !prefs[k]; else prefs.solo = prefs.solo === k[1] ? "" : k[1];
@@ -938,6 +968,7 @@
       const k = b.dataset.tog; prefs[k] = !prefs[k]; savePrefs();
       b.setAttribute("aria-pressed", String(prefs[k]));
       if (k === "loop") Play.loopChanged();
+      if (k === "target") renderTarget();
       if (k === "comp" && Play.playing()) Play.start();
       if (k === "drone" && Play.playing()) { if (prefs.drone) Snd.startDrone(cur.pc); else Snd.stopDrone(); }
     } else if (b.dataset.pos !== undefined) { ui.sel = +b.dataset.pos; renderNeck(); }
@@ -951,7 +982,7 @@
     if (s === "key" || s === "mode") {
       prefs[s] = e.target.value; prefs[s === "key" ? "keyTouched" : "modeTouched"] = true; prefs = cleanPrefs(prefs); savePrefs();
       if (prefs.kind === "chords") updateChordView(false);
-      if (s === "mode") { const k = $("s-key"); if (k) k.innerHTML = keyOptions(); }
+      if (s === "mode") { const k = $("s-key"); if (k) k.innerHTML = keyOptions(); prefs.tsel = "0"; savePrefs(); renderTarget(); }
       if (!cur) renderPlayer();
     }
   });
