@@ -325,7 +325,7 @@
     });
     return '<svg class="neck" viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="Fretboard">' + g + "</svg>";
   }
-  const octLabel = (o) => o === 0 ? "Heard" : (o > 0 ? "Oct ↑" : "Oct ↓") + (Math.abs(o) > 1 ? Math.abs(o) : "");
+  const octLabel = (o) => o === 0 ? "Original" : (o > 0 ? "Oct ↑" : "Oct ↓") + (Math.abs(o) > 1 ? Math.abs(o) : "");
   const octSign = (o) => o === 0 ? "0" : (o > 0 ? "+" : "−") + Math.abs(o);
   function guitarRange() {
     const ms = cur.notes.map((n) => n.m), lo = Math.min.apply(null, ms), hi = Math.max.apply(null, ms);
