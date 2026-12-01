@@ -28,6 +28,8 @@
     school: '<path d="m12 4.5 10 4.5-10 4.5L2 9z"/><path d="M6.5 11v4.5c0 1.5 2.5 3 5.5 3s5.5-1.5 5.5-3V11"/><path d="M22 9v5.5"/>',
     // Ear Training: an ear
     ear: '<path d="M7 9.5a5 5 0 0 1 10 0c0 2.8-2 4-3 5.2s-1 2.3-1.6 3.3A2.8 2.8 0 0 1 7.5 17"/><path d="M10 10a2 2 0 0 1 4 0c0 1.2-1.2 1.6-1.6 2.6"/>',
+    // Melody: a short rising line of notes
+    melody: '<circle cx="4.5" cy="17.5" r="1.9"/><circle cx="9.5" cy="11.5" r="1.9"/><circle cx="14.5" cy="14.5" r="1.9"/><circle cx="19.5" cy="6" r="1.9"/><path d="M5.7 16 8.3 13M11.1 12.5l1.8 1M15.5 12.9l3-5"/>',
     // Tuner: a gauge with its needle
     tuner: '<path d="M3.5 16.5a8.5 8.5 0 0 1 17 0"/><path d="M12 5.5V8M5.2 9.7l1.6 1.6M18.8 9.7l-1.6 1.6"/><path d="m12 16.5 3.2-5.5"/><circle cx="12" cy="16.5" r="1.5"/><path d="M5 20h14"/>',
     // Metronome: the body and its arm

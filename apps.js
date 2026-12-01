@@ -15,7 +15,7 @@
    See README.md for what an app's own page needs (home button, shared
    install and offline files). */
 self.MUSIC = {
-  version: "1.53.0",
+  version: "1.54.0",
   // Files more than one app uses. Kept available offline like everything else.
   shared: ["shared/theory.js", "shared/icons.js", "shared/feelings.js", "shared/account.js", "shared/ai.js", "shared/assistant.js", "shared/settings.js", "shared/log.js", "shared/timer.js", "shared/tabbar.js", "shared/cloud-config.js", "shared/cloud.js", "shared/vendor/supabase.js", "shared/vendor/marked.min.js"],
   // The home screen's own tabs along the bottom, besides Home itself (the bar is shared/tabbar.js: Home,
@@ -30,7 +30,7 @@ self.MUSIC = {
   // another tab. Within a section, tiles follow its "order" (ids of apps and shortcuts); any it
   // leaves out follow, in the order below.
   sections: [
-    { id: "apps", name: "Apps", order: ["looper", "playalong", "note-cards", "ear", "scratchpad", "barline"] },
+    { id: "apps", name: "Apps", order: ["looper", "playalong", "note-cards", "ear", "melody", "scratchpad", "barline"] },
     { id: "practice", name: "Tools" },
     { id: "songs", name: "Songs", tab: "library", order: ["originals", "covers"] },
     { id: "reference", name: "Reference", tab: "library", order: ["circle", "modes", "chords", "arps", "chains", "drills", "files"] }
@@ -145,6 +145,16 @@ self.MUSIC = {
       icon: "icon-192.png",
       sync: { at: "ear:syncedAt" },
       files: ["index.html", "app.js", "app.css", "icon.svg", "icon-192.png"]
+    },
+    {
+      id: "melody",
+      section: "apps",
+      name: "Melody",
+      about: "A melody in any key and mode to hear, then play back in one position after another",
+      color: "#2C7BD6",
+      icon: "icon-192.png",
+      // Sound comes from Transcribe's sample packs (../playalong/samples.js and samples/*.bin), which Transcribe's own entry already saves offline.
+      files: ["index.html", "app.js", "gen.js", "app.css", "icon.svg", "icon-192.png"]
     },
     {
       id: "tuner",

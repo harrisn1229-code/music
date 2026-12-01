@@ -18,6 +18,7 @@ Live at <https://harrisn1229-code.github.io/music/> (GitHub Pages, deployed from
 | Note Cards | `note-cards/` | Flashcards for modes, arpeggios, triads and 7th chords, plus scale degrees, intervals and progressions on the neck |
 | Library | `library/` | No tile of its own: its shelves (Modes, Chords, Arpeggios, Chains, Drills, My files) are each a line in the Library tab's menu |
 | School | `school/` | The curriculum and your progress: classes, lessons, quizzes and tests |
+| Melody | `melody/` | A melody in any key and mode to hear, then play back in one position after another |
 | Ear Training | `ear/` | Scale degrees over a drone: degrees, melodies, singing and hands-free listening |
 | Tuner | `tuner/` | Microphone tuner for guitar, bass and ukulele, with reference tones |
 | Metronome | `metronome/` | Click with accents, subdivisions, swing, speed trainer, gap click, presets, and Library's drills to practise with it |
@@ -56,6 +57,7 @@ barline/               Barline, self-contained
 note-cards/            Note Cards (reads shared/theory.js)
 library/               Library (reads shared/theory.js; chains.json is built from the vault)
 ear/                   Ear Training (index.html, app.js, app.css; synthesizes all its sound)
+melody/                Melody (index.html, app.js, app.css; gen.js makes the melodies and the guitar positions; sound from playalong/samples.js)
 tuner/                 Tuner (index.html, app.js, app.css; pitch detection in the browser)
 metronome/             Metronome (index.html, app.js, app.css; look-ahead Web Audio scheduler; drills.js reads Library's drills)
 timer/                 Timer (index.html, app.js, app.css; the timing itself is shared/timer.js)
@@ -361,6 +363,23 @@ Mixing, Songwriting, Guitar, Bass, Piano, or your own), picked from a row of chi
 - Settings (`timer:prefs:v1`): pomodoro lengths and rounds, starting breaks / focus on their own,
   sound, keep the screen on (on by default, so a phone on the stand chimes), notifications, and the
   activity list. Tapping the time when stopped types its minutes.
+
+## Melody
+
+Melody (`melody/`) makes a short melody in a key and scale, plays it, and shows where it sits on the neck, for the exercise
+of hearing a line and then playing it on guitar in one position, another position, another octave.
+
+- Settings (kept in `melody:prefs`): key and scale (every entry of `MODES` and `SCALES` in `shared/theory.js`, or Random for either, re-rolled on each New),
+  length (4 to 16 notes), rhythm (Even, Eighths, Mixed; always whole bars of 4/4), motion (Steps, Mixed, Leaps), range (1, 1½, 2 octaves, inside E3 to E5),
+  tempo, sound (Guitar, Piano, Synth), and Chord start, End on 1, Drone, Count-in and Loop. Loop plays the melody, then a silent bar of the same length to echo it, and repeats.
+- `gen.js` is pure (it also runs in node): `MelodyGen.generate({pc, semis, len, rhythm, motion, range, startChord, endRoot, seed})` walks the scale with weighted step sizes,
+  never more than two equal notes in a row, a step back after a leap, no long leap into the last note. `MelodyGen.positions(midis)` lists the four-fret windows (frets 0 to 15, standard tuning)
+  where every note fits, with a string and fret for each note.
+- Notes are shown as chips, one per note and as wide as its slot, lit as they play: Hidden (dots), Degrees or Notes. Tapping a chip plays that note. Slow replays at 60% tempo.
+- Neck (collapsed): position chips, the fretboard with the notes numbered in order (1, 3, 5 and 7 coloured like Library), Octave ↓ / ↑ (moves the melody 12 semitones when it stays on the neck, and replays),
+  and a Played in checklist of ticks per position and octave version. The ticks reset on New.
+- A star saves the melody (settings and the explicit notes) under `melody:saved`; Saved lists them and the last 20 generated (`melody:recent`). The current melody is `melody:current`.
+- Sound comes from Transcribe's sample packs (`playalong/samples.js`), with a small synth until a pack has loaded. Practice Log: `MusicLog.playing("melody")` while it sounds, `MusicLog.event("melody")` for each new melody.
 
 ## Metronome drills
 
