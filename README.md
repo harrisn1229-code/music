@@ -376,6 +376,10 @@ of hearing a line and then playing it on guitar in one position, another positio
   never more than two equal notes in a row, a step back after a leap, no long leap into the last note. `MelodyGen.positions(midis)` lists the four-fret windows (frets 0 to 15, standard tuning)
   where every note fits, with a string and fret for each note.
 - Notes are shown as chips, one per note and as wide as its slot, lit as they play: Hidden (dots), Degrees or Notes. Tapping a chip plays that note. Slow replays at 60% tempo.
+- Sound: the guitar and piano sample packs (Transcribe's `PASamples`) get a per-instrument boost (guitar ×5, piano ×7) so they play as loud as the synth.
+  An iPhone can leave the audio context stuck (suspended or interrupted after the lock screen, another app or a call, or "running" with a frozen clock);
+  any tap that needs sound (Play, Replay, New, Random, a chip, a Learn example) checks, and a stuck context is closed and a fresh one made inside that tap.
+  Notes, clicks and the drone never replace it mid-phrase.
 - Neck (collapsed): position chips, the fretboard with the notes numbered in order (1, 3, 5 and 7 coloured like Library), Octave ↓ / ↑ (moves the melody 12 semitones when it stays on the neck, and replays),
   and a Played in checklist of ticks per position and octave version. The ticks reset on New.
 - A star saves the melody (settings and the explicit notes) under `melody:saved`; Saved lists them and the last 20 generated (`melody:recent`). The current melody is `melody:current`.

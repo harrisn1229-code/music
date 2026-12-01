@@ -208,25 +208,53 @@
   /* ---------- sound ---------- */
   const compInst = () => (prefs.sound === "piano" ? "guitar" : "piano");
   const Snd = (function () {
-    let ctx = null, master, noteBus, clickBus, droneBus, drone = null;
+    let ctx = null, master, noteBus, clickBus, droneBus, drone = null, beat = null, fresh = false, born = 0;
     const hz = (m) => 440 * Math.pow(2, (m - 69) / 12);
-    function ensure() {
+    /* iPhones can leave an audio context stuck: "interrupted" or "suspended" after the screen locks,
+       another app plays or a call comes in, or "running" with its clock frozen. resume() doesn't
+       always bring it back, and a restart of the app did. So whenever a tap needs sound and the
+       context isn't plainly running, it is closed and a fresh one made inside that tap. */
+    function stuck() {
+      if (fresh) return true;
+      if (performance.now() - born < 2000) return false;      // a new one may still be starting up
+      if (ctx.state !== "running") return true;
+      if (beat) {
+        const wall = (performance.now() - beat.w) / 1000, clock = ctx.currentTime - beat.t;
+        if (wall > 1.5 && clock < 0.05) return true;           // says running, clock hasn't moved
+      }
+      return false;
+    }
+    function drop() {
+      if (Play.playing()) Play.stop();
+      const old = ctx;
+      ctx = null; drone = null; beat = null; fresh = false;
+      if (old.state !== "closed") { try { const p = old.close(); if (p && p.catch) p.catch(() => {}); } catch (e) {} }
+    }
+    function build(AC) {
+      try { if (navigator.audioSession) navigator.audioSession.type = "playback"; } catch (e) {}   // plays through an iPhone's silent switch
+      ctx = new AC(); born = performance.now();
+      const comp = ctx.createDynamicsCompressor(); comp.threshold.value = -14; comp.ratio.value = 4;
+      master = ctx.createGain(); master.gain.value = 0.9; master.connect(comp); comp.connect(ctx.destination);
+      noteBus = ctx.createGain(); noteBus.connect(master);
+      clickBus = ctx.createGain(); clickBus.gain.value = 0.5; clickBus.connect(master);
+      droneBus = ctx.createGain(); droneBus.gain.value = 0.15; droneBus.connect(master);
+      try { const s = ctx.createBufferSource(); s.buffer = ctx.createBuffer(1, 1, ctx.sampleRate); s.connect(ctx.destination); s.start(0); } catch (e) {}
+      if (ctx.state !== "running") { try { const p = ctx.resume(); if (p && p.catch) p.catch(() => {}); } catch (e) {} }
+    }
+    // check: a tap that needs sound (Play, New, a chip, an example) — the only time a stuck context is replaced.
+    // Notes, clicks and the drone call it with check false, so nothing is torn down mid-phrase.
+    function ensure(check) {
       const AC = window.AudioContext || window.webkitAudioContext;
       if (!AC) return null;
-      if (!ctx) {
-        try { if (navigator.audioSession) navigator.audioSession.type = "playback"; } catch (e) {}   // plays through an iPhone's silent switch
-        ctx = new AC();
-        const comp = ctx.createDynamicsCompressor(); comp.threshold.value = -14; comp.ratio.value = 4;
-        master = ctx.createGain(); master.gain.value = 0.9; master.connect(comp); comp.connect(ctx.destination);
-        noteBus = ctx.createGain(); noteBus.connect(master);
-        clickBus = ctx.createGain(); clickBus.gain.value = 0.5; clickBus.connect(master);
-        droneBus = ctx.createGain(); droneBus.gain.value = 0.15; droneBus.connect(master);
-        try { const s = ctx.createBufferSource(); s.buffer = ctx.createBuffer(1, 1, ctx.sampleRate); s.connect(ctx.destination); s.start(0); } catch (e) {}
-      }
-      if (ctx.state !== "running") { try { const p = ctx.resume(); if (p && p.catch) p.catch(() => {}); } catch (e) {} }
+      if (ctx && check !== false && stuck()) drop();
+      if (!ctx) build(AC);
+      else if (ctx.state !== "running") { try { const p = ctx.resume(); if (p && p.catch) p.catch(() => {}); } catch (e) {} }
+      if (check !== false) beat = { w: performance.now(), t: ctx.currentTime };
       load(prefs.sound); load(prefs.hsound); load(compInst());
       return ctx;
     }
+    // Back from the lock screen or another app: if sound was cut off, start fresh on the next tap.
+    document.addEventListener("visibilitychange", () => { if (!document.hidden && ctx && ctx.state !== "running") fresh = true; });
     // The sample packs are recorded far quieter than the synth (about 14 dB, measured), so they get
     // their own boost before the note bus; without it a melody went near-silent once a pack loaded.
     const SMP_GAIN = { guitar: 5, piano: 7 };
@@ -235,7 +263,8 @@
       if (!map[inst]) { const g = ctx.createGain(); g.gain.value = SMP_GAIN[inst] || 5; g.connect(noteBus); map[inst] = g; }
       return map[inst];
     }
-    function load(name) { if (ctx && name !== "synth" && window.PASamples && !PASamples.ready(name)) { try { PASamples.load(ctx, name).catch(() => {}); } catch (e) {} } }
+    // Per context: PASamples.load is a no-op once a pack is in for this context (ready() is global, so not used here).
+    function load(name) { if (ctx && name !== "synth" && window.PASamples) { try { PASamples.load(ctx, name).catch(() => {}); } catch (e) {} } }
     function synth(midi, at, dur, vel, keys) {
       const f = hz(midi), out = ctx.createGain(), end = at + (keys ? Math.max(dur, 0.9) + 0.6 : Math.min(dur + 0.2, 2.2) + 0.2);
       out.connect(noteBus);
@@ -253,9 +282,9 @@
     }
     /* One note at ctx time `at`. A sample pack when it is loaded, else the synth (guitar plucks, piano rings). */
     function note(midi, at, dur, vel, inst) {
-      if (!ensure()) return;
+      if (!ensure(false)) return;
       at = Math.max(at, ctx.currentTime);
-      if (inst !== "synth" && window.PASamples && PASamples.ready(inst)) { try { if (PASamples.play(ctx, smpIn(inst), inst, midi, at, dur, vel)) return; } catch (e) {} }
+      if (inst !== "synth" && window.PASamples) { try { if (PASamples.play(ctx, smpIn(inst), inst, midi, at, dur, vel)) return; } catch (e) {} }
       synth(midi, at, dur, vel, inst === "piano");
     }
     /* A quiet block chord: the bass, then the chord tones close above it, a hair apart. */
@@ -265,14 +294,14 @@
       v.notes.forEach((m, i) => note(m, at + 0.012 * (i + 1), dur, 0.26, inst));
     }
     function click(at, accent) {
-      if (!ensure()) return;
+      if (!ensure(false)) return;
       const o = ctx.createOscillator(), g = ctx.createGain();
       o.type = "square"; o.frequency.value = accent ? 1500 : 1000;
       g.gain.setValueAtTime(0.0001, at); g.gain.linearRampToValueAtTime(accent ? 0.5 : 0.32, at + 0.002); g.gain.exponentialRampToValueAtTime(0.0001, at + 0.05);
       o.connect(g); g.connect(clickBus); o.start(at); o.stop(at + 0.07);
     }
     function startDrone(pc) {
-      if (!ensure() || drone) return;
+      if (!ensure(false) || drone) return;
       const t = ctx.currentTime, b = 36 + pc;
       const env = ctx.createGain(); env.gain.setValueAtTime(0.0001, t); env.gain.linearRampToValueAtTime(1, t + 0.8);
       const lp = ctx.createBiquadFilter(); lp.type = "lowpass"; lp.frequency.value = 520; lp.Q.value = 0.4; lp.connect(env); env.connect(droneBus);
