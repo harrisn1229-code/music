@@ -217,6 +217,14 @@
       load(prefs.sound); load(prefs.hsound); load(compInst());
       return ctx;
     }
+    // The sample packs are recorded far quieter than the synth (about 14 dB, measured), so they get
+    // their own boost before the note bus; without it a melody went near-silent once a pack loaded.
+    const SMP_GAIN = { guitar: 5, piano: 7 };
+    function smpIn(inst) {
+      const map = noteBus.smp || (noteBus.smp = {});
+      if (!map[inst]) { const g = ctx.createGain(); g.gain.value = SMP_GAIN[inst] || 5; g.connect(noteBus); map[inst] = g; }
+      return map[inst];
+    }
     function load(name) { if (ctx && name !== "synth" && window.PASamples && !PASamples.ready(name)) { try { PASamples.load(ctx, name).catch(() => {}); } catch (e) {} } }
     function synth(midi, at, dur, vel, keys) {
       const f = hz(midi), out = ctx.createGain(), end = at + (keys ? Math.max(dur, 0.9) + 0.6 : Math.min(dur + 0.2, 2.2) + 0.2);
@@ -237,7 +245,7 @@
     function note(midi, at, dur, vel, inst) {
       if (!ensure()) return;
       at = Math.max(at, ctx.currentTime);
-      if (inst !== "synth" && window.PASamples && PASamples.ready(inst)) { try { if (PASamples.play(ctx, noteBus, inst, midi, at, dur, vel)) return; } catch (e) {} }
+      if (inst !== "synth" && window.PASamples && PASamples.ready(inst)) { try { if (PASamples.play(ctx, smpIn(inst), inst, midi, at, dur, vel)) return; } catch (e) {} }
       synth(midi, at, dur, vel, inst === "piano");
     }
     /* A quiet block chord: the bass, then the chord tones close above it, a hair apart. */
