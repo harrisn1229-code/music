@@ -156,6 +156,24 @@
   }
   const progWeights = (prog) => { const tl = Ch.timeline(prog); return [Ch.chordWeights(prog), tl[0].chord.root, tl[tl.length - 1].chord.root, Ch.cadenceBonus(prog)]; };
 
+  /* Random: re-roll the settings (not tempo, sounds, toggles or display), then make and play a melody like New. */
+  const PROGS = [
+    { m: "ionian", t: "| I | V | vi | IV |" }, { m: "ionian", t: "| I | vi | IV | V |" }, { m: "ionian", t: "| ii | V | I | I |" }, { m: "ionian", t: "| I | IV | V | IV |" },
+    { m: "ionian", t: "| vi | IV | I | V |" }, { m: "ionian", t: "| I | vi | ii | V |" }, { m: "mixolydian", t: "| I7 | I7 | I7 | I7 | IV7 | IV7 | I7 | I7 | V7 | IV7 | I7 | V7 |" },
+    { m: "aeolian", t: "| i | bVII | bVI | bVII |" }, { m: "aeolian", t: "| i | iv | v | i |" }, { m: "aeolian", t: "| i | bVI | bIII | bVII |" }, { m: "aeolian", t: "| ii° | V | i | i |" },
+    { m: "dorian", t: "| i | IV | i | IV |" }, { m: "mixolydian", t: "| I | bVII | IV | I |" }];
+  const rnd = (list) => list[Math.floor(Math.random() * list.length)];
+  function randomize() {
+    prefs.key = String(Math.floor(Math.random() * 12));
+    prefs.rhythm = rnd(RHYTHMS)[0]; prefs.motion = rnd(MOTIONS)[0]; prefs.range = rnd(RANGES)[0];
+    if (prefs.kind === "chords") { const pr = rnd(PROGS); prefs.mode = pr.m; prefs.src = "roman"; prefs.romanText = pr.t; ui.err = ""; }
+    else { prefs.mode = rnd(SCALES).id; prefs.len = rnd(LENS); }
+    if (prefs.hkind !== "off") { prefs.hkind = rnd(["3rds", "6ths", "cp", "chords"]); prefs.hpos = rnd(["above", "below"]); prefs.hsp = 1 + Math.floor(Math.random() * 5); }
+    prefs = cleanPrefs(prefs); savePrefs();
+    renderSettings(); renderChords(); renderHarm();
+    if (prefs.kind === "chords") updateChordView(false);
+    const m = makeMelody(); if (m) setCur(m);
+  }
   function makeMelody() {
     const seed = (Math.floor(Math.random() * 2147483646) + 1), over = prefs.kind === "chords";
     let pc, sc, g, prog = null;
@@ -446,7 +464,8 @@
     x: '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg>',
     play: '<svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M6 3.8v12.4L16.2 10z"/></svg>',
     stop: '<svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><rect x="4.5" y="4.5" width="11" height="11" rx="1.5"/></svg>',
-    new: '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg>'
+    new: '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg>',
+    dice: '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="14" height="14" rx="3.5"/><circle cx="7.2" cy="7.2" r=".6" fill="currentColor"/><circle cx="12.8" cy="12.8" r=".6" fill="currentColor"/><circle cx="12.8" cy="7.2" r=".6" fill="currentColor"/><circle cx="7.2" cy="12.8" r=".6" fill="currentColor"/></svg>'
   };
   const seg = (items, sel, cur2, name) => '<div class="seg" role="group" aria-label="' + name + '">' + items.map((x) => '<button type="button" class="sg" data-sel="' + sel + '" data-v="' + x[0] + '" aria-pressed="' + (String(cur2) === String(x[0])) + '">' + x[1] + "</button>").join("") + "</div>";
   const fld = (label, body) => '<div class="fld"><span class="lbl">' + label + "</span>" + body + "</div>";
@@ -491,7 +510,8 @@
       (cur && cur.src === "yours" && ui.edit && ui.esel >= 0 ? '<div class="ed"><button type="button" class="chip" data-ed="-1" aria-label="Semitone down">−1</button><button type="button" class="chip" data-ed="1" aria-label="Semitone up">+1</button><button type="button" class="chip" data-ed="short">Shorter</button><button type="button" class="chip" data-ed="long">Longer</button><button type="button" class="chip" data-ed="del">Delete</button></div>' : "") +
       seg(SHOWS, "show", prefs.show, "Display") +
       '<div class="ctl"><button type="button" class="btn big" data-a="new">' + ICON.new + 'New</button>' +
-      '<button type="button" class="btn quiet" data-a="play" id="b-play"></button>' +
+      '<button type="button" class="btn big quiet" data-a="random" id="b-random">' + ICON.dice + 'Random</button></div>' +
+      '<div class="ctl"><button type="button" class="btn quiet" data-a="play" id="b-play"></button>' +
       '<button type="button" class="btn quiet" data-a="stop" id="b-stop">' + ICON.stop + "Stop</button></div>" +
       '<div class="ctl2"><button type="button" class="chip" data-a="slow" id="b-slow">Slow</button>' + tog("loop", "Loop", prefs.loop) +
       (cur && cur.prog ? tog("comp", "Chords", prefs.comp) : "") +
@@ -858,7 +878,8 @@
     const a = b.dataset.a;
     if (b.dataset.h !== undefined && cur && cur.harm && cur.harm.notes) { const n = cur.harm.notes[+b.dataset.h]; if (n) { Snd.note(n.m, Snd.ensure() ? Snd.now() + 0.01 : 0, 0.9, 0.8, prefs.hsound); b.classList.add("on"); setTimeout(() => { if (!Play.playing()) b.classList.remove("on"); }, 350); } return; }
     if (b.dataset.k !== undefined && cur) { if (ui.edit && cur.src === "yours") { ui.esel = +b.dataset.k; renderPlayer(); } const n = cur.notes[+b.dataset.k]; Snd.note(n.m, Snd.ensure() ? Snd.now() + 0.01 : 0, 0.9, 0.85, prefs.sound); b.classList.add("on"); setTimeout(() => { if (!Play.playing()) b.classList.remove("on"); }, 350); return; }
-    if (a === "new") { const m = makeMelody(); if (m) setCur(m); }
+    if (a === "random") randomize();
+    else if (a === "new") { const m = makeMelody(); if (m) setCur(m); }
     else if (a === "play") Play.start();
     else if (a === "slow") Play.start(true);
     else if (a === "stop") Play.stop();
