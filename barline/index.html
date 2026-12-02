@@ -266,7 +266,7 @@
   .chord:focus{outline:none;background:var(--chord-soft)}
   .slot.bt::after{content:"";position:absolute;left:14%;right:14%;bottom:-1px;height:2px;background:var(--beat);border-radius:1px}
   .bars.zo .chord{text-align:left;font-size:17px;padding:5px 4px}
-  .bars.zo .chord.split{font-size:13.5px}
+  .bars.zo .chord{height:34px;line-height:24px}
   .bars.zo .chord::placeholder{font-family:var(--ui);font-size:12px}
   .pips{display:flex;gap:3px;padding:3px 4px 6px}
   .pip{flex:1 1 0;height:3px;border-radius:2px;background:var(--rule)}
@@ -2399,6 +2399,17 @@
     const n = document.querySelector('.bar[data-si="' + si + '"][data-bi="' + (c.sections[si].bars.length - 1) + '"] .lyric');
     if (n) n.focus();
   }
+  // Chords keep the full size; only text too wide for its bar shrinks, and the box keeps its
+  // height either way so the lyric line below never moves.
+  function fitChord(inp){
+    if (!inp.isConnected){ requestAnimationFrame(() => { if (inp.isConnected) fitChord(inp); }); return; }
+    inp.style.fontSize = "";
+    const over = inp.scrollWidth - inp.clientWidth;
+    if (over > 1){
+      const base = parseFloat(getComputedStyle(inp).fontSize) || 17;
+      inp.style.fontSize = Math.max(11, Math.floor(base * inp.clientWidth / inp.scrollWidth * 10) / 10) + "px";
+    }
+  }
   function focusEnd(el){ el.focus(); const n = el.value.length; try { el.setSelectionRange(n, n); } catch (e) {} }
   // Fallback for browsers without CSS field-sizing: size the box to its content.
   function fitLyric(el){
@@ -2409,7 +2420,7 @@
   let lyricFitQueued = false;
   window.addEventListener("resize", () => {
     if (lyricFitQueued) return; lyricFitQueued = true;
-    requestAnimationFrame(() => { lyricFitQueued = false; document.querySelectorAll("textarea.lyric").forEach(fitLyric); });
+    requestAnimationFrame(() => { lyricFitQueued = false; document.querySelectorAll("textarea.lyric").forEach(fitLyric); document.querySelectorAll(".bars.zo .chord").forEach(fitChord); });
   });
 
   function barEl(c, sec, si, bar, bi, beats){
@@ -2429,7 +2440,7 @@
       pips.setAttribute("aria-hidden", "true");
       for (let i = 0; i < beats; i++){ const p = h("span", "pip"); p.dataset.beat = String(i); pips.appendChild(p); }
       const sync = () => {
-        inp.classList.toggle("split", barChordText(bar, beats).indexOf(" ") !== -1);
+        fitChord(inp);
         pips.querySelectorAll(".pip").forEach((p, i) => p.classList.toggle("ch", !!chordAt(bar, i)));
       };
       inp.addEventListener("input", () => { setBarFromText(bar, inp.value, beats); sync(); touch(); });
