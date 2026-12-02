@@ -2378,6 +2378,7 @@
         { label: "Move down", icon: ICON.down, run(){ if (si === c.sections.length - 1) return; c.sections.splice(si + 1, 0, c.sections.splice(si, 1)[0]); touch(); renderEditor(); } },
         { label: "Duplicate section", icon: ICON.dup, run(){ const copy = JSON.parse(JSON.stringify(sec)); copy.id = uid(); c.sections.splice(si + 1, 0, copy); touch(); renderEditor(); } },
         { label: "Duplicate a line", icon: ICON.dup, run(){ duplicateLine(c, sec, si); } },
+        { label: "Delete a line", icon: ICON.trash, danger: true, run(){ deleteLine(c, sec, si); } },
         { label: "Delete section", icon: ICON.trash, danger: true, run(){
           if (c.sections.length === 1){ toast("A chart keeps at least one section."); return; }
           stop();
@@ -2390,6 +2391,31 @@
   }
 
   // A line is one row of the chart: "bars per line" bars. Copies it straight after itself.
+  // Lists a section's lines (one row of "bars per line" bars) for picking one.
+  function lineChoices(c, sec, run){
+    const bpl = clamp(c.barsPerLine || 4, 1, 8), beats = beatsPerBar(c);
+    const clip = (t, n) => t.length > n ? t.slice(0, n - 1).trimEnd() + "…" : t;
+    const items = [];
+    for (let start = 0; start < sec.bars.length; start += bpl){
+      const bars = sec.bars.slice(start, start + bpl);
+      const chords = bars.map((b) => barChordText(b, beats) || "·").join("  ");
+      const words = c.instrumental ? "" : bars.map((b) => String(b.lyric || "").trim()).filter(Boolean).join(" ");
+      const li = start / bpl;
+      items.push({ label: "Line " + (li + 1) + ":  " + clip(chords + (words ? " — " + words : ""), 30), run(){ run(start, Math.min(bpl, sec.bars.length - start), li); } });
+    }
+    return items;
+  }
+  function deleteLine(c, sec, si){
+    const items = lineChoices(c, sec, (start, n, li) => {
+      if (n >= sec.bars.length){ toast("A section keeps at least one bar."); return; }
+      stop();
+      const removed = sec.bars.splice(start, n);
+      touch(); renderEditor();
+      toast("Line " + (li + 1) + " deleted.", { label: "Undo", run(){ sec.bars.splice(start, 0, ...removed); touch(); if (prefs.view === "edit" && cur() === c) renderEditor(); } });
+    });
+    if (items.length === 1){ toast("A section keeps at least one line. Delete the section instead."); return; }
+    setTimeout(() => actionSheet({ title: "Delete which line?", items: items.map((it) => Object.assign(it, { danger: true })) }), 220);
+  }
   function duplicateLine(c, sec, si){
     const bpl = clamp(c.barsPerLine || 4, 1, 8), beats = beatsPerBar(c), lines = [];
     for (let i = 0; i < sec.bars.length; i += bpl) lines.push(i);
