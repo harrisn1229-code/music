@@ -2340,6 +2340,7 @@
         { label: "Move up", icon: ICON.up, run(){ if (si === 0) return; c.sections.splice(si - 1, 0, c.sections.splice(si, 1)[0]); touch(); renderEditor(); } },
         { label: "Move down", icon: ICON.down, run(){ if (si === c.sections.length - 1) return; c.sections.splice(si + 1, 0, c.sections.splice(si, 1)[0]); touch(); renderEditor(); } },
         { label: "Duplicate section", icon: ICON.dup, run(){ const copy = JSON.parse(JSON.stringify(sec)); copy.id = uid(); c.sections.splice(si + 1, 0, copy); touch(); renderEditor(); } },
+        { label: "Duplicate a line", icon: ICON.dup, run(){ duplicateLine(c, sec, si); } },
         { label: "Delete section", icon: ICON.trash, danger: true, run(){
           if (c.sections.length === 1){ toast("A chart keeps at least one section."); return; }
           stop();
@@ -2349,6 +2350,31 @@
         } }
       ]
     });
+  }
+
+  // A line is one row of the chart: "bars per line" bars. Copies it straight after itself.
+  function duplicateLine(c, sec, si){
+    const bpl = clamp(c.barsPerLine || 4, 1, 8), beats = beatsPerBar(c), lines = [];
+    for (let i = 0; i < sec.bars.length; i += bpl) lines.push(i);
+    const copyAt = (start) => {
+      const n = Math.min(bpl, sec.bars.length - start);
+      const copy = JSON.parse(JSON.stringify(sec.bars.slice(start, start + n)));
+      sec.bars.splice(start + n, 0, ...copy);
+      touch(); renderEditor();
+      const first = document.querySelector('.bar[data-si="' + si + '"][data-bi="' + (start + n) + '"]');
+      if (first) first.scrollIntoView({ block: "center", behavior: reduceMotion ? "auto" : "smooth" });
+      toast("Line " + (start / bpl + 1) + " duplicated.");
+    };
+    if (lines.length === 1){ copyAt(0); return; }
+    const clip = (t, n) => t.length > n ? t.slice(0, n - 1).trimEnd() + "…" : t;
+    const items = lines.map((start, li) => {
+      const bars = sec.bars.slice(start, start + bpl);
+      const chords = bars.map((b) => barChordText(b, beats) || "·").join("  ");
+      const words = c.instrumental ? "" : bars.map((b) => String(b.lyric || "").trim()).filter(Boolean).join(" ");
+      return { label: "Line " + (li + 1) + ":  " + clip(chords + (words ? " — " + words : ""), 30), run(){ copyAt(start); } };
+    });
+    // Let the first sheet finish closing before the next one opens.
+    setTimeout(() => actionSheet({ title: "Duplicate which line?", items: items }), 220);
   }
 
   function nextChordField(input, si){
