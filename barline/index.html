@@ -241,6 +241,9 @@
   .ed-tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:20px}
 
   .sec{margin-bottom:22px}
+  .sec.moved{animation:secMoved 1.1s ease-out}
+  @keyframes secMoved{0%{background:var(--chord-soft);box-shadow:0 0 0 8px var(--chord-soft)}100%{background:transparent;box-shadow:0 0 0 8px transparent}}
+  @media (prefers-reduced-motion:reduce){.sec.moved{animation:none}}
   .sec-head{display:flex;align-items:center;gap:6px;margin-bottom:8px}
   .secname{flex:0 1 auto;width:13ch;min-width:0;font-family:var(--mono);font-weight:600;font-size:15px;border:0;background:none;padding:5px 6px;margin-left:-6px;border-radius:8px}
   .secname:focus{outline:none;background:var(--surface-2)}
@@ -2256,6 +2259,8 @@
   function renderEditor(){
     const c = cur();
     const root = $("vEdit");
+    const keepY = window.scrollY;
+    root.style.minHeight = root.offsetHeight + "px";   // no collapse while rebuilding, so the page doesn't jump
     root.innerHTML = "";
 
     const head = h("div", "ed-head");
@@ -2316,6 +2321,8 @@
       ? "<li>Type a chord, then <b>return</b> to jump to the next bar.</li><li>Two chords in one box, like <b>D G</b>, split the bar in half. <b>D - - G</b> puts G on beat 4.</li><li>Switch to <b>Beats</b> to place chords on exact beats.</li>"
       : "<li>Each box is one beat. <b>Return</b> moves to the next box.</li><li>Leave a beat empty to hold the chord before it.</li>";
     root.appendChild(hints);
+    root.style.minHeight = "";
+    if (Math.abs(window.scrollY - keepY) > 1) window.scrollTo(0, keepY);
   }
 
   function sectionEl(c, sec, si){
@@ -2370,12 +2377,25 @@
     return wrap;
   }
 
+  // Moves a section and scrolls so it stays where it was on screen, with a brief flash.
+  function moveSection(c, si, d){
+    const to = si + d;
+    if (to < 0 || to >= c.sections.length) return;
+    const before = document.querySelector('.sec[data-si="' + si + '"]');
+    const top = before ? before.getBoundingClientRect().top : null;
+    c.sections.splice(to, 0, c.sections.splice(si, 1)[0]);
+    touch(); renderEditor();
+    const after = document.querySelector('.sec[data-si="' + to + '"]');
+    if (!after) return;
+    if (top !== null) window.scrollBy(0, after.getBoundingClientRect().top - top);
+    after.classList.remove("moved"); void after.offsetWidth; after.classList.add("moved");
+  }
   function sectionActions(c, sec, si){
     actionSheet({
       title: sec.name || "Section",
       items: [
-        { label: "Move up", icon: ICON.up, run(){ if (si === 0) return; c.sections.splice(si - 1, 0, c.sections.splice(si, 1)[0]); touch(); renderEditor(); } },
-        { label: "Move down", icon: ICON.down, run(){ if (si === c.sections.length - 1) return; c.sections.splice(si + 1, 0, c.sections.splice(si, 1)[0]); touch(); renderEditor(); } },
+        { label: "Move up", icon: ICON.up, run(){ moveSection(c, si, -1); } },
+        { label: "Move down", icon: ICON.down, run(){ moveSection(c, si, 1); } },
         { label: "Duplicate section", icon: ICON.dup, run(){ const copy = JSON.parse(JSON.stringify(sec)); copy.id = uid(); c.sections.splice(si + 1, 0, copy); touch(); renderEditor(); } },
         { label: "Duplicate a line", icon: ICON.dup, run(){ duplicateLine(c, sec, si); } },
         { label: "Delete a line", icon: ICON.trash, danger: true, run(){ deleteLine(c, sec, si); } },
