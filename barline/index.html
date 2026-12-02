@@ -137,6 +137,18 @@
   .topbar .iconbtn{width:2.5rem;height:2.5rem;border-radius:50%;background:var(--surface);box-shadow:var(--sh);color:var(--ink)}
   .topbar .iconbtn:active,.topbar .back:active{transform:scale(.92)}
   .topbar .iconbtn svg{width:1.25rem;height:1.25rem}
+  #screenChart .nav-side{flex:0 0 auto;min-width:6.5rem}
+  .undopill{display:flex;height:2.5rem;border-radius:999px;background:var(--surface);box-shadow:var(--sh);overflow:hidden;flex:none}
+  .undopill button{width:2.4rem;height:100%;display:grid;place-items:center;color:var(--ink)}
+  .undopill button+button{box-shadow:-.5px 0 0 var(--rule)}
+  .undopill button svg{width:1.2rem;height:1.2rem}
+  .undopill button:active:not(:disabled){background:var(--surface-2)}
+  .undopill button:disabled{color:var(--faint);opacity:.55}
+  @media (max-width:560px){
+    #screenChart .back{width:2.5rem;padding:0;justify-content:center}
+    #screenChart .back .back-lbl{display:none}
+    #screenChart .nav-side{min-width:0}
+  }
   .brandrow{display:flex;align-items:center;gap:.65rem;min-height:3.75rem}
   .brandrow .home{text-decoration:none}
   .brandrow .appname~.iconbtn{flex:none}
@@ -590,8 +602,12 @@
         <div class="nav-side">
           <button class="back" id="bBack" aria-label="Back to charts">
             <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 4.5L7 11l6.5 6.5"/></svg>
-            Charts
+            <span class="back-lbl">Charts</span>
           </button>
+          <div class="undopill" role="group" aria-label="Undo and redo">
+            <button id="bUndo" aria-label="Undo" disabled><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5L4 9l4 4"/><path d="M4 9h9a5 5 0 010 10h-3"/></svg></button>
+            <button id="bRedo" aria-label="Redo" disabled><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 5l4 4-4 4"/><path d="M18 9H9a5 5 0 000 10h3"/></svg></button>
+          </div>
         </div>
         <div class="navtitle" id="navTitle"></div>
         <div class="nav-side end"><button class="iconbtn" id="chartAi" data-assistant aria-label="Assistant"></button><button class="iconbtn" id="chartMenu" aria-label="Chart options"></button></div>
@@ -1021,6 +1037,7 @@
   function saveNow(){
     clearTimeout(saveTimer); saveTimer = null;
     if (!store.set(STORE_KEY, JSON.stringify(charts))) toast("Couldn't save. This phone's storage may be full.");
+    if (state.chartId && !histTimer) histNote();
     queueSync();
     if (!persistAsked && !BRIDGE && navigator.storage && navigator.storage.persist){
       persistAsked = true;
@@ -1057,6 +1074,70 @@
       if (state.playing){ clearTimeout(clickTimer); clickTimer = setTimeout(logClick, 1500); }
     }
     saveSoon();
+    histNote();
+  }
+
+  // Undo / redo: a stack of snapshots of the open chart. Edits made in quick succession (typing a
+  // lyric, tapping + several times) become one step. Kept for this visit only, per chart.
+  const HIST_MAX = 150, HIST_GAP = 800;
+  const hist = {};
+  let histTimer = null, histFor = null;
+  const histSnap = (c) => JSON.stringify(c, (k, v) => k === "updatedAt" ? undefined : v);
+  function histOf(id){ return hist[id] || (hist[id] = { undo: [], redo: [], last: null }); }
+  function histStart(id){
+    histCommit();
+    const c = charts[id], H = histOf(id);
+    if (c && H.last === null) H.last = histSnap(c);
+    histFor = id; histButtons();
+  }
+  function histNote(){
+    if (!state.chartId) return;
+    histFor = state.chartId;
+    clearTimeout(histTimer); histTimer = setTimeout(histCommit, HIST_GAP);
+    histButtons(true);
+  }
+  // Fold whatever changed since the last snapshot into one undo step.
+  function histCommit(){
+    clearTimeout(histTimer); histTimer = null;
+    const id = histFor, c = id && charts[id];
+    let changed = false;
+    if (c){
+      const H = histOf(id), now = histSnap(c);
+      if (H.last === null) H.last = now;
+      else if (now !== H.last){
+        H.undo.push(H.last); if (H.undo.length > HIST_MAX) H.undo.shift();
+        H.redo = []; H.last = now; changed = true;
+      }
+    }
+    histButtons();
+    return changed;
+  }
+  function histGo(back){
+    const c = cur();
+    if (!c) return;
+    if (document.activeElement && isField(document.activeElement) && document.activeElement.closest("#screenChart")) document.activeElement.blur();
+    histFor = c.id; histCommit();
+    const H = histOf(c.id), from = back ? H.undo : H.redo, to = back ? H.redo : H.undo;
+    if (!from.length){ histButtons(); return; }
+    to.push(H.last);
+    H.last = from.pop();
+    const restored = normalize(JSON.parse(H.last));
+    Object.keys(c).forEach((k) => { delete c[k]; });
+    Object.assign(c, restored);
+    c.updatedAt = Date.now();
+    sc.sel = null;
+    saveSoon();
+    const y = window.scrollY;
+    painted = ""; renderChartScreen();
+    window.scrollTo(0, y);
+    histButtons();
+  }
+  function histButtons(pending){
+    const u = $("bUndo"), r = $("bRedo");
+    if (!u) return;
+    const H = state.chartId ? histOf(state.chartId) : null;
+    u.disabled = !H || !(H.undo.length || pending || histTimer);
+    r.disabled = !H || !H.redo.length || !!(pending || histTimer);
   }
   const sortedCharts = () => Object.values(charts).sort((a, b) => (b.updatedAt || 0) - (a.updatedAt || 0));
 
@@ -1930,6 +2011,7 @@
     if (m && charts[m[1]]){
       if (state.chartId !== m[1]) stop();
       state.chartId = m[1];
+      histStart(m[1]);
       state.screen = "chart";
       $("screenLib").hidden = true; $("screenChart").hidden = false;
       document.body.classList.add("on-chart");
@@ -1940,6 +2022,7 @@
     } else {
       stop();
       logChartLeft();
+      histCommit();
       state.chartId = null;
       state.screen = "lib";
       state.navFromLib = false;
@@ -2116,6 +2199,8 @@
   }
   document.querySelectorAll("#viewSeg button").forEach((b) => b.addEventListener("click", () => setView(b.dataset.view)));
   $("bBack").addEventListener("click", goLibrary);
+  $("bUndo").addEventListener("click", () => histGo(true));
+  $("bRedo").addEventListener("click", () => histGo(false));
   $("chartMenu").addEventListener("click", () => { if (state.chartId) chartActions(state.chartId, false); });
 
   /* ---------- editor ---------- */
@@ -3968,6 +4053,10 @@
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape" && !$("bsheet").hidden){ closeSheet(); return; }
     if (state.screen !== "chart") return;
+    if ((e.metaKey || e.ctrlKey) && !e.altKey && !isField(e.target) && $("bsheet").hidden){
+      const k = e.key.toLowerCase();
+      if (k === "z" || k === "y"){ e.preventDefault(); histGo(k === "z" && !e.shiftKey); return; }
+    }
     if (e.code === "Space" && !isField(e.target) && !(e.target && e.target.closest && e.target.closest("button"))){
       e.preventDefault();
       state.playing ? stop() : play();
