@@ -2468,7 +2468,10 @@
       const row = h("div", "beats");
       const slot = h("div", "slot");
       const inp = h("input", "chord");
-      inp.type = "text"; inp.value = barChordText(bar, beats);
+      // At rest the box shows just the chords at full size (the beat lines below show where each
+      // falls); while editing it shows every placement, "-" holds included, so it can be changed.
+      const shown = () => { const a = []; for (let i = 0; i < beats; i++){ const ch = chordAt(bar, i); if (ch) a.push(ch); } return a.join(" "); };
+      inp.type = "text"; inp.value = shown();
       inp.placeholder = "Bar " + (bi + 1);
       inp.spellcheck = false; inp.autocapitalize = "off"; inp.autocomplete = "off"; inp.enterKeyHint = "next";
       inp.setAttribute("autocorrect", "off");
@@ -2481,7 +2484,8 @@
         pips.querySelectorAll(".pip").forEach((p, i) => p.classList.toggle("ch", !!chordAt(bar, i)));
       };
       inp.addEventListener("input", () => { setBarFromText(bar, inp.value, beats); sync(); touch(); });
-      inp.addEventListener("blur", () => { inp.value = barChordText(bar, beats); });
+      inp.addEventListener("focus", () => { inp.value = barChordText(bar, beats); fitChord(inp); });
+      inp.addEventListener("blur", () => { inp.value = shown(); fitChord(inp); });
       inp.addEventListener("keydown", (e) => { if (e.key === "Enter"){ e.preventDefault(); nextChordField(inp, si); } });
       sync();
       slot.appendChild(inp); row.appendChild(slot);
