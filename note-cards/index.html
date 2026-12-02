@@ -27,6 +27,7 @@ img{max-width:100%}
 </style>
 </head>
 <body>
+<script src="../shared/tabbar.js" data-app></script>
 <style>
 /* Layout: an app shell. A sticky top bar, a progress summary and a list of deck cards that
    open to show their options, with a floating start button. Practice deals one big card at a
@@ -1990,6 +1991,5 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
   window.addEventListener('load', () => { navigator.serviceWorker.register('../sw.js').catch(() => {}); });
 }
 </script>
-<script src="../shared/tabbar.js" data-app></script>
 </body>
 </html>

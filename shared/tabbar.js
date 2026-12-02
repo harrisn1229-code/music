@@ -7,7 +7,7 @@
 
    A page shows the bar with
      <script src="../shared/tabbar.js" data-tab="school"></script>
-   (at the end of <body>; data-tab is the tab that page is). A tool uses data-app instead:
+   (first thing in <body>, so it is drawn with the page rather than after it; data-tab is the tab that page is). A tool uses data-app instead:
      <script src="../shared/tabbar.js" data-app></script>
    and every tab is then a plain link (none is "this page"). While the bar is up, the root has
      --tabbar-h   its height, safe area included: a tool's fixed or sticky bottom bars sit at
@@ -67,7 +67,10 @@
   function mount(current, o) {
     var framed = false;
     try { framed = self !== self.top; } catch (e) { framed = true; }
-    if (framed || nav) return;
+    if (framed) return;
+    // Pages put the tag first thing in <body> so the bar is there from the first paint; a page that
+    // mounts it again later (the home page, to switch its own tabs) just updates what it does.
+    if (nav) { opts = o || {}; set(current); return; }
     opts = o || {};
     var st = document.createElement("style");
     st.textContent = CSS;

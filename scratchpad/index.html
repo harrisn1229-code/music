@@ -21,6 +21,7 @@
 <link rel="stylesheet" href="app.css">
 </head>
 <body>
+<script src="../shared/tabbar.js" data-app></script>
 
 <header class="bar">
   <div class="bar-in wrap">
@@ -53,6 +54,5 @@
     window.addEventListener("load", function () { navigator.serviceWorker.register("../sw.js").catch(function () {}); });
   }
 </script>
-<script src="../shared/tabbar.js" data-app></script>
 </body>
 </html>
