@@ -48,7 +48,7 @@ shared/ai.js           The one Claude connection (your Anthropic API key) every 
 shared/assistant.js    The one AI assistant: a sheet opened from the home screen and every tool's top bar
 shared/log.js          The practice log: loaded by settings.js on every page, counts time and records what was done
 shared/timer.js        The Timer's clock: loaded by settings.js on every page, so a running timer shows and finishes anywhere
-shared/tabbar.js       The bar along the bottom (Home, School, Calendar, Library), on the home screen and School's page
+shared/tabbar.js       The bar along the bottom (Home, School, Calendar, Library), on every page
 shared/cloud.js        The one email account: sign-in, saved data, private files
 shared/cloud-config.js Which Supabase project the account lives in (empty = no accounts)
 shared/vendor/         The Supabase browser library, and marked (Markdown for Library's chain notes)
@@ -105,8 +105,11 @@ ratings, so do not change how a key is built.
 
 ## Tabs
 
-The bar along the bottom (`shared/tabbar.js`) is on the home screen and on School's page, nowhere
-else: the tools are opened from Home or Library and go back to it. Home, Calendar and Library are
+The bar along the bottom (`shared/tabbar.js`) is on every page: the home screen and School's page
+(`data-tab`), and every tool (`data-app`, at the end of its `<body>`), where the tab it was opened from
+is lit and every tab is a plain link. A tool's own fixed or sticky bottom bars sit on top of it at
+`bottom: var(--tabbar-h, 0px)` and leave the home-indicator padding to it via
+`var(--dock-safe, env(safe-area-inset-bottom, 0px))`; toasts add `var(--tabbar-h, …)` to their offset. Home, Calendar and Library are
 views of the home page, switched in place; School is its own page (`school/`), so its tab is a link, and School's
 Calendar tab links to `../#tab=calendar` (Calendar in whichever view was used last) and its Library
 tab to `../#library`. Library is a plain menu (one line per item, no icons), in two sections: Songs (Originals, Covers) and

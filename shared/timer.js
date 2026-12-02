@@ -389,7 +389,7 @@
       ".mt-pill[data-phase=break] .mt-dot{background:#2C7BD6}" +
       ".mt-pill[data-state=paused] .mt-dot,.mt-pill[data-state=waiting] .mt-dot{background:#8A90A0}" +
       ".mt-pill[data-state=paused] .mt-t{opacity:.55}" +
-      ".mt-pill.mt-float{position:fixed;z-index:2147483000;left:calc(env(safe-area-inset-left,0px) + .75rem);bottom:calc(env(safe-area-inset-bottom,0px) + .75rem)}" +
+      ".mt-pill.mt-float{position:fixed;z-index:2147483000;left:calc(env(safe-area-inset-left,0px) + .75rem);bottom:calc(var(--tabbar-h, env(safe-area-inset-bottom,0px)) + .75rem)}" +
       "html.mt-has-pill .brand{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}" +
       "@media (max-width:26rem){html.mt-has-pill .bar-in > .logo,html.mt-has-pill .brand > .logo{display:none}}" +
       "@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .mt-pill{background:#21242C;color:#ECEEF4;box-shadow:0 0 0 1px rgb(255 255 255/.08)}" +

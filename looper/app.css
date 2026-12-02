@@ -144,7 +144,7 @@ body.recording .r-rec{opacity:1}
 .names{display:flex;flex-wrap:wrap;gap:.3rem}
 
 /* ---------- dock: the pedal ---------- */
-.dock{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:.6rem var(--gut-r) calc(.8rem + env(safe-area-inset-bottom, 0px)) var(--gut-l);background:color-mix(in srgb, var(--bg) 90%, transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.dock{position:fixed;left:0;right:0;bottom:var(--tabbar-h, 0px);z-index:20;padding:.6rem var(--gut-r) calc(.8rem + var(--dock-safe, env(safe-area-inset-bottom, 0px))) var(--gut-l);background:color-mix(in srgb, var(--bg) 90%, transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
 .dock-in{gap:.55rem}
 .err{padding:.6rem 1rem;border-radius:var(--r-md);background:var(--surface-2);font-weight:700;text-align:center;font-size:.9375rem}
 .od{display:flex;align-items:center;justify-content:center;gap:.375rem;flex-wrap:wrap}

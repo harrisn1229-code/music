@@ -107,9 +107,9 @@
   body{
     margin:0;min-height:100vh;background:var(--paper);color:var(--ink);
     font:16px/1.4 var(--ui);-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent;
-    --toast-bottom:calc(92px + env(safe-area-inset-bottom,0px));
+    --toast-bottom:calc(92px + var(--tabbar-h, env(safe-area-inset-bottom,0px)));
   }
-  body.on-chart{--toast-bottom:calc(108px + env(safe-area-inset-bottom,0px))}
+  body.on-chart{--toast-bottom:calc(108px + var(--tabbar-h, env(safe-area-inset-bottom,0px)))}
   button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;-webkit-user-select:none;user-select:none;touch-action:manipulation}
   input,select,textarea{font:inherit;color:inherit}
   [hidden]{display:none!important}
@@ -222,7 +222,7 @@
   .install .btn{height:34px;padding:0 13px;font-size:14px}
   .install .x{color:var(--muted)}
   .fab{
-    position:fixed;z-index:25;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));
+    position:fixed;z-index:25;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(18px + var(--tabbar-h, env(safe-area-inset-bottom,0px)));
     display:flex;align-items:center;gap:8px;height:54px;padding:0 20px 0 16px;border-radius:27px;
     background:var(--accent-fill);color:var(--on-accent);font-weight:600;font-size:16px;
     box-shadow:0 10px 26px rgba(20,82,74,.32),0 2px 6px rgba(0,0,0,.14);
@@ -411,10 +411,10 @@
 
   /* ---------- transport dock (dark in both themes) ---------- */
   .dock{
-    position:fixed;left:0;right:0;bottom:0;z-index:30;color-scheme:dark;
+    position:fixed;left:0;right:0;bottom:var(--tabbar-h, 0px);z-index:30;color-scheme:dark;
     background:var(--dock);color:var(--dock-ink);
     border-top:1px solid var(--dock-line);box-shadow:0 -10px 30px rgba(0,0,0,.14);
-    padding:0 max(4px,env(safe-area-inset-right,0px)) env(safe-area-inset-bottom,0px) max(4px,env(safe-area-inset-left,0px));
+    padding:0 max(4px,env(safe-area-inset-right,0px)) var(--dock-safe, env(safe-area-inset-bottom,0px)) max(4px,env(safe-area-inset-left,0px));
     transition:transform .22s cubic-bezier(.2,.8,.2,1)
   }
   body.typing .dock,body.typing .fab{transform:translateY(calc(100% + 40px))}
@@ -566,7 +566,7 @@
   .pk.done{flex:0 0 auto;height:32px;background:var(--lcd);color:var(--dock);font-size:13px}
   .pk.nav{flex:0 0 auto;width:40px;height:32px}
   body.pal-open .dock-main{display:none}
-  .pal{padding-bottom:calc(2px + env(safe-area-inset-bottom,0px))}
+  .pal{padding-bottom:calc(2px + var(--dock-safe, env(safe-area-inset-bottom,0px)))}
   .pk.dot{font-size:22px}
   .pal-oct{min-width:30px;text-align:center;align-self:center;font-family:var(--mono);font-size:13px;font-weight:600;color:var(--lcd)}
   .kbd{position:relative;height:74px;margin:2px 0 6px}
@@ -4595,5 +4595,6 @@
   }
 })();
 </script>
+<script src="../shared/tabbar.js" data-app></script>
 </body>
 </html>

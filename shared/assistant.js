@@ -910,7 +910,7 @@
     ".ma-mic.on{background:var(--ma-user);color:var(--ma-user-ink)}",
     ".ma-keyf{display:flex;gap:.5rem;align-items:center}.ma-keyf .ma-in{flex:1;min-width:0;min-height:2.75rem;padding:0 .85rem}",
     ".ma-keyerr{margin:.5rem 0 0;font-size:.8125rem;font-weight:600;color:var(--ma-bad)}",
-    ".ma-toast{position:fixed;left:50%;bottom:calc(1.25rem + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:901;max-width:calc(100vw - 2rem);padding:.6rem 1.1rem;border-radius:999px;background:#121419;color:#fff;font:600 .9375rem/1.3 -apple-system,system-ui,sans-serif;box-shadow:0 12px 30px rgb(0 0 0 / .25);overflow-wrap:anywhere}",
+    ".ma-toast{position:fixed;left:50%;bottom:calc(1.25rem + var(--tabbar-h, env(safe-area-inset-bottom,0px)));transform:translateX(-50%);z-index:901;max-width:calc(100vw - 2rem);padding:.6rem 1.1rem;border-radius:999px;background:#121419;color:#fff;font:600 .9375rem/1.3 -apple-system,system-ui,sans-serif;box-shadow:0 12px 30px rgb(0 0 0 / .25);overflow-wrap:anywhere}",
     ".ma-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}"
   ].join("\n");
 

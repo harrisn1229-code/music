@@ -242,7 +242,7 @@ button{font:inherit;color:inherit;-webkit-user-select:none;user-select:none;touc
 .foot{margin:1.5rem .25rem 0;font-size:.8125rem;color:var(--muted);text-align:center}
 
 /* floating start button */
-.startbar{position:fixed;left:0;right:0;bottom:0;z-index:9;padding:1.5rem var(--gut-r) calc(.85rem + var(--safe-b)) var(--gut-l);
+.startbar{position:fixed;left:0;right:0;bottom:var(--tabbar-h, 0px);z-index:9;padding:1.5rem var(--gut-r) calc(.85rem + var(--dock-safe, var(--safe-b))) var(--gut-l);
   background:linear-gradient(to bottom, color-mix(in srgb, var(--bg) 0%, transparent), var(--bg) 1.4rem);pointer-events:none}
 .startbar-inner{max-width:44rem;margin:0 auto;display:grid;gap:.5rem;pointer-events:auto}
 .total{margin:0;font-size:.875rem;color:var(--muted);text-align:center;text-wrap:balance}
@@ -340,7 +340,7 @@ button{font:inherit;color:inherit;-webkit-user-select:none;user-select:none;touc
 .ib-t small{font-size:.8125rem;color:var(--muted)}
 .ib-x{width:2rem;height:2rem;border:0;border-radius:50%;background:none;color:var(--muted);display:grid;place-items:center;cursor:pointer;flex:none}
 .ib-x svg{width:1rem;height:1rem}
-.toast{position:fixed;left:50%;bottom:calc(8.5rem + var(--safe-b));z-index:30;transform:translateX(-50%);width:max-content;max-width:calc(100% - 2rem);
+.toast{position:fixed;left:50%;bottom:calc(8.5rem + var(--tabbar-h, var(--safe-b)));z-index:30;transform:translateX(-50%);width:max-content;max-width:calc(100% - 2rem);
   padding:.7rem 1.1rem;border-radius:999px;background:var(--text);color:var(--bg);font-size:.9375rem;font-weight:600;box-shadow:0 12px 30px rgb(0 0 0 / .25);animation:toast-in .2s ease-out}
 @keyframes toast-in{from{opacity:0;transform:translate(-50%,8px)}}
 
@@ -483,7 +483,7 @@ button{font:inherit;color:inherit;-webkit-user-select:none;user-select:none;touc
 .kb-labels span{position:absolute;top:0;transform:translateX(-50%);white-space:nowrap;font-size:.8125rem;font-weight:700;color:var(--text)}
 
 /* fixed action bar: rate (records and moves on), flip, skip */
-.actions{position:fixed;left:0;right:0;bottom:0;z-index:9;padding:1.4rem var(--gut-r) calc(.75rem + var(--safe-b)) var(--gut-l);
+.actions{position:fixed;left:0;right:0;bottom:var(--tabbar-h, 0px);z-index:9;padding:1.4rem var(--gut-r) calc(.75rem + var(--dock-safe, var(--safe-b))) var(--gut-l);
   background:linear-gradient(to bottom, color-mix(in srgb, var(--bg) 0%, transparent), var(--bg) 1.3rem);pointer-events:none}
 .actions-in{max-width:44rem;margin:0 auto;display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"reveal rate skip";gap:.5rem;pointer-events:auto}
 #reveal{grid-area:reveal}
@@ -1990,5 +1990,6 @@ if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.
   window.addEventListener('load', () => { navigator.serviceWorker.register('../sw.js').catch(() => {}); });
 }
 </script>
+<script src="../shared/tabbar.js" data-app></script>
 </body>
 </html>
