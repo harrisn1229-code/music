@@ -280,6 +280,7 @@ dialog h2{margin:0 0 .75rem;font:800 1.75rem/1 var(--display)}
 
 <script src="apps.js"></script>
 <script src="library/books/index.js"></script>
+<script src="library/covers.js"></script>
 <script src="shared/icons.js"></script>
 <script src="shared/ai.js"></script>
 <script src="shared/assistant.js"></script>
@@ -333,6 +334,15 @@ dialog h2{margin:0 0 .75rem;font:800 1.75rem/1 var(--display)}
       const wrap = el("section", "sec");
       if (sec.name) wrap.appendChild(el("h2", "sec-h", sec.name));
       const list = el("ul", "tiles");
+      if (sec.books && window.MusicCovers) {
+        // Bookshelf: the books face-out on shelves, each with its own cover (library/covers.js).
+        const shelf = el("div", "bookcase");
+        const books = self.MUSIC_BOOKS || [], at = MusicCovers.reading(books);
+        MusicCovers.bookcase(shelf, books, { href: (b) => "library/books.html#/" + encodeURIComponent(b.id), progress: at.progress, current: at.current });
+        wrap.appendChild(shelf);
+        box.appendChild(wrap);
+        return;
+      }
       if (sec.tab === "library") {
         // The Library tab is a plain menu: one line per shelf, no icons.
         list.className = "rows";

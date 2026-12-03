@@ -154,6 +154,7 @@
     let h = '<label class="search">' + ICON.search + '<input id="q" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Search the books" aria-label="Search the books" value="' + esc(query) + '"></label>';
     h += '<div id="results">' + (query.trim() ? "" : shelfHTML(last)) + "</div>";
     view.innerHTML = h;
+    mountCase();
     if (query.trim()) runSearch();
     $("q").addEventListener("input", () => { query = $("q").value; sessionStorage.setItem("books:q", query); clearTimeout(searchTimer); searchTimer = setTimeout(runSearch, 160); });
   }
@@ -163,29 +164,28 @@
     if (last) {
       const p = state.books[last.id], book = loaded[last.id];
       const at = book ? book.chapters[resumeAt(last, book)] : null;
-      h += '<div class="cont"><a class="row" href="#/' + esc(last.id) + (book ? "/" + resumeAt(last, book) : "") + '">' + spine(last) +
+      h += '<div class="cont"><a class="row" href="#/' + esc(last.id) + (book ? "/" + resumeAt(last, book) : "") + '">' + thumb(last) +
         '<span class="row-m"><span class="row-t">' + esc(last.title) + '</span><span class="row-s">' + (at ? "Continue · " + esc(at.title) : "Continue") + "</span></span>" + ICON.go + "</a></div>";
-      if (!book) loadBook(last.id).then(() => { if (parse().view === "shelf" && !query.trim()) $("results").innerHTML = shelfHTML(last); }).catch(() => {});
+      if (!book) loadBook(last.id).then(() => { if (parse().view === "shelf" && !query.trim()) { $("results").innerHTML = shelfHTML(last); mountCase(); } }).catch(() => {});
       void p;
     }
-    Object.keys(SHELF_NAMES).forEach((s) => {
-      const these = BOOKS.filter((b) => b.shelf === s);
-      if (!these.length) return;
-      h += '<section class="sec"><h2>' + SHELF_NAMES[s] + '</h2><ul class="rows books">' + these.map((b) => {
-        const pr = progressText(b);
-        return '<li><a class="row" href="#/' + esc(b.id) + '">' + spine(b) + '<span class="row-m"><span class="row-t">' + esc(b.title) + "</span></span>" +
-          (pr ? '<span class="row-n' + (finished(b) ? " done" : "") + '">' + pr + "</span>" : "") + ICON.go + "</a></li>";
-      }).join("") + "</ul></section>";
-    });
-    return h;
+    return h + '<div class="case" id="case"></div>';
   }
+  // The books face-out on shelves (covers.js), drawn once the page holds the place for them.
+  function mountCase() {
+    const box = $("case");
+    if (!box || !window.MusicCovers) return;
+    const at = MusicCovers.reading(BOOKS);
+    MusicCovers.bookcase(box, BOOKS, { href: (b) => "#/" + encodeURIComponent(b.id), progress: at.progress, current: at.current });
+  }
+  const thumb = (b) => window.MusicCovers ? '<span class="bk-thumb">' + MusicCovers.svg(b) + "</span>" : spine(b);
 
   /* ---------- search across every book ---------- */
   let searchTimer = 0, searchRun = 0;
   function runSearch() {
     const box = $("results"); if (!box) return;
     const q = query.trim().toLowerCase();
-    if (!q) { box.innerHTML = shelfHTML(null); return; }
+    if (!q) { box.innerHTML = shelfHTML(null); mountCase(); return; }
     const run = ++searchRun;
     Promise.all(BOOKS.map((b) => loadBook(b.id).catch(() => null))).then((books) => {
       if (run !== searchRun || !$("results")) return;
@@ -238,8 +238,10 @@
   }
   function coverHTML(b, book) {
     const n = readCount(b.id), pct = b.chapters ? Math.round((n / b.chapters) * 100) : 0;
-    let h = '<div class="narrow" style="margin:0 auto"><section class="cover" style="--c:' + esc(colour(b)) + '"><h1>' + esc(b.title) + "</h1><p>" + esc(b.subtitle) + "</p>" +
-      (n ? '<div class="meter" aria-label="' + n + " of " + b.chapters + ' chapters read"><i style="width:' + pct + '%"></i></div>' : "");
+    let h = '<div class="narrow" style="margin:0 auto"><section class="cover" style="--c:' + esc(colour(b)) + '">' +
+      '<div class="hero">' + (window.MusicCovers ? '<div class="hero-cover">' + MusicCovers.svg(b) + "</div>" : "") +
+      '<div class="hero-t"><h1>' + esc(b.title) + "</h1><p>" + esc(b.subtitle) + "</p>" +
+      (n ? '<div class="meter" aria-label="' + n + " of " + b.chapters + ' chapters read"><i style="width:' + pct + '%"></i></div><span class="meter-l">' + (finished(b) ? "Finished" : n + " of " + b.chapters + " chapters") + "</span>" : "") + "</div></div>";
     if (book) {
       const at = resumeAt(b, book), go = at == null ? 0 : at, c = book.chapters[go];
       h += '<a class="cta" href="#/' + esc(b.id) + "/" + go + '"><span>' + (at == null ? "Start reading" : finished(b) ? "Read again · " + esc(c.title) : "Continue · " + esc(c.title)) + "</span>" +

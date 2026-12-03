@@ -284,9 +284,15 @@ until they are re-shot.
 ### Bookshelf
 
 Books to read, not look things up in: one per School class (Music Fundamentals, Reading & Rhythm, …
-Jazz Harmony) and books on a topic (Guitar, Bass). The Library tab's Bookshelf section has a line per
-book; each opens `library/books.html#/<book>`, its cover and contents, and `#/<book>/<n>` is a
-chapter. `#/` is every book, with a search across all of them.
+Jazz Harmony) and books on a topic (Guitar, Bass). The Library tab's Bookshelf section shows them
+face-out on shelves, each with its own cover; a book opens `library/books.html#/<book>`, its cover and
+contents, and `#/<book>/<n>` is a chapter. `#/` is the same shelves, with a search across every book.
+
+- **Covers and shelves** are `library/covers.js`, shared by the home screen and Bookshelf: each book's
+  cover is an SVG drawn there (a cloth colour, a line drawing of its subject, the title; `DESIGNS`, by
+  book id), so a new book wants a design of its own there too, or it gets a plain one in its colour.
+  The book being read wears a ribbon and a book in progress a reading strip along its foot. Shelves
+  hold as many as fit (three on a phone).
 
 - **The books** are Markdown, one file each in `library/books/` (`<id>.md`). `#` is a part (a course,
   in a class book), `##` a chapter (a lesson), `###` a section; what comes before the first part is
