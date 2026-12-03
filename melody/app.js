@@ -846,7 +846,7 @@
     Object.keys(by).forEach((key) => {
       const c = by[key], inf = noteInfo(cur, notes[c.ks[0]]);
       const cx = c.fr === 0 ? NUT - 13 : xF(c.fr) - FW / 2, cy = yS(c.s), r = Math.min(17, 10 + (c.ks.length - 1) * 3.5);
-      const fill = inf.cls !== "d-n" && !inf.alt;
+      const fill = !/\bd-n\b/.test(inf.cls) && !inf.alt;
       g += '<g class="cell ' + inf.cls + (fill ? " fill" : "") + '" data-ks="' + c.ks.join(" ") + '"><circle cx="' + cx + '" cy="' + cy + '" r="' + r + '"/><text x="' + cx + '" y="' + (cy + 4) + '"' + (c.ks.length > 1 ? ' style="font-size:' + (c.ks.length > 2 ? 8 : 9) + 'px"' : "") + ">" + c.ks.map((k) => k + 1).join(",") + "</text></g>";
     });
     return '<svg class="neck" viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="Fretboard">' + g + "</svg>";

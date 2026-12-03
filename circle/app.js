@@ -87,7 +87,7 @@
       deg: i, qid: qid, rpc: rpc,
       name: rootName(root) + SUFFIX[qid],
       notes: tones.map(function (t) { return spell(root, t[0], t[1]); }),
-      ncls: tones.map(function (t) { return ["d-r", "d-n", "d-3", "d-n", "d-5", "d-n", "d-7"][t[0]] || "d-n"; }),
+      ncls: tones.map(function (t) { return ["d-r", "d-n d-2", "d-3", "d-n d-4", "d-5", "d-n d-6", "d-7"][t[0]] || "d-n"; }),
       midis: tones.map(function (t) { return rootMidi + t[1]; }),
       numeral: (LOWER[qid] ? rn.toLowerCase() : rn) + NUM_SUFFIX[qid]
     };
@@ -109,7 +109,7 @@
       ? [["maj", p], ["min", P(p - 1)], ["min", P(p + 1)], ["maj", P(p - 1)], ["maj", P(p + 1)], ["min", p], ["min", P(p + 2)]]
       : [["min", p], ["min", P(p + 2)], ["maj", p], ["min", P(p - 1)], ["min", P(p + 1)], ["maj", P(p - 1)], ["maj", P(p + 1)]];
   }
-  var DEGCLS = ["d-r", "d-n", "d-3", "d-n", "d-5", "d-n", "d-7"];   // colour of the degree the chord's root is on
+  var DEGCLS = ["d-r", "d-n d-2", "d-3", "d-n d-4", "d-5", "d-n d-6", "d-7"];   // colour of the degree the chord's root is on
 
   var PROGS = {
     major: [

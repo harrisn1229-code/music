@@ -8,7 +8,7 @@
   --d-5:#009E73; --d-5-text:#04140E; --ct-5:#009E73;
   --d-7:#CC79A7; --d-7-text:#2A0A1C;
   --tx-r:#B86200; --tx-3:#0072B2; --tx-5:#00805D; --tx-7:#B04F86;
-  --d-nk:#BAC1D1; --dot-edge:rgb(20 24 40 / .22);
+  --d-nk:#BAC1D1; --d-2:#8A91A0; --d-2-text:#14171F; --d-4:#646B7A; --d-4-text:#FFFFFF; --d-6:#40465A; --d-6-text:#FFFFFF; --d-2k:#C9CED8; --d-4k:#9AA1AE; --d-6k:#6B7282; --dot-edge:rgb(20 24 40 / .22);
   --mark:#FFFFFF; --mark-edge:#14161B;
   --key-w:#FFFFFF; --key-b:#1E2128; --key-edge:#B7BECB; --fretline:#9AA2B1;
   --sh:0 0 0 1px rgb(20 24 44 / .07), 0 1px 2px rgb(22 26 52 / .05);
@@ -27,7 +27,7 @@
     --d-3:#56B4E9; --d-3-text:#0A1A26;
     --d-5:#19B087; --d-5-text:#04140E; --ct-5:#19B087;
     --d-7:#D98DB8; --d-7-text:#2A0A1C; --tx-r:#E69F00; --tx-3:#56B4E9; --tx-5:#19B087; --tx-7:#D98DB8;
-    --d-nk:#78829A; --dot-edge:rgb(0 0 0 / .4);
+    --d-nk:#78829A; --d-2:#D2D6E0; --d-2-text:#14151C; --d-4:#A3A8BD; --d-4-text:#14151C; --d-6:#6E748A; --d-6-text:#14151C; --d-2k:#B0B6C4; --d-4k:#848B9D; --d-6k:#5C6375; --dot-edge:rgb(0 0 0 / .4);
     --mark:#FFFFFF; --mark-edge:#0B0C0F;
     --key-w:#D8DCE4; --key-b:#0B0C0F; --key-edge:#5B6271; --fretline:#4E5666;
     --sh:0 0 0 1px rgb(255 255 255 / .06);
@@ -42,7 +42,7 @@
   --d-3:#56B4E9; --d-3-text:#0A1A26;
   --d-5:#19B087; --d-5-text:#04140E; --ct-5:#19B087;
   --d-7:#D98DB8; --d-7-text:#2A0A1C; --tx-r:#E69F00; --tx-3:#56B4E9; --tx-5:#19B087; --tx-7:#D98DB8;
-  --d-nk:#78829A; --dot-edge:rgb(0 0 0 / .4);
+  --d-nk:#78829A; --d-2:#D2D6E0; --d-2-text:#14151C; --d-4:#A3A8BD; --d-4-text:#14151C; --d-6:#6E748A; --d-6-text:#14151C; --d-2k:#B0B6C4; --d-4k:#848B9D; --d-6k:#5C6375; --dot-edge:rgb(0 0 0 / .4);
   --mark:#FFFFFF; --mark-edge:#0B0C0F;
   --key-w:#D8DCE4; --key-b:#0B0C0F; --key-edge:#5B6271; --fretline:#4E5666;
   --sh:0 0 0 1px rgb(255 255 255 / .06);
@@ -128,12 +128,15 @@ main{padding-top:.25rem;padding-bottom:calc(2.5rem + env(safe-area-inset-bottom,
 .hub-n{font-family:var(--ui);font-size:30px;font-weight:800;fill:var(--text);text-anchor:middle;dominant-baseline:central;letter-spacing:-.02em}
 .hub-m{font-family:var(--ui);font-size:14px;font-weight:700;fill:var(--muted);text-anchor:middle;dominant-baseline:central}
 
-/* degree colours: root orange, 3rd blue, 5th green, 7th pink (Okabe-Ito hues), other tones outlined (as Library) */
+/* degree colours: root orange, 3rd blue, 5th green, 7th pink (Okabe-Ito hues), 2 / 4 / 6 light, mid and dark grey (as Library) */
 .d-r{--dc:var(--d-r);--dt:var(--d-r-text)}
 .d-3{--dc:var(--d-3);--dt:var(--d-3-text)}
 .d-5{--dc:var(--d-5);--dt:var(--d-5-text)}
 .d-7{--dc:var(--d-7);--dt:var(--d-7-text)}
 .d-n{--dc:transparent;--dt:var(--text);--db:var(--text)}
+.d-2{--dc:var(--d-2);--dt:var(--d-2-text);--db:transparent}
+.d-4{--dc:var(--d-4);--dt:var(--d-4-text);--db:transparent}
+.d-6{--dc:var(--d-6);--dt:var(--d-6-text);--db:transparent}
 .deg{display:inline-grid;place-items:center;min-width:1.7rem;height:1.45rem;padding:0 .35rem;border-radius:999px;font-size:.8125rem;font-weight:800;line-height:1;background:var(--dc);color:var(--dt);border:1.5px solid var(--db, transparent)}
 
 /* ---------- cards ---------- */

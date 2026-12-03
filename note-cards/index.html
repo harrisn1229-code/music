@@ -57,6 +57,7 @@ img{max-width:100%}
   --d-5:#009E73; --d-5-text:#04140E;
   --d-7:#CC79A7; --d-7-text:#2A0A1C;
   --d-nk:#BAC1D1;
+  --d-2:#8A91A0; --d-2-text:#14171F; --d-4:#646B7A; --d-4-text:#FFFFFF; --d-6:#40465A; --d-6-text:#FFFFFF; --d-2k:#C9CED8; --d-4k:#9AA1AE; --d-6k:#6B7282;
   --dot-edge:rgb(20 24 40 / .22);
   --mark:#FFFFFF; --mark-edge:#14161B;
   /* progress: rust, steel, gold (text on surface) and their fills */
@@ -90,7 +91,7 @@ img{max-width:100%}
     --line:#292D38; --edge:rgb(255 255 255 / .06); --accent:#5E57F2; --accent-text:#ABA7FF; --accent-soft:#272654; --on-accent:#FFFFFF; --hit:#8F89FF;
     --key-w:#D8DCE4; --key-b:#0B0C0F; --key-edge:#5B6271; --fretline:#4E5666;
     --d-r:#E69F00; --d-r-text:#1F1305; --d-3:#56B4E9; --d-3-text:#0A1A26; --d-5:#19B087; --d-5-text:#04140E;
-    --d-7:#D98DB8; --d-7-text:#2A0A1C; --d-nk:#78829A; --dot-edge:rgb(0 0 0 / .4); --mark:#FFFFFF; --mark-edge:#0B0C0F;
+    --d-7:#D98DB8; --d-7-text:#2A0A1C; --d-nk:#78829A; --d-2:#D2D6E0; --d-2-text:#14151C; --d-4:#A3A8BD; --d-4-text:#14151C; --d-6:#6E748A; --d-6-text:#14151C; --d-2k:#B0B6C4; --d-4k:#848B9D; --d-6k:#5C6375; --dot-edge:rgb(0 0 0 / .4); --mark:#FFFFFF; --mark-edge:#0B0C0F;
     --st-rusty:#EE9670; --st-solid:#A3B8D4; --st-nailed:#F2C557;
     --sf-rusty:#D9764C; --sf-solid:#7F97B8; --sf-nailed:#E9B840; --sf-new:#2E3240;
     --k-modes:#1AAE75; --w-modes:#132E24; --tt-modes:#6BDDAC;
@@ -112,7 +113,7 @@ img{max-width:100%}
   --line:#292D38; --edge:rgb(255 255 255 / .06); --accent:#5E57F2; --accent-text:#ABA7FF; --accent-soft:#272654; --on-accent:#FFFFFF; --hit:#8F89FF;
   --key-w:#D8DCE4; --key-b:#0B0C0F; --key-edge:#5B6271; --fretline:#4E5666;
   --d-r:#E69F00; --d-r-text:#1F1305; --d-3:#56B4E9; --d-3-text:#0A1A26; --d-5:#19B087; --d-5-text:#04140E;
-  --d-7:#D98DB8; --d-7-text:#2A0A1C; --d-nk:#78829A; --dot-edge:rgb(0 0 0 / .4); --mark:#FFFFFF; --mark-edge:#0B0C0F;
+  --d-7:#D98DB8; --d-7-text:#2A0A1C; --d-nk:#78829A; --d-2:#D2D6E0; --d-2-text:#14151C; --d-4:#A3A8BD; --d-4-text:#14151C; --d-6:#6E748A; --d-6-text:#14151C; --d-2k:#B0B6C4; --d-4k:#848B9D; --d-6k:#5C6375; --dot-edge:rgb(0 0 0 / .4); --mark:#FFFFFF; --mark-edge:#0B0C0F;
   --st-rusty:#EE9670; --st-solid:#A3B8D4; --st-nailed:#F2C557;
   --sf-rusty:#D9764C; --sf-solid:#7F97B8; --sf-nailed:#E9B840; --sf-new:#2E3240;
   --k-modes:#1AAE75; --w-modes:#132E24; --tt-modes:#6BDDAC;
@@ -382,12 +383,15 @@ button{font:inherit;color:inherit;-webkit-user-select:none;user-select:none;touc
 .alabel{font-size:var(--t-label);font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);display:inline-flex;align-items:center;gap:.4rem}
 .alabel svg{width:1.6em;height:.8em}
 
-/* degree badges: root orange, 3rd blue, 5th green, 7th red, other scale tones outlined; color tones are diamonds */
+/* degree badges: root orange, 3rd blue, 5th green, 7th pink, 2 / 4 / 6 light, mid and dark grey, other tones outlined; color tones are diamonds */
 .d-r{--dc:var(--d-r);--dt:var(--d-r-text)}
 .d-3{--dc:var(--d-3);--dt:var(--d-3-text)}
 .d-5{--dc:var(--d-5);--dt:var(--d-5-text)}
 .d-7{--dc:var(--d-7);--dt:var(--d-7-text)}
 .d-n{--dc:transparent;--dt:var(--ink);--db:var(--ink)}
+.d-2{--dc:var(--d-2);--dt:var(--d-2-text);--db:transparent}
+.d-4{--dc:var(--d-4);--dt:var(--d-4-text);--db:transparent}
+.d-6{--dc:var(--d-6);--dt:var(--d-6-text);--db:transparent}
 .deg{display:inline-grid;place-items:center;min-width:1.7rem;height:1.45rem;padding:0 .35rem;border-radius:999px;font-size:.8125rem;font-weight:800;line-height:1;background:var(--dc);color:var(--dt);border:1.5px solid var(--db, transparent)}
 .deg.ct{position:relative;isolation:isolate;width:1.85rem;height:1.85rem;min-width:0;padding:0;background:transparent;border-color:transparent}
 .deg.ct::before{content:"";position:absolute;inset:.25rem;z-index:-1;transform:rotate(45deg);border-radius:2px;background:var(--dc);border:1.5px solid var(--db, var(--text))}
@@ -441,6 +445,10 @@ button{font:inherit;color:inherit;-webkit-user-select:none;user-select:none;touc
 .dot.d-7{fill:var(--d-7)}
 
 .dot.d-n{fill:var(--surface);stroke:var(--ink);stroke-width:1.5}
+.dot.d-2,.dot.d-4,.dot.d-6{stroke:var(--dot-edge);stroke-width:1}
+.dot.d-2{fill:var(--d-2)}
+.dot.d-4{fill:var(--d-4)}
+.dot.d-6{fill:var(--d-6)}
 .dot.ct{stroke:var(--text);stroke-width:1.8}
 .dl{font-size:10.5px;font-weight:800;text-anchor:middle;dominant-baseline:central}
 .dl.sm{font-size:9px}
@@ -450,6 +458,9 @@ button{font:inherit;color:inherit;-webkit-user-select:none;user-select:none;touc
 .dl.d-7{fill:var(--d-7-text)}
 
 .dl.d-n{fill:var(--ink)}
+.dl.d-2{fill:var(--d-2-text)}
+.dl.d-4{fill:var(--d-4-text)}
+.dl.d-6{fill:var(--d-6-text)}
 .nn{font-size:11px;font-weight:700;fill:var(--text);text-anchor:middle}
 .fr,.fnum,.sn{font-size:10px;font-weight:700;fill:var(--muted)}
 .fnum,.sn{text-anchor:middle;dominant-baseline:central}
@@ -479,6 +490,9 @@ button{font:inherit;color:inherit;-webkit-user-select:none;user-select:none;touc
 .wk.d-7,.bk.d-7{fill:var(--d-7)}
 
 .wk.d-n,.bk.d-n{fill:var(--d-nk)}
+.wk.d-2,.bk.d-2{fill:var(--d-2k)}
+.wk.d-4,.bk.d-4{fill:var(--d-4k)}
+.wk.d-6,.bk.d-6{fill:var(--d-6k)}
 .ctmark{fill:var(--mark);stroke:var(--mark-edge);stroke-width:1.2}
 .kb-labels{position:relative;height:1.3rem;margin-top:.3rem}
 .kb-labels span{position:absolute;top:0;transform:translateX(-50%);white-space:nowrap;font-size:.8125rem;font-weight:700;color:var(--text)}

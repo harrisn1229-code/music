@@ -75,7 +75,7 @@ function detectPitch(buf, sampleRate) {
   };
   var PATH_NAMES = { major: "Major", minor: "Minor", chromatic: "Chromatic" };
   var SETS = { major: MAJ, minor: MIN, chromatic: ALL };
-  /* Degree colours: 1 / 3 / 5 / 7 follow Library's set (orange, blue, bluish green, pink); 2, 4 and 6 are neutral grey.
+  /* Degree colours: 1 / 3 / 5 / 7 follow Library's set (orange, blue, bluish green, pink); 2, 4 and 6 are light, mid and dark grey.
      The altered degrees are a ring of the hue they alter. Order is by semitone, 0..11. */
   // The colours themselves are tokens in app.css (--c0..--c11), with a light and a dark set.
   var DCOL = []; for (var ci = 0; ci < 12; ci++) DCOL.push("var(--c" + ci + ")");

@@ -55,6 +55,7 @@
     --ink:#14171F; --muted:#5F6675; --faint:#8B919C;
     --rule:#E3E6EC; --rule-strong:#C9CED5;
     --chord:#0F766E; --chord-soft:#DDF1EE;
+    --g2:#8A91A0; --g2-text:#14171F; --g4:#646B7A; --g4-text:#FFFFFF; --g6:#40465A; --g6-text:#FFFFFF;
     --accent-fill:#0F766E; --on-accent:#FFFFFF;
     --beat:#B45309; --beat-soft:#FCEEDB;
     --danger:#C0341D;
@@ -78,6 +79,7 @@
     --ink:#ECEEF4; --muted:#9BA1B0; --faint:#6C727D;
     --rule:#292D38; --rule-strong:#383D45;
     --chord:#4FD1BE; --chord-soft:#11302C;
+    --g2:#D2D6E0; --g2-text:#14151C; --g4:#A3A8BD; --g4-text:#14151C; --g6:#6E748A; --g6-text:#14151C;
     --accent-fill:#2DD4BF; --on-accent:#03211D;
     --beat:#FFB547; --beat-soft:#33260F;
     --danger:#F08A73;
@@ -341,11 +343,11 @@
   .kn:active{filter:brightness(.88)}
   .kn small{font-size:11px;font-weight:600;opacity:.8}
   .kn.d1{background:#E69F00;color:#1F1305}
-  .kn.d2{background:transparent;color:inherit}
+  .kn.d2{background:var(--g2);color:var(--g2-text)}
   .kn.d3{background:#0072B2;color:#fff}
-  .kn.d4{background:transparent;color:inherit}
+  .kn.d4{background:var(--g4);color:var(--g4-text)}
   .kn.d5{background:#009E73;color:#04140E}
-  .kn.d6{background:transparent;color:inherit}
+  .kn.d6{background:var(--g6);color:var(--g6-text)}
   .kn.d7{background:#CC79A7;color:#2A0A1C}
   .bank-head{display:flex;align-items:baseline;gap:8px;margin:0 2px 8px}
   .bank-head b{font-size:12.5px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
@@ -364,12 +366,12 @@
   .kb.deg .kw.on{fill:#DDE3EA}
   .kb.deg .kk.on{fill:#4A515C}
   .kb .kd{fill:var(--accent-fill);stroke:rgba(0,0,0,.55);stroke-width:.8}
-  .kb .kd.d1{fill:#E69F00}.kb .kd.d2{fill:none;stroke:#111214;stroke-width:1.8}.kb .kd.d3{fill:#0072B2}.kb .kd.d4{fill:none;stroke:#111214;stroke-width:1.8}
-  .kb .kd.d5{fill:#009E73}.kb .kd.d6{fill:none;stroke:#111214;stroke-width:1.8}.kb .kd.d7{fill:#CC79A7}
+  .kb .kd.d1{fill:#E69F00}.kb .kd.d2{fill:#B3B9C5;stroke:#111214;stroke-width:1.2}.kb .kd.d3{fill:#0072B2}.kb .kd.d4{fill:#858C9B;stroke:#111214;stroke-width:1.2}
+  .kb .kd.d5{fill:#009E73}.kb .kd.d6{fill:#565D6B;stroke:#111214;stroke-width:1.2}.kb .kd.d7{fill:#CC79A7}
   .kchip b[class^="d"]{padding:1px 6px;border-radius:5px}
-  .kchip b.d1{background:#E69F00;color:#1F1305}.kchip b.d2{background:transparent;box-shadow:inset 0 0 0 1.5px currentColor}.kchip b.d3{background:#0072B2;color:#fff}
-  .kchip b.d4{background:transparent;box-shadow:inset 0 0 0 1.5px currentColor}.kchip b.d5{background:#009E73;color:#04140E}
-  .kchip b.d6{background:transparent;box-shadow:inset 0 0 0 1.5px currentColor}.kchip b.d7{background:#CC79A7;color:#2A0A1C}
+  .kchip b.d1{background:#E69F00;color:#1F1305}.kchip b.d2{background:var(--g2);color:var(--g2-text)}.kchip b.d3{background:#0072B2;color:#fff}
+  .kchip b.d4{background:var(--g4);color:var(--g4-text)}.kchip b.d5{background:#009E73;color:#04140E}
+  .kchip b.d6{background:var(--g6);color:var(--g6-text)}.kchip b.d7{background:#CC79A7;color:#2A0A1C}
   .viewbar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;margin-bottom:14px}
   .page{--cfs:14px;padding-top:16px;border-top:.5px solid var(--rule)}
   /* two columns for long charts: lines never split, section names stay with their first line */
@@ -390,11 +392,11 @@
   .cline .c{color:var(--chord);font-weight:600;background:var(--chord-soft);box-shadow:0 0 0 2px var(--chord-soft);border-radius:2px}
   /* chords in the key, coloured by the scale degree of their root (same colours as the key strip) */
   .cline .c.d1{background:#E69F00;color:#1F1305;box-shadow:0 0 0 2px #E69F00}
-  .cline .c.d2{background:transparent;color:inherit;box-shadow:0 0 0 1.5px currentColor}
+  .cline .c.d2{background:var(--g2);color:var(--g2-text);box-shadow:0 0 0 2px var(--g2)}
   .cline .c.d3{background:#0072B2;color:#fff;box-shadow:0 0 0 2px #0072B2}
-  .cline .c.d4{background:transparent;color:inherit;box-shadow:0 0 0 1.5px currentColor}
+  .cline .c.d4{background:var(--g4);color:var(--g4-text);box-shadow:0 0 0 2px var(--g4)}
   .cline .c.d5{background:#009E73;color:#04140E;box-shadow:0 0 0 2px #009E73}
-  .cline .c.d6{background:transparent;color:inherit;box-shadow:0 0 0 1.5px currentColor}
+  .cline .c.d6{background:var(--g6);color:var(--g6-text);box-shadow:0 0 0 2px var(--g6)}
   .cline .c.d7{background:#CC79A7;color:#2A0A1C;box-shadow:0 0 0 2px #CC79A7}
 
   /* text view */

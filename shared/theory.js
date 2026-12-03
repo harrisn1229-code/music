@@ -24,10 +24,12 @@ function spell(root, steps, semis) {
 }
 const rootName = root => LETTERS[root.l] + acc(root.a);
 const degLabel = (steps, semis) => acc(semis - MAJOR[steps]) + (steps + 1);
-// Color family of a degree label: root orange, 3rd blue, 5th green, 7th pink; everything else neutral.
+// Color family of a degree label: root orange, 3rd blue, 5th green, 7th pink. 2, 4 and 6 (and 9, 11, 13) are
+// neutral, each its own shade of grey: 'd-n' plus 'd-2' / 'd-4' / 'd-6' (light, mid, dark grey).
 const degClass = deg => {
   const d = String(deg).replace(/[♭♯]/g, '');
   return (d === 'R' || d === '1' || d === '8') ? 'd-r' : d === '3' ? 'd-3' : d === '5' ? 'd-5' : d === '7' ? 'd-7'
+       : (d === '2' || d === '9') ? 'd-n d-2' : (d === '4' || d === '11') ? 'd-n d-4' : (d === '6' || d === '13') ? 'd-n d-6'
        : 'd-n';
 };
 
