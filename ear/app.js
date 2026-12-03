@@ -195,9 +195,43 @@ function detectPitch(buf, sampleRate) {
 
   /* ---------- sound ---------- */
   var Snd = (function () {
-    var ctx = null, master, droneBus, duckG, noteBus, comp, drone = null, want = null, gen = 0, armed = false;
+    var ctx = null, master, droneBus, duckG, noteBus, comp, drone = null, want = null, gen = 0, armed = false, live = false, retry = null;
     var hz = function (m) { return 440 * Math.pow(2, (m - 69) / 12); };
     var curve = function (v) { return Math.pow(v / 100, 1.7); };
+    /* Keep-alive: a looping silent <audio>. While it plays, iOS treats the page as media playback, so sound
+       (the spoken names included) goes through the silent switch and Do Not Disturb, and keeps going with the
+       screen off. It is started inside a tap (ensure) and paused when the page is hidden with nothing to play. */
+    var keep = null;
+    function keepEl() {
+      if (keep) return keep;
+      try {
+        var n = 8000, b = new Uint8Array(44 + n), dv = new DataView(b.buffer);
+        var w = function (o, str) { for (var i = 0; i < str.length; i++) b[o + i] = str.charCodeAt(i); };
+        w(0, "RIFF"); dv.setUint32(4, 36 + n, true); w(8, "WAVE"); w(12, "fmt "); dv.setUint32(16, 16, true);
+        dv.setUint16(20, 1, true); dv.setUint16(22, 1, true); dv.setUint32(24, 8000, true); dv.setUint32(28, 8000, true);
+        dv.setUint16(32, 1, true); dv.setUint16(34, 8, true); w(36, "data"); dv.setUint32(40, n, true);
+        for (var i = 44; i < b.length; i++) b[i] = 128;            // one second of 8-bit silence
+        keep = document.createElement("audio");
+        keep.setAttribute("playsinline", ""); keep.setAttribute("x-webkit-airplay", "deny");
+        keep.loop = true; keep.preload = "auto";
+        keep.src = URL.createObjectURL(new Blob([b], { type: "audio/wav" }));
+      } catch (e) { keep = null; }
+      return keep;
+    }
+    function keepPlay() {
+      var el = keepEl(); if (!el || !el.paused) return;
+      try { var p = el.play(); if (p && p.catch) p.catch(function () {}); } catch (e) {}
+      T.keep = true;
+    }
+    function keepPause() { if (keep && !keep.paused) { try { keep.pause(); } catch (e) {} } T.keep = false; }
+    /* A call, Siri, another app or the spoken voice can interrupt the audio. While a session is on, keep
+       asking for it back (and the drone with it) until it is running again. */
+    function revive() {
+      if (!ctx || !live || ctx.state === "running" || ctx.state === "closed") { if (retry) { clearInterval(retry); retry = null; } return; }
+      try { var p = ctx.resume(); if (p && p.then) p.then(function () { if (want !== null && !drone) startDrone(want); }, function () {}); } catch (e) {}
+      keepPlay();
+      if (!retry) retry = setInterval(revive, 1000);
+    }
     function ensure() {
       var AC = window.AudioContext || window.webkitAudioContext;
       if (!AC) return null;
@@ -212,7 +246,9 @@ function detectPitch(buf, sampleRate) {
         applyVol();
         // A silent sound started inside the tap is what makes iOS hand the page its audio.
         try { var s = ctx.createBufferSource(); s.buffer = ctx.createBuffer(1, 1, ctx.sampleRate); s.connect(ctx.destination); s.start(0); } catch (e) {}
+        try { ctx.addEventListener("statechange", function () { T.ctxState = ctx.state; if (ctx.state !== "running") revive(); }); } catch (e) {}
       }
+      live = true; keepPlay();
       if (ctx.state !== "running") { try { var p = ctx.resume(); if (p && p.catch) p.catch(function () {}); } catch (e) {} }
       if (want !== null && !drone) startDrone(want);
       return ctx;
@@ -276,10 +312,18 @@ function detectPitch(buf, sampleRate) {
       setTimeout(function () { try { old.disconnect(); } catch (e) {} }, 300);
       noteBus = ctx.createGain(); noteBus.gain.value = curve(prefs.noteVol); noteBus.connect(master);
     }
-    function stopAll() { gen++; want = null; killDrone(0.25); stopNotes(); T.drone = false; glow(false); }
-    function hush() {                                  // page hidden
-      gen++; killDrone(0.05); stopNotes();
+    function stopAll() {
+      gen++; want = null; killDrone(0.25); stopNotes(); T.drone = false; glow(false);
+      if (ctx) { try { var t = ctx.currentTime, g = master.gain; g.cancelScheduledValues(t); g.setValueAtTime(g.value, t); g.setValueAtTime(0.9, t + 0.4); } catch (e) {} }
+    }
+    function hush() {                                  // page hidden with nothing that plays on in the background
+      gen++; killDrone(0.05); stopNotes(); live = false; keepPause();
       if (ctx && ctx.state === "running") { try { ctx.suspend(); } catch (e) {} }
+    }
+    /* Everything (drone and notes) fades to silence over `sec` seconds: the sleep timer's ending. */
+    function fadeOut(sec) {
+      if (!ctx) return;
+      try { var t = ctx.currentTime, g = master.gain; g.cancelScheduledValues(t); g.setValueAtTime(Math.max(g.value, 0.0001), t); g.linearRampToValueAtTime(0.0001, t + sec); } catch (e) {}
     }
     /* One note. inst: piano | flute | pluck. */
     function note(midi, at, dur, vel, inst) {
@@ -345,6 +389,7 @@ function detectPitch(buf, sampleRate) {
     }
     return {
       ensure: ensure, applyVol: applyVol, duck: duck, startDrone: startDrone, stopAll: stopAll, hush: hush, note: note, keyChange: keyChange, stopNotes: stopNotes,
+      fadeOut: fadeOut, revive: revive, running: function () { return !!ctx && ctx.state === "running"; },
       arm: function () { armed = true; }, armedNow: function () { return armed; },
       setWant: function (pc) { want = pc; },
       now: function () { return ctx ? ctx.currentTime : 0; },
@@ -359,9 +404,9 @@ function detectPitch(buf, sampleRate) {
   var noteDur = function () { return Math.min(3, beatSec()); };
   /* vis: { deg, kind } where kind is "reveal" (a note whose degree is known) or "question" (not yet
      answered: the clock only ripples at its centre and is never told which degree it is). */
-  function playMidi(m, inst, dur, vis) {
+  function playMidi(m, inst, dur, vis, when) {
     Snd.ensure();
-    var at = Snd.now() + 0.04, len = dur || noteDur();
+    var at = Math.max(when || 0, Snd.now() + 0.04), len = dur || noteDur();
     T.notes.push(m); if (T.notes.length > 40) T.notes.shift();
     T.last = [m]; T.played++;
     Snd.note(m, at, len, 0.5, inst);
@@ -720,10 +765,14 @@ function detectPitch(buf, sampleRate) {
       prefs.voice = uri; prefs.voiceName = name; persist(); return;
     }
  if (cur.input && e.target.matches("input[type=range]")) cur.input(e.target, true); });
+  /* Hidden (another app, or the screen off): everything stops, except a mode that says it plays on
+     in the background (Hands-free), which keeps going until it is stopped or its timer runs out. */
+  var playsOn = function () { try { return !!(cur.background && cur.background()); } catch (e) { return false; } };
   document.addEventListener("visibilitychange", function () {
-    if (document.hidden) { if (cur.hidden) cur.hidden(); Snd.hush(); }
+    if (document.hidden) { if (playsOn()) return; if (cur.hidden) cur.hidden(); Snd.hush(); }
+    else if (playsOn()) Snd.revive();
   });
-  window.addEventListener("pagehide", function () { Snd.hush(); });
+  window.addEventListener("pagehide", function () { if (!playsOn()) Snd.hush(); });
 
   /* The quiet line under the clock that says how a revealed degree feels (Settings: Show feelings). */
   var feelLineHTML = function () { return prefs.showFeel ? '<p class="feel-line" id="feel-line"></p>' : ""; };
@@ -1212,13 +1261,15 @@ function detectPitch(buf, sampleRate) {
   function handsFree() {
     var s = prog.sel, setName = ["major", "minor", "chromatic", "custom"].indexOf(s.hfSet) >= 0 ? s.hfSet : "major", mins = [2, 5, 10].indexOf(s.hfMin) >= 0 ? s.hfMin : 5;
     var custom = Array.isArray(s.hfCustom) && s.hfCustom.length > 1 ? s.hfCustom.slice() : MAJ.slice();
-    var wake = null, running = false, vOpen = false;
+    var stopAfter = [0, 15, 30, 60].indexOf(s.hfSleep) >= 0 ? s.hfSleep : 0;      // sleep timer, minutes (0: off)
+    var running = false, vOpen = false;
     var setOf = function () { return setName === "custom" ? custom : SETS[setName]; };
     function setup() {
       view.innerHTML = '<h2 class="title">Hands-free</h2><div class="card">' +
         seg([["major", "Major"], ["minor", "Minor"], ["chromatic", "Chromatic"], ["custom", "Custom"]], 'data-sel="set"', setName, "Degrees") +
         (setName === "custom" ? dtogs(custom) : "") +
         '<div class="field"><span class="lbl">Key every</span>' + seg([["2", "2 min"], ["5", "5 min"], ["10", "10 min"]], 'data-sel="min"', String(mins), "Key change") + "</div>" +
+        '<div class="field"><span class="lbl">Stop after</span>' + seg([["0", "Off"], ["15", "15 min"], ["30", "30 min"], ["60", "60 min"]], 'data-sel="sleep"', String(stopAfter), "Stop after") + "</div>" +
         '<div class="row"><button type="button" class="chip" data-a="voice" aria-pressed="' + vOpen + '">Voice</button></div></div>' +
         (vOpen ? voiceHTML() : "") +
         (ckey = null, "") + clockHTML({ on: setOf(), tap: false, centre: centreBtn("start", ICON.play, "Start", setName === "custom" && custom.length < 2 ? "off" : "") });
@@ -1228,40 +1279,50 @@ function detectPitch(buf, sampleRate) {
     async function run() {
       var id = ++runId, live = function () { return id === runId; };
       var set = setOf().slice(), minor = setName === "minor" || (setName === "custom" && isMinorSet(set));
-      var pc = null, keyAt = 0, count = 0, last = -1; ckey = null;
+      var pc = null, keyAt = 0, count = 0, last = -1, startAt = Date.now(); ckey = null;
       running = true; Snd.ensure(); Snd.arm();
       Voice.prime();
-      try { if (navigator.wakeLock) navigator.wakeLock.request("screen").then(function (w) { wake = w; T.wake = true; if (!running) { try { w.release(); } catch (e) {} } }, function () {}); } catch (e) {}
+      // No screen wake lock: the screen may turn off and this keeps playing (see Snd's keep-alive).
+      nowPlaying(true, null);
       view.innerHTML = statusRow(["h-k", "h-d", "-", "h-n"]) +
         clockHTML({ on: set, tap: false, centre: centreBtn("stop", ICON.stop, "Stop") }) + feelLineHTML();
       $("h-d").textContent = "?"; $("h-n").textContent = "0"; $("h-k").textContent = "Key";
-      var beat = function () { return beatSec() * 1000; };
       T.events = [];
+      // Waits until a moment on the audio clock, so a page in the background (timers late) stays in time.
+      var until = function (t) { return new Promise(function (res) { setTimeout(res, Math.max(0, (t - Snd.now()) * 1000)); }); };
+      var sec = function (x) { return x * TS; };                        // seconds of music, on the audio clock
       while (live()) {
+        if (stopAfter && (Date.now() - startAt) / TS >= stopAfter * 60000) {   // sleep timer: fade out, then stop
+          T.phase = "fade"; Snd.fadeOut(8); await sleep(8500); if (!live()) return;
+          stopRun(false); if (!document.hidden) setup(); return;
+        }
         if (pc === null || (Date.now() - keyAt) / TS >= mins * 60000) {
           var np; do { np = rnd(12); } while (np === pc);
           pc = np; if ($("h-k")) $("h-k").textContent = "Key " + KEYNAMES[pc];
           MusicLog.playing("listen", true, { text: "Hands-free · " + KEYNAMES[pc] });
+          nowPlaying(true, pc);
           await Snd.keyChange(pc, prefs.cadence, minor); if (!live()) return; keyAt = Date.now();
         }
         var d; do { d = pick(set); } while (set.length > 1 && d === last); last = d;
         var m = midiOf(pc, d, rnd(2)); T.expected = [d]; T.phase = "listen"; Clk.clear(); feelLine(null);
         if ($("h-d")) $("h-d").textContent = "?";
-        for (var r = 0; r < prefs.hfRepeat; r++) {                    // the question, as many times as asked
-          playMidi(m, prefs.instrument, noteDur(), { kind: "question" }); T.events.push("ask");
-          if (r < prefs.hfRepeat - 1) { await sleep(2 * beat()); if (!live()) return; }
+        while (live() && !Snd.running()) { Snd.revive(); await sleep(500); }    // interrupted: wait for the sound to come back
+        if (!live()) return;
+        var t0 = Snd.now() + 0.05, apart = sec(2 * beatSec());
+        for (var r = 0; r < prefs.hfRepeat; r++) {                    // the question, as many times as asked, two beats apart
+          playMidi(m, prefs.instrument, noteDur(), { kind: "question" }, t0 + r * apart); T.events.push("ask");
         }
-        await sleep(beat() + prefs.hfWait * 1000); if (!live()) return;   // the last note's beat, then time to answer
+        await until(t0 + (prefs.hfRepeat - 1) * apart + sec(beatSec() + prefs.hfWait)); if (!live()) return;   // the last note's beat, then time to answer
         T.phase = "answer";
         if ($("h-d")) $("h-d").innerHTML = dm(d);
         T.events.push("speak"); show([d], Snd.now(), "reveal", 1400); feelLine(d);
         if (prefs.vStyle === "gentle") { await sleep(300); if (!live()) return; }   // a breath after the note, before the word
         await Voice.say(DEG[d][2]); if (!live()) return;
-        for (var q = 0; q < prefs.hfReplay; q++) {                    // then the note again, now with its name
-          await sleep(q === 0 ? 0.5 * beat() : 2 * beat()); if (!live()) return;
-          playMidi(m, prefs.instrument, noteDur(), { deg: d, kind: "reveal" }); T.events.push("replay");
+        if (prefs.hfReplay > 0) {                                     // then the note again, now with its name
+          var t1 = Snd.now() + sec(0.5 * beatSec());
+          for (var q = 0; q < prefs.hfReplay; q++) { playMidi(m, prefs.instrument, noteDur(), { deg: d, kind: "reveal" }, t1 + q * apart); T.events.push("replay"); }
+          await until(t1 + (prefs.hfReplay - 1) * apart + sec(beatSec())); if (!live()) return;
         }
-        if (prefs.hfReplay > 0) { await sleep(beat()); if (!live()) return; }
         count++; if ($("h-n")) $("h-n").textContent = String(count);
         T.phase = "gap";
         await sleep(prefs.hfGap * 1000);
@@ -1270,10 +1331,28 @@ function detectPitch(buf, sampleRate) {
     function stopRun(soft) {
       running = false; runId++; Snd.stopAll(); T.phase = "stopped"; MusicLog.playing("listen", false);
       if (!(soft && prefs.vStyle === "gentle")) Voice.cancel();            // Gentle: the word being said is allowed to finish
-      if (wake) { try { wake.release(); } catch (e) {} wake = null; } T.wake = false;
+      nowPlaying(false, null);
+      if (document.hidden) setTimeout(function () { if (!running) Snd.hush(); }, 600);   // nothing left to play: let the phone sleep
     }
-    cur.stop = function () { if (running) stopRun(); else Voice.cancel(); };
-    cur.hidden = function () { if (running) { stopRun(); setup(); } };
+    /* The lock screen and Control Center: what is playing, and a pause button that stops it. */
+    function nowPlaying(on, key) {
+      var ms = navigator.mediaSession; if (!ms) return;
+      try {
+        if (on) ms.metadata = new MediaMetadata({ title: "Hands-free" + (key === null ? "" : " · " + KEYNAMES[key]), artist: "Ear Training", album: "Music",
+          artwork: [{ src: "icon-192.png", sizes: "192x192", type: "image/png" }] });
+        ms.playbackState = on ? "playing" : "paused";
+      } catch (e) {}
+    }
+    var mediaKeys = function (on) {
+      var ms = navigator.mediaSession; if (!ms) return;
+      var stopIt = function () { if (running) { stopRun(true); if (!document.hidden) setup(); } };
+      var acts = { pause: stopIt, stop: stopIt, play: function () { if (!running) run(); } };
+      Object.keys(acts).forEach(function (k) { try { ms.setActionHandler(k, on ? acts[k] : null); } catch (e) {} });
+    };
+    mediaKeys(true);
+    cur.stop = function () { if (running) stopRun(); else Voice.cancel(); mediaKeys(false); nowPlaying(false, null); };
+    cur.background = function () { return running; };
+    cur.hidden = function () {};
     cur.input = function (el, done) { voiceInput(el, done); };
     cur.click = function (b) {
       var sel = b.dataset.sel, v = b.dataset.v, a = b.dataset.a;
@@ -1283,9 +1362,10 @@ function detectPitch(buf, sampleRate) {
       if (voiceClick(b, setup)) return;
       if (sel === "set") setName = v;
       else if (sel === "min") mins = +v;
+      else if (sel === "sleep") stopAfter = +v;
       else if (sel === "deg") { var i = +v, at = custom.indexOf(i); if (at >= 0) custom.splice(at, 1); else custom = sorted(custom.concat([i])); }
       else return;
-      prog.sel.hfSet = setName; prog.sel.hfMin = mins; prog.sel.hfCustom = custom; persist();
+      prog.sel.hfSet = setName; prog.sel.hfMin = mins; prog.sel.hfCustom = custom; prog.sel.hfSleep = stopAfter; persist();
       setup();
     };
   }
