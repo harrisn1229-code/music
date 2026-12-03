@@ -15,7 +15,7 @@
    See README.md for what an app's own page needs (home button, shared
    install and offline files). */
 self.MUSIC = {
-  version: "1.61.0",
+  version: "1.62.0",
   // Files more than one app uses. Kept available offline like everything else.
   shared: ["shared/theory.js", "shared/icons.js", "shared/feelings.js", "shared/account.js", "shared/ai.js", "shared/assistant.js", "shared/settings.js", "shared/log.js", "shared/timer.js", "shared/tabbar.js", "shared/cloud-config.js", "shared/cloud.js", "shared/vendor/supabase.js", "shared/vendor/marked.min.js"],
   // The home screen's own tabs along the bottom, besides Home itself (the bar is shared/tabbar.js: Home,
@@ -33,7 +33,9 @@ self.MUSIC = {
     { id: "apps", name: "Apps", order: ["looper", "playalong", "note-cards", "ear", "melody", "scratchpad", "barline"] },
     { id: "practice", name: "Tools" },
     { id: "songs", name: "Songs", tab: "library", order: ["originals", "covers"] },
-    { id: "reference", name: "Reference", tab: "library", order: ["circle", "modes", "chords", "arps", "chains", "drills", "files"] }
+    { id: "reference", name: "Reference", tab: "library", order: ["circle", "modes", "chords", "arps", "chains", "drills", "files"] },
+    // One line per book, from library/books/index.js (written by library/build-books.py), not listed here.
+    { id: "bookshelf", name: "Bookshelf", tab: "library", books: true }
   ],
   // Tiles that open a page inside another app rather than an app of their own.
   // Not saved for offline here (the app they open does that). "icon" is a Library shelf icon.
@@ -94,10 +96,12 @@ self.MUSIC = {
       section: "reference",
       home: false,                          // its shelves are tiles of their own (shortcuts above)
       name: "Library",
-      about: "Songs, drills, production chains, and every mode, chord and voicing in any key",
+      about: "Songs, drills, production chains, books, and every mode, chord and voicing in any key",
       color: "#9F2D3F",
       icon: "icon-192.png",
-      files: ["index.html", "icon.svg", "icon-192.png", "chains.json"]
+      sync: { at: "library:books:syncedAt", page: "books.html" },   // Bookshelf's reading places
+      // Bookshelf's pages are here; the books themselves (books/*.md) are kept once the shelf has been opened.
+      files: ["index.html", "icon.svg", "icon-192.png", "chains.json", "books.html", "books.js", "books/index.js"]
     },
     {
       id: "barline",                       // folder name, also the link from the home screen

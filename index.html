@@ -279,6 +279,7 @@ dialog h2{margin:0 0 .75rem;font:800 1.75rem/1 var(--display)}
 </dialog>
 
 <script src="apps.js"></script>
+<script src="library/books/index.js"></script>
 <script src="shared/icons.js"></script>
 <script src="shared/ai.js"></script>
 <script src="shared/assistant.js"></script>
@@ -315,7 +316,10 @@ dialog h2{margin:0 0 .75rem;font:800 1.75rem/1 var(--display)}
   const BOXES = { home: "tiles", library: "lib-tiles" };
   function render() {
     Object.keys(BOXES).forEach((t) => { $(BOXES[t]).textContent = ""; });
-    const apps = REG.apps.filter((app) => app.home !== false).concat(REG.shortcuts || []);
+    // Bookshelf's lines are its books (library/books/index.js), each opening in Library's Bookshelf.
+    const bookSec = (REG.sections || []).find((x) => x.books);
+    const books = bookSec ? (self.MUSIC_BOOKS || []).map((b) => ({ id: "book-" + b.id, name: b.title, href: "library/books.html#/" + encodeURIComponent(b.id), section: bookSec.id })) : [];
+    const apps = REG.apps.filter((app) => app.home !== false).concat(REG.shortcuts || [], books);
     const secs = (REG.sections || []).concat([{ id: null, name: "" }]);   // anything without a known section goes last on Home, untitled
     const known = new Set((REG.sections || []).map((x) => x.id));
     secs.forEach((sec) => {
@@ -549,7 +553,7 @@ dialog h2{margin:0 0 .75rem;font:800 1.75rem/1 var(--display)}
       };
       const poll = setInterval(() => { if ((Number(lsGet(app.sync.at)) || 0) >= started) finish(true); }, 250);
       const limit = setTimeout(() => finish(false), 25000);
-      frame.src = app.id + "/";
+      frame.src = app.id + "/" + (app.sync.page || "");
       document.body.appendChild(frame);
     });
   }

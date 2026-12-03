@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bookshelf</title>
+<meta name="description" content="Books written from your School classes and notes, to read whenever you like. Works offline.">
+<meta name="theme-color" content="#F2F3F6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0D0E12" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Music">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="format-detection" content="telephone=no">
+<!-- Bookshelf is one of Library's shelves: it installs and works offline through the files one folder up. -->
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<script src="../shared/settings.js"></script>
+<style>
+/* Bookshelf: Library's books, one page per chapter. The same grey page and bar as Library's other
+   shelves; the chapter text itself is set for reading (a book face, a comfortable measure, a size you choose). */
+:root{
+  --bg:#F2F3F6; --surface:#FFFFFF; --surface-2:#F0F1F5; --surface-3:#E3E6EE;
+  --text:#14171F; --muted:#5F6675; --line:#E3E6EC;
+  --sel:#14171F; --on-sel:#FFFFFF; --focus:#8A5A2B;
+  --accent:#8A5A2B; --accent-soft:#F4ECE3; --mark:#FFE9A8;
+  --sh:0 0 0 1px rgb(20 24 44 / .07), 0 1px 2px rgb(22 26 52 / .05);
+  --r-lg:1.25rem; --r-md:.875rem;
+  --ui:-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,Roboto,"Segoe UI","Noto Music",sans-serif;
+  --serif:"Iowan Old Style","Charter","Bitstream Charter","Sitka Text",Cambria,Georgia,serif;
+  --gut-l:max(16px, env(safe-area-inset-left, 0px));
+  --gut-r:max(16px, env(safe-area-inset-right, 0px));
+  --read:18px;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0D0E12; --surface:#181A20; --surface-2:#21242C; --surface-3:#2E323D;
+    --text:#ECEEF4; --muted:#9BA1B0; --line:#292D38;
+    --sel:#ECEEF4; --on-sel:#14171F; --focus:#C99766;
+    --accent:#C99766; --accent-soft:#2A241D; --mark:#5A4A1C;
+    --sh:0 0 0 1px rgb(255 255 255 / .06);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0D0E12; --surface:#181A20; --surface-2:#21242C; --surface-3:#2E323D;
+  --text:#ECEEF4; --muted:#9BA1B0; --line:#292D38;
+  --sel:#ECEEF4; --on-sel:#14171F; --focus:#C99766;
+  --accent:#C99766; --accent-soft:#2A241D; --mark:#5A4A1C;
+  --sh:0 0 0 1px rgb(255 255 255 / .06);
+  color-scheme:dark;
+}
+@media (prefers-reduced-motion: no-preference){ @view-transition{navigation:auto} }
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--text);font:16px/1.45 var(--ui);-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;touch-action:manipulation}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p,ul,ol{margin:0;padding:0}
+ul,ol{list-style:none}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+[hidden]{display:none !important}
+.wrap{width:100%;max-width:68rem;margin:0 auto;padding-left:var(--gut-l);padding-right:var(--gut-r)}
+.narrow{max-width:44rem}
+
+/* ---------- top bar (as on Library's other shelves) ---------- */
+.bar{position:sticky;top:0;z-index:10;padding-top:env(safe-area-inset-top, 0px);background:color-mix(in srgb, var(--bg) 88%, transparent);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.bar-in{display:flex;align-items:center;gap:.65rem;min-height:3.75rem}
+.icon-btn{width:2.5rem;height:2.5rem;border-radius:50%;background:var(--surface);box-shadow:var(--sh);display:inline-grid;place-items:center;flex:none}
+.icon-btn:active{transform:scale(.92)}
+.icon-btn svg{width:1.25rem;height:1.25rem}
+.icon-btn[aria-pressed="true"]{background:var(--sel);color:var(--on-sel)}
+.logo{width:2.25rem;height:2.25rem;border-radius:.6rem;flex:none;display:block}
+.brand{flex:1;min-width:0;font-size:1.3125rem;font-weight:800;letter-spacing:-.015em;line-height:1.1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand.small{font-size:1.0625rem}
+.bar-r{display:flex;gap:.5rem;flex:none}
+.progress{position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--accent);transition:width .15s linear}
+
+main{padding-top:.25rem;padding-bottom:calc(3rem + var(--tabbar-h, env(safe-area-inset-bottom, 0px)))}
+
+/* ---------- shelf ---------- */
+.search{display:flex;align-items:center;gap:.6rem;height:2.875rem;padding:0 .9rem;border-radius:var(--r-md);background:var(--surface);box-shadow:var(--sh);color:var(--muted)}
+.search:focus-within{outline:3px solid var(--focus);outline-offset:2px}
+.search svg{width:1.05rem;height:1.05rem;flex:none}
+.search input{flex:1;min-width:0;height:100%;border:0;background:none;color:var(--text);font:inherit;outline:none;-webkit-appearance:none;appearance:none}
+.search input::placeholder{color:var(--muted)}
+.sec h2{margin:1.5rem .125rem .6rem;font-size:1.25rem;font-weight:800;letter-spacing:-.01em}
+.rows{display:grid;gap:.5rem}
+@media (min-width:48rem){ .rows.books{grid-template-columns:repeat(auto-fill, minmax(20rem, 1fr))} }
+.row{display:flex;align-items:center;gap:.75rem;padding:.8rem .9rem;border-radius:var(--r-md);background:var(--surface);box-shadow:var(--sh);min-width:0}
+.row:active{transform:scale(.99)}
+.spine{flex:none;width:.3rem;align-self:stretch;min-height:2.25rem;border-radius:99px;background:var(--c, var(--accent))}
+.row-m{flex:1;min-width:0}
+.row-t{display:block;font-weight:800;font-size:1.0625rem;line-height:1.25}
+.row-s{display:block;margin-top:.1rem;color:var(--muted);font-size:.875rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row-n{flex:none;color:var(--muted);font-size:.875rem;font-weight:700;font-variant-numeric:tabular-nums}
+.row-n.done{color:var(--accent)}
+.go{flex:none;width:.9rem;height:.9rem;color:var(--muted)}
+.cont{margin-top:.9rem}
+.cont .row{background:var(--accent-soft);box-shadow:none}
+.cont .row-s{color:var(--text)}
+.hit{display:block;padding:.75rem .9rem;border-radius:var(--r-md);background:var(--surface);box-shadow:var(--sh)}
+.hit b{display:block;font-weight:800}
+.hit small{display:block;color:var(--muted);font-size:.8125rem;font-weight:700;margin-bottom:.15rem}
+.hit p{margin-top:.25rem;color:var(--muted);font-size:.9375rem;line-height:1.45}
+.hit mark{background:var(--mark);color:inherit;border-radius:.2rem;padding:0 .1rem}
+.empty{margin-top:1.25rem;padding:1.1rem 1.2rem;border-radius:var(--r-md);background:var(--surface-2);color:var(--muted)}
+
+/* ---------- a book's contents ---------- */
+.cover{margin:.5rem .125rem 0;padding:1.25rem 1.25rem 1.1rem;border-radius:var(--r-lg);background:var(--surface);box-shadow:var(--sh);border-left:.45rem solid var(--c, var(--accent))}
+.cover h1{font-family:var(--serif);font-size:clamp(1.9rem, 1.4rem + 2.4vw, 2.6rem);font-weight:700;letter-spacing:-.015em;line-height:1.08}
+.cover p{margin-top:.4rem;color:var(--muted);font-family:var(--serif);font-size:1.0625rem;font-style:italic}
+.meter{height:.3rem;margin-top:1rem;border-radius:99px;background:var(--surface-3);overflow:hidden}
+.meter i{display:block;height:100%;background:var(--c, var(--accent));border-radius:99px}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:.75rem;margin-top:.9rem;width:100%;padding:.85rem 1rem;border-radius:var(--r-md);background:var(--sel);color:var(--on-sel);font-weight:800;text-align:left}
+.cta span{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cta small{flex:none;font-weight:600;opacity:.75}
+.cta:active{transform:scale(.99)}
+.toc{margin-top:.5rem}
+.toc h2{margin:1.5rem .125rem .5rem;font-size:.8125rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.toc h2 b{display:block;margin-top:.15rem;font-size:1.1875rem;letter-spacing:-.01em;text-transform:none;color:var(--text)}
+.ch{display:flex;align-items:baseline;gap:.75rem;padding:.7rem .9rem;border-radius:var(--r-md);background:var(--surface);box-shadow:var(--sh)}
+.ch:active{transform:scale(.99)}
+.ch i{flex:none;width:1.6rem;font-style:normal;font-weight:800;color:var(--muted);font-variant-numeric:tabular-nums}
+.ch span{flex:1;min-width:0;font-weight:700}
+.ch svg{flex:none;width:1rem;height:1rem;color:var(--accent);align-self:center}
+.ch.now{box-shadow:0 0 0 2px var(--accent)}
+.ch.read span{color:var(--muted);font-weight:600}
+.toc .rows{gap:.4rem}
+.school-link{display:inline-flex;align-items:center;gap:.4rem;margin:1.5rem .125rem 0;color:var(--muted);font-weight:700;font-size:.9375rem}
+.school-link svg{width:1.1rem;height:1.1rem}
+
+/* ---------- a chapter ---------- */
+.reader{max-width:var(--measure, 38rem);margin:0 auto}
+.opener{margin:1rem 0 2rem;padding-bottom:1.5rem;border-bottom:1px solid var(--line)}
+.kicker{display:block;font-size:.8125rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.opener h2{margin-top:.35rem;font-family:var(--serif);font-size:clamp(1.75rem, 1.4rem + 1.8vw, 2.25rem);font-weight:700;line-height:1.12;letter-spacing:-.01em}
+.opener .prose{margin-top:.75rem}
+.ch-head{margin:1rem 0 1.25rem}
+.ch-head h1{margin-top:.35rem;font-family:var(--serif);font-size:clamp(1.65rem, 1.3rem + 1.6vw, 2.1rem);font-weight:700;line-height:1.15;letter-spacing:-.01em}
+.prose{font-family:var(--serif);font-size:var(--read);line-height:1.62;overflow-wrap:break-word}
+.sans .prose{font-family:var(--ui);line-height:1.58}
+.prose p{margin:0 0 1em}
+.prose h3{font-family:var(--ui);font-size:1.12em;font-weight:800;letter-spacing:-.005em;line-height:1.3;margin:1.8em 0 .5em}
+.prose h4{font-family:var(--ui);font-size:1em;font-weight:800;margin:1.4em 0 .4em}
+.prose ul{list-style:disc;padding-left:1.25em;margin:0 0 1em}
+.prose ol{list-style:decimal;padding-left:1.4em;margin:0 0 1em}
+.prose li{margin:.3em 0}
+.prose li > p{margin:0}
+.prose strong{font-weight:700}
+.prose em{font-style:italic}
+.prose code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.85em;background:var(--surface-2);padding:.1em .35em;border-radius:.35rem}
+.prose pre{background:var(--surface-2);padding:.8rem;border-radius:var(--r-md);overflow-x:auto;margin:0 0 1em;font-size:.85em}
+.prose pre code{background:none;padding:0}
+.prose hr{border:0;border-top:1px solid var(--line);margin:2em 0}
+.prose a{color:inherit;text-decoration:underline;text-underline-offset:2px;text-decoration-color:var(--muted)}
+.prose blockquote{margin:1.4em 0;padding:.9em 1.05em;border-radius:var(--r-md);background:var(--surface-2);font-size:.95em}
+.prose blockquote p:last-child{margin-bottom:0}
+.prose blockquote.try{background:var(--accent-soft)}
+.prose blockquote.short{background:transparent;box-shadow:inset 0 0 0 1.5px var(--line)}
+.prose blockquote > p:first-child > strong:first-child{font-family:var(--ui);font-size:.8em;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-right:.35em}
+.tbl{overflow-x:auto;margin:0 0 1.2em;-webkit-overflow-scrolling:touch;border-radius:var(--r-md);box-shadow:0 0 0 1px var(--line)}
+.prose table{border-collapse:collapse;font-family:var(--ui);font-size:.82em;line-height:1.4;width:100%;background:var(--surface)}
+.prose th,.prose td{padding:.5rem .65rem;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.prose tr:last-child td{border-bottom:0}
+.prose th{font-weight:800;background:var(--surface-2)}
+.abc{margin:0 0 1.2em;padding:.5rem .25rem;border-radius:var(--r-md);background:var(--surface);box-shadow:0 0 0 1px var(--line);color:var(--text);overflow-x:auto}
+.abc svg{display:block;height:auto}
+.pager{display:grid;gap:.6rem;margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid var(--line)}
+.pg{display:flex;align-items:center;gap:.75rem;padding:.9rem 1rem;border-radius:var(--r-md);background:var(--surface);box-shadow:var(--sh)}
+.pg:active{transform:scale(.99)}
+.pg small{display:block;color:var(--muted);font-size:.8125rem;font-weight:700}
+.pg b{display:block;font-weight:800;line-height:1.25}
+.pg div{flex:1;min-width:0}
+.pg svg{flex:none;width:1rem;height:1rem;color:var(--muted)}
+.pg.next{background:var(--sel);color:var(--on-sel);box-shadow:none}
+.pg.next small,.pg.next svg{color:inherit;opacity:.75}
+.endmark{margin:2rem 0 0;text-align:center;color:var(--muted);font-family:var(--serif);font-style:italic}
+
+/* reading settings */
+.sheet{position:fixed;z-index:20;right:max(12px, env(safe-area-inset-right, 0px));top:calc(env(safe-area-inset-top, 0px) + 3.6rem);width:min(18rem, calc(100vw - 24px));padding:.9rem;border-radius:var(--r-lg);background:var(--surface);box-shadow:0 10px 40px rgb(0 0 0 / .18), var(--sh);display:grid;gap:.75rem}
+.sheet .seg{display:grid;grid-template-columns:1fr 1fr;gap:.35rem;padding:.25rem;border-radius:999px;background:var(--surface-2)}
+.sheet .seg button{height:2.4rem;border-radius:999px;font-weight:700}
+.sheet .seg button[aria-pressed="true"]{background:var(--surface);box-shadow:var(--sh)}
+.sheet .serif-b{font-family:var(--serif);font-size:1.05rem}
+.sizes{display:flex;align-items:center;gap:.5rem}
+.sizes button{flex:none;width:2.75rem;height:2.5rem;border-radius:999px;background:var(--surface-2);font-weight:800}
+.sizes button:disabled{opacity:.35}
+.sizes span{flex:1;text-align:center;color:var(--muted);font-weight:700;font-variant-numeric:tabular-nums}
+.sizes .a1{font-size:.85rem}
+.sizes .a2{font-size:1.2rem}
+</style>
+</head>
+<body>
+<script src="../shared/tabbar.js" data-app></script>
+<header class="bar">
+  <div class="bar-in wrap">
+    <a class="icon-btn" id="nav" href="../" aria-label="Music home, all apps"></a>
+    <svg class="logo" id="logo" viewBox="0 0 512 512" aria-hidden="true"><style>.mlt{fill:#fff;stroke:rgb(20 24 44/.1);stroke-width:8}.mll{stroke:var(--lc,#8A5A2B)}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .mlt{fill:#000;stroke:rgb(255 255 255/.14)}:root:not([data-theme="light"]) .mll{stroke:var(--lcd,#C99766)}}:root[data-theme="dark"] .mlt{fill:#000;stroke:rgb(255 255 255/.14)}:root[data-theme="dark"] .mll{stroke:var(--lcd,#C99766)}</style><rect class="mlt" x="4" y="4" width="504" height="504" rx="110"/><g class="mll" id="logo-g" transform="translate(107.5 107.5) scale(12.04)" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></g></svg>
+    <h1 class="brand" id="brand">Bookshelf</h1>
+    <div class="bar-r">
+      <button class="icon-btn" id="find-btn" type="button" aria-label="Search the books" hidden><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="7" cy="7" r="4.8"/><path d="M10.6 10.6 14 14"/></svg></button>
+      <button class="icon-btn" id="aa-btn" type="button" aria-label="Text size and typeface" aria-pressed="false" hidden><svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5.6 4.5h1.6L11.3 15H9.6l-1-2.7H4.2L3.2 15H1.5zm2.5 6.4L6.4 6.4l-1.7 4.5zM14.6 8c1.9 0 3 .9 3 2.6V15h-1.5v-.9c-.4.7-1.2 1.1-2.2 1.1-1.4 0-2.3-.8-2.3-2 0-1.3 1-2 2.8-2h1.6v-.3c0-.9-.5-1.4-1.5-1.4-.8 0-1.4.3-1.8.9l-1-.9c.6-.9 1.6-1.4 2.9-1.4zm-.4 6c1 0 1.8-.6 1.8-1.6v-.4h-1.5c-1 0-1.4.3-1.4.9s.4 1.1 1.1 1.1z"/></svg></button>
+      <button class="icon-btn" id="ai-btn" type="button" data-assistant aria-label="Assistant"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M9 2.5l1.7 4.8 4.8 1.7-4.8 1.7L9 15.5l-1.7-4.8L2.5 9l4.8-1.7z"/><path d="M15.5 12.5l.8 1.9 1.9.8-1.9.8-.8 1.9-.8-1.9-1.9-.8 1.9-.8z"/></svg></button>
+    </div>
+  </div>
+  <div class="progress" id="progress"></div>
+</header>
+
+<div class="sheet" id="aa" role="dialog" aria-label="Text size and typeface" hidden>
+  <div class="seg" role="group" aria-label="Typeface">
+    <button class="serif-b" type="button" data-face="serif">Book</button>
+    <button type="button" data-face="sans">Plain</button>
+  </div>
+  <div class="sizes">
+    <button class="a1" type="button" data-size="-1" aria-label="Smaller text">A</button>
+    <span id="size-l"></span>
+    <button class="a2" type="button" data-size="1" aria-label="Larger text">A</button>
+  </div>
+</div>
+
+<main class="wrap" id="view"></main>
+<noscript><p class="wrap">Bookshelf needs JavaScript turned on.</p></noscript>
+
+<script src="../shared/icons.js"></script>
+<script src="../shared/ai.js"></script>
+<script src="../shared/assistant.js"></script>
+<script src="../shared/cloud-config.js"></script>
+<script src="../shared/cloud.js"></script>
+<script src="books/index.js"></script>
+<script src="books.js"></script>
+</body>
+</html>

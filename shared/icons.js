@@ -60,6 +60,8 @@
     drills: '<path d="M6.5 6.5v11M17.5 6.5v11M3.5 9.5v5M20.5 9.5v5M6.5 12h11"/>',
     // Originals: same as the Originals app
     originals: P.originals,
+    // Bookshelf: an open book
+    books: '<path d="M12 6.8C10 5.2 7 4.6 3 5v13.5c4-.4 7 .2 9 1.8 2-1.6 5-2.2 9-1.8V5c-4-.4-7 .2-9 1.8z"/><path d="M12 6.8v13.5"/><path d="M6 9h3.2M6 12h3.2M14.8 9H18M14.8 12H18"/>',
     // My files: a folder
     files: '<path d="M3 7.5A2 2 0 0 1 5 5.5h4l2 2.5h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M3 11h18"/>'
   };

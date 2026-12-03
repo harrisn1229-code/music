@@ -2,7 +2,7 @@
 
 One music app with several tools inside it. Open Music, pick a tool. Along the bottom of the
 home screen and School is a bar of four tabs: Home (the tools, in two sections: Apps, then Tools),
-School, Calendar and Library (Songs, then Reference).
+School, Calendar and Library (Songs, Reference, then Bookshelf).
 
 Live at <https://harrisn1229-code.github.io/music/> (GitHub Pages, deployed from
 `main`).
@@ -17,6 +17,7 @@ Live at <https://harrisn1229-code.github.io/music/> (GitHub Pages, deployed from
 | Barline | `barline/` | Chord charts with a click track; a Theory tab breaks down the progression (key, Roman numerals, what each section does) on the device |
 | Note Cards | `note-cards/` | Flashcards for modes, arpeggios, triads and 7th chords, plus scale degrees, intervals and progressions on the neck |
 | Library | `library/` | No tile of its own: its shelves (Modes, Chords, Arpeggios, Chains, Drills, My files) are each a line in the Library tab's menu |
+| Bookshelf | `library/books.html`, `library/books/` | Books written from School's classes and the notes, read a chapter at a time; each book is a line in the Library tab's Bookshelf section |
 | School | `school/` | The curriculum and your progress: classes, lessons, quizzes and tests |
 | Melody & Harmony | `melody/` | Melodies over your chords, a second voice in thirds, sixths or counterpoint, and what each line is doing |
 | Ear Training | `ear/` | Scale degrees over a drone: degrees, melodies, singing and hands-free listening |
@@ -55,7 +56,7 @@ shared/vendor/         The Supabase browser library, and marked (Markdown for Li
 cloud/setup.sql        One-time database setup for accounts
 barline/               Barline, self-contained
 note-cards/            Note Cards (reads shared/theory.js)
-library/               Library (reads shared/theory.js; chains.json is built from the vault)
+library/               Library (reads shared/theory.js; chains.json is built from the vault); books.html, books.js and books/ are Bookshelf
 ear/                   Ear Training (index.html, app.js, app.css; synthesizes all its sound)
 melody/                Melody & Harmony (index.html, app.js, app.css; gen.js, harmony.js and learn.js are pure; sound from playalong/samples.js)
 tuner/                 Tuner (index.html, app.js, app.css; pitch detection in the browser)
@@ -112,8 +113,8 @@ is lit and every tab is a plain link. A tool's own fixed or sticky bottom bars s
 `var(--dock-safe, env(safe-area-inset-bottom, 0px))`; toasts add `var(--tabbar-h, …)` to their offset. Home, Calendar and Library are
 views of the home page, switched in place; School is its own page (`school/`), so its tab is a link, and School's
 Calendar tab links to `../#tab=calendar` (Calendar in whichever view was used last) and its Library
-tab to `../#library`. Library is a plain menu (one line per item, no icons), in two sections: Songs (Originals, Covers) and
-Reference (Circle of Fifths and Library's shelves). A tool's Home button is a plain link to `../`; the home
+tab to `../#library`. Library is a plain menu (one line per item, no icons), in three sections: Songs (Originals, Covers),
+Reference (Circle of Fifths and Library's shelves) and Bookshelf (one line per book). A tool's Home button is a plain link to `../`; the home
 page brings you back to the tab whose tile or line opened it (noted for that one return in `sessionStorage`). The bar
 carries its own colours and draws nothing inside a frame. Every page with it must run edge to edge
 (`viewport-fit=cover` in its viewport tag), or the bar loses its strip over the phone's home
@@ -279,6 +280,40 @@ build shrinks them to WebP in `library/plugins/` (needs Pillow: `pip3 install pi
 not saved for offline use up front; each is kept once it has been viewed. Screenshots that show
 the wrong thing (a YouTube thumbnail, an empty device) are listed in `SKIP` in the build script
 until they are re-shot.
+
+### Bookshelf
+
+Books to read, not look things up in: one per School class (Music Fundamentals, Reading & Rhythm, …
+Jazz Harmony) and books on a topic (Guitar, Bass). The Library tab's Bookshelf section has a line per
+book; each opens `library/books.html#/<book>`, its cover and contents, and `#/<book>/<n>` is a
+chapter. `#/` is every book, with a search across all of them.
+
+- **The books** are Markdown, one file each in `library/books/` (`<id>.md`). `#` is a part (a course,
+  in a class book), `##` a chapter (a lesson), `###` a section; what comes before the first part is
+  the foreword. A class book marks each part `<!-- course: NN -->` and each chapter
+  `<!-- lesson: NN.L -->`. Two callouts: a blockquote starting **Try it.** or **In short.** A fenced
+  ```` ```abc ```` block is drawn as notation (Barline's abcjs). Frontmatter: `id`, `title`, `subtitle`,
+  `shelf` (`classes` or `topics`) and, for a class book, `class`.
+- **The index**: `python3 library/build-books.py` checks every book (no wikilinks, checkboxes or
+  stray headings) and writes `library/books/index.js` (`self.MUSIC_BOOKS`), which the home screen and
+  Bookshelf both load. Run it after adding or changing a book, then raise `version` in `apps.js`.
+- **Where they came from**: the class books were written from School's own notes (the class, its
+  courses, every concept card and the reference notes each lesson cites, in `school-src/`); the topic
+  books from the vault's Guitar and Bass folders. They are written in their own words, like everything
+  in this public repo: no lyrics, nothing copied from a method book or a video (Guitar Sight Reading is
+  a companion to Leavitt's book, which stays out of the repo). When the notes change a lot, a book can
+  be rewritten from them the same way.
+- **Reading**: the place in each book (chapter and how far down it), the chapters finished (at the end
+  of a chapter) and the text size and face (Book or Plain) are kept on the device under
+  `library:books:v1`; with a Music account the `books` document follows you between devices, merged
+  book by book (the newer place wins, finished chapters add up). The home screen's sync opens
+  `library/books.html` out of sight for it (`sync.page` in `apps.js`).
+- **Practice Log**: reading counts as time in Library like any of its pages; a chapter read for 45
+  seconds is noted (`read`), and so is each chapter finished.
+- **Offline**: the pages and the index are saved with the rest of Music; the books themselves are
+  fetched and kept once Bookshelf has been opened.
+- **The assistant** sees the chapter you are reading, so "explain this" or "quiz me on this chapter"
+  works from any chapter.
 
 ## Claude
 
