@@ -558,8 +558,7 @@
       seg(SHOWS, "show", prefs.show, "Display") +
       '<div class="ctl"><button type="button" class="btn big" data-a="new">' + ICON.new + 'New</button>' +
       '<button type="button" class="btn big quiet" data-a="random" id="b-random">' + ICON.dice + 'Random</button></div>' +
-      '<div class="ctl"><button type="button" class="btn quiet" data-a="play" id="b-play"></button>' +
-      '<button type="button" class="btn quiet" data-a="stop" id="b-stop">' + ICON.stop + "Stop</button></div>" +
+      '<div class="ctl"><button type="button" class="btn quiet" data-a="play" id="b-play"></button></div>' +
       '<div class="ctl2"><button type="button" class="chip" data-a="slow" id="b-slow">Slow</button>' + tog("loop", "Loop", prefs.loop) +
       (cur && cur.prog ? tog("comp", "Chords", prefs.comp) : "") +
       (cur && cur.src === "yours" ? '<button type="button" class="chip" data-a="edit" aria-pressed="' + ui.edit + '">Edit</button>' : "") +
@@ -571,10 +570,12 @@
     return (prefs.key === "r" || !sc ? (prefs.key === "r" ? "Random" : keyLabel(+prefs.key, sc)) : keyLabel(+prefs.key, sc)) + " " + (sc ? sc.name : "Random") + " · " + prefs.len;
   }
   function syncButtons() {
-    const p = $("b-play"), s = $("b-stop"), sl = $("b-slow");
+    const p = $("b-play"), sl = $("b-slow");
     if (!p) return;
-    p.innerHTML = ICON.play + (ui.played ? "Replay" : "Play");
-    p.disabled = !cur; sl.disabled = !cur; s.disabled = !Play.playing();
+    const on = Play.playing();                       // one button: Play starts it, the same button stops it
+    p.innerHTML = on ? ICON.stop + "Stop" : ICON.play + (ui.played ? "Replay" : "Play");
+    p.setAttribute("aria-pressed", String(on));
+    p.disabled = !cur && !on; sl.disabled = !cur;
   }
   function setPhase(t) { const el = $("phase"); if (!el) return; el.hidden = !t; el.textContent = t; el.classList.toggle("hot", t === "Echo"); }
   function mark(idx, hidx) {
@@ -945,7 +946,7 @@
     if (b.dataset.k !== undefined && cur) { if (ui.edit && cur.src === "yours") { ui.esel = +b.dataset.k; renderPlayer(); } const n = cur.notes[+b.dataset.k]; Snd.note(n.m, Snd.ensure() ? Snd.now() + 0.01 : 0, 0.9, 0.85, prefs.sound); b.classList.add("on"); setTimeout(() => { if (!Play.playing()) b.classList.remove("on"); }, 350); return; }
     if (a === "random") randomize();
     else if (a === "new") { const m = makeMelody(); if (m) setCur(m); }
-    else if (a === "play") Play.start();
+    else if (a === "play") { if (Play.playing()) Play.stop(); else Play.start(); }
     else if (a === "slow") Play.start(true);
     else if (a === "stop") Play.stop();
     else if (a === "star") toggleSave();
