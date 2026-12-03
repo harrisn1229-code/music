@@ -3,7 +3,9 @@
    The plan is a default week: for each weekday, blocks of time for one kind of practice
    (Guitar 60m, Production 60m, School, Bass, Piano). Every week starts from it, Monday to Sunday
    so the weekend can catch up, and can be changed for that week alone: a block moved to another
-   day, skipped, ticked by hand, or one added. The default week changes only in Edit plan.
+   day, skipped, ticked by hand, made longer, shorter or another kind, or one added. Edit plan opens
+   on the week being looked at (Monday to Sunday, with arrows to other weeks), where blocks can be
+   taken off that week and added back; its Default side changes the default week.
 
    Nothing has to be ticked: shared/log.js's sessions say how long went to what.
      - The Timer's blocks count by their activity: Guitar, Bass and Piano as themselves;
@@ -27,7 +29,7 @@
    Calendar, which waits until the line is left before it draws again.
 
    Saved under plan:v1 {v, at, days: {0..6 (Sunday = 0): [{id, cat, min}]}, weeks: {Monday
-   "YYYY-MM-DD": {moved: {id: day}, skip: {id: 1}, done: {id: 1}, added: [{id, cat, min, day}]}},
+   "YYYY-MM-DD": {moved: {id: day}, skip: {id: 1}, done: {id: 1}, edit: {id: {cat, min}}, added: [{id, cat, min, day}]}},
    playing: [{t, cat}], focus: {cat: text}}. With a Music account it is also the "plan" document; whichever copy
    was changed last wins. */
 (function () {
@@ -93,6 +95,11 @@
     Object.keys(wk).filter(function (k) { return /^\d{4}-\d\d-\d\d$/.test(k); }).sort().slice(-KEEP_WEEKS).forEach(function (k) {
       var w = wk[k] || {}, o = {};
       ["moved", "skip", "done"].forEach(function (f) { if (w[f] && typeof w[f] === "object") o[f] = w[f]; });
+      if (w.edit && typeof w.edit === "object") {
+        var ed = {};
+        Object.keys(w.edit).forEach(function (id) { var x = block(w.edit[id]); if (x) ed[id] = { cat: x.cat, min: x.min }; });
+        if (Object.keys(ed).length) o.edit = ed;
+      }
       if (Array.isArray(w.added)) o.added = w.added.map(function (b) { var x = block(b); if (x && /^\d{4}-\d\d-\d\d$/.test(b.day)) { x.day = b.day; return x; } return null; }).filter(Boolean);
       out.weeks[k] = o;
     });
@@ -175,16 +182,18 @@
   }
 
   /* ---------- one week ---------- */
-  function week(mon, p) {
-    p = p || read();
-    var w = p.weeks[mon] || {}, days = {}, list = [], t = today(), i;
+  // The week's blocks by day: the default week with this week's changes (moved, edited, added).
+  // Skipped blocks are left out, or kept on their own day marked skipped (for Edit plan).
+  function layout(p, mon, keepSkipped) {
+    var w = p.weeks[mon] || {}, days = {}, list = [], i;
     for (i = 0; i < 7; i++) days[add(mon, i)] = [];
     for (i = 0; i < 7; i++) {
       var home = add(mon, i);
       (p.days[parse(home).getDay()] || []).forEach(function (b) {
-        if (w.skip && w.skip[b.id]) return;
-        var to = w.moved && w.moved[b.id], day = to && days[to] ? to : home;
-        var x = { id: b.id, cat: b.cat, min: b.min, day: day, home: home, moved: day !== home };
+        var sk = !!(w.skip && w.skip[b.id]);
+        if (sk && !keepSkipped) return;
+        var e = w.edit && w.edit[b.id], to = !sk && w.moved && w.moved[b.id], day = to && days[to] ? to : home;
+        var x = { id: b.id, cat: e ? e.cat : b.cat, min: e ? e.min : b.min, day: day, home: home, moved: day !== home, edited: !!e, skipped: sk };
         days[day].push(x); list.push(x);
       });
     }
@@ -193,6 +202,14 @@
       var x = { id: b.id, cat: b.cat, min: b.min, day: b.day, added: true };
       days[b.day].push(x); list.push(x);
     });
+    return { w: w, days: days, list: list };
+  }
+  function weekChanged(w) {
+    return !!(Object.keys(w.moved || {}).length || Object.keys(w.skip || {}).length || Object.keys(w.edit || {}).length || (w.added || []).length);
+  }
+  function week(mon, p) {
+    p = p || read();
+    var L = layout(p, mon), w = L.w, days = L.days, list = L.list, t = today();
     var S = spent(p, mon, add(mon, 6)), hand = w.done || {};
     list.forEach(function (b) { b.secs = 0; b.caught = 0; });
     CATS.forEach(function (c) {
@@ -230,8 +247,7 @@
       for (day in S) got += S[day][c.id] || 0;
       return { id: c.id, name: c.name, color: c.color, target: target, got: got };
     }).filter(function (c) { return c.target || c.got >= 60; });
-    var changed = !!(Object.keys(w.moved || {}).length || Object.keys(w.skip || {}).length || Object.keys(w.done || {}).length || (w.added || []).length);
-    return { mon: mon, days: days, list: list, cats: cats, spent: S, changed: changed };
+    return { mon: mon, days: days, list: list, cats: cats, spent: S, changed: weekChanged(w) };
   }
   // Weeks worked out once per drawing.
   var cache = null;
@@ -327,7 +343,7 @@
       }).join("") + "</div></div>";
     return '<section class="pl-week"><div class="pl-wh"><span class="lbl">' + esc(label) + '</span><span class="pl-tot">' + dur(got) + (want ? " / " + dur(want) : "") + "</span></div>" +
       '<div class="pl-cats">' + rows + "</div>" + play +
-      '<div class="pl-foot"><button type="button" class="cal-pill" data-plan="edit">Edit plan</button>' +
+      '<div class="pl-foot"><button type="button" class="cal-pill" data-plan="edit" data-mon="' + mon + '">Edit plan</button>' +
       (W.changed ? '<button type="button" class="cal-pill" data-plan="reset" data-mon="' + mon + '">Reset week</button>' : "") + "</div></section>";
   }
   // For the month grid: "done" when every block of the day is done, "part" when some are, "" otherwise.
@@ -339,32 +355,71 @@
     return n === b.length ? "done" : "";
   }
 
-  /* ---------- Edit plan: the default week ---------- */
-  var sheet = null;
+  /* ---------- Edit plan: one week (Monday to Sunday), or the default week ---------- */
+  var sheet = null, sheetMode = "week", sheetMon = null;
+  var CLOSE = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg>';
+  function md(s) { return parse(s).toLocaleDateString([], { month: "short", day: "numeric" }); }
+  function range(mon) {
+    var a = parse(mon), b = parse(add(mon, 6));
+    return md(mon) + " – " + (a.getMonth() === b.getMonth() ? b.getDate() : md(add(mon, 6)));
+  }
+  function sumHtml(tot, all) {
+    return '<div class="pl-sum">' + CATS.filter(function (c) { return tot[c.id]; }).map(function (c) {
+      return '<span class="pl-sumc" style="--c:' + c.color + '"><i></i>' + c.name + " <b>" + mins(tot[c.id]) + "</b></span>";
+    }).join("") + '<span class="pl-sumc all">Week <b>' + mins(all) + "</b></span></div>";
+  }
+  function edRow(b, attrs) {
+    return '<div class="pl-ed-b"><i style="background:' + BY[b.cat].color + '"></i>' +
+      '<select data-ped="' + attrs.k + 'cat" ' + attrs.a + ' aria-label="Kind">' + CATS.map(function (c) { return '<option value="' + c.id + '"' + (c.id === b.cat ? " selected" : "") + ">" + c.name + "</option>"; }).join("") + "</select>" +
+      '<div class="pl-step"><button type="button" data-ped="' + attrs.k + 'less" ' + attrs.a + ' aria-label="Shorter">−</button><span>' + mins(b.min) + '</span><button type="button" data-ped="' + attrs.k + 'more" ' + attrs.a + ' aria-label="Longer">+</button></div>' +
+      '<button type="button" class="pl-del" data-ped="' + attrs.k + 'del" ' + attrs.a + ' aria-label="' + (attrs.k ? "Take off this week" : "Remove") + '">' + CLOSE + "</button></div>";
+  }
+  function weekSheetHtml() {
+    var p = read(), mon = sheetMon, L = layout(p, mon, true), t = today(), tot = {}, all = 0;
+    L.list.forEach(function (b) { if (b.skipped) return; tot[b.cat] = (tot[b.cat] || 0) + b.min; all += b.min; });
+    var label = mon === monday(t) ? "This week" : mon === monday(add(t, -7)) ? "Last week" : mon === monday(add(t, 7)) ? "Next week" : "";
+    var nav = '<div class="pl-wnav"><button type="button" data-ped="wprev" aria-label="Week before"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg></button>' +
+      '<span class="w"><b>' + (label || range(mon)) + "</b>" + (label ? "<span>" + range(mon) + "</span>" : "") + "</span>" +
+      '<button type="button" data-ped="wnext" aria-label="Week after"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button></div>';
+    var days = Object.keys(L.days).map(function (s) {
+      var list = L.days[s], day = 0;
+      list.forEach(function (b) { if (!b.skipped) day += b.min; });
+      return '<section class="pl-ed-day' + (s === t ? " now" : s < t ? " past" : "") + '"><div class="pl-ed-h"><b>' + DAYS[parse(s).getDay()] + "<small>" + (s === t ? "Today" : md(s)) + "</small></b><span>" + (day ? mins(day) : "Rest") + "</span></div>" +
+        list.map(function (b) {
+          var a = 'data-id="' + esc(b.id) + '"';
+          if (b.skipped) return '<div class="pl-ed-b off"><i style="background:' + BY[b.cat].color + '"></i><span class="nm">' + esc(BY[b.cat].name) + '</span><span class="ln">' + mins(b.min) + "</span>" +
+            '<button type="button" class="pl-back" data-ped="wback" ' + a + ">Add back</button></div>";
+          return edRow(b, { k: "w", a: a });
+        }).join("") +
+        '<button type="button" class="pl-ed-add" data-ped="wadd" data-day="' + s + '">+ Add</button></section>';
+    }).join("");
+    return nav + sumHtml(tot, all) + days +
+      (weekChanged(L.w) ? '<button type="button" class="sheet-plain" data-ped="wreset">Reset to the default week</button>' : "");
+  }
   function sheetHtml() {
+    var head = '<div class="set-head"><h2 id="plan-title">Plan</h2><button class="set-x" type="button" data-ped="close" aria-label="Close"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/></svg></button></div>' +
+      '<div class="pl-seg pl-mode" role="group" aria-label="Edit">' +
+      '<button type="button" data-ped="mode" data-mode="week" aria-pressed="' + (sheetMode === "week") + '">Week</button>' +
+      '<button type="button" data-ped="mode" data-mode="default" aria-pressed="' + (sheetMode === "default") + '">Default</button></div>';
+    return head + (sheetMode === "week" ? weekSheetHtml() : defaultSheetHtml());
+  }
+  function defaultSheetHtml() {
     var p = read(), tot = {}, all = 0;
     ORDER.forEach(function (d) { p.days[d].forEach(function (b) { tot[b.cat] = (tot[b.cat] || 0) + b.min; all += b.min; }); });
-    var sum = CATS.filter(function (c) { return tot[c.id]; }).map(function (c) {
-      return '<span class="pl-sumc" style="--c:' + c.color + '"><i></i>' + c.name + " <b>" + mins(tot[c.id]) + "</b></span>";
-    }).join("");
     var days = ORDER.map(function (d) {
       var list = p.days[d], day = 0;
       list.forEach(function (b) { day += b.min; });
       return '<section class="pl-ed-day"><div class="pl-ed-h"><b>' + DAYS[d] + "</b><span>" + (day ? mins(day) : "Rest") + "</span></div>" +
-        list.map(function (b, i) {
-          return '<div class="pl-ed-b"><i style="background:' + BY[b.cat].color + '"></i>' +
-            '<select data-ped="cat" data-dow="' + d + '" data-i="' + i + '" aria-label="Kind">' + CATS.map(function (c) { return '<option value="' + c.id + '"' + (c.id === b.cat ? " selected" : "") + ">" + c.name + "</option>"; }).join("") + "</select>" +
-            '<div class="pl-step"><button type="button" data-ped="less" data-dow="' + d + '" data-i="' + i + '" aria-label="Shorter">−</button><span>' + mins(b.min) + '</span><button type="button" data-ped="more" data-dow="' + d + '" data-i="' + i + '" aria-label="Longer">+</button></div>' +
-            '<button type="button" class="pl-del" data-ped="del" data-dow="' + d + '" data-i="' + i + '" aria-label="Remove"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg></button></div>';
-        }).join("") +
+        list.map(function (b, i) { return edRow(b, { k: "", a: 'data-dow="' + d + '" data-i="' + i + '"' }); }).join("") +
         '<button type="button" class="pl-ed-add" data-ped="add" data-dow="' + d + '">+ Add</button></section>';
     }).join("");
-    return '<div class="set-head"><h2 id="plan-title">Plan</h2><button class="set-x" type="button" data-ped="close" aria-label="Close"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/></svg></button></div>' +
-      '<div class="pl-sum">' + sum + '<span class="pl-sumc all">Week <b>' + mins(all) + "</b></span></div>" + days +
+    return sumHtml(tot, all) + days +
       '<button type="button" class="sheet-plain" data-ped="defaults">Start over from the suggested week</button>';
   }
   function drawSheet() { if (sheet) { var y = sheet.scrollTop; sheet.innerHTML = sheetHtml(); sheet.scrollTop = y; } }
-  function openSheet() {
+  function openSheet(s) {
+    sheetMode = "week";
+    sheetMon = monday(/^\d{4}-\d\d-\d\d$/.test(s || "") ? s : today());
     if (!sheet) {
       sheet = document.createElement("dialog");
       sheet.id = "plan-sheet"; sheet.setAttribute("aria-labelledby", "plan-title");
@@ -376,19 +431,35 @@
     sheet.dataset.confirm = "";
     sheet.innerHTML = sheetHtml();
     if (sheet.showModal) sheet.showModal(); else sheet.setAttribute("open", "");
+    sheet.scrollTop = 0;
+  }
+  // Buttons that ask to be tapped twice.
+  function sure(b, k, text) {
+    if (sheet.dataset.confirm === k) { sheet.dataset.confirm = ""; return true; }
+    sheet.dataset.confirm = k; b.textContent = text; b.classList.add("warn");
+    return false;
   }
   function onSheet(e) {
     var b = e.target.closest("[data-ped]");
     if (!b || !sheet.contains(b)) return;
-    var k = b.dataset.ped, d = +b.dataset.dow, i = +b.dataset.i;
-    if (e.type === "change" && k !== "cat") return;
-    if (e.type === "click" && k === "cat") return;
+    var k = b.dataset.ped, d = +b.dataset.dow, i = +b.dataset.i, sel = k === "cat" || k === "wcat";
+    if (e.type === "change" && !sel) return;
+    if (e.type === "click" && sel) return;
+    if (k !== "defaults" && k !== "wreset") sheet.dataset.confirm = "";
     if (k === "close") { if (sheet.close) sheet.close(); else sheet.removeAttribute("open"); return; }
+    if (k === "mode") { sheetMode = b.dataset.mode === "default" ? "default" : "week"; drawSheet(); sheet.scrollTop = 0; return; }
+    if (k === "wprev" || k === "wnext") { sheetMon = add(sheetMon, k === "wprev" ? -7 : 7); drawSheet(); return; }
     if (k === "defaults") {
-      if (sheet.dataset.confirm !== "1") { sheet.dataset.confirm = "1"; b.textContent = "Tap again to replace your week"; b.classList.add("warn"); return; }
+      if (!sure(b, k, "Tap again to replace your week")) return;
       write(function (p) { p.days = defaults().days; });
-      sheet.dataset.confirm = ""; drawSheet(); return;
+      drawSheet(); return;
     }
+    if (k === "wreset") {
+      if (!sure(b, k, "Tap again to reset this week")) return;
+      write(function (p) { resetWeek(p, sheetMon); });
+      drawSheet(); return;
+    }
+    if (k.charAt(0) === "w") { write(function (p) { editWeek(p, sheetMon, k, b); }); drawSheet(); return; }
     write(function (p) {
       var list = p.days[d] || (p.days[d] = []), x = list[i];
       if (k === "add") { var last = list[list.length - 1]; list.push({ id: uid(), cat: last ? last.cat : "guitar", min: 60 }); }
@@ -399,6 +470,41 @@
       else if (k === "del") list.splice(i, 1);
     });
     drawSheet();
+  }
+  // A change to one week only: the default week stays as it is.
+  function editWeek(p, mon, k, b) {
+    var w = wk(p, mon), id = b.dataset.id;
+    if (k === "wadd") {
+      var here = layout(p, mon).days[b.dataset.day] || [], last = here[here.length - 1];
+      (w.added || (w.added = [])).push({ id: "a" + uid(), cat: last ? last.cat : "guitar", min: 60, day: b.dataset.day });
+      return;
+    }
+    if (k === "wback") { if (w.skip) delete w.skip[id]; return; }
+    var a = (w.added || []).filter(function (x) { return x.id === id; })[0];
+    if (k === "wdel") {
+      if (a) { w.added = w.added.filter(function (x) { return x.id !== id; }); return; }
+      w.skip = w.skip || {}; w.skip[id] = 1;
+      if (w.moved) delete w.moved[id];
+      return;
+    }
+    var base = null;
+    for (var dw = 0; dw < 7 && !base; dw++) base = (p.days[dw] || []).filter(function (x) { return x.id === id; })[0] || null;
+    var cur = a || (w.edit && w.edit[id]) || base;
+    if (!cur) return;
+    var nx = { cat: cur.cat, min: cur.min };
+    if (k === "wcat" && BY[b.value]) nx.cat = b.value;
+    else if (k === "wless") nx.min = Math.max(15, nx.min - 15);
+    else if (k === "wmore") nx.min = Math.min(240, nx.min + 15);
+    if (a) { a.cat = nx.cat; a.min = nx.min; return; }
+    if (!base) return;
+    w.edit = w.edit || {};
+    if (nx.cat === base.cat && nx.min === base.min) delete w.edit[id]; else w.edit[id] = nx;
+  }
+  // Back to the default week; blocks ticked by hand stay ticked.
+  function resetWeek(p, mon) {
+    var w = p.weeks[mon];
+    if (!w) return;
+    ["moved", "skip", "added", "edit"].forEach(function (f) { delete w[f]; });
   }
 
   /* ---------- Working on (calendar/focus.js finds what would help) ---------- */
@@ -501,8 +607,8 @@
       case "playing": write(function (p) { p.playing.push({ t: Date.now(), cat: b.dataset.cat }); }); break;
       case "reset":
         if (b.dataset.sure !== "1") { b.dataset.sure = "1"; b.textContent = "Tap again to reset"; return false; }
-        write(function (p) { delete p.weeks[mon]; }); ui.open = null; break;
-      case "edit": openSheet(); return false;
+        write(function (p) { resetWeek(p, mon); }); ui.open = null; break;
+      case "edit": openSheet(mon); return false;
       case "ask": askClaude(b.dataset.cat); return false;
     }
     return true;

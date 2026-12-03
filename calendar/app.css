@@ -265,6 +265,22 @@
 .pl-step span{min-width:3.6rem;text-align:center;font-size:.875rem;font-weight:700;font-variant-numeric:tabular-nums}
 .pl-del{width:2.25rem;height:2.25rem;border-radius:50%;display:grid;place-items:center;color:var(--muted);flex:none}
 .pl-del svg{width:.9rem;height:.9rem;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.pl-mode{display:flex;margin-bottom:.85rem}
+.pl-mode button{flex:1}
+.pl-wnav{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding-bottom:.75rem}
+.pl-wnav button{width:2.25rem;height:2.25rem;border-radius:50%;display:grid;place-items:center;color:var(--ink);box-shadow:inset 0 0 0 1px var(--rule);flex:none}
+.pl-wnav svg{width:1rem;height:1rem;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.pl-wnav .w{display:grid;text-align:center;line-height:1.25}
+.pl-wnav .w b{font-weight:700}
+.pl-wnav .w span{font-size:.8125rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.pl-ed-h small{margin-left:.45rem;font-size:.8125rem;font-weight:400;color:var(--muted)}
+.pl-ed-day.now .pl-ed-h small{color:var(--ink);font-weight:600}
+.pl-ed-day.past .pl-ed-h{opacity:.55}
+.pl-ed-b.off{min-height:2.25rem}
+.pl-ed-b.off > i{opacity:.3}
+.pl-ed-b.off .nm{flex:1;min-width:0;color:var(--muted);text-decoration:line-through}
+.pl-ed-b.off .ln{font-size:.875rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.pl-back{flex:none;height:2rem;padding:0 .8rem;border-radius:999px;font-size:.8125rem;font-weight:600;color:var(--ink);box-shadow:inset 0 0 0 1px var(--rule)}
 .pl-ed-add{justify-self:start;height:2rem;padding:0 .8rem;border-radius:999px;font-size:.875rem;font-weight:600;color:var(--muted);box-shadow:inset 0 0 0 1px var(--rule)}
 @media (max-width:23rem){ .pl-cat{grid-template-columns:5rem 1fr auto} .pl-acts{padding-left:.9rem} }
 /* Working on: a line per kind, and what in School and Library would help (calendar/focus.js) */

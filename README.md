@@ -204,12 +204,16 @@ The week's practice, as a checklist the Practice Log ticks off on its own (`cale
 fills, a tick when done, Missed for a day gone by), the week's totals by kind under the day, and a
 tick under each day of the month whose blocks were all done.
 
-- **The default week** is set in Edit plan: for each weekday, blocks of a kind (Guitar,
-  Production, School, Bass, Piano) and a length. It starts as 17 hours, Guitar and Production 6
-  each. Weeks run Monday to Sunday, so the weekend can catch up.
+- **Edit plan** opens on the week being looked at (Week), Monday to Sunday with dates and arrows to
+  other weeks: change a block's kind or length for that week alone, take it off that week (it stays
+  greyed out with Add back) or add one. Reset to the default week (shown once the week has changes)
+  undoes them; hand ticks stay.
+- **The default week** is set on Edit plan's Default side: for each weekday, blocks of a kind
+  (Guitar, Production, School, Bass, Piano) and a length. It starts as 17 hours, Guitar and
+  Production 6 each. Weeks run Monday to Sunday, so the weekend can catch up.
 - **This week only:** tap a block to open the Timer on its activity (School opens School), tick it
   by hand, skip it, or move it to another day; + beside Practice adds a block to that day. Reset
-  week (shown once a week has changes) puts the default back.
+  week (shown once a week has changes) puts the default back, keeping hand ticks.
 - **What fills a block:** the Timer's blocks by activity (Production, Mixing and Songwriting are
   Production); School and Ear Training count as School; Originals and Scratchpad as Production;
   every other tool as the instrument picked under Playing at the session's start (Guitar until
