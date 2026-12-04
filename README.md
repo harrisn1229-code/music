@@ -549,8 +549,10 @@ once there are more than about 8 pieces.
 Cloud sync: with a Music account (`shared/cloud.js`) the app document `playalong` is merged per piece by its `updated` time (recordings,
 clips and lists the same, per item); history is a union. Deletes are tombstones kept 60 days. Musical settings sync (speed, loop, transpose, mix,
 click, count-in, speed trainer); device settings (recording choice and volume, overlay, video, wait, view, zoom, layout, full screen,
-fretboard) stay on the device. Photos, recordings and takes go to the `school-files` bucket as `playalong/<pieceId>/<blobId>.<ext>`,
-only for owners (members sync the document, skip uploads and are told once); other devices fetch them on first use ("Downloading...").
+fretboard) stay on the device. Photos, recordings and takes go to the person's own folder in the `school-files` bucket,
+`users/<account id>/playalong/<pieceId>/<blobId>.<ext>`, which only they can see; anyone on the members list gets one (someone signed in
+but not on the list keeps them on the device and is told once). An owner's older files at `playalong/<pieceId>/...` are still read, and
+an owner still uploads there if the account's rules predate the own-folder rule. Other devices fetch them on first use ("Downloading...").
 Over 100 MB gets a note, over 200 MB is skipped. The dot beside the title shows the state; tap it for Sync now or Account.
 
 Credits: Instrument sounds (electric bass, electric guitar, steel acoustic guitar, grand piano): samples from the FluidR3_GM SoundFont,
@@ -626,7 +628,8 @@ accounts and everything simply stays on the device. To set it up:
 1. Create a free project at supabase.com.
 2. In the project's SQL Editor, paste and run `cloud/setup.sql`.
 3. Run the two `insert into public.members` lines at the bottom of that file with real emails:
-   `true` for an owner (may add files), `false` for a member (may see them).
+   `true` for an owner (may add School's shared files), `false` for a member (may see them). Both get a
+   private folder of their own (Transcribe's photos and recordings).
 4. Authentication, URL Configuration: set Site URL to `https://harrisn1229-code.github.io/music/`.
 5. Project Settings, API: copy the Project URL and the `anon` `public` key into
    `shared/cloud-config.js`, raise `version` in `apps.js`, and publish.
@@ -636,6 +639,40 @@ the rules `setup.sql` puts on the database. Never put the `service_role` key any
 
 An owner fills the files bucket from inside School: sign in, open My files, add a folder. Each
 file that matches a slot is kept on the device and sent to the account.
+
+`setup.sql` is safe to run again, and should be after it changes: the 2026-12-04 version gave each
+person their own folder in the bucket and stopped members reading Transcribe's older shared folder.
+
+### Sharing Music with someone else
+
+Music is one app for everyone who opens it: a push to `main` reaches every person's copy the same
+way it reaches yours (the second time they open it). What is theirs comes from their own account.
+
+| | Shared by everyone | Each person's own |
+| --- | --- | --- |
+| The app, every tool, School's curriculum, Library, Covers' song list | yes | |
+| School's chord charts, album art, book scans (the bucket's shared files) | members can see them | |
+| School progress, Originals, Barline charts, Note Cards ratings, Scratchpad, practice log and plan, Library's practice history, Bookshelf, Transcribe's pieces | | in their account (`app_data`, only ever theirs) |
+| Transcribe's photos and recordings | | their own folder in the bucket |
+| Voice Memos, Looper, settings, the Claude API key | | on each device only |
+
+No GitHub token is needed: the email account is the sync (the gist token in Sync between devices is
+the older way, for devices that never signed in). To bring someone in:
+
+1. Run the current `cloud/setup.sql` again in the SQL Editor (once; it is safe to repeat).
+2. Add their email to the members list: `insert into public.members (email, owner) values
+   ('their@email', false) on conflict (email) do nothing;`
+3. They open <https://harrisn1229-code.github.io/music/>, add it to their Home Screen, tap the
+   cloud button, choose Create account with that email and confirm it from the email they get.
+4. Claude features (the assistant, School's test marking, Transcribe's reading, Barline's fill-in)
+   need an Anthropic API key on each of their devices: their own from console.anthropic.com, or
+   the owner's if the owner is paying.
+5. To bring School progress from the old shared Music School, export or copy their
+   `Machine/School/progress-<name>.json` and use School's Import a backup while signed in as them.
+6. They start with the default weekly plan in Calendar; Edit plan makes it theirs.
+7. Optional, once everyone has an account: Authentication, Sign In / Providers, turn off "Allow new
+   users to sign up", so nobody else can make one. (Anyone who did could only ever see their own
+   saved data; the files need the members list.)
 
 ## Updating
 

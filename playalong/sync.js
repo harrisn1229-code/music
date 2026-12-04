@@ -8,8 +8,12 @@
        app never sees them; they are written into the document as `recordings[]` / `clips[]` entries with `deleted: true`.
      - musical prefs sync (speed, loop, transpose, mix, click, countIn, speedUp, speedTarget, instVol, clickVol); device prefs do not
        (rec, recVol, overlay, overlayVol, vid, wait, view, display, viz).
-     - blobs (page photos, recording files, takes) go to the private bucket `school-files` as playalong/<pieceId>/<blobId>.<ext>,
-       owners only (members' documents sync, their blobs stay on the device and they are told once). Downloaded on demand: PA.store.pgGet /
+     - blobs (page photos, recording files, takes) go to the private bucket `school-files`, in the person's own folder:
+       users/<their account id>/playalong/<pieceId>/<blobId>.<ext>, which only they can see (cloud/setup.sql, "own folder").
+       Anyone on the members list (owner or not) gets one; someone signed in but not on the list keeps blobs on the device and is
+       told once. Before each person had a folder, an owner's blobs went to playalong/<pieceId>/<blobId>.<ext>: those are still
+       read from there (owners only), and if the account's rules are older than the own-folder rule, an owner still uploads
+       there so nothing stops working before cloud/setup.sql is run again. Downloaded on demand: PA.store.pgGet /
        mediaGet fetch a missing blob from the account and cache it in IndexedDB. Takes/videos over 200 MB are not uploaded; over 100 MB
        a one-line note appears first. YouTube recordings are links only.
    How changes are noticed: store.save is wrapped; each save compares every piece, recording, clip and list with what was last seen
@@ -191,7 +195,7 @@
   var rawPgGet = ST.pgGet, rawMediaGet = ST.mediaGet;
 
   /* ================================================================ status */
-  var status = "off", note = "", dot = null, running = false, again = false, timer = 0, owner = null;
+  var status = "off", note = "", dot = null, running = false, again = false, timer = 0, owner = null, listed = null;
   function setStatus(s, n) {
     status = s; note = n || "";
     if (!dot) dot = document.getElementById("syncDot");
@@ -232,16 +236,19 @@
       "audio/ogg": "ogg", "video/mp4": "mp4", "video/quicktime": "mov", "video/webm": "webm", "audio/flac": "flac" };
     return map[m.split(";")[0]] || (m.indexOf("webm") >= 0 ? "webm" : m.indexOf("mp4") >= 0 ? "mp4" : "bin");
   }
-  function pathOf(pid, id, ext) { return "playalong/" + pid + "/" + id + "." + ext; }
+  // Where a blob goes: the person's own folder. `oldPathOf` is where an owner's blobs went before that (still read).
+  function uidNow() { var C = cloud(), u = C && C.user(); return u ? u.id : "_"; }
+  function pathOf(pid, id, ext) { return "users/" + uidNow() + "/playalong/" + pid + "/" + id + "." + ext; }
+  function oldPathOf(pid, id, ext) { return "playalong/" + pid + "/" + id + "." + ext; }
   function blobInfo(id) {
     var ps = ST.data.pieces, i, j, p, r;
     for (i = 0; i < ps.length; i++) {
       p = ps[i];
       if (p.deleted) continue;
-      if ((p.pages || []).indexOf(id) >= 0) return { id: id, kind: "page", pid: p.id, path: pathOf(p.id, id, "jpg"), mime: "image/jpeg" };
+      if ((p.pages || []).indexOf(id) >= 0) return { id: id, kind: "page", pid: p.id, path: pathOf(p.id, id, "jpg"), old: oldPathOf(p.id, id, "jpg"), mime: "image/jpeg" };
       for (j = 0; j < (p.recordings || []).length; j++) {
         r = p.recordings[j];
-        if (r.mediaId === id) return { id: id, kind: "media", pid: p.id, path: pathOf(p.id, id, extOf(r.mime)), mime: r.mime || "", rec: r };
+        if (r.mediaId === id) return { id: id, kind: "media", pid: p.id, path: pathOf(p.id, id, extOf(r.mime)), old: oldPathOf(p.id, id, extOf(r.mime)), mime: r.mime || "", rec: r };
       }
     }
     return null;
@@ -254,7 +261,7 @@
     dlBusy++;
     if (A && A.showHint) A.showHint("Downloading…");
     var C = cloud();
-    var pr = C.download(BUCKET, info.path).then(function (blob) {
+    var pr = C.download(BUCKET, info.path).catch(function () { return C.download(BUCKET, info.old); }).then(function (blob) {
       if (!blob || !blob.size) throw new Error("empty");
       if (info.kind === "page") {
         return PA.img.decodeBlob(blob).then(function (im) {
@@ -306,9 +313,9 @@
     var out = [];
     ST.data.pieces.forEach(function (p) {
       if (p.deleted) return;
-      (p.pages || []).forEach(function (id) { out.push({ id: id, kind: "page", pid: p.id, path: pathOf(p.id, id, "jpg"), mime: "image/jpeg", name: "page" }); });
+      (p.pages || []).forEach(function (id) { out.push({ id: id, kind: "page", pid: p.id, path: pathOf(p.id, id, "jpg"), old: oldPathOf(p.id, id, "jpg"), mime: "image/jpeg", name: "page" }); });
       (p.recordings || []).forEach(function (r) {
-        if (r.mediaId && (r.kind === "file" || r.kind === "take" || !r.kind)) out.push({ id: r.mediaId, kind: "media", pid: p.id, path: pathOf(p.id, r.mediaId, extOf(r.mime)), mime: r.mime || "", name: r.name || "recording", rec: r });
+        if (r.mediaId && (r.kind === "file" || r.kind === "take" || !r.kind)) out.push({ id: r.mediaId, kind: "media", pid: p.id, path: pathOf(p.id, r.mediaId, extOf(r.mime)), old: oldPathOf(p.id, r.mediaId, extOf(r.mime)), mime: r.mime || "", name: r.name || "recording", rec: r });
       });
     });
     return out;
@@ -320,10 +327,10 @@
   function pump() {
     var C = cloud(), items = blobList().filter(function (x) { return !st.up[x.id]; });
     if (!items.length) return Promise.resolve();
-    return C.member().then(function (m) { owner = !!(m && m.owner); }, function () { owner = null; }).then(function () {
-      if (owner === null) return;
-      if (!owner) {
-        if (!st.noted) { st.noted = true; persist(); upNote("Photos and recordings stay on this device (only the owner can upload)"); }
+    return C.member().then(function (m) { owner = !!(m && m.owner); listed = !!(m && (m.member || m.owner)); }, function () { owner = listed = null; }).then(function () {
+      if (listed === null) return;
+      if (!listed) {
+        if (!st.noted) { st.noted = true; persist(); upNote("Photos and recordings stay on this device (this account isn't on the members list)"); }
         return;
       }
       var failed = false, chain = Promise.resolve();
@@ -336,7 +343,11 @@
             var g = API.gate(size, x.kind);
             if (g === "skip") { st.up[x.id] = "big"; persist(); upNote("“" + x.name + "” is too big to sync (" + mb(size) + ")"); return; }
             if (g === "note") upNote("Uploading " + mb(size) + "…");
-            return C.upload(BUCKET, x.path, rec.blob, rec.blob.type || x.mime).then(function () { st.up[x.id] = 1; persist(); }, function (e) {
+            // Own folder first; an owner whose account rules predate it falls back to the old shared place.
+            return C.upload(BUCKET, x.path, rec.blob, rec.blob.type || x.mime).catch(function (e) {
+              if (!owner || (e && e.tooBig)) throw e;
+              return C.upload(BUCKET, x.old, rec.blob, rec.blob.type || x.mime);
+            }).then(function () { st.up[x.id] = 1; persist(); }, function (e) {
               if (e && e.tooBig) { st.up[x.id] = "big"; persist(); upNote("“" + x.name + "” is too big to sync"); }
               else failed = true;
             });
