@@ -12,7 +12,10 @@
        Production, Mixing and Songwriting as Production; an activity named School as School.
      - School and Ear Training count as School; Originals and Scratchpad as Production.
      - Every other tool (Barline, Metronome, Note Cards, Transcribe, Looper, Tuner, Library...)
-       counts toward the instrument picked under Playing at the time (Guitar until changed).
+       counts as Guitar. Bass and Piano fill from the Timer: tapping one of those blocks opens the
+       Timer on it, and whatever tools run while it does are held by that block. (A Playing
+       switch for which instrument tool time counted as was taken out on 2026-12-04: Nate didn't
+       need it, and the Timer already covers it.)
      - Time tools counted while a Timer block ran is left out: the block already holds it.
    A day's blocks fill from that day's time first. Time past them, from any day of the week,
    fills blocks of the same kind that were missed on days already gone by (catch-up). A day still
@@ -30,7 +33,7 @@
 
    Saved under plan:v1 {v, at, days: {0..6 (Sunday = 0): [{id, cat, min}]}, weeks: {Monday
    "YYYY-MM-DD": {moved: {id: day}, skip: {id: 1}, done: {id: 1}, edit: {id: {cat, min}}, added: [{id, cat, min, day}]}},
-   playing: [{t, cat}], focus: {cat: text}}. With a Music account it is also the "plan" document; whichever copy
+   focus: {cat: text}}. With a Music account it is also the "plan" document; whichever copy
    was changed last wins. */
 (function () {
   "use strict";
@@ -61,10 +64,16 @@
   function today() { return iso(new Date()); }
   function monday(s) { return add(s, -((parse(s).getDay() + 6) % 7)); }
   function uid() { return Math.random().toString(36).slice(2, 8); }
+  // Short, as in calendar/app.js: 45m under an hour, then hours to one decimal (1.5h).
   function dur(secs) {
-    var m = Math.round((secs || 0) / 60), h = Math.floor(m / 60);
+    var m = Math.round((secs || 0) / 60);
     if (m < 1) return "0m";
-    return h ? h + "h" + (m % 60 ? " " + (m % 60) + "m" : "") : m + "m";
+    return m < 60 ? m + "m" : +(m / 60).toFixed(1) + "h";
+  }
+  // Done against a target, in the target's unit: 1.5/6h, or 20/30m for under an hour.
+  function frac(got, target) {
+    if (target < 3600) return Math.round(got / 60) + "/" + Math.round(target / 60) + "m";
+    return +(got / 3600).toFixed(1) + "/" + +(target / 3600).toFixed(1) + "h";
   }
   function mins(m) { return dur(m * 60); }
   function short(s) { return parse(s).toLocaleDateString([], { weekday: "short" }); }
@@ -80,7 +89,7 @@
     d[5] = [b("production", 120), b("piano", 60)];
     d[6] = [b("guitar", 60), b("production", 60), b("bass", 60)];
     d[0] = [b("guitar", 60), b("production", 60), b("school", 60)];
-    return { v: 1, at: 0, days: d, weeks: {}, playing: [], focus: {} };
+    return { v: 1, at: 0, days: d, weeks: {}, focus: {} };
   }
   function block(b) {
     if (!b || !BY[b.cat]) return null;
@@ -89,7 +98,7 @@
   }
   function clean(p) {
     if (!p || typeof p !== "object" || !p.days) return defaults();
-    var out = { v: 1, at: +p.at || 0, days: {}, weeks: {}, playing: [] };
+    var out = { v: 1, at: +p.at || 0, days: {}, weeks: {} };
     for (var i = 0; i < 7; i++) out.days[i] = (Array.isArray(p.days[i]) ? p.days[i] : []).map(block).filter(Boolean);
     var wk = p.weeks && typeof p.weeks === "object" ? p.weeks : {};
     Object.keys(wk).filter(function (k) { return /^\d{4}-\d\d-\d\d$/.test(k); }).sort().slice(-KEEP_WEEKS).forEach(function (k) {
@@ -105,8 +114,6 @@
     });
     out.focus = {};
     if (p.focus && typeof p.focus === "object") CATS.forEach(function (c) { var f = p.focus[c.id]; if (typeof f === "string" && f.trim()) out.focus[c.id] = f.slice(0, 160); });
-    out.playing = (Array.isArray(p.playing) ? p.playing : []).filter(function (x) { return x && BY[x.cat] && BY[x.cat].inst && +x.t; })
-      .sort(function (a, b) { return a.t - b.t; }).slice(-60);
     return out;
   }
   function read() { try { return clean(JSON.parse(lsGet(KEY) || "null")); } catch (e) { return defaults(); } }
@@ -150,11 +157,6 @@
     for (var i = 0; i < CATS.length; i++) if (CATS[i].tags.indexOf(tag) >= 0 || CATS[i].name.toLowerCase() === tag) return CATS[i].id;
     return null;
   }
-  function playingAt(p, t) {
-    var c = "guitar";
-    p.playing.forEach(function (x) { if (x.t <= t) c = x.cat; });
-    return c;
-  }
   // Seconds by day and kind, from..to (both days included).
   function spent(p, from, to) {
     var out = {}, list = [];
@@ -175,8 +177,8 @@
       });
       for (a in apps) if (!NOT_TOOL[a]) tools += apps[a] || 0;
       if (!tools) return;
-      var keep = Math.max(0, tools - covered) / tools, day = iso(new Date(s.start)), inst = playingAt(p, s.start);
-      for (a in apps) if (!NOT_TOOL[a] && apps[a]) put(day, APP_CAT[a] || inst, apps[a] * keep);
+      var keep = Math.max(0, tools - covered) / tools, day = iso(new Date(s.start));
+      for (a in apps) if (!NOT_TOOL[a] && apps[a]) put(day, APP_CAT[a] || "guitar", apps[a] * keep);
     });
     return out;
   }
@@ -332,17 +334,13 @@
     W.cats.forEach(function (c) { want += c.target; got += Math.min(c.got, c.target || c.got); });
     var label = mon === monday(t) ? "This week" : mon === monday(add(t, -7)) ? "Last week" : mon === monday(add(t, 7)) ? "Next week" : short(mon) + " " + parse(mon).getDate() + " – " + parse(add(mon, 6)).getDate();
     var rows = W.cats.map(function (c) {
-      var f = c.target ? Math.min(1, c.got / c.target) : 1, over = c.target && c.got > c.target + 60;
+      // Every bar is the same length and fills toward the week's target for that kind.
+      var f = c.target ? Math.min(1, c.got / c.target) : 1;
       return '<div class="pl-cat"><span class="n">' + esc(c.name) + '</span><span class="b"><i style="width:' + (100 * f).toFixed(1) + "%;background:" + c.color + '"></i></span>' +
-        '<span class="t">' + dur(c.got) + (c.target ? '<span> / ' + dur(c.target) + "</span>" : "") + (over ? " +" : "") + "</span></div>";
+        '<span class="t">' + (c.target ? frac(c.got, c.target) : dur(c.got)) + "</span></div>";
     }).join("");
-    var p = cache ? cache.p : read(), now = playingAt(p, Date.now());
-    var play = '<div class="pl-play"><span class="lbl">Playing</span><div class="pl-seg" role="group" aria-label="Tool time counts as">' +
-      CATS.filter(function (c) { return c.inst; }).map(function (c) {
-        return '<button type="button" data-plan="playing" data-cat="' + c.id + '" aria-pressed="' + (now === c.id) + '">' + c.name + "</button>";
-      }).join("") + "</div></div>";
-    return '<section class="pl-week"><div class="pl-wh"><span class="lbl">' + esc(label) + '</span><span class="pl-tot">' + dur(got) + (want ? " / " + dur(want) : "") + "</span></div>" +
-      '<div class="pl-cats">' + rows + "</div>" + play +
+    return '<section class="pl-week"><div class="pl-wh"><span class="lbl">' + esc(label) + '</span><span class="pl-tot">' + (want ? frac(got, want) : dur(got)) + "</span></div>" +
+      '<div class="pl-cats">' + rows + "</div>" +
       '<div class="pl-foot"><button type="button" class="cal-pill" data-plan="edit" data-mon="' + mon + '">Edit plan</button>' +
       (W.changed ? '<button type="button" class="cal-pill" data-plan="reset" data-mon="' + mon + '">Reset week</button>' : "") + "</div></section>";
   }
@@ -604,7 +602,6 @@
       case "add-go":
         write(function (p) { var w = wk(p, b.dataset.mon); (w.added || (w.added = [])).push({ id: "a" + uid(), cat: ui.addCat, min: ui.addMin, day: b.dataset.day }); });
         ui.adding = null; break;
-      case "playing": write(function (p) { p.playing.push({ t: Date.now(), cat: b.dataset.cat }); }); break;
       case "reset":
         if (b.dataset.sure !== "1") { b.dataset.sure = "1"; b.textContent = "Tap again to reset"; return false; }
         write(function (p) { resetWeek(p, mon); }); ui.open = null; break;

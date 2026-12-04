@@ -1,11 +1,17 @@
 /* Calendar: the home screen's second tab (index.html loads this file and calls MusicCalendar.mount).
 
-   A month at a time, Sunday first, in one of two views (Schedule | Activity, remembered):
+   Three views (Schedule | Timeline | Activity, remembered); Schedule and Activity are a month at
+   a time, Sunday first:
 
    Schedule: the School term tinted with its school week numbers down the side and the current week
    in bold, as School's own Overview calendar drew it (that calendar lives here now). Each day
    carries a dot for what School has scheduled on it; tapping a day lists those below the month,
    and each one opens in School.
+
+   Timeline: School's term ahead, a day at a time from today to the end of the term, with the week
+   headings, Overdue and Completed (School's own Overview used to draw this; it lives here now).
+   Instrument lessons that stay open for a while are a bar down the side for as long as they're
+   open. Each item opens in School.
 
    Activity: the Practice Log (it used to be a page of its own, log/, which now just forwards
    here). Each day is shaded by how long was practiced and shows its time. Under the month, what
@@ -37,6 +43,8 @@
    ticks off on its own. Schedule shows the picked day's blocks above School's items, the week's
    totals under them, and a tick on each day whose blocks were all done.
 
+   Times are written short: minutes under an hour, then hours to one decimal (45m, 1.5h).
+
    Saved on this device: calendar:prefs {mode, scope}, calendar:school (the last read of School).
    The practice itself is shared/log.js's (log:v1). */
 (function () {
@@ -64,17 +72,12 @@
   function diff(a, b) { var x = parse(a), y = parse(b); return Math.round((Date.UTC(x.getFullYear(), x.getMonth(), x.getDate()) - Date.UTC(y.getFullYear(), y.getMonth(), y.getDate())) / 864e5); }
   function today() { return iso(new Date()); }
   function monthOf(s) { var d = parse(s); return new Date(d.getFullYear(), d.getMonth(), 1); }
+  // Short, so nothing looks busy: 45m under an hour, then hours to one decimal (1.3h, 2h).
   function dur(secs) {
     secs = Math.round(secs || 0);
     if (secs < 60) return secs ? "<1m" : "0m";
-    var m = Math.round(secs / 60), h = Math.floor(m / 60);
-    return h ? h + "h" + (m % 60 ? " " + (m % 60) + "m" : "") : m + "m";
-  }
-  // Short enough for a day cell: 45m, 1h5, 2h.
-  function durShort(secs) {
-    var m = Math.round((secs || 0) / 60), h = Math.floor(m / 60);
-    if (m < 1) return "<1m";
-    return h ? h + "h" + (m % 60 ? m % 60 : "") : m + "m";
+    var m = Math.round(secs / 60);
+    return m < 60 ? m + "m" : +(m / 60).toFixed(1) + "h";
   }
   function clock(t) { return new Date(t).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }); }
   function longDay(s) { return parse(s).toLocaleDateString([], { weekday: "long", month: "short", day: "numeric" }); }
@@ -89,14 +92,14 @@
   var S = {
     root: null, shown: false,
     month: monthOf(today()), sel: today(),
-    mode: "schedule", scope: "week", range: null, picking: null,   // Activity: what to add up
+    mode: "schedule", scope: "week", range: null, picking: null,   // mode: schedule, timeline or activity; Activity: what to add up
     open: {}, confirm: null, days: 10,                              // Activity: sessions opened, delete asked, days listed
     snap: null, loading: false, failed: false,
     logSyncAt: 0, openedDay: today()
   };
   (function () {
     var p = lsJson(PREFS) || {};
-    S.mode = p.mode === "activity" || (!p.mode && p.activity) ? "activity" : "schedule";
+    S.mode = p.mode === "activity" || p.mode === "timeline" ? p.mode : !p.mode && p.activity ? "activity" : "schedule";
     if (/^(day|week|month|all)$/.test(p.scope)) S.scope = p.scope;
   })();
   (function () { var s = lsJson(SNAP); if (s && s.v === V) S.snap = s; })();
@@ -307,20 +310,26 @@
     plus: '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4.5v11M4.5 10h11"/></svg>'
   };
 
+  var MODES = [["schedule", "Schedule"], ["timeline", "Timeline"], ["activity", "Activity"]];
   function head() {
     var y = S.month.getFullYear(), m = S.month.getMonth(), t = today();
     var onToday = S.sel === t && y === parse(t).getFullYear() && m === parse(t).getMonth();
-    var act = S.mode === "activity";
-    return '<div class="cal-top">' +
-      '<h2 class="cal-m">' + MONTHS[m] + (y !== new Date().getFullYear() ? ' <span>' + y + "</span>" : "") + "</h2>" +
-      (onToday ? "" : '<button class="cal-pill" type="button" data-go="today">Today</button>') +
-      '<div class="cal-arrows"><button class="cal-arr" type="button" data-go="prev" aria-label="Previous month">' + ICON.prev + "</button>" +
-      '<button class="cal-arr" type="button" data-go="next" aria-label="Next month">' + ICON.next + "</button></div>" +
-      "</div>" +
-      // Two views of the month, one at a time: what School has scheduled, or what was practiced.
-      '<div class="cal-opts"><div class="cal-seg" role="group" aria-label="Show">' +
-        '<button type="button" data-go="mode" data-mode="schedule" aria-pressed="' + !act + '">Schedule</button>' +
-        '<button type="button" data-go="mode" data-mode="activity" aria-pressed="' + act + '">Activity</button></div>' +
+    var act = S.mode === "activity", top;
+    if (S.mode === "timeline") {
+      // No month to step through: the heading says where in the term today is.
+      var term = S.snap && S.snap.term, wn = termWeek(term, t);
+      top = '<h2 class="cal-m">' + (wn ? "Week " + wn + " <span>of " + term.weeks + "</span>" : "Timeline") + "</h2>";
+    } else {
+      top = '<h2 class="cal-m">' + MONTHS[m] + (y !== new Date().getFullYear() ? ' <span>' + y + "</span>" : "") + "</h2>" +
+        (onToday ? "" : '<button class="cal-pill" type="button" data-go="today">Today</button>') +
+        '<div class="cal-arrows"><button class="cal-arr" type="button" data-go="prev" aria-label="Previous month">' + ICON.prev + "</button>" +
+        '<button class="cal-arr" type="button" data-go="next" aria-label="Next month">' + ICON.next + "</button></div>";
+    }
+    return '<div class="cal-top">' + top + "</div>" +
+      // One view at a time: School's month, School's term ahead day by day, or what was practiced.
+      '<div class="cal-opts"><div class="cal-seg" role="group" aria-label="Show">' + MODES.map(function (x) {
+        return '<button type="button" data-go="mode" data-mode="' + x[0] + '" aria-pressed="' + (S.mode === x[0]) + '">' + x[1] + "</button>";
+      }).join("") + "</div>" +
         (act ? '<a class="cal-arr cal-add" href="timer/#add&amp;back=calendar" aria-label="Add time">' + ICON.plus + "</a>" : "") +
       "</div>";
   }
@@ -349,7 +358,7 @@
           if (h) cls += " h" + h;
           if (fade && !inSpan(sp, s)) cls += " dim";
           if (secs) label += ", " + dur(secs) + " practiced";
-          inner = '<span class="am">' + (secs ? durShort(secs) : "") + "</span>";
+          inner = '<span class="am">' + (secs ? dur(secs) : "") + "</span>";
         } else {
           var its = items[s] || [], inT = !!termWeek(term, s), pd = self.MusicPlan ? MusicPlan.dayState(s) : "";
           if (inT) cls += " in" + (wkNow && termWeek(term, s) === wkNow ? " now" : "");
@@ -397,6 +406,76 @@
     if (!body && (!plan || (S.loading && !S.snap))) body = '<p class="ag-empty">' + (S.loading && !S.snap ? "Reading School…" : "Nothing scheduled") + "</p>";
     if (S.failed && !S.snap) body += '<p class="ag-empty">Couldn’t read School. <button type="button" class="ag-retry" data-go="reload">Try again</button></p>';
     return out + plan + body;
+  }
+
+  /* ---------- drawing: Timeline ----------
+     School's term ahead, a day at a time from today to the end of the term (to whatever School has
+     furthest out, if that's later): a card per week, a row per day with what School has on it, and
+     the instrument lessons that stay open for days drawn as a bar down the side for as long as they
+     are open (up to three side by side). Overdue folds at the top, Completed at the end. All of it
+     comes from what was read of School (S.snap), the same as Schedule. */
+  var LANES = 3;
+  function tlItem(it) {
+    var meta = [it.label || KIND[it.kind] || "", it.cls].filter(Boolean).join(" · ");
+    var right = it.state === "late" ? "Late" : it.state === "done" ? "Done" : it.state === "pending" ? "Not yet" : "";
+    return '<a class="tlv-it' + domCls(it) + (it.state ? " " + it.state : "") + '" href="school/#' + encodeURIComponent(it.route || "overview") + '">' +
+      '<i aria-hidden="true"></i><span class="tx">' + (meta ? '<span class="k">' + esc(meta) + "</span>" : "") +
+      '<span class="t">' + esc(it.name) + "</span>" + (it.sub ? '<span class="s">' + esc(it.sub) + "</span>" : "") + "</span>" +
+      (right ? '<span class="r">' + right + "</span>" : "") + "</a>";
+  }
+  function timelineView() {
+    var snap = S.snap, t = today();
+    if (!snap) return '<section class="tlv"><p class="ag-empty">' + (S.failed
+      ? 'Couldn’t read School. <button type="button" class="ag-retry" data-go="reload">Try again</button>'
+      : "Reading School…") + "</p></section>";
+    var term = snap.term, all = snap.items || [];
+    var items = all.filter(function (it) { return it.kind !== "done"; });
+    var done = all.filter(function (it) { return it.kind === "done"; }).sort(function (a, b) { return a.date < b.date ? 1 : a.date > b.date ? -1 : 0; });
+    // From today (or the term's first day, if that's more than a fortnight away) to the term's end.
+    var t0 = term && diff(term.start, t) > 13 ? term.start : t;
+    var t1 = term && term.end > add(t0, 6) ? term.end : add(t0, term ? 6 : 13);
+    items.forEach(function (it) { var e = it.until && it.until > it.date ? it.until : it.date; if (e > t1) t1 = e; });
+    // Lessons open for more than a day get a lane: the lowest one free when they open.
+    var spans = items.filter(function (it) { return it.until && it.until > it.date && it.until >= t0; })
+      .map(function (it) { return { from: it.date < t0 ? t0 : it.date, to: it.until, dom: domCls(it) }; })
+      .sort(function (a, b) { return a.from < b.from ? -1 : a.from > b.from ? 1 : 0; });
+    var laneEnd = [];
+    spans.forEach(function (sp) {
+      for (var i = 0; i < LANES; i++) if (!laneEnd[i] || laneEnd[i] < sp.from) { laneEnd[i] = sp.to; sp.lane = i; return; }
+    });
+    var nl = laneEnd.length, by = byDate(items), out = "", group = null, rows = "", wkNow = termWeek(term, t);
+    function close() { if (group != null) out += '<div class="tlv-wk' + (nl ? "" : " no-ln") + '" style="--nl:' + nl + '">' + rows + "</div>"; rows = ""; }
+    for (var d = t0; d <= t1; d = add(d, 1)) {
+      var wn = termWeek(term, d), key = wn ? "t" + wn : "s" + weekOf(d);
+      if (key !== group) {
+        close(); group = key;
+        var a = wn ? add(term.start, 7 * (wn - 1)) : weekOf(d), name;
+        if (wn) name = "Week " + wn;
+        else if (term) name = "Outside the term";
+        else name = a === weekOf(t) ? "This week" : a === add(weekOf(t), 7) ? "Next week" : "Week of " + MON[parse(a).getMonth()] + " " + parse(a).getDate();
+        out += '<div class="tlv-wh' + (wn && wn === wkNow ? " now" : "") + '"><b>' + esc(name) + "</b><span>" + esc(spanLabel(a, add(a, 6))) + "</span></div>";
+      }
+      var its = by[d] || [], lanes = "";
+      for (var i = 0; i < nl; i++) {
+        var sp = null;
+        spans.forEach(function (x) { if (x.lane === i && x.from <= d && d <= x.to) sp = x; });
+        lanes += sp ? '<i class="on' + sp.dom + (d === sp.from ? " s" : "") + (d === sp.to ? " e" : "") + '"></i>' : "<i></i>";
+      }
+      var dd = parse(d);
+      rows += '<div class="tlv-d' + (d === t ? " today" : "") + (its.length ? "" : " empty") + '" data-date="' + d + '">' +
+        '<div class="tlv-dt" aria-label="' + esc(longDay(d)) + '"><span class="w">' + esc(dd.toLocaleDateString([], { weekday: "short" })) + '</span><span class="n">' + dd.getDate() + "</span></div>" +
+        (nl ? '<div class="tlv-ln" aria-hidden="true">' + lanes + "</div>" : "") +
+        '<div class="tlv-its">' + its.map(tlItem).join("") + "</div></div>";
+    }
+    close();
+    var over = snap.overdue || [], top = "", end = "";
+    if (over.length) top = '<details class="ag-over"' + (S.overOpen ? " open" : "") + '><summary class="ag-h late">Overdue<span>' + over.length + "</span></summary>" +
+      '<ul class="ag-list">' + over.map(function (it) { return row(it); }).join("") + "</ul></details>";
+    if (snap.more) end += '<p class="ag-more"><a href="school/#overview">+' + snap.more + " more in School</a></p>";
+    if (done.length) end += '<details class="ag-over tlv-done"' + (S.doneOpen ? " open" : "") + '><summary class="ag-h">Completed<span>' + done.length + "</span></summary>" +
+      '<ul class="ag-list">' + done.map(function (it) { return row(it, it.sub ? it.sub + " · " + shortDay(it.date) : shortDay(it.date)); }).join("") + "</ul></details>";
+    if (S.failed) end += '<p class="ag-empty">Couldn’t read School just now. <button type="button" class="ag-retry" data-go="reload">Try again</button></p>';
+    return '<section class="tlv" aria-live="polite">' + top + out + end + "</section>";
   }
 
   /* ---------- drawing: Activity ---------- */
@@ -568,6 +647,7 @@
     if (self.MusicPlan && MusicPlan.busy && MusicPlan.busy()) return;
     var act = S.mode === "activity", L = act ? logData() : null, items = act ? {} : byDate(S.snap && S.snap.items);
     if (self.MusicPlan) MusicPlan.begin();
+    if (S.mode === "timeline") { S.root.innerHTML = head() + timelineView(); return; }
     S.root.innerHTML = head() + '<section class="cal-card">' + grid(L, items) + "</section>" +
       (act ? '<div class="act">' + activity(L) + "</div>" : '<section class="cal-day" aria-live="polite">' + agenda(items) + "</section>" +
         (self.MusicPlan ? MusicPlan.weekHtml(S.sel) : ""));
@@ -577,7 +657,7 @@
   function savePrefs() { lsSet(PREFS, JSON.stringify({ mode: S.mode, scope: S.scope === "range" ? "week" : S.scope })); }
   function setHash() {
     if (!S.shown) return;
-    try { history.replaceState(history.state, "", S.mode === "activity" ? "#activity" : "#calendar"); } catch (e) {}
+    try { history.replaceState(history.state, "", S.mode === "activity" ? "#activity" : S.mode === "timeline" ? "#timeline" : "#calendar"); } catch (e) {}
   }
   function setMonth(d) { S.month = new Date(d.getFullYear(), d.getMonth(), 1); }
   function step(n) {
@@ -628,7 +708,7 @@
         S.mode = b.dataset.mode; S.picking = null; savePrefs(); setHash();
         render();
         syncLog();
-        if (S.mode === "schedule") refresh();
+        if (S.mode !== "activity") refresh();
         break;
       case "scope":
         if (b.dataset.scope === "range") { S.picking = "from"; render(); break; }
@@ -663,7 +743,11 @@
     S.root = root;
     root.addEventListener("click", onClick);
     if (self.MusicPlan && MusicPlan.mount) MusicPlan.mount(root, render);
-    root.addEventListener("toggle", function (e) { if (e.target.classList && e.target.classList.contains("ag-over")) S.overOpen = e.target.open; }, true);
+    root.addEventListener("toggle", function (e) {
+      var c = e.target.classList;
+      if (c && c.contains("tlv-done")) S.doneOpen = e.target.open;
+      else if (c && c.contains("ag-over")) S.overOpen = e.target.open;
+    }, true);
     swipe(root);
     // shared/log.js arrives a moment after this page (settings.js loads it; until then MusicLog
     // only queues): once it is here, follow its changes and draw what it has.
@@ -675,7 +759,7 @@
     })(0);
     if (self.MusicPlan) MusicPlan.onChange(function () { if (S.shown && S.mode === "schedule") render(); });
     window.addEventListener("storage", function (e) {
-      if (!S.shown || S.mode !== "schedule") return;
+      if (!S.shown || S.mode === "activity") return;
       if (e.key === "school:progress") refresh();
       else if (e.key === SNAP && !job) { var s = lsJson(SNAP); if (s && s.v === V) { S.snap = s; render(); } }
     });
@@ -690,16 +774,17 @@
     render();
     syncLog();
     if (self.MusicPlan) MusicPlan.pull();
-    if (S.mode === "schedule") refresh();
+    if (S.mode !== "activity") refresh();
   }
   function hide() { S.shown = false; }
-  // Links into the tab: #calendar (Schedule), #activity, #activity=2026-11-21 (that day's practice).
+  // Links into the tab: #calendar (Schedule), #timeline, #activity, #activity=2026-11-21 (that day's practice).
   function route(h) {
     var m = /^#activity(?:=(\d{4}-\d\d-\d\d))?$/.exec(h || "");
     if (m) {
       S.mode = "activity"; S.picking = null;
       if (m[1]) { S.sel = m[1]; S.scope = "day"; setMonth(monthOf(m[1])); S.openedDay = today(); }
     } else if (h === "#calendar") S.mode = "schedule";
+    else if (h === "#timeline") S.mode = "timeline";
     savePrefs();
   }
 
@@ -711,6 +796,14 @@
       var top = Object.keys(by).sort(function (a, b) { return by[b] - by[a]; }).slice(0, 4).map(function (a) { return appName(a) + " " + dur(by[a]); });
       return "On the Music Calendar's Activity view (the Practice Log), showing " + sp.label + ": " + dur(total) + " practiced" +
         (top.length ? " (" + top.join(", ") + ")" : "") + ". Streak " + streak(L) + " days.";
+    }
+    if (S.mode === "timeline") {
+      var t = today(), next = ((S.snap && S.snap.items) || []).filter(function (it) { return it.kind !== "done" && it.date >= t; })
+        .sort(function (a, b) { return a.date < b.date ? -1 : a.date > b.date ? 1 : 0; }).slice(0, 10);
+      var wk = termWeek(S.snap && S.snap.term, t);
+      return "On the Music Calendar's Timeline view (School's term ahead, day by day)" + (wk ? ", week " + wk + " of " + S.snap.term.weeks : "") + "." +
+        (next.length ? " Coming up: " + next.map(function (it) { return shortDay(it.date) + " " + (it.label || KIND[it.kind]) + " " + it.name; }).join("; ") + "." : " Nothing scheduled ahead.") +
+        (S.snap && S.snap.overdue && S.snap.overdue.length ? " Overdue in School: " + S.snap.overdue.length + "." : "");
     }
     var s = S.sel, items = byDate(S.snap && S.snap.items)[s] || [], out = "On the Music Calendar, looking at " + longDay(s) + ".";
     if (items.length) out += " School that day: " + items.map(function (it) { return (it.label || KIND[it.kind]) + " " + it.name + (it.state ? " (" + it.state + ")" : ""); }).join("; ") + ".";

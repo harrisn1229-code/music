@@ -3286,10 +3286,16 @@ function overview() {
           a course scheduled entirely on its own chosen days (daysLessons()) contributes zero
           to it, so a term with nothing BUT a custom-days course rendered "Nothing scheduled"
           over real, dated work. Anything landing on the timeline at all keeps it open. */''}
-    ${ovsec('term', 'Schedule', (plan.weeks || plannedLessons().length || courseStarts().length) ? timelineBlock()
+    ${/* 2026-12-04 \u2014 Nate: the timeline moves to the Calendar tab too, as its Timeline view
+          ("I don't think we want another date view within the school since the calendar
+          button's there"). Like the calendar above, the app draws it only in the BRIDGE copy,
+          which the Calendar reads rows, chips, Overdue and Completed from (`.tl > .tl-d[data-date]`,
+          `.tl-late`, `.tl-done .tl-drow`). Keep that markup or change the tab with it. The artifact
+          page (not LOCAL) still shows it. */''}
+    ${!LOCAL || BRIDGE ? ovsec('term', 'Schedule', (plan.weeks || plannedLessons().length || courseStarts().length) ? timelineBlock()
       : `<div class="card" style="color:var(--muted);font-size:14px">
       <b style="color:var(--ink)">Nothing scheduled.</b>${lite(` Start a course and the term fills
-      in here \u2014 ${paceLine()} a week, each on the day you take it.`, '')}</div>`)}
+      in here \u2014 ${paceLine()} a week, each on the day you take it.`, '')}</div>`) : ''}
   </div>`;
 }
 

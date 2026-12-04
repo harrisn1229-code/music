@@ -383,9 +383,9 @@ dialog h2{margin:0 0 .75rem;font:800 1.75rem/1 var(--display)}
   /* ---------- tabs: Home, School, Calendar, Library ----------
      Home, Calendar and Library are views of this one page, switched by the bar along the bottom
      (shared/tabbar.js); School is its own page, which shows the same bar. The address carries
-     #calendar (or #activity, for the Calendar's Activity view) while Calendar is showing, and
+     #calendar (or #timeline or #activity, for the Calendar's other views) while Calendar is showing, and
      #library while Library is (replaced, not pushed: switching tabs is not a step back can undo),
-     so a reload or a link to ../#calendar, ../#activity, ../#activity=2026-11-21 or ../#library opens
+     so a reload or a link to ../#calendar, ../#timeline, ../#activity, ../#activity=2026-11-21 or ../#library opens
      on it (../#tab=calendar, School's Calendar tab, opens it in whichever view was used last).
      Tapping the tab you are on goes back to the top. Calendar draws itself and keeps the address in
      step with its view (calendar/app.js). An app opened from a tile and left by its Home button (a
@@ -407,7 +407,7 @@ dialog h2{margin:0 0 .75rem;font:800 1.75rem/1 var(--display)}
     window.scrollTo(0, tabScroll[id] || 0);
     if (id !== "calendar" || !cal) try { history.replaceState(history.state, "", id === "home" ? location.pathname + location.search : "#" + id); } catch (e) {}
   }
-  const CAL_LINK = /^#(calendar|activity)(=[\d-]+)?$/;
+  const CAL_LINK = /^#(calendar|timeline|activity)(=[\d-]+)?$/;
   function openLink() {
     if (location.hash === "#tab=calendar") { showTab("calendar"); return; }
     if (location.hash === "#library" || location.hash === "#tab=library") { showTab("library"); return; }

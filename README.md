@@ -10,6 +10,7 @@ Live at <https://harrisn1229-code.github.io/music/> (GitHub Pages, deployed from
 | Tool | Folder | What it does |
 | --- | --- | --- |
 | Calendar (Activity) | `calendar/` | The Practice Log: time spent in each tool and what was done, recorded on its own (no timers to start), in the home screen's Calendar tab. `log/` only forwards old links there |
+| Calendar (Timeline) | `calendar/` | School's term ahead, a day at a time to the end of the term, in the Calendar tab's Timeline view (School's Overview no longer draws it) |
 | Plan | `calendar/plan.js`, `calendar/focus.js` | The week's practice as a checklist (Guitar, Production, School, Bass, Piano by day), ticked off by the Practice Log, in the Calendar's Schedule view; type what you're working on and it suggests drills, lessons and more from School and Library |
 | Timer | `timer/` | Pomodoro, timer and stopwatch for time outside the other tools (production sessions), and time added by hand; logs to the Practice Log by activity |
 | Originals | `originals/` | Your own songs: ideas, lyrics, a notes thread, and Barline charts filed in Originals (a line in the Library tab) |
@@ -145,17 +146,19 @@ file by file. `apps.js` says so with `worker: "sw.js"`; Music's worker then leav
 alone, and the home screen starts School's worker in the background so School is saved for
 offline use as well. School does not need `version` raised when only `school/` changes.
 
-School's Overview no longer shows its calendar: that is the home screen's Calendar tab now. In
-the app School draws that section only in its bridge copy, the out-of-sight one the Calendar tab
-opens to read the term from (`overview()` in `app.js`); the old single-file artifact page still
-shows it.
+School's Overview no longer shows its calendar or its Schedule timeline: both are the home
+screen's Calendar tab now (Schedule and Timeline). In the app School draws those two sections only
+in its bridge copy, the out-of-sight one the Calendar tab opens to read the term and the schedule
+from (`overview()` in `app.js`); the old single-file artifact page still shows them. School's
+Overview is the week band and Today.
 
 ## Calendar
 
 The home screen's second tab (`calendar/app.js`, `calendar/app.css`; listed under `tabs` in
-`apps.js` so they are kept offline). A month at a time, Sunday first, in one of two views picked
-under the month, Schedule or Activity (remembered in `calendar:prefs`, and in the address:
-`#calendar` or `#activity`).
+`apps.js` so they are kept offline). Three views, picked under the heading: Schedule, Timeline or
+Activity (remembered in `calendar:prefs`, and in the address: `#calendar`, `#timeline` or
+`#activity`). Schedule and Activity are a month at a time, Sunday first. Times are written short
+everywhere in the tab: minutes under an hour, then hours to one decimal (45m, 1.5h).
 
 **Schedule** is School's: the School term tinted, its
 school weeks numbered down the side and the current week in bold, today filled in. Days carry a dot
@@ -163,6 +166,15 @@ for each thing School has on them (colour = theory, instrument, production or te
 lesson finished that day). Tapping a day lists them under the month, and each opens in School
 (`school/#course:25`, `#homework:01:4`, `#drill`). Today also has School's Overdue, folded to one line.
 Instrument lessons that stay open for the week show under "Still open" until they close.
+
+**Timeline** is School's term ahead, the Schedule timeline School's Overview used to draw: from
+today (or the term's first day, if that is more than a fortnight out) to the end of the term, or
+to whatever School has furthest out. The heading is the school week ("Week 3 of 12"). A card per
+week (school weeks, numbered; outside the term, Sunday to Saturday), a row per day with what School
+has on it, each opening in School. Instrument lessons that stay open for days are a bar down the
+side from the day they open to the day they close (up to three side by side, lowest free lane
+first). Overdue folds at the top, Completed (lessons finished, newest first) at the end. It is
+drawn from the same read of School as Schedule (`calendar:school`), so it costs nothing more.
 
 **Activity** is the Practice Log (once a page of its own; `log/` now only forwards to
 `../#activity`, and `log/#day=YYYY-MM-DD` to `../#activity=YYYY-MM-DD`). Each day of the month is
@@ -177,7 +189,8 @@ first day, then the last; days outside a week or range fade back). For that span
   bar per day stacked by tool (a week, a month, a range up to 62 days); a bar per week over longer
   ranges; and for All, half a year or more of squares, Sunday at the top. Tapping a bar or square
   opens that day (or week);
-- By tool, and Timed (the Timer's blocks by activity, whole blocks);
+- By tool, and Timed (the Timer's blocks by activity, whole blocks): every bar's track is the same
+  length (the time has a fixed column beside it) and fills by how much;
 - the sessions, newest first by day: tools with their time and the last few things done; tapping a
   session shows everything and Delete (tap twice). A Timer line opens in the Timer to change or
   delete (`timer/#edit=<id>&back=calendar`), and + beside Schedule | Activity adds time by hand
@@ -203,7 +216,8 @@ for 8 seconds.
 The week's practice, as a checklist the Practice Log ticks off on its own (`calendar/plan.js`,
 `MusicPlan`). Drawn in the Schedule view: the picked day's blocks above School's items (a ring that
 fills, a tick when done, Missed for a day gone by), the week's totals by kind under the day, and a
-tick under each day of the month whose blocks were all done.
+tick under each day of the month whose blocks were all done. The week's totals are same-length
+bars filling toward each kind's target, with done/target beside them (`1.5/6h`).
 
 - **Edit plan** opens on the week being looked at (Week), Monday to Sunday with dates and arrows to
   other weeks: change a block's kind or length for that week alone, take it off that week (it stays
@@ -217,8 +231,9 @@ tick under each day of the month whose blocks were all done.
   week (shown once a week has changes) puts the default back, keeping hand ticks.
 - **What fills a block:** the Timer's blocks by activity (Production, Mixing and Songwriting are
   Production); School and Ear Training count as School; Originals and Scratchpad as Production;
-  every other tool as the instrument picked under Playing at the session's start (Guitar until
-  changed). Time tools counted while a Timer block ran is left out, as the block holds it. A day's
+  every other tool as Guitar. Bass and Piano fill from the Timer (tapping one of those blocks opens
+  the Timer on it, and tools used while it runs are held by the block). The Playing switch that
+  once picked which instrument tool time counted as was taken out (2026-12-04). Time tools counted while a Timer block ran is left out, as the block holds it. A day's
   blocks fill from that day's time first; time past them, from any day of the week, fills blocks
   of the same kind missed on days already gone by (shown as caught up). Today and days to come are
   never filled by other days' time.
