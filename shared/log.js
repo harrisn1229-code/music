@@ -17,9 +17,11 @@
 
    What a tool can say (all optional; every call is safe before this file has loaded, because
    settings.js puts a queue in place first):
-     MusicLog.playing(key, true, {text})   sound started; the text says what ("92 bpm · 4/4").
-                                           Calling again with new text while on closes the first
-                                           stretch and opens another (a tempo change).
+     MusicLog.playing(key, true, {text, inst})  sound started; the text says what ("92 bpm · 4/4").
+                                           `inst` (optional: guitar, bass or piano) is the instrument
+                                           being practised, which the Calendar's plan credits the
+                                           tool's time to. Calling again with new text or inst while
+                                           on closes the first stretch and opens another.
      MusicLog.playing(key, false)          sound stopped. Each stretch becomes an event with its
                                            length; stretches under MIN_PLAY are dropped.
      MusicLog.count(key, text, {unit, ok}) one more of something: a card rated, a question
@@ -119,7 +121,7 @@
 
   /* ---- the clock ---- */
   var lastInput = now(), lastTick = now(), pending = 0, lastFlush = now();
-  var playing = {};   // key -> {text, start, app}
+  var playing = {};   // key -> {text, inst, start, app}
   function anyPlaying() { for (var k in playing) return true; return false; }
   function counting() {
     if (!tracked || clockless) return false;
@@ -187,10 +189,12 @@
       var s = current(d, p.start);
       var last = s.events[s.events.length - 1];
       // Stopping and starting again at the same setting within a minute is one stretch.
-      if (last && last.app === p.app && last.key === key && last.text === p.text && last.secs != null && p.start - last.end < 60e3) {
+      if (last && last.app === p.app && last.key === key && last.text === p.text && (last.inst || "") === (p.inst || "") && last.secs != null && p.start - last.end < 60e3) {
         last.secs += Math.round(dur / 1000); last.end = t;
       } else {
-        addEvent(s, { t: p.start, end: t, app: p.app, key: key, text: p.text, secs: Math.round(dur / 1000) });
+        var e = { t: p.start, end: t, app: p.app, key: key, text: p.text, secs: Math.round(dur / 1000) };
+        if (p.inst) e.inst = p.inst;
+        addEvent(s, e);
       }
       s.end = Math.max(s.end, t);
     });
@@ -198,13 +202,13 @@
   function setPlaying(key, on, info) {
     if (!tracked) return;
     key = String(key || "sound");
-    var text = String((info && info.text) || "").slice(0, 120);
+    var text = String((info && info.text) || "").slice(0, 120), inst = String((info && info.inst) || "").slice(0, 20);
     if (!on) { stopPlaying(key); return; }
     input();
     var p = playing[key];
-    if (p && p.text === text) return;
+    if (p && p.text === text && p.inst === inst) return;
     if (p) stopPlaying(key);
-    playing[key] = { text: text, start: now(), app: app };
+    playing[key] = { text: text, inst: inst, start: now(), app: app };
   }
   function count(key, text, opts) {
     if (!tracked) return;

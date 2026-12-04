@@ -37,6 +37,11 @@
 <main class="wrap" id="main">
 
   <section class="card hero" aria-label="Tempo">
+    <div class="inst-seg" id="inst-seg" role="radiogroup" aria-label="Instrument you're practising">
+      <button type="button" role="radio" data-play="guitar">Guitar</button>
+      <button type="button" role="radio" data-play="bass">Bass</button>
+      <button type="button" role="radio" data-play="piano">Piano</button>
+    </div>
     <button class="drill-strip" id="drill-strip" type="button" hidden><span class="ds-t" id="strip-t"></span><span class="ds-n" id="strip-n"></span></button>
     <div class="tempo-row">
       <button class="step" id="bpm-dec" type="button" aria-label="Slower"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h12" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>

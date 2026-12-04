@@ -11,8 +11,11 @@
      - The Timer's blocks count by their activity: Guitar, Bass and Piano as themselves;
        Production, Mixing and Songwriting as Production; an activity named School as School.
      - School and Ear Training count as School; Originals and Scratchpad as Production.
-     - Every other tool (Barline, Metronome, Note Cards, Transcribe, Looper, Tuner, Library...)
-       counts as Guitar. Bass and Piano fill from the Timer: tapping one of those blocks opens the
+     - A tool that says which instrument it was played on (the Metronome's Guitar | Bass | Piano
+       switch, as `inst` on its logged stretches) counts toward that instrument: its time in a
+       session is shared out by how long it played on each.
+     - Every other tool (Barline, Note Cards, Transcribe, Looper, Tuner, Library...) counts as
+       Guitar. Bass and Piano also fill from the Timer: tapping one of those blocks opens the
        Timer on it, and whatever tools run while it does are held by that block. (A Playing
        switch for which instrument tool time counted as was taken out on 2026-12-04: Nate didn't
        need it, and the Timer already covers it.)
@@ -169,16 +172,28 @@
     }
     list.forEach(function (s) {
       if (!s || s.end < lo || s.start > hi) return;
-      var covered = 0, tools = 0, apps = s.apps || {}, a;
+      var covered = 0, tools = 0, apps = s.apps || {}, a, played = {};
       (s.events || []).forEach(function (e) {
-        if (e.app !== "timer" || !(e.secs > 0)) return;
-        covered += Math.max(0, e.secs - (e.add || 0));
-        put(iso(new Date(e.t)), tagCat(e.tag), e.secs);
+        if (!(e.secs > 0)) return;
+        if (e.app === "timer") {
+          covered += Math.max(0, e.secs - (e.add || 0));
+          put(iso(new Date(e.t)), tagCat(e.tag), e.secs);
+          return;
+        }
+        // How long each tool played on each instrument (no instrument named = its usual kind).
+        var p = played[e.app] || (played[e.app] = {}), c = BY[e.inst] && BY[e.inst].inst ? e.inst : "";
+        p[c] = (p[c] || 0) + e.secs;
       });
       for (a in apps) if (!NOT_TOOL[a]) tools += apps[a] || 0;
       if (!tools) return;
       var keep = Math.max(0, tools - covered) / tools, day = iso(new Date(s.start));
-      for (a in apps) if (!NOT_TOOL[a] && apps[a]) put(day, APP_CAT[a] || "guitar", apps[a] * keep);
+      for (a in apps) if (!NOT_TOOL[a] && apps[a]) {
+        var p = played[a], sum = 0, c, home = APP_CAT[a] || "guitar";
+        if (p) for (c in p) if (c) sum += p[c];
+        if (!sum) { put(day, home, apps[a] * keep); continue; }
+        var all = sum + (p[""] || 0);
+        for (c in p) put(day, c || home, apps[a] * keep * p[c] / all);
+      }
     });
     return out;
   }

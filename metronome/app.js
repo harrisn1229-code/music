@@ -32,8 +32,12 @@
     countIn: 0, open: false, presets: [],
     // A drill from Library's Drills shelf being practised (a copy of what the page needs to show it),
     // the setup each drill was last used with, and the instrument the drill list was last showing.
-    drill: null, drillSetups: {}, drillInst: "guitar"
+    drill: null, drillSetups: {}, drillInst: "guitar",
+    // What's being practised (Guitar | Bass | Piano at the top): the practice log and the Calendar's
+    // weekly plan credit the metronome's time to it. Choosing a drill for an instrument sets it.
+    inst: "guitar"
   };
+  const PLAY = [["guitar", "Guitar"], ["bass", "Bass"], ["piano", "Piano"]];
   const S = normalize(lsGet(KEY) || {});
 
   function normalize(p) {
@@ -62,6 +66,7 @@
       Object.keys(p.drillSetups).slice(-80).forEach((k) => { const v = p.drillSetups[k]; if (v && typeof v === "object") o.drillSetups[k] = v; });
     }
     o.drillInst = typeof p.drillInst === "string" && p.drillInst ? p.drillInst.slice(0, 20) : "guitar";
+    o.inst = PLAY.some((x) => x[0] === p.inst) ? p.inst : "guitar";
     return o;
   }
   // The few facts about a drill the page shows without the drill list loaded.
@@ -93,14 +98,15 @@
   function logDesc() {
     const tr = S.trainer.on ? "Speed trainer " + S.trainer.start + "\u2192" + S.trainer.target : S.bpm + " bpm";
     const sub = S.sub === "eighth" ? (S.swing > 50 ? "swung eighths" : "eighths") : S.sub === "triplet" ? "triplets" : S.sub === "sixteenth" ? "sixteenths" : S.sub !== "none" ? S.sub : "";
-    return (S.drill ? S.drill.title + " \u00b7 " : "") + tr + " \u00b7 " + S.num + "/" + S.den + (isDotted() ? " dotted" : "") + (sub ? " \u00b7 " + sub : "");
+    const who = PLAY.find((x) => x[0] === S.inst)[1];
+    return who + " \u00b7 " + (S.drill ? S.drill.title + " \u00b7 " : "") + tr + " \u00b7 " + S.num + "/" + S.den + (isDotted() ? " dotted" : "") + (sub ? " \u00b7 " + sub : "");
   }
   function logSync() {
     clearTimeout(logTimer);
     logTimer = setTimeout(() => {
       if (!running) return;
       const t = logDesc();
-      if (t !== logText) { logText = t; MusicLog.playing("click", true, { text: t }); }
+      if (t !== logText) { logText = t; MusicLog.playing("click", true, { text: t, inst: S.inst }); }
     }, 1500);
   }
   const sigText = () => S.num + "/" + S.den + (isDotted() ? " ♩." : "");
@@ -281,7 +287,7 @@
     runGain = ctx.createGain();
     runGain.connect(master);
     running = true; T.running = true;
-    logText = logDesc(); MusicLog.playing("click", true, { text: logText });
+    logText = logDesc(); MusicLog.playing("click", true, { text: logText, inst: S.inst });
     runLog = S.drill ? { drill: S.drill, held: 0, barBpm: 0, done: 0 } : null;
     queue = []; T.ticks.length = 0;
     const t0 = ctx.currentTime + 0.1;
@@ -556,6 +562,16 @@
     const sw = S.swing; if (sw === 50) $("swing-out").textContent = "50% straight";
   }
   $("sub-seg").addEventListener("click", (e) => { const b = e.target.closest(".chip"); if (b) { S.sub = b.dataset.sub; save(); renderSub(); } });
+
+  /* ---------- what's being practised ---------- */
+  function renderInst() { radios($("inst-seg"), "play", S.inst); }
+  function setInst(k) {
+    if (!PLAY.some((x) => x[0] === k) || k === S.inst) return;
+    S.inst = k; S.drillInst = k;
+    save(); renderInst();
+    if (running) { clearTimeout(logTimer); logText = logDesc(); MusicLog.playing("click", true, { text: logText, inst: S.inst }); }
+  }
+  $("inst-seg").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) setInst(b.dataset.play); });
   $("swing").addEventListener("input", () => { S.swing = toInt($("swing").value, 50, 50, 75); save(); renderSub(); });
 
   $("sound-seg").addEventListener("click", (e) => {
@@ -677,6 +693,7 @@
     if (!d) return;
     if (running || starting) stop();
     S.drill = drillSnap(d);
+    if (PLAY.some((x) => x[0] === d.inst)) { S.inst = d.inst; S.drillInst = d.inst; }
     applySetup(S.drillSetups[d.id] || freshSetup(d));
     S.open = true; readOpen = false;
     save(); renderAll();
@@ -763,7 +780,7 @@
   if (window.MusicAssistant) MusicAssistant.mount({
     app: "metronome", button: $("ai-btn"),
     context: () => {
-      const bits = ["Metronome: " + S.bpm + " BPM (" + tempoName(S.bpm) + "), " + sigText(), running ? "playing" : "stopped", "sound " + S.sound];
+      const bits = ["Metronome: " + S.bpm + " BPM (" + tempoName(S.bpm) + "), " + sigText(), running ? "playing" : "stopped", "practising " + S.inst + " (Guitar | Bass | Piano at the top; its time counts toward that instrument in the Calendar's plan)", "sound " + S.sound];
       if (S.sub !== "none") bits.push("subdivision " + S.sub + (S.sub === "eighth" && S.swing > 50 ? " swing " + S.swing + "%" : ""));
       if (S.trainer.on) bits.push("speed trainer " + S.trainer.start + " to " + S.trainer.target + " by " + S.trainer.step + " every " + S.trainer.bars + " bars");
       if (S.gap.on) bits.push("gap click " + S.gap.play + " bars on, " + S.gap.mute + " off");
@@ -782,7 +799,7 @@
     radios($("sound-seg"), "sound", S.sound);
     $("vol").value = S.vol; $("vol-out").textContent = S.vol + "%";
     setSwitch("sw-flash", S.flash); setSwitch("sw-vib", S.vibrate);
-    renderSig(); renderBeats(); renderPractice(); renderPresets(); renderDrill();
+    renderSig(); renderBeats(); renderPractice(); renderPresets(); renderDrill(); renderInst();
   }
   renderAll();
   // A link straight to a drill (metronome/#drill=<id>, e.g. from a drill's page in Library) loads it.

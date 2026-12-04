@@ -114,6 +114,11 @@ main > *{min-width:0}
 
 /* ---------- tempo ---------- */
 .hero{gap:.5rem}
+/* Guitar | Bass | Piano: what the metronome's time counts toward in the practice log and plan. */
+.inst-seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:3px;margin-bottom:.25rem;border-radius:999px;background:var(--surface-2)}
+.inst-seg button{min-height:2.25rem;border-radius:999px;font-size:.875rem;font-weight:700;color:var(--muted)}
+.inst-seg button[aria-checked="true"]{background:var(--sel);color:var(--on-sel)}
+.inst-seg button:active{transform:scale(.96)}
 .tempo-row{display:grid;grid-template-columns:3.5rem minmax(0, 1fr) 3.5rem;align-items:center;gap:.5rem}
 .step{width:3.5rem;height:3.5rem;border-radius:50%;background:var(--surface-2);display:grid;place-items:center;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 .step svg{width:1.5rem;height:1.5rem}

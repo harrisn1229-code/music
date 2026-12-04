@@ -231,9 +231,11 @@ bars filling toward each kind's target, with done/target beside them (`1.5/6h`).
   week (shown once a week has changes) puts the default back, keeping hand ticks.
 - **What fills a block:** the Timer's blocks by activity (Production, Mixing and Songwriting are
   Production); School and Ear Training count as School; Originals and Scratchpad as Production;
-  every other tool as Guitar. Bass and Piano fill from the Timer (tapping one of those blocks opens
-  the Timer on it, and tools used while it runs are held by the block). The Playing switch that
-  once picked which instrument tool time counted as was taken out (2026-12-04). Time tools counted while a Timer block ran is left out, as the block holds it. A day's
+  the Metronome as the instrument picked at its top (Guitar | Bass | Piano), its time in a session
+  shared out by how long it played on each (logged stretches carry `inst`); every other tool as
+  Guitar. Bass and Piano also fill from the Timer (tapping one of those blocks opens the Timer on
+  it, and tools used while it runs are held by the block). The Calendar's own Playing switch was
+  taken out (2026-12-04); the Metronome's switch replaced it where it mattered. Time tools counted while a Timer block ran is left out, as the block holds it. A day's
   blocks fill from that day's time first; time past them, from any day of the week, fills blocks
   of the same kind missed on days already gone by (shown as caught up). Today and days to come are
   never filled by other days' time.
@@ -469,6 +471,15 @@ of hearing a line and then playing it on guitar in one position, another positio
   links found by `MusicFocus` (`calendar/focus.js`, which now finds Music's root from its own script address so it works from this folder). The words are written for this app, not taken from a book.
 - Saved and Recent keep the progression (`over`) and the harmony, and reload them.
 - Sound comes from Transcribe's sample packs (`playalong/samples.js`), with a small synth until a pack has loaded. Practice Log: `MusicLog.playing("melody")` while it sounds, `MusicLog.event("melody")` for each new melody.
+
+## Metronome: what's being practised
+
+Guitar | Bass | Piano at the top of the Metronome says what the click is for (`inst` in
+`metronome:prefs:v1`, Guitar to start). Each logged stretch is labelled with it ("Bass · 92 bpm ·
+4/4") and carries it as `inst` (`MusicLog.playing(key, true, {text, inst})`), so the Calendar's
+weekly plan counts that time toward Bass or Piano without the Timer. Changing it while the click
+runs starts a new stretch. Choosing a drill for an instrument sets it, and the drill list opens
+on the same instrument.
 
 ## Metronome drills
 
