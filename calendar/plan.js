@@ -10,11 +10,11 @@
    Nothing has to be ticked: shared/log.js's sessions say how long went to what.
      - The Timer's blocks count by their activity: Guitar, Bass and Piano as themselves;
        Production, Mixing and Songwriting as Production; an activity named School as School.
-     - School and Ear Training count as School; Originals and Scratchpad as Production.
+     - School and Ear Training count as School; Originals, Scratchpad and Barline as Production.
      - A tool that says which instrument it was played on (the Metronome's Guitar | Bass | Piano
        switch, as `inst` on its logged stretches) counts toward that instrument: its time in a
        session is shared out by how long it played on each.
-     - Every other tool (Barline, Note Cards, Transcribe, Looper, Tuner, Library...) counts as
+     - Every other tool (Note Cards, Transcribe, Looper, Tuner, Library...) counts as
        Guitar. Bass and Piano also fill from the Timer: tapping one of those blocks opens the
        Timer on it, and whatever tools run while it does are held by that block. (A Playing
        switch for which instrument tool time counted as was taken out on 2026-12-04: Nate didn't
@@ -50,7 +50,7 @@
   ];
   var BY = {};
   CATS.forEach(function (c) { BY[c.id] = c; });
-  var APP_CAT = { school: "school", ear: "school", originals: "production", scratchpad: "production" };
+  var APP_CAT = { school: "school", ear: "school", originals: "production", scratchpad: "production", barline: "production" };
   var NOT_TOOL = { timer: 1, log: 1 };          // the Timer counts through its blocks
   var ORDER = [1, 2, 3, 4, 5, 6, 0];          // Monday first
   var DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];

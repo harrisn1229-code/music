@@ -230,7 +230,7 @@ bars filling toward each kind's target, with done/target beside them (`1.5/6h`).
   by hand, skip it, or move it to another day; + beside Practice adds a block to that day. Reset
   week (shown once a week has changes) puts the default back, keeping hand ticks.
 - **What fills a block:** the Timer's blocks by activity (Production, Mixing and Songwriting are
-  Production); School and Ear Training count as School; Originals and Scratchpad as Production;
+  Production); School and Ear Training count as School; Originals, Scratchpad and Barline as Production;
   the Metronome as the instrument picked at its top (Guitar | Bass | Piano), its time in a session
   shared out by how long it played on each (logged stretches carry `inst`); every other tool as
   Guitar. Bass and Piano also fill from the Timer (tapping one of those blocks opens the Timer on
