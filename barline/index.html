@@ -474,7 +474,7 @@
     transform:translateY(105%);transition:transform .26s cubic-bezier(.2,.8,.2,1)
   }
   body.sheet-open .bsheet{transform:none}
-  .bsheet-card{background:var(--surface);border-radius:18px;overflow:hidden}
+  .bsheet-card{background:var(--surface);border-radius:18px;overflow:hidden auto;max-height:calc(100dvh - 120px);overscroll-behavior:contain}
   .bsheet-head{padding:14px 18px 12px;text-align:center}
   .bsheet-title{font-weight:600;font-size:15px}
   .bsheet-msg{margin-top:3px;font-size:13.5px;color:var(--muted)}
@@ -2399,6 +2399,7 @@
         { label: "Move down", icon: ICON.down, run(){ moveSection(c, si, 1); } },
         { label: "Duplicate section", icon: ICON.dup, run(){ const copy = JSON.parse(JSON.stringify(sec)); copy.id = uid(); c.sections.splice(si + 1, 0, copy); touch(); renderEditor(); } },
         { label: "Duplicate a line", icon: ICON.dup, run(){ duplicateLine(c, sec, si); } },
+        { label: "Delete a bar", icon: ICON.trash, danger: true, run(){ deleteBarPick(c, sec); } },
         { label: "Delete a line", icon: ICON.trash, danger: true, run(){ deleteLine(c, sec, si); } },
         { label: "Delete section", icon: ICON.trash, danger: true, run(){
           if (c.sections.length === 1){ toast("A chart keeps at least one section."); return; }
@@ -2436,6 +2437,25 @@
     });
     if (items.length === 1){ toast("A section keeps at least one line. Delete the section instead."); return; }
     setTimeout(() => actionSheet({ title: "Delete which line?", items: items.map((it) => Object.assign(it, { danger: true })) }), 220);
+  }
+  function removeBar(c, sec, bi){
+    if (sec.bars.length === 1){ toast("A section keeps at least one bar."); return; }
+    stop();
+    const removed = sec.bars.splice(bi, 1)[0];
+    touch(); renderEditor();
+    toast("Bar " + (bi + 1) + " deleted.", { label: "Undo", run(){ sec.bars.splice(bi, 0, removed); touch(); if (prefs.view === "edit" && cur() === c) renderEditor(); } });
+  }
+  // Lists a section's bars by number so any bar can be deleted from the section menu.
+  function deleteBarPick(c, sec){
+    if (sec.bars.length === 1){ toast("A section keeps at least one bar. Delete the section instead."); return; }
+    const beats = beatsPerBar(c);
+    const clip = (t, n) => t.length > n ? t.slice(0, n - 1).trimEnd() + "…" : t;
+    const items = sec.bars.map((b, bi) => {
+      const words = c.instrumental ? "" : String(b.lyric || "").trim();
+      const txt = (barChordText(b, beats) || "empty") + (words ? " — " + words : "");
+      return { label: "Bar " + (bi + 1) + ":  " + clip(txt, 30), danger: true, run(){ removeBar(c, sec, bi); } };
+    });
+    setTimeout(() => actionSheet({ title: "Delete which bar?", items: items }), 220);
   }
   function duplicateLine(c, sec, si){
     const bpl = clamp(c.barsPerLine || 4, 1, 8), beats = beatsPerBar(c), lines = [];
@@ -2576,13 +2596,10 @@
     const x = h("button", "barx");
     x.innerHTML = ICON.x;
     x.setAttribute("aria-label", "Delete bar " + (bi + 1));
-    x.addEventListener("click", () => {
-      if (sec.bars.length === 1){ toast("A section keeps at least one bar."); return; }
-      stop();
-      const removed = sec.bars.splice(bi, 1)[0];
-      touch(); renderEditor();
-      toast("Bar deleted.", { label: "Undo", run(){ sec.bars.splice(bi, 0, removed); touch(); if (prefs.view === "edit" && cur() === c) renderEditor(); } });
-    });
+    // Keep focus in the bar while the x is pressed, so the button doesn't hide before the tap lands.
+    x.addEventListener("mousedown", (e) => e.preventDefault());
+    x.addEventListener("pointerdown", (e) => e.preventDefault());
+    x.addEventListener("click", () => removeBar(c, sec, bi));
     el.appendChild(x);
     return el;
   }
