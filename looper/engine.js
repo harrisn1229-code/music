@@ -94,7 +94,7 @@
     micP = (async function () {
       if (!ensureCtx()) throw err("No audio here");
       resume();
-      if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) throw err("Recording isn't supported here");
+      if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) throw err(noMicMsg());
       if (!ctx.audioWorklet || !window.AudioWorkletNode) throw err("Recording needs a newer browser");
       setSession("play-and-record");
       var c = { echoCancellation: !!P.cleanup, noiseSuppression: false, autoGainControl: false };
@@ -310,7 +310,15 @@
   var busy = false;
   function micMsg(e) {
     var n = e && e.name;
-    return n === "NotAllowedError" || n === "SecurityError" ? "Mic blocked" : n === "NotFoundError" || n === "OverconstrainedError" ? "No mic found" : "Recording isn't supported here";
+    if (n === "NotAllowedError" || n === "SecurityError") return "Mic blocked — allow it in Settings";
+    if (n === "NotFoundError" || n === "OverconstrainedError") return "No mic found";
+    if (n === "NotReadableError" || n === "AbortError") return "Mic is busy — close other apps using it";
+    return "Couldn't start recording";
+  }
+  function noMicMsg() {
+    var inApp = window.top !== window.self || !window.isSecureContext;
+    var ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    return ios || inApp ? "Open Music in Safari to record" : "This browser can't record";
   }
   function emitErr(m) { S.err = { msg: m, at: Date.now() }; emit("error"); }
 

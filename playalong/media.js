@@ -330,6 +330,19 @@
     for (var i = 0; i < t.length; i++) if (MediaRecorder.isTypeSupported(t[i])) return t[i];
     return "";
   }
+  function noMicMsg() {
+    var inApp = window.top !== window.self || !window.isSecureContext;
+    var ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    return ios || inApp ? "Open Music in Safari to record" : "This browser can't record";
+  }
+  // Plain words for a failed mic request.
+  function micErrMsg(e) {
+    var n = e && e.name;
+    if (n === "NotAllowedError" || n === "SecurityError" || /denied|permission/i.test((e && e.message) || "")) return "Mic blocked — allow it in Settings";
+    if (n === "NotFoundError" || n === "OverconstrainedError") return "No mic found";
+    if (n === "NotReadableError" || n === "AbortError") return "Mic is busy — close other apps using it";
+    return (e && e.message && !e.name) ? e.message : "Couldn't start recording";
+  }
   function supportsRecording() {
     return !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder);
   }
@@ -344,7 +357,7 @@
     }
     r.level = function () { return lvl; };
     r.start = function () {
-      if (!supportsRecording()) return Promise.reject(new Error("Recording isn't supported here"));
+      if (!supportsRecording()) return Promise.reject(new Error(noMicMsg()));
       var AC = window.AudioContext || window.webkitAudioContext;
       if (AC) { try { ctx = new AC(); if (ctx.resume) ctx.resume(); } catch (e) { ctx = null; } }   // created inside the tap for iOS
       return navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } }).then(function (s) {
@@ -397,6 +410,6 @@
 
   window.PAMedia = {
     file: file, youtube: youtube, youtubeId: youtubeId, peaks: peaks, SyncMap: SyncMap,
-    recorder: recorder, supportsRecording: supportsRecording, _Clock: Clock
+    recorder: recorder, supportsRecording: supportsRecording, noMicMsg: noMicMsg, micErrMsg: micErrMsg, _Clock: Clock
   };
 })();

@@ -868,7 +868,7 @@
     if (T) { stopTake(); return; }
     if (SY.open) return;
     if (window.PA.wait && PA.wait.on && PA.wait.on()) { A.showErr("Turn Wait off to record"); return; }
-    if (!PM.supportsRecording()) { A.showErr("Recording isn't supported here"); return; }
+    if (!PM.supportsRecording()) { A.showErr(PM.noMicMsg()); return; }
     EN.ensureCtx();                       // inside the tap, for iOS
     var rc = PM.recorder();
     T = { rc: rc, firstAt: 0, lat: 0, runs: [], run: null, timer: 0, t0: now(), bpm: A.bpmNow(), state: "arming" };
@@ -881,9 +881,9 @@
       if (!S.playing) A.startPlay();
       updateBar();
     }).catch(function (e) {
-      var denied = e && (e.name === "NotAllowedError" || e.name === "SecurityError" || /denied|permission/i.test(e.message || ""));
       T = null; try { rc.cancel(); } catch (x) {}
-      A.showErr(denied ? "Microphone is blocked" : ((e && e.message) || "Couldn't record"));
+      if (e && e.message === "cancelled") { updateBar(); return; }
+      A.showErr(PM.micErrMsg(e));
       updateBar();
     });
   }

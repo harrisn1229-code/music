@@ -380,15 +380,32 @@
     idleEl.hidden = on; liveEl.hidden = !on;
   }
 
+  // Say what actually went wrong, not one catch-all.
+  function noMicMsg() {
+    var inApp = window.top !== window.self || !window.isSecureContext;
+    var ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    return ios || inApp ? "Open Music in Safari to record" : "This browser can't record";
+  }
+  function micErrMsg(e) {
+    var n = e && e.name;
+    if (n === "NotAllowedError" || n === "SecurityError") return "Mic blocked — allow it in Settings";
+    if (n === "NotFoundError" || n === "OverconstrainedError") return "No mic found";
+    if (n === "NotReadableError" || n === "AbortError") return "Mic is busy — close other apps using it";
+    return "Couldn't start recording";
+  }
+
   function startRecording() {
     if (S) return;
     showErr("");
-    if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || !window.MediaRecorder) { showErr("Recording isn't supported here"); return; }
+    if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || !window.MediaRecorder) { showErr(noMicMsg()); return; }
     stopPlayback(); syncPlayerUI();
     navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } }).then(function (stream) {
       var type = pickType(), rec;
       try { rec = type ? new MediaRecorder(stream, { mimeType: type }) : new MediaRecorder(stream); }
-      catch (e) { stream.getTracks().forEach(function (t) { t.stop(); }); showErr("Recording isn't supported here"); return; }
+      catch (e) {
+        try { rec = new MediaRecorder(stream); }   // the picked format can fail even when "supported"; let the browser choose
+        catch (e2) { stream.getTracks().forEach(function (t) { t.stop(); }); showErr("Couldn't start recording"); return; }
+      }
       var s = S = { stream: stream, rec: rec, type: rec.mimeType || type, chunks: [], acc: 0, since: Date.now(), created: Date.now(), paused: false, levels: [], finishing: false };
       rec.ondataavailable = function (e) { if (e.data && e.data.size) s.chunks.push(e.data); };
       try {
@@ -407,8 +424,7 @@
       getWake();
       playing("record", true, { text: "Recording" });
     }, function (e) {
-      var n = e && e.name;
-      showErr(n === "NotAllowedError" || n === "SecurityError" ? "Mic blocked" : n === "NotFoundError" || n === "OverconstrainedError" ? "No mic found" : "Recording isn't supported here");
+      showErr(micErrMsg(e));
     });
   }
 
