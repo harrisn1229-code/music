@@ -13,7 +13,7 @@ Live at <https://harrisn1229-code.github.io/music/> (GitHub Pages, deployed from
 | Calendar (Timeline) | `calendar/` | School's term ahead, a day at a time to the end of the term, in the Calendar tab's Timeline view (School's Overview no longer draws it) |
 | Plan | `calendar/plan.js`, `calendar/focus.js` | The week's practice as a checklist (Guitar, Production, School, Bass, Piano by day), ticked off by the Practice Log, in the Calendar's Schedule view; type what you're working on and it suggests drills, lessons and more from School and Library |
 | Timer | `timer/` | Pomodoro, timer and stopwatch for time outside the other tools (production sessions), and time added by hand; logs to the Practice Log by activity |
-| Originals | `originals/` | Your own songs: ideas, lyrics, a notes thread, and Barline charts filed in Originals (a line in the Library tab) |
+| Originals | `originals/` | Your own songs: ideas, lyrics, a notes thread, Barline charts filed in Originals, and mix sheets built from the vault (a line in the Library tab) |
 | Scratchpad | `scratchpad/` | A daily brain dump; the assistant sorts it into piles and sends song ideas on to Originals |
 | Barline | `barline/` | Chord charts with a click track; a Theory tab breaks down the progression (key, Roman numerals, what each section does) on the device |
 | Note Cards | `note-cards/` | Flashcards for modes, arpeggios, triads and 7th chords, plus scale degrees, intervals and progressions on the neck |
@@ -67,7 +67,7 @@ playalong/             Transcribe, formerly Play Along (index.html, app.css and 
 memos/                 Voice Memos (index.html, app.js, app.css; recordings kept in IndexedDB on the device)
 looper/                Looper (index.html, app.js, app.css; engine.js, dsp.js, worklet.js; loops kept in IndexedDB on the device)
 circle/                Circle of Fifths (index.html, app.js, app.css; reads shared/theory.js)
-originals/             Originals (index.html, app.js, app.css; owns the assistant's Originals tools)
+originals/             Originals (index.html, app.js, app.css; owns the assistant's Originals tools); mixes.js is its mix sheets, built from the vault by build-mixes.py
 scratchpad/            Scratchpad (index.html, app.js, app.css; owns the assistant's Scratchpad tools)
 school/                School as built by school-src/'s build. Do not edit by hand.
 school-src/            School's source: lesson notes, app code, the build (see School)
@@ -367,6 +367,25 @@ syncs idea by idea. On first open it brings over the ideas from School's old boa
 (`school:progress` → `originals`, on the device and in the account), keeping their ids. The
 assistant's tools: `list_originals`, `get_original`, `add_original_idea`, `update_original`
 (`add_lyrics` and `add_note` append, so nothing written is lost).
+
+### Mix sheets
+
+A song's mix sheet is the mix as it stands: what each track does, its EQ and Strata settings and why,
+what was measured, the open items and a change log. It is written in the vault, never in the app:
+each note under `00 Human/20 Music/` with `type: mix-notes` in its front matter (its `song:` names the
+original, like `"[[I would hate me now]]"`). `originals/mixes.js` is built from those notes, never
+edited by hand:
+
+```
+python3 originals/build-mixes.py ~/Documents/hyperion
+```
+
+Originals lists every sheet under "Mix sheets" on the board, links it from the idea with the same
+title (`#/m/<song>`), and draws it with marked. `get_original` hands it to the assistant as
+`mix_sheet`. This repo is public, so the build leaves out any section whose heading starts with
+"Appendix" (where the notes keep paths on the Mac and plug-in ids), turns wiki links into plain text,
+and writes nothing if what is left still holds a Mac path, a local address or an email address.
+Rebuild after editing a mix note, raise `version` in `apps.js`, and publish.
 
 ## Scratchpad
 

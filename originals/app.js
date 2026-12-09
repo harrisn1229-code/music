@@ -11,6 +11,8 @@
      account, merged idea by idea (newest change wins; deletions kept as tombstones).
    - The first time it opens it brings over the ideas from School's board (school:progress, on
      this device and in the account), keeping their ids so nothing comes over twice.
+   - A song can have a mix sheet: read-only, built from the vault's mix notes by build-mixes.py
+     into mixes.js. It shows on the idea with the same title and under "Mix sheets" on the board.
    - The assistant's Originals tools live here (list_originals, get_original, add_original_idea,
      update_original). From any other page the assistant opens this page as ?bridge=1, which draws
      nothing and only answers. Every write reads the stored copy first. */
@@ -221,15 +223,25 @@
   }
 
   /* ===================================================================
+     Mix sheets (built from the vault, read-only)
+     =================================================================== */
+  var MIXES = Array.isArray(self.ORIGINALS_MIXES) ? self.ORIGINALS_MIXES.filter(function (m) { return m && m.id && m.md; }) : [];
+  var norm = function (s) { return String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(); };
+  function mixFor(title) { var k = norm(title); return k ? MIXES.filter(function (m) { return norm(m.song) === k; })[0] || null : null; }
+  function mixById(id) { return MIXES.filter(function (m) { return m.id === id; })[0] || null; }
+
+  /* ===================================================================
      The assistant's tools
      =================================================================== */
   function brief(o) {
     var lede = (o.idea || o.lyrics || "").replace(/\s+/g, " ").trim();
-    return { id: o.id, title: o.title, status: o.status, key: o.key, bpm: o.bpm, feel: o.feel, idea: lede.slice(0, 240), has_lyrics: !!o.lyrics.trim(), notes: o.notes.length };
+    return { id: o.id, title: o.title, status: o.status, key: o.key, bpm: o.bpm, feel: o.feel, idea: lede.slice(0, 240), has_lyrics: !!o.lyrics.trim(), notes: o.notes.length, has_mix_sheet: !!mixFor(o.title) };
   }
   function full(o) {
-    return { id: o.id, title: o.title, status: o.status, key: o.key, bpm: o.bpm, feel: o.feel, idea: o.idea, lyrics: o.lyrics,
+    var m = mixFor(o.title), r = { id: o.id, title: o.title, status: o.status, key: o.key, bpm: o.bpm, feel: o.feel, idea: o.idea, lyrics: o.lyrics,
       notes: o.notes.map(function (n) { return { when: new Date(n.at).toDateString(), text: n.text }; }) };
+    if (m) r.mix_sheet = { updated: m.updated, text: m.md };
+    return r;
   }
   var openLink = function (id) { return { href: "originals/#/i/" + id, label: "Open" }; };
   var TOOLS = {
@@ -270,6 +282,10 @@
 
   var route = { view: "list" };
   function context() {
+    if (route.view === "mix") {
+      var mx = mixById(route.id);
+      if (mx) return "In Originals, reading the mix sheet for \"" + mx.song + "\" (read-only; it is kept in the musician's notes)";
+    }
     if (route.view === "idea") {
       var o = find(load(), route.id);
       if (o) return "In Originals, looking at the idea \"" + o.title + "\" (id " + o.id + "); \"this song\" means it";
@@ -296,8 +312,8 @@
     return d.toLocaleDateString(undefined, opt);
   }
   function readRoute() {
-    var m = /^#\/i\/([\w-]+)/.exec(location.hash);
-    route = m ? { view: "idea", id: m[1] } : { view: "list" };
+    var m = /^#\/i\/([\w-]+)/.exec(location.hash), x = /^#\/m\/([\w-]+)/.exec(location.hash);
+    route = m ? { view: "idea", id: m[1] } : x ? { view: "mix", id: x[1] } : { view: "list" };
   }
   function facts(o) {
     return [o.key, o.bpm ? o.bpm + " bpm" : "", o.feel].filter(Boolean).map(function (f) { return '<span class="fact">' + esc(f) + "</span>"; }).join("");
@@ -325,7 +341,14 @@
         });
       }
     }
-    if (!shown.length && !(filter === "all" && charts.length)) h += '<p class="empty">' + (ideas.length ? "None" : "No originals yet") + "</p>";
+    if (filter === "all" && MIXES.length) {
+      h += '<h2 class="day">Mix sheets</h2>';
+      MIXES.forEach(function (m) {
+        h += '<a class="idea" href="#/m/' + esc(m.id) + '"><h3>' + esc(m.song) + "</h3>" +
+          '<div class="meta"><span class="fact chart-tag">Mix sheet</span>' + (m.updated ? "<time>" + esc(when(toTime(m.updated))) + "</time>" : "") + "</div></a>";
+      });
+    }
+    if (!shown.length && !(filter === "all" && (charts.length || MIXES.length))) h += '<p class="empty">' + (ideas.length ? "None" : "No originals yet") + "</p>";
     if (filter === "all") h += '<a class="btn" href="../barline/#new-original" style="justify-self:center">' + PLUS + "<span>New chart</span></a>";
     view.innerHTML = h;
     view.querySelectorAll(".st-picks .pick").forEach(function (b) { b.addEventListener("click", function () { filter = b.dataset.f; render(); }); });
@@ -349,6 +372,7 @@
         '<input class="ed-title" id="f-title" placeholder="Title" autocomplete="off" aria-label="Title">' +
         '<div class="picks st-picks" role="radiogroup" aria-label="Status">' + STATUS.map(function (s) { return '<button type="button" class="pick" data-st="' + s[0] + '" aria-pressed="false">' + s[1] + "</button>"; }).join("") + "</div>" +
         '<div class="fields"><label>Key<input id="f-key" autocomplete="off" placeholder="–"></label><label>BPM<input id="f-bpm" inputmode="numeric" autocomplete="off" placeholder="–"></label><label>Feel<input id="f-feel" autocomplete="off" placeholder="–"></label></div>' +
+        mixLink(o) +
         '<div class="box"><h3>Idea</h3><textarea id="f-idea" rows="3" aria-label="Idea"></textarea></div>' +
         '<div class="box"><h3>Lyrics</h3><textarea id="f-lyrics" class="lyr" rows="5" aria-label="Lyrics"></textarea></div>' +
         '<div class="thread"><h3>Notes</h3><div id="notes" class="thread"></div>' +
@@ -395,6 +419,27 @@
     });
     if (fresh) document.getElementById("f-title").focus();
   }
+  function mixLink(o) {
+    var m = mixFor(o.title);
+    return m ? '<a class="idea mix-link" href="#/m/' + esc(m.id) + '"><h3>Mix sheet</h3><div class="meta"><span class="fact chart-tag">Open →</span>' +
+      (m.updated ? "<time>Updated " + esc(when(toTime(m.updated))) + "</time>" : "") + "</div></a>" : "";
+  }
+
+  /* ---------- a mix sheet ---------- */
+  function renderMix(id) {
+    editing = null;
+    var m = mixById(id);
+    var idea = m && live(load()).filter(function (o) { return norm(o.title) === norm(m.song); })[0];
+    var head = '<div class="pile-head"><a class="icon-btn" href="' + (idea ? "#/i/" + esc(idea.id) : "#/") + '" aria-label="' + (idea ? "Back to the song" : "All originals") + '">' + BACK + "</a>" +
+      (m ? "<h2>" + esc(m.song) + "</h2>" : '<span class="grow"></span>') + "</div>";
+    if (!m) { view.innerHTML = head + '<p class="empty">Not found</p>'; return; }
+    var body = self.marked ? self.marked.parse(m.md, { gfm: true, headerIds: false, mangle: false }) : '<p class="pre">' + esc(m.md) + "</p>";
+    view.innerHTML = head +
+      '<div class="meta mix-meta"><span class="fact">Mix sheet</span>' + (m.updated ? "<time>Updated " + esc(when(toTime(m.updated))) + "</time>" : "") + "</div>" +
+      '<article class="card doc">' + body + "</article>";
+    view.querySelectorAll(".doc input[type=checkbox]").forEach(function (c) { c.disabled = true; c.tabIndex = -1; });
+  }
+
   // Put stored values into the fields that aren't being typed in.
   function syncFields(o, all) {
     var map = { "f-title": o.title === "Untitled idea" && all ? "" : o.title, "f-key": o.key, "f-bpm": o.bpm, "f-feel": o.feel, "f-idea": o.idea, "f-lyrics": o.lyrics };
@@ -426,6 +471,7 @@
   function render() {
     if (BRIDGE || !view) return;
     if (route.view === "idea") renderIdea(route.id, /\/new$/.test(location.hash));
+    else if (route.view === "mix") renderMix(route.id);
     else { editing = null; var y = window.scrollY; renderList(); window.scrollTo(0, y); }
   }
 
