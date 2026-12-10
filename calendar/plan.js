@@ -41,12 +41,15 @@
 (function () {
   "use strict";
   var KEY = "plan:v1", DOC = "plan", PULL_EVERY = 5 * 60e3, KEEP_WEEKS = 16;
+  // Practice kinds are grey: the ramp shared/timer.js defines (--mt-g1..5), with the light grey as fallback.
+  var FALL = ["#2B2F3A", "#4D5360", "#707786", "#939AA8", "#B2B8C4"];
+  function g(i) { return "var(--mt-g" + (i + 1) + "," + FALL[i] + ")"; }
   var CATS = [
-    { id: "guitar", name: "Guitar", color: "#C26A06", tags: ["guitar"], inst: true, start: "timer/#tag=Guitar" },
-    { id: "production", name: "Production", color: "#5B7F12", tags: ["production", "mixing", "songwriting"], start: "timer/#tag=Production" },
-    { id: "school", name: "School", color: "#33449E", tags: ["school"], start: "school/#overview" },
-    { id: "bass", name: "Bass", color: "#2C7BD6", tags: ["bass"], inst: true, start: "timer/#tag=Bass" },
-    { id: "piano", name: "Piano", color: "#7C4DCC", tags: ["piano"], inst: true, start: "timer/#tag=Piano" }
+    { id: "guitar", name: "Guitar", color: g(0), tags: ["guitar"], inst: true, start: "timer/#tag=Guitar" },
+    { id: "production", name: "Production", color: g(1), tags: ["production", "mixing", "songwriting"], start: "timer/#tag=Production" },
+    { id: "school", name: "School", color: g(2), tags: ["school"], start: "school/#overview" },
+    { id: "bass", name: "Bass", color: g(3), tags: ["bass"], inst: true, start: "timer/#tag=Bass" },
+    { id: "piano", name: "Piano", color: g(4), tags: ["piano"], inst: true, start: "timer/#tag=Piano" }
   ];
   var BY = {};
   CATS.forEach(function (c) { BY[c.id] = c; });
@@ -391,7 +394,7 @@
       return '<span class="m"><i style="--c:' + c.color + '"></i>' + esc(c.name) + " <em>" + esc(gone[c.id].filter(function (x, i, a) { return a.indexOf(x) === i; }).join(" ")) + "</em></span>";
     }).join("") + "</div>" : (last && W.list.length ? '<div class="wk-miss none">Nothing missed</div>' : "");
     return '<section class="wk">' +
-      '<div class="wk-h">' + seg + '<span class="wk-tot">' + delta + "<b>" + (T.want ? frac(T.got, T.want) : dur(T.got)) + "</b></span></div>" +
+      '<div class="wk-h">' + seg + '<button type="button" class="wk-fold" data-week-fold aria-expanded="true"><span class="wk-tot">' + delta + "<b>" + (T.want ? frac(T.got, T.want) : dur(T.got)) + '</b></span><svg class="wk-chev" viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>' +
       '<a class="wk-open" href="#calendar=' + mon + '" data-week-open="' + mon + '" aria-label="Open ' + (last ? "last" : "this") + ' week in the Calendar">' +
         '<div class="pl-cats">' + rows + "</div>" + miss + "</a></section>";
   }

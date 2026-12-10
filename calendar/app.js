@@ -86,7 +86,11 @@
   var APPS = {};
   ((self.MUSIC && self.MUSIC.apps) || []).forEach(function (a) { APPS[a.id] = a; });
   function appName(id) { return (APPS[id] && APPS[id].name) || (id ? id.charAt(0).toUpperCase() + id.slice(1) : "Other"); }
-  function appColor(id) { return (APPS[id] && APPS[id].color) || "#8A90A0"; }
+  var APP_I = {};
+  ((self.MUSIC && self.MUSIC.apps) || []).forEach(function (a, i) { APP_I[a.id] = i; });
+  // Tools are grey, a ramp by their order in apps.js; hues are for music meaning.
+  function grey(i) { return self.MusicTimer && MusicTimer.grey ? MusicTimer.grey(i) : "#707786"; }
+  function appColor(id) { return grey(APP_I[id] != null ? APP_I[id] : 2); }
 
   /* ---------- state ---------- */
   var S = {
@@ -291,7 +295,7 @@
     S.logSyncAt = Date.now();
     MusicLog.sync().then(function () { if (S.shown) render(); }, function () {});
   }
-  function tagColor(t) { return self.MusicTimer && MusicTimer.color ? MusicTimer.color(t) : "#5B7F12"; }
+  function tagColor(t) { return self.MusicTimer && MusicTimer.color ? MusicTimer.color(t) : "#707786"; }
 
   /* ---------- drawing: shared ---------- */
   function byDate(items) {

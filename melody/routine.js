@@ -129,17 +129,24 @@
     const el = $("p-player");
     if (!prog) { el.innerHTML = '<div class="ctl"><button type="button" class="btn big" data-pa="next">' + ICON.next + "Start</button></div>"; return; }
     const Tn = T(), sev = prefs.sev, a = prog.chords, showSym = prefs.show === "sym";
-    const cols = a.length, grid = [];
+    // Rows of up to 4 chords (6 → 3 + 3, 8 → 4 + 4), each with its own three lanes, so a phone shows every chord.
+    const rows = Math.ceil(a.length / 4), per = Math.ceil(a.length / rows), blocks = [];
+    for (let r0 = 0; r0 < a.length; r0 += per) {
+    const grid = [];
     LANES.forEach((L, r) => grid.push('<div class="lband lb-' + L + '" style="grid-row:' + (r + 1) + '"><span class="llab">' + L + "</span></div>"));
-    a.forEach((c, i) => {
+    a.slice(r0, r0 + per).forEach((c, j) => {
+      const i = r0 + j;
       const lab = P.label(c, sev, a[i + 1]), fn = c.fn + ((c.fn === "SD" || (c.ins && c.fn === "PD")) && c.to ? " → " + c.to : ""), tag = TAG[c.tag] !== undefined ? TAG[c.tag] : c.tag;
       const cls = FN_CLS[c.fn] || "fn-out", tg = c.fn === "SD" ? " to-" + target(a, i) : "";
-      grid.push('<button type="button" class="ptile ' + cls + tg + (lab.length > 6 ? " long" : "") + '" data-ci="' + i + '" style="grid-row:' + (LANES.indexOf(laneOf(c)) + 1) + ";grid-column:" + (i + 2) + '">' +
+      const sh = " s" + (c.st + 1);   // the shade: the root's degree (app.css only shades a root in the job's family)
+      grid.push('<button type="button" class="ptile ' + cls + tg + sh + (lab.length > 6 ? " long" : "") + '" data-ci="' + i + '" style="grid-row:' + (LANES.indexOf(laneOf(c)) + 1) + ";grid-column:" + (j + 2) + '">' +
         '<span class="prn">' + esc(lab) + '</span><span class="pfn">' + esc(fn) + "</span>" +
         '<span class="psym">' + (showSym ? esc(P.sym(c, Tn, sev).show) : "·") + "</span>" +
         (tag ? '<span class="ptag">' + esc(tag) + "</span>" : "") + "</button>");
     });
-    const tiles = '<div class="lanes" style="--n:' + cols + '">' + grid.join("") + "</div>";
+    blocks.push('<div class="lanes" style="--n:' + per + '">' + grid.join("") + "</div>");
+    }
+    const tiles = blocks.join("");
     const n = rec.days[today()] || 0, sk = streak();
     el.innerHTML =
       '<div class="phead"><h2 class="mname">' + esc(P.keyName(Tn, prog.minor)) + "</h2>" +

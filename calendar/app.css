@@ -256,7 +256,7 @@
 .pl-ring .tr{stroke:var(--cal-well)}
 .pl-ring .fl{stroke:var(--c);stroke-linecap:round}
 .pl-ring.full{background:var(--c)}
-.pl-ring.full svg{width:1.1rem;height:1.1rem;transform:none;fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.pl-ring.full svg{width:1.1rem;height:1.1rem;transform:none;fill:none;stroke:var(--surface);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
 .pl-acts{display:grid;gap:.6rem;padding:.1rem .9rem .85rem 3.4rem}
 .pl-addf{padding:.85rem .9rem}
 .pl-row2{display:flex;flex-wrap:wrap;gap:.4rem}

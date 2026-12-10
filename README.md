@@ -247,7 +247,7 @@ bars filling toward each kind's target, with done/target beside them (`1.5/6h`).
   week (the pick is kept in `music:week`), the same same-length bars by kind and total as the Schedule
   view's week, what was missed grouped by kind (`Production Wed Fri`), and for last week how its total
   moved on the week before (▲/▼). Its body opens the Calendar's Schedule on that week
-  (`#calendar=<Monday>`). Home draws it once the log has loaded, again when the log or plan changes,
+  (`#calendar=<Monday>`). Its header row (switch, total, chevron) folds the card; the state is kept in `music:weekcard` (default open). Home draws it once the log has loaded, again when the log or plan changes,
   and signed in it syncs the log (at most every 5 minutes) and pulls the plan.
 - **Working on:** an opened block has a line for what you're working on in that kind (one per kind,
   kept until changed, shown under the block's name, saved in the plan). As it is typed,
@@ -509,6 +509,11 @@ of hearing a line and then playing it on guitar in one position, another positio
   violet, D 5 7 green (1, 4, 5 strongest); ♭/♯ degrees take their number's colour; labelled 1–7 with the accidental.
 - Functions `--fn-t --fn-pd --fn-d` (+ `-soft` lane tint, `-ink` text on it), `--fn-out` for a chord with no job: a chord's
   job from the analysis, not its root. SD = dashed outline in its target's function colour.
+- Shades: a chord in its job's family is shaded by its root's degree — T: I dark, iii mid, vi light orange; PD: IV strong,
+  ii light violet; D: V dark, vii° light green (`s1…s7` class from the root, `--kd-N` fill). A root outside the family
+  (♭VI as PD, ♭II7 as D) keeps the job's anchor colour. Function mode only; Classic ignores the shade classes.
+- Time tracking is grey only, so hues always mean music: `shared/timer.js` injects a theme-aware five-step ramp
+  (`--mt-g1…5`) used by timer tags (`MusicTimer.color` / `grey`), Calendar's tools and the plan's kinds.
 - Settings › Key colours: Function (default) or Classic (`music:settings.keyColours`; `data-keycolours="classic"` on
   `<html>`), which brings back the old key colours (1 orange, 3 blue, 5 green, 7 pink, 2 4 6 greys) and each tool's old
   chord colouring. Chord-tone colours are the same in both.
@@ -532,6 +537,7 @@ of hearing a line and then playing it on guitar in one position, another positio
 A Melody | Progressions switch sits under the header (`melody:tab`; `melody/#progressions` opens it). Progressions is a routine for
 playing functional progressions in every key and building the habit of the moves.
 
+- Progressions longer than four chords wrap into rows of up to four (6 → 3 + 3, 8 → 4 + 4), each with its own three lanes, so a phone shows every chord without scrolling sideways.
 - Chords sit in three lanes (T, PD, D) coloured by function (shared/colors.css); SD sits in the D lane as a dashed
   tile in its target's colour. Key colours = Classic falls back to neutral tiles with ink-shape chips.
 - Function labels, the same everywhere in Music: **T** tonic (**(T)** for vi, iii, ♭III), **PD** predominant, **D** dominant

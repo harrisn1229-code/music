@@ -355,14 +355,14 @@
   .th-chip.fn-C{color:var(--muted)}
   .th-split .fn-C,.th-lg.fn-C::before{background:color-mix(in oklab,var(--fn-out) 30%,transparent)}
   /* Classic: the ink shapes */
-  :root[data-keycolours="classic"] fn-T .th-fn,:root[data-keycolours="classic"] th-chip.fn-T,:root[data-keycolours="classic"] th-split .fn-T,:root[data-keycolours="classic"] th-lg.fn-T::before{background:var(--ink);color:var(--surface)}
-  :root[data-keycolours="classic"] fn-PD .th-fn,:root[data-keycolours="classic"] th-chip.fn-PD,:root[data-keycolours="classic"] th-split .fn-PD,:root[data-keycolours="classic"] th-lg.fn-PD::before{background:color-mix(in oklab,var(--ink) 16%,transparent);color:var(--ink)}
-  :root[data-keycolours="classic"] th-split .fn-PD,:root[data-keycolours="classic"] th-lg.fn-PD::before{background:color-mix(in oklab,var(--ink) 38%,transparent)}
-  :root[data-keycolours="classic"] fn-D .th-fn,:root[data-keycolours="classic"] th-chip.fn-D,:root[data-keycolours="classic"] th-lg.fn-D::before{background:none;color:var(--ink);border-color:var(--ink)}
-  :root[data-keycolours="classic"] th-split .fn-D{background:none;box-shadow:inset 0 0 0 1.5px var(--ink)}
-  :root[data-keycolours="classic"] fn-SD .th-fn,:root[data-keycolours="classic"] th-chip.fn-SD,:root[data-keycolours="classic"] th-lg.fn-SD::before{border-style:dashed;border-color:var(--ink)}
-  :root[data-keycolours="classic"] th-split .fn-SD{background:repeating-linear-gradient(135deg,var(--ink) 0 2px,transparent 2px 5px)}
-  :root[data-keycolours="classic"] th-split .fn-C,:root[data-keycolours="classic"] th-lg.fn-C::before{background:color-mix(in oklab,var(--ink) 10%,transparent)}
+  :root[data-keycolours="classic"] .fn-T .th-fn,:root[data-keycolours="classic"] .th-chip.fn-T,:root[data-keycolours="classic"] .th-split .fn-T,:root[data-keycolours="classic"] .th-lg.fn-T::before{background:var(--ink);color:var(--surface)}
+  :root[data-keycolours="classic"] .fn-PD .th-fn,:root[data-keycolours="classic"] .th-chip.fn-PD,:root[data-keycolours="classic"] .th-split .fn-PD,:root[data-keycolours="classic"] .th-lg.fn-PD::before{background:color-mix(in oklab,var(--ink) 16%,transparent);color:var(--ink)}
+  :root[data-keycolours="classic"] .th-split .fn-PD,:root[data-keycolours="classic"] .th-lg.fn-PD::before{background:color-mix(in oklab,var(--ink) 38%,transparent)}
+  :root[data-keycolours="classic"] .fn-D .th-fn,:root[data-keycolours="classic"] .th-chip.fn-D,:root[data-keycolours="classic"] .th-lg.fn-D::before{background:none;color:var(--ink);border-color:var(--ink)}
+  :root[data-keycolours="classic"] .th-split .fn-D{background:none;box-shadow:inset 0 0 0 1.5px var(--ink)}
+  :root[data-keycolours="classic"] .fn-SD .th-fn,:root[data-keycolours="classic"] .th-chip.fn-SD,:root[data-keycolours="classic"] .th-lg.fn-SD::before{border-style:dashed;border-color:var(--ink)}
+  :root[data-keycolours="classic"] .th-split .fn-SD{background:repeating-linear-gradient(135deg,var(--ink) 0 2px,transparent 2px 5px)}
+  :root[data-keycolours="classic"] .th-split .fn-C,:root[data-keycolours="classic"] .th-lg.fn-C::before{background:color-mix(in oklab,var(--ink) 10%,transparent)}
   .th-empty-bar{flex:1;text-align:center;padding:12px 0;color:var(--faint)}
   .th-ask{margin:4px 0 24px}
   .th-ask svg{width:18px;height:18px}
@@ -450,6 +450,15 @@
   :root:not([data-keycolours="classic"]) .cline .c.f-T{background:var(--fn-t);color:var(--fn-t-text);box-shadow:0 0 0 2px var(--fn-t)}
   :root:not([data-keycolours="classic"]) .cline .c.f-PD{background:var(--fn-pd);color:var(--fn-pd-text);box-shadow:0 0 0 2px var(--fn-pd)}
   :root:not([data-keycolours="classic"]) .cline .c.f-D{background:var(--fn-d);color:var(--fn-d-text);box-shadow:0 0 0 2px var(--fn-d)}
+  /* shades: within a job, the chord's root degree picks the shade (I iii vi · IV ii · V vii°) */
+  :root:not([data-keycolours="classic"]) .kn.f-T.s3,:root:not([data-keycolours="classic"]) .kchip b.f-T.s3,:root:not([data-keycolours="classic"]) .th-chip.fn-T.s3{background:var(--kd-3);color:var(--kd-3-text)}
+  :root:not([data-keycolours="classic"]) .cline .c.f-T.s3{background:var(--kd-3);color:var(--kd-3-text);box-shadow:0 0 0 2px var(--kd-3)}
+  :root:not([data-keycolours="classic"]) .kn.f-T.s6,:root:not([data-keycolours="classic"]) .kchip b.f-T.s6,:root:not([data-keycolours="classic"]) .th-chip.fn-T.s6{background:var(--kd-6);color:var(--kd-6-text)}
+  :root:not([data-keycolours="classic"]) .cline .c.f-T.s6{background:var(--kd-6);color:var(--kd-6-text);box-shadow:0 0 0 2px var(--kd-6)}
+  :root:not([data-keycolours="classic"]) .kn.f-PD.s2,:root:not([data-keycolours="classic"]) .kchip b.f-PD.s2,:root:not([data-keycolours="classic"]) .th-chip.fn-PD.s2{background:var(--kd-2);color:var(--kd-2-text)}
+  :root:not([data-keycolours="classic"]) .cline .c.f-PD.s2{background:var(--kd-2);color:var(--kd-2-text);box-shadow:0 0 0 2px var(--kd-2)}
+  :root:not([data-keycolours="classic"]) .kn.f-D.s7,:root:not([data-keycolours="classic"]) .kchip b.f-D.s7,:root:not([data-keycolours="classic"]) .th-chip.fn-D.s7{background:var(--kd-7);color:var(--kd-7-text)}
+  :root:not([data-keycolours="classic"]) .cline .c.f-D.s7{background:var(--kd-7);color:var(--kd-7-text);box-shadow:0 0 0 2px var(--kd-7)}
   :root:not([data-keycolours="classic"]) .cline .c.f-SD{background:transparent;color:inherit;box-shadow:none;outline:1.5px dashed var(--fn-out);outline-offset:1px}
   :root:not([data-keycolours="classic"]) .cline .c.f-SD.tg-T{outline-color:var(--fn-t)}
   :root:not([data-keycolours="classic"]) .cline .c.f-SD.tg-PD{outline-color:var(--fn-pd)}
@@ -1100,11 +1109,15 @@
   }
   // Each chord of the key by its job (chords by job, notes by degree): major I ii iii IV V vi vii°, minor i ii° III iv v VI VII.
   const KEY_FN = [["T", "PD", "T", "PD", "D", "T", "D"], ["T", "PD", "T", "PD", "D", "PD", "D"]];
+  // A chord's shade within its job's colour: the degree of its root, from its numeral (♭VII7 → 7).
+  // The CSS only shades a chord whose root degree belongs to its job's family (T 1 3 6, PD 4 2, D 5 7).
+  const RN_DEG = { i: 1, ii: 2, iii: 3, iv: 4, v: 5, vi: 6, vii: 7 };
+  function shadeCls(rn){ const m = /^[♭♯b#]*([ivIV]+)/.exec(rn || ""); const d = m ? RN_DEG[m[1].toLowerCase()] : 0; return d ? " s" + d : ""; }
   function keyNotesHtml(c){
     const kn = keyNotes(c);
     if (!kn) return "";
     return '<section class="keynotes" aria-label="Chords in ' + esc(kn.label) + '"><div class="bank-head"><b>Chords in ' + esc(kn.label) + '</b><span>Tap one to hear it</span></div><div class="kn-row">' +
-      kn.chords.map((ch, i) => '<button class="kn d' + (i + 1) + " f-" + KEY_FN[kn.numerals[0] === "i" ? 1 : 0][i] + '" data-sym="' + esc(kn.syms[i]) + '" aria-label="Play ' + esc(ch) + ', chord ' + kn.numerals[i] + '"><b>' + esc(ch) + "</b><small>" + kn.numerals[i] + "</small></button>").join("") + "</div></section>";
+      kn.chords.map((ch, i) => '<button class="kn d' + (i + 1) + " s" + (i + 1) + " f-" + KEY_FN[kn.numerals[0] === "i" ? 1 : 0][i] + '" data-sym="' + esc(kn.syms[i]) + '" aria-label="Play ' + esc(ch) + ', chord ' + kn.numerals[i] + '"><b>' + esc(ch) + "</b><small>" + kn.numerals[i] + "</small></button>").join("") + "</div></section>";
   }
   function chartText(c){
     const title = c.title.trim() || "Untitled chart";
@@ -2692,7 +2705,7 @@
         let fc = "";
         if (degrees){
           const ro = A && A.roles[m[3]], rl = ro && ro.role;
-          fc = " " + (rl ? "f-" + rl.f + (rl.f === "SD" && rl.tgtF ? " tg-" + rl.tgtF : "") : "f-C");
+          fc = " " + (rl ? "f-" + rl.f + (rl.f === "SD" && rl.tgtF ? " tg-" + rl.tgtF : "") + shadeCls(ro.rn) : "f-C");
         }
         out += '<span class="c' + (d ? " d" + d : "") + fc + '">' + esc(m[3]) + "</span>";
       }
@@ -2761,7 +2774,7 @@
         used.map((s) => {
           const r = /^([A-G][#b]?)/.exec(s), d = degrees && r ? degrees[PC[r[1]]] : 0;
           const ro = fnA && fnA.roles[s], rl = ro && ro.role;
-          const fc = degrees ? " " + (rl ? "f-" + rl.f + (rl.f === "SD" && rl.tgtF ? " tg-" + rl.tgtF : "") : "f-C") : "";
+          const fc = degrees ? " " + (rl ? "f-" + rl.f + (rl.f === "SD" && rl.tgtF ? " tg-" + rl.tgtF : "") + shadeCls(ro.rn) : "f-C") : "";
           return '<button class="kchip" data-sym="' + esc(s) + '" aria-label="Play ' + esc(s) + '"><b class="' + (d ? "d" + d : "") + fc + '">' + esc(s) + "</b>" + keyboardSvg(s, degrees) + "</button>";
         }).join("") +
         "</div></section>";
@@ -4601,7 +4614,7 @@
   const FN_FULL = { T: "tonic", PD: "predominant", D: "dominant", SD: "secondary dom.", C: "colour" };
   function symChip(A, sym){
     const r = A.roles[sym].role;
-    return h("span", "th-chip fn-" + r.f + (r.f === "SD" && r.tgtF ? " tg-" + r.tgtF : ""), pretty(sym));
+    return h("span", "th-chip fn-" + r.f + (r.f === "SD" && r.tgtF ? " tg-" + r.tgtF : "") + shadeCls(A.roles[sym].rn), pretty(sym));
   }
   function theoryRow(label, ...kids){
     const row = h("div", "th-row");

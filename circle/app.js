@@ -112,7 +112,8 @@
   // A chord's job in the key (same as Progressions): T, (T), PD, D, (D); coloured --fn-t / --fn-pd / --fn-d.
   var FN_MAJ = ["T", "PD", "(T)", "PD", "D", "(T)", "D"], FN_MIN = ["T", "PD", "(T)", "PD", "D", "PD", "(D)"];
   var fnOf = function (i) { return (K.major ? FN_MAJ : FN_MIN)[i]; };
-  var fnCls = function (i) { return "f-" + fnOf(i).replace(/[()]/g, "").toLowerCase() + " " + DEGCLS[i]; };
+  // The job picks the colour, the root's degree the shade (I iii vi · IV ii · V vii°); see app.css.
+  var fnCls = function (i) { return "f-" + fnOf(i).replace(/[()]/g, "").toLowerCase() + " s" + (i + 1) + " " + DEGCLS[i]; };
 
   var PROGS = {
     major: [

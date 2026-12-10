@@ -51,14 +51,27 @@
 
   /* ---- settings ---- */
   var TAGS = ["Production", "Mixing", "Songwriting", "Guitar", "Bass", "Piano"];
-  var TAG_COLORS = { Production: "#5B7F12", Mixing: "#0D9488", Songwriting: "#B3245B", Guitar: "#C26A06", Bass: "#2C7BD6", Piano: "#7C4DCC" };
-  var MORE_COLORS = ["#9F2D3F", "#0B7FA6", "#A8740F", "#4B5563", "#C2570C", "#5B3FA8", "#1E8A5A", "#C2417A"];
+  /* Time tracking is grey only: hues are kept for music meaning (shared/colors.css). Five steps,
+     darkest to lightest in the light theme and the reverse in the dark one, as --mt-g1..5 (injected
+     below, so every page has them); the fallback is the light value. */
+  var GREYS = ["#2B2F3A", "#4D5360", "#707786", "#939AA8", "#B2B8C4"];
+  var GREYS_DARK = ["#E6E9F0", "#C3C8D3", "#9FA5B3", "#7C8392", "#5E6472"];
+  function grey(i) { i = ((i % 5) + 5) % 5; return "var(--mt-g" + (i + 1) + "," + GREYS[i] + ")"; }
+  (function () {
+    function vars(a) { return a.map(function (c, i) { return "--mt-g" + (i + 1) + ":" + c; }).join(";"); }
+    var s = document.createElement("style");
+    s.textContent = ":root{" + vars(GREYS) + "}" +
+      "@media (prefers-color-scheme:dark){:root:not([data-theme=light]){" + vars(GREYS_DARK) + "}}" +
+      ":root[data-theme=dark]{" + vars(GREYS_DARK) + "}";
+    (document.head || document.documentElement).appendChild(s);
+  })();
+  var TAG_GREY = { Guitar: 0, Production: 1, Mixing: 2, Songwriting: 3, Bass: 3, Piano: 4 };
   function color(tag) {
-    if (!tag) return "#8A90A0";
-    if (TAG_COLORS[tag]) return TAG_COLORS[tag];
+    if (!tag) return grey(2);
+    if (TAG_GREY[tag] != null) return grey(TAG_GREY[tag]);
     var h = 0;
     for (var i = 0; i < tag.length; i++) h = (h * 31 + tag.toLowerCase().charCodeAt(i)) >>> 0;
-    return MORE_COLORS[h % MORE_COLORS.length];
+    return grey(h % 5);
   }
   function cleanPrefs(p) {
     p = p && typeof p === "object" ? p : {};
@@ -385,17 +398,17 @@
       "background:#fff;color:#14171F;box-shadow:0 0 0 1px rgb(20 24 44/.08),0 1px 2px rgb(22 26 52/.06);text-decoration:none;" +
       "font:700 .9375rem/1 -apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,Roboto,'Segoe UI',sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap;-webkit-tap-highlight-color:transparent}" +
       ".mt-pill:active{transform:scale(.95)}" +
-      ".mt-dot{width:.55rem;height:.55rem;border-radius:50%;background:#5B7F12;flex:none}" +
-      ".mt-pill[data-phase=break] .mt-dot{background:#2C7BD6}" +
+      ".mt-dot{width:.55rem;height:.55rem;border-radius:50%;background:#4D5360;flex:none}" +
+      ".mt-pill[data-phase=break] .mt-dot{background:#B2B8C4}" +
       ".mt-pill[data-state=paused] .mt-dot,.mt-pill[data-state=waiting] .mt-dot{background:#8A90A0}" +
       ".mt-pill[data-state=paused] .mt-t{opacity:.55}" +
       ".mt-pill.mt-float{position:fixed;z-index:2147483000;left:calc(env(safe-area-inset-left,0px) + .75rem);bottom:calc(var(--tabbar-h, env(safe-area-inset-bottom,0px)) + .75rem)}" +
       "html.mt-has-pill .brand{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}" +
       "@media (max-width:26rem){html.mt-has-pill .bar-in > .logo,html.mt-has-pill .brand > .logo{display:none}}" +
       "@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .mt-pill{background:#21242C;color:#ECEEF4;box-shadow:0 0 0 1px rgb(255 255 255/.08)}" +
-      ":root:not([data-theme=light]) .mt-dot{background:#9BC25A}:root:not([data-theme=light]) .mt-pill[data-phase=break] .mt-dot{background:#6AA6EA}}" +
+      ":root:not([data-theme=light]) .mt-dot{background:#C3C8D3}:root:not([data-theme=light]) .mt-pill[data-phase=break] .mt-dot{background:#5E6472}}" +
       ":root[data-theme=dark] .mt-pill{background:#21242C;color:#ECEEF4;box-shadow:0 0 0 1px rgb(255 255 255/.08)}" +
-      ":root[data-theme=dark] .mt-dot{background:#9BC25A}:root[data-theme=dark] .mt-pill[data-phase=break] .mt-dot{background:#6AA6EA}" +
+      ":root[data-theme=dark] .mt-dot{background:#C3C8D3}:root[data-theme=dark] .mt-pill[data-phase=break] .mt-dot{background:#5E6472}" +
       "@media (prefers-reduced-motion:no-preference){.mt-pill[data-state=waiting] .mt-dot{animation:mt-blink 1.1s ease-in-out infinite}@keyframes mt-blink{50%{opacity:.2}}}";
     var s = document.createElement("style");
     s.textContent = css;
@@ -488,6 +501,7 @@
     notify: notify,
     askNotify: askNotify,
     color: color,
+    grey: grey,
     text: text,
     fmt: fmt,
     shown: shown,

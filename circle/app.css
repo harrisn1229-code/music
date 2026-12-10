@@ -131,6 +131,10 @@ main{padding-top:.25rem;padding-bottom:calc(2.5rem + env(safe-area-inset-bottom,
 :root:not([data-keycolours="classic"]) .f-t{--dc:var(--fn-t);--dt:var(--fn-t-text);--db:transparent}
 :root:not([data-keycolours="classic"]) .f-pd{--dc:var(--fn-pd);--dt:var(--fn-pd-text);--db:transparent}
 :root:not([data-keycolours="classic"]) .f-d{--dc:var(--fn-d);--dt:var(--fn-d-text);--db:transparent}
+:root:not([data-keycolours="classic"]) .f-t.s3{--dc:var(--kd-3);--dt:var(--kd-3-text)}
+:root:not([data-keycolours="classic"]) .f-t.s6{--dc:var(--kd-6);--dt:var(--kd-6-text)}
+:root:not([data-keycolours="classic"]) .f-pd.s2{--dc:var(--kd-2);--dt:var(--kd-2-text)}
+:root:not([data-keycolours="classic"]) .f-d.s7{--dc:var(--kd-7);--dt:var(--kd-7-text)}
 /* scale degrees: key degrees, 1-7 */
 .k1{--dc:var(--kd-1);--dt:var(--kd-1-text)} .k2{--dc:var(--kd-2);--dt:var(--kd-2-text)} .k3{--dc:var(--kd-3);--dt:var(--kd-3-text)}
 .k4{--dc:var(--kd-4);--dt:var(--kd-4-text)} .k5{--dc:var(--kd-5);--dt:var(--kd-5-text)} .k6{--dc:var(--kd-6);--dt:var(--kd-6-text)} .k7{--dc:var(--kd-7);--dt:var(--kd-7-text)}

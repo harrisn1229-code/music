@@ -132,6 +132,12 @@ main{flex:1;padding-top:1rem;padding-bottom:1.5rem}
 .wk-seg{display:flex;gap:.2rem;padding:.2rem;border-radius:999px;background:var(--paper);box-shadow:inset 0 0 0 1px var(--rule)}
 .wk-seg button{height:1.875rem;padding:0 .75rem;border-radius:999px;font-size:.8125rem;font-weight:700;color:var(--muted);white-space:nowrap}
 .wk-seg button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.wk-fold{flex:1;min-width:0;min-height:2.25rem;display:flex;align-items:center;justify-content:flex-end;gap:.4rem;color:inherit;-webkit-tap-highlight-color:transparent}
+.wk-chev{flex:none;width:1rem;height:1rem;color:var(--muted);transition:transform .2s}
+.wk-fold[aria-expanded="false"] .wk-chev{transform:rotate(-90deg)}
+.wk-folded .wk-h{margin-bottom:0}
+.wk-folded .wk-open{display:none}
+@media (prefers-reduced-motion:reduce){ .wk-chev{transition:none} }
 .wk-tot{display:flex;align-items:baseline;gap:.45rem;font-variant-numeric:tabular-nums;white-space:nowrap}
 .wk-tot b{font-size:1.125rem;font-weight:800}
 .wk-d{font-size:.8125rem;font-weight:700;color:var(--muted)}
@@ -340,13 +346,18 @@ dialog h2{margin:0 0 .75rem;font:800 1.75rem/1 var(--display)}
      Above the tiles: last week (or this week, remembered) kind by kind against the practice plan, and
      what was missed (calendar/plan.js draws it). It needs the practice log, which shared/log.js
      brings a moment after the page; tapping its body opens the Calendar's Schedule on that week. */
-  const WEEK = "music:week";
+  const WEEK = "music:week", FOLD = "music:weekcard";
   function renderWeek() {
     const box = $("week");
     if (!box) return;
     let which = "last";
     try { if (localStorage.getItem(WEEK) === "this") which = "this"; } catch (e) {}
     box.innerHTML = self.MusicPlan && MusicPlan.recapHtml && self.MusicLog && MusicLog.read ? MusicPlan.recapHtml(which) : "";
+    let folded = false;
+    try { folded = localStorage.getItem(FOLD) === "closed"; } catch (e) {}
+    box.classList.toggle("wk-folded", folded);
+    const f = box.querySelector("[data-week-fold]");
+    if (f) f.setAttribute("aria-expanded", String(!folded));
   }
 
   /* ---------- tiles ----------
@@ -463,6 +474,13 @@ dialog h2{margin:0 0 .75rem;font:800 1.75rem/1 var(--display)}
   });
   // The week card: pick last or this week; its body opens that week in the Calendar (no history step).
   $("week").addEventListener("click", (e) => {
+    const fold = e.target.closest("[data-week-fold]");
+    if (fold) {
+      const shut = $("week").classList.toggle("wk-folded");
+      fold.setAttribute("aria-expanded", String(!shut));
+      try { localStorage.setItem(FOLD, shut ? "closed" : "open"); } catch (err) {}
+      return;
+    }
     const pick = e.target.closest("[data-week-pick]");
     if (pick) { try { localStorage.setItem(WEEK, pick.dataset.weekPick); } catch (err) {} renderWeek(); return; }
     const open = e.target.closest("[data-week-open]");

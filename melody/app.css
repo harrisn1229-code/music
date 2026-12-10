@@ -252,7 +252,7 @@ input[type=range]::-moz-range-thumb{width:1.625rem;height:1.625rem;border:0;bord
 /* Progressions: three lanes (T, PD, D), the chords left to right, each in its job's lane (SD sits in D).
    A tile is filled with its job's colour; SD is dashed in the colour of the job it points at; no job = grey outline.
    Playing and tapped tiles get an ink ring, never the accent. Classic key colours: neutral tiles with ink-shape chips. */
-.lanebox{overflow-x:auto;border-radius:var(--r-md);scrollbar-width:thin}
+.lanebox{display:grid;gap:.5rem;overflow-x:auto;border-radius:var(--r-md);scrollbar-width:thin}
 .lanes{display:grid;grid-template-columns:1.6rem repeat(var(--n), minmax(3.6rem, 1fr));grid-auto-rows:minmax(2.75rem, auto);gap:.3rem .25rem;min-width:min-content;padding:.3rem .3rem .3rem 0;position:relative}
 .lband{grid-column:1 / -1;border-radius:var(--r-md);display:flex;align-items:flex-start;padding:.35rem 0 0 .45rem;background:var(--soft);color:var(--ink)}
 .lb-T{--soft:var(--fn-t-soft);--ink:var(--fn-t-ink)} .lb-PD{--soft:var(--fn-pd-soft);--ink:var(--fn-pd-ink)} .lb-D{--soft:var(--fn-d-soft);--ink:var(--fn-d-ink)}
@@ -260,6 +260,8 @@ input[type=range]::-moz-range-thumb{width:1.625rem;height:1.625rem;border:0;bord
 .ptile{--tc:var(--fn-out);--tx:var(--text);min-width:0;align-self:center;margin:.2rem 0;padding:.4rem .15rem .35rem;border-radius:.7rem;border:2px solid transparent;background:var(--tc);color:var(--tx);display:grid;justify-items:center;gap:.1rem;text-align:center;position:relative;z-index:1;transition:transform .12s var(--ease),box-shadow .12s var(--ease)}
 .ptile:active{transform:scale(.96)}
 .ptile.fn-T{--tc:var(--fn-t);--tx:var(--fn-t-text)} .ptile.fn-PD{--tc:var(--fn-pd);--tx:var(--fn-pd-text)} .ptile.fn-D{--tc:var(--fn-d);--tx:var(--fn-d-text)}
+/* shades: within a job, the root's degree picks the shade (I iii vi · IV ii · V vii°) */
+.ptile.fn-T.s3{--tc:var(--kd-3);--tx:var(--kd-3-text)} .ptile.fn-T.s6{--tc:var(--kd-6);--tx:var(--kd-6-text)} .ptile.fn-PD.s2{--tc:var(--kd-2);--tx:var(--kd-2-text)} .ptile.fn-D.s7{--tc:var(--kd-7);--tx:var(--kd-7-text)}
 .ptile.fn-SD,.ptile.fn-out{background:var(--bg);color:var(--text);border-color:var(--tc)}
 .ptile.fn-SD{border-style:dashed}
 .ptile.fn-SD.to-T{--tc:var(--fn-t)} .ptile.fn-SD.to-PD{--tc:var(--fn-pd)} .ptile.fn-SD.to-D{--tc:var(--fn-d)}

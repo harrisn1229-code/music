@@ -1142,6 +1142,10 @@ button.node{cursor:zoom-in}
         '<span class="fchip t">T</span><span class="fchip t">(T)</span><span class="fchip pd">PD</span><span class="fchip d">D</span><span class="fchip d">(D)</span></div>' +
         '<div class="grp"><span class="fchip sd">SD</span><span class="note">\u2192 target\u2019s colour</span></div>' +
         '<div class="grp"><span class="fchip out">\u2013</span><span class="note">no job</span></div></section>' +
+      '<section class="blk"><h3>Chords of a key</h3>' +
+        [["T", [["I", 1], ["iii", 3], ["vi", 6]]], ["PD", [["IV", 4], ["ii", 2]]], ["D", [["V", 5], ["vii\u00B0", 7]]]].map((g) =>
+          '<div class="grp"><b>' + g[0] + "</b>" + g[1].map((c) => '<span class="fchip kc" style="--c:var(--kd-' + c[1] + ');--ct:var(--kd-' + c[1] + '-text)">' + c[0] + "</span>").join("") + "</div>").join("") +
+        '<p class="note">the job picks the colour, the root\u2019s degree the shade</p></section>' +
       '<section class="blk"><h3>Chord tones</h3><div class="grp">' +
         '<span class="cd cr">R</span><span class="cd c3">3</span><span class="cd c5">5</span><span class="cd c7">\u266D7</span></div>' +
         '<p class="note">for shapes: chords, arpeggios, scales</p></section>' +
