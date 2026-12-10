@@ -13,7 +13,11 @@ BassBuzz's framing of what it calls "the biggest thing you can do as a bass play
 
 ## Why beat 1 isn't enough
 
-Everyone locks up on beat 1 without much effort, because that's the obvious reset point — it's the moment attention is naturally on the downbeat anyway. **The nuance beginners and intermediates miss is everything that happens *after* beat 1, inside the bar.** A player can be hitting the technically-correct notes and rhythms and still drift in and out of sync between downbeats — the listener can't necessarily say what's wrong, but it "gives the listener this feeling of like something's not quite right." Pro bassists stay locked to the drummer through the *whole* bar, not just its first beat.
+Everyone locks up on beat 1 without much effort. It is the obvious reset point.
+
+- **What beginners and intermediates miss: everything *after* beat 1, inside the bar.**
+- **Symptom** — correct notes and rhythms, yet drifting in and out of sync between downbeats. Listeners can't say what's wrong, but it "gives the listener this feeling of like something's not quite right."
+- **Pro standard** — stay locked to the drummer through the *whole* bar.
 
 ## What "locked in" actually is (and isn't)
 
@@ -37,11 +41,23 @@ Basslines with simple, mostly-on-the-beat rhythms are the easiest place to actua
 
 ## A different kind of departure: dancing around beat one, with support (Sting)
 
-Distinct from this note's push/pull section above — push/pull is a timing *offset* while still hitting every beat; this is about **not hitting a beat at all**, and it's about placement within the bar, not microtiming. A "rules of bass" breakdown states the standard rule bluntly: "play on the one, for God's sake" — beat one is the anchor point the whole band locks to (the video points at BassBuzz's dedicated Bootsy Collins/"the one" video for the fuller case, now in the vault: [[Beginner Funk Bass Made Simple (Bootsy’s Funk Formula)]] / [[Bootsy's Funk Formula — On the One and the Funk Box Shape]]). **The break, worked on a real bass line:** The Police's "Roxanne" verse bass part largely avoids landing on beat one. That doesn't mean the one stops mattering — the **guitar** is hitting the one instead, so bass and guitar have effectively **swapped their usual reggae roles** (normally bass on the beat, guitar off the beat; flipped here). Sting is still *relating to* the one — the line is built to dance around a beat-one anchor that the guitar is supplying, not abandoning the anchor concept. **Verdict: hit the one most of the time**, same as this note's default lock-in target — but a deliberate off-the-one placement can work specifically **when another instrument in the arrangement is anchoring beat one for you**. That's the load-bearing condition: the effect depends on the supporting context (something else in the mix nailing beat one), not on the bass line working in isolation — a genuinely different case from this note's earlier "drift" failure mode, since here the departure from beat one is deliberate and covered, not an accident of losing the lock. → BassBuzz, [[The 10 Rules of Bass Playing (That Pros Break)]]
+**How this differs from push/pull** — push/pull is a timing *offset* while still hitting every beat. This is about **not hitting a beat at all**: placement within the bar, not microtiming.
+
+- **The rule** — "play on the one, for God's sake". Beat one is the anchor the whole band locks to. Fuller case: [[Beginner Funk Bass Made Simple (Bootsy’s Funk Formula)]] / [[Bootsy's Funk Formula — On the One and the Funk Box Shape]].
+- **The break, worked on a real line** — The Police, "Roxanne", verse bass part. It largely avoids beat one.
+  - The **guitar** hits the one instead. Bass and guitar have **swapped their usual reggae roles** (normally bass on the beat, guitar off it).
+  - Sting is still *relating to* the one. The line dances around an anchor the guitar supplies.
+- **Verdict** — **hit the one most of the time**, as this note's default lock-in target. Playing off the one works **when another instrument is anchoring beat one for you**.
+- **Load-bearing condition** — the effect depends on that supporting context, not on the bass line working alone. It is a deliberate, covered departure, unlike the "drift" failure mode above. → BassBuzz, [[The 10 Rules of Bass Playing (That Pros Break)]]
 
 ## Past consistency: intentional push and pull
 
-Once lock-in is *consistent* — not occasional — the next-level move is to deliberately, slightly push the beat forward (more insistent, driving, "falling over the cliff" energy) or pull it back behind the beat (a laid-back, "fashionably late" feel), rather than always sitting exactly on it. This is a controlled, on-purpose deviation layered on top of a genuinely solid foundation — attempted without that foundation, it just reads as sloppy rather than intentional. Full mechanics of this move (usable offset ranges, why different band elements should disagree rather than shift together, worked genre examples) live on [[Pocket and Microtiming]] — this note covers the *prerequisite* skill (consistent lock) that has to be solid before push/pull is a usable tool rather than a mistake.
+Once lock-in is *consistent*, not occasional, the next move is a deliberate, slight **push** or **pull**.
+
+- **Push** — slightly ahead: insistent, driving, "falling over the cliff".
+- **Pull** — slightly behind: laid back, "fashionably late".
+- **Needs a solid foundation first.** Without it, it just reads as sloppy.
+- **Full mechanics** (offset ranges, why band elements should disagree, genre examples): [[Pocket and Microtiming]]. This note covers the prerequisite, a consistent lock.
 
 ## Related
 
@@ -51,7 +67,20 @@ Once lock-in is *consistent* — not occasional — the next-level move is to de
 
 - **A real-song test case for this note's central "why beat 1 isn't enough" thesis.** Psycho Killer (Talking Heads, bassist Tina Weymouth): because the riff's bassline lands on **every single beat** of the bar, BassBuzz calls it out directly as an unusually good real-world check of whether you're actually staying glued to the drummer through the *whole* bar, not just nailing the easy downbeat — the exact distinction this note's "Why beat 1 isn't enough" section already draws in the abstract, now anchored to a specific riff with nowhere for drift to hide (every beat is a note, so every beat is a chance to check). Stated practice cue: open your ears to the band and notice whether your plucks are actually landing in the pocket, not just whether the notes/rhythm are technically correct. → [[Bass Note Muting Technique]] (same riff's press/rest note-length tip) — BassBuzz, [[3 Beginner Bass Riffs (You Can’t F*** Up)]]
 - **The generalized "stick with the kick" blueprint, plus a graduated play-along drill for building the isolate-the-kick listening skill itself.** Distinct from this note's existing song-specific "Smells Like Teen Spirit" case below (which shows the *mechanism* on one real riff) — this video teaches the *foolproof beginner default*: the kick is the lowest-sounding part of the kit and the bass is the lowest-sounding instrument in the band, so together they form a low-end foundation the audience physically feels while higher frequencies (vocals, guitars, keys) sit on top; sticking with the kick is a reliable way to make that foundation lock, even though "there's no one right way" and it's a starting point, not a rule. Full graduated drill (three kick patterns, the rock-groove application, the hi-hat-plus-kick listening tip) folded into "How to build the skill" above. → BassBuzz, [[How to Play Bass with a Drummer (Foolproof Beginner Blueprint)]]
-- **Two prerequisite sub-skills named as their own intermediate-checklist benchmarks.** (1) **Know the names of the pieces of a drum kit** — now documented on [[Drum Kit Basics for Bassists]] (created 2026-08-12 from a dedicated video), framed here as a literal prerequisite to communicating with a drummer at all, not a nice-to-have. (2) **Know how to build a bass rhythm that gels with a drum beat**, via two named fallback approaches: **follow the kick drum** directly (the same drum-anchored mechanism this note's own "Smells Like Teen Spirit" entry below documents in full, worked on a real riff), or default to a **simple, supportive chugging rhythm** (steady quarter notes or eighth notes) when there's no more specific idea to follow. Framed under the same headline this note already carries — bass and drums "form the core of the rhythm section" — restated here as the reason this pairing gets its own checklist item rather than being folded into general timing. → BassBuzz, [[Are You an Intermediate Bassist (17-point Checklist)]]
-- **Follow the drums instead of the guitar — the specific mechanism, not just the general rule — worked on Nirvana's "Smells Like Teen Spirit" (bass by Krist Novoselic).** BassBuzz names the exact beginner failure mode directly: a lot of self-taught players get this riff wrong by copying the **guitar's** rhythm (its steady 16th-note "chika-chicka" strum) instead of what the bass actually plays. The real part: guitar, bass, and drums all line up together on the first two beats of the bar, then the guitar continues alone with its own 16th-note strum while the **bass instead follows the kick drum**, landing 16th-note groupings only on beats 1 and 3 (beats 2 and 4 stay plain quarter notes). The stated payoff is exactly this note's own thesis — the contrasting, drum-following rhythm is what **glues the rhythm section together** and creates deliberate contrast against the guitar, rather than the bass and guitar doubling each other. Video's own closing takeaway: a bass line might follow the guitar rhythm, might follow the drum rhythm, or might be a fusion of the two — worth experimenting with all three depending on the part. → [[Bass Slide Technique]], [[Pocket and Microtiming]] (same video's Level 5 timing quirks) — BassBuzz, [[The 5 Levels of Smells Like Teen Spirit (For Bass)]]
+- **Two prerequisite sub-skills, each its own intermediate-checklist benchmark.**
+  1. **Know the pieces of a drum kit** — a literal prerequisite to talking to a drummer. See [[Drum Kit Basics for Bassists]].
+  2. **Know how to build a bass rhythm that gels with a drum beat**, with two fallbacks:
+     - **Follow the kick drum** (worked on a real riff in the "Smells Like Teen Spirit" entry below).
+     - **Simple supportive chugging** — steady quarters or eighths — when you have no better idea.
+  - Same headline as this note: bass and drums "form the core of the rhythm section". → BassBuzz, [[Are You an Intermediate Bassist (17-point Checklist)]]
+- **Follow the drums, not the guitar — worked on Nirvana's "Smells Like Teen Spirit" (bass: Krist Novoselic).**
+  - **The common mistake** — self-taught players copy the **guitar's** steady 16th-note "chika-chicka" strum instead of what the bass plays.
+  - **The real part**
+    1. Guitar, bass and drums line up on the first two beats of the bar.
+    2. The guitar carries on alone with its 16th-note strum.
+    3. The **bass follows the kick**: 16th-note groupings on beats 1 and 3 only; beats 2 and 4 stay plain quarters.
+  - **Payoff** — the drum-following rhythm **glues the rhythm section together** and contrasts with the guitar instead of doubling it.
+  - **Closing takeaway** — a bass line can follow the guitar, follow the drums, or fuse both. Try all three.
+  - → [[Bass Slide Technique]], [[Pocket and Microtiming]] (same video's Level 5 timing quirks) — BassBuzz, [[The 5 Levels of Smells Like Teen Spirit (For Bass)]]
 - **Dancing around beat one, with support — Sting's "Roxanne" case, full detail above.** → BassBuzz, [[The 10 Rules of Bass Playing (That Pros Break)]]
 - **Full method above** — why beat 1 alone isn't proof of lock, what locked-in actually means vs. metronomic rigidity, the On the Road Again/Bad Moon Rising/Folsom Prison Blues reference examples, the "open your ears gradually" practice approach, and the prerequisite relationship to intentional push/pull. → BassBuzz, [[Why Beginner - Intermediate Bassists Sound “Karaoke-y”]]

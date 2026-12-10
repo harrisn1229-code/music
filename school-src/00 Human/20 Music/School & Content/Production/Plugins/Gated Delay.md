@@ -18,7 +18,8 @@ owned_checked: 2026-07-27
 
 ## What it is
 
-A free Max for Live device from Ableton's Creative Extensions pack (bundled with Live Suite) — a delay with a step sequencer gating the incoming signal into the delay line on a defined rhythm, with a reverse option per step and a one-click randomize ("dice") control.
+- A free Max for Live device from Ableton's Creative Extensions pack (bundled with Live Suite)
+- A delay with a step sequencer gating the incoming signal into the delay line on a defined rhythm, with a reverse option per step and a one-click randomize ("dice") control.
 
 ## What it's used for
 
@@ -30,7 +31,10 @@ Insert on a texture or transition layer; the dice-randomize button makes it fast
 
 ## Techniques
 
-- **Step sequence with linked/reversed and gated steps, plus a randomize dice** — same family as [[Pitch Hack]] but with no pitch component: a step sequence where certain ("blue") steps are linked and get reversed, and another ("yellow") step is where the gate is actually applied. A built-in dice button randomizes the whole pattern in one click — a fast, [[Beat Repeat]]-adjacent way to get new rhythmic delay patterns without manually reprogramming steps. → [[Delay]], [[Beat Repeat]] — dnksaus, [Ableton Delay Sound Design](https://www.youtube.com/watch?v=DCIEayyv1bk)
+- **Step sequence with linked/reversed and gated steps, plus a randomize dice**
+  - Same family as [[Pitch Hack]] but with no pitch component: a step sequence where certain ("blue") steps are linked and get reversed, and another ("yellow") step is where the gate is actually applied.
+  - A built-in dice button randomizes the whole pattern in one click — a fast, [[Beat Repeat]]-adjacent way to get new rhythmic delay patterns without manually reprogramming steps.
+  - → [[Delay]], [[Beat Repeat]] — dnksaus, [Ableton Delay Sound Design](https://www.youtube.com/watch?v=DCIEayyv1bk)
 
 ## See also
 

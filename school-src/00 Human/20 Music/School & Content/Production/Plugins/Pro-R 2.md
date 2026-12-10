@@ -34,9 +34,20 @@ Used on a send/return track, often the primary reverb for vocals in a modern pop
 
 ## Techniques
 
-- **A fixed "medium hall" vocal reverb send used identically on every session — a best-match stand-in for a named Waves R-Verb move (unowned).** Part of an always-the-same tracking-vocal send pair: this reverb (medium hall) + a quarter-note ping-pong delay ([[H-Delay]]), described as "creating the dreamscape, the imaging of it" — used for space/imaging rather than character, and reached for identically on every singer rather than tailored per song. On this plugin: a Hall-family preset, moderate decay, built into the artist's monitor mix live while tracking. *(qualitative — no decay time/mix % given)* → [[Reverb]] (effect), [[H-Delay]], [[1 Main Vocal Track]] — Kuk Harrell, [[Radio-ready vocal effects with Kuk Harrell]]
-- **Pro-R has EQ built into the reverb itself, so a bright/present tail doesn't need a separate insert EQ after the send.** General reverb technique: to make a reverb stand out as a noticeable effect, send it to an aux and boost highs/dip lows on a separate EQ inserted after it. Pro-R is called out specifically as a plugin that skips that extra insert — reach for **Brightness** (⑥) to tilt the tail brighter and **Decay Rate EQ** (⑩) to shape which bands ring longest, instead of chaining a third-party EQ after the send. → [[Reverb]] — Sage Audio, [Reverb Masterclass](https://www.youtube.com/watch?v=9G1ME30K2ro)
-- **The general clarity recipe (10–50 ms pre-delay + attenuate ~1.5–3.5 kHz) maps directly onto this device's Predelay + Decay Rate EQ controls.** Pre-delay in the 10–50 ms window lets the source transient pass through unaffected before the reverb arrives (this note's Predelay ②, "the standard fix for my reverb is eating the words"); separately, dipping ~1.5–3.5 kHz keeps that intelligibility band drier — do it with the Decay Rate EQ (⑩) so only *how long* that band rings gets cut, not its tone. Combined, both moves keep a reverbed vocal from getting buried. → [[Reverb Send Room]], [[Reverb Send Long]] — Sage Audio, [Reverb Masterclass](https://www.youtube.com/watch?v=9G1ME30K2ro)
+- **A fixed "medium hall" vocal reverb send used identically on every session — a best-match stand-in for a named Waves R-Verb move (unowned).**
+  - Part of an always-the-same tracking-vocal send pair: this reverb (medium hall) + a quarter-note ping-pong delay ([[H-Delay]]), described as "creating the dreamscape, the imaging of it" — used for space/imaging rather than character, and reached for identically on every singer rather than tailored per song.
+  - On this plugin: a Hall-family preset, moderate decay, built into the artist's monitor mix live while tracking.
+  - *(qualitative — no decay time/mix % given)*
+  - → [[Reverb]] (effect), [[H-Delay]], [[1 Main Vocal Track]] — Kuk Harrell, [[Radio-ready vocal effects with Kuk Harrell]]
+- **Pro-R has EQ built into the reverb itself, so a bright/present tail doesn't need a separate insert EQ after the send.**
+  - General reverb technique: to make a reverb stand out as a noticeable effect, send it to an aux and boost highs/dip lows on a separate EQ inserted after it.
+  - Pro-R is called out specifically as a plugin that skips that extra insert — reach for **Brightness** (⑥) to tilt the tail brighter and **Decay Rate EQ** (⑩) to shape which bands ring longest, instead of chaining a third-party EQ after the send.
+  - → [[Reverb]] — Sage Audio, [Reverb Masterclass](https://www.youtube.com/watch?v=9G1ME30K2ro)
+- **The general clarity recipe (10–50 ms pre-delay + attenuate ~1.5–3.5 kHz) maps directly onto this device's Predelay + Decay Rate EQ controls.**
+  - Pre-delay in the 10–50 ms window lets the source transient pass through unaffected before the reverb arrives (this note's Predelay ②, "the standard fix for my reverb is eating the words")
+  - Separately, dipping ~1.5–3.5 kHz keeps that intelligibility band drier — do it with the Decay Rate EQ (⑩) so only *how long* that band rings gets cut, not its tone.
+  - Combined, both moves keep a reverbed vocal from getting buried.
+  - → [[Reverb Send Room]], [[Reverb Send Long]] — Sage Audio, [Reverb Masterclass](https://www.youtube.com/watch?v=9G1ME30K2ro)
 
 ## Key Parameters
 

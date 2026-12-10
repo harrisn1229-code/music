@@ -116,9 +116,14 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q8.** **The tonic stays fixed and the note collection changes, so the key centre never moves**
 > *Rubric (5):* says the tonic is what stays constant (2) · says the available collection is what changes (1) · says a key change would relocate the tonic, which is why this reads as colour instead (2)
-> Both views describe one operation: hold the root, swap the surrounding material. From the chord side you see Fm and A♭ appearing in C major; from the scale side you see C natural minor being borrowed from while C stays home. Because nothing relocates the tonic, the ear keeps hearing C as the centre and reads the imported notes as shading rather than as a modulation. A real key change would move where home is, and that's the thing neither of these does.
+> **One operation:** hold the root, swap the surrounding material.
+> **Chord view:** Fm and A♭ appear in C major.
+> **Scale view:** C natural minor is borrowed from while C stays home.
+> **Why it isn't a modulation:** the tonic doesn't move, so the ear hears the imported notes as shading.
 >
 > **Q9.** **Match the chord's defining alteration to the mode whose characteristic note is that alteration**
 > *Rubric (5):* states the matching principle in terms of characteristic notes (2) · works one chord correctly end to end (2) · notes that the chord tells you which note is non-negotiable (1)
-> Lesson 2 reduced each mode to one altered degree. That's exactly the information chord-scale matching needs, because a chord symbol also announces one or two non-negotiable altered notes. Worked example: Cmaj7♯11 insists on a raised 4th. Run through the characteristic notes and Lydian is the mode whose whole identity is ♯4, so Lydian fits and every other major-family option supplies a natural 4 that clashes with the 3rd. The chord asked a question in the form of an alteration, and the characteristic-note list is the lookup table that answers it.
+> **Link:** Lesson 2 reduced each mode to one altered degree, and a chord symbol also announces one or two non-negotiable altered notes.
+> **Example:** Cmaj7♯11 insists on a raised 4th (**F♯**). Lydian is the mode whose identity is ♯4, so it fits. Other major-family modes supply F natural, which clashes with the 3rd.
+> **So:** the characteristic-note list is the lookup table.
 ## ✅ End of test

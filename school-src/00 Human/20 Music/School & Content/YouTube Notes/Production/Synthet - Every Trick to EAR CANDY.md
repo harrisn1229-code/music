@@ -20,7 +20,8 @@ briefed: 2026-W31
 
 ## Synopsis
 
-Synthet's longest and densest video in this batch — a grab-bag tour of "ear candy" (small details that make a track memorable) covering seven distinct techniques: tape-stop variation, a pitch-up alternative to tape-stop, automated decay/arpeggio swells on pads, an isolated delay-return channel for word-targeted echoes and delay morphing, field-recorded/found-sound texture, high-pitch flourishes as a deliberate frequency-slot choice, and reusing familiar sounds/instrument roles from within a genre rather than reinventing them. Several of these — especially the delay-channel routing and the tape-stop variation — recur across other Synthet shorts in this batch and are cross-linked accordingly.
+- Synthet's longest and densest video in this batch — a grab-bag tour of "ear candy" (small details that make a track memorable) covering seven distinct techniques: tape-stop variation, a pitch-up alternative to tape-stop, automated decay/arpeggio swells on pads, an isolated delay-return channel for word-targeted echoes and delay morphing, field-recorded/found-sound texture, high-pitch flourishes as a deliberate frequency-slot choice, and reusing familiar sounds/instrument roles from within a genre rather than reinventing them.
+  - Several of these — especially the delay-channel routing and the tape-stop variation — recur across other Synthet shorts in this batch and are cross-linked accordingly.
 
 ## Techniques
 

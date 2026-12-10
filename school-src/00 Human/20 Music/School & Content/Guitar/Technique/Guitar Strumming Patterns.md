@@ -47,7 +47,11 @@ Continuous 16th notes (count: "1 e & a 2 e & a 3 e & a 4 e & a"), where **only e
 
 ## Related
 
-[[Grip Tension Release and Strumming-Hand Basics]] (finger-strumming mechanic + fretting-hand tension release, same channel) · [[Classical Guitar Expression & Muting]] (adjacent muting technique, fingerstyle rather than pick/palm) · [[Travis Picking Patterns]] (the fingerpicking-hand equivalent — named, reusable pattern vocabulary, same channel) · [[Bossa Nova Comping Pattern]] (genre-specific fingerstyle rhythm pattern, heavily syncopated rather than a continuous strum motion, same channel) · [[Song Practice]]
+- [[Grip Tension Release and Strumming-Hand Basics]] (finger-strumming mechanic + fretting-hand tension release, same channel)
+- [[Classical Guitar Expression & Muting]] (adjacent muting technique, fingerstyle rather than pick/palm)
+- [[Travis Picking Patterns]] (the fingerpicking-hand equivalent — named, reusable pattern vocabulary, same channel)
+- [[Bossa Nova Comping Pattern]] (genre-specific fingerstyle rhythm pattern, heavily syncopated rather than a continuous strum motion, same channel)
+- [[Song Practice]]
 
 ## From videos
 

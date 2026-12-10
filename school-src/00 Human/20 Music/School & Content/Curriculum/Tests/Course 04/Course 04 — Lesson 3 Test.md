@@ -118,9 +118,13 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q8.** **Because it converts the exercise into a different one, and trains hesitation**
 > *Rubric (5):* says sight reading trains continuity under pressure, not accuracy (2) · says slowing down removes the pressure that the exercise exists to create (2) · says the habit it builds — stopping to fix — is the one that ruins a live read (1)
-> Practice and sight reading are two different exercises that look similar. Practice is for accuracy, and slowing down is exactly right there. A sight-reading rep is training the ability to keep going through material you can't fully play, because that's the situation the skill exists for. Dropping the tempo until everything is playable removes the very condition being trained, and worse, it rehearses stopping and fixing — which is the habit that ends a performance when there's a band who won't wait.
+> **Practice** is for accuracy, so slowing down is right there.
+> **A sight-reading rep** trains keeping going through material you can't fully play.
+> **Dropping the tempo until everything is playable:** removes the condition being trained and rehearses stopping and fixing, the habit that ends a performance with a band that won't wait.
 >
 > **Q9.** **The test reaches only the reference layer; the skill is perceptual-motor and needs reps**
 > *Rubric (5):* says reading is a perceptual-motor skill (2) · says a text test can only measure the facts around it, not the doing (2) · names the daily lesson plans or the practice lane as where the skill actually comes from (1)
-> Everything a written test can reach — dots, navigation signs, the steps of the scan — is knowledge *about* reading. The skill itself is the real-time conversion of symbol into motion at tempo, which no amount of correct answers demonstrates and no note can install. It's built by cold-reading new material daily through the lesson plans in [[Sight Reading]], which run in the `theory` practice lane. Passing this test means the reference layer is in place so the reps aren't blocked; it doesn't mean you can read.
+> **A test reaches:** dots, navigation signs, the steps of the scan. That is knowledge about reading.
+> **The skill:** real-time conversion of symbol into motion at tempo. Only daily cold-reads build it, through [[Sight Reading]] (the `theory` practice lane).
+> **Passing means:** the reference layer is in place so the reps aren't blocked. It doesn't mean you can read.
 ## ✅ End of test

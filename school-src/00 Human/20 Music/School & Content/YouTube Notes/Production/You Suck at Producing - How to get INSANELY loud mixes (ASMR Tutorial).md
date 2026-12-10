@@ -19,7 +19,9 @@ briefed: backlog
 📺 [Watch on YouTube](https://www.youtube.com/watch?v=lV_lpR2Wgv8)
 
 ## Synopsis
-A dense, whistle-stop tour of every trick Underbelly uses to get his own tracks loud, built around his song "Turtleneck Training." It moves through four fronts at once: taming per-track dynamics with Saturator's Digital Clip mode before anything hits the master, judging sub-bass level honestly (spectrum + LUFS-matched reference track instead of trusting weak speakers) and fixing it with harmonic content rather than volume, an arrangement philosophy of "loud" coming from minimal simultaneous elements plus heavy sidechain rather than sheer element count, and a from-scratch mastering chain that leans on multiband dynamics and two limiters in series instead of one. Genuinely dense for under 10 minutes — closer to a checklist than a single technique.
+- A dense, whistle-stop tour of every trick Underbelly uses to get his own tracks loud, built around his song "Turtleneck Training."
+  - It moves through four fronts at once: taming per-track dynamics with Saturator's Digital Clip mode before anything hits the master, judging sub-bass level honestly (spectrum + LUFS-matched reference track instead of trusting weak speakers) and fixing it with harmonic content rather than volume, an arrangement philosophy of "loud" coming from minimal simultaneous elements plus heavy sidechain rather than sheer element count, and a from-scratch mastering chain that leans on multiband dynamics and two limiters in series instead of one.
+  - Genuinely dense for under 10 minutes — closer to a checklist than a single technique.
 
 ## Techniques
 - **Saturator's Digital Clip mode as a per-track peak-taming pass, done on basically every track** — before mastering, switch Saturator to Digital Clip, crank Drive a large amount, and pull Output down by roughly the same amount so the level stays put; this squashes the gap between a track's peaks and its average loudness (on the drop drums, peak dropped ~25 dB) and banks headroom that makes the eventual master far easier to push loud. → [[Saturator]]

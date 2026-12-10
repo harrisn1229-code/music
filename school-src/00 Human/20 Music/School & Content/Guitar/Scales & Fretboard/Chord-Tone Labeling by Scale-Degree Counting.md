@@ -8,13 +8,27 @@ music_enriched: true
 
 # Chord-Tone Labeling by Scale-Degree Counting
 
-Jared Borkowski's (Sound Guitar Lessons With Jared) method for identifying **what each note in a chord shape actually is** — not its letter name, but its **interval/scale-degree role relative to the chord's root** (1, 3, 5, ♭3, ♭7…). The point of doing it this way rather than by letter name: a letter-name spelling ("C, E, G") only describes one specific chord in one specific spot on the neck. A scale-degree/interval labeling describes the chord's *structure*, so once a shape's chord-tone labels are known, they transfer to that identical shape anywhere on the neck, off any root — the same skill this page's worked A-major/B-major pair demonstrates directly (same shape, two frets apart, identical labels). Distinct from [[Chord-Tone Soloing]] (a jazz improvisation practice ladder built on top of already-known chord tones) and [[Triads as a Fretboard Map]] (relocating a soloing triad shape across fixed neck zones) — this page is the more basic, prerequisite skill of *deriving* the chord-tone labels of an arbitrary shape in the first place, useful on any chord including inversions, slash chords, and altered/extended voicings.
+**What it is** — Jared Borkowski's (Sound Guitar Lessons With Jared) method for naming **what each note in a chord shape is**: its interval role against the root (1, 3, 5, ♭3, ♭7…), not its letter name.
+
+**Why intervals, not letters**
+- "C, E, G" describes one chord in one spot.
+- Interval labels describe the chord's **structure**, so they transfer to the same shape anywhere on the neck.
+- Proof below: A major and B major, same shape two frets apart, give identical labels.
+
+**Versus**
+- [[Chord-Tone Soloing]] — a jazz practice ladder built on chord tones you already know.
+- [[Triads as a Fretboard Map]] — relocating a soloing triad across neck zones.
+- **This note** — the earlier skill: *deriving* the labels of any shape, including inversions, slash chords and altered or extended voicings.
 
 ## The method
 1. **Find the chord's lowest note and call it 1.** If it's a root-position chord (root is the lowest note — true of all basic open-position triads), this is just the bottom note of the voicing. If the root isn't the lowest note (an inversion or slash chord), the process is identical — you just also count *down* from the root to label whatever sits below it.
 2. **Count up the major scale from that note, crossing strings as needed, using the whole-step/half-step "measuring stick" from earlier in the series (episodes 2–3 — the technique itself isn't re-taught in this video, only reused).** Every scale-degree step is a **whole step** except **3→4** and **7→1**, which are **half steps**. When the next scale degree lands on a different string than the current one, cross to it, picking whichever whole/half-step shape the target note and fret distance call for.
 3. **Every time you land on one of the chord's actual played notes, label it with the scale-degree number you're currently on.** Keep counting past chord tones that aren't hit yet; only notes physically present in the voicing get a label.
-4. **If a played note falls a half step off the natural scale degree, name it as an alteration of the *nearest* 1/3/5/7 — never as the sharp/flat of the scale degree before or after it.** You are always hunting for some version of **1, 3, 5, and 7** (when present) as a chord's core tones. A note a half step **below** a natural degree → that degree's **flat** name (e.g. a half step below 5 = **♭5**, not ♯4). A note a half step **above** → that degree's **sharp** name (e.g. a half step above 5 = **♯5**) — **unless a natural version of that degree is already present in the chord**, in which case the altered note gets pushed to the **next** number's flat name instead (e.g. if a natural 5 is already in the chord, the note that would otherwise be "♯5" is instead called **♭6**). Whether that same note should ultimately be called ♭6 or its compound/extension name **♭13** is a separate, later naming layer (see [[Extended Chords]], [[Intervals]]) — for the purposes of this method, either is "getting the structure right."
+4. **A played note a half step off a natural degree** is named as an alteration of the *nearest* 1, 3, 5 or 7. Never as the sharp or flat of the degree before or after it.
+   - Half step **below** a natural degree → that degree's **flat**. A half step below 5 is **♭5**, not ♯4.
+   - Half step **above** → that degree's **sharp**. A half step above 5 is **♯5**.
+   - **Exception** — if the natural degree is already in the chord, name the note as the **next** number's flat. With a natural 5 present, the would-be ♯5 is **♭6**.
+   - ♭6 versus its extension name **♭13** is a later naming layer ([[Extended Chords]], [[Intervals]]). For this method either is fine.
 5. **Don't skip the slow counting.** The shortcuts (recognizing "oh, that's always the 5" on sight) emerge from having done the full count-up enough times, not from memorizing them directly — counting it out by hand is "how you learn," not a workaround to graduate past.
 
 ## Shortcut once labels start repeating

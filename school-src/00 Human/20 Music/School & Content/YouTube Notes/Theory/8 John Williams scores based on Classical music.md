@@ -22,7 +22,9 @@ A side-by-side listening comparison of John Williams film cues against the class
 
 ## Techniques
 
-- **A dissonant orchestral polychord, borrowed near-directly**: Stravinsky's "Rite of Spring" stacks alternating E♭ minor and D♭ minor chords over a sustained D minor bass to create its famous dissonant, mysterious sonority. Williams uses almost the same polychord for the C-3PO/Tatooine desert scene in *Star Wars* — the only real difference is the bass alternates between D minor and C rather than sustaining D minor throughout. A second, more percussive polychordal string motif elsewhere in *Star Wars* draws on the same Stravinsky piece.
+- **A dissonant orchestral polychord, borrowed near-directly**: Stravinsky's "Rite of Spring" stacks alternating E♭ minor and D♭ minor chords over a sustained D minor bass to create its famous dissonant, mysterious sonority.
+  - Williams uses almost the same polychord for the C-3PO/Tatooine desert scene in *Star Wars* — the only real difference is the bass alternates between D minor and C rather than sustaining D minor throughout.
+  - A second, more percussive polychordal string motif elsewhere in *Star Wars* draws on the same Stravinsky piece.
 - **A near-direct orchestral chord lift, with one note changed**: Holst's "Mars, Bringer of War" (from *The Planets*) supplies the dramatic chord under the Death Star destruction scene — Williams changes one note of the chord and slightly adjusts the rhythm, keeping the effect essentially intact.
 - **A recognizable orchestral color lifted for a similar mood**: Holst's "Neptune" (also from *The Planets*) is audibly close to the *Return of the Jedi* opening cue — not identical, but a clear stylistic influence in texture and harmony.
 - **A melodic interval borrowed and adapted, not the whole theme**: Tchaikovsky's Violin Concerto opens with a leap from A up to F; Princess Leia's theme borrows that exact opening leap, then develops it into a distinct melody of its own.

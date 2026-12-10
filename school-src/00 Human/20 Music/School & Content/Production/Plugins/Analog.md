@@ -35,7 +35,10 @@ Used as a sound source at the start of an instrument chain; often followed by Ab
 
 ## Techniques
 
-- **Pitch envelope + Pitch Wrap for a laser SFX layer** — an analog-style laser/zap texture built from a pitch envelope (fast downward sweep at note-on) combined with Analog's Pitch Wrap behavior (pitch that folds/wraps rather than just sliding linearly) — the same laser-design goal as [[Operator]]'s Laser SFX recipe, done on Analog's simpler subtractive engine instead of FM. → [[Operator]] (Laser SFX recipe) — Eli derp, [How To Make Insanely Phat Basses with @eliderp_](https://www.youtube.com/watch?v=8a84OhMSfzM)
+- **Pitch envelope + Pitch Wrap for a laser SFX layer**
+  - An analog-style laser/zap texture built from a pitch envelope (fast downward sweep at note-on) combined with Analog's Pitch Wrap behavior (pitch that folds/wraps rather than just sliding linearly)
+  - The same laser-design goal as [[Operator]]'s Laser SFX recipe, done on Analog's simpler subtractive engine instead of FM.
+  - → [[Operator]] (Laser SFX recipe) — Eli derp, [How To Make Insanely Phat Basses with @eliderp_](https://www.youtube.com/watch?v=8a84OhMSfzM)
 
 ## Manual
 

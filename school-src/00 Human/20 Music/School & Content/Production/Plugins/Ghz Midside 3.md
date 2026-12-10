@@ -34,9 +34,19 @@ Used to feed mid/side-specific EQ or compression, typically on a mix or master b
 
 ## Techniques
 
-- **Widening pass on the third layer of a 3-layer "fake sample" Rhodes chord bed, specifically "for more depth."** Building a from-scratch Bryson Tiller-style '90s R&B chord progression: a second, separate Lounge Lizard Rhodes instance (on top of an already-processed main Rhodes layer and a Wurlitzer V2 layer) runs EQ → **mid-sides** — "makes it wider" — with the same chord pattern transposed to each different key of the progression. → [[Width and Stereo]], [[BED Slot]], [[Bryson Tiller Fake-Sample Chord Bed Chain]] — loner, [how to make smooth rnb beats for bryson tiller from scratch (no samples)](https://www.youtube.com/watch?v=ZMB_sqF_Y3Q)
-- **Boost the Side channel alone on a deliberately simple, root-notes-only bass to widen it and "fill the frequency" — the single processing move on an otherwise unprocessed part.** On a 6/8 R&B beat, the bass has no independent line (just the guitar's chord roots copied straight across) — this device's Side gain is the whole beef-up. *(general starting point — no exact dB given, no accompanying low-end mono-lock mentioned)* → [[Bass Design]], [[Width and Stereo]], [[Smooth R&B 6-8 Chain]] — loner, [making a smooth/sexy rnb beat in 6/8 time signature](https://www.youtube.com/watch?v=mMZaktspUAA)
-- **A three-move mid/side EQ recipe using this plugin's own ③ Mid/Side Filters.** High-pass the **side** image to lock the low end mono; boost **~2.5 kHz on the mid** image alone to help a vocal cut through in a master without brightening/widening the side; a **high shelf on the side** image expands perceived highs/brightness without touching the center. → [[EQ]], [[Width and Stereo]] — Sage Audio, [Mid Side Masterclass](https://www.youtube.com/watch?v=SHxih1xc5yM)
+- **Widening pass on the third layer of a 3-layer "fake sample" Rhodes chord bed, specifically "for more depth."**
+  - Building a from-scratch Bryson Tiller-style '90s R&B chord progression: a second, separate Lounge Lizard Rhodes instance (on top of an already-processed main Rhodes layer and a Wurlitzer V2 layer) runs EQ → **mid-sides**
+  - "makes it wider" — with the same chord pattern transposed to each different key of the progression.
+  - → [[Width and Stereo]], [[BED Slot]], [[Bryson Tiller Fake-Sample Chord Bed Chain]] — loner, [how to make smooth rnb beats for bryson tiller from scratch (no samples)](https://www.youtube.com/watch?v=ZMB_sqF_Y3Q)
+- **Boost the Side channel alone on a deliberately simple, root-notes-only bass to widen it and "fill the frequency" — the single processing move on an otherwise unprocessed part.**
+  - On a 6/8 R&B beat, the bass has no independent line (just the guitar's chord roots copied straight across) — this device's Side gain is the whole beef-up.
+  - *(general starting point — no exact dB given, no accompanying low-end mono-lock mentioned)*
+  - → [[Bass Design]], [[Width and Stereo]], [[Smooth R&B 6-8 Chain]] — loner, [making a smooth/sexy rnb beat in 6/8 time signature](https://www.youtube.com/watch?v=mMZaktspUAA)
+- **A three-move mid/side EQ recipe using this plugin's own ③ Mid/Side Filters.**
+  - High-pass the **side** image to lock the low end mono
+  - Boost **~2.5 kHz on the mid** image alone to help a vocal cut through in a master without brightening/widening the side
+  - a **high shelf on the side** image expands perceived highs/brightness without touching the center.
+  - → [[EQ]], [[Width and Stereo]] — Sage Audio, [Mid Side Masterclass](https://www.youtube.com/watch?v=SHxih1xc5yM)
 
 ## Key Parameters
 

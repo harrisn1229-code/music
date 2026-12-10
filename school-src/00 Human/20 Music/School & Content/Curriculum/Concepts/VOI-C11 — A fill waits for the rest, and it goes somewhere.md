@@ -12,11 +12,15 @@ lesson: 4
 **Q.** When does a fill belong in a comping part, and what is the first design question to ask about one?
 
 > [!question]- Answer
-> **Only when the soloist or singer has actually stopped.** Check whether anyone else is playing before reaching for one — a fill layered under an active melody is not a fill, it is clutter. And the first question is **where does this lead**: a fill's job is to connect forward to the next bar or the next section, not to decorate the chord it starts on.
+> **Only when the soloist or singer has actually stopped.** Under an active melody a fill is clutter.
+>
+> **First design question: where does this lead?** A fill connects forward to the next bar or section; it doesn't decorate the chord it starts on.
 
 ## Why it matters
 
-It converts a fill from a melodic flourish into a structural device, which is what makes it worth practising. Length follows from the same rule — read how much space the form actually gives you and take a few notes or a whole bar accordingly. Build one bottom-up: a plain diatonic or blues line first, colour added as a second pass, not composed dense from the first note.
+- Makes a fill a structural device, not a flourish.
+- Length follows the space the form gives: a few notes or a whole bar.
+- Build bottom-up: plain diatonic or blues line first, colour on a second pass.
 
 ## Drill
 

@@ -12,11 +12,16 @@ lesson: 5
 **Q.** You are stacking three rhythm guitar parts on one progression. What keeps them from turning into mud, and what actually separates them?
 
 > [!question]- Answer
-> **Closed triads — three notes, no doublings, no six-string chords.** They are lean on purpose, which is what lets three of them sit on top of each other. What separates the layers is **string group, neck position and tone**, not writing different material for each: one triad vocabulary, relocated. A bed part low and arpeggiated, a backbeat part on the top three strings, a melodic double-stop part above that.
+> **Closed triads — three notes, no doublings, no six-string chords.** Lean on purpose, so three can stack.
+>
+> Layers are separated by **string group, neck position and tone**, not different material: one triad vocabulary, relocated.
+>
+> Bed: low, arpeggiated. Backbeat: top three strings. Melodic double-stops: above that.
 
 ## Why it matters
 
-It is the same "which notes do I leave out" economy as a shell voicing, applied for a production reason instead of a voice-leading one — you are buying headroom to layer. It is also the arranging version of the two-compers problem: the division is by register and role either way, whether the other player is in the room or on another track.
+- The shell-voicing "what to leave out" economy, applied to buy headroom for layering.
+- Arranging version of the two-compers problem: divide by register and role.
 
 ## Drill
 

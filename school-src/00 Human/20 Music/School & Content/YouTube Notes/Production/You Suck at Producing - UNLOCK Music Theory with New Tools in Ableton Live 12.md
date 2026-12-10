@@ -19,7 +19,9 @@ briefed: backlog
 📺 [Watch on YouTube](https://www.youtube.com/watch?v=Br2a6XxMZ5M)
 
 ## Synopsis
-A "Prance Connors" character-lecture walkthrough of the music-theory-adjacent tools new in Ableton Live 12: the top-of-screen Scale selector, the MIDI Transform menu (specifically Arpeggiate → Connect), the Chord device's scale-aware shift mode, and the piano roll's MIDI Generate tab (Seed/Notes, Stacks, Shape). The through-line is that Live 12 now lets someone with minimal theory knowledge build a melody, turn it into a chord progression, derive a bassline from the roots, and generate a second contrasting section — all without hand-calculating scale degrees, because the tools stay locked to whatever scale is set globally. Most valuable for anyone who wants to lean on Ableton's scale-awareness instead of mental chord math.
+- A "Prance Connors" character-lecture walkthrough of the music-theory-adjacent tools new in Ableton Live 12: the top-of-screen Scale selector, the MIDI Transform menu (specifically Arpeggiate → Connect), the Chord device's scale-aware shift mode, and the piano roll's MIDI Generate tab (Seed/Notes, Stacks, Shape).
+  - The through-line is that Live 12 now lets someone with minimal theory knowledge build a melody, turn it into a chord progression, derive a bassline from the roots, and generate a second contrasting section — all without hand-calculating scale degrees, because the tools stay locked to whatever scale is set globally.
+  - Most valuable for anyone who wants to lean on Ableton's scale-awareness instead of mental chord math.
 
 ## Techniques
 - **Global Scale selector (top of Live) drives every downstream tool** — turn it on/off, set the root (e.g. F) and scale (e.g. major/minor), and the change mirrors into every MIDI clip's piano roll automatically; right-click it to choose whether accidentals display as sharps, flats, or both. → [[Scale]]

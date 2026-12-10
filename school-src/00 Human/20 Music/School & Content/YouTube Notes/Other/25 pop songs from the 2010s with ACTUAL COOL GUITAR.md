@@ -23,7 +23,9 @@ tags: [yt-note, music, watch-only, guitar, song-list, repertoire, pop]
 
 ## Synopsis
 
-Twenty-five guitar parts from 2010s pop records, played back to back. The description is characteristically unhelpful about which songs — *"these are songs that I think have alright to good guitar okay"* — and the caption track carries only the spoken intro and outro, so the twenty-five songs are identifiable **only by ear from the playing**. At 6:12 it is the longest video in this batch and the only one that is really a listening exercise rather than a lesson.
+- Twenty-five guitar parts from 2010s pop records, played back to back.
+  - The description is characteristically unhelpful about which songs — *"these are songs that I think have alright to good guitar okay"* — and the caption track carries only the spoken intro and outro, so the twenty-five songs are identifiable **only by ear from the playing**.
+  - At 6:12 it is the longest video in this batch and the only one that is really a listening exercise rather than a lesson.
 
 ## What to watch for
 

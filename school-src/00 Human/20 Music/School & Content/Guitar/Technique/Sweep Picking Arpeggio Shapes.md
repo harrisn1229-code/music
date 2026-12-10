@@ -7,7 +7,13 @@ source: Nathan Borton (music_enrich 2026-08-11)
 
 # Sweep Picking Arpeggio Shapes
 
-A small set of movable arpeggio shapes, played with sweep picking (one continuous pick stroke through several strings, "just like playing a chord," rather than alternate-picking each note) instead of a complex picking system, as the actual mechanism behind Barney Kessel's fast, fluid lines. Complements [[Arpeggio Shapes for Playing Over Changes]] — that page's CAGED-adjacency system is about *where on the neck* to find the next chord's arpeggio; this page is about *how the pick hand executes* an arpeggio shape once you're there, plus a distinct core idea: treat each shape as a **flexible visual pattern**, not fixed to the one chord it was first learned over.
+**What it is** — four movable arpeggio shapes played with **sweep picking**: one continuous pick stroke through several strings, "just like playing a chord", not alternate-picking each note. The mechanism behind Barney Kessel's fast, fluid lines.
+
+**Two ideas**
+- **Execution** — how the pick hand plays a shape once you're there.
+- **Flexible patterns** — treat each shape as a visual pattern, not tied to the chord it was learned over.
+
+**Versus [[Arpeggio Shapes for Playing Over Changes]]** — that note is about *where on the neck* to find the next chord's arpeggio. This one is about the pick-hand motion.
 
 ## The four shapes
 - **Shape 1 — minor 9 arpeggio, bidirectional.** Ascending: up–down–down–down–down–up (the core minor-9 shape with an added note before/after it). Descending (reverse): down–up–up–up–up–down.

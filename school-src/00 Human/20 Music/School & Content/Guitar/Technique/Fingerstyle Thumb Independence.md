@@ -8,12 +8,28 @@ music_enriched: true
 
 # Fingerstyle Thumb Independence
 
-Part of the guitar side of [[Chord Voicings]] and a direct stepping stone toward [[Chord Melody Arranging]] — **playing two independent parts on one guitar**: the picking-hand thumb holds down a steady bass line while the fingers play melody or chord fragments above it, so the two voices move on their own separate timelines instead of strumming as one block. Jared frames this as a five-exercise progression (concept order, not difficulty order — pick whichever one resonates, you don't have to drill all five), each with an improvisation pass (to internalize the coordination across every rhythmic duration) and a real-song pass.
+**What it is** — playing **two independent parts on one guitar**. The thumb holds a steady bass; the fingers play melody or chord fragments above it, on their own timeline.
+**Part of** — the guitar side of [[Chord Voicings]]; a stepping stone to [[Chord Melody Arranging]].
+**Format** — Jared's five exercises, in concept order, not difficulty order. Pick the one that resonates; you needn't drill all five. Each has an improvisation pass (every rhythmic duration) and a real-song pass.
 
 ## Exercise 1: single-note drone + improvised melody
-Thumb holds a **steady quarter-note pulse on one root note** (e.g. low E) — top priority, undisturbed no matter what the fingers do — while the fingers improvise any scale over it (major, minor, pentatonic, blues). Build it by isolating rhythmic durations one at a time (8ths → quarters → halves → 16ths) before combining with real phrasing. Song version: take a song's **tonic root**, ignore every chord change entirely, hold that one root constant with the thumb, and play the **melody** over it — worked against "In My Life" (Beatles) and "What A Wonderful World." Deliberately sounds "weird" against the actual harmony — that's the point, not a mistake: this isolates how simple/scalar most melodies actually are on their own, with harmony being what makes a tune *feel* complex.
 
-**Gamified version — the "desert island exercise."** Jared has a dedicated 17-minute deep dive on this exact exercise, framed as a game: keep the drone bass going with the thumb, no matter what, and **if you miss the bass note, you start the whole thing over from the top** ("don't step on the crack," Lava Monster-style). The rule itself is what does the work — it forces a locked groove/steady tempo, real thumb/finger coordination, and the specific "drone bass + moving voice" sound (his piano-duet analogy: one player's left hand and right hand, but on one guitar). Discipline rule: **if you're going to slip, slip on the melody, never the bass** — the drone is the non-negotiable part. Prerequisite: map the chosen scale on the fretboard *before* starting the drone drill — the exercise assumes fretboard fluency rather than building it. Self-timed endurance version: try to sustain the "never miss the bass" rule continuously — even **one minute straight is genuinely hard**, a full **five minutes** is "really really challenging."
+**Setup**
+1. The thumb holds a **steady quarter-note pulse on one root note** (e.g. low E). It is the top priority, whatever the fingers do.
+2. The fingers improvise any scale over it: major, minor, pentatonic, blues.
+3. Isolate one rhythmic duration at a time (8ths → quarters → halves → 16ths) before combining with real phrasing.
+
+**Song version**
+1. Take the song's **tonic root** and ignore every chord change.
+2. Hold that root with the thumb and play the **melody** over it. Worked on "In My Life" (Beatles) and "What A Wonderful World".
+3. It sounds "weird" against the harmony. That is the point: it shows how simple and scalar most melodies are, and that harmony is what makes a tune feel complex.
+
+**The "desert island exercise"** (a game; Jared has a 17-minute deep dive)
+- **Rule** — keep the drone going, no matter what. **Miss the bass and start over from the top** ("don't step on the crack").
+- **What it forces** — a locked groove, thumb and finger coordination, the drone-plus-moving-voice sound (his piano-duet analogy).
+- **If you slip, slip on the melody, never the bass.**
+- **Prerequisite** — map the scale on the fretboard first. It assumes fretboard fluency.
+- **Endurance** — one minute straight is genuinely hard; five minutes is "really really challenging".
 
 **A much more granular 9-step rhythmic-duration ladder** than the "8ths → quarters → halves → 16ths" summary above — work each rung, over the same steady drone, until solid before moving on (define your own pass bar per rung: "30 seconds straight," "up and down a scale form without missing," etc.):
 1. **Whole notes** — bass felt as quarter notes 2-3-4 under one long melody note; let it "sink in," described as "haunting," movie-soundtrack-ish.

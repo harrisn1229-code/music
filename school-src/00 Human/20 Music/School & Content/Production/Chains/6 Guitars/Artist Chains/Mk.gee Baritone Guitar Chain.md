@@ -9,16 +9,22 @@ tags: [chain, guitar, style, mkgee, texture]
 
 # Mk.gee Baritone Guitar Chain
 
-**Reference/vibe:** a low, almost bass-like guitar tone that swings from clean whisper to crunched-out chaos, built entirely around one idea — **the effect only reacts when you play loud.** Mk.gee has done almost no interviews; this chain is reverse-engineered from a single onstage gear Q&A (his actual instrument + pedal), the record itself, and a loner (YouTube) breakdown, [the secrets behind Mk.gee's HYPNOTIC production!?](https://www.youtube.com/watch?v=969p5Q4JSZU).
-**Signal source:** a 60s reissue Fender Jaguar modified to a **baritone range** (Mk.gee's actual gear) — no baritone guitar owned, substitute a baritone-range sampler/VST for the same low register. Works equally on a real electric guitar tracked through [[1 Electric Guitar Amp Track|Electric Guitar Amp Track]] first.
+- **Reference/vibe:** a low, almost bass-like guitar tone that swings from clean whisper to crunched-out chaos, built entirely around one idea — **the effect only reacts when you play loud.** Mk.gee has done almost no interviews
+- This chain is reverse-engineered from a single onstage gear Q&A (his actual instrument + pedal), the record itself, and a loner (YouTube) breakdown, [the secrets behind Mk.gee's HYPNOTIC production!?](https://www.youtube.com/watch?v=969p5Q4JSZU).
+- **Signal source:** a 60s reissue Fender Jaguar modified to a **baritone range** (Mk.gee's actual gear) — no baritone guitar owned, substitute a baritone-range sampler/VST for the same low register.
+- Works equally on a real electric guitar tracked through [[1 Electric Guitar Amp Track|Electric Guitar Amp Track]] first.
 
 ## Chain overview
 
-Preamp/comp/amp for a dynamics-dependent crunch → chorus/flanger/tape for overall color → a **noise-gated distorted-reverb send** (the actual secret — a Death By Audio-style FX Ranger pedal with a hidden built-in noise gate) that only fires on the loudest notes. Everything downstream of the first stage depends on the source performance having a genuinely **wide dynamic range** — quiet notes stay clean, loud notes trigger both the preamp crunch and the gated reverb. A flat/compressed take defeats the whole chain.
+- Preamp/comp/amp for a dynamics-dependent crunch → chorus/flanger/tape for overall color → a **noise-gated distorted-reverb send** (the actual secret — a Death By Audio-style FX Ranger pedal with a hidden built-in noise gate) that only fires on the loudest notes.
+- Everything downstream of the first stage depends on the source performance having a genuinely **wide dynamic range** — quiet notes stay clean, loud notes trigger both the preamp crunch and the gated reverb.
+- A flat/compressed take defeats the whole chain.
 
 ## Step 1 — Track/select the source
 
-- **Baritone range is the tone, not a processing trick.** If tracking a real guitar, use (or approximate with a capo/tuning) a baritone instrument, or pitch a standard guitar's DI down before the chain. If using a sampler/VST, pick a baritone-voiced patch specifically for the low, semi-bass-like register.
+- **Baritone range is the tone, not a processing trick.**
+  - If tracking a real guitar, use (or approximate with a capo/tuning) a baritone instrument, or pitch a standard guitar's DI down before the chain.
+  - If using a sampler/VST, pick a baritone-voiced patch specifically for the low, semi-bass-like register.
 - **Play/record with a genuinely wide dynamic range** — some notes really quiet, some really loud. This is a hard requirement, not a style choice: the preamp crunch (§2) and the gated reverb send (§3) are both threshold-dependent on note volume. → [[Gain Staging]]
 
 ## Step 2 — Front-of-chain tone (Ableton)
@@ -47,7 +53,9 @@ Mk.gee's actual pedal (named on camera): an FX Ranger-style **distorted reverb**
 4. Set the gate's threshold so **only the loudest notes cross it** and trigger the reverb/distortion/compressor stack; quieter notes pass through with no send at all.
 5. **Push the send harder (more aggressive Reverb + Distortion) on chord/harmony parts than on the bass part** — used to fill out arrangement space on a chords pass without drowning the lower, sparser bass part.
 
-**Why:** without the gate, the distorted reverb is just a static effect on the send level. With the gate first, the effect becomes *performance-reactive* — it only "blooms" when the player pushes, which reads as the send coming alive rather than sitting there constantly. This is the actual mechanism Mk.gee's live pedal hides.
+- **Why:** without the gate, the distorted reverb is just a static effect on the send level.
+- With the gate first, the effect becomes *performance-reactive* — it only "blooms" when the player pushes, which reads as the send coming alive rather than sitting there constantly.
+- This is the actual mechanism Mk.gee's live pedal hides.
 
 ## Arrangement
 
@@ -55,7 +63,8 @@ Mk.gee's actual pedal (named on camera): an FX Ranger-style **distorted reverb**
 
 **When it plays:** the gate decides. The distorted-reverb send only opens when he plays loud, so **dynamics are the arrangement** — a quiet passage and a loud one are different sections with no parts added or removed.
 
-**The stated move:** push the send harder on chord/harmony passes than on the bass part, to fill arrangement space without drowning the lower, sparser part (Step 3.5 above). That's slot management by send level — the same idea as [[Session Layout]]'s return rules, applied inside one instrument.
+- **The stated move:** push the send harder on chord/harmony passes than on the bass part, to fill arrangement space without drowning the lower, sparser part (Step 3.5 above).
+- That's slot management by send level — the same idea as [[Session Layout]]'s return rules, applied inside one instrument.
 
 ## Variations — CZ-style vintage synth chain
 
@@ -63,7 +72,10 @@ Same core device palette (chorus/flanger/tape/distortion/compression), reordered
 
 1. **Source:** layer two DIFFERENT CZ-emulation VSTs — "Virtual CZ" (preset **"Sharp Angle"**) + a second, different CZ emulation from Arturia. Not owned → [[Plugin Wishlist]], [[Vintage Gear Worklist]] (Casio CZ-101 already tracked as the closest documented unit).
 2. **[[Phaser-Flanger]] → [[Chorus-Ensemble]]** — movement/width, same two devices as the guitar chain, reordered flanger-first.
-3. **[[Kramer Tape]]** as the tape stage — closest owned equivalent to "Reels," used in the original for its **envelope-mode noise knobs** (hiss only sounds while a note plays, not a constant bed). Real gap: Kramer Tape doesn't document the same envelope-linked noise behavior — flag if the constant-noise artifact becomes audible. → [[Plugin Wishlist]]
+3. **[[Kramer Tape]]**
+   - As the tape stage — closest owned equivalent to "Reels," used in the original for its **envelope-mode noise knobs** (hiss only sounds while a note plays, not a constant bed).
+   - Real gap: Kramer Tape doesn't document the same envelope-linked noise behavior — flag if the constant-noise artifact becomes audible.
+   - → [[Plugin Wishlist]]
 4. **[[Little Plate]]** — a clean plate reverb as the "reset" stage, deliberately placed *before* the final dirt stage rather than as the last effect ("plates tend to be nice and clean").
 5. **[[Decapitator]] → [[Glue Compressor]]** — distortion then **heavy compression placed LAST**, which is what reveals/brings out the texture the noise (tape) and flanger stages generated earlier in the chain, rather than just leveling the part.
 - Leave the **first note of every bar silent** in the synth part — copied directly from "CZ" — leaving room for the bass to start the loop instead of colliding with the synth on beat 1.

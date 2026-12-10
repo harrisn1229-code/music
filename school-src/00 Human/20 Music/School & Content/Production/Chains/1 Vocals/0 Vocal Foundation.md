@@ -14,9 +14,13 @@ tags: [chain, vocal, foundation]
 
 # Vocal Foundation
 
-**The identical first step in every vocal chain.** Drop this on any vocal — lead, double, harmony, ad-lib, ensemble stack — *before* you've decided how the part gets treated. It does only the neutral, corrective work that every vocal wants no matter its role: get level right, correct pitch, cut what's wrong, level the dynamics, tame resonance. Nothing here shapes character or commits to a sound.
+- **The identical first step in every vocal chain.** Drop this on any vocal — lead, double, harmony, ad-lib, ensemble stack — *before* you've decided how the part gets treated.
+- It does only the neutral, corrective work that every vocal wants no matter its role: get level right, correct pitch, cut what's wrong, level the dynamics, tame resonance.
+- Nothing here shapes character or commits to a sound.
 
-**Why a fixed block:** you don't always know at record time whether a take becomes the lead, a stacked double, or one voice in an ensemble. This block is the same regardless, so you can commit it immediately and postpone the creative calls ([[1 Main Vocal Track|lead]] vs [[1 Double Vocal Track|double]] vs [[1 Ensemble Stack Track|ensemble]]) until you actually hear the arrangement. The UAD Console front end ([[UAD Neve 1073]] → comp → EQ, printed on the way in) is already the same across vocals — this is the Ableton-side equivalent: a shared, printable starting point.
+- **Why a fixed block:** you don't always know at record time whether a take becomes the lead, a stacked double, or one voice in an ensemble.
+- This block is the same regardless, so you can commit it immediately and postpone the creative calls ([[1 Main Vocal Track|lead]] vs [[1 Double Vocal Track|double]] vs [[1 Ensemble Stack Track|ensemble]]) until you actually hear the arrangement.
+- The UAD Console front end ([[UAD Neve 1073]] → comp → EQ, printed on the way in) is already the same across vocals — this is the Ableton-side equivalent: a shared, printable starting point.
 
 **Where it sits:** this *is* the front of `## 4 — Ableton Initial Processing` on each vocal track note. Everything after the hand-off point below is per-role and decided later.
 
@@ -25,7 +29,10 @@ tags: [chain, vocal, foundation]
 - **Clip-gain to ~0 VU / −18 dBFS average** by hand — pull the big jumps down first so the comp works on musical dynamics, not editing you skipped ([[Gain Staging]]).
 - **Chop dead space between phrases** (keep natural breaths, never clip word edges) — every downstream comp raises the floor of what you leave. **Editing is gain-staging** — Kenny Beats, [Recording Vocals the Right Way](https://youtu.be/3Nw1d37nluo).
 - Fix pops/mouth noise and do Melodyne-level pitch surgery here, before the chain — no plugin fixes a sloppy comp.
-- 🎬 **Mic distance is an intentional intimacy/bass-boost dial (the proximity effect), not just placement trivia** — moving a directional mic closer raises low-frequency response; roughly a fist's distance is a good default, closer (a finger's length) for deliberate warmth/intimacy on a specific line. Decide per-take, not just per-session. — Synthet, [how to make love music](https://www.youtube.com/watch?v=vGxAodP1-dc)
+- 🎬 **Mic distance is an intentional intimacy/bass-boost dial (the proximity effect), not just placement trivia** — moving a directional mic closer raises low-frequency response
+  - Roughly a fist's distance is a good default, closer (a finger's length) for deliberate warmth/intimacy on a specific line.
+  - Decide per-take, not just per-session.
+  - — Synthet, [how to make love music](https://www.youtube.com/watch?v=vGxAodP1-dc)
 
 ## The block
 
@@ -63,7 +70,8 @@ The foundation stops at neutral. These get chosen once you know the part's job �
 
 ## Producer Pal note
 
-`chain_type: foundation` is a new type: Producer Pal instantiates `signal_chain` as a **saved device rack** ("Vocal Foundation") it can prepend to any vocal track chain, then the role-specific stages append after. The meter-sandwich Utility/[[mvMeter2nogpu]] pair is included explicitly here since this rack is the chain head.
+- `chain_type: foundation` is a new type: Producer Pal instantiates `signal_chain` as a **saved device rack** ("Vocal Foundation") it can prepend to any vocal track chain, then the role-specific stages append after.
+- The meter-sandwich Utility/[[mvMeter2nogpu]] pair is included explicitly here since this rack is the chain head.
 
 ## Sources
 

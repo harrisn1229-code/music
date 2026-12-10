@@ -13,7 +13,8 @@ briefed: backlog
 # Roland TR-606
 
 ## What it is
-The Drumatix — a silver pocket-sized analog drum machine sold as the companion to the [[Roland TB-303|TB-303]] Bassline (same case, same sequencer DNA, DIN-sync them together and you had a two-box band). Like everything in that pairing it flopped, then became a cult machine: tinny, hissy, aggressive little analog drums that cut through anything.
+- The Drumatix — a silver pocket-sized analog drum machine sold as the companion to the [[Roland TB-303|TB-303]] Bassline (same case, same sequencer DNA, DIN-sync them together and you had a two-box band).
+- Like everything in that pairing it flopped, then became a cult machine: tinny, hissy, aggressive little analog drums that cut through anything.
 
 ## What makes the sound
 - **Fully analog voices, miniaturized** — bridged-T kick and snare (thinner and faster than the 808's, almost no sub), and a **detuned square-oscillator stack for hats/cymbal** like a shrunken 808 — the 606's sizzly, metallic hats are widely considered its best feature and sample-pack staple.
@@ -28,7 +29,9 @@ The Drumatix — a silver pocket-sized analog drum machine sold as the companion
 
 ## Used on
 - Genre/era: the acid-house rig companion to the 303 (Chicago acid, [[EDM Subgenres]] acid card), 80s electro and synth-punk, and a whole lineage of IDM/lo-fi techno artists who prize its hiss — where specific credits are contested, the association is genre-level by design.
-- **Pitched down and blended quietly under the main drum part, for a soft understated low layer rather than a rhythmic lead.** Elsewhere on the same album, layered again with a [[Vermona DRM1]] hit pattern for "heavy but crunchy" character alongside a Gamechanger Audio Plasma Coil-driven guitar sharing the same percussive attack quality. → [[Layering and Stacking]] — Charli XCX / A.G. Cook / Finn Keane (Tape Notes), [[TN 185 Charli XCX, A. G. Cook, Finn Keane - Full Video Episode]]
+- **Pitched down and blended quietly under the main drum part, for a soft understated low layer rather than a rhythmic lead.**
+  - Elsewhere on the same album, layered again with a [[Vermona DRM1]] hit pattern for "heavy but crunchy" character alongside a Gamechanger Audio Plasma Coil-driven guitar sharing the same percussive attack quality.
+  - → [[Layering and Stacking]] — Charli XCX / A.G. Cook / Finn Keane (Tape Notes), [[TN 185 Charli XCX, A. G. Cook, Finn Keane - Full Video Episode]]
 
 ## See also
 [[TRANSIENT Slot]] · [[Roland TR-707]] · [[Roland TR-808]] · [[EDM Subgenres]] · [[House - EDM]] · [[Microtonic]] · [[Saturation and Distortion]] · [[Sound Selection Guide]] · [[Genres Index]]

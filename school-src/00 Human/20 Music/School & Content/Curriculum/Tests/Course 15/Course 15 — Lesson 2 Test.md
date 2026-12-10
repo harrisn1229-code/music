@@ -127,7 +127,10 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q6.** **It's invisible while you're doing it and obvious a week later**
 > *Rubric (5):* says over-tuning is the far more common and more damaging error (1) · says each individual correction looks right at the time, so nothing signals the cumulative loss (2) · says what's removed — the deviation that carried the expression, and the vibrato a fast retune flattens — is the reason the take was good (2)
-> Tuning is a corrective task and corrective tasks reward attention, so the failure comes from doing the job too well rather than too little. Every note pulled to centre looks like an improvement in isolation; there's no moment where the screen tells you that you've gone too far, because the display shows deviation and deviation is exactly what you've been removing. What you've also removed doesn't appear anywhere: the scoop into the phrase, the note leaned into flat because the singer meant it, and — if the retune speed came up along the way — the vibrato that made the take worth keeping. Come back to it after a week with fresh ears and the whole vocal sounds stiff and slightly synthetic, and there's no single edit to undo, because it was all of them. Under-tuning has the opposite profile: it's audible immediately and fixable in a minute.
+> **Over-tuning is a failure of doing the job too well.** Every note pulled to centre looks better alone, and the display shows deviation, which is exactly what you removed.
+> **What's lost doesn't appear anywhere:** the scoop into the phrase, a note leaned flat on purpose, and (if retune speed rose) the vibrato that made the take worth keeping.
+> **Symptom:** after a week the vocal sounds stiff and slightly synthetic, with no single edit to undo.
+> **Under-tuning** is audible immediately and fixable in a minute.
 >
 > **Q7.** **The further a part is from delivering the lyric, the more it can become texture**
 >
@@ -146,6 +149,8 @@ The full key is in the collapsed block below, but grading writes the answers inl
 > **Q12.** **From the natural variation between two performances**
 > The deliberate exception is ADT, which is a sound in its own right rather than a substitute for a double.
 > *Rubric (5):* says the differences in timing, pitch and tone between two takes are what produce the thickening (2) · says an identical copy just sums louder, because there's no variation to hear (1) · names artificial double tracking as the deliberate exception, and frames it as its own effect rather than a replacement for a real double (2)
-> The thickening isn't a property of having two tracks — it's a property of having two *different* tracks. Two performances of the same line never line up exactly: the consonants land a few milliseconds apart, the pitch wanders independently, the tone shifts as the singer's throat does something slightly different the second time. All of that is continuous, small-scale disagreement, and disagreement is what the ear reads as more than one voice. An identical copy has none of it, so summing it changes the level and nothing else, and offsetting it manufactures a fixed relationship the ear hears as an artefact rather than as a person. The exception is worth keeping straight: artificial double tracking is a real technique with a real sound, invented for exactly this problem and used deliberately for decades. It just isn't a way of getting a double — it's a different effect that happens to live nearby.
+> **Thickening comes from two different tracks.** Two performances never line up: consonants land milliseconds apart, pitch wanders independently, tone shifts. That small disagreement is what the ear reads as more than one voice.
+> **An identical copy** has none of it. Summing changes level only, and offsetting creates a fixed relationship heard as an artefact.
+> **The exception:** artificial double tracking is a real technique with its own sound, made for this problem. It is a different effect, not a way of getting a double.
 
 ## ✅ End of test

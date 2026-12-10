@@ -30,8 +30,18 @@ Inserted directly on the source needing correction/quantization — a vocal, or 
 
 ## Techniques
 
-- **Scale-quantize a self-oscillating Echo feedback loop into a melody** — feed a noise burst (e.g. from [[Vinyl Distortion]]'s Crackle) into an Echo set to Time mode with a very short delay time, Dry/Wet 100%, Feedback pushed past 100% so it self-oscillates, Modulation wave = Random with Delay Mod up (×4, Phase + Sync on, eighth notes) for a semi-melodic feedback tone — then put **Auto Shift** on the result with **scale-awareness on** and mode set to **High**, so the self-generating feedback pitch snaps to the song's actual scale instead of wandering freely. Shift the tonal center either via Echo's own delay time, or via Auto Shift shifting by **scale degrees** (rather than semitones) so any transposition stays in-key; the Feedback amount also shifts the perceived tonality. Add a touch of Auto Shift's own LFO-driven vibrato to make the result feel more "sung." → [[Echo]], [[Vinyl Distortion]], [[Randomized Rack Design]] — dnksaus, [Scale-Aware Abuse](https://www.youtube.com/watch?v=NZyKN5Wn7A0)
-- **Build a chord stack by duplicating chains at different scale-degree shifts** — group Auto Shift into a rack, open the Chain window, and duplicate the chain several times, setting each duplicate's shift to a different **scale degree** rather than a fixed semitone count (e.g. +2, +4, +7 — an octave — and −1 scale degrees) — the result is a chord stack that's always diatonically correct to the song's key, built without a separate chord-generator device. Map the shift amounts (and vibrato) to macros; to bring harmonies in gradually as a vocal performance builds, select all chains, distribute the chain-select ranges equally, drag them all to one end of the bar, then drag each duplicate chain's volume-ramp (white bar) so a single macro fades in more harmony layers as it's turned up. → [[Randomized Rack Design]] — dnksaus, [Scale-Aware Abuse](https://www.youtube.com/watch?v=NZyKN5Wn7A0)
+- **Scale-quantize a self-oscillating Echo feedback loop into a melody**
+  - Feed a noise burst (e.g. from [[Vinyl Distortion]]'s Crackle) into an Echo set to Time mode with a very short delay time, Dry/Wet 100%, Feedback pushed past 100% so it self-oscillates, Modulation wave = Random with Delay Mod up (×4, Phase + Sync on, eighth notes) for a semi-melodic feedback tone
+  - Then put **Auto Shift** on the result with **scale-awareness on** and mode set to **High**, so the self-generating feedback pitch snaps to the song's actual scale instead of wandering freely.
+  - Shift the tonal center either via Echo's own delay time, or via Auto Shift shifting by **scale degrees** (rather than semitones) so any transposition stays in-key; the Feedback amount also shifts the perceived tonality.
+  - Add a touch of Auto Shift's own LFO-driven vibrato to make the result feel more "sung."
+  - → [[Echo]], [[Vinyl Distortion]], [[Randomized Rack Design]] — dnksaus, [Scale-Aware Abuse](https://www.youtube.com/watch?v=NZyKN5Wn7A0)
+- **Build a chord stack by duplicating chains at different scale-degree shifts**
+  - Group Auto Shift into a rack, open the Chain window, and duplicate the chain several times, setting each duplicate's shift to a different **scale degree** rather than a fixed semitone count (e.g. +2, +4, +7 — an octave — and −1 scale degrees)
+  - The result is a chord stack that's always diatonically correct to the song's key, built without a separate chord-generator device.
+  - Map the shift amounts (and vibrato) to macros
+  - To bring harmonies in gradually as a vocal performance builds, select all chains, distribute the chain-select ranges equally, drag them all to one end of the bar, then drag each duplicate chain's volume-ramp (white bar) so a single macro fades in more harmony layers as it's turned up.
+  - → [[Randomized Rack Design]] — dnksaus, [Scale-Aware Abuse](https://www.youtube.com/watch?v=NZyKN5Wn7A0)
 
 ## See also
 

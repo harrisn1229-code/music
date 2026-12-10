@@ -19,7 +19,12 @@ briefed: backlog
 
 ## Synopsis
 
-A short, no-exercises lecture pulled from Jared's paid course ("Chords on Command") that nails down one specific, easy-to-fumble piece of chord-spelling theory: **when does a chord tone above 7 get called an extension (9/11/13), and when does it just keep its plain scale-degree name (2/4/6)?** The video directly answers a question that's easy to get wrong by pattern-matching ("9 = 2 an octave up") — that shortcut is only sometimes true. Jared's real point is that extension labels (9/11/13) are a *chord-tone-role* label, not an *interval-distance* label: a chord tone is only called an extension if it's sitting on top of a **complete lower structure** (a full triad 1-3-5, or a full seventh chord 1-3-5-7). If the corresponding lower-numbered tone is *missing*, the "extra" note reverts to its plain 2/4/6 name regardless of how far it's voiced from the root. Two worked examples anchor it: a Cmaj7♯11 (the ♯11 is a half-step above the 4, but is never called ♯4, because it's sitting on a complete 7th chord) and a Cadd9 vs. Csus2 (same 1-2-5-ish shape — call it add9 with the 3 present, sus2 without it). No exercises, no fretboard diagrams beyond the two chord examples — it's a pure naming-logic lesson meant to unblock the chord-spelling material that follows it in his course.
+- A short, no-exercises lecture pulled from Jared's paid course ("Chords on Command") that nails down one specific, easy-to-fumble piece of chord-spelling theory: **when does a chord tone above 7 get called an extension (9/11/13), and when does it just keep its plain scale-degree name (2/4/6)?**
+  - The video directly answers a question that's easy to get wrong by pattern-matching ("9 = 2 an octave up") — that shortcut is only sometimes true.
+  - Jared's real point is that extension labels (9/11/13) are a *chord-tone-role* label, not an *interval-distance* label: a chord tone is only called an extension if it's sitting on top of a **complete lower structure** (a full triad 1-3-5, or a full seventh chord 1-3-5-7).
+  - If the corresponding lower-numbered tone is *missing*, the "extra" note reverts to its plain 2/4/6 name regardless of how far it's voiced from the root.
+  - Two worked examples anchor it: a Cmaj7♯11 (the ♯11 is a half-step above the 4, but is never called ♯4, because it's sitting on a complete 7th chord) and a Cadd9 vs. Csus2 (same 1-2-5-ish shape — call it add9 with the 3 present, sus2 without it).
+  - No exercises, no fretboard diagrams beyond the two chord examples — it's a pure naming-logic lesson meant to unblock the chord-spelling material that follows it in his course.
 
 ## What's taught
 

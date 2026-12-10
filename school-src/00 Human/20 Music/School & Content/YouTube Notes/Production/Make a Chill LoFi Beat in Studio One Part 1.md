@@ -19,7 +19,9 @@ briefed: backlog
 
 ## Synopsis
 
-Series opener for Max Konyi's step-by-step lo-fi build-a-track tutorial (Studio One, but explicitly DAW-agnostic in technique). Max frames the whole series as an answer to a gap in music-production education: instrumentalists learn by copying cover songs note-for-note hundreds of times before writing originals, but producers rarely get an equivalent "play along and copy the whole production" exercise — hence a full from-scratch beat, decision by decision, across the series (this queue covers parts 1, 2, 3, 5, 7, 9 — see [[Piano Chord Progression Studio One LoFi Tutorial Part 2|Part 2]] · [[Drums Studio One LoFi Tutorial Part 3|Part 3]] · [[Bass Synth and Bassline Studio One LoFi Tutorial Part 5|Part 5]] · [[Retro Lead Synth Studio One LoFi Tutorial Part 7|Part 7]] · [[Final Mix & Master Studio One LoFi Tutorial Part 9|Part 9]] — parts 4, 6, 8 weren't queued for this pass). This part itself is short: it sets the two foundational decisions — tempo and key — before any sound is made.
+- Series opener for Max Konyi's step-by-step lo-fi build-a-track tutorial (Studio One, but explicitly DAW-agnostic in technique).
+  - Max frames the whole series as an answer to a gap in music-production education: instrumentalists learn by copying cover songs note-for-note hundreds of times before writing originals, but producers rarely get an equivalent "play along and copy the whole production" exercise — hence a full from-scratch beat, decision by decision, across the series (this queue covers parts 1, 2, 3, 5, 7, 9 — see [[Piano Chord Progression Studio One LoFi Tutorial Part 2|Part 2]] · [[Drums Studio One LoFi Tutorial Part 3|Part 3]] · [[Bass Synth and Bassline Studio One LoFi Tutorial Part 5|Part 5]] · [[Retro Lead Synth Studio One LoFi Tutorial Part 7|Part 7]] · [[Final Mix & Master Studio One LoFi Tutorial Part 9|Part 9]] — parts 4, 6, 8 weren't queued for this pass).
+  - This part itself is short: it sets the two foundational decisions — tempo and key — before any sound is made.
 
 ## Techniques
 

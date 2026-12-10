@@ -19,7 +19,16 @@ briefed: backlog
 
 ## Synopsis
 
-Daniel Seriff distills 27 years of playing and 25,000 taught lessons into the five things he'd focus on exclusively if starting over — a practice-priorities video, not a single-technique lesson. His framing throughout is that most of what players spend time on isn't *wrong*, just not the highest-leverage use of practice time. The five: (1) rhythm — specifically the picking hand and groove-feel, via two named backing-track drills (Consistent Rhythms, Targeted Rhythms); (2) immersive listening to inspiring playing before trying to reproduce it, using slow-down apps and ear-training software; (3) never running scales/arpeggios straight up and down once they're learned — apply them into "limitation exercises" over a backing track instead; (4) fretboard knowledge and core theory in short daily bursts, anchored on mastering the major scale in all 12 keys; (5) embellishment — the "mojo" that turns technically-correct-but-bland playing into something with vibe, via five named ornaments (slides, hammer-ons, pull-offs, bends, vibrato). Rock/blues-oriented throughout (D minor pentatonic/Dorian examples, Gilmour/Beck/Hendrix/Eric Johnson name-drops), not jazz-specific — a useful counterpart to the jazz-framed practice-methodology material already in the vault. Captions transcribed cleanly (spoken lesson, minimal music interstitials).
+- Daniel Seriff distills 27 years of playing and 25,000 taught lessons into the five things he'd focus on exclusively if starting over — a practice-priorities video, not a single-technique lesson.
+  - His framing throughout is that most of what players spend time on isn't *wrong*, just not the highest-leverage use of practice time.
+  - The five:
+    - (1) rhythm — specifically the picking hand and groove-feel, via two named backing-track drills (Consistent Rhythms, Targeted Rhythms)
+    - (2) immersive listening to inspiring playing before trying to reproduce it, using slow-down apps and ear-training software
+    - (3) never running scales/arpeggios straight up and down once they're learned — apply them into "limitation exercises" over a backing track instead
+    - (4) fretboard knowledge and core theory in short daily bursts, anchored on mastering the major scale in all 12 keys
+    - (5) embellishment — the "mojo" that turns technically-correct-but-bland playing into something with vibe, via five named ornaments (slides, hammer-ons, pull-offs, bends, vibrato).
+  - Rock/blues-oriented throughout (D minor pentatonic/Dorian examples, Gilmour/Beck/Hendrix/Eric Johnson name-drops), not jazz-specific — a useful counterpart to the jazz-framed practice-methodology material already in the vault.
+  - Captions transcribed cleanly (spoken lesson, minimal music interstitials).
 
 ## What's taught
 

@@ -112,7 +112,10 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q5.** **The relationship to the chord changed, not the notes — tension arrived where there was none**
 > *Rubric (5):* says the pitches and the harmony are unchanged, so the difference is purely in which notes land on strong beats (2) · says landing on chord tones that agree with the harmony reads as an arpeggio (1) · says targeting 3rds, 7ths and 9ths creates tension that has to resolve, which is what makes it read as a line (2)
-> An arpeggio and a melody can be made of the same pitches. What separates them is whether the strong beats confirm the chord or argue with it. If every downbeat lands on a note the chord already contains and already emphasises, the ear hears the harmony being spelled out and nothing more — there is no question anywhere in it. Move those same landings onto the 3rd, the 7th, the 9th and each strong beat now carries something unresolved, so the notes between them stop being decoration and start being the answer. Nothing about the harmony moved; the line simply stopped agreeing with it on schedule.
+> **Same pitches, different job.** The question is whether strong beats confirm the chord or argue with it.
+> **All downbeats on chord tones:** the ear hears the harmony spelled out, with no question in it.
+> **Landings on the 3rd, 7th, 9th:** each strong beat carries something unresolved, so the notes between become the answer.
+> **Nothing about the harmony moved;** the line stopped agreeing with it on schedule.
 >
 > **Q6.** **The harmony supplies it — hold one note and let the chords recontextualize it underneath**
 > The same pitch becomes the 5th, then the 3rd, then the 9th, so it moves without moving. Long notes work, and the melody can afford to be simple because something else is changing.
@@ -128,6 +131,8 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q10.** **Over a static loop, rhythm is the only source of motion left that you fully control**
 > *Rubric (5):* says a static loop supplies no harmonic motion, so the topline has to generate its own (2) · says rhythm is the highest-leverage of the three sources available (1) · says writing the groove on one note first keeps the rhythm from being muddled by pitch decisions, and pitch is layered on afterward (2)
-> The loop-versus-changes distinction is what makes rhythm-first a structural answer rather than a preference. Over changes, the harmony is already moving, so a simple sustained line is doing real work and rhythm is one option among several. Over a static loop, that source is gone: contour and phrasing remain, but rhythm is the one the producer has complete control over bar to bar and the one the listener tracks most closely in a loop-based genre. Writing the groove first — one note, no pitch decisions, until the rhythm alone is satisfying — makes sure the part that has to carry the section is finished before anything else complicates it. Pitch is then a variation applied to something already working, rather than the thing you hope will rescue a rhythm you never really wrote.
+> **Over changes:** the harmony already moves, so a simple sustained line does real work and rhythm is one option among several.
+> **Over a static loop:** that source is gone. Rhythm is the one the producer controls bar to bar and the listener tracks most closely.
+> **Method:** write the groove on one note, with no pitch decisions, until the rhythm alone is satisfying. Then layer pitch on something already working.
 
 ## ✅ End of test

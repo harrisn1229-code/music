@@ -22,9 +22,7 @@ A single tapping riff (multi-finger tapping plus tapping slides) played along at
 - Play along at each tempo step; log the date and tempo you get stuck at, come back the next day and try to beat it.
 - If genuinely stuck (not just "hard," but uncontrolled) well below a reasonable target, that's a signal to work tapping fundamentals in isolation before returning to this workout.
 
-## Why `reinforces: []` is correct here
-
-Pure tapping-hand/fretting-hand coordination on a fixed riff — no scale, mode or chord-tone knowledge involved.
+**Why no concepts** — Pure tapping-hand/fretting-hand coordination on a fixed riff — no scale, mode or chord-tone knowledge involved.
 
 ## Related
 

@@ -7,13 +7,18 @@ updated: 2026-07-20
 
 # Plugin Capture — Re-shoot Queue
 
-Plugins whose current screenshot is **wrong, unusable, or a legacy scrape**. Each needs a fresh capture in Live (the spec-130 harness for third-party floating windows, spec-136's region grab for native/inline devices). Once a real capture lands, re-place its badge coordinates with `Machine/Scripts/plugin-visualkey-apply.py` — the interactive `visual-key` block picks the new image up automatically.
+- Plugins whose current screenshot is **wrong, unusable, or a legacy scrape**.
+- Each needs a fresh capture in Live (the spec-130 harness for third-party floating windows, spec-136's region grab for native/inline devices).
+- Once a real capture lands, re-place its badge coordinates with `Machine/Scripts/plugin-visualkey-apply.py` — the interactive `visual-key` block picks the new image up automatically.
 
 ## Wrong plugin captured — highest priority
 
 These have a screenshot of a **different plugin**, confirmed against `Machine/State/plugin-screenshots.json` (the manifest records which device the browser search actually resolved to).
 
-- [ ] **UAD Tube-Tech CL 1B mkII** — the search resolved to the **non-mkII CL 1B**; the file is byte-identical to that page's. The mkII's extra controls (sidechain HP, wet/dry mix) aren't in the shot at all. *Note: the CL 1B page itself is now archived, so this page has no valid image until re-shot.*
+- [ ] **UAD Tube-Tech CL 1B mkII**
+  - The search resolved to the **non-mkII CL 1B**; the file is byte-identical to that page's.
+  - The mkII's extra controls (sidechain HP, wet/dry mix) aren't in the shot at all.
+  - *Note: the CL 1B page itself is now archived, so this page has no valid image until re-shot.*
 - [ ] **Reaktor 6 MFX** — resolved to **Reaktor 6** (the audio-effect build, not the MIDI-effect one).
 - [ ] **UAD Cooper Time Cube Mk II** — resolved to **UAD Cooper Time Cube**; probably the same plugin under a shorter browser name, but confirm the panel matches before trusting badge positions.
 - [ ] **Transient Shaper (Softube)** — the capture is the **kHs (Kilohearts) Transient Shaper** (title bar says so; Attack/Pump/Sustain/Speed/Clip/Sidechain layout), not Softube's plugin. Left un-badged. Re-shoot the actual Softube Transient Shaper. *(The kHs one is already done on its own page [[kHs Transient Shaper]].)*
@@ -23,9 +28,15 @@ These have a screenshot of a **different plugin**, confirmed against `Machine/St
 - [ ] **Pro-MB** — captured with **no bands added**, so ①–⑦ (bands, per-band threshold/ratio/attack/sidechain/solo) have nothing on screen. Same failure mode as Pro-Q 4. Re-shoot with 2–3 bands placed and one selected.
 - [ ] **Drum Rack** — captured as an **empty pad grid**. Chains, choke groups, returns, sends and macros are all invisible until a kit is loaded and the chain list expanded. Re-shoot with a kit loaded.
 - [ ] **Keyscape** — captured the **splash / About screen** (version info, Show Credits, Diagnostics), not the instrument UI. Needs a re-shoot with a patch loaded.
-- [ ] **Omnisphere** — same problem: captured the **splash / About screen** ("Power Synth 2", Show Credits, Diagnostics, version list), not the synth UI. Re-shoot with a patch loaded. *(Its 10-row table is already written and good — just needs a real UI capture to badge.)*
+- [ ] **Omnisphere**
+  - Same problem: captured the **splash / About screen** ("Power Synth 2", Show Credits, Diagnostics, version list), not the synth UI.
+  - Re-shoot with a patch loaded.
+  - *(Its 10-row table is already written and good — just needs a real UI capture to badge.)*
 
-- [ ] **Pro-Q 4** — captured as an **empty EQ instance**: no bands placed, so none of its 10 table controls exist on screen to badge. Re-shoot with 3–4 bands added and one selected. **Highest value of any re-shoot** — Pro-Q 4 is in ~40 of 41 chains.
+- [ ] **Pro-Q 4**
+  - Captured as an **empty EQ instance**: no bands placed, so none of its 10 table controls exist on screen to badge.
+  - Re-shoot with 3–4 bands added and one selected.
+  - **Highest value of any re-shoot** — Pro-Q 4 is in ~40 of 41 chains.
 
 ## Still on a legacy scrape (never captured)
 

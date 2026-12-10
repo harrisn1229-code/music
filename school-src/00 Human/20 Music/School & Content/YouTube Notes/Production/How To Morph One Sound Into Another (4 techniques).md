@@ -19,7 +19,8 @@ tags: [yt-note, music, production, sound-design, morphing, vocoder, hybrid-rever
 
 ## Synopsis
 
-A tight, technique-per-minute rundown of four distinct ways to morph one sound into another, each demoed on real material: an Instrument Rack Chain Selector crossfade (manual, then LFO-automated) between two instruments; a Vocoder driven by an External carrier (a bass track feeding a vocal) rather than the default noise carrier; Hybrid Reverb's convolution side used to impose a found object's resonant character (teapot, wooden frog, water drips) onto a bongo loop; and Ableton's Morph device used not just for a simple two-source blend but routed so an entire non-drum submix crossfades against a single external bass loop. All four techniques are genuinely reusable and map cleanly onto existing plugin/technique notes.
+- A tight, technique-per-minute rundown of four distinct ways to morph one sound into another, each demoed on real material: an Instrument Rack Chain Selector crossfade (manual, then LFO-automated) between two instruments; a Vocoder driven by an External carrier (a bass track feeding a vocal) rather than the default noise carrier; Hybrid Reverb's convolution side used to impose a found object's resonant character (teapot, wooden frog, water drips) onto a bongo loop; and Ableton's Morph device used not just for a simple two-source blend but routed so an entire non-drum submix crossfades against a single external bass loop.
+  - All four techniques are genuinely reusable and map cleanly onto existing plugin/technique notes.
 
 ## Techniques
 

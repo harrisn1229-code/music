@@ -18,12 +18,17 @@ briefed: backlog
 
 # Disclosure - 'Birthday' ft. Syd & Kehlani Twitch Breakdown
 
-Deep 2-hour teardown of "Birthday" (ENERGY), a two-step-garage R&B duet with Syd and Kehlani — Guy's *favorite drums on the album*. Career-best material on: **bass that's felt *and* heard** (four layered basses + a self-made bit-crushed sub sample that moves with the note), **kick-tuning in a very low key** (bend a fifth above the root), **surgical low-mid removal on stacked vocals** (Surfer EQ note-following), the **"glue bus" philosophy**, and a clean articulation of his whole **two-bus routing** (everything → Instrument bus + Vocal bus → master). Plus a great **harmony-writing tutorial** and the "keep it simple, then go jazzy in the middle-eight" (Pharrell/Motown) songwriting move. Captions transcript — high confidence, some chatty stretches.
+- Deep 2-hour teardown of "Birthday" (ENERGY), a two-step-garage R&B duet with Syd and Kehlani — Guy's *favorite drums on the album*.
+  - Career-best material on: **bass that's felt *and* heard** (four layered basses + a self-made bit-crushed sub sample that moves with the note), **kick-tuning in a very low key** (bend a fifth above the root), **surgical low-mid removal on stacked vocals** (Surfer EQ note-following), the **"glue bus" philosophy**, and a clean articulation of his whole **two-bus routing** (everything → Instrument bus + Vocal bus → master).
+  - Plus a great **harmony-writing tutorial** and the "keep it simple, then go jazzy in the middle-eight" (Pharrell/Motown) songwriting move.
+  - Captions transcript — high confidence, some chatty stretches.
 
 ## Techniques
 
 ### Songwriting & harmony
-- **Simple everywhere, jazzy in the middle-eight** — verses are restrained (Cm7–Fm7–Ab maj9–G7, a pentatonic "so-me-re" R&B chorus melody), then the middle-eight goes harmonically wild: descending chromatic **major-7ths**, switching to **minor-7ths in a new key** (F♯ minor-major7), a momentary key change. Learned from a Pharrell session (Motown/Stevie "fast-forward to the middle-eight" love). Melodies there are just ad-lib oohs/ahs accentuating the chords. → theory / arrangement.
+- **Simple everywhere, jazzy in the middle-eight** — verses are restrained (Cm7–Fm7–Ab maj9–G7, a pentatonic "so-me-re" R&B chorus melody), then the middle-eight goes harmonically wild: descending chromatic **major-7ths**, switching to **minor-7ths in a new key** (F♯ minor-major7), a momentary key change.
+  - Learned from a Pharrell session (Motown/Stevie "fast-forward to the middle-eight" love).
+  - Melodies there are just ad-lib oohs/ahs accentuating the chords. → theory / arrangement.
 - **Write chords by cycling synth patches while someone noodles** — the pad sound and the progression arrived together (Howard played while Guy auditioned sounds), *then* melody, *then* bass all grew from it.
 - **Harmony-writing method** — study Four Freshmen / Beach Boys / Take 6: follow *one* singer's line (start with the top voice), relearn the song following the next voice down, and you learn the interval spacing they favor — often *wider* than a closed inversion (voice C major as C–G–E–C across octaves). Same skill as brass/horn arranging. → [[Song Practice]] / theory.
 
@@ -41,8 +46,13 @@ Deep 2-hour teardown of "Birthday" (ENERGY), a two-step-garage R&B duet with Syd
 - **Multiband sidechain the *sub only*** to the kick (let mids/highs through) so kick and sub never clash — reinforces the same move in [Never Enough](https://youtu.be/lGopQwQo9Ag). → [[Sidechaining]], [[Multiband Compression]].
 
 ### The "glue bus" philosophy
-- **Run parts through one comp/tape so they interact** — like a drum kit into a single bus comp, so the kick squashes the cymbals. Foals "Blue Blood" cited (bus comp pumped so hard you hear the cymbals breathe — "sounds like something you couldn't do in real life"). Glue is perceptual as much as level. → [[Parallel Processing]], [[Compression Staging]].
-- **Full routing:** every part → its instrument bus → **Instrument bus (bus 33)**; every vocal → **Vocal bus (bus 34)**; both → master. Mute the vocal bus = instrumental, mute the instrument bus = acapella. Sub-buses nest ("a bus in a bus": clap bus 16 → drum bus 10). **Leave a little processing headroom on the summing buses** — pre-limiting on the instrument bus, and a **final EQ on the vocal bus** so you can fix "too much vocal top-end" in a 5-min project revisit instead of the mastering engineer touching the whole mix. → [[Master Chain]], [[2 Main Vocal Group|Vocals]] chains.
+- **Run parts through one comp/tape so they interact** — like a drum kit into a single bus comp, so the kick squashes the cymbals.
+  - Foals "Blue Blood" cited (bus comp pumped so hard you hear the cymbals breathe — "sounds like something you couldn't do in real life").
+  - Glue is perceptual as much as level. → [[Parallel Processing]], [[Compression Staging]].
+- **Full routing:** every part → its instrument bus → **Instrument bus (bus 33)**; every vocal → **Vocal bus (bus 34)**; both → master.
+  - Mute the vocal bus = instrumental, mute the instrument bus = acapella.
+  - Sub-buses nest ("a bus in a bus": clap bus 16 → drum bus 10).
+  - **Leave a little processing headroom on the summing buses** — pre-limiting on the instrument bus, and a **final EQ on the vocal bus** so you can fix "too much vocal top-end" in a 5-min project revisit instead of the mastering engineer touching the whole mix. → [[Master Chain]], [[2 Main Vocal Group|Vocals]] chains.
 
 ### Drums (two-step garage — his favorite)
 - **Automate kick *length*** across the arrangement — long kick in the sub-less intro/verse, short kick in the chorus where the sub enters; an easy anti-clash move. → [[Kick Design]].

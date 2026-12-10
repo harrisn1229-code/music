@@ -34,9 +34,18 @@ Stacked in a Snap Heap chain, often combined with a filter snap-in to tame harsh
 
 ## Techniques
 
-- **Sample-rate reduction as the LAST step of a vocal-chop finish, before duplicating + time-stretching the result.** For a *Blind*-inspired ("SOS") vocal-chop treatment: after a Little AlterBoy pass with the Formant knob automated up/down (pitch untouched, for a woozy character), drop the **Quantize** knob (owned equivalent to the source's "lower the sample rate in Edison" move), then duplicate the chop and time-stretch the duplicate to play faster, layering it back against the original. *(general starting point — no exact Quantize value or stretch amount given)* → [[Little AlterBoy]], [[Pitch and Formant]] — loner, [the secrets behind sza's 'sos' production!?](https://www.youtube.com/watch?v=qbkFwpExtVQ)
-- **Quantize (sample-rate) reduction as the final stage on an already-processed lead vocal, for a "filtered out" R&B character rather than obvious crunch** — after a light AlterBoy pitch-up → reverb → EQ → delay chain, drop the **Quantize** knob down (owned equivalent to the source's "Edison, lower the sample rate" move) so the vocal reads as muffled/filtered-through-something rather than cleanly hi-fi, while staying present in the mix — the signature Bryson Tiller ("Exchange") vocal texture. Subtle here vs. the more aggressive full-crush technique below — dial Quantize/Bits by ear against how "vintage-sample" vs. "clean" the target wants to feel. → [[Little AlterBoy]], [[Pitch and Formant]], [[Bryson Tiller Vocal Chain]] — loner, [the secrets behind bryson tiller's 'trapsoul' sound!?](https://www.youtube.com/watch?v=RVJ5fOlLy4w)
-- **Lo-fi vocal chain for a deliberately "badly recorded old sample" character:** distortion/trash preset first → drive/pre-gain pushed → bitcrush → ping-pong delay. The point is a glitchy, degraded vocal specifically because a clean one would clash with the vibe of an otherwise polished, professional track — used on a chorus hook vocal, not a mistake to fix. → [[Delay]] — Flux Pavilion, [Never Gonna Be Alone Breakdown (17 Tips)](https://www.youtube.com/watch?v=C75vq9Wf7d8)
+- **Sample-rate reduction as the LAST step of a vocal-chop finish, before duplicating + time-stretching the result.**
+  - For a *Blind*-inspired ("SOS") vocal-chop treatment: after a Little AlterBoy pass with the Formant knob automated up/down (pitch untouched, for a woozy character), drop the **Quantize** knob (owned equivalent to the source's "lower the sample rate in Edison" move), then duplicate the chop and time-stretch the duplicate to play faster, layering it back against the original.
+  - *(general starting point — no exact Quantize value or stretch amount given)*
+  - → [[Little AlterBoy]], [[Pitch and Formant]] — loner, [the secrets behind sza's 'sos' production!?](https://www.youtube.com/watch?v=qbkFwpExtVQ)
+- **Quantize (sample-rate) reduction as the final stage on an already-processed lead vocal, for a "filtered out" R&B character rather than obvious crunch**
+  - After a light AlterBoy pitch-up → reverb → EQ → delay chain, drop the **Quantize** knob down (owned equivalent to the source's "Edison, lower the sample rate" move) so the vocal reads as muffled/filtered-through-something rather than cleanly hi-fi, while staying present in the mix — the signature Bryson Tiller ("Exchange") vocal texture.
+  - Subtle here vs. the more aggressive full-crush technique below — dial Quantize/Bits by ear against how "vintage-sample" vs. "clean" the target wants to feel.
+  - → [[Little AlterBoy]], [[Pitch and Formant]], [[Bryson Tiller Vocal Chain]] — loner, [the secrets behind bryson tiller's 'trapsoul' sound!?](https://www.youtube.com/watch?v=RVJ5fOlLy4w)
+- **Lo-fi vocal chain for a deliberately "badly recorded old sample" character:**
+  - Distortion/trash preset first → drive/pre-gain pushed → bitcrush → ping-pong delay.
+  - The point is a glitchy, degraded vocal specifically because a clean one would clash with the vibe of an otherwise polished, professional track — used on a chorus hook vocal, not a mistake to fix.
+  - → [[Delay]] — Flux Pavilion, [Never Gonna Be Alone Breakdown (17 Tips)](https://www.youtube.com/watch?v=C75vq9Wf7d8)
 
 ## Key Parameters
 

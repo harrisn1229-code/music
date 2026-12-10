@@ -12,11 +12,18 @@ tags: [chain, keys, vocals, style, sampling, r&b, 90s]
 
 # 90s R&B Sample Chain
 
-**Reference/vibe:** a compact, from-scratch '90s R&B sample — no real sample source, built entirely from a VST chord bed and self-recorded vocals. Reverse-engineered from an early (2020) loner breakdown, [how to make your own 90's rnb samples](https://www.youtube.com/watch?v=PQjIBDgJehQ), whose per-take-processing and bounce-then-thin-out logic reappear across most of this channel's later, more elaborate R&B builds already logged in this vault. Distinct from [[2000s R&B Piano Sample Chain]] (a cleaner, "not too vintage" era with restrained processing and a 4-melodic-source stack) and [[Bryson Tiller Fake-Sample Chord Bed Chain]] (no vocal stack at all) — this chain's defining move is **thinning the vocal stack on purpose so a future flip has room to sing over it**, not just processing three takes differently.
+- **Reference/vibe:** a compact, from-scratch '90s R&B sample — no real sample source, built entirely from a VST chord bed and self-recorded vocals.
+- Reverse-engineered from an early (2020) loner breakdown, [how to make your own 90's rnb samples](https://www.youtube.com/watch?v=PQjIBDgJehQ), whose per-take-processing and bounce-then-thin-out logic reappear across most of this channel's later, more elaborate R&B builds already logged in this vault.
+- Distinct from [[2000s R&B Piano Sample Chain]] (a cleaner, "not too vintage" era with restrained processing and a 4-melodic-source stack) and [[Bryson Tiller Fake-Sample Chord Bed Chain]] (no vocal stack at all)
+- This chain's defining move is **thinning the vocal stack on purpose so a future flip has room to sing over it**, not just processing three takes differently.
 
 ## Chain overview
 
-A 9th-chord piano bed gets a short 4-stage color chain, then a completely separate second keys layer doubles the same chords with heavier processing. Three vocal takes (main/high/low), recorded with zero effects first, each get a genuinely different [[Little AlterBoy]] pitch/formant setting, then get bounced to one stem and deliberately filtered thin — the reasoning stated on-screen is that three full vocal layers would leave no room for an artist to rap or sing on the eventual flip. A pitched-down, filtered Battery 4 drum pass sits underneath purely for background nostalgia, not as a real drum part. The whole thing closes with a single pitch-down-and-reverse pass across the fully bounced sample, cleaned up with a crossfade de-click at the edit points.
+- A 9th-chord piano bed gets a short 4-stage color chain, then a completely separate second keys layer doubles the same chords with heavier processing.
+- Three vocal takes (main/high/low), recorded with zero effects first, each get a genuinely different [[Little AlterBoy]] pitch/formant setting, then get bounced to one stem and deliberately filtered thin
+- The reasoning stated on-screen is that three full vocal layers would leave no room for an artist to rap or sing on the eventual flip.
+- A pitched-down, filtered Battery 4 drum pass sits underneath purely for background nostalgia, not as a real drum part.
+- The whole thing closes with a single pitch-down-and-reverse pass across the fully bounced sample, cleaned up with a crossfade de-click at the edit points.
 
 ## 1. Piano — 9th-chord bed
 
@@ -35,17 +42,21 @@ A 9th-chord piano bed gets a short 4-stage color chain, then a completely separa
 2. **Main:** EQ (cut lows) → [[Little AlterBoy]] at the SAME pitch, Formant down 5 → reverb + a very slight delay.
 3. **High:** EQ (cut lows) → AlterBoy pitched all the way up, Formant down only a little → noticeably heavier reverb than the main take, "because I want this to be more in the [mix]."
 4. **Low:** EQ (cut some lows) → AlterBoy also pitched all the way up, Formant down "quite a lot" (more than the high take) → average reverb → Fruity Delay ([[Delay]]).
-- 🎬 *From video:* give each take in a small vocal stack a genuinely different AlterBoy pitch/formant setting rather than one shared preset — the same lesson this channel repeats for years afterward, here in its earliest documented form. → [[Little AlterBoy]], [[Vocal Stacks and Ad-libs]]
+- 🎬 *From video:* give each take in a small vocal stack a genuinely different AlterBoy pitch/formant setting rather than one shared preset — the same lesson this channel repeats for years afterward, here in its earliest documented form.
+  - → [[Little AlterBoy]], [[Vocal Stacks and Ad-libs]]
 
 ## 4. Bounce + thin the vocal stack
 
 1. Mute the piano, arm disc-recording on the master channel, Alt+R to render the 3-take stack to one stem.
 2. **Stem chain:** EQ (cut lows + highs) → reverb → an **Arturia high-pass sweep filter** (owned-lane [[Auto Filter]]).
-- 🎬 *From video:* bounce a multi-layer vocal stack down and deliberately filter it thin — "if you were having that in a sample normally, it'd be hard for the artist to find room to hop on it." A mixing-for-flippability move, not a tone choice. → [[Sampling and Sound Selection]], [[Auto Filter]]
+- 🎬 *From video:* bounce a multi-layer vocal stack down and deliberately filter it thin — "if you were having that in a sample normally, it'd be hard for the artist to find room to hop on it." A mixing-for-flippability move, not a tone choice.
+  - → [[Sampling and Sound Selection]], [[Auto Filter]]
 
 ## 5. Texture — Battery 4 drum pass
 
-- A very basic pattern in **Battery 4** (unowned — see [[Plugin Wishlist]]), bounced to audio, pitched down, filtered (highs and lows cut), and buried low in the mix — "just so you can have this extra level of texture and nostalgic feeling," not a functioning drum part. → [[Sound Selection Guide]]
+- A very basic pattern in **Battery 4** (unowned — see [[Plugin Wishlist]]), bounced to audio, pitched down, filtered (highs and lows cut), and buried low in the mix
+  - "just so you can have this extra level of texture and nostalgic feeling," not a functioning drum part.
+  - → [[Sound Selection Guide]]
 
 ## 6. Final polish
 

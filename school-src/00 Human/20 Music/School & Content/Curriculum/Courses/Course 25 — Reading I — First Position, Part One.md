@@ -13,7 +13,11 @@ concepts: 0
 
 # Course 25 — Reading I — First Position, Part One
 
-The first half of Section One of Leavitt's *A Modern Method for Guitar, Volume 1* — pages 3 to 29, where the notation arrives and gets read in the open first position: the staff, the note values, the key of C in both registers, accidentals, eighth notes, rests, ties and dots, and the first two pieces the book calls solos.
+The first half of Section One of Leavitt's *A Modern Method for Guitar, Volume 1*: pages 3–29, where notation arrives and is read in open first position.
+
+- The staff, note values, the key of C in both registers.
+- Accidentals, eighth notes, rests, ties and dots.
+- The first two pieces the book calls solos.
 
 **What it assumes**
 
@@ -47,12 +51,24 @@ Same pages can appear in both. Course 04's ledger-lines lesson may *teach from* 
 
 ## How to run it
 
-- **The book is four courses, two lessons each, one lesson a week.** Section One is this course and [[Course 26 — Reading I — First Position, Part Two]]; Section Two is [[Course 27 — Reading II — Position Playing, Part One]] and [[Course 28 — Reading II — Position Playing, Part Two]]. A lesson is twelve to twenty book pages and up to twenty pieces, which is a week of reading rather than an evening's.
-- **It teaches reading through repertoire, not drills.** Concept pages are sparse — across pages 3 to 29 it is pp. 3, 4, 12, 15, 18 and 21, and that is the whole of it. The rest is melodies, duets and etudes you sight-read, and progress comes from playing them.
-- **The duets need a second part.** Leavitt is explicit that there is no student/teacher division — both guitar parts are written to be studied, and almost all of them stand alone musically. A recording, a teacher, or DAW playback of the other line all work.
-- **Review is not optional.** *"Regular review of all material is a must!"* is printed at p. 9, and again at the foot of p. 18 shortened to *"Review of all material is a must"*; the notices get more insistent later in the book — *"REVIEW ALL MATERIAL"* at pp. 37 and 52. Finished pages stay in rotation.
+- **The book is four courses, two lessons each, one lesson a week.**
+  - Section One: this course and [[Course 26 — Reading I — First Position, Part Two]].
+  - Section Two: [[Course 27 — Reading II — Position Playing, Part One]] and [[Course 28 — Reading II — Position Playing, Part Two]].
+  - A lesson is 12–20 book pages and up to 20 pieces: a week of reading, not an evening's.
+- **It teaches reading through repertoire, not drills.**
+  - Concept pages are sparse: across pp. 3–29 only pp. 3, 4, 12, 15, 18 and 21.
+  - The rest is melodies, duets and etudes you sight-read. Progress comes from playing them.
+- **The duets need a second part.**
+  - Leavitt is explicit: no student/teacher division. Both guitar parts are written to be studied, and almost all stand alone musically.
+  - A recording, a teacher, or DAW playback of the other line all work.
+- **Review is not optional.**
+  - p. 9: *"Regular review of all material is a must!"*; p. 18: *"Review of all material is a must"*.
+  - Later, more insistent: *"REVIEW ALL MATERIAL"* at pp. 37 and 52.
+  - Finished pages stay in rotation.
 - **From the preface:** *"Do not skip or 'slight' anything, and also do not attempt to 'completely perfect' any one lesson before going on. Playing technique is an accumulative process."*
-- **Page numbers below are the book's own printed numbers.** One of them is absent from the vault's scan — p. 15 (Sharps and Flats). It is named in the homework anyway, because it is part of the lesson; source it elsewhere or skip it knowingly.
+- **Page numbers below are the book's own printed numbers.**
+  - p. 15 (Sharps and Flats) is absent from the vault's scan.
+  - It's named in the homework anyway, as part of the lesson: source it elsewhere or skip it knowingly.
 - **Where the reading lane had reached, as of 2026-08-20: page 24** — mid-Lesson 2. Everything past it sits ahead of that on purpose; that is the point of having the whole book.
 
 ## The lessons
@@ -83,7 +99,11 @@ Same pages can appear in both. Course 04's ledger-lines lesson may *teach from* 
 **The material**
 
 - **Pages 15–29.** Accidentals and their scope, dynamics, eighth notes, rests, ties and dots — and the first two pieces the book calls solos, where melody and accompaniment land in the same part.
-- **Concept pages** — p. 15 sharps, flats and naturals; p. 18 eighth notes, counted and picked; p. 21 rests, tied notes and dotted notes. Rhythm accompaniment gains bass notes and chords on p. 17 and its first chord diagrams on p. 24.
+- **Concept pages**
+  - p. 15: sharps, flats and naturals.
+  - p. 18: eighth notes, counted and picked.
+  - p. 21: rests, tied notes and dotted notes.
+  - Rhythm accompaniment gains bass notes and chords on p. 17, and its first chord diagrams on p. 24.
 - **What a solo means here**, from the heading on p. 23: a *"solo arrangement… with melody AND accompaniment"*, with the standing instruction to hold every note for its full time value.
 - **Page 15 is missing from the vault's scan.** Sharps, flats and naturals are covered from another source or read in a physical copy — the pieces from p. 16 on assume them.
 
@@ -107,7 +127,9 @@ Same pages can appear in both. Course 04's ledger-lines lesson may *teach from* 
 
 A **performance check**, not a test page. There are no `type: school-test` pages in this course and nothing here enters the spaced-repetition drip — sight reading is a motor skill, and the drip is for facts.
 
-The check is a rep. Open the book at an unseen page at or below p. 29, play it **once, at tempo, with no practice run**, and keep an even tempo through the wrong notes rather than stopping to fix them. Pass is your own honest read of whether it held together. Nothing in the system can hear the guitar, so nothing here pretends to grade it.
+**The check is a rep.** Open the book at an unseen page at or below p. 29. Play it **once, at tempo, no practice run**, keeping an even tempo through wrong notes instead of stopping to fix them.
+
+**Pass** = your own honest read that it held together. Nothing here can hear the guitar, so nothing pretends to grade it.
 
 Reading decays the way ear training does. The course closing is not a reason to stop reading — it is the point at which [[Course 26 — Reading I — First Position, Part Two]] takes over and these pages become review material.
 

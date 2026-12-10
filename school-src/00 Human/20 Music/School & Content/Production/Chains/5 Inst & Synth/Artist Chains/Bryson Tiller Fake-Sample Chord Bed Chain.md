@@ -12,22 +12,32 @@ tags: [chain, keys, vocals, style, sampling, r&b, 90s, bryson-tiller]
 
 # Bryson Tiller Fake-Sample Chord Bed Chain
 
-**Reference/vibe:** a from-scratch chord bed deliberately built to sound like a **genuine '90s R&B sample** — reference track named on-screen is Bryson Tiller's "Always Forever" — without sampling anything real. Reverse-engineered from a loner (YouTube) breakdown, [how to make smooth rnb beats for bryson tiller from scratch (no samples)](https://www.youtube.com/watch?v=ZMB_sqF_Y3Q). Distinct from [[2000s R&B Piano Sample Chain]] (a real sample-flip built from one instrument per layer, comparatively CLEAN processing appropriate to a 2000s-era reference) and [[Bryson Tiller Vocal Chain]] (Bryson Tiller's own lead-vocal processing style) — this chain's defining move is **fabricating the "sampled" character from scratch**: three separate electric-piano layers, each independently processed, plus a heavy dual-end EQ + reverb + tremolo pass explicitly reasoned as "if you're sampling a '90s R&B record, you're going to have to cut loads of the highs and lows" — the processing recipe IS the era simulation, not a light touch held back because the reference "isn't too vintage" (the opposite judgment call from the 2000s chain).
+- **Reference/vibe:** a from-scratch chord bed deliberately built to sound like a **genuine '90s R&B sample** — reference track named on-screen is Bryson Tiller's "Always Forever" — without sampling anything real.
+- Reverse-engineered from a loner (YouTube) breakdown, [how to make smooth rnb beats for bryson tiller from scratch (no samples)](https://www.youtube.com/watch?v=ZMB_sqF_Y3Q).
+- Distinct from [[2000s R&B Piano Sample Chain]] (a real sample-flip built from one instrument per layer, comparatively CLEAN processing appropriate to a 2000s-era reference) and [[Bryson Tiller Vocal Chain]] (Bryson Tiller's own lead-vocal processing style)
+- This chain's defining move is **fabricating the "sampled" character from scratch**: three separate electric-piano layers, each independently processed, plus a heavy dual-end EQ + reverb + tremolo pass explicitly reasoned as "if you're sampling a '90s R&B record, you're going to have to cut loads of the highs and lows"
+- The processing recipe IS the era simulation, not a light touch held back because the reference "isn't too vintage" (the opposite judgment call from the 2000s chain).
 
 ## Chain overview
 
-Three electric-piano/synth layers stack into one chord bed (two separate Lounge Lizard Rhodes instances plus a Wurlitzer V2, each with its own processing recipe), a wordless 4-bar vocal chop plus a harmony chop sit on top, everything gets bounced down to two stems for easier manipulation, then the vocal stem gets a deliberate "sampled from a record" EQ/reverb/tremolo pass. The whole bed is written at a slow 80 BPM and Warp-stretched up to the final 135 BPM once the arrangement is locked. Drums are simple but bounce-focused: a shortened/pitched-down/timing-shifted hi-hat, four stacked percussion layers doing most of the actual bounce work, a deliberately spaced-out kick, and an 808 that follows the chord roots with ghost notes layered in so it never locks 1:1 with the kick.
+- Three electric-piano/synth layers stack into one chord bed (two separate Lounge Lizard Rhodes instances plus a Wurlitzer V2, each with its own processing recipe), a wordless 4-bar vocal chop plus a harmony chop sit on top, everything gets bounced down to two stems for easier manipulation, then the vocal stem gets a deliberate "sampled from a record" EQ/reverb/tremolo pass.
+- The whole bed is written at a slow 80 BPM and Warp-stretched up to the final 135 BPM once the arrangement is locked.
+- Drums are simple but bounce-focused: a shortened/pitched-down/timing-shifted hi-hat, four stacked percussion layers doing most of the actual bounce work, a deliberately spaced-out kick, and an 808 that follows the chord roots with ghost notes layered in so it never locks 1:1 with the kick.
 
 ## 1. Chord bed — three layers
 
-1. **Layer 1 — Lounge Lizard Rhodes, basic 4-chord progression, the heaviest-processed layer.** Chain: [[Cassette]] (tape/lo-fi) → **chorus** ([[TAL-Chorus-LX]]) → heavy reverb → heavy delay → EQ (cut lows + some mids) → a **Juno emulation run "quite heavy"** — named on-screen as a free plugin (unowned; owned stand-in [[Model 84 Polyphonic Synthesizer]], see [[Plugin Wishlist]]). → [[BED Slot]]
+1. **Layer 1 — Lounge Lizard Rhodes, basic 4-chord progression, the heaviest-processed layer.**
+   - Chain: [[Cassette]] (tape/lo-fi) → **chorus** ([[TAL-Chorus-LX]]) → heavy reverb → heavy delay → EQ (cut lows + some mids) → a **Juno emulation run "quite heavy"** — named on-screen as a free plugin (unowned; owned stand-in [[Model 84 Polyphonic Synthesizer]], see [[Plugin Wishlist]]).
+   - → [[BED Slot]]
 2. **Layer 2 — Wurlitzer V2 (Arturia Wurli V), already "watery"/washed-out, kept as background texture.** Lighter chain since the source is already soft: reverb → delay → EQ. → [[Plugin Wishlist]], [[BED Slot]]
 3. **Layer 3 — a second Lounge Lizard instance, "for more depth," same chord pattern transposed to each key of the progression.** Chain: EQ → **mid-sides** ([[Ghz Midside 3]]) for width. → [[Width and Stereo]]
 - 🎬 *From video:* stack multiple instances of the SAME source instrument, each with its own distinct chain and register, rather than one layer trying to do everything — three "Rhodes" instances read as one wide, lush bed. → [[Layering and Stacking]]
 
 ## 2. Vocal chop + harmony
 
-1. **Main chop:** a 4-bar wordless vocal run (deliberate nonsense lyrics — texture, not a topline) → [[Little AlterBoy]] (pitch all the way up, Formant down a little) → EQ (cut lows AND highs) → reverb "to drown it out, space it out." → [[Pitch and Formant]]
+1. **Main chop:**
+   - a 4-bar wordless vocal run (deliberate nonsense lyrics — texture, not a topline)
+   - → [[Little AlterBoy]] (pitch all the way up, Formant down a little) → EQ (cut lows AND highs) → reverb "to drown it out, space it out." → [[Pitch and Formant]]
 2. **Harmony chop:** a second layer of vocal chops behind the main run, same chain (AlterBoy → reverb → delay). → [[Vocal Stacks and Ad-libs]]
 - 🎬 *From video:* AlterBoy's pitch-up/formant-down move works as well on a texture/sample-style vocal chop as it does on a lead vocal — same recipe, different musical role.
 
@@ -35,11 +45,14 @@ Three electric-piano/synth layers stack into one chord bed (two separate Lounge 
 
 1. **Bounce down:** 2 vocal stems → 1 stem; 3 keys layers → 1 stem — explicitly to make reversing/chopping/stretching easier downstream. → [[Layering and Stacking]]
 2. **Vocal bus:** new mixer channel → heavy EQ cut (a lot of both highs AND lows) → reverb → **tremolo panning side to side** ([[Ghz Trem Control 3]]).
-- 🎬 *From video:* "if you're sampling a '90s R&B record, you're going to have to cut loads of the highs out and loads of the lows out" — the explicit reasoning behind the vocal bus's heavy dual-end EQ cut. → [[EQ]], [[Sampling and Sound Selection]]
+- 🎬 *From video:* "if you're sampling a '90s R&B record, you're going to have to cut loads of the highs out and loads of the lows out" — the explicit reasoning behind the vocal bus's heavy dual-end EQ cut.
+  - → [[EQ]], [[Sampling and Sound Selection]]
 
 ## 4. Tempo — write slow, stretch up
 
-- Written and arranged at **80 BPM** (near the felt tempo of the "Always Forever" reference), then both keys and vocal clips switched to **Stretch/Warp mode** and the project tempo bumped to **135 BPM** once the arrangement was locked. Stated payoff: makes it easier to get a good drum bounce once the bed is already living in the faster pocket. → [[Rhythm and Groove]]
+- Written and arranged at **80 BPM** (near the felt tempo of the "Always Forever" reference), then both keys and vocal clips switched to **Stretch/Warp mode** and the project tempo bumped to **135 BPM** once the arrangement was locked.
+  - Stated payoff: makes it easier to get a good drum bounce once the bed is already living in the faster pocket.
+  - → [[Rhythm and Groove]]
 
 ## 5. Drums
 

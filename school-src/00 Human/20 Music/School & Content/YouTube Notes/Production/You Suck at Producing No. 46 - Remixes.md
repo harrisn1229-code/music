@@ -20,7 +20,10 @@ briefed: backlog
 
 ## Synopsis
 
-A short (3:05) entry in the numbered "You Suck at Producing" shorts series, titled "Remixes." Two independent transcription passes (YouTube captions and a local Whisper pass) both came back essentially empty of host narration — each only picked up a handful of words of sung lyrics from a remix example playing in the video, not commentary. That strongly suggests this episode is mostly a montage of remix audio examples with little or no spoken teaching content, in contrast to the channel's usual talk-through-the-screen format. No concrete technique could be reliably extracted from the available transcript data.
+- A short (3:05) entry in the numbered "You Suck at Producing" shorts series, titled "Remixes."
+  - Two independent transcription passes (YouTube captions and a local Whisper pass) both came back essentially empty of host narration — each only picked up a handful of words of sung lyrics from a remix example playing in the video, not commentary.
+  - That strongly suggests this episode is mostly a montage of remix audio examples with little or no spoken teaching content, in contrast to the channel's usual talk-through-the-screen format.
+  - No concrete technique could be reliably extracted from the available transcript data.
 
 ## Techniques
 

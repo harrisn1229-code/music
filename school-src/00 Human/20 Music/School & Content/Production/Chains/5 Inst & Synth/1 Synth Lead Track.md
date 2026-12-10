@@ -24,12 +24,16 @@ tags: [chain, synth, track]
 - **[[DUNE 3]]** — festival supersaws (the unison engine is the point, 8–16 voices). → [[DUNE 3 — Festival Supersaw Lead]]
 - **[[Massive]]** — growly 2010s character. · **[[Drift]] / [[Model 84 Polyphonic Synthesizer]]** — warm analog mono (synthwave/indie; Model 84 chorus = instant vintage width). · **[[Omnisphere]]** — hybrid/organic texture leads.
 - Universal patch rules: vibrato via mod-wheel LFO (not baked in), attack 0–10 ms, release short enough not to smear, **kill sub content below ~100 Hz at the patch**.
-- 🎬 **No VST for the target hardware? Substitute a one-shot sample kit and keep it unquantized** — Mike Dean's Moog Matriarch leads (no VST exists) sourced from a producer one-shot kit instead, played back completely off the grid on purpose. → [[Sound Selection Guide]], [[Sampling and Sound Selection]], [[Rhythm and Groove]] — loner, [mike dean's secret 'astroworld' synth techniques!?](https://www.youtube.com/watch?v=2bJGXDlSFdY)
+- 🎬 **No VST for the target hardware? Substitute a one-shot sample kit and keep it unquantized** — Mike Dean's Moog Matriarch leads (no VST exists) sourced from a producer one-shot kit instead, played back completely off the grid on purpose.
+  - → [[Sound Selection Guide]], [[Sampling and Sound Selection]], [[Rhythm and Groove]] — loner, [mike dean's secret 'astroworld' synth techniques!?](https://www.youtube.com/watch?v=2bJGXDlSFdY)
 - 🎬 **Pick oscillators whose harmonic content fits the key** — a major-harmonic voice sits where a clashing square wouldn't — Disclosure, [Higher Than Ever Before](https://youtu.be/9XkHSronZck). Pre-highlight favorite patches before the session ([[Sound Palette]]).
 
 ## 2 — Programming Best Practice
 
-- 🎬 **Keep the foundation thin and mono, on purpose, to leave room for the vocal** — where "typically people use big, rich sounds," a deliberately thin, simple, **mono** patch (bass + lead synth both in mono) leaves more frequency and stereo headroom for the voice to sit in; a new synth entering later gets staggered a bar early and hard-panned to introduce width — see [[Width and Stereo]] for the pan-timing half of the move. → [[Width and Stereo]] — loner, [James Blake's production tricks are GAMECHANGING!?](https://www.youtube.com/watch?v=9FX7p23hSlc)
+- 🎬 **Keep the foundation thin and mono, on purpose, to leave room for the vocal**
+  - Where "typically people use big, rich sounds," a deliberately thin, simple, **mono** patch (bass + lead synth both in mono) leaves more frequency and stereo headroom for the voice to sit in
+  - a new synth entering later gets staggered a bar early and hard-panned to introduce width — see [[Width and Stereo]] for the pan-timing half of the move.
+  - → [[Width and Stereo]] — loner, [James Blake's production tricks are GAMECHANGING!?](https://www.youtube.com/watch?v=9FX7p23hSlc)
 - 🎬 **Two-synth morph** — layer a **smooth synth + a raspy one on the same MIDI** and fade the filter so one *becomes* the other across the phrase (clean Diva/Juno → filter-distorted MS-20) — Disclosure, [NO CAP](https://youtu.be/kz5dmb3QdI8).
 - 🎬 **Velocity → filter, not volume** — expression via cutoff mapping (the Poly6 move) — Disclosure, [Howard Is Here](https://youtu.be/gCfU5Cq9WU4).
 - 🎬 **~10 automation lanes on one synth** (release, EQ builds, verb/delay builds) bring a line to life; in dense sections layer several synths each panned/automated *slightly* differently so nothing loops identically — Disclosure, [Howard Is Here](https://youtu.be/gCfU5Cq9WU4) → [[Automation]].
@@ -79,7 +83,9 @@ Routing: **Synth Lead → [[2 Inst-Synth Group|Inst-Synth Group]] → [[3 Inst-S
 
 ## From videos
 
-- **A thin, mono foundation (bass + lead synth both in mono) is used specifically to leave room for the vocal, with new elements staggered a bar early and panned to build width once room is needed** — see the inline 🎬 note in §2 above. → [[Width and Stereo]] — loner, [James Blake's production tricks are GAMECHANGING!?](https://www.youtube.com/watch?v=9FX7p23hSlc)
+- **A thin, mono foundation (bass + lead synth both in mono) is used specifically to leave room for the vocal, with new elements staggered a bar early and panned to build width once room is needed**
+  - See the inline 🎬 note in §2 above.
+  - → [[Width and Stereo]] — loner, [James Blake's production tricks are GAMECHANGING!?](https://www.youtube.com/watch?v=9FX7p23hSlc)
 
 ## Sources
 

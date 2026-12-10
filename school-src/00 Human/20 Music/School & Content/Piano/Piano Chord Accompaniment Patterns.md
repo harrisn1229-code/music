@@ -12,14 +12,18 @@ source: video-derived (see From videos)
 
 # Piano Chord Accompaniment Patterns
 
-Part of [[Music Theory]]. A catalog of figurations/patterns for turning a chord progression into an actual piano part — this is the "how do I actually play these chords" question that sits underneath [[Chord Progressions]]. Any pattern here can be applied to any progression; picking the right one is a mix/arrangement decision (how much rhythmic energy, how much space to leave for other instruments) as much as a theory one.
+Part of [[Music Theory]]. A catalog of figurations that turn a chord progression into a piano part. It answers "how do I actually play these chords?", the question under [[Chord Progressions]].
+
+- **Any pattern fits any progression.**
+- **Choosing is an arrangement call:** how much rhythmic energy, and how much space to leave for other instruments.
 
 ## The patterns
 
 1. **Held chords** — just sustain each chord for its full duration, no rhythm added. Provides a harmonic bed without competing with the melody. *Take Me to Church* (Hozier).
 2. **Quarter-note pulse** — right hand restates the chord 4×/bar, left hand plays the root once per bar. Simple, steady, supportive. *Sign of the Times* (Harry Styles).
 3. **Eighth-note left hand under a quarter-note right hand** — left hand doubles to 2 hits per right-hand hit, adding drive/forward motion. *The Scientist* (Coldplay).
-4. **Top-bottom pattern** — play the chord's top notes first, then the root alone, alternating. *Don't Look Back in Anger* (Oasis) — itself borrowed (same pattern, same chords) from *Imagine* (John Lennon); note-for-real: **patterns aren't owned** — reusing one with a different chord progression is standard practice, not plagiarism.
+4. **Top-bottom pattern** — play the chord's top notes first, then the root alone, alternating. *Don't Look Back in Anger* (Oasis), which borrows the same pattern and chords from *Imagine* (John Lennon).
+   - **Patterns aren't owned.** Reusing one under a different progression is standard practice, not plagiarism.
 5. **Arpeggio, up-and-down** — play a chord's notes low→high→low instead of together. *Someone Like You* (Adele).
 6. **Arpeggio, up only** — Beethoven's *Moonlight Sonata*.
 7. **Arpeggio, down only** — *Clocks* (Coldplay); notably varies the pattern (down twice, then down only halfway) right before a chord change, showing the base idea can be interrupted/varied rather than run mechanically.
@@ -36,7 +40,12 @@ Part of [[Music Theory]]. A catalog of figurations/patterns for turning a chord 
 
 ## Arranging principle: find your spectral space
 
-When playing alongside other instruments (guitar, bass, vocal), think about which register each instrument is likely to occupy and choose a piano register/pattern that doesn't collide with them — bass owns the low end, guitar (especially open chords) tends to sit in the mid-range, vocals sit in their own range. Playing higher and lighter (as in pattern 17 above) is a common way for piano to carve out its own space in a dense early-rock-and-roll-style arrangement rather than competing for the same sonic real estate.
+Alongside other instruments, pick a register and pattern that doesn't collide with theirs.
+
+- **Bass** — owns the low end.
+- **Guitar** (especially open chords) — sits in the mid-range.
+- **Vocals** — sit in their own range.
+- **Piano's move** — play higher and lighter (pattern 17) to carve out its own space in a dense arrangement.
 
 ## Related
 

@@ -19,7 +19,8 @@ tags: [yt-note, music, production, width, stereo, haas]
 📺 [Watch on YouTube](https://www.youtube.com/watch?v=zjRTE41iu7s)
 
 ## Synopsis
-A first-principles explainer of the Haas effect and why the "duplicate it and hard-pan both copies" instinct doesn't actually widen anything on its own — then three concrete ways to get real width from one mono source: offsetting one panned copy in *time* (via Ableton's per-track delay preference, not a delay device), detuning one copy slightly in *pitch*, and modulating a delay device's time with an LFO for an evolving, phasey width. Ties all three back to the shared underlying mechanism — a slightly-altered copy of the same sound — that also powers reverb, chorus, phaser, and flanger.
+- A first-principles explainer of the Haas effect and why the "duplicate it and hard-pan both copies" instinct doesn't actually widen anything on its own — then three concrete ways to get real width from one mono source: offsetting one panned copy in *time* (via Ableton's per-track delay preference, not a delay device), detuning one copy slightly in *pitch*, and modulating a delay device's time with an LFO for an evolving, phasey width.
+  - Ties all three back to the shared underlying mechanism — a slightly-altered copy of the same sound — that also powers reverb, chorus, phaser, and flanger.
 
 ## Techniques
 - **Duplicate + hard-pan-both-sides alone does NOT widen a mono sound** — grouping two identical copies and panning one hard left, one hard right sounds virtually identical to the mono original, because both copies still reach both ears at exactly the same time; there's no actual difference for the ear to perceive. Width requires the two copies to differ — in time or in pitch — not just in pan position. → [[Width and Stereo]]

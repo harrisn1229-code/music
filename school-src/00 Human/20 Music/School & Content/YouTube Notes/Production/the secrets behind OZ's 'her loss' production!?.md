@@ -19,7 +19,9 @@ briefed: backlog
 
 ## Synopsis
 
-A short breakdown of the dark-synth trap style Ozzy (with Elias) uses on Drake & 21 Savage's *Her Loss* — analyzed through "No BS" but referencing "pop star" and "Rich Flex"/"3am on Glenwood" — followed by a from-scratch soulful-sample build and two ways to flip that sample into different beats. Two distinct halves: (1) recreating Ozzy's dark synth-melody + drum recipe, and (2) building and chopping a vintage-sounding sample the way you'd need to for the label's Soulful/boom-bap-leaning cuts. Auto-generated captions are reasonably clean for the spoken narration but garble a couple of plugin/preset names (flagged inline below) — treat those as low confidence.
+- A short breakdown of the dark-synth trap style Ozzy (with Elias) uses on Drake & 21 Savage's *Her Loss* — analyzed through "No BS" but referencing "pop star" and "Rich Flex"/"3am on Glenwood" — followed by a from-scratch soulful-sample build and two ways to flip that sample into different beats.
+  - Two distinct halves: (1) recreating Ozzy's dark synth-melody + drum recipe, and (2) building and chopping a vintage-sounding sample the way you'd need to for the label's Soulful/boom-bap-leaning cuts.
+  - Auto-generated captions are reasonably clean for the spoken narration but garble a couple of plugin/preset names (flagged inline below) — treat those as low confidence.
 
 ## Techniques
 

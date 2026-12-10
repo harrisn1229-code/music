@@ -173,9 +173,14 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q15.** **The dominant-7th tonic · the blues scale over everything · the circling form**
 > *Rubric (5):* names three consequences (2) · shows the connection for at least two of them (2) · frames all three as following from the same premise rather than as separate facts (1)
-> Because there's no functional grammar in play, the tonic chord doesn't need to be a stable triad — it can be a dominant 7th and simply sit there, since nothing is obliged to resolve. Because the scale isn't derived from the chords, one scale can be laid over all three of them and the resulting clashes aren't derivation errors. And because no chord in the form is a genuine point of arrival, the twelve bars circle rather than close, which is why they need a turnaround to hand the form back to bar 1. One premise, three consequences.
+> **Premise:** there is no functional grammar in play. Three consequences:
+> **1.** The tonic can be a dominant 7th and just sit there, since nothing must resolve.
+> **2.** One scale can be laid over all three chords, and the clashes aren't derivation errors.
+> **3.** No chord is a real arrival, so the twelve bars circle rather than close and need a turnaround back to bar 1.
 >
 > **Q16.** **They've correctly identified the clash and wrongly assumed the framework that makes it an error**
 > *Rubric (5):* says the semitone collision between ♭3 and ♮3 is real and correctly heard (2) · says functional harmony is the wrong framework to judge blues by (2) · says the friction is the intended sound rather than a mistake (1)
-> They're not hearing things — the ♭3 genuinely sits a semitone from the chord's major 3rd, and inside functional harmony that's a dissonance wanting resolution. What they're missing is that the framework doesn't apply. Blues doesn't derive its scale from its chords, so there's no rule being broken, and the grind between the two thirds is the sound the idiom is built to produce rather than a byproduct to be cleaned up. Add that players bend between the two pitches deliberately, and the "wrong note" turns out to be the most characteristic thing in the solo.
+> **They hear correctly:** the ♭3 sits a semitone from the chord's major 3rd, a dissonance in functional harmony.
+> **What they miss:** blues doesn't derive its scale from its chords, so no rule is broken. The grind is the sound the idiom is built for.
+> **Bends:** players bend between the two pitches on purpose, so the "wrong note" is the most characteristic thing in the solo.
 ## ✅ End of test

@@ -8,7 +8,15 @@ music_enriched: true
 
 # Root-to-Root Scale-Form Mapping Method
 
-Part of [[Guitar Positions]]. Jared Borkowski's (Sound Guitar Lessons With Jared) standard method for internalizing **any** scale's five positional shapes across the neck — he states he applies this identical method to every scale type in his channel's ongoing position-mapping series (major scale, natural minor, pentatonic, blues scales, harmonic minor, and an announced upcoming melodic minor entry), so this page is the reusable method extracted once rather than re-documented per scale. **Distinct system from this vault's own fret-span [[Guitar Positions|Position 01–12]] pages** — Jared's "five scale forms/positions" are five shapes anchored to a scale's own recurring root pattern (loosely related to, but not identified by him as, the CAGED system — see caveat below), not the vault's 12 fixed fret-span zones; also distinct from [[CAGE System Scale Shapes]]'s five *chord-shape*-anchored positions (C-A-G-E-D grips). Three different position-numbering conventions can all describe the same stretch of fretboard — check which system a given note/video is using before cross-referencing.
+**What it is** — Jared Borkowski's (Sound Guitar Lessons With Jared) method for internalising the **five positional shapes of any scale**. Part of [[Guitar Positions]].
+**Scales** — he uses it for every scale in his position-mapping series: major, natural minor, pentatonic, blues, harmonic minor, and melodic minor to come. This note holds the method once.
+
+**Three position systems — check which one a note uses**
+- **[[Guitar Positions|Position 01–12]]** — this vault's 12 fixed fret-span zones.
+- **Jared's five scale forms** — five shapes anchored to the scale's own recurring root pattern. Loosely related to CAGED; he doesn't identify them as CAGED.
+- **[[CAGE System Scale Shapes]]** — five positions anchored to chord shapes (C-A-G-E-D grips).
+
+All three can describe the same stretch of fretboard.
 
 ## The method
 For each of the five scale-form shapes in turn:

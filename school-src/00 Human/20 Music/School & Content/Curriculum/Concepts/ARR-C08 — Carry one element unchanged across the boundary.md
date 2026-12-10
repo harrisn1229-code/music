@@ -12,11 +12,16 @@ lesson: 3
 **Q.** Two sections either side of a transition sound very different. What stops it reading as an abrupt cut?
 
 > [!question]- Answer
-> Keep **one recognisable element** — a melodic motif, a signature sound — playing continuously and unchanged straight through the boundary. It gives the listener something to hold while everything else changes underneath. The complementary device on the same axis: a theme restated later **in a new key** reads as development rather than repetition, so a returning idea can feel like it's moved without a full modulation plan.
+> Keep **one recognisable element** (a melodic motif or signature sound) playing continuously and unchanged through the boundary.
+>
+> It gives the listener something to hold while everything else changes.
+>
+> Related device: a theme restated **in a new key** reads as development, not repetition — it feels moved without a full modulation plan.
 
 ## Why it matters
 
-Connective tissue is a separate job from contrast, and the two are easy to confuse. Maximum contrast plus one constant thread beats moderate contrast everywhere.
+- Connective tissue is a separate job from contrast.
+- Maximum contrast plus one constant thread beats moderate contrast everywhere.
 
 ## Drill
 

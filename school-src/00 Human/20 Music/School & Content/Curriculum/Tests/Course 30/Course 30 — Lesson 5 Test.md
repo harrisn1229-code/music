@@ -127,5 +127,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q10.** **Both are solved by dividing register and role, and neither is solved by writing better parts**
 > *Rubric (5):* identifies the shared problem — two harmony parts in the same register and rhythmic space read as clutter (2) · names division by register and role as the shared solution (1) · gives at least one real difference between the live and recorded cases (2)
-> In both cases the failure is the same: two harmony voices occupying the same register and the same rhythmic space cancel each other out, and no amount of quality in either part fixes it. The solution is the same too — decide who owns which register, which rhythmic role and which moments, then hold to it. What differs is the negotiation. Live, it is real time and social: the roles get called at the top of the tune, and if they were not, someone has to lay out or track the other player's register on the fly, with laying out always available. On a recording nothing is real time, so the division is arranging: one triad vocabulary spread over different string groups, positions and tones, and any part that crowds another can simply be re-voiced or removed. The live version needs an agreement; the recorded version needs a plan.
+> **Same failure in both:** two harmony voices in the same register and rhythmic space cancel each other, and quality in either part doesn't fix it.
+> **Same solution:** decide who owns which register, rhythmic role and moments, then hold to it.
+> **Live:** real time and social. Roles are called at the top of the tune. If not, someone lays out or tracks the other's register on the fly (laying out is always available).
+> **Recording:** nothing is real time, so the division is arranging. One triad vocabulary over different string groups, positions and tones; any crowding part can be re-voiced or removed.
+> **Live needs an agreement; recorded needs a plan.**
 ## ✅ End of test

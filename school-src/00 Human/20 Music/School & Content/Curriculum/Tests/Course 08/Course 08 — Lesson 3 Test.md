@@ -127,7 +127,10 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q6.** **Strip everything back right before the chorus so it arrives against space, not against a wall**
 > *Rubric (5):* describes subtraction immediately before the chorus rather than a build into it (2) · says the chorus then arrives against space (1) · says the drop is the arrival in loop-based production, so subtraction beforehand creates the contrast a build would spend early (2)
-> Building and stripping are both ways of making the chorus feel like an event, and they work on the same principle from opposite directions — what matters is the size of the change at the boundary, not the absolute energy either side of it. In loop-based production the section after the boundary is usually the loudest and densest thing in the track, so climbing into it leaves nowhere to go: the verse ends near the ceiling and the chorus can only match it. Emptying the bar or two before the drop widens the gap for free. It also agrees with how the genre is already listened to, where the moment of arrival is the point and everything before it is preparation.
+> **Same principle, opposite directions:** what matters is the size of the change at the boundary, not the absolute energy on either side.
+> **Climbing into a chorus:** in loop-based production the chorus is usually the loudest, densest section, so the verse already near the ceiling leaves it nowhere to go.
+> **Emptying the bar or two before the drop** widens the gap for free.
+> **Fits the genre:** arrival is the point and everything before it is preparation.
 >
 > **Q7.** **Repetition · rhythmic distinctiveness · singable range with clear contour — repetition outranks everything**
 > A hook has to come back, and be short enough to hold after a single pass. If it can't be sung back it isn't a hook at all.
@@ -146,6 +149,10 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q12.** **Change the rhythm first and stop as soon as it works — usually before step three**
 > *Rubric (5):* runs the steps in order, starting with rhythm and stopping at the first fix that solves it (2) · explains that the order encodes which fix pays off most, so working down it is cheaper than trying everything (2) · notes that the list without the order would send you to pitch first, which is the common mistake (1)
-> With twenty minutes the order is the whole method. Start by rewriting only the rhythm — displace notes off the beat, vary the note values, leave a rest where the line currently runs straight through — and play it back before touching a single pitch. If that fixes it, you're finished and the melody you already had turns out to have been fine. If not, widen the line next: one real leap, a top note higher than anything it has reached so far. Only then start moving landing notes onto 9ths and 7ths. The ranking is the answer because everyone already knows the list. What's hard to know is that rhythm outranks pitch by a wide margin, and that knowing it saves you the hour usually spent auditioning better notes for a line whose problem was never which notes it used.
+> **Order is the method:**
+> **1.** Rewrite only the rhythm (displace notes, vary values, add a rest) and play it back before touching a pitch. If it works, the melody was fine.
+> **2.** Widen the line: one real leap, a top note higher than any so far.
+> **3.** Only then move landing notes onto 9ths and 7ths.
+> **Why the ranking is the answer:** everyone knows the list; the hard fact is that rhythm outranks pitch, and that saves the hour spent auditioning better notes.
 
 ## ✅ End of test

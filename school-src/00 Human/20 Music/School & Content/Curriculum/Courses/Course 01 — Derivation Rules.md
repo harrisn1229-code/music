@@ -84,7 +84,9 @@ Key signatures, intervals and enharmonics as **rules you can apply to any key**,
 **The material**
 - Three rules that turn interval questions from recall into arithmetic.
 - **[[FND-C05 — Interval inversion|Inversion]]** — flip an interval and the numbers sum to 9 while the quality flips: major↔minor, augmented↔diminished, perfect stays perfect. A major 3rd inverts to a minor 6th, and 3 + 6 = 9. Derivable under pressure, which is the point.
-- **[[FND-C06 — Interval quality names|Quality is not optional]]** — it's easy to name intervals by number alone and never say major or minor, because C→F is unambiguous either way. The cost lands in ear training, where "a 3rd" with no quality attached is half an answer. Number tells you *how far*; quality tells you *which colour*.
+- **[[FND-C06 — Interval quality names|Quality is not optional]]**
+  - Number says **how far**; quality says **which colour**.
+  - C→F is unambiguous either way, so it's easy to skip quality. It costs you in ear training: "a 3rd" with no quality is half an answer.
 - **[[FND-C07 — Letter distance decides the interval number|Letter distance decides the number]]** — C→A♯ *sounds* like a minor 7th and *is* an augmented 6th, because C D E F G A spans six letters. Count letters first, then fix the quality.
 - That last rule is the one that unlocks chord spelling. It's why a diminished 7th is spelled G B♭ D♭ F♭ and not with an E: the chord needs four alternating letters, and E would break the pattern.
 
@@ -97,9 +99,9 @@ Key signatures, intervals and enharmonics as **rules you can apply to any key**,
 - [ ] **Review** — invert M3, m6, P5, M2, m7. Then name C→F♯, C→G♭, D→B, A→F, and for each say *why* the number is what it is.
 - [ ] **Technique** (~5 min) — [[Interval Ladder]] · guitar · 60→120 bpm. Minor 2nd to the octave, one string then across strings — the same intervals under the hand instead of on paper.
 - [ ] **Apply** (~15 min) — take the opening vocal line of [[🎵 THE BEATLES - In My Life]] and label every leap by number **and** quality. For each leap:
-  1. Play the two notes of the leap **in the order the melody actually goes** — ascending leaps play low-to-high, descending leaps play high-to-low. Direction doesn't change what the interval is; "bottom note" and "top note" are about which pitch is lower/higher, not which one you play first. To name it, always sort the two by pitch: whichever is lower is the bottom note for the shortcut in [[FND-C06 — Interval quality names]], regardless of play order.
-  2. **Build the inversion**: take the bottom note (by pitch, not play order) and move it up one octave (12 frets on the same string, or the same pitch class an octave up on a different string) so it now sits *above* the original top note. The original top note is now the bottom note of a new interval.
-  3. Play that new pair **ascending — low to high** (the original top note, then the original bottom note an octave up). This step doesn't follow the melody's direction from step 1; it's a fresh drill on the new interval, and ascending is just the clearest way to hear it. Name it — number and quality.
+  1. Play the two notes **in the order the melody goes** (up = low→high, down = high→low). To name the interval, sort by pitch: the lower note is the bottom note for the shortcut in [[FND-C06 — Interval quality names]], whatever the play order.
+  2. **Build the inversion**: move the bottom note (by pitch) up one octave, so it sits *above* the original top note. The original top note is now the bottom of a new interval. (Same string 12 frets up, or the same pitch class an octave up on another string.)
+  3. Play the new pair **ascending, low → high** (original top note, then original bottom note an octave up), whatever the melody's direction. It's a fresh drill; ascending is just clearest to hear. Name it by number and quality.
   4. Check: the two interval numbers add up to 9 (2nd↔7th, 3rd↔6th, 4th↔5th), and the quality flipped per [[FND-C05 — Interval inversion]] (major↔minor, augmented↔diminished; perfect stays perfect).
   Worked example: G up to B is a major 3rd. Move the G up an octave — now B sits on the bottom, G on top. B up to G is a minor 6th. 3 + 6 = 9, major flipped to minor. That's the check, every time.
 - [ ] **Test** — [[Course 01 — Lesson 3 Test]]

@@ -12,17 +12,24 @@ tags: [chain, guitar, style, sampling, vintage, latin, loner]
 
 # Prof Jam Trouble Now Sample Chain
 
-**Reference/vibe:** a from-scratch "vintage Mexican/Latin" guitar sample, built in 2019 and sold in a sample pack with no idea it would ever be used — years later it turned up, unknown to its maker, as the core of "Trouble Now" by Prof Jam & Benji Price, which went platinum in Portugal. Reverse-engineered from a loner (YouTube) breakdown, [how i made the sample that got me a platinum song!?](https://www.youtube.com/watch?v=6aHjhniTOnk). Companion to [[Kendrick Lamar Soul Sample Chain]] (same channel, same "doubled melodic layer + vocal-chop + synth-bass" shape) and [[Dez Wright Guitar Sample Chain]] (same "write chords → color chain" guitar-sample method) — this build is the simplest/most compact of the three, and the only one with a confirmed real-world commercial outcome.
+- **Reference/vibe:** a from-scratch "vintage Mexican/Latin" guitar sample, built in 2019 and sold in a sample pack with no idea it would ever be used
+- Years later it turned up, unknown to its maker, as the core of "Trouble Now" by Prof Jam & Benji Price, which went platinum in Portugal.
+- Reverse-engineered from a loner (YouTube) breakdown, [how i made the sample that got me a platinum song!?](https://www.youtube.com/watch?v=6aHjhniTOnk).
+- Companion to [[Kendrick Lamar Soul Sample Chain]] (same channel, same "doubled melodic layer + vocal-chop + synth-bass" shape) and [[Dez Wright Guitar Sample Chain]] (same "write chords → color chain" guitar-sample method)
+- This build is the simplest/most compact of the three, and the only one with a confirmed real-world commercial outcome.
 
 ## Chain overview
 
-Five elements: a nylon-guitar chord bed, a piano doubling the exact same chords through a near-identical processing chain, a vocal chop reused twice (different notes each time) as the arrangement's switch-up device, a synth bass that enters only at that switch-up, and a barely-there percussion texture layer. The build's two biggest reusable ideas: **doubling a melodic part on a second instrument through an almost-identical processing chain** (rather than one part carrying the whole harmonic weight), and **reusing one fully-processed vocal-chop chain twice with different notes** instead of building a second vocal sound for the arrangement's switch-up.
+- Five elements: a nylon-guitar chord bed, a piano doubling the exact same chords through a near-identical processing chain, a vocal chop reused twice (different notes each time) as the arrangement's switch-up device, a synth bass that enters only at that switch-up, and a barely-there percussion texture layer.
+- The build's two biggest reusable ideas: **doubling a melodic part on a second instrument through an almost-identical processing chain** (rather than one part carrying the whole harmonic weight), and **reusing one fully-processed vocal-chop chain twice with different notes** instead of building a second vocal sound for the arrangement's switch-up.
 
 ## 1. Guitar — nylon-string chord progression
 
 - **Instrument:** a nylon-string guitar VST (original source, "Evolution Nylon Strings," discontinued/uninstalled; current substitute unresolved in auto-captions — "the elephant of nylon guitar"). Committing to nylon over steel-string/electric sets the track's vintage-Latin identity before any processing touches it.
 - **Chords:** **C♯m (i, D♯ added a semitone above the E for tension) → C♯m (i, identical shape re-voiced two octaves up) → F♯m (iv) → G♯ major (V)** — full theory writeup: [[Chord Progressions]], [[Chord Inversions]].
-- **Realism layer:** extra connective notes added on top of the base progression, PLUS deliberately uneven strum timing within a chord (e.g. the D♯ note hitting fractionally before the other two notes) — "that's what's making it sound really realistic," not the notes/velocities alone. → [[Pocket and Microtiming]]
+- **Realism layer:**
+  - Extra connective notes added on top of the base progression, PLUS deliberately uneven strum timing within a chord (e.g. the D♯ note hitting fractionally before the other two notes) — "that's what's making it sound really realistic," not the notes/velocities alone.
+  - → [[Pocket and Microtiming]]
 - 🎬 *From video:* stagger a chord's note-on times by a few ms instead of triggering every note simultaneously — a concrete, transferable humanization move beyond MIDI velocity randomization.
 
 ## 2. Guitar FX chain
@@ -44,7 +51,8 @@ Five elements: a nylon-guitar chord bed, a piano doubling the exact same chords 
 
 - **Source:** a hook sample from Output Arcade (2019; producer now prefers Splice or his own vocals for this role — see [[Plugin Wishlist]]).
 - **Chain:** [[Little AlterBoy]], "Double Rainbow" preset — pitch shifted all the way up, formant brought all the way down, filtered (cut high end, cut low end), a heavier reverb than the guitar/piano chains got, and a tremolo control panning the result hard side-to-side.
-- 🎬 *From video:* the SAME processed chain/preset is reused later in the song for a late arrangement switch-up — just different notes, not a new sound — paired with removing some of the guitar's notes in that section to make room. → [[Arrangement and Song Form]], [[Ear Candy and Hiding Synths]]
+- 🎬 *From video:* the SAME processed chain/preset is reused later in the song for a late arrangement switch-up — just different notes, not a new sound — paired with removing some of the guitar's notes in that section to make room.
+  - → [[Arrangement and Song Form]], [[Ear Candy and Hiding Synths]]
 
 ## 5. Synth bass — late entrance
 
@@ -58,7 +66,8 @@ Five elements: a nylon-guitar chord bed, a piano doubling the exact same chords 
 
 ## 7. Arrangement
 
-- Start with every element EXCEPT the piano → bring the piano in partway through for a lift/sense of movement → slow the whole thing down toward the end, leaning on the vocal-chop switch-up + synth bass as the closing texture. → [[Arrangement and Song Form]]
+- Start with every element EXCEPT the piano → bring the piano in partway through for a lift/sense of movement → slow the whole thing down toward the end, leaning on the vocal-chop switch-up + synth bass as the closing texture.
+  - → [[Arrangement and Song Form]]
 
 ## 8. Master bus
 
@@ -74,6 +83,7 @@ Five elements: a nylon-guitar chord bed, a piano doubling the exact same chords 
 
 - No exact settings (reverb decay, EQ frequencies/gains, "Master Vintage" preset parameters, Pro-C2 ratio/threshold) were given on screen beyond the qualitative descriptions above — treat every device's setting as a starting point to dial in by ear.
 - The "Reels" plugin identification is medium-confidence (auto-caption garble); [[RC-20 Retro Color]] was considered and ruled out (no "Reels" module in its documented manual) in favor of AudioThing Reels, already logged separately on [[Plugin Wishlist]] from another video.
-- This is the only chain in this vault reverse-engineered from a video with a confirmed real-world commercial outcome (a platinum single) — the producer's own framing of the video is as much "put your samples out there, you never know" as it is a technical breakdown.
+- This is the only chain in this vault reverse-engineered from a video with a confirmed real-world commercial outcome (a platinum single)
+  - The producer's own framing of the video is as much "put your samples out there, you never know" as it is a technical breakdown.
 
 **Sources:** loner — [how i made the sample that got me a platinum song!?](https://www.youtube.com/watch?v=6aHjhniTOnk) (00:06:45, 2022-05-12) · full note: [[loner - how i made the sample that got me a platinum song!?]]

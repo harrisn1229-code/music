@@ -107,7 +107,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q3.** **Guide tones and tritone substitution — both are built out of the 7th**
 > *Rubric (5):* names guide tones and says the 3rd/7th pair cannot exist without a 7th (2) · names tritone substitution and says the shared tritone only exists in a dominant 7th (2) · says a triad reading is wrong rather than simplified (1)
-> Guide tones are the 3rd and the 7th; drop the 7th and half the pair is gone, along with the voice leading that runs on it. Tritone substitution works because two dominants a tritone apart share the same tritone, and a triad has no tritone to share. Sevenths are the baseline the rest of the subject assumes, so reading a chart as triads does not give you a rough version of jazz harmony — it gives you a different harmony that the rules do not describe.
+> **Guide tones are the 3rd and 7th.** Drop the 7th and half the pair goes, with the voice leading that runs on it.
+> **Tritone substitution** works because two dominants a tritone apart share a tritone. A triad has none.
+> **Sevenths are the baseline** the subject assumes. Reading a chart as triads gives a different harmony, not a rough version of jazz.
 >
 > **Q4.** **Dm7 – G7 – Cmaj7**
 > *Also accepted:* Dm7 G7 Cmaj7 · Dmin7 G7 Cmaj7
@@ -129,5 +131,7 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q10.** **Unresolved ii–Vs — a chain of them implies keys it never confirms**
 > *Rubric (5):* identifies unresolved ii–Vs as the likely cause (2) · says the implied I never arrives, so no new key is confirmed (2) · names a check — whether a tonic is actually reached and cadenced on (1)
-> A ii–V points at a I whether or not the I shows up, so a chart full of ii–Vs looks like a chart full of key centres. What makes a key change real is arriving at a tonic and confirming it, and a bebop head typically does neither — each ii–V hands straight over to the next. The check is to mark every implied I and see which ones actually sound and get cadenced on. Usually one does, at the end, and everything before it was motion rather than modulation.
+> **A ii–V points at a I** whether or not it arrives, so a chart of ii–Vs looks like many key centres.
+> **A real key change** needs arriving at a tonic and confirming it. A bebop head typically does neither: each ii–V hands straight to the next.
+> **Check:** mark every implied I and see which actually sound and get cadenced on. Usually one, at the end. Everything before was motion, not modulation.
 ## ✅ End of test

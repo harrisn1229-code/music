@@ -19,11 +19,15 @@ briefed: backlog
 
 ## Synopsis
 
-Part 2 of the [[How to Write Advanced MIDI Basslines (Part 1) - Essential Knowledge|3-part series]] (→ [[Techniques for Complex Funky Lines - Advanced MIDI Bass (Part 3)]]), same Tone/Note Choice/Groove framework applied to a much more rhythm-driven example over a simple Am–F–G progression. Where Part 1 was about connecting chords smoothly, Part 2 is almost entirely about how the bass interlocks with the kick and snare — note choice stays deliberately simple (mostly octave-jumping) so all the interest can live in the groove and the note-off timing. Two ideas carry the video: splitting a bassline into a "low melody" and a "high melody" that move independently, and treating the ends of notes as being as important as their onsets.
+- Part 2 of the [[How to Write Advanced MIDI Basslines (Part 1) - Essential Knowledge|3-part series]] (→ [[Techniques for Complex Funky Lines - Advanced MIDI Bass (Part 3)]]), same Tone/Note Choice/Groove framework applied to a much more rhythm-driven example over a simple Am–F–G progression.
+  - Where Part 1 was about connecting chords smoothly, Part 2 is almost entirely about how the bass interlocks with the kick and snare — note choice stays deliberately simple (mostly octave-jumping) so all the interest can live in the groove and the note-off timing.
+  - Two ideas carry the video: splitting a bassline into a "low melody" and a "high melody" that move independently, and treating the ends of notes as being as important as their onsets.
 
 ## Techniques
 
-- **Design the bass tone for its rhythmic role, not just for how it sounds solo.** A "fatter"/cooler-sounding preset can actively hurt a percussive groove-bass part if its attack/envelope isn't tight enough — demoed by swapping in a preset-library sound that sounds great alone but "isn't tight enough" once dropped into this groove. Decide *what job the bass is doing* (melodic vs. rhythmic/percussive) before picking the patch. → [[Bass Design]]
+- **Design the bass tone for its rhythmic role, not just for how it sounds solo.**
+  - A "fatter"/cooler-sounding preset can actively hurt a percussive groove-bass part if its attack/envelope isn't tight enough — demoed by swapping in a preset-library sound that sounds great alone but "isn't tight enough" once dropped into this groove.
+  - Decide *what job the bass is doing* (melodic vs. rhythmic/percussive) before picking the patch. → [[Bass Design]]
 - **A punchy, strong-attack bass tone functions like its own percussion instrument**, working with (not just under) the kick and snare — deliberately chosen here because the bassline's whole purpose in this example is rhythm-creation over harmonic interest.
 - **Split a bassline into a "low melody" and a "high melody" that move independently, then let them fuse into one perceived line.** Low notes track the chord roots plainly; high notes form their own sustained, slower-moving countermelody that "hangs" on a note (e.g., held on the 5th) while the low notes keep moving underneath, then resolves — described as a kind of counterpoint against the low voice even though both layers are one MIDI part.
 - **Enclosure applied to the upper "melody" layer**, same device as Part 1 but used to connect the sustained upper notes between chord changes (e.g., F→A heading toward G, G→B heading toward A).

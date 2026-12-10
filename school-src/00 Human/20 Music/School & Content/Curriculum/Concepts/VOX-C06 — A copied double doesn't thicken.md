@@ -12,11 +12,14 @@ lesson: 2
 **Q.** What's the difference between a real double and a copied-and-delayed one, and why does it matter?
 
 > [!question]- Answer
-> A **real double** is a second performance — timing, pitch and tone differ naturally, and **that variation is the thickening**. A **copy is identical**, so summing it just makes the signal louder; delay or pitch it and you get comb filtering or slapback, not width.
+> **Real double** — a second performance; timing, pitch and tone differ, and **that variation is the thickening**.
+>
+> **Copy** — identical, so it just sums louder. Delay or pitch it and you get comb filtering or slapback, not width.
 
 ## Why it matters
 
-A copied-and-pasted double is the same performance twice, so it sums like one louder track rather than two voices — the Lennon-era fix for exactly that is **ADT**. Kept as a concept because it's the reason the whole stack section works, and because [[Artificial Double Tracking (ADT)]] is the deliberate exception: a *sound*, not a substitute.
+- A copy is the same performance twice. The fix from the Lennon era is **ADT**.
+- [[Artificial Double Tracking (ADT)]] is the deliberate exception: a *sound*, not a substitute.
 
 ## Drill
 

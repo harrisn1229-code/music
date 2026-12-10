@@ -20,7 +20,9 @@ briefed: 2026-W31
 
 ## Synopsis
 
-The queue's promised deep-dive on [[Wavetable]] — substantially deepening the previous light touch-bullets on it. Covers Unison-mode instant character (Shimmer/Noise), the Matrix/MIDI tab's expressive and per-note-random modulation options (including a native per-note-randomized Wave Position/Warp that doesn't need an external Expression Control device), MPE/Push 3 XY-pad wave-position control, nuance on dragging in custom samples as wavetables (the Classic oscillator-FX mode "stretches the end" of a non-loopy imported frame), a Reese-bass sub-genre application, and a confirmed numeric example of the key-tracked envelope-loop trick from an earlier batch's video. Closes with a plug for his Gumroad preset pack.
+- The queue's promised deep-dive on [[Wavetable]] — substantially deepening the previous light touch-bullets on it.
+  - Covers Unison-mode instant character (Shimmer/Noise), the Matrix/MIDI tab's expressive and per-note-random modulation options (including a native per-note-randomized Wave Position/Warp that doesn't need an external Expression Control device), MPE/Push 3 XY-pad wave-position control, nuance on dragging in custom samples as wavetables (the Classic oscillator-FX mode "stretches the end" of a non-loopy imported frame), a Reese-bass sub-genre application, and a confirmed numeric example of the key-tracked envelope-loop trick from an earlier batch's video.
+  - Closes with a plug for his Gumroad preset pack.
 
 ## Techniques
 

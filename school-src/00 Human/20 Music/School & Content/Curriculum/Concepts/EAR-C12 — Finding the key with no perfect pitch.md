@@ -12,11 +12,18 @@ lesson: 5
 **Q.** You can hear where the music resolves but you don't know what note it is. What's the move?
 
 > [!question]- Answer
-> **Sing the note that feels like the tonic** (you don't need to know its pitch), then play **any random note** on your instrument and judge what scale degree *that* note feels like relative to what you sang. Back-calculate: "I played a G and it feels like 4, so the key is D." This single move is the one that recurs in every real-time transcription example.
+> **1.** Sing the note that feels like the tonic (no need to know its pitch).
+>
+> **2.** Play **any random note** and judge what scale degree it feels like against your sung tonic.
+>
+> **3.** Back-calculate: "I played a G and it feels like 4, so the key is D."
+>
+> This one move recurs in every real-time transcription example.
 
 ## Why it matters
 
-It removes the perfect-pitch dependency entirely — you only ever need *relative* hearing plus one reference note you can produce on demand. Backups when it's murky: the last melody note, or the bass of the most stable chord.
+- Removes the perfect-pitch dependency: you need only relative hearing plus one reference note you can produce.
+- Backups when it's murky: the last melody note, or the bass of the most stable chord.
 
 ## Drill
 

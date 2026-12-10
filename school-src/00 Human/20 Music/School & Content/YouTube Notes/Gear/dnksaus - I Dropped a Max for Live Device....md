@@ -20,7 +20,8 @@ briefed: 2026-W31
 
 ## Synopsis
 
-A quick demo of dnksaus's own new Max for Live release, **Wave LFO** — an LFO that generates its modulation shape directly from a dropped-in audio sample's waveform rather than a standard sine/saw/square shape, with Scale, a scroll position, Zoom (to isolate/loop just one portion of the waveform), Offset, Smooth, and Phase controls, plus the usual LFO sync behavior. The pitch: it's bipolar (peaks and troughs around center) where the closest owned tool, Envelope Follower, is unipolar (only rises from the bottom), and it can be scrubbed/auditioned silently without needing a live audio track feeding it. Sold on his Gumroad.
+- A quick demo of dnksaus's own new Max for Live release, **Wave LFO** — an LFO that generates its modulation shape directly from a dropped-in audio sample's waveform rather than a standard sine/saw/square shape, with Scale, a scroll position, Zoom (to isolate/loop just one portion of the waveform), Offset, Smooth, and Phase controls, plus the usual LFO sync behavior.
+  - The pitch: it's bipolar (peaks and troughs around center) where the closest owned tool, Envelope Follower, is unipolar (only rises from the bottom), and it can be scrubbed/auditioned silently without needing a live audio track feeding it. Sold on his Gumroad.
 
 ## Techniques
 

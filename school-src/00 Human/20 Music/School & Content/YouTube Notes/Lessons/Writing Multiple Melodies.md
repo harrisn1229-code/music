@@ -19,7 +19,11 @@ tags: [yt-note, music, composition, melody, arpeggiator, theory]
 
 ## Synopsis
 
-A genuinely well-structured composition lesson on writing two melodies that complement rather than compete — framed as two "children" with distinct personalities. One melody ("Roger") is written rhythm-first: a single repeated note turned into an interesting groove, with pitch variation added only afterward. The other ("Harold") is written harmony-first: long, sustained notes concentrated on the strongest scale degrees (root, fifth), with weaker scale tones used only as brief passing connectors. Closes with a genuinely useful workflow trick: turning a chord progression into a melody via a Random-style Arpeggiator, then capturing that otherwise-uneditable generative output as real, editable MIDI. This is the third video (with the earlier hyperpop and remix videos) to cover multi-melody arranging, enough to warrant a dedicated **Melody Writing** technique note.
+- A genuinely well-structured composition lesson on writing two melodies that complement rather than compete — framed as two "children" with distinct personalities.
+  - One melody ("Roger") is written rhythm-first: a single repeated note turned into an interesting groove, with pitch variation added only afterward.
+  - The other ("Harold") is written harmony-first: long, sustained notes concentrated on the strongest scale degrees (root, fifth), with weaker scale tones used only as brief passing connectors.
+  - Closes with a genuinely useful workflow trick: turning a chord progression into a melody via a Random-style Arpeggiator, then capturing that otherwise-uneditable generative output as real, editable MIDI.
+  - This is the third video (with the earlier hyperpop and remix videos) to cover multi-melody arranging, enough to warrant a dedicated **Melody Writing** technique note.
 
 ## Techniques
 

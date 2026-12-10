@@ -15,29 +15,36 @@ music_enriched: true
 
 # Speed-Burst Tension-Release Picking Drill
 
-A short-burst-then-rest alternate-picking drill, consolidated from three separate BERNTH videos that independently teach the same drill shape on different scale material — a chromatic two-string burst, a one-string 16th/16th-triplet burst, and a 7-note odd-grouping chromatic burst against a drum backing track. All three share the same core mechanism and are one drill with three worked variations, not three separate near-duplicate notes.
+**What it is** — a short burst, then a rest, in alternate picking. Three BERNTH videos teach the same shape on different material; this is one drill with three variations.
 
 ## The shared mechanism
 
-- **A brief fast burst (4-8 notes) followed by a short rest, repeated.** The comparison between the burst and the rest is the actual training signal — it teaches how little picking-attack force a fast burst needs by contrasting it against the felt relaxation of the following rest.
-- **Target tension curve is flat, not spiky.** Don't alternate between fully tense (during the burst) and fully relaxed (during the rest) — the goal is staying close to relaxed *through* the burst too, using the rest only as a comparison reference, not a recovery period.
-- **Progression: once the burst-then-rest version is controlled, remove the rests** and chain the bursts back to back for a pure-speed variant.
+- **Burst, then rest** — 4–8 fast notes, then a short rest, repeated. Contrasting the burst with the relaxed rest teaches how little force a fast burst needs.
+- **Flat tension, not spiky** — don't go tense for the burst and loose for the rest. Stay close to relaxed *through* the burst. The rest is a reference, not a recovery.
+- **Progression** — once burst-then-rest is controlled, remove the rests and chain bursts back to back.
 
-## Three worked variations
+## The three variations
 
-1. **Two-string chromatic, 4+1 grouping.** 4 notes on one string (down-up-down-up), 1 downstroke on the next string, chromatic. Trains the specific string-switch of ending a group on an upstroke and immediately needing a downstroke on the next string. Self-check: if the first note on the new string ever lands as anything but a downstroke, hand sync is off.
-2. **One-string, straight-16ths-into-16th-triplets.** A comfortable mid-tempo run of straight 16th notes (e.g. ascending A minor on one string) with a short burst of 16th-note triplets inserted, then back to the comfortable tempo. Prerequisite: don't start below ~80-90 BPM continuous straight 16ths — this is a speed-extension drill, not a beginner exercise.
-3. **Odd 7-note chromatic grouping against a drum backing track.** 6 sixteenth notes + 1 eighth note + 1 eighth rest, repeated — the odd count against 4/4 constantly shifts the accent measure to measure, forcing active note-spacing awareness rather than muscle-memory autopilot. A double-bass drum backing track (not just a click) gives continuous feedback on whether the burst lands early/late/exactly on the grid.
+1. **Two-string chromatic, 4+1 grouping**
+   - 4 notes on one string (down–up–down–up), then 1 downstroke on the next string. Chromatic.
+   - Trains ending a group on an upstroke, then needing a downstroke on the new string.
+   - Self-check: if the first note on the new string is ever not a downstroke, hand sync is off.
+2. **One string, 16ths into 16th-triplets**
+   - A comfortable run of straight 16ths (e.g. ascending A minor on one string: **A B C D E F G A**).
+   - Insert a short burst of 16th-note triplets, then return to the comfortable tempo.
+   - Prerequisite: continuous straight 16ths at **80–90 BPM** or faster. This extends speed; it isn't a beginner exercise.
+3. **Odd chromatic grouping over a drum track**
+   - Pattern: 6 sixteenth notes + 1 eighth note + 1 eighth rest, repeated.
+   - The odd count against 4/4 shifts the accent every bar, so you must space notes actively instead of coasting.
+   - Use a double-bass drum track, not just a click. It shows whether the burst lands early, late or on the grid.
 
 ## How to run it
 
-- Pick any one variation, or rotate through all three across a week.
-- Keep the picking motion the same physical size at high tempo as at low tempo — a growing motion signals tension and wastes energy/creates noise.
-- Left hand: fingers stay close to the fretboard through the burst, worst-case check is the pattern's highest-to-lowest-finger reversal (pinky-down-to-index).
+1. Pick one variation, or rotate through all three across a week.
+2. Keep the picking motion the same size at high tempo as at low. A growing motion signals tension.
+3. Left hand: keep fingers close to the fretboard through the burst. Worst case to check is the pinky-down-to-index reversal.
 
-## Why `reinforces: []` is correct here
-
-Pure right-hand speed/relaxation and note-spacing dexterity — no scale, mode, or chord-tone knowledge being applied. The school has no concept for motor skill.
+**Why no concepts** — Pure right-hand speed/relaxation and note-spacing dexterity — no scale, mode, or chord-tone knowledge being applied. The school has no concept for motor skill.
 
 ## Related
 

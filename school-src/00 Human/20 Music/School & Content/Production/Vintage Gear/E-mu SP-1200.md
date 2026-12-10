@@ -13,7 +13,8 @@ briefed: backlog
 # E-mu SP-1200
 
 ## What it is
-E-mu's SP-1200 sampling drum machine is **the sound of golden-era hip hop** — 10 seconds of total sample time, 12-bit resolution, and a workflow so limited it forced an aesthetic. Producers chopped records into it for a decade after better specs existed, because "better" didn't sound like *that*.
+- E-mu's SP-1200 sampling drum machine is **the sound of golden-era hip hop** — 10 seconds of total sample time, 12-bit resolution, and a workflow so limited it forced an aesthetic.
+- Producers chopped records into it for a decade after better specs existed, because "better" didn't sound like *that*.
 
 ## What makes the sound
 - **12-bit / 26.04 kHz sampling** — immediate loss of top end and added quantization grit; the "dusty" sound is literal information loss.

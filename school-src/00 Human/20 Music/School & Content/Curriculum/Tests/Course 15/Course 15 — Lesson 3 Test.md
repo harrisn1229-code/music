@@ -108,6 +108,10 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q8.** **Judge against the beat, not against a scale — nudge the verse early and late, then commit**
 > *Rubric (5):* says the thing being produced is rhythmic placement rather than pitch accuracy (2) · describes duplicating the track and nudging copies early and late by a small amount, on the order of 15 ms (2) · says you play all versions against the beat and commit to one, since the choice is about feel rather than correctness (1)
-> In practice it means the decisions that would be pitch decisions on a sung vocal are timing decisions here. You aren't asking whether a note is in tune, you're asking whether the syllable lands where the beat wants it, and the whole apparatus follows: syllable-level edits, punch-ins to get individual lines sitting right, compression chosen for intelligibility rather than tone. Finding the pocket is a concrete experiment rather than a matter of taste applied in the abstract. Duplicate the recorded verse twice, nudge one copy about 15 ms late and the other about 15 ms early, and play all three against the beat. Late reads as relaxed and heavy, early reads as urgent and pushing, and dead-on often reads as neither. None of them is correct — the point is that they're audibly different and the difference is the performance, so you listen, pick the one the track wants, and commit rather than leaving it wherever the take happened to land.
+> **Here the decisions that would be pitch decisions on a sung vocal are timing decisions:** does the syllable land where the beat wants it?
+> **What follows:** syllable-level edits, punch-ins for individual lines, compression chosen for intelligibility not tone.
+> **Finding the pocket is an experiment:** duplicate the verse twice, nudge one copy about 15 ms late and the other about 15 ms early, and play all three against the beat.
+> **Late** reads relaxed and heavy. **Early** reads urgent and pushing. **Dead-on** often reads as neither.
+> **None is correct.** The difference is the performance, so pick the one the track wants and commit.
 
 ## ✅ End of test

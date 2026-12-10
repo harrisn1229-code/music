@@ -16,7 +16,8 @@ Deep refresh of plugin pages + chain settings (idea #130 images). **Two phases**
 
 ### Carried from `_Visual Key HANDOFF.md` (archived 2026-08-12, spec-159)
 
-**Logged skips — don't re-attempt without a re-shoot:** ADAPTIVERB (iLok + watermark), Bloom Bass Impulse (bank browser, controls behind Edit), Guitar Rig 7 FX/MFX (modular rack thumbnail, lower third obscured), Keyscape (splash screen), Komplete Kontrol (empty library), Pro-MB (no bands), Reaktor 6 MFX (wrong plugin), UAD Tube-Tech CL 1B mkII (wrong plugin). *(Pro-Q 4 was on this list too but is now DONE — see 2026-07-21 below; the empty-EQ capture was replaced.)*
+- **Logged skips — don't re-attempt without a re-shoot:** ADAPTIVERB (iLok + watermark), Bloom Bass Impulse (bank browser, controls behind Edit), Guitar Rig 7 FX/MFX (modular rack thumbnail, lower third obscured), Keyscape (splash screen), Komplete Kontrol (empty library), Pro-MB (no bands), Reaktor 6 MFX (wrong plugin), UAD Tube-Tech CL 1B mkII (wrong plugin).
+- *(Pro-Q 4 was on this list too but is now DONE — see 2026-07-21 below; the empty-EQ capture was replaced.)*
 
 **Image-format lessons:**
 - Several source images are **YouTube-thumbnail scrapes with unusual dimensions** — verify the real pixel size (`PIL Image.open(...).size`) before placing badge coordinates if they render offset; one image was 1200×1800, not the 1600 assumed at a glance.
@@ -32,7 +33,10 @@ Deep refresh of plugin pages + chain settings (idea #130 images). **Two phases**
 5. Numbered ①–⑪ circles drawn on the final screenshot at each control → `Images/<Name>.annotated.png`, embed `![[…]]` + caption added above the Key Parameters table.
 6. Flag `visual_key: <date>` = annotation done. (The 4 pilots already have this against the *current* images — re-run if their base image is upgraded.)
 
-**Badge standard (locked w/ Nate):** hollow badge — translucent white disc (control shows through) + crisp red ring + red bold number, 3× supersampled, radius ≈ 1.8–2.0% of image width. NOT solid red. Helper: `Machine/Scripts/plugin-annotate.py` (fractional coords, JSON spec per plugin). Every annotated image is visually verified before accepting.
+- **Badge standard (locked w/ Nate):** hollow badge — translucent white disc (control shows through) + crisp red ring + red bold number, 3× supersampled, radius ≈ 1.8–2.0% of image width.
+- NOT solid red.
+- Helper: `Machine/Scripts/plugin-annotate.py` (fractional coords, JSON spec per plugin).
+- Every annotated image is visually verified before accepting.
 
 **Order:** Phase 1 = the ~90 chain-used plugins (text now, image last). Phase 2 = remaining ~235 pages.
 
@@ -40,13 +44,18 @@ Resume queries: text pass → `grep -L "params_enriched:" <chain plugins>` · an
 
 ## Phase 1 — chain-used plugins (90) ✅ TEXT DONE 2026-07-18
 
-**All 90 done (text):** Key Parameters tables built/corrected, "Used in my chains" sections, specific fleshed-out chain settings. Corrections made: Glue Compressor (removed non-existent Peak/RMS switch), Gem Dopamine (was mislabeled a fuzz pedal — it's a Dolby-A vocal-air enhancer), Archetype: John Mayer X (owned-not-installed, page built), Auto-Tune/Fresh Air category fixes. Web-verified: Hand Clap Studio, Gem Dopamine, Ramzoid 808 Cooker, Duck_Buddy.
+- **All 90 done (text):** Key Parameters tables built/corrected, "Used in my chains" sections, specific fleshed-out chain settings.
+- Corrections made: Glue Compressor (removed non-existent Peak/RMS switch), Gem Dopamine (was mislabeled a fuzz pedal — it's a Dolby-A vocal-air enhancer), Archetype: John Mayer X (owned-not-installed, page built), Auto-Tune/Fresh Air category fixes.
+- Web-verified: Hand Clap Studio, Gem Dopamine, Ramzoid 808 Cooker, Duck_Buddy.
 
 **Still pending: the ANNOTATION pass (Phase B)** — waiting on Nate's upgraded images, then re-run `Machine/Scripts/plugin-annotate.py` per plugin. Only 4 pilots are annotated so far (Decapitator, API-2500, Auto-Tune Pro, Fresh Air — against current images). Resume: `grep -L "visual_key:" <chain plugins>`.
 
 ## Phase 2 — non-chain plugin pages (233) ✅ TEXT DONE 2026-07-19
 
-**All 233 done.** Every plugin page in the folder now has a Key Parameters table (0 pages missing) + `params_enriched` flag. Built in vendor-family batches (Kilohearts ×34, Goodhertz, FabFilter, Soundtoys, UA, iZotope Ozone/RX ×28, Ableton stock + Drum Synths, NI, Valhalla, Waves, Sonic Charge, Steinberg, + the Max-for-Live/utility tail). Web-verified the genuinely-unknown ones. Older/mono variants point to their main version; non-audio workflow utilities (Pomodoro, Notepad, Splice bridges, MIDI monitors) get a short functional entry.
+- **All 233 done.** Every plugin page in the folder now has a Key Parameters table (0 pages missing) + `params_enriched` flag.
+- Built in vendor-family batches (Kilohearts ×34, Goodhertz, FabFilter, Soundtoys, UA, iZotope Ozone/RX ×28, Ableton stock + Drum Synths, NI, Valhalla, Waves, Sonic Charge, Steinberg, + the Max-for-Live/utility tail).
+- Web-verified the genuinely-unknown ones.
+- Older/mono variants point to their main version; non-audio workflow utilities (Pomodoro, Notepad, Splice bridges, MIDI monitors) get a short functional entry.
 
 **Whole vault status: every plugin page (323) has a Key Parameters table + params_enriched flag.**
 
@@ -89,15 +98,22 @@ The 26 blocked pages are split into two hand-offs: the **capture** side is [[spe
 
 ### 2026-07-19 — first 23 annotated (23 of 90 chain plugins)
 
-The Mac's Live-capture run (spec-130 harness) delivered **23 real in-Live screenshots** — 10 on 2026-07-17/18 and 13 more synced 2026-07-19 09:19. Every one of those that could be annotated now is: **19 new pages annotated today**, on top of the 4 earlier pilots = **23 pages carrying `visual_key`**.
+- The Mac's Live-capture run (spec-130 harness) delivered **23 real in-Live screenshots** — 10 on 2026-07-17/18 and 13 more synced 2026-07-19 09:19.
+- Every one of those that could be annotated now is: **19 new pages annotated today**, on top of the 4 earlier pilots = **23 pages carrying `visual_key`**.
 
 Annotated 2026-07-19: UAD Neve 1073 · Pultec EQP-1A · Teletronix LA-2A · UA 1176LN · UA 610-A · UA 610-B · Tube-Tech CL 1B · Century Tube Channel Strip · Ampeg SVT-VR Classic · Marshall Plexi Classic · Brigade Chorus · Raw Distortion · RealVerb-Pro · Pure Plate Reverb · Cooper Time Cube Mk II · RC-20 Retro Color · Pro-C 2 · Soothe2 · EchoBoy.
 
 New helper: `Machine/Scripts/plugin-visualkey-embed.py "<Plugin>"` — inserts the embed + caption above the Key Parameters table and stamps `visual_key`. Idempotent, so a re-annotated image can be re-applied without stacking duplicates.
 
 ### ⚠️ Two captures are unusable — need a re-shoot on the Mac
-1. **Pro-Q 4** — the capture is an *empty* EQ instance: no bands added, so none of the 10 table controls (band, filter shape, freq/gain/Q, slope, dynamic EQ…) exist on screen to badge. Re-shoot with 3–4 bands placed, one selected. This is the highest-value re-shoot — Pro-Q 4 is in ~40 of 41 chains.
-2. **UAD Tube-Tech CL 1B mkII** — `UAD Tube-Tech CL 1B mkII.png` is **byte-identical to `UAD Tube-Tech CL 1B.png`** (same md5); the window title in the capture reads "CL 1B". The mkII was never actually shot. Its page has the richer 8-row table (sidechain HP, wet/dry mix) and is left unannotated pending a real mkII capture.
+1. **Pro-Q 4**
+   - The capture is an *empty* EQ instance: no bands added, so none of the 10 table controls (band, filter shape, freq/gain/Q, slope, dynamic EQ…) exist on screen to badge.
+   - Re-shoot with 3–4 bands placed, one selected.
+   - This is the highest-value re-shoot — Pro-Q 4 is in ~40 of 41 chains.
+2. **UAD Tube-Tech CL 1B mkII**
+   - `UAD Tube-Tech CL 1B mkII.png` is **byte-identical to `UAD Tube-Tech CL 1B.png`** (same md5); the window title in the capture reads "CL 1B".
+   - The mkII was never actually shot.
+   - Its page has the richer 8-row table (sidechain HP, wet/dry mix) and is left unannotated pending a real mkII capture.
 
 ### Panel-vs-table mismatches found while annotating (captions note each)
 - **Teletronix LA-2A** — the capture is the **LA-2 (Gray)** panel, which has no Limit/Compress switch (table row ③). Rows ⑤⑥ describe fixed internal behavior, not controls. The panel's two screwdriver trims (−MIX+, +HF−) are missing from the table.

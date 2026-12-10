@@ -114,9 +114,13 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q8.** **The meter has to stay in the listener's head — without it there's nothing to play against**
 > *Rubric (5):* states the condition — an audible or implied steady pulse (2) · says syncopation is defined relative to expectation (2) · says that with no reference the same notes read as arbitrary rather than syncopated (1)
-> Syncopation isn't a property of the notes themselves; it's a relationship between where a note lands and where the listener expected one. That expectation comes from the meter, so the meter has to be established and maintained — by other instruments, by the bass, or by sheer repetition. Remove it and the identical rhythm stops being syncopated and starts being formless, because there's no longer a grid for it to contradict.
+> **Syncopation** is a relationship between where a note lands and where the listener expected one.
+> **The expectation** comes from the meter, so something must establish it: other instruments, the bass, or repetition.
+> **Remove the meter:** the same rhythm stops being syncopated and becomes formless, with no grid to contradict.
 >
 > **Q9.** **Because the accent is what creates the syncopation, and velocity is what creates the accent**
 > *Rubric (5):* says the first of the three forms is accenting a weak position (2) · says velocity is how a programmed part expresses accent (2) · notes that the notes' positions are unchanged, so the meter reference is untouched (1)
-> Of the three forms, only two involve moving or removing notes. The first — accent a weak position — doesn't. In a programmed part, accent *is* velocity, so raising the velocity of the offbeat 16ths and lowering the on-beat ones puts the emphasis where the meter doesn't expect it while every note stays exactly where it was. It's arguably the cleanest case, because the underlying grid remains fully audible, which is precisely the condition Q8 says syncopation needs.
+> **Of the three forms,** only two move or remove notes. Accenting a weak position doesn't.
+> **In a programmed part,** accent is velocity: raise the offbeat 16ths, lower the on-beat ones, and every note stays where it was.
+> **Why it's the cleanest case:** the grid stays fully audible, which is the condition Q8 says syncopation needs.
 ## ✅ End of test

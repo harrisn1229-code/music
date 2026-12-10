@@ -9,7 +9,8 @@ swept: 2026-07-19
 
 # Dance Pop (Dua Lipa ↔ Charli XCX)
 
-**What makes it the genre:** pop songwriting welded to club engineering — a four-on-floor (or electro) engine under radio structure, the vocal as a *rhythm instrument*, and production that's danceable at 2 AM but hooky in the car. Two poles: **nu-disco polish** (Dua) and **brat-club abrasion** (Charli); most tracks live on the line between them.
+- **What makes it the genre:** pop songwriting welded to club engineering — a four-on-floor (or electro) engine under radio structure, the vocal as a *rhythm instrument*, and production that's danceable at 2 AM but hooky in the car.
+- Two poles: **nu-disco polish** (Dua) and **brat-club abrasion** (Charli); most tracks live on the line between them.
 
 ## Pole A — Nu-Disco / Disco-Pop (the Dua lane)
 

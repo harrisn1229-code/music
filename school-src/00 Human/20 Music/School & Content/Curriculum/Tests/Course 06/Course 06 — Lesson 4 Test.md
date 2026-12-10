@@ -121,7 +121,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q4.** **One has a functional dominant and the other doesn't**
 > *Rubric (5):* says C–G–F contains a real dominant with a leading tone pulling to the tonic (2) · says C–B♭–F has no leading tone, so nothing pulls (2) · names the result as drift or modal colour rather than resolution (1)
-> The difference is entirely about gravity. In the second version the G chord carries the note a half-step below the tonic, and the ear treats that as an instruction — the progression has somewhere it is going, and the F afterwards reads as a step on the way back. In the first version the B♭ removes that half-step entirely. Nothing in the chord wants to move anywhere, so the loop stops being a journey and becomes a colour field. That is why modal writing tends to avoid functional dominants altogether: one V chord is enough to drag the whole thing back into a key.
+> **C–G–F:** the G chord carries **B**, a half-step below the tonic. The ear treats that as an instruction, so the progression has somewhere to go and F reads as a step back.
+> **C–B♭–F:** B♭ removes that half-step. Nothing wants to move, so the loop is a colour field, not a journey.
+> **Why modal writing avoids functional dominants:** one V chord drags the whole thing back into a key.
 >
 > **Q5.** **B natural against B♭ — Dm–G is Dorian, Dm–Gm is natural minor**
 > One note is the entire colour difference. Dorian lifts; Aeolian stays dark.
@@ -134,7 +136,10 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q8.** **Emphasize the characteristic note · use the chord it produces · avoid the parent's dominant**
 > *Rubric (5):* says the characteristic note must be present and emphasized, or the mode isn't audible (2) · says to use the chord that note produces, since that's what communicates the mode (2) · says to avoid the parent key's dominant, which drags the ear straight back (1)
-> The trap is that a mode played over a progression that keeps resolving to the parent major just sounds like the parent major. Playing the right notes is not enough, because the same seven notes describe seven modes and the ear picks whichever tonal centre the harmony keeps confirming. So the mode has to be asserted harmonically, not scalewise — the ♭7 or the ♮6 has to be audible, the chord it produces has to appear, and the one chord that would undo all of it has to stay out. Think parallel rather than derivative: "D minor with a raised 6th", not "the white notes starting from D".
+> **The trap:** a mode over a progression that keeps resolving to the parent major just sounds like the parent major.
+> **Why:** the same seven notes describe seven modes, and the ear picks the tonal centre the harmony confirms.
+> **So assert it harmonically:** make the ♭7 or ♮6 audible, include the chord it produces, and keep out the one chord that would undo it.
+> **Think parallel:** "D minor with a raised 6th", not "the white notes from D".
 >
 > **Q9.** **A chord a 3rd from the tonic with a quality the key doesn't provide**
 > In C those are E, A, E♭ and A♭ major. The diatonic chords a 3rd away are Em and Am, so changing the quality or chromaticizing the root is what makes one chromatic.
@@ -146,6 +151,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 > No pivot, no dominant, no reinterpretation; the song just lurches upward. Being a cliché means overused, not broken — if the song wants an unsubtle final lift, this is the tool that does it.
 >
 > **Q12.** **Shift the mode instead of the key · approach the new tonic through its own V · pivot on a shared chord**
-> A modal shift keeps the tonic and changes the collection, so it isn't really a modulation at all. Approaching through the new key's own dominant takes one chord and announces the arrival. The pivot chord is the classical method and the smoothest — Am is vi in C and ii in G, so following it with D7 and G lands the change without a seam. The relative-key switch is a fourth option and barely a modulation at all.
+> **Modal shift:** keeps the tonic and changes the collection, so it isn't really a modulation.
+> **New key's own dominant:** one chord, and it announces the arrival.
+> **Pivot chord (smoothest, classical):** Am is vi in C and ii in G, so Am – D7 – G lands the change without a seam.
+> **Relative-key switch:** a fourth option, barely a modulation.
 
 ## ✅ End of test

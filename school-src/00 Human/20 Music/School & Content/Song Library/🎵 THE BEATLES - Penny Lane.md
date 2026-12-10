@@ -25,7 +25,9 @@ tags:
 
 ## Pollack's analysis
 
-**Form:** Verse (8, AA′B as 2+2+4) · Verse · Refrain (8, AA′) · Verse · Verse (solo) · Refrain · Verse · Verse · Refrain · Refrain/Outro with a **written ending instead of a fade**. Completely cyclical — no bridge, and the solo section is just another verse. There is no real intro: the vocal enters with about an eighth note of backing ahead of it.
+- **Form:** Verse (8, AA′B as 2+2+4) · Verse · Refrain (8, AA′) · Verse · Verse (solo) · Refrain · Verse · Verse · Refrain · Refrain/Outro with a **written ending instead of a fade**.
+- Completely cyclical — no bridge, and the solo section is just another verse.
+- There is no real intro: the vocal enters with about an eighth note of backing ahead of it.
 
 The single most unusual thing in the song is that **the refrain is in the key of ♭VII** — verses in B, refrain in A ([[POP-C09 — Mixolydian ♭VII]]) — which Pollack flags as something he cannot find another example of, and which is also why the final refrain's move up reads as earned rather than as the fifties last-chorus key bump. The pivot leans on F♯ **major**, not diatonic to A, so the raised third does the work: a real change of key, not a tonicisation ([[HAR-C10 — Tonicization vs modulation]]).
 

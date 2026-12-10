@@ -19,7 +19,9 @@ briefed: backlog
 📺 [Watch on YouTube](https://www.youtube.com/watch?v=5xnTt2wnPMo)
 
 ## Synopsis
-One of the channel's earliest videos (2016) — a quick follow-up on a basic drum loop, using the innuendo-heavy comedic style of the channel's early run. Underneath the framing, this is the simplest possible version of drum-loop humanization: lowering the tempo, alternating hi-hat velocity by ear (no plugin, no randomization range — just manually varying strength note-to-note), and adding one accented open hi-hat as a second cheap variation layer. Useful mainly as the "simplest starting point" bookend to the more developed velocity-randomization and Drum-Bus-glue techniques covered in the channel's later drum videos.
+- One of the channel's earliest videos (2016) — a quick follow-up on a basic drum loop, using the innuendo-heavy comedic style of the channel's early run.
+  - Underneath the framing, this is the simplest possible version of drum-loop humanization: lowering the tempo, alternating hi-hat velocity by ear (no plugin, no randomization range — just manually varying strength note-to-note), and adding one accented open hi-hat as a second cheap variation layer.
+  - Useful mainly as the "simplest starting point" bookend to the more developed velocity-randomization and Drum-Bus-glue techniques covered in the channel's later drum videos.
 
 ## Techniques
 - **Lower the tempo for a looser, less mechanical feel** — dropping BPM (120 → ~90 in the video) is presented as a quick way to take the edge off a stiff-feeling loop before doing any other humanization work.

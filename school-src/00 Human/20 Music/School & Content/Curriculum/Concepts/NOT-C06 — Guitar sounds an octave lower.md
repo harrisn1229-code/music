@@ -12,11 +12,14 @@ lesson: 2
 **Q.** Guitar is written in treble clef but doesn't sound at the written pitch. What's the relationship?
 
 > [!question]- Answer
-> **It sounds an octave LOWER than written.** Guitar is a transposing instrument — written pitch sits an octave *above* sounding pitch (effectively 8vb).
+> **It sounds an octave LOWER than written.**
+>
+> Guitar is a transposing instrument: written pitch sits an octave *above* sounding pitch (effectively 8vb).
 
 ## Why it matters
 
-Direction matters — 'an octave higher' is the reverse and is wrong. Directly relevant to reading anything written for you, and to writing parts for other instruments.
+- Direction matters: "an octave higher" is the reverse and wrong.
+- Relevant to reading anything written for you, and to writing parts for other instruments.
 
 ## Drill
 

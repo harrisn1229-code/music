@@ -40,7 +40,11 @@ define seventh-chord quality, the 3rd and 7th, plus the 5th; cross-reference [[G
 
 ## One level up: a 7th chord as the upper structure of a rootless 9 chord
 
-The same derivation generalizes one chord size up: stack a key's tonic **9 chord** as 1-3-5-7-9, drop the root, and the remaining 3-5-7-9 are exactly the four notes of that key's **iii chord** — a minor 7 chord. So any minor-7 shape you already know doubles as a **rootless major 9** voicing of the I chord a major 3rd below its own root. Worked example: **E minor 7** = the 3-5-7-9 of **C major 9** (E-G-B-D against an implied/absent C) — play an Em7 grip over (or without) a C bass and it reads as Cmaj9 with no root. **Soloing payoff, stated directly:** arpeggiate the iii-minor-7 (Em7) over the I chord (Cmaj7) instead of the plain 1-3-5-7 arpeggio of the I chord itself, for a "fresher" sound — the same target-tone-substitution logic as this page's own upper-structure-triad soloing application, just one chord size bigger. — Jared Borkowski (Sound Guitar Lessons With Jared), [[Rootless Voicings - WOW!]]
+**One size up — the 9 chord.** Stack the tonic 9 chord 1 – 3 – 5 – 7 – 9 and drop the root. The remaining **3 – 5 – 7 – 9** are exactly the key's **iii minor 7**.
+- Any minor-7 shape you know doubles as a **rootless major 9** of the I chord, a major 3rd below its own root.
+- **Example** — **Em7** (E – G – B – D) is the 3 – 5 – 7 – 9 of **Cmaj9**. An Em7 grip over (or without) a C bass reads as Cmaj9.
+- **Soloing payoff** — arpeggiate the iii minor 7 (Em7) over the I chord (Cmaj7) instead of the plain 1 – 3 – 5 – 7, for a "fresher" sound. Same target-tone substitution as the upper-structure-triad soloing above, one chord size bigger.
+- — Jared Borkowski (Sound Guitar Lessons With Jared), [[Rootless Voicings - WOW!]]
 
 ## Beyond the fixed rule — searching all diatonic triads for options
 

@@ -20,7 +20,8 @@ briefed: 2026-W31
 
 ## Synopsis
 
-A short, focused delay-routing lesson: put a delay on its own return channel with the dry signal removed so that channel only carries echoes, then automate the *send* level from the source track into that channel instead of running the delay on the source directly — this lets you delay one specific word in a phrase rather than the whole line, and opens the door to processing the echo channel differently from the dry signal (its own stereo width, pitch shift, etc.). Same core technique as the delay-channel section of [[Synthet - Every Trick to EAR CANDY]] from later in this batch.
+- A short, focused delay-routing lesson: put a delay on its own return channel with the dry signal removed so that channel only carries echoes, then automate the *send* level from the source track into that channel instead of running the delay on the source directly — this lets you delay one specific word in a phrase rather than the whole line, and opens the door to processing the echo channel differently from the dry signal (its own stereo width, pitch shift, etc.).
+  - Same core technique as the delay-channel section of [[Synthet - Every Trick to EAR CANDY]] from later in this batch.
 
 ## Techniques
 

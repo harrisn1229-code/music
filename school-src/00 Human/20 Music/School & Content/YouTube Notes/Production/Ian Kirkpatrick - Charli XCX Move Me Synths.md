@@ -21,7 +21,9 @@ briefed: backlog
 
 ## Synopsis
 
-Ian walks the synth layers of Charli XCX's "Move Me" — a **70/140 BPM half-time** track where the challenge is keeping a slow tempo from feeling "sleepy." His solutions are all about **using synths as rhythm/tempo agitators** and burying candy low in the mix with OTT. Names specific sources (Dramatica "Concerto," Nexus, Kontakt "ready or not"), the behind-the-beat pluck trick, and a textbook hidden-synth-in-vocal.
+- Ian walks the synth layers of Charli XCX's "Move Me" — a **70/140 BPM half-time** track where the challenge is keeping a slow tempo from feeling "sleepy."
+  - His solutions are all about **using synths as rhythm/tempo agitators** and burying candy low in the mix with OTT.
+  - Names specific sources (Dramatica "Concerto," Nexus, Kontakt "ready or not"), the behind-the-beat pluck trick, and a textbook hidden-synth-in-vocal.
 
 ## Techniques
 

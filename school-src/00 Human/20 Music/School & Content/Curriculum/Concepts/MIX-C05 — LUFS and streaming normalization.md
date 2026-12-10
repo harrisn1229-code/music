@@ -12,11 +12,15 @@ lesson: 2
 **Q.** What does LUFS measure, and why does it matter for streaming?
 
 > [!question]- Answer
-> **Integrated perceived loudness over time** — not peak level. Streaming services **normalize playback** to a target near **−14 LUFS**, so a master pushed to −7 simply gets turned down on playback.
+> **Integrated perceived loudness over time** — not peak level.
+>
+> Streaming services **normalize playback** to a target near **−14 LUFS**.
+>
+> A master pushed to −7 just gets turned down.
 
 ## Why it matters
 
-'Perceived loudness' is where most people stop. The commercial half is the normalization: pushing past the target costs dynamics and buys nothing, because the platform undoes the loudness and keeps the damage.
+- Pushing past the target costs dynamics and buys nothing: the platform undoes the loudness and keeps the damage.
 
 ## Drill
 

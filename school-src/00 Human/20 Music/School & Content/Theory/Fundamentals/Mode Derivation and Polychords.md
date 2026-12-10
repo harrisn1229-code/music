@@ -13,7 +13,10 @@ source: "Guitar Grimoire - Scales and Modes, book-derived (spec-161)"
 
 # Mode Derivation and Polychords
 
-Part of [[Music Theory]] → [[Scale Modes Reference]]. That page (and the [[Guitar Grimoire - Scales and Modes - Enrichment|Guitar Grimoire]] book page behind it) is the mode-by-mode **catalog** — formulas, names, compatible chords for 27 scales, looked up. This page is the **method** behind that catalog: how to derive any mode's formula from scratch by hand, how to find its parent scale by chart instead of counting, and how to build a polychord substitute for any big chord on a 6-string instrument — a reusable technique, not more data to memorize. Sourced from the book's own front-matter method section, p.1–14.
+Part of [[Music Theory]] → [[Scale Modes Reference]]. That page (and the [[Guitar Grimoire - Scales and Modes - Enrichment|Guitar Grimoire]] book page behind it) is the mode-by-mode **catalog** — formulas, names, compatible chords for 27 scales, looked up.
+
+- This page is the **method** behind that catalog: how to derive any mode's formula from scratch by hand, how to find its parent scale by chart instead of counting, and how to build a polychord substitute for any big chord on a 6-string instrument — a reusable technique, not more data to memorize.
+- Sourced from the book's own front-matter method section, p.1–14.
 
 ## 1. The building blocks (p.2–4)
 
@@ -64,7 +67,11 @@ The 4-step system derives a formula from first principles. This chart is the sho
 2. Find your desired mode's **Roman-numeral column**.
 3. Run your finger across from the key and down from the mode column until they **meet** — that intersection is the parent major scale, transposed so its own root lands on your starting key.
 
-Worked example from the book (p.8): **G Mixolydian** (mode V). Start at G in column I, run across to column V, and the intersection lands on **C**. That means G Mixolydian *is* C Major, fingered with the root shifted to G — same 7 notes, same fretboard shapes you already know for C Major, different tonal center. "It's as simple as 1-2-3" is the book's own summary of the chart (p.8).
+Worked example from the book (p.8), **G Mixolydian** (mode V):
+
+- **Chart** — start at G in column I, run across to column V; the intersection is **C**
+- **Meaning** — G Mixolydian *is* C major with the root shifted to G: same 7 notes, same fretboard shapes, different tonal centre
+- **Book's summary** — "It's as simple as 1-2-3" (p.8)
 
 Use the 4-step system (§3) when you need to *derive* a mode's formula from nothing — by ear, or on an unfamiliar scale with no chart handy. Use the Quick Mode Generator Chart (this section) when you already trust the underlying math and just need the fast answer: which familiar scale/fingering am I actually borrowing for this mode.
 
@@ -98,13 +105,20 @@ Worked example from the book — a `13♯11` chord, spelled in full as 1-3-5-♭
 - **`13♯11 = M/9`** — the *same* chord can also be simulated with a plain major triad (1-3-5) placed over the 9th instead (p.12).
 - **`13♯11 = M/2`** — and again over the 2nd, since the 2nd and 9th are the same pitch class — "the result would also be the same" (p.12).
 
-The book's own point in giving three solutions to one chord: **there is no single correct polychord** — multiple small shapes can simulate the same big chord, and which one you reach for is a fretboard-convenience choice, not a right-answer lookup. In practice, the bass player (or an implied bass note) usually carries the root; the guitar or keyboard supplies the 3-or-4-tone chord at the chosen interval on top.
+The book gives three solutions to one chord. The point:
+
+- **There is no single correct polychord** — several small shapes can simulate the same big chord
+- **Choice** — fretboard convenience, not a right-answer lookup
+- **In practice** — the bass (or an implied bass note) carries the root; guitar or keys supply the 3- or 4-note chord on top
 
 ## 7. Compatibility — checking a chord against a mode (p.14)
 
 Before assuming a chord works over a given mode, cross-check its tones directly: **if every tone the chord asks for is already a tone of the mode, it's compatible.**
 
-Worked example from the book: over **Dorian** (1 2 ♭3 4 5 6 ♭7), both a `−7` chord (1-♭3-5-♭7) and a `−9` chord (1-♭3-5-♭7-9) check out tone-for-tone — every note either chord needs is already sitting in the Dorian scale. The **same two chords also work over Aeolian** (1 2 ♭3 4 5 ♭6 ♭7), for the identical reason. But neither works over **Locrian** (1 ♭2 ♭3 4 ♭5 ♭6 ♭7) — Locrian's own ♭5 conflicts with the perfect 5th both `−7` and `−9` require, so only `ø` (half-diminished: 1-♭3-♭5-♭7, which itself carries a ♭5 instead of a perfect 5th) survives the check.
+Worked example from the book: over **Dorian** (1 2 ♭3 4 5 6 ♭7), both a `−7` chord (1-♭3-5-♭7) and a `−9` chord (1-♭3-5-♭7-9) check out tone-for-tone — every note either chord needs is already sitting in the Dorian scale.
+
+- The **same two chords also work over Aeolian** (1 2 ♭3 4 5 ♭6 ♭7), for the identical reason.
+- But neither works over **Locrian** (1 ♭2 ♭3 4 ♭5 ♭6 ♭7) — Locrian's own ♭5 conflicts with the perfect 5th both `−7` and `−9` require, so only `ø` (half-diminished: 1-♭3-♭5-♭7, which itself carries a ♭5 instead of a perfect 5th) survives the check.
 
 ## 8. Using this as a technique
 

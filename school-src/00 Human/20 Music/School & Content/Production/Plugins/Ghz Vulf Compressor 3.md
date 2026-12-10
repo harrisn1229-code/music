@@ -33,14 +33,24 @@ Used as a character/coloration stage rather than a corrective compressor, often 
 
 ## Techniques
 
-- **Two roles, two intensities, in one Rhodes-led soulful-sample build — dialed tight/aggressive on the electric piano, then noticeably gentler on a second piano later in the same build.** Auto-captioned twice, as "a good hurts full compressor" on the Rhodes (Lounge Lizard electric piano) and "a wolf compressor" on the piano — both near-certain homophone garbles of Goodhertz Vulf Compressor. On the Rhodes: kept "really tight," aiming for the part to sound loud and close-together, first stage after a short mono spring reverb, before EQ and delay. On the piano ("The Gentleman," Kontakt): explicitly dialed back — "not quite as harsh as I added it on the Rhodes because I didn't want it too crazy" — same plugin, same build, deliberately different setting per layer's role. → [[Kontakt 7]], [[EQ]], [[Reverb]], [[ValhallaDelay]], [[Soulful Sample Stacking Chain]], [[Sound Selection Guide]] — loner, [use this easy technique to take your samples to the next level!? (making a soulful sample)](https://www.youtube.com/watch?v=vN0fgGDxp6E)
-- **Named directly on-screen ("a Goodhertz Vulf Compressor") as the tightening stage on a vintage piano, right after a tape/hiss-reduction pass and before a low-end EQ cut.** Building a from-scratch jazzy R&B sample: a "Reels"-style tape emulation (Baked preset, hiss/motor turned down — see [[Kramer Tape]]) runs first for grit, then this compressor tightens the part up, then EQ cuts the low end — one of the rare cases in this vault's video corpus where an owned plugin is identified by its real name rather than a best-match mapping. → [[Kramer Tape]], [[EQ Eight]], [[Chord Progressions]] — loner, [how to make moody vintage r&b samples for partynextdoor (sounds like a real jazz sample)](https://www.youtube.com/watch?v=wD4RzEKo7vU)
+- **Two roles, two intensities, in one Rhodes-led soulful-sample build — dialed tight/aggressive on the electric piano, then noticeably gentler on a second piano later in the same build.**
+  - Auto-captioned twice, as "a good hurts full compressor" on the Rhodes (Lounge Lizard electric piano) and "a wolf compressor" on the piano — both near-certain homophone garbles of Goodhertz Vulf Compressor.
+  - On the Rhodes: kept "really tight," aiming for the part to sound loud and close-together, first stage after a short mono spring reverb, before EQ and delay.
+  - On the piano ("The Gentleman," Kontakt): explicitly dialed back — "not quite as harsh as I added it on the Rhodes because I didn't want it too crazy" — same plugin, same build, deliberately different setting per layer's role.
+  - → [[Kontakt 7]], [[EQ]], [[Reverb]], [[ValhallaDelay]], [[Soulful Sample Stacking Chain]], [[Sound Selection Guide]] — loner, [use this easy technique to take your samples to the next level!? (making a soulful sample)](https://www.youtube.com/watch?v=vN0fgGDxp6E)
+- **Named directly on-screen ("a Goodhertz Vulf Compressor") as the tightening stage on a vintage piano, right after a tape/hiss-reduction pass and before a low-end EQ cut.**
+  - Building a from-scratch jazzy R&B sample: a "Reels"-style tape emulation (Baked preset, hiss/motor turned down — see [[Kramer Tape]]) runs first for grit, then this compressor tightens the part up, then EQ cuts the low end
+  - One of the rare cases in this vault's video corpus where an owned plugin is identified by its real name rather than a best-match mapping.
+  - → [[Kramer Tape]], [[EQ Eight]], [[Chord Progressions]] — loner, [how to make moody vintage r&b samples for partynextdoor (sounds like a real jazz sample)](https://www.youtube.com/watch?v=wD4RzEKo7vU)
 
 ## Used in my chains
 
 The **character-compression** option — colored, groovy leveling where the *sound* of the compressor is the point (not transparent control). Keep **Wow** and **Lo-Fi** at 0% for straight colored comp; bring them up for the lo-fi Vulf warble:
 
-- **[[1 Electric Bass DI Track|Electric Bass DI Track]]** — *slot 2, character compression*: Compression for ~5 dB GR, medium Attack, timed Release (grooves with the part), **Wow 0%, Lo-Fi 0%**, Master Mix 100%. On bass, colored *consistency* IS the sound — the low end must be steady for the mix to feel solid. Note Compression can't go fully off, so 0% is still a little Vulf, not bypass.
+- **[[1 Electric Bass DI Track|Electric Bass DI Track]]**
+  - *slot 2, character compression*: Compression for ~5 dB GR, medium Attack, timed Release (grooves with the part), **Wow 0%, Lo-Fi 0%**, Master Mix 100%.
+  - On bass, colored *consistency* IS the sound — the low end must be steady for the mix to feel solid.
+  - Note Compression can't go fully off, so 0% is still a little Vulf, not bypass.
 
 ## Key Parameters
 

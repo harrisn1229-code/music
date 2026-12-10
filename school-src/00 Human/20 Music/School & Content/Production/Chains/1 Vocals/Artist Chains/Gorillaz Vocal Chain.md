@@ -53,7 +53,8 @@ Tune → band-limit → level → degrade (the core ingredient) → tame new har
 - Bit Crush: 20–30%
 - Mix: 40–60% (blend, don't commit fully dry/wet)
 
-**Why:** Does the heavy lifting for the "Gorillaz" texture in one plugin — unstable pitch wobble, crushed bit depth, and print noise. Keep it as a blend so words stay intelligible; push higher for hookier/more processed lines, pull back for verses that need to sit under a busy arrangement.
+- **Why:** Does the heavy lifting for the "Gorillaz" texture in one plugin — unstable pitch wobble, crushed bit depth, and print noise.
+- Keep it as a blend so words stay intelligible; push higher for hookier/more processed lines, pull back for verses that need to sit under a busy arrangement.
 
 ### 5. [[Pro-DS]] — De-ess
 **Starting point:**

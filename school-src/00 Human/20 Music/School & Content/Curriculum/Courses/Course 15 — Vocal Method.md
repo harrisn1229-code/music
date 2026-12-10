@@ -12,7 +12,9 @@ concepts: 7
 
 # Course 15 — Vocal Method
 
-Everything that happens to a vocal **before the chain goes on it** — the mic, the comp, the tuning decision, the stack — plus what changes when the vocal is rapped rather than sung. Processing a vocal is a separate subject; this is how you end up with one worth processing.
+Everything that happens to a vocal **before the chain goes on it**: the mic, the comp, the tuning decision, the stack, plus what changes when it's rapped rather than sung.
+
+Processing is a separate subject. This is how you end up with a vocal worth processing.
 
 **What it assumes**
 
@@ -61,7 +63,9 @@ Everything that happens to a vocal **before the chain goes on it** — the mic, 
 - [ ] [[Vocal Tuning]], then [[Vocal Stacks and Ad-libs]]
 
 **The material**
-- **[[VOX-C04 — Retune speed is a stylistic dial|Retune speed is a stylistic dial, not a correctness setting.]]** The hard-tuned end and the transparent end are both deliberate choices. What's easy to miss: **fast retune destroys vibrato**, which matters when the vibrato is the reason the take is good.
+- **[[VOX-C04 — Retune speed is a stylistic dial|Retune speed is a stylistic dial, not a correctness setting.]]**
+  - Hard-tuned and transparent are both deliberate choices.
+  - Easy to miss: **fast retune destroys vibrato**, which matters when the vibrato is why the take is good.
 - **[[VOX-C03 — When not to tune|Don't tune when the deviation is the expression.]]** That's a sharper rule than "when it sounds bad" — blues and soul phrasing lives between the notes, and a scoop or a note leaned into slightly flat is doing the emotional work.
 - Then the rule the lesson exists for:
 > **The further a part is from delivering the lyric, the more it can become texture.**

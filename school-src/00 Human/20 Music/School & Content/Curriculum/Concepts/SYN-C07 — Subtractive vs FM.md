@@ -12,11 +12,16 @@ lesson: 4
 **Q.** What's the fundamental difference between subtractive and FM synthesis?
 
 > [!question]- Answer
-> **Subtractive starts with a harmonically rich waveform and filters harmonics away.** **FM uses one oscillator to modulate another's frequency, generating new sidebands** that weren't there. One removes; the other creates.
+> **Subtractive** — start with a harmonically rich waveform, filter harmonics away.
+>
+> **FM** — one oscillator modulates another's frequency, generating **new sidebands**.
+>
+> One removes; the other creates.
 
 ## Why it matters
 
-The organizing distinction of the whole strand. The consequence: a subtractive filter can only remove what the oscillator produced — start on a sine and nothing can brighten it. That limitation is precisely what FM exists to escape.
+- Organizing distinction of the strand.
+- A subtractive filter can only remove what the oscillator made: start on a sine and nothing can brighten it. FM exists to escape that.
 
 ## Drill
 

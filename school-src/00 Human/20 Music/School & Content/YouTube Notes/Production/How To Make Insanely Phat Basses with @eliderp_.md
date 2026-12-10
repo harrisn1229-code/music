@@ -19,7 +19,9 @@ tags: [yt-note, music, production, sound-design, bass, dubstep, serum, layering]
 
 ## Synopsis
 
-A real sound-design breakdown by Eli derp (a recurring collaborator/sound-designer credited across several earlier-processed videos in this channel — the "Fat Rack" and various gun-bass patches) walking through the full layer stack behind a dubstep bass from his and Underbelly's track "Geodetics." Reveals that a "phat" dubstep bass is really 6+ distinct single-job layers (sub, gun sub, melodic bell, Foley, transient, laser, texture) rather than one giant patch, plus a genuinely deep, real-world FX-chain example (10+ stages) on the melodic texture layer, several plugin techniques (Loom's resynthesis mode, Chorus-Ensemble's Ensemble mode, a spectral-dynamics device used as a high-end-cleanup gate), and a notable "same patch minus one modulation = a second layer" shortcut. Transcript confidence is moderate — several plugin names come through garbled in the auto-captions (marked as heard where uncertain).
+- A real sound-design breakdown by Eli derp (a recurring collaborator/sound-designer credited across several earlier-processed videos in this channel — the "Fat Rack" and various gun-bass patches) walking through the full layer stack behind a dubstep bass from his and Underbelly's track "Geodetics."
+  - Reveals that a "phat" dubstep bass is really 6+ distinct single-job layers (sub, gun sub, melodic bell, Foley, transient, laser, texture) rather than one giant patch, plus a genuinely deep, real-world FX-chain example (10+ stages) on the melodic texture layer, several plugin techniques (Loom's resynthesis mode, Chorus-Ensemble's Ensemble mode, a spectral-dynamics device used as a high-end-cleanup gate), and a notable "same patch minus one modulation = a second layer" shortcut.
+  - Transcript confidence is moderate — several plugin names come through garbled in the auto-captions (marked as heard where uncertain).
 
 ## Techniques
 

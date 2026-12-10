@@ -108,7 +108,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q4.** **A loop is harmony that is not going anywhere — the same situation modal jazz was written for**
 > *Rubric (5):* says a loop or vamp is static harmony, the same situation as So What (2) · says the interest has to come from melody, voicing, texture or rhythm instead (2) · names the arrangement consequence — one new element reads as a whole new section (1)
-> A four-bar loop on Fmaj7, or a two-chord vamp, is not a simplified progression. It is a deliberate refusal to move, which is exactly the condition modal jazz set itself, and everything it developed is a worked answer to the resulting problem: commit to a characteristic note, voice in fourths so the chord does not get tiring, hold a pedal, and let rhythm and density mark the form. The arrangement consequence is the most immediately usable part — with no chord change available to signal a section, one new element does the job on its own.
+> **A loop on Fmaj7, or a two-chord vamp,** is a deliberate refusal to move, not a simplified progression. That is modal jazz's own condition.
+> **Its answers:** commit to a characteristic note, voice in fourths so the chord doesn't tire, hold a pedal, let rhythm and density mark the form.
+> **Arrangement use:** with no chord change to signal a section, one new element does the job alone.
 >
 > **Q5.** **Dorian natural 6 · Lydian ♯4 · Mixolydian ♭7 · Phrygian ♭2**
 >
@@ -125,5 +127,8 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q10.** **The shell drops the 5th and keeps the 3rd and 7th; the quartal voicing avoids the 3rd altogether**
 > *Rubric (5):* says the shell keeps the 3rd and 7th and drops the 5th and doubled root (1) · says the quartal voicing avoids the 3rd, so it states no quality (2) · says the choice follows whether you want the chord's function stated or deliberately withheld (2)
-> Both are sparse, and both free the register above the voicing, but they withhold different things. The shell drops the notes that carry no information and keeps the two that do, so the harmony is fully stated in three notes — right when the progression is moving and the listener needs to hear it move. The quartal voicing withholds the 3rd, so nothing commits to major or minor and no function is implied — right when the harmony is deliberately holding still and a stated chord would get tiring over sixteen bars. Moving progression, shell; static vamp, fourths.
+> **Both are sparse and free the register above,** but withhold different things.
+> **Shell:** drops the notes with no information, keeps 3rd and 7th. The harmony is fully stated in three notes. Right when the progression moves.
+> **Quartal:** withholds the 3rd, so nothing commits to major or minor and no function is implied. Right when the harmony holds still and a stated chord would tire over sixteen bars.
+> **Moving progression: shell. Static vamp: fourths.**
 ## ✅ End of test

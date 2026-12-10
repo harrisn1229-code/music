@@ -34,8 +34,15 @@ Used on the master bus, typically before Ozone's dynamics/EQ modules in the mast
 
 ## Techniques
 
-- **A genuinely light-touch stereo-bus EQ pass, useful as a literal numeric floor for "barely anything": +0.3 dB ~80 Hz, +0.8 dB ~8 kHz.** Framed explicitly as a discipline — "I'm never a heavy EQer unless I know that it needs it... just light little touches" — run on the 2-bus after an (unowned) Waves L2 Ultramaximizer's first pass (Threshold −2.6 — see [[Plugin Wishlist]]) and before [[Ozone 9 Maximizer]], only when listening first confirms the bus needs anything at all — never a default step. → [[Ozone 9 Maximizer]], [[Master Chain]], [[Critical Listening for Mastering]] — Neal Pogue (Mix with the Masters), [[Understanding Kaytranada's vision with Neal Pogue]]
-- **Switch a band to Digital mode specifically for narrow, surgical fixes — sibilance or a harsh resonance confined to a narrow frequency range — and reach for Analog mode instead for broad, tonal moves.** The decision is about the kind of change needed, not one mode being generally better: broadband/tonal → analog-modeled curves (this plugin's ③ Analog/Digital toggle, or see [[Ozone 9 Vintage EQ]] for the dedicated analog-emulation module); narrow/precise → digital. This module's built-in per-band Analog/Digital switch makes it the single owned tool that covers both halves of the decision without swapping plugins. → [[EQ]], [[Master Chain]] — Sage Audio, [How to EQ Your Master](https://www.youtube.com/watch?v=GF-XMVa3lW8)
+- **A genuinely light-touch stereo-bus EQ pass, useful as a literal numeric floor for "barely anything": +0.3 dB ~80 Hz, +0.8 dB ~8 kHz.**
+  - Framed explicitly as a discipline — "I'm never a heavy EQer unless I know that it needs it... just light little touches"
+  - Run on the 2-bus after an (unowned) Waves L2 Ultramaximizer's first pass (Threshold −2.6 — see [[Plugin Wishlist]]) and before [[Ozone 9 Maximizer]], only when listening first confirms the bus needs anything at all — never a default step.
+  - → [[Ozone 9 Maximizer]], [[Master Chain]], [[Critical Listening for Mastering]] — Neal Pogue (Mix with the Masters), [[Understanding Kaytranada's vision with Neal Pogue]]
+- **Switch a band to Digital mode specifically for narrow, surgical fixes — sibilance or a harsh resonance confined to a narrow frequency range — and reach for Analog mode instead for broad, tonal moves.**
+  - The decision is about the kind of change needed, not one mode being generally better: broadband/tonal → analog-modeled curves (this plugin's ③ Analog/Digital toggle, or see [[Ozone 9 Vintage EQ]] for the dedicated analog-emulation module)
+  - Narrow/precise → digital.
+  - This module's built-in per-band Analog/Digital switch makes it the single owned tool that covers both halves of the decision without swapping plugins.
+  - → [[EQ]], [[Master Chain]] — Sage Audio, [How to EQ Your Master](https://www.youtube.com/watch?v=GF-XMVa3lW8)
 
 ## Key Parameters
 

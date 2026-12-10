@@ -194,7 +194,11 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q4.** **Secundal, quartal, quintal — and quartal harmony has no honest name in the tertian system**
 > *Rubric (5):* names all three families with their stacking interval (2) · says quartal falls outside the tertian naming convention and gets mislabelled, usually as sus4 (2) · concludes that a chord name describes harmony built in thirds specifically, so the naming system is a construct with a domain (1)
-> Secundal stacks 2nds and produces clusters that read as timbre rather than harmony; quartal stacks 4ths; quintal stacks 5ths and respells as quartal, so it is not a separate system. Every symbol in the standard vocabulary measures a distance from a stack of thirds — "sus" says a third was replaced, "add" says one was added, "♭5" says one moved. A stack of 4ths gives those symbols nothing to measure against, so the nearest label is a convenience that misdescribes the chord. The conclusion is not that the system fails but that it has a boundary, and knowing where it sits stops you hunting for a symbol that never existed.
+> **Secundal** stacks 2nds and gives clusters that read as timbre, not harmony.
+> **Quartal** stacks 4ths. **Quintal** stacks 5ths and respells as quartal, so it is not a separate system.
+> **Why the naming fails:** every standard symbol measures a distance from a stack of thirds. "sus" says a third was replaced, "add" says one was added, "♭5" says one moved. A stack of 4ths gives them nothing to measure against.
+> **So** the nearest label misdescribes the chord.
+> **Conclusion:** the system has a boundary, not a failure. Knowing where it sits stops you hunting for a symbol that never existed.
 >
 > **Q5.** **maj7, dominant 7, minor 7, minor-major 7 — from major or minor triad × ♭7 or natural 7**
 > One more third on the triad, with two choices underneath it.
@@ -213,7 +217,10 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q10.** **The bass note decides the chord; a bass note already in the upper triad gives only an inversion**
 > *Rubric (5):* says the upper chord stays fixed while the bass note changes the composite's name and function (2) · says a bass note that is already a tone of the upper chord yields an inversion and nothing new (1) · names at least two resulting chord types (1) · says the difficulty is the bass motion and voice leading connecting two readings (1)
-> An E minor triad placed on the ♭6 of E major reads as a ♭6 major 7♯11 with its own root underneath, a ♭7 dominant 13 a fourth below, a iv minor 6/9 a major third below, an altered dominant, and two rarer suspended-dominant colours. The hand does not move. What stops it being a new chord is the bass note belonging to the upper triad already — then you have an inversion, and the arithmetic gives nothing back. The hard part is not naming these but chaining them, because an upper structure arriving without a line into it reads as a wrong bass note rather than as harmony.
+> **One triad, six readings,** set by the bass note alone: a ♭6 major 7♯11 with its own root underneath, a ♭7 dominant 13 a fourth below, a iv minor 6/9 a major third below, an altered dominant, and two rarer suspended-dominant colours.
+> **The hand doesn't move.**
+> **What stops it being new:** a bass note already in the upper triad gives an inversion, nothing more.
+> **The hard part is chaining,** not naming. An upper structure with no line into it sounds like a wrong bass note, not harmony.
 >
 > **Q11.** **Sus replaces a chord tone · add adds one · altered shifts one a half step**
 > Three different operations that all get called colour, which is why they get confused.
@@ -241,7 +248,10 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q19.** **Is any note the leading note of what follows? No is a passing chord, yes a dominant substitute.**
 > *Rubric (5):* states the test in terms of the following chord's leading note (2) · no means passing, yes means a functioning dominant substitute (1) · gives one chord doing both jobs, e.g. ♯iv° to I against ♯iv° to V (1) · concludes that function is contextual rather than a property of the chord (1)
-> Symmetry took the diminished chord's root away, so it carries no function of its own and the job has to be read off what follows. ♯iv° returning to I contains none of I's leading note, so it decorates: it walks 4̂ up to 5̂ and drives nothing. The identical chord moving to V does contain 5̂'s leading note, so it functions, standing in for II7, and it resolves. The general lesson is the one the three functions already teach about ordinary triads, applied to the chord where it is least obvious — function is a relationship between two chords, not a property one chord owns.
+> **Symmetry took the diminished chord's root away,** so it has no function of its own. Read it off what follows.
+> **♯iv° → I:** contains none of I's leading note. It decorates, walking 4̂ up to 5̂, and drives nothing.
+> **♯iv° → V:** contains 5̂'s leading note, so it functions as a stand-in for II7 and resolves.
+> **General lesson:** function is a relationship between two chords, not a property one chord owns.
 >
 > **Q20.** **Which chord tone is in the bass — on guitar the equivalent decision is which tones to drop**
 > Keep the 3rd and 7th, drop the 5th first and the root second.
@@ -257,5 +267,10 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q24.** **E G B C♯ is Em6, C♯m7♭5, or a rootless A9 — and each name predicts a different next chord**
 > *Rubric (5):* gives a set of four pitches with three valid names (1) · names all three readings correctly (2) · says each name implies a different resolution (1) · concludes the name records an intention about what follows, so the ambiguity is a licence rather than a defect (1)
-> Called Em6 the chord is a coloured minor and behaves like one. Called C♯m7♭5 it is half-diminished and wants an F♯ dominant after it, heading to a minor tonic. Called A9 with the root left to the bass it is a dominant, and it wants to fall a fifth to D. The pitches decide none of that. A diminished 7th gives you four such readings and an augmented triad three, and in every case the name is where you record what you intend the next bar to do. Treating the name as a fact about the notes throws that information away and leaves you asking "what is this chord really", which is the question the system cannot answer and does not need to.
+> **Same notes, E G B C♯, three names:**
+> **Em6:** a coloured minor, behaves like one.
+> **C♯m7♭5:** half-diminished. Wants an F♯ dominant next, heading to a minor tonic.
+> **A9 (root left to the bass):** a dominant. Wants to fall a fifth to D.
+> **The pitches decide none of that.** A diminished 7th gives four such readings and an augmented triad three.
+> **The name records what you intend the next bar to do.** "What is this chord really" is a question the system can't answer and doesn't need to.
 ## ✅ End of test

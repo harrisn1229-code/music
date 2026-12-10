@@ -21,7 +21,9 @@ tags: [chain, guitar, track]
 
 ## 1 — Recording Setup
 
-- **Clean signal in > expensive guitar** — "a really cheap guitar with a really, really clean signal — processing it and making it sound great doesn't even matter." Fresh-ish strings, **tune BEFORE the effects**, direct into the [[Universal Audio Apollo Twin MkII]] Hi-Z input — Kenny Beats, [How to Make a Guitar Sample](https://youtu.be/i86bG2OsOSQ).
+- **Clean signal in > expensive guitar**
+  - "a really cheap guitar with a really, really clean signal — processing it and making it sound great doesn't even matter." Fresh-ish strings, **tune BEFORE the effects**, direct into the [[Universal Audio Apollo Twin MkII]] Hi-Z input
+  - — Kenny Beats, [How to Make a Guitar Sample](https://youtu.be/i86bG2OsOSQ).
 - **Pedals-into-DI is a legit lane:** comp pedal first (Dyna Comp-style squash, "very slept on") → dirt → straight into the preamp. **Fuzz straight DI, no amp** — a Big Muff-family fuzz ([[Big Muff Pi]]) direct into the preamp "sounds amazing" — [Guitar Recording Process](https://youtu.be/VruZ-A0_aZk).
 - **Latency:** buffer ~128 while tracking; if monitoring through the sim in Ableton, arm a ghost latency track ([[Latency-Free Tracking]]).
 - Levels: peaks −12 dBFS, ~−18 average ([[Gain Staging]]).
@@ -71,8 +73,13 @@ tags: [chain, guitar, track]
 
 ## 5 — Track FX (optional)
 
-- 🎬 **Reverse-guitar intro swell + [[ValhallaDelay]] Pitch mode** — record a reverse guitar part copying the same chords as the main synth part (Weeknd "Escape From LA"-style intro), then run it through **ValhallaDelay with Pitch mode selected specifically** (not tape/digital) for extra shimmering high-end texture on the swell before the beat drops. → [[ValhallaDelay]], [[Depth and Space]] — loner, [the production secrets behind the weeknd's evolving sound!?](https://www.youtube.com/watch?v=GMeZtNImaT0)
-- **The "Jai Paul" guitar-sample chain** — swap stages 1–5 for: [[Guitar Rig 7 FX|Guitar Rig]] funky patch → [[RC-20 Retro Color]] (variant: + very short room verb, Flux-chorus preset with wobble pulled down, widener — [[Doubler4]]/[[Width Send]]). The instant lo-fi-funk loop tone — Kenny Beats, [How to Make a Guitar Sample](https://youtu.be/i86bG2OsOSQ)
+- 🎬 **Reverse-guitar intro swell + [[ValhallaDelay]] Pitch mode**
+  - Record a reverse guitar part copying the same chords as the main synth part (Weeknd "Escape From LA"-style intro), then run it through **ValhallaDelay with Pitch mode selected specifically** (not tape/digital) for extra shimmering high-end texture on the swell before the beat drops.
+  - → [[ValhallaDelay]], [[Depth and Space]] — loner, [the production secrets behind the weeknd's evolving sound!?](https://www.youtube.com/watch?v=GMeZtNImaT0)
+- **The "Jai Paul" guitar-sample chain**
+  - Swap stages 1–5 for: [[Guitar Rig 7 FX|Guitar Rig]] funky patch → [[RC-20 Retro Color]] (variant: + very short room verb, Flux-chorus preset with wobble pulled down, widener — [[Doubler4]]/[[Width Send]]).
+  - The instant lo-fi-funk loop tone
+  - — Kenny Beats, [How to Make a Guitar Sample](https://youtu.be/i86bG2OsOSQ)
 - **[[Chorus-Ensemble]]** low-mix on clean funk parts.
 
 ## 6 — Bus / Send FX (optional)
@@ -85,19 +92,42 @@ Routing: **Electric Guitar DI → [[2 Guitar Group|Guitar Group]] → [[3 Guitar
 
 - **Clean pop/funk DI (no amp):** Pro-Q → [[Pro-C 2]] (fast, 4–6 dB) → [[Chorus-Ensemble]] — the Nile Rodgers/city-pop lane.
 - **Ambient/washy:** Archetype clean channel → heavy [[Reverb Send Long]] + [[ValhallaShimmer]] insert at low mix.
-- 🎬 **Print-and-repurpose: consolidate a fully-processed melodic guitar part, then reverse + chop it into a SECOND, unrelated ambient texture layer.** After the melodic chain finishes (AmpliTube "clean" → valve comp → Cassette crunch → second amp preset for presence), bounce/consolidate to audio, then reverse and chop the print on a new track; filter it super ambient (low+high cut) → heavy vintage reverb (mix heavy, decay down, size a touch smaller) → half-time — the result "almost sounds like a vocal." Owned: [[UAD Tube-Tech CL 1B mkII]] (valve comp), [[Cassette]], [[EQ Eight]] (filter), [[Reverb]] (vintage verb), [[Automation]] (half-time). → [[Sampling and Sound Selection]], [[Depth and Space]] — loner, [making a soulful afrobeats beat for rema & wizkid from scratch (use voice notes to start ideas!?)](https://www.youtube.com/watch?v=e-KvnLXHAy4)
+- 🎬 **Print-and-repurpose: consolidate a fully-processed melodic guitar part, then reverse + chop it into a SECOND, unrelated ambient texture layer.** After the melodic chain finishes (AmpliTube "clean" → valve comp → Cassette crunch → second amp preset for presence), bounce/consolidate to audio, then reverse and chop the print on a new track
+  - Filter it super ambient (low+high cut) → heavy vintage reverb (mix heavy, decay down, size a touch smaller) → half-time — the result "almost sounds like a vocal." Owned: [[UAD Tube-Tech CL 1B mkII]] (valve comp), [[Cassette]], [[EQ Eight]] (filter), [[Reverb]] (vintage verb), [[Automation]] (half-time).
+  - → [[Sampling and Sound Selection]], [[Depth and Space]] — loner, [making a soulful afrobeats beat for rema & wizkid from scratch (use voice notes to start ideas!?)](https://www.youtube.com/watch?v=e-KvnLXHAy4)
 - **Wall-of-fuzz commit:** [[Big Muff Pi]] → 1073 (no sim, no cab) — print it.
 
 ## From videos
 
-- **Interface gain-staging rule for guitar DI: avoid clipping the input, but don't set gain so low the amp sim/modeler is starved of signal** — an amp-sim stage expects a certain input level to "function properly," so under-gaining changes its behavior, not just its loudness. **Always record the DI in parallel with the amp/Kemper signal**, via an active DI box (20 dB pad used here) with a link/thru output feeding the amp sim/Kemper simultaneously onto a second interface channel — two stated reasons: full re-ampability if the chosen tone doesn't work out later, and a high-gain amp tone obscures exactly where a note's timing/accent falls, so the clean DI makes rhythmic mistakes far easier to hear and fix. **Tone-dialing workflow, zero-up not high-down:** start amp-sim/Kemper gain at zero and work up until it suits the playing, rather than starting hot and pulling back; named mistakes to avoid are too much gain ("just mud") and scooping all the mids (mids are "where all the meat is" of a guitar tone and scooping undermines sitting in a mix); keep every knob move small — "if you have to do really big moves, probably something in the chain isn't suited for the sound you're after." An overdrive pedal run with its OWN gain at zero works as a pre-EQ stage (tightens/compacts the DI signal before the amp sim) rather than as added distortion. → [[Gain Staging]] — BERNTH feat. Daniel Fellner, [[4 BEST HOME RECORDING TRICKS! - Dialing In Your Perfect Guitar Tone]]
+- **Interface gain-staging rule for guitar DI: avoid clipping the input, but don't set gain so low the amp sim/modeler is starved of signal**
+  - An amp-sim stage expects a certain input level to "function properly," so under-gaining changes its behavior, not just its loudness.
+  - **Always record the DI in parallel with the amp/Kemper signal**, via an active DI box (20 dB pad used here) with a link/thru output feeding the amp sim/Kemper simultaneously onto a second interface channel
+  - Two stated reasons: full re-ampability if the chosen tone doesn't work out later, and a high-gain amp tone obscures exactly where a note's timing/accent falls, so the clean DI makes rhythmic mistakes far easier to hear and fix.
+  - **Tone-dialing workflow, zero-up not high-down:** start amp-sim/Kemper gain at zero and work up until it suits the playing, rather than starting hot and pulling back
+  - Named mistakes to avoid are too much gain ("just mud") and scooping all the mids (mids are "where all the meat is" of a guitar tone and scooping undermines sitting in a mix)
+  - Keep every knob move small — "if you have to do really big moves, probably something in the chain isn't suited for the sound you're after." An overdrive pedal run with its OWN gain at zero works as a pre-EQ stage (tightens/compacts the DI signal before the amp sim) rather than as added distortion.
+  - → [[Gain Staging]] — BERNTH feat. Daniel Fellner, [[4 BEST HOME RECORDING TRICKS! - Dialing In Your Perfect Guitar Tone]]
 
-- **Run compression UNLINKED (dual-mono) to fix a right-heavy stereo signal — each channel gets its own detector, so the louder side is hit with more gain reduction and the two even out, without manual gain-riding.** "So hitting it with mono, which means you know, the left and right channel operate with their own brand through this threshold, and this was a right-heavy signal, so I'm hitting the right side with a little more compression, this is evening them out ever so slightly." Paired with a static EQ pass on the same track: a resonance pulled down ~2 dB, more midrange presence, reduced hiss, boosted low end. On a separate synth-guitar hybrid track, only light compression control was applied, EQ present but inactive — a reminder that "already sounds pretty rad" is a legitimate stopping point. → [[Width and Stereo]], [[Compression]], [[Sound Selection Guide]], [[Dua Lipa Vocal Chain]] — Mix with the Masters (Josh Gudwin), [[Mixing Dua Lipa's vocals with Josh Gudwin]]
-- **Consolidate/reverse/chop a fully-processed melodic guitar print into a second ambient texture layer, filtered and vintage-reverbed until it "almost sounds like a vocal"** — see the inline 🎬 note in Variations above. → [[UAD Tube-Tech CL 1B mkII]], [[Cassette]], [[Reverb]] — loner, [making a soulful afrobeats beat for rema & wizkid from scratch (use voice notes to start ideas!?)](https://www.youtube.com/watch?v=e-KvnLXHAy4)
+- **Run compression UNLINKED (dual-mono) to fix a right-heavy stereo signal — each channel gets its own detector, so the louder side is hit with more gain reduction and the two even out, without manual gain-riding.**
+  - "So hitting it with mono, which means you know, the left and right channel operate with their own brand through this threshold, and this was a right-heavy signal, so I'm hitting the right side with a little more compression, this is evening them out ever so slightly." Paired with a static EQ pass on the same track: a resonance pulled down ~2 dB, more midrange presence, reduced hiss, boosted low end.
+  - On a separate synth-guitar hybrid track, only light compression control was applied, EQ present but inactive — a reminder that "already sounds pretty rad" is a legitimate stopping point.
+  - → [[Width and Stereo]], [[Compression]], [[Sound Selection Guide]], [[Dua Lipa Vocal Chain]] — Mix with the Masters (Josh Gudwin), [[Mixing Dua Lipa's vocals with Josh Gudwin]]
+- **Consolidate/reverse/chop a fully-processed melodic guitar print into a second ambient texture layer, filtered and vintage-reverbed until it "almost sounds like a vocal"**
+  - See the inline 🎬 note in Variations above.
+  - → [[UAD Tube-Tech CL 1B mkII]], [[Cassette]], [[Reverb]] — loner, [making a soulful afrobeats beat for rema & wizkid from scratch (use voice notes to start ideas!?)](https://www.youtube.com/watch?v=e-KvnLXHAy4)
 - **Reverse-guitar intro swell + ValhallaDelay Pitch mode for extra high-end texture, sourced** — see the inline 🎬 note in §5 above. → [[ValhallaDelay]] — loner, [the production secrets behind the weeknd's evolving sound!?](https://www.youtube.com/watch?v=GMeZtNImaT0)
-- **Lead-guitar chain: analog mixer drive → [[Guitar Rig 7 FX|Guitar Rig]] amp sim → a tape plugin for breakup, A/B'd with/without to show how much of the "amp" character was actually coming from the tape stage, not the sim alone** — a concrete demonstration that a tape/saturation stage after an amp sim isn't optional coloring, it's doing real character work; worth A/B'ing the tape stage on/off on any amp-sim lead to hear how much it's actually contributing. → [[Ghz Tupe 3]], [[Saturation and Distortion]] — Zach Scholz, [I Tried Recording a Song Like It's 1976](https://www.youtube.com/watch?v=6kA1mWeTiZc)
-- **Mid-song effect switch as an arrangement move, not a whole-song setting** — switching a pedal/effects unit on specifically for one section (a guitar swell mid-tune) then back off, rather than committing an effect to the whole part — a reminder that a track FX stage can be automated per-section rather than fixed to a single choice for the entire take. Also stacked a touch of tape echo on the same lead part. → [[Automation]] — Zach Scholz, [I Tried Recording a Song Like It's 1976](https://www.youtube.com/watch?v=6kA1mWeTiZc)
-- **Chromeo's own account confirms the "Nile Rodgers lane" above is the real Chic/Bob Clearmountain technique** — guitar straight into a preamp, zero amp, flat EQ and zero compression on the raw DI ("it already sounds kind of punchy... punchier than when you go through an amp"), pickup position 2 (bridge+middle "quack"), THEN a heavy compressor pass to exaggerate the percussive attack — matches the Pro-Q → [[Pro-C 2]] → [[Chorus-Ensemble]] variation almost stage-for-stage. Clean direct with no compression at all is also a legitimate end tone, not just a step. — Sol State, [Get Chromeo's Guitar Sound in 5 Min.](https://www.youtube.com/watch?v=bj2dWuFYzMQ)
+- **Lead-guitar chain: analog mixer drive → [[Guitar Rig 7 FX|Guitar Rig]] amp sim → a tape plugin for breakup, A/B'd with/without to show how much of the "amp" character was actually coming from the tape stage, not the sim alone**
+  - a concrete demonstration that a tape/saturation stage after an amp sim isn't optional coloring, it's doing real character work
+  - Worth A/B'ing the tape stage on/off on any amp-sim lead to hear how much it's actually contributing.
+  - → [[Ghz Tupe 3]], [[Saturation and Distortion]] — Zach Scholz, [I Tried Recording a Song Like It's 1976](https://www.youtube.com/watch?v=6kA1mWeTiZc)
+- **Mid-song effect switch as an arrangement move, not a whole-song setting**
+  - Switching a pedal/effects unit on specifically for one section (a guitar swell mid-tune) then back off, rather than committing an effect to the whole part
+  - a reminder that a track FX stage can be automated per-section rather than fixed to a single choice for the entire take.
+  - Also stacked a touch of tape echo on the same lead part.
+  - → [[Automation]] — Zach Scholz, [I Tried Recording a Song Like It's 1976](https://www.youtube.com/watch?v=6kA1mWeTiZc)
+- **Chromeo's own account confirms the "Nile Rodgers lane" above is the real Chic/Bob Clearmountain technique**
+  - Guitar straight into a preamp, zero amp, flat EQ and zero compression on the raw DI ("it already sounds kind of punchy... punchier than when you go through an amp"), pickup position 2 (bridge+middle "quack"), THEN a heavy compressor pass to exaggerate the percussive attack — matches the Pro-Q → [[Pro-C 2]]
+  - → [[Chorus-Ensemble]] variation almost stage-for-stage. Clean direct with no compression at all is also a legitimate end tone, not just a step. — Sol State, [Get Chromeo's Guitar Sound in 5 Min.](https://www.youtube.com/watch?v=bj2dWuFYzMQ)
 
 ## Sources
 

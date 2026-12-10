@@ -12,11 +12,18 @@ lesson: 1
 **Q.** What is proximity effect, and how do you use it?
 
 > [!question]- Answer
-> **Bass response rises as a directional mic gets closer to the source.** Use it as a tone control: move in (2–6 in) for weight and intimacy; **back off to stop a vocal getting boomy** — the same fix as a low-end EQ cut, applied at the source. Only applies to **directional** mics; omni has essentially none.
+> **Bass rises as a directional mic gets closer.**
+>
+> Use it as tone control: move in (2–6 in) for weight and intimacy.
+>
+> **Back off to stop a vocal getting boomy** — the low-end EQ cut, done at the source.
+>
+> Only **directional** mics; omni has essentially none.
 
 ## Why it matters
 
-The most useful mic fact there is, because it turns distance into a knob. Directly relevant to the TLM 102 and SM57. It's also why a pop filter helps twice — it blocks plosives and sets a minimum distance, which keeps tone consistent.
+- Turns distance into a knob. Relevant to the TLM 102 and SM57.
+- A pop filter helps twice: blocks plosives and sets a minimum distance, keeping tone consistent.
 
 ## Drill
 

@@ -19,7 +19,9 @@ briefed: backlog
 
 ## Synopsis
 
-Kenny Beats responds to a viewer question about getting beats heard. Core position: "if your music's good enough, someone will find it" stopped being true — there's too much content competing for attention now, so making the music and making the music *discoverable* are two separate, equally hard problems. His practical answer for producers without a marketing instinct: don't force yourself to become a content creator, collaborate with someone whose actual skill is presentation (design, visuals, "the language" around the music) instead.
+- Kenny Beats responds to a viewer question about getting beats heard.
+  - Core position: "if your music's good enough, someone will find it" stopped being true — there's too much content competing for attention now, so making the music and making the music *discoverable* are two separate, equally hard problems.
+  - His practical answer for producers without a marketing instinct: don't force yourself to become a content creator, collaborate with someone whose actual skill is presentation (design, visuals, "the language" around the music) instead.
 
 ## Techniques
 

@@ -18,7 +18,9 @@ tags: [yt-note, music, theory, ear-training, intervals]
 
 ## Synopsis
 
-A song-anchor mnemonic system for interval ear training: instead of drilling intervals as abstract distances, memorize one famous melody's opening two notes per interval, then compare a new interval you're trying to identify against that anchor. Covers all 12 intervals inside the octave, ascending, plus a bonus 13th interval (minor 9th) the presenter considers worth knowing despite being outside the octave. Part 1 of 2 — [[Songs that will help you identify descending intervals]] is the companion video.
+- A song-anchor mnemonic system for interval ear training: instead of drilling intervals as abstract distances, memorize one famous melody's opening two notes per interval, then compare a new interval you're trying to identify against that anchor.
+  - Covers all 12 intervals inside the octave, ascending, plus a bonus 13th interval (minor 9th) the presenter considers worth knowing despite being outside the octave.
+  - Part 1 of 2 — [[Songs that will help you identify descending intervals]] is the companion video.
 
 ## Techniques
 
@@ -28,7 +30,10 @@ A song-anchor mnemonic system for interval ear training: instead of drilling int
 - **Minor 3rd** — "Mad World" (Tears for Fears/Gary Jules): "All around me are..." — F to A♭. Carries an inherently "minor" color even in isolation.
 - **Major 3rd** — "Sir Duke" (Stevie Wonder), opens by outlining a major chord; "Let's Dance" (David Bowie) — outlines a dominant 7 chord, but the first two notes (E♭→G) are still a major 3rd.
 - **Perfect 4th** — "Summer Nights" (Grease) bass line's opening two notes.
-- **Tritone (aug 4th/dim 5th)** — most dissonant common interval, "foreboding." "YYZ" (Rush) — the whole intro vamps on the tritone. *The Simpsons* theme's opening tag rises a tritone then resolves to the perfect 5th — good demonstration of tension (tritone) → release (5th). Side-note: the "banned by the Church" tritone myth is debunked (credited to Adam Neely) but the association persists because the interval genuinely sounds unusually dark.
+- **Tritone (aug 4th/dim 5th)** — most dissonant common interval, "foreboding."
+  - "YYZ" (Rush) — the whole intro vamps on the tritone.
+  - *The Simpsons* theme's opening tag rises a tritone then resolves to the perfect 5th — good demonstration of tension (tritone) → release (5th).
+  - Side-note: the "banned by the Church" tritone myth is debunked (credited to Adam Neely) but the association persists because the interval genuinely sounds unusually dark.
 - **Perfect 5th** — Star Wars main theme's opening two notes (B♭→F); also the *E.T.* theme's opening two notes. Sounds "at rest"/consonant — can be confused for an octave since only the octave is more resolved-sounding.
 - **Minor 6th** — context-dependent character (tense-sounding rising out of a minor key, purely resolved in isolation). "Baker Street" (Gerry Rafferty) sax line's opening two notes; "The Entertainer" (Scott Joplin) main melody — reads as very resolved here because it lands on the 3rd of the tonic chord.
 - **Major 6th** — also context-dependent, tends to want to resolve down to the 5th scale degree. "The Holly and the Ivy" (traditional carol), first two notes.

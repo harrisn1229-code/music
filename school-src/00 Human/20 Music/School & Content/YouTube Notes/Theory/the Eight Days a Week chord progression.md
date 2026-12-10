@@ -27,8 +27,12 @@ A deep-dive on one specific progression — I–II–IV–I with the second chor
 - **Two ways to hear the II chord:**
   - **Temporary Lydian** — E major contains G♯, which is D's raised 4th degree, so the progression briefly tips into D Lydian; the next chord (G, natural 4th) restores plain D major, giving a deliberate uplift-then-settle arc across the loop.
   - **Interrupted secondary dominant** — II functions as the V of V (E is a 5th below A, the key's real dominant), so the ear expects a II→V (E→A) resolution; instead the progression moves to IV (G), redirecting the expected pull rather than completing it — an interrupted cadence.
-- **Voicing choice changes the character without changing the chords**: root-position throughout produces pure parallel motion (every note moves the same direction together) — reads as powerful/unified, more like one big riff than four distinct chords. An alternative voicing with a stepwise-descending top line (A→G♯→G→F♯) gives each chord more independent identity instead. Neither is "correct" — a deliberate choice between unity and voice independence.
-- **Song examples**: The Beatles — "Eight Days a Week," "You Won't See Me," and "Sgt. Pepper's Lonely Hearts Club Band" (title track, with dominant 7ths added to every chord for a bluesier variant); several Beatles solo-career tracks also reuse it. Queen's "It's a Kind of Magic" (the vocal melody leans directly into the raised-4th/Lydian color on the II chord). Also used in the *Undertale* and *Sonic* game soundtracks.
+- **Voicing choice changes the character without changing the chords**: root-position throughout produces pure parallel motion (every note moves the same direction together) — reads as powerful/unified, more like one big riff than four distinct chords.
+  - An alternative voicing with a stepwise-descending top line (A→G♯→G→F♯) gives each chord more independent identity instead.
+  - Neither is "correct" — a deliberate choice between unity and voice independence.
+- **Song examples**: The Beatles — "Eight Days a Week," "You Won't See Me," and "Sgt. Pepper's Lonely Hearts Club Band" (title track, with dominant 7ths added to every chord for a bluesier variant); several Beatles solo-career tracks also reuse it.
+  - Queen's "It's a Kind of Magic" (the vocal melody leans directly into the raised-4th/Lydian color on the II chord).
+  - Also used in the *Undertale* and *Sonic* game soundtracks.
 
 ## Routed to
 

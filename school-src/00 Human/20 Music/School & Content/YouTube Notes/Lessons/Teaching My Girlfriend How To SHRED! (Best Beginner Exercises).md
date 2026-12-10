@@ -22,7 +22,9 @@ BERNTH teaches his girlfriend (a true absolute beginner, no prior guitar experie
 
 ## Techniques
 
-- **True beginner exercise 0: one single fretted note, straight 16th notes, no metronome yet.** Pick one note (worked example: C, 5th fret G string), and drill pure down-up alternate-picking motion with zero fretting-hand attention — before introducing a metronome, before any note-to-note movement. Deliberately isolates the picking-hand motion as the very first skill, ahead of everything else in this batch's more advanced workouts.
+- **True beginner exercise 0: one single fretted note, straight 16th notes, no metronome yet.**
+  - Pick one note (worked example: C, 5th fret G string), and drill pure down-up alternate-picking motion with zero fretting-hand attention — before introducing a metronome, before any note-to-note movement.
+  - Deliberately isolates the picking-hand motion as the very first skill, ahead of everything else in this batch's more advanced workouts.
 - **Origin story for the closed-fist pick grip**: BERNTH started with an open hand and a reverse picking angle, and switched to the closed-fist grip specifically because the open-hand approach caused unwanted string/knob/switch contact at speed — direct personal evidence for the grip cue already logged in [[Directional Alternate Picking System]].
 
 ## Routed to

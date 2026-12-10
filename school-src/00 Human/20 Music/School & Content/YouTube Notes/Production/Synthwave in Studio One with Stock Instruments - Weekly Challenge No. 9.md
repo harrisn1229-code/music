@@ -19,7 +19,9 @@ tags: [yt-note, music, production, synthwave, retrowave, sound-design, compositi
 
 ## Synopsis
 
-Weekly Challenge #9: a live, 2-hour synthwave build in **Studio One** (a different DAW than Nate's Ableton Live — techniques below are DAW-agnostic), self-described as Max's first synthwave attempt. He goes fast (140 BPM, outrun/vaporwave-adjacent), building drums → bass pluck → chords/passing-chord progression → toms → a phaser-heavy intro bass synth → a saw lead with LFO-modulated pitch and flanger, finishing with a B-section that duplicates and "beefs up" the bass and kick for an energy lift. It's a useful companion to the vault's already-detailed [[Synthwave]] playbook — this session adds concrete drum-envelope, distortion-cleanup, intro-transition, and melody-writing details the existing page didn't have, plus reinforces several pillars (quantized rigidity, chorus/distortion-forward synths, big reverb) from an independent source.
+- Weekly Challenge #9: a live, 2-hour synthwave build in **Studio One** (a different DAW than Nate's Ableton Live — techniques below are DAW-agnostic), self-described as Max's first synthwave attempt.
+  - He goes fast (140 BPM, outrun/vaporwave-adjacent), building drums → bass pluck → chords/passing-chord progression → toms → a phaser-heavy intro bass synth → a saw lead with LFO-modulated pitch and flanger, finishing with a B-section that duplicates and "beefs up" the bass and kick for an energy lift.
+  - It's a useful companion to the vault's already-detailed [[Synthwave]] playbook — this session adds concrete drum-envelope, distortion-cleanup, intro-transition, and melody-writing details the existing page didn't have, plus reinforces several pillars (quantized rigidity, chorus/distortion-forward synths, big reverb) from an independent source.
 
 ## Techniques
 

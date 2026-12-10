@@ -34,7 +34,9 @@ The six open strings, from lowest to highest, are written as follows. The open f
 
 ### Note values and time
 
-A note's shape says how long it lasts, and the lengths nest inside each other by halves. A whole note lasts four beats in common time. A half note lasts two, a quarter note one. The signs for silence, the rests, follow the same scheme, and later chapters take them up. The time signature, introduced on page 4, is two numbers stacked at the start of the music. The top number says how many beats are in a bar; the bottom says which note value counts as one beat. So 4/4 is four quarter-note beats to a bar, 3/4 three, and 2/4 two. The bar lines divide the music into those groups, and counting them aloud is the surest way to keep your place.
+A note's shape says how long it lasts, and the lengths nest inside each other by halves. A whole note lasts four beats in common time. A half note lasts two, a quarter note one. The signs for silence, the rests, follow the same scheme, and later chapters take them up. The time signature, introduced on page 4, is two numbers stacked at the start of the music.
+
+The top number says how many beats are in a bar; the bottom says which note value counts as one beat. So 4/4 is four quarter-note beats to a bar, 3/4 three, and 2/4 two. The bar lines divide the music into those groups, and counting them aloud is the surest way to keep your place.
 
 ```abc
 X:1
@@ -66,7 +68,9 @@ That is the shape the upper-register exercises train, and the book builds it in 
 
 ### The lower register and ledger lines
 
-The lower register, introduced on page 12 and worked in the exercise that follows, is where ledger lines arrive. The sixth string gives E, F and G, as the open string, the first fret and the third fret; the fifth string gives A, B and C as open, second fret and third fret. These sit below the staff, so they are read from ledger lines. Count ledger lines carefully: each one is a step of a third from the next, and the space between two ledger lines is also a note. A common error is to read a note on the second ledger line as though it were on the first. If a note is not obvious, count down from the bottom line of the staff, using the lines and spaces in turn.
+The lower register, introduced on page 12 and worked in the exercise that follows, is where ledger lines arrive. The sixth string gives E, F and G, as the open string, the first fret and the third fret; the fifth string gives A, B and C as open, second fret and third fret. These sit below the staff, so they are read from ledger lines.
+
+Count ledger lines carefully: each one is a step of a third from the next, and the space between two ledger lines is also a note. A common error is to read a note on the second ledger line as though it were on the first. If a note is not obvious, count down from the bottom line of the staff, using the lines and spaces in turn.
 
 ### Chords and the rhythm thread
 
@@ -129,7 +133,9 @@ In the second bar the tied A carries into the third bar, giving it a total of si
 
 ### The first solos
 
-Page 23 introduces the solo, an arrangement with melody and accompaniment in the same part. Two or more lines go on at once, so you hold the lower notes for their full time value while the melody moves above them. That is the instruction attached to it: every note held for its full time. It is the first place where fingers must stay down while others move, which is the real skill of playing more than one line. The page 24 chord diagrams are the matching step in the rhythm track. A chord diagram is a small grid showing the strings and frets, with dots for the fingers, and it lets the book stop writing every chord as notes. The track has progressed from symbols (page 11) to bass notes and chords (page 17) to diagrams (page 24).
+Page 23 introduces the solo, an arrangement with melody and accompaniment in the same part. Two or more lines go on at once, so you hold the lower notes for their full time value while the melody moves above them. That is the instruction attached to it: every note held for its full time. It is the first place where fingers must stay down while others move, which is the real skill of playing more than one line.
+
+The page 24 chord diagrams are the matching step in the rhythm track. A chord diagram is a small grid showing the strings and frets, with dots for the fingers, and it lets the book stop writing every chord as notes. The track has progressed from symbols (page 11) to bass notes and chords (page 17) to diagrams (page 24).
 
 ### The remaining pages
 
@@ -153,7 +159,9 @@ Pages 30 to 44 bring in two major keys, G and F, three new rhythms, and the rela
 
 ### Two new keys
 
-The key of G has one sharp, F sharp, in its signature. The key of F has one flat, B flat. The signature at the start of every staff means that note is altered every time it occurs, in every octave, unless a natural cancels it. For G major in first position, the new thing to feel is the F sharp on the first string's second fret, which is also the fourth string's fourth fret. For F, the B flat is the first fret of the fifth string, and the key brings the grand barre, introduced with F on page 35: one finger laid across all six strings at a fret, the shape that lets a chord with no open strings be moved up the neck. The F major chord at the first fret is the first time you meet it.
+The key of G has one sharp, F sharp, in its signature. The key of F has one flat, B flat. The signature at the start of every staff means that note is altered every time it occurs, in every octave, unless a natural cancels it. For G major in first position, the new thing to feel is the F sharp on the first string's second fret, which is also the fourth string's fourth fret.
+
+For F, the B flat is the first fret of the fifth string, and the key brings the grand barre, introduced with F on page 35: one finger laid across all six strings at a fret, the shape that lets a chord with no open strings be moved up the neck. The F major chord at the first fret is the first time you meet it.
 
 ### Sixteenth notes
 
@@ -206,7 +214,9 @@ Pages 45 to 59 add the last open-position keys, the chromatic scale, three right
 
 ### Movable chord forms
 
-An open chord is tied to the nut because its open strings stay fixed in pitch. A shape made entirely of fretted notes has no such tie; slide it up one fret and every note rises by a semitone, so the chord keeps its character and changes only its root. The root is the note that names the chord, and it is the lowest anchor. Know which string and finger carries the root and you can name the chord at any fret. A familiar illustration is the barre shape on the sixth string: with the root on the sixth string, the barre at the first fret is F, at the third fret G, at the fifth fret A. The same logic applies to every shape on page 58, where all eleven forms are collected.
+An open chord is tied to the nut because its open strings stay fixed in pitch. A shape made entirely of fretted notes has no such tie; slide it up one fret and every note rises by a semitone, so the chord keeps its character and changes only its root. The root is the note that names the chord, and it is the lowest anchor.
+
+Know which string and finger carries the root and you can name the chord at any fret. A familiar illustration is the barre shape on the sixth string: with the root on the sixth string, the barre at the first fret is F, at the third fret G, at the fifth fret A. The same logic applies to every shape on page 58, where all eleven forms are collected.
 
 Leavitt's own caution is that eleven forms alone will have you moving up and down the neck a great deal, and that the more forms you know the less distance you travel. The last point on page 58 is the Chord Simplification and Substitution Chart: a guide to replacing a difficult chord with an easier one. It is a useful idea for reading: a part with a complicated chord symbol can often be played with a simpler relative and still do its job.
 
@@ -241,7 +251,9 @@ Sharps are added in the order F, C, G, D, A, E, B and flats in the reverse, B, E
 
 ### Three techniques as etudes
 
-Alongside the keys, three etudes teach right-hand techniques and are meant to be treated as technique, not as pieces. The Endurance Etude on pages 48 and 49 builds stamina: observe the changes of tempo, and play the dynamics rather than reading past them. The Reverse Alternate Picking Study on page 52 asks for strict attention to the stroke markings, which turn the usual stroke assignment around; follow them exactly, even where another stroke feels more natural. Page 59 teaches a second way to pick, attacking each new string with a down stroke. Leavitt is explicit that this is a supplement, not a replacement: the most concentrated effort must still go on alternate picking. Apply it first where the book points, at measure 20 of the Endurance Etude.
+Alongside the keys, three etudes teach right-hand techniques and are meant to be treated as technique, not as pieces. The Endurance Etude on pages 48 and 49 builds stamina: observe the changes of tempo, and play the dynamics rather than reading past them. The Reverse Alternate Picking Study on page 52 asks for strict attention to the stroke markings, which turn the usual stroke assignment around; follow them exactly, even where another stroke feels more natural.
+
+Page 59 teaches a second way to pick, attacking each new string with a down stroke. Leavitt is explicit that this is a supplement, not a replacement: the most concentrated effort must still go on alternate picking. Apply it first where the book points, at measure 20 of the Endurance Etude.
 
 The Dynamic Etude on pages 54 and 55 is a duet where the dynamics are the point, and is the occasion to practise treating dynamics as part of the notes rather than an afterthought.
 
@@ -280,7 +292,9 @@ Staying in one position means the hand does not move; each finger has its fret. 
 
 ### Finger stretch
 
-Some notes of a scale or piece lie just outside the four frets. They are reached by finger stretch, written F.S., which stretches the first or fourth finger by one fret without moving the hand. The rule is firm, not a matter of taste. For a note that belongs to the scale, the stretch follows the fingering type: in type 1 the first finger does it, and in type 4 the fourth. For a note outside the scale, use the first finger when moving upward and the fourth when moving downward, whatever the type. Page 61 adds the exception: always move back into the position from a stretch, never away from it. That is what the F.S. marks on the pages are for, and they are the point of the C major scale on pages 60 and 61.
+Some notes of a scale or piece lie just outside the four frets. They are reached by finger stretch, written F.S., which stretches the first or fourth finger by one fret without moving the hand. The rule is firm, not a matter of taste. For a note that belongs to the scale, the stretch follows the fingering type: in type 1 the first finger does it, and in type 4 the fourth.
+
+For a note outside the scale, use the first finger when moving upward and the fourth when moving downward, whatever the type. Page 61 adds the exception: always move back into the position from a stretch, never away from it. That is what the F.S. marks on the pages are for, and they are the point of the C major scale on pages 60 and 61.
 
 ### No open strings
 

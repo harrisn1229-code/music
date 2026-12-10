@@ -12,11 +12,15 @@ concepts: 13
 
 # Course 29 — Chord Vocabulary
 
-Teaches how to **spell** a chord, and how the naming system that spells it actually works. One rule builds the whole vocabulary; the rest of the course is what happens at the edges of that rule — extensions, removals, alterations, symmetry, and the point where a name stops being a fact and becomes a choice.
+Teaches how to **spell** a chord, and how the naming system that spells it works.
+
+- One rule builds the whole vocabulary.
+- The rest of the course is the edges of that rule: extensions, removals, alterations, symmetry, and where a name stops being a fact and becomes a choice.
 
 **What it assumes**
 
-- [[Course 01 — Derivation Rules]] — chord spelling is interval arithmetic. Major and minor thirds have to be automatic before stacking them means anything. Function is *not* a prerequisite; this course is the vocabulary, [[Course 02 — Chord Function]] is the grammar, and they can run in either order.
+- [[Course 01 — Derivation Rules]] — chord spelling is interval arithmetic; major and minor thirds must be automatic before stacking them means anything.
+- Function is *not* a prerequisite. This course is the vocabulary, [[Course 02 — Chord Function]] the grammar; either order.
 
 | Lesson | Title | Concepts | Test |
 |-----|---|---|---|
@@ -72,10 +76,23 @@ Teaches how to **spell** a chord, and how the naming system that spells it actua
 
 **The material**
 - One more third on top of the triad, and [[CHD-C04 — The four seventh qualities|four qualities fall out of a two-by-two grid]] — {major or minor triad} × {♭7 or natural 7}.
-- maj7 (1 3 5 7), dominant 7 (1 3 5 ♭7), minor 7 (1 ♭3 5 ♭7), minor-major 7 (1 ♭3 5 7). Two more sit on the diminished triad: half-diminished m7♭5 (1 ♭3 ♭5 ♭7) and diminished 7 (1 ♭3 ♭5 ♭♭7), which differ only in the seventh.
-- **The diatonic placement is the part worth memorising.** Dominant 7 occurs on exactly one degree of a major key and half-diminished on exactly one, so either chord spotted out of context names its parent key. A bare maj7 is ambiguous, a bare m7 worse.
+- Four on the major/minor triads:
+  - **maj7** (1 3 5 7)
+  - **dominant 7** (1 3 5 ♭7)
+  - **minor 7** (1 ♭3 5 ♭7)
+  - **minor-major 7** (1 ♭3 5 7)
+- Two on the diminished triad (they differ only in the 7th):
+  - **half-diminished m7♭5** (1 ♭3 ♭5 ♭7)
+  - **diminished 7** (1 ♭3 ♭5 ♭♭7)
+- **The diatonic placement is the part worth memorising.**
+  - Dominant 7 occurs on exactly one degree of a major key; half-diminished on exactly one.
+  - Spot either out of context and it names its parent key.
+  - A bare maj7 is ambiguous, a bare m7 worse.
 - Keep stacking and you reach 9, 11 and 13 — but [[CHD-C05 — 9, 11 and 13 need a complete structure underneath|an extension name needs a complete structure underneath it]].
-- "9 = 2, 11 = 4, 13 = 6, an octave up" is usually true and is not the rule. The rule is a role test: full triad present → the 2 becomes a 9; full seventh chord present → the 6 becomes a 13. Pull the lower tone and the name reverts, whatever octave it is voiced in.
+- "9 = 2, 11 = 4, 13 = 6, an octave up" is usually true but is not the rule. The rule is a **role test**:
+  - Full triad present → the 2 becomes a 9.
+  - Full seventh chord present → the 6 becomes a 13.
+  - Pull the lower tone and the name reverts, whatever octave it's voiced in.
 - Cadd9 against Csus2 is that one fact — is the 3rd there. And Cmaj7♯11 is never called ♯4, because it sits on a complete seventh chord.
 - **What you play is smaller than what you spell.** Drop the 5th on a 9th chord, the 3rd on an 11th because it clashes with the 11, and the 5th, 9th and especially the 11th on a 13th.
 - Then the move that turns three shapes into a vocabulary: [[CHD-C06 — Upper structures: a chord over a foreign bass|an upper structure is a chord over a bass note that is not its own]].
@@ -107,13 +124,22 @@ Teaches how to **spell** a chord, and how the naming system that spells it actua
 - **sus replaces the 3rd** with the 2nd or the 4th, so the chord is neither major nor minor. **add keeps the triad** and adds one note with no 7th: Cadd9 is C E G D, while C9 is C E G B♭ D.
 - sus4 carries a pull and usually resolves; sus2 pulls weakly and often just sits as an open colour. In practice only two see much use — sus4 on major triads and 7sus4 on dominants.
 - [[CHD-C08 — Alteration proper: the dominant's movable tones|Alteration is the third operation]]: a chord tone shifted a half step. It is a dominant-family device, and the movable tones are the 5th and the 9th — ♭5, ♯5, ♭9, ♯9, ♯11.
-- One rule governs all of them: **do not alter a note the melody is sitting on.** The symbol names a scale as much as a note stack, which is why G7♭9 and G7♭13 are interchangeable in writing and 7♯11 and 7♭5 share one physical voicing.
-- [[CHD-C09 — The sixth chord, and the minor-6 naming trap|The 6th chord]] is a triad plus the 6th degree and no 7th — a milder colour than a 7th. The trap: the added 6th is always the **major** 6th, even on a minor triad, so Bm6 is B D F♯ G♯.
-- A 6th chord is note-for-note its relative minor 7th — C6 is Am7 — and with no bass to anchor a root, both names are defensible. Classical figured bass also writes a superscript 6 for first inversion, so "C6" means C/E in an analysis and C E G A on a chart.
+- One rule governs all of them: **do not alter a note the melody is sitting on.**
+  - The symbol names a scale as much as a note stack.
+  - So G7♭9 and G7♭13 are interchangeable in writing, and 7♯11 and 7♭5 share one physical voicing.
+- [[CHD-C09 — The sixth chord, and the minor-6 naming trap|The 6th chord]] is a triad plus the 6th degree and no 7th: a milder colour than a 7th.
+  - The trap: the added 6th is always the **major** 6th, even on a minor triad. Bm6 = B D F♯ G♯.
+- A 6th chord is note-for-note its relative minor 7th: **C6 = Am7**. With no bass to anchor a root, both names are defensible.
+- Classical figured bass writes a superscript 6 for first inversion, so "C6" means C/E in an analysis and C E G A on a chart.
 - Then the two chords built from one interval repeated: [[CHD-C10 — The symmetrical chords, and what symmetry costs them|the symmetrical chords]]. Diminished 7 is 3+3+3 and augmented is 4+4.
-- Symmetry buys transposability — slide a diminished 7th shape up three frets and it is the same four pitches — and costs a root the ear can find, a true inversion, and any function of its own. One dim7 has four names, one augmented triad three.
-- **The functional half, which the reference note leaves out.** Look at the notes of the diminished chord. Is any one of them the leading note of the chord that follows? **No → a passing chord**, colouring the line and driving nothing. **Yes → a dominant substitute**, and it will resolve.
-- The same ♯iv° is passing on the way to I — the leading note of I is not in it — and a functioning dominant on the way to V, because ♯4̂ *is* the leading note of 5̂. One shape, two jobs, decided entirely by what comes next.
+- Symmetry **buys** transposability: slide a diminished 7th shape up three frets and it's the same four pitches.
+- It **costs** a root the ear can find, a true inversion, and any function of its own.
+- One dim7 has four names; one augmented triad has three.
+- **The functional half, which the reference note leaves out.** Look at the notes of the diminished chord: is any one the leading note of the chord that follows?
+  - **No** → a passing chord: colours the line, drives nothing.
+  - **Yes** → a dominant substitute, and it will resolve.
+- The same ♯iv° is **passing** on the way to I (the leading note of I isn't in it) and a **functioning dominant** on the way to V (♯4̂ *is* the leading note of 5̂).
+- One shape, two jobs, decided by what comes next.
 
 **Concepts**
 - [[CHD-C07 — Sus removes, add adds — neither is an alteration]]
@@ -137,10 +163,14 @@ Teaches how to **spell** a chord, and how the naming system that spells it actua
 - [[CHD-C11 — Inversion: same notes, different bass|An inversion changes exactly one thing]] — which chord tone is in the bass. Two inversions for a triad, three for a seventh chord, and the notes never change.
 - The bass note is the single most important note for a chord's feel, which makes inverting a compositional decision rather than a fingering convenience.
 - Three reasons to do it: **voice leading** (keep common tones, move the least), **bass-line control** (walk the bass by step under static harmony, C → C/B → Am), and hand economy.
-- On guitar the decision inverts itself: with four fingers and six strings the live question is which tones to **drop**. Keep the 3rd and 7th, drop the 5th first and the root second. Rootless is the default with a bass player present, not an exotic case.
+- On guitar the decision inverts: with four fingers and six strings, the live question is which tones to **drop**.
+  - Keep the 3rd and 7th; drop the 5th first, the root second.
+  - Rootless is the default with a bass player present, not an exotic case.
 - [[CHD-C12 — Decoding a slash chord|A slash symbol is a playing instruction]] — upper chord over bass note — and what the composite *is* is a separate question with a three-step method.
 - Take the bass as the root, relate every upper note back to it as a degree, then name the result. B♭/C is ♭7-9-11 over C, so C7sus4(9). G/C is 9-5-maj7, a Cmaj9 with no 3rd. E/C is maj3-♯5-maj7, so Cmaj7♯5.
-- Two stopping points. If the bass note is already a tone of the upper chord there is no new chord at all — A♭/C is first-inversion A♭. And with no 3rd and no 7th present the reading is genuinely ambiguous, so only the surrounding harmony decides.
+- Two stopping points:
+  - Bass note already a tone of the upper chord → no new chord at all. A♭/C is first-inversion A♭.
+  - No 3rd and no 7th present → genuinely ambiguous; only the surrounding harmony decides.
 - Which is the idea the whole course exists to install, and the one four Pedler chapters converge on: [[CHD-C13 — A chord name exposes a relationship, not a fact|a chord name is chosen to expose a relationship, not to state a fact]].
 - The correct name is the one that reflects the sound you actually hear and the voice leading as it resolves — not the one with the fewest accidentals, and not the one a chart would print.
 - The same four notes are Cmaj7/E in the key of C and Em(add♭6) with E as the centre. Em6 is a half-diminished a third away or a rootless dominant 9th a fourth up, and **each name predicts a different next chord**.

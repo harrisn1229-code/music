@@ -32,4 +32,10 @@ Backward chaining answers *what order* to drill in; this answers *how to know a 
 
 ## Related
 
-[[Practice System Config]] · [[Song Practice]] · [[Chord Melody Arranging]] · [[Guitar Nail Care]] · [[The Practice Priority Pyramid]] (same channel/author — the top-level framework this method's clean-reps-in-a-row gate is a worked example of; see that note's "Milestones" principle) · [[Hub-Latching Approach]] (sibling practice-order methodology, same channel) · [[The Check-Off Method for Repertoire Practice]] (sibling method, same channel/author — shares the clean-reps-in-a-row gate but builds a passage forward in pyramid pairs rather than backward one measure at a time)
+- [[Practice System Config]]
+- [[Song Practice]]
+- [[Chord Melody Arranging]]
+- [[Guitar Nail Care]]
+- [[The Practice Priority Pyramid]] (same channel/author — the top-level framework this method's clean-reps-in-a-row gate is a worked example of; see that note's "Milestones" principle)
+- [[Hub-Latching Approach]] (sibling practice-order methodology, same channel)
+- [[The Check-Off Method for Repertoire Practice]] (sibling method, same channel/author — shares the clean-reps-in-a-row gate but builds a passage forward in pyramid pairs rather than backward one measure at a time)

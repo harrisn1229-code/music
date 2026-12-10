@@ -34,7 +34,10 @@ Key: **E major**. This gives the whole-song chart the A→E fragment above sits 
 
 **Chorus:** B11 – C♯m7 – A – B11 – C♯m7 – F♯m7 – C♯m7 – A – E → **V11 – vi7 – IV – V11 – vi7 – ii7 – vi7 – IV – I**
 
-→ The chorus's tail end (C♯m7–A–E, i.e. vi–IV–I) is the same core cell as the verse, just arrived at from the dominant (B11) instead of repeated cold, and the section touches all four of the "axis" chords (I, V, vi, IV) at some point. It doesn't cleanly rotate the same four chords in a fixed loop the way a true axis-progression song does, though — the inserted ii7 (F♯m7) and the verse's omission of the V chord keep it a looser, more idiosyncratic phrase than a clean rotation, so it's left untagged below rather than forced into the axis family.
+→ **Chorus tail** — `C♯m7 – A – E` (vi – IV – I), the same core cell as the verse, but reached from the dominant (**B11**) instead of repeated cold.
+- The section touches all four "axis" chords (I, V, vi, IV) at some point.
+- It does not rotate them in a fixed loop like a true axis song: the inserted **ii7 (F♯m7)** and the verse's missing V keep it looser and more idiosyncratic.
+- Left untagged below rather than forced into the axis family.
 
 **The recurring A→E (IV→I) fragment** broken down below — with its voice-leading and signature hammer-on ornament — is the harmonic backbone both the verse and the chorus's ending keep landing on.
 

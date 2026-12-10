@@ -111,13 +111,22 @@ The full key is in the collapsed block below, but grading writes the answers inl
 > The blues has microtonality built in, and notation can't represent where the note actually lands.
 >
 > **Q7.** **The natural 4th — and no, the scale does not avoid it**
-> In A that's the D in A C D E G, a semitone above the chord's C♯. Minor pentatonic contains it. What the scale does instead is fill three of its five slots with the chord's own tones — root, 5th and ♭7 — so the ♭3 is the only deliberate clash in it, and the 4th is passed through rather than landed on, the same way the ♭5 is. **Major** pentatonic (A B C♯ E F♯) is the scale that leaves the 4th out.
+> **In A:** the 4th is **D** in A C D E G, a semitone above the chord's C♯. Minor pentatonic contains it.
+> **What the scale does instead:** three of five slots are the chord's own tones (root, 5th, ♭7), so ♭3 is the only deliberate clash. The 4th is passed through, like the ♭5.
+> **Major pentatonic** (A B C♯ E F♯) is the scale that leaves the 4th out.
 >
 > **Q8.** **The scale is imposed over the chords rather than derived from them**
 > *Rubric (5):* says functional harmony derives usable scales from the key and chord (2) · says blues does the reverse, laying one scale over all three chords (2) · connects it to the dominant-7th tonic from Lesson 1 (1)
-> In functional harmony the chord and key generate the scale — you look at the chord, work out what key it's in, and the available notes follow. Blues inverts that. One scale sits over the entire form regardless of which of the three chords is sounding, and the chords are all dominant 7ths that don't resolve to each other in the first place. So a clash between the scale and a chord tone isn't a derivation error, because the scale was never derived from that chord. It's the same fact as the dominant-7th tonic in Lesson 1, seen from the melodic side.
+> **Functional harmony:** chord and key generate the scale.
+> **Blues inverts that:** one scale sits over the whole form, and the chords are all dominant 7ths that don't resolve to each other.
+> **So** a clash between scale and chord tone isn't a derivation error: the scale was never derived from that chord.
+> **Link:** same fact as the dominant-7th tonic in Lesson 1, seen from the melodic side.
 >
 > **Q9.** **Mixolydian is smooth and inside; the blues scale grinds — the ♭3 and ♭5 do it**
 > *Rubric (5):* says A Mixolydian contains all four chord tones of A7, so almost everything in it agrees (2) · says the blues scale swaps the major 3rd for a ♭3 that clashes with the chord's 3rd (2) · names the ♭5 as the other colour (1)
-> A Mixolydian (A B C♯ D E F♯ G) carries all four chord tones of A7, so it sounds correct and slightly bland — almost everything agrees. The blues scale (A C D E♭ E G) swaps the major 3rd for the ♭3, which sits a semitone under the chord's C♯ and produces the characteristic grind, and adds the ♭5 as a passing colour. What it drops is Mixolydian's 2nd (B) and 6th (F♯) along with that major 3rd, which is why it sounds narrower and more vocal. Both scales keep the natural 4th (D) — the note that genuinely fights the chord's 3rd — and blues passes through it rather than resting on it. The trade is agreeableness for friction, and the friction is what reads as blues.
+> **A Mixolydian** (A B C♯ D E F♯ G) has all four chord tones of A7, so it sounds correct and slightly bland.
+> **Blues scale** (A C D E♭ E G): swaps the major 3rd for ♭3, which grinds a semitone under C♯, and adds the ♭5 as passing colour.
+> **Dropped:** Mixolydian's 2nd (B), 6th (F♯) and major 3rd, so it sounds narrower and more vocal.
+> **Both keep the natural 4th (D),** the note that genuinely fights the 3rd. Blues passes through it.
+> **The trade:** agreeableness for friction, and the friction reads as blues.
 ## ✅ End of test

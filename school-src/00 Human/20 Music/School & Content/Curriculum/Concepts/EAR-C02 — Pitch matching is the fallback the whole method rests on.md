@@ -12,11 +12,17 @@ lesson: 1
 **Q.** What three pitch-matching abilities are the prerequisite for scale-degree work, and why do they matter more than they look?
 
 > [!question]- Answer
-> **(1)** Sing back a note you just heard, in any octave. **(2)** Find a heard pitch on your instrument. **(3)** Sing a random pitch, then find *that* on the instrument. They matter because every later skill — degrees, chords, transcription — falls back on "sing it or find it on the instrument" the moment recognition fails. Without the fallback you're simply stuck.
+> **1.** Sing back a note you just heard, in any octave.
+>
+> **2.** Find a heard pitch on your instrument.
+>
+> **3.** Sing a random pitch, then find *that* on the instrument.
+>
+> Every later skill (degrees, chords, transcription) falls back on "sing it or find it" when recognition fails. Without the fallback you're stuck.
 
 ## Why it matters
 
-This is the diagnosis step, not a warm-up. If any of the three is shaky, that's your actual starting point and no amount of drone drilling will substitute for it.
+- This is the diagnosis step, not a warm-up. If any of the three is shaky, that's the starting point; drone drilling can't substitute.
 
 ## Drill
 

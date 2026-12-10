@@ -181,9 +181,16 @@ The full key is in the collapsed block below, but grading writes the answers inl
 > **Q15.** **The chord names the notes that must be there; the scale supplies the rest**
 > The blues case is friction on purpose rather than an exception to the rule.
 > *Rubric (5):* states the rule correctly (2) · says the ♭3 against the chord's major 3rd is the intended sound rather than an error (2) · notes that three of minor pentatonic's five notes are the dominant's own root, 5th and ♭7, so the ♭3 is the only deliberate clash in it (1)
-> The rule is that the chord dictates its non-negotiable notes and you choose a scale whose characteristic note matches. Minor pentatonic over a dominant looks like a violation because its ♭3 sits a semitone from the chord's major 3rd. It isn't one, for two reasons: that grind is the blues sound, so the friction is the point rather than a side effect, and three of its five notes are the chord's own root, 5th and ♭7, so the ♭3 is the only note in it that deliberately argues with the harmony. (The natural 4th — the note that genuinely clashes with a major 3rd — is *in* minor pentatonic rather than omitted from it; blues passes through it instead of resting on it.) It's a deliberate exception with a mechanism, not a counterexample.
+> **Rule:** the chord dictates its non-negotiable notes; choose a scale whose characteristic note matches.
+> **Why minor pentatonic over a dominant isn't a violation:**
+> **1.** Its ♭3 grinds a semitone against the chord's major 3rd, and that grind is the blues sound.
+> **2.** Three of its five notes (root, 5th, ♭7) are the chord's own, so ♭3 is the only note arguing with the harmony.
+> **Note:** the natural 4th, which genuinely clashes with a major 3rd, is in minor pentatonic. Blues passes through it instead of resting on it.
+> **So:** a deliberate exception with a mechanism, not a counterexample.
 >
 > **Q16.** **Spelling from the root — fix it by altering the parallel major or minor by one characteristic note**
 > *Rubric (5):* names spelling-from-an-arbitrary-root as the missing skill (2) · says the fix is parallel thinking rather than derivative (2) · works E Phrygian as E minor with a ♭2 (1)
-> Reciting the modes in order is a derivative-thinking skill: it tells you the sequence but always routes you back through a parent scale, so an unfamiliar root means hunting. What's missing is spelling from the root itself. The fix is to work in parallel — take the major or minor scale on that root, which you already know, and apply the single characteristic alteration. E Phrygian is E natural minor with the 2nd flattened, giving E F G A B C D, and you never had to think about C major to get there.
+> **Problem:** reciting the modes in order always routes through a parent scale, so an unfamiliar root means hunting.
+> **Fix:** spell from the root. Take the major or minor scale on that root and apply the one characteristic alteration.
+> **Example:** E Phrygian is E natural minor with the 2nd flattened: **E F G A B C D**, with no need to think about C major.
 ## ✅ End of test

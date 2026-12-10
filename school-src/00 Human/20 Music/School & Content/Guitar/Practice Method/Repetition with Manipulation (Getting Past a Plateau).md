@@ -49,7 +49,11 @@ Three-part audit, directly mirroring Ericsson's recipe above: (1) where in your 
 
 ## Related
 
-[[Technique Is Part of the Path (The Red-Flag Repair Loop)]] (Jared's own mid-session "go to the exact spot" method — this note is its Ericsson/*Peak* research backing) · [[Interleaved Practice, Chunking, and Deliberate-Practice Drills]] (Daniel Seriff's independently-arrived-at "target the trouble spot directly" principle, also citing *Peak*; shares this note's isolate-the-weak-component logic) · [[The Practice Priority Pyramid]] (Stage 5, Deliberate/challenging practice, and the Rotation/Variation mechanic — this note supplies the research case for both) · [Spaced Repetition Method & Interleaving Practice: Boost Your Music Retention 2-3x!](https://www.youtube.com/watch?v=v-kaN9ViRCw) (same channel, the companion research deep-dive on spacing/interleaving specifically) · [[Song Practice]]
+- [[Technique Is Part of the Path (The Red-Flag Repair Loop)]] (Jared's own mid-session "go to the exact spot" method — this note is its Ericsson/*Peak* research backing)
+- [[Interleaved Practice, Chunking, and Deliberate-Practice Drills]] (Daniel Seriff's independently-arrived-at "target the trouble spot directly" principle, also citing *Peak*; shares this note's isolate-the-weak-component logic)
+- [[The Practice Priority Pyramid]] (Stage 5, Deliberate/challenging practice, and the Rotation/Variation mechanic — this note supplies the research case for both)
+- [Spaced Repetition Method & Interleaving Practice: Boost Your Music Retention 2-3x!](https://www.youtube.com/watch?v=v-kaN9ViRCw) (same channel, the companion research deep-dive on spacing/interleaving specifically)
+- [[Song Practice]]
 
 ## From videos
 

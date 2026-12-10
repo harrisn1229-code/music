@@ -40,7 +40,9 @@ Used as a drum-voice instrument, typically feeding a drum bus alongside kick/sna
 
 A **realistic clap instrument** (source, not an FX slot) — built from real hand-clap samples (4 clap types, 5 velocities, round-robins, ~700 samples). The magic is modeling *many people clapping slightly out of sync*:
 
-- **[[1 Drums Snare-Clap Track|Drums Snare-Clap Track]]** — *"underneath claps"*: layered **under** the main clap for thickness (Disclosure's move). Set Clappers to 4–8, a little Looseness for a human group feel, Spread for width, and Close-mic'd (dry) so it reinforces the main clap without adding space.
+- **[[1 Drums Snare-Clap Track|Drums Snare-Clap Track]]**
+  - *"underneath claps"*: layered **under** the main clap for thickness (Disclosure's move).
+  - Set Clappers to 4–8, a little Looseness for a human group feel, Spread for width, and Close-mic'd (dry) so it reinforces the main clap without adding space.
 
 ## Key Parameters
 

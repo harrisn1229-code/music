@@ -126,9 +126,13 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q9.** **The ear is comparing the bass note to the tonic, and the answer tells you the chord's position**
 > *Rubric (5):* says the comparison is between the bass note and the tonic, not between the bass and the rest of the chord (2) · says a root-position bass carries the "1" feeling of landedness (2) · says a non-1 feeling means inverted, with the specific degree naming which inversion (1)
-> The ear isn't measuring the bass against the other chord tones. It's measuring it against the key's tonic, exactly the way Lesson 2 measured a single melody note. A bass note that feels like 1 is landed and settled, so the chord is in root position. A bass that feels like 3 gives that degree's warmth instead of landedness — which both tells you it's inverted and, once you can name the degree, tells you it's first inversion.
+> **The ear measures the bass against the key's tonic,** not against the other chord tones (as Lesson 2 did for a melody note).
+> **Bass feels like 1:** landed and settled, root position.
+> **Bass feels like 3:** that degree's warmth instead of landedness. It tells you the chord is inverted, and once you name the degree, that it is first inversion.
 >
 > **Q10.** **Because it's working against the fusing the rest of the method depends on**
 > *Rubric (5):* says chord perception fuses notes into a whole automatically (2) · says hearing an inner voice means undoing that fusing, which is fighting the mechanism rather than using it (2) · notes the honest consequence — it stays effortful, so a brute-force fallback is legitimate rather than a failure (1)
-> Everything else in the lesson works *with* the ear's tendency to fuse notes into a single object: that fusing is what makes a chord quality learnable as one flavour. Hearing an inner voice requires pulling a single strand back out of the fused whole, which is the same mechanism running in reverse. Practice improves it, but it never becomes automatic the way chord-quality recognition does — so outer notes first, then working inward, is the honest method rather than an admission of weakness.
+> **Fusing:** the ear fuses notes into one object, which is what makes a chord quality learnable as one flavour.
+> **Hearing an inner voice** pulls a strand back out of that whole, the same mechanism in reverse. Practice helps, but it never becomes automatic.
+> **So:** outer notes first, then inward, is the honest method, not an admission of weakness.
 ## ✅ End of test

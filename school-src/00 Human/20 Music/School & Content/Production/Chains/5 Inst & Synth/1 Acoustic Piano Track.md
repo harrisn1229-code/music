@@ -20,7 +20,10 @@ tags: [chain, keys, track]
 
 ## 1 — Sound Selection
 
-- **[[Keyscape]] — the default.** *LA Custom C7* flagship grand (pop/ballad centerpiece), *Wing Upright*/*Wing Tack* for character/vintage, duo patches for hybrid color. In-patch: internal reverb OFF (space comes from sends), velocity curve to taste. → [[Keyscape — LA Custom C7 Grand]] / [[Keyscape — Wing Upright & Tack Piano]]
+- **[[Keyscape]] — the default.**
+  - *LA Custom C7* flagship grand (pop/ballad centerpiece), *Wing Upright*/*Wing Tack* for character/vintage, duo patches for hybrid color.
+  - In-patch: internal reverb OFF (space comes from sends), velocity curve to taste.
+  - → [[Keyscape — LA Custom C7 Grand]] / [[Keyscape — Wing Upright & Tack Piano]]
 - **[[Kontakt 7]]** libraries for felt/intimate or cinematic flavors.
 - **[[Nexus]]** for instant pop "stacked piano" (already produced — bypass most of the chain below). → [[Nexus — Stacked Pop Piano]]
 - **Rule: choose the patch that already IS the sound** — patch-switching beats EQ-rescuing. 🎬 Pre-highlight favorites *before* a writing session (Disclosure star their D-50 patches ahead of time — "less messing about") — [Making Beats + Talk](https://youtu.be/1GhqAf9lc3A) → [[Sound Palette]].
@@ -54,7 +57,9 @@ The "recorded through a console" pass that keeps software instruments on the sam
 ### 3. [[Kramer Tape]] — Sweeten
 - **15 ips** (④) · **Flux low** (①) · **a touch of Wow & Flutter** (⑥) · **Playback to unity** (③)
 - **Why:** VST pianos are too perfect; tape wobble/harmonics add the "recorded in a room" quality.
-- 🎬 **J37 tape → Abbey Road Chambers reverb, "to make it sound like it's in a room."** A bridge/breakdown piano (built by copying chords + vocals in from the main pad, then manually "strummed") runs this device (the owned J37 stand-in) directly into a reverb standing in for Abbey Road Chambers — owned equivalent [[ValhallaVintageVerb]] (1970s Color, chamber-family mode). Same J37→Kramer Tape mapping already confirmed on a separate electric-piano video. → [[ValhallaVintageVerb]], [[Reverb]], [[Plugin Wishlist]] — loner, [making a billboard number 1 pop beat for post malone's next album from scratch!?](https://www.youtube.com/watch?v=WX_IB6K-xIo)
+- 🎬 **J37 tape → Abbey Road Chambers reverb, "to make it sound like it's in a room."** A bridge/breakdown piano (built by copying chords + vocals in from the main pad, then manually "strummed") runs this device (the owned J37 stand-in) directly into a reverb standing in for Abbey Road Chambers — owned equivalent [[ValhallaVintageVerb]] (1970s Color, chamber-family mode).
+  - Same J37→Kramer Tape mapping already confirmed on a separate electric-piano video.
+  - → [[ValhallaVintageVerb]], [[Reverb]], [[Plugin Wishlist]] — loner, [making a billboard number 1 pop beat for post malone's next album from scratch!?](https://www.youtube.com/watch?v=WX_IB6K-xIo)
 
 ### 4. [[Utility]] — Width check
 - VST pianos come huge-stereo; narrow to ~70–85% so it doesn't smear over the panned guitars.
@@ -68,7 +73,10 @@ The "recorded through a console" pass that keeps software instruments on the sam
 Routing: **Acoustic Piano → [[2 Inst-Synth Group|Inst-Synth Group]] → [[3 Inst-Synth Bus|Inst-Synth Bus]] → [[Master Chain]]**.
 
 - **[[Reverb Send Room]]** modest · **[[Reverb Send Long]]** generous only on featured/ballad parts · sidechain-duck under the vocal when it's a bed.
-- 🎬 *From video:* a second, CHORUS-ONLY high-piano layer running alongside the main piano, with **[[Ghz DC19 3]]'s Spring reverb as the entire distinguishing move** — reserve the spring for a section-exclusive layer (route only the chorus-only piano to it, or automate the send in specifically at the chorus) rather than a constant texture, so the spring's entrance itself reads as the arrival cue. A/B dry vs. wet before committing — the effect is meant to be obvious ("another dimension"), not subtle glue. → [[Ghz DC19 3]], [[Arrangement and Song Form]] — Mix with the Masters (Tom Elmhirst), [[Tom Elmhirst breaks down his mix of 'Rolling in the Deep' by Adele]]
+- 🎬 *From video:* a second, CHORUS-ONLY high-piano layer running alongside the main piano, with **[[Ghz DC19 3]]'s Spring reverb as the entire distinguishing move**
+  - Reserve the spring for a section-exclusive layer (route only the chorus-only piano to it, or automate the send in specifically at the chorus) rather than a constant texture, so the spring's entrance itself reads as the arrival cue.
+  - A/B dry vs. wet before committing — the effect is meant to be obvious ("another dimension"), not subtle glue.
+  - → [[Ghz DC19 3]], [[Arrangement and Song Form]] — Mix with the Masters (Tom Elmhirst), [[Tom Elmhirst breaks down his mix of 'Rolling in the Deep' by Adele]]
 
 ## Variations
 
@@ -77,9 +85,16 @@ Routing: **Acoustic Piano → [[2 Inst-Synth Group|Inst-Synth Group]] → [[3 In
 
 ## From videos
 
-- **A pair of small-diaphragm condensers ("K86s") strapped directly to the piano's soundboard and left in place permanently, for a live-tracked piano.** Paul Epworth: "we've been recording pianos with a couple of K86s strapped to the soundboard of the piano, which is something we discovered that Abbey Road like to do" — praised specifically for **flexibility**: mounted on the soundboard rather than floating over open strings, the lid can be opened or closed at will (open for isolation/character, closed to track another instrument in the room at the same time) without re-rigging the mics. A hedged, unconfirmed mention of a hardware stereo bus compressor on the same piano signal path ("probably the best stereo compressor available... may well have been a 1178 or something") — best-match owned equivalent logged on [[UAD UA 1176LN]], flagged speculative there (no settings given). → [[UAD UA 1176LN]], [[Vintage Gear Worklist]] — Mix with the Masters (Paul Epworth), [[Paul Epworth opens up the session for Adele's "Rolling In The Deep"]]
-- **A two-piano arrangement: a low piano runs the entire song as the harmonic "peg," a high piano is reserved for the chorus only, and spring reverb is the high piano's sole distinguishing move — see the inline 🎬 note in §6 above for the full recipe and owned-plugin mapping.** → [[Ghz DC19 3]], [[Arrangement and Song Form]] — Mix with the Masters (Tom Elmhirst), [[Tom Elmhirst breaks down his mix of 'Rolling in the Deep' by Adele]]
-- **Build a bridge/breakdown piano part by copying existing chord MIDI + vocal audio into a new section, then manually "strumming" the copied chords for a played feel** — see the inline 🎬 J37/Abbey Road Chambers note in §4.3 above for the finishing processing. → [[Arrangement and Song Form]], [[Kramer Tape]], [[Plugin Wishlist]] — loner, [making a billboard number 1 pop beat for post malone's next album from scratch!?](https://www.youtube.com/watch?v=WX_IB6K-xIo)
+- **A pair of small-diaphragm condensers ("K86s") strapped directly to the piano's soundboard and left in place permanently, for a live-tracked piano.**
+  - Paul Epworth: "we've been recording pianos with a couple of K86s strapped to the soundboard of the piano, which is something we discovered that Abbey Road like to do"
+  - Praised specifically for **flexibility**: mounted on the soundboard rather than floating over open strings, the lid can be opened or closed at will (open for isolation/character, closed to track another instrument in the room at the same time) without re-rigging the mics.
+  - A hedged, unconfirmed mention of a hardware stereo bus compressor on the same piano signal path ("probably the best stereo compressor available... may well have been a 1178 or something") — best-match owned equivalent logged on [[UAD UA 1176LN]], flagged speculative there (no settings given).
+  - → [[UAD UA 1176LN]], [[Vintage Gear Worklist]] — Mix with the Masters (Paul Epworth), [[Paul Epworth opens up the session for Adele's "Rolling In The Deep"]]
+- **A two-piano arrangement: a low piano runs the entire song as the harmonic "peg," a high piano is reserved for the chorus only, and spring reverb is the high piano's sole distinguishing move — see the inline 🎬 note in §6 above for the full recipe and owned-plugin mapping.**
+  - → [[Ghz DC19 3]], [[Arrangement and Song Form]] — Mix with the Masters (Tom Elmhirst), [[Tom Elmhirst breaks down his mix of 'Rolling in the Deep' by Adele]]
+- **Build a bridge/breakdown piano part by copying existing chord MIDI + vocal audio into a new section, then manually "strumming" the copied chords for a played feel**
+  - See the inline 🎬 J37/Abbey Road Chambers note in §4.3 above for the finishing processing.
+  - → [[Arrangement and Song Form]], [[Kramer Tape]], [[Plugin Wishlist]] — loner, [making a billboard number 1 pop beat for post malone's next album from scratch!?](https://www.youtube.com/watch?v=WX_IB6K-xIo)
 
 ## Sources
 

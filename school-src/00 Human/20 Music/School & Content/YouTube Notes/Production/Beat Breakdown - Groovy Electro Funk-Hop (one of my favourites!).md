@@ -19,7 +19,10 @@ briefed: backlog
 
 ## Synopsis
 
-Max Konyi breaks down the trailer music he wrote for his own "Musical Warp Drive" course (made in **Studio One**; every technique below is DAW-agnostic and maps directly onto Ableton) — a short, dense "electro funk-hop" cue built to be cool and video-gamey without being distracting under spoken narration. It's a genuinely rich lesson precisely because it's SHORT: with almost no processing budget to hide behind (his own summary — "the amount of inserts on here is nothing"), the entire track's identity comes from composition and sound choice alone. Highlights: harmonizing three monophonic synth voices instead of playing block chords (a classical/orchestral way of thinking about harmony), a Lydian-intro-to-relative-Dorian-verse modulation that's really the same 7 notes reframed, a deliberately non-diatonic "magical" chord dropped into an otherwise-minor progression, a polyphonic bass patch that plays its own harmony line against the root, a bass fill used instead of a drum fill at a transition, and a minimal-processing mixing philosophy (sound design does the work, not inserts). Genuinely useful as a case study in getting maximum musical mileage from minimum production budget.
+- Max Konyi breaks down the trailer music he wrote for his own "Musical Warp Drive" course (made in **Studio One**; every technique below is DAW-agnostic and maps directly onto Ableton) — a short, dense "electro funk-hop" cue built to be cool and video-gamey without being distracting under spoken narration.
+  - It's a genuinely rich lesson precisely because it's SHORT: with almost no processing budget to hide behind (his own summary — "the amount of inserts on here is nothing"), the entire track's identity comes from composition and sound choice alone.
+  - Highlights: harmonizing three monophonic synth voices instead of playing block chords (a classical/orchestral way of thinking about harmony), a Lydian-intro-to-relative-Dorian-verse modulation that's really the same 7 notes reframed, a deliberately non-diatonic "magical" chord dropped into an otherwise-minor progression, a polyphonic bass patch that plays its own harmony line against the root, a bass fill used instead of a drum fill at a transition, and a minimal-processing mixing philosophy (sound design does the work, not inserts).
+  - Genuinely useful as a case study in getting maximum musical mileage from minimum production budget.
 
 ## Techniques
 
@@ -48,7 +51,10 @@ Max Konyi breaks down the trailer music he wrote for his own "Musical Warp Drive
 - **Ride-cymbal swells (two instances, panned hard L/R) for a deliberately "epic" breakdown moment**, plus a sub-heavy kick timed to land exactly when the non-diatonic "magic" chords hit, physically reinforcing the harmonic surprise with a rhythmic accent.
 
 **Mixing philosophy — sound design over processing**
-- **Minimal-processing mixing: the character comes from the SOUNDS, not the inserts.** Buses get a filter and light EQ (cutting lows/unneeded content); a few compressors where volume is uneven; the whole mix bus is just compressor → saturator → EQ → limiter, nothing more. His stated rule: "I'm not spending so much time trying to polish something that wasn't working to begin with — I'm just trying to choose the best sounds I possibly can." Fix problems by choosing a better sound or subtracting with EQ before reaching for more processing.
+- **Minimal-processing mixing: the character comes from the SOUNDS, not the inserts.**
+  - Buses get a filter and light EQ (cutting lows/unneeded content); a few compressors where volume is uneven; the whole mix bus is just compressor → saturator → EQ → limiter, nothing more.
+  - His stated rule: "I'm not spending so much time trying to polish something that wasn't working to begin with — I'm just trying to choose the best sounds I possibly can."
+  - Fix problems by choosing a better sound or subtracting with EQ before reaching for more processing.
 - **The whole track ran on a tiny instrument count**: two Omnisphere instances (one all-8-bit patches, one "real"/sampled patches), a handful of Serum synths, Battery 4, and Addictive Drums 2 — a reminder that a dense-sounding arrangement doesn't require a large instrument roster.
 
 ## Sound/tone selection

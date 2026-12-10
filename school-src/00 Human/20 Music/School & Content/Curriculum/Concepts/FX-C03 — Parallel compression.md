@@ -12,11 +12,15 @@ lesson: 1
 **Q.** What is parallel compression, and why does it work?
 
 > [!question]- Answer
-> **Blend a heavily compressed copy underneath the dry signal.** The dry path keeps its transients, so you get density and sustained detail without losing punch — it behaves like **upward** compression, lifting the quiet parts rather than pushing the loud ones down.
+> **Blend a heavily compressed copy underneath the dry signal.**
+>
+> The dry path keeps its transients: density and sustained detail without losing punch.
+>
+> Acts like **upward** compression — lifts quiet parts instead of pushing loud ones down.
 
 ## Why it matters
 
-And you don't need a return track: Ableton's stock Compressor has a **Dry/Wet knob** that does it in one device — already noted in [[Compression]].
+- No return track needed: Ableton's stock Compressor has a **Dry/Wet knob** (see [[Compression]]).
 
 ## Drill
 

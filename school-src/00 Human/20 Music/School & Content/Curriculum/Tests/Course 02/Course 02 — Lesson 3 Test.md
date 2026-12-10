@@ -126,9 +126,13 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q9.** **The secondary dominant is a non-diatonic dominant 7th resolving down a fifth. Borrowed chords aren't.**
 > *Rubric (5):* names the dominant-7th quality as the secondary-dominant tell (2) · names resolution down a fifth to its target (1) · says a borrowed chord typically isn't a dominant and resolves to the tonic or just sits (2)
-> Quality does most of the work. A dominant 7th that isn't in the key is almost always pointing at something, and where it points is a fifth below its root. A borrowed chord is usually a plain triad or minor chord, and it either goes home or stays put rather than aiming anywhere. The tell is reliable because the two devices have different jobs — pull needs the tritone that only a dominant 7th supplies, and colour doesn't.
+> **Quality is the tell:** a dominant 7th not in the key is almost always aiming at something, a fifth below its root.
+> **Borrowed chord:** usually a plain triad or minor chord that goes home or stays put.
+> **Why it works:** pull needs the tritone only a dominant 7th has; colour doesn't.
 >
 > **Q10.** **The Fm changes the mood of the bar; the E7 changes where the bar is going**
 > *Rubric (5):* says the borrowed Fm adds colour without redirecting the progression (2) · says E7 creates pull toward Am, adding motion (2) · notes that one is a vertical/mood change and the other a horizontal/directional one (1)
-> Swapping F for Fm leaves the progression's shape untouched — the chord occupies the same slot, does the same predominant job, and just arrives darker. Putting E7 in front of Am doesn't recolour anything; it inserts tension aimed at the next chord, so the loop gains a direction it didn't have. One is a change to how a moment feels, the other to how the moments connect. That's why "both leave the key" is the least informative thing you can say about them.
+> **F → Fm:** same slot, same predominant job, just darker. It changes how a moment feels.
+> **E7 before Am:** inserts tension aimed at the next chord, so the loop gains a direction. It changes how moments connect.
+> **Why "both leave the key" is weak:** it says nothing about what each does.
 ## ✅ End of test

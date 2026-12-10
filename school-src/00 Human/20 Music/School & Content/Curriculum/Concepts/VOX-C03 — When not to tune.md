@@ -12,11 +12,16 @@ lesson: 2
 **Q.** When should you *not* tune a vocal?
 
 > [!question]- Answer
-> **When the deviation is the expression** — blues and soul phrasing lives between the notes; bends, scoops and a note leaned into slightly flat are doing the emotional work. Also when the genre's identity is a human voice, when the singer is strong (fix the two wrong notes, not the take), and when it's already meant to be an effect. **Correct genuine mistakes, leave the rest.**
+> **When the deviation is the expression:** blues and soul live between the notes; bends, scoops and a note leaned slightly flat do the emotional work.
+>
+> Also: the genre's identity is a human voice; the singer is strong (fix the two wrong notes, not the take); it's meant to be an effect.
+>
+> **Correct genuine mistakes, leave the rest.**
 
 ## Why it matters
 
-2.5/5 — genre dependence was right; the core reason wasn't. Over-tuning is far more common and more damaging than under-tuning, because it's invisible while you're doing it and obvious a week later. Fast retune also flattens vibrato, which is often why the take was good.
+- Over-tuning is far more common and damaging than under-tuning: invisible while you do it, obvious a week later.
+- Fast retune flattens vibrato, often why the take was good.
 
 ## Source
 

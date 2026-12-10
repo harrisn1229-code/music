@@ -8,7 +8,13 @@ music_enriched: true
 
 # 2-3 System for Diagonal Pentatonic Shapes
 
-Part of [[Guitar Positions]]. **The named, fret-mapped version of the "diagonal pentatonic" shape this vault had already met twice without a canonical page for it** — [[Dorian from the Minor Pentatonic Box]]'s "Fingering 2" and [[Diagonal Pentatonic Blues Soloing]]'s "diagonal 3-2 major pentatonic" both use the same underlying two-notes-then-three-notes logic across adjacent strings, but neither gives the full six-string fret map or the string-crossing compensation rule. This page is that missing base layer: **the minor pentatonic scale built as a chain of "2-note sets" and "3-note sets" laid diagonally across the neck**, instead of the five stacked CAGE-style box positions. Seriff explicitly frames it as an alternative to those boxes for players who "couldn't really quite coax music out of" them — one repeating two-piece pattern instead of five separate shapes to memorize. Also sold as a paid course ("Diagonal Pentatonic Method," same branding as [[Diagonal Pentatonic Blues Soloing]]'s sponsor mention) — noted for context only, the free video's technique content is fully captured below.
+**What it is** — the minor pentatonic as a chain of **2-note sets** and **3-note sets** laid diagonally across the neck, instead of five stacked CAGE-style boxes. One repeating two-piece pattern, not five shapes. Part of [[Guitar Positions]].
+
+**Why it exists** — the "diagonal" shape had appeared twice without a home: [[Dorian from the Minor Pentatonic Box]] ("Fingering 2") and [[Diagonal Pentatonic Blues Soloing]] ("diagonal 3-2 major pentatonic"). Neither gives the full six-string fret map or the string-crossing fix. This note does.
+
+**For whom** — Seriff frames it for players who "couldn't really quite coax music out of" the boxes.
+
+**Course** — also sold as "Diagonal Pentatonic Method" (same branding as the sponsor mention in [[Diagonal Pentatonic Blues Soloing]]). Context only; the free video's technique is fully captured here.
 
 ## The core idea
 
@@ -82,7 +88,14 @@ The five classic CAGE-style pentatonic boxes are vertical — each one a fixed f
 
 ## Related
 
-[[Diagonal Pentatonic Blues Soloing]] — the same diagonal-shape logic (Daniel Seriff, same channel) applied to a major pentatonic over a I7-IV7-V7 blues, with a single-note edit tracking the chord changes rather than one static key. [[Dorian from the Minor Pentatonic Box]] — Fingering 2 builds the same B-string/high-E-string 2-note+3-note diagonal unit in D minor, then adds two extra notes on top to turn it into Dorian; this page supplies the absolute frets that note left unconfirmed. [[Guitar Positions]] · [[Triads as a Fretboard Map]] (a different movable-shape system for triads rather than the full pentatonic) · [[L-Shape Root Map for Blues Chords]] (the comping-side counterpart — counting strings/frets to relocate chord shapes rather than scale shapes) · [[String-Group Pentatonic Bursts]] · [[CAGE System Scale Shapes]] · [[Pentatonic Mastery Practice Routine]] · [[Scales]] · [[Song Practice]]
+- [[Diagonal Pentatonic Blues Soloing]] — the same diagonal-shape logic (Daniel Seriff, same channel) applied to a major pentatonic over a I7-IV7-V7 blues, with a single-note edit tracking the chord changes rather than one static key. [[Dorian from the Minor Pentatonic Box]] — Fingering 2 builds the same B-string/high-E-string 2-note+3-note diagonal unit in D minor, then adds two extra notes on top to turn it into Dorian; this page supplies the absolute frets that note left unconfirmed. [[Guitar Positions]]
+- [[Triads as a Fretboard Map]] (a different movable-shape system for triads rather than the full pentatonic)
+- [[L-Shape Root Map for Blues Chords]] (the comping-side counterpart — counting strings/frets to relocate chord shapes rather than scale shapes)
+- [[String-Group Pentatonic Bursts]]
+- [[CAGE System Scale Shapes]]
+- [[Pentatonic Mastery Practice Routine]]
+- [[Scales]]
+- [[Song Practice]]
 
 ## From videos
 

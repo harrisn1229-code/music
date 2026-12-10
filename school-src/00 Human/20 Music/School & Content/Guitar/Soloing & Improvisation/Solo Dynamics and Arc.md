@@ -33,13 +33,28 @@ Part of [[Music Theory]] — the **shape a solo travels over time**, as distinct
 
 ## Generating phrase material
 
-- **Constraint exercise: vocalize a short rhythm out loud first, then force that exact rhythm through the scale, varying only the notes/pitches used.** Hum or scat a rhythmic cell (worked example: "dr-da-ba-da-da"), then play that same rhythmic shape repeatedly on the guitar while changing which scale notes land on it — cycle to a new vocalized rhythm every few repetitions. **Works down to a single note** — the rhythm alone, played on one pitch, is a valid version of the drill. Framed explicitly as a *constraint* exercise: deliberately restricting freedom to just a rhythm produces more usable phrase ideas than open noodling, because the constraint gives the practice session direction instead of leaving it fully open-ended. A generative counterpart to this note's other material, which is mostly about shaping/sequencing phrases once you have them — this is a method for producing the raw phrase material in the first place. Close cousin: [[Using Space and Pauses in Phrasing]] — a fully-worked, leveled version of the same "fix the rhythm, free the pitch" split, built around inserting deliberate rests rather than a vocalized cell.
+- **Constraint exercise — vocalise a rhythm, then force it through the scale.** Close cousin: [[Using Space and Pauses in Phrasing]], a leveled version built around deliberate rests.
+  1. Hum or scat a short rhythmic cell (e.g. "dr-da-ba-da-da").
+  2. Play that exact rhythm on guitar, changing only which scale notes land on it.
+  3. Switch to a new vocalised rhythm every few repetitions.
+  - **Works down to one note** — the rhythm alone on one pitch is a valid version.
+  - **Why** — a constraint gives the session direction; it yields more usable phrase ideas than open noodling.
+  - **Role in this note** — the rest of it shapes phrases you already have; this makes the raw material.
 
 ## Contrast and balance — auditing your own default arc
 
-- **"Use contrast and balance the elements — high, low, fast, slow, loud, soft" is, on its own, probably the single best piece of practical arc advice there is** — a specific practice method, not just the instruction to "vary things": record yourself soloing, then go back and audit the recording against a checklist — register (stuck in one range?), tempo/rhythmic density (same activity level throughout?), dynamics (same volume?), tension/release shape (same arc every time?), note count (same density?). The value isn't hitting every extreme in every solo — some great players barely touch some of these axes and still sound great (Mark Turner is cited as someone who deliberately avoids the standard "build to an explosion" arc, preferring a flatter, more painterly intensity contour) — the value is *knowing* which axis you default to and which you never touch, so it becomes a conscious choice instead of an unnoticed habit. *(general starting point: pick one axis per listening pass rather than trying to track all six at once.)*
-- **Self-critique doesn't work in real time — record first, critique after, as two separate passes.** You can't create and evaluate simultaneously any more than a writer can edit while drafting the same sentence; trying to critique your own arc while still improvising just produces a worse version of both. This is also why a second set of ears (a teacher, a bandmate) catches arc problems a soloist can't hear from inside their own playing — things like "I thought I was rushing" turning out, on playback, to be the bass player dragging.
-- **Decide the target/last note of a phrase *before* playing its beginning, effectively planning the ending backward.** A named self-diagnosed weak point: starting a phrase reactively/on autopilot, playing an okay middle, then just dropping the phrase somewhere near the end without having decided where it was headed. The fix practiced: pick the landing note first, then build toward it — the same underlying skill as targeting a chord tone into a II-V-I resolution, just applied at the phrase level instead of the harmonic level. Sustaining that "aimed at the next point" focus for an entire line (not just the first phrase) is what's named as separating players like Michel Petrucciani, Pat Metheny, and Michael Brecker from more ordinary phrasing — they stay oriented toward where the line is going for its whole length, not just the first bar.
+- **"Use contrast and balance the elements — high, low, fast, slow, loud, soft" — probably the best single piece of arc advice.** The method is an audit.
+  1. Record yourself soloing.
+  2. Listen back against a checklist: **register** (stuck in one range?), **tempo/density**, **dynamics**, **tension/release shape**, **note count**.
+  3. Pick **one axis per listening pass**, not all at once.
+  - **The goal isn't hitting every extreme.** Mark Turner deliberately avoids the build-to-an-explosion arc for a flatter, more painterly contour.
+  - **The value** is knowing which axis you default to and which you never touch, so it becomes a choice, not a habit.
+- **Record first, critique after — two separate passes.** You can't create and evaluate at once, as a writer can't edit the sentence being drafted.
+  - A teacher or bandmate hears arc problems you can't from inside your playing. "I thought I was rushing" can turn out, on playback, to be the bassist dragging.
+- **Decide the last note of a phrase before playing its first.** Plan the ending backward.
+  - **Weak point it fixes** — starting on autopilot, an okay middle, then dropping the phrase somewhere near the end.
+  - **Fix** — pick the landing note first, then build toward it. Same skill as targeting a chord tone into a ii–V–I resolution, at phrase level.
+  - Staying aimed at the next point for the *whole* line, not just the first bar, is said to separate Michel Petrucciani, Pat Metheny and Michael Brecker from ordinary phrasing.
 - **"Never beat or pound your instrument, play it easily and gracefully" is time-and-place advice, not an absolute** — worth naming explicitly because it's easy to over-apply. Even players whose reputation is built partly on power and percussive attack (cited: Chick Corea's own playing, and his stated conception of piano as an almost drum-like instrument) aren't "wrong" to hit hard at the right moment in an arc; the point is that hard/percussive playing should be a deliberate peak, not the default touch.
 
 ## Related

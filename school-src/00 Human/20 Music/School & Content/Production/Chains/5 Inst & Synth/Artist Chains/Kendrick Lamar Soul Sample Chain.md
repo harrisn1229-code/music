@@ -12,17 +12,23 @@ tags: [chain, keys, vocals, style, sampling, vintage, soul, kendrick-lamar]
 
 # Kendrick Lamar Soul Sample Chain
 
-**Reference/vibe:** a from-scratch "vintage soul sample" built to sound like a genuine Kendrick Lamar-style piano-led flip (inspired by the piano-forward tracks on the *Mr. Morale & the Big Steppers* era) rather than a chopped real record. Reverse-engineered from a loner (YouTube) breakdown, [how to make the most realistic vintage soul samples for kendrick lamar!?](https://www.youtube.com/watch?v=oMbeATqXOww). Unlike [[Beatles Psych-Rock Sample Chain]] (real-gear research into owned/replica hardware), this build leans on VST sources with no owned equivalents — see [[Plugin Wishlist]] for every unresolved plugin.
+- **Reference/vibe:** a from-scratch "vintage soul sample" built to sound like a genuine Kendrick Lamar-style piano-led flip (inspired by the piano-forward tracks on the *Mr. Morale & the Big Steppers* era) rather than a chopped real record.
+- Reverse-engineered from a loner (YouTube) breakdown, [how to make the most realistic vintage soul samples for kendrick lamar!?](https://www.youtube.com/watch?v=oMbeATqXOww).
+- Unlike [[Beatles Psych-Rock Sample Chain]] (real-gear research into owned/replica hardware), this build leans on VST sources with no owned equivalents — see [[Plugin Wishlist]] for every unresolved plugin.
 
 ## Chain overview
 
-Five elements stack into one sample: a piano chord bed, a mallet counter-layer, two synth texture layers, and a 3-take vocal harmony stack — finished by bouncing the piano+vocal portion into a slicer for a chop/pitch/micro-timing pass. The build's two biggest reusable ideas: **spread/low-velocity chord voicing on the piano** (theory-level "vintage" before any processing touches it) and **a 3-take vocal stack sharing one base chain, each take earning exactly one distinguishing extra stage** (not three fully separate chains, not a plain doubled take).
+- Five elements stack into one sample: a piano chord bed, a mallet counter-layer, two synth texture layers, and a 3-take vocal harmony stack — finished by bouncing the piano+vocal portion into a slicer for a chop/pitch/micro-timing pass.
+- The build's two biggest reusable ideas: **spread/low-velocity chord voicing on the piano** (theory-level "vintage" before any processing touches it) and **a 3-take vocal stack sharing one base chain, each take earning exactly one distinguishing extra stage** (not three fully separate chains, not a plain doubled take).
 
 ## 1. Piano — Cinesamples Blue
 
 - **Instrument:** Cinesamples Blue (Contact bank) — "probably my favorite piano vst." No owned equivalent, see [[Plugin Wishlist]].
 - **Chords:** VI–III–v–VII in B natural minor — **Gmaj9 → Dmaj9 → F♯m → Amaj7** (spoken on-screen as "6-3-5-7"). Full theory writeup: [[Chord Progressions]].
-- **Voicing:** root low, then the rest of each chord (including the 7th/9th) spread up a full octave — "helps to create such a different vibe... much more emotion out of your chords." The second chord (Dmaj9) repeats the exact same major-9 shape but is re-voiced slightly differently (F♯ brought up) purely for variety between two structurally identical chords. → [[Chord Inversions]]
+- **Voicing:**
+  - Root low, then the rest of each chord (including the 7th/9th) spread up a full octave
+  - "helps to create such a different vibe... much more emotion out of your chords." The second chord (Dmaj9) repeats the exact same major-9 shape but is re-voiced slightly differently (F♯ brought up) purely for variety between two structurally identical chords.
+  - → [[Chord Inversions]]
 - **Velocity:** dropped to near-zero on every note, deliberately — "the texture sounds better doing this... when the velocity is super high the notes can be a bit too harsh."
 - 🎬 *From video:* try a whole chord part at very low velocity before reaching for EQ/compression on a harsh-sounding source — a general lesson worth applying beyond this chain.
 
@@ -63,7 +69,8 @@ The real centerpiece of the build. **Three genuinely different vocal takes** (di
 3. [[Little AlterBoy]] — neutral/"very standard" setting.
 4. EQ — cut low end, a little high boost (lighter cut than the producer's usual).
 
-🎬 *From video:* processed deliberately to read as a **real song's vocal**, not the usual filtered/distant sample-vocal treatment — "this time I wanted to make it sound like a real song, and obviously that means the vocal is going to be much more present." → [[Vocal Stacks and Ad-libs]], [[Vocal Tuning]]
+- 🎬 *From video:* processed deliberately to read as a **real song's vocal**, not the usual filtered/distant sample-vocal treatment — "this time I wanted to make it sound like a real song, and obviously that means the vocal is going to be much more present."
+- → [[Vocal Stacks and Ad-libs]], [[Vocal Tuning]]
 
 **Per-take distinguishing stage (each take gets exactly ONE extra):**
 - **Take 1 (center):** [[Little AlterBoy]] switched to its "vocal dub" preset.

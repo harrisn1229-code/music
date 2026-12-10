@@ -148,7 +148,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q9.** **Any dominant can be substituted, secondary dominants included**
 > *Rubric (5):* says any dominant — not only the V — is a candidate (2) · says the substitute is labelled relative to its target, as ♭II of that chord (1) · gives a concrete edit, such as a major triad a semitone above the ii, V or vi (2)
-> A secondary dominant is a dominant, so V/ii, V/V and V/vi can all be swapped for the chord a tritone away — which is why the label is written relative to the target rather than to the home key. In C, the substitute for the A7 heading to Dm is E♭7, or just an E♭ triad. The practical version is one edit: find a chord you are moving to, put a major triad a semitone above it in the bar before, and listen. That works in a piano roll with no altered-chord vocabulary at all.
+> **Any secondary dominant** (V/ii, V/V, V/vi) can be swapped for the chord a tritone away. That is why the label is written relative to the target.
+> **In C:** the sub for A7 heading to Dm is **E♭7**, or just an E♭ triad.
+> **One edit:** find a chord you move to, put a major triad a semitone above it in the bar before, and listen. No altered-chord vocabulary needed.
 >
 > **Q10.** **A tritone sub if you arrive chromatically; a borrowed Phrygian cadence if you arrive from ♭VI by fifths**
 > The audible difference is whether the roots move chromatically or by fifths on the way in.
@@ -164,5 +166,8 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q14.** **When V7 sounds too final or too bright — the backdoor has no leading tone**
 > *Rubric (5):* says it is for when V7 is too final or too bright (2) · says it is borrowed from the parallel minor and has no leading tone rising into the tonic (2) · names the ♭6 falling to the 5th, or names the plagal flavour (1)
-> V7 resolves by discharging a tritone and pushing a leading tone up a semitone into the tonic, which is maximum finality. The backdoor has neither: B♭7 in C carries A♭, the ♭6, which falls to G, and D, which is already in the tonic chord once you land on Cmaj9 (B♭7 and a plain Cmaj7 share no notes at all). The arrival is plagal-flavoured, warmer and more ambiguous, which is why gospel, soul and R&B live on it — and why it works in a loop that is not supposed to sound closed. The shorthand, ♭VII7 straight to I with no minor iv in front, does the same job in one chord.
+> **V7:** discharges a tritone and pushes a leading tone up a semitone. Maximum finality.
+> **Backdoor B♭7 in C:** has neither. **A♭** (the ♭6) falls to G, and **D** is already in the tonic once you land on Cmaj9. B♭7 and a plain Cmaj7 share no notes.
+> **Feel:** plagal-flavoured, warmer, more ambiguous. That is why gospel, soul and R&B live on it, and why it suits a loop that shouldn't sound closed.
+> **Shorthand:** ♭VII7 straight to I, no minor iv first, does the same job in one chord.
 ## ✅ End of test

@@ -129,7 +129,10 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q6.** **It raises the quiet material instead of lowering the loud, which is what upward compression means**
 > *Rubric (5):* says upward compression means lifting quiet parts rather than pushing loud ones down (2) · says the dry path delivers the peaks unchanged, so nothing is being reduced (2) · says the crushed copy contributes most in the quiet moments, since that's where its gain reduction is least (1)
-> Ordinary downward compression reduces the distance between loud and quiet by attacking the loud end. Parallel compression closes the same gap from the other direction, and the mechanism is worth seeing clearly. The dry copy is untouched, so every peak still reaches its original height in the output. The crushed copy is heavily reduced during those peaks and barely reduced at all in the quiet passages, which means the amount it adds to the sum is largest exactly where the signal was quietest. Add the two and the low-level material has risen while the peaks have not, which is the definition of upward compression even though every device involved is compressing downward. That's also why it reads as density rather than as squash: nothing was removed, something was added underneath.
+> **Ordinary compression** narrows the gap between loud and quiet by attacking the loud end.
+> **Parallel compression** closes it from the other direction. The dry copy keeps every peak at full height. The crushed copy is reduced a lot during peaks and barely in quiet passages, so it adds most where the signal was quietest.
+> **Sum:** low-level material rises, peaks don't. That is upward compression, though every device compresses downward.
+> **Why it reads as density, not squash:** nothing was removed, something was added underneath.
 >
 > **Q7.** **Reach for multiband when only part of the spectrum has the dynamic problem**
 > The failure mode is that broadband sees one band's peaks and pulls the whole signal down with them.
@@ -148,6 +151,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q12.** **Boosts get squashed on the way in · the de-esser treats a balance that no longer exists**
 > *Rubric (5):* says a boost before the compressor is immediately pulled back down, so the tone-shaping never survives (2) · says de-essing first removes sibilance that compression will then raise again, so the take ends up sibilant anyway (2) · gives the correct rebuild order — subtractive EQ, compression, de-ess, tone-shaping EQ (1)
-> Both mistakes come from the same habit of ordering a chain by what feels most urgent rather than by what each stage needs to see. A presence lift placed ahead of the compressor is a signal you've deliberately made louder in a specific range, handed to a device whose entire job is to make loud things quieter — so the compressor works hardest on precisely the frequencies you just raised, and the lift arrives at the output smaller than you set it and moving in level besides. The de-esser in front has the mirror problem: it removes the sibilance present in the raw take, then the compressor reduces the body underneath and the remaining esses come back up in relative terms, so the take is sibilant again with a de-esser doing nothing useful. Rebuild it as subtractive EQ first, so the compressor isn't reacting to rumble or plosives; compression second; de-essing third, against the balance the listener will actually hear; and tone-shaping boosts last, where nothing downstream can undo them.
+> **Same habit:** ordering a chain by what feels urgent, not by what each stage needs to see.
+> **Presence lift before the compressor:** you made a range louder and handed it to a device that makes loud things quieter. The lift comes out smaller than set, and moving in level.
+> **De-esser in front:** it removes sibilance, then the compressor reduces the body and the esses come back up relatively.
+> **Rebuild:** subtractive EQ first (so the compressor ignores rumble and plosives), compression second, de-essing third (against the balance the listener hears), tone-shaping boosts last, where nothing downstream can undo them.
 
 ## ✅ End of test

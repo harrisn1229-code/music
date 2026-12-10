@@ -35,7 +35,8 @@ Amp'd bass tone: grind and body on DI bass, from clean tube warmth to driven roc
 image: Images/UAD Ampeg SVT-VR Classic.png
 coords: Images/UAD Ampeg SVT-VR Classic.coords.json
 ```
-*Tap a numbered circle for what that control does, the technique, and any artist example. ①–③ only — ③ points at the **FX Rack** menu, where the cabinet/mic stage lives rather than on the amp face. ④ Master has no badge: this panel has a single `volume` and no separate master.*
+- *Tap a numbered circle for what that control does, the technique, and any artist example. ①–③ only
+- ③ points at the **FX Rack** menu, where the cabinet/mic stage lives rather than on the amp face. ④ Master has no badge: this panel has a single `volume` and no separate master.*
 
 | # | Parameter | What it is / does | Technique |
 |---|---|---|---|

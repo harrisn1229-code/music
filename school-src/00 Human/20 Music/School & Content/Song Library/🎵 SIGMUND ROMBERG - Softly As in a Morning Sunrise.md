@@ -28,7 +28,9 @@ swept: 2026-08-10
 
 ## Chords
 - **A section:** `i – ii° – V7` repeated (`Cm – Dm7♭5 – G7♭9`), connected by a **passing diminished chord** a half step above the ii and a half step below the V (step-wise tension into G7). Second ending resolves via a 2-5 into the bridge.
-- **Bridge:** modulates to **E♭ major**, the relative major of C minor (same key signature, three flats — E♭ sits a minor 3rd / three frets above the C-minor tonic). Runs `iv(Fm) – V7(B♭7) – I(E♭maj)` (a 2-5-1 into the relative major), then `VI7(C7) – iv° – V7(G7)` walking back to the top of the form. C7 is reached "off the major 6" of E♭ (a dominant 7th built on E♭'s 6th degree).
+- **Bridge:** modulates to **E♭ major**, the relative major of C minor (same key signature, three flats — E♭ sits a minor 3rd / three frets above the C-minor tonic).
+  - Runs `iv(Fm) – V7(B♭7) – I(E♭maj)` (a 2-5-1 into the relative major), then `VI7(C7) – iv° – V7(G7)` walking back to the top of the form.
+  - C7 is reached "off the major 6" of E♭ (a dominant 7th built on E♭'s 6th degree).
 - **G7♭9** carries an implied **♭13** as well — a ♭9 dominant borrowed from harmonic minor conventionally carries the ♭13 too, even when the lead sheet only shows "♭9." → [[The ii-V-I]] (minor version) · [[Extended Chords]]
 
 ## Chord-scale map (as taught for guitar improvisation)

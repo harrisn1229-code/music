@@ -63,11 +63,15 @@ How a melodic line is built, what it does against the chords underneath it, and 
 - [ ] [[Non-Harmonic Tones]]
 
 **The material**
-- The same note means something different depending on the chord underneath it. **The root sounds settled** — it's where a phrase goes to end. **[[MEL-C02 — Landing on the 3rd vs the root|The 3rd colours the chord]]**, brighter or sadder, without changing the harmony, and it's less conclusive. The **7th** leans and wants to move. The **9th** is open and floating.
+- The same note means something different over each chord.
+  - **Root**: settled; where a phrase goes to end.
+  - **[[MEL-C02 — Landing on the 3rd vs the root|3rd]]**: colours the chord (brighter or sadder) without changing the harmony; less conclusive.
+  - **7th**: leans, wants to move.
+  - **9th**: open and floating.
 - **Landing on the root constantly is the most common reason a melody sounds boring.** It agrees with the harmony on every downbeat, so nothing is ever held in tension long enough to want resolving.
 - Then the distinction that decides how you write: **[[MEL-C04 — Writing to a loop vs to changes|over moving changes the harmony supplies the motion]].** Hold one note and let the chords recontextualize it — 5th, then 3rd, then 9th — and it moves without moving.
 - **Over a static loop nothing does that for you**, so the melody has to generate its own movement through rhythm, contour and phrasing. Static loops do tolerate more repetition, because the listener is already in a looped frame.
-- This is the practical reason a topline written over changes often collapses when it's dropped onto a one-chord loop. Nothing was wrong with the line; the thing that was moving it went away.
+- Practical result: a topline written over changes often collapses on a one-chord loop. The line was fine; what moved it went away.
 
 **Concepts**
 - [[MEL-C02 — Landing on the 3rd vs the root]]
@@ -85,11 +89,20 @@ How a melodic line is built, what it does against the chords underneath it, and 
 - [ ] [[Arrangement and Song Form]]
 
 **The material**
-- **[[MEL-C05 — Register and intensity|Higher reads as more intense]]** — partly convention, partly physiology, since a singer audibly works harder up there. That's why verses sit lower and choruses lift, and why "move the chorus up a third" often beats rewriting it. Widening the range does similar work.
+- **[[MEL-C05 — Register and intensity|Higher reads as more intense]]**: partly convention, partly physiology (a singer audibly works harder up there).
+  - Verses sit lower, choruses lift. "Move the chorus up a third" often beats rewriting it.
+  - Widening the range does similar work.
 - **[[MEL-C06 — Building tension across a section|Building tension]]** across a verse: climb in register, shorten the note values so the line gets busier, repeat a fragment in ascending sequence so it gathers, and **withhold the tonic** so nothing resolves until the chorus does it.
 - The counter-move works too — strip everything back right before the chorus so it arrives against space rather than against a peak.
-- **[[MEL-C07 — What makes a hook|A hook needs three things, in order]]: repetition** — it must come back, and be short enough to hold after one pass, which outranks everything else. **Rhythmic distinctiveness** — identifiable when tapped, with the pitches stripped out. **A singable range with clear contour.** Then contrast against what surrounds it. Simplicity usually beats complexity.
-- **[[MEL-C08 — Fixing a boring melody|Fixing a boring melody has a ranking, and the ranking is the content.]] Change the rhythm first** — most boring melodies are boring *rhythmically*, circling even note values on the beat. Then **widen it**: add a leap, push the top note higher. Then **move where it sits against the chord**, targeting 9ths and 7ths instead of roots and 5ths.
+- **[[MEL-C07 — What makes a hook|A hook needs three things, in order]]**
+  1. **Repetition**: it must come back, and be short enough to hold after one pass. Outranks everything.
+  2. **Rhythmic distinctiveness**: identifiable when tapped, pitches stripped out.
+  3. **Singable range with clear contour.**
+  - Then contrast against what surrounds it. Simple usually beats complex.
+- **[[MEL-C08 — Fixing a boring melody|Fixing a boring melody has a ranking, and the ranking is the content.]]**
+  1. **Change the rhythm first.** Most boring melodies circle even note values on the beat.
+  2. **Widen it**: add a leap, push the top note higher.
+  3. **Move where it sits against the chord**: target 9ths and 7ths, not roots and 5ths.
 
 **Concepts**
 - [[MEL-C05 — Register and intensity]]

@@ -34,10 +34,22 @@ Used late in a chain, after EQ/compression, blended in parallel with the dry sig
 
 ## Techniques
 
-- **The doubler audibility test: never chorus/phasey, and the proof it's working is that pulling it out is audibly worse.** Greg Wells: "a little bit of kind of a doubler effect is nice if it doesn't sound phasey, if it doesn't sound like a chorus thing." On a "raging rock track," a little doubling avoids having to turn the vocal fader up — target is you never consciously notice it while it's on, but "if you take the doubler out, it's like — what happened, why doesn't it sound as good." Owned-lane read: keep Modulation Rate/Depth low enough that the doubled voices don't wander into obvious chorus territory — that's the "phasey" failure mode named directly. *(qualitative — no detune/delay/mix values given)* → [[Artificial Double Tracking (ADT)]], [[Depth and Space]], [[1 Main Vocal Track]] — Greg Wells (Mix with the Masters), [[Bringing vocals out of the speakers with Greg Wells]]
-- **The "basic" doubler slot in a fixed, always-the-same tracking-vocal chain — light width, not a wide effect.** Last stage of Kuk Harrell's go-to chain (EQ → light comp → RVox → reverb/delay sends → **this plugin**): "the simple, the basic doubler, just to kind of spread his voice out just a little bit." Reached for on every session identically, alongside a fixed R-Verb medium-hall + H-Delay quarter-note-ping-pong send pair, and built live into the artist's headphone monitor while tracking. *(qualitative — no voice count/detune/mix values given)* → [[Modulation]] (effect), [[Width and Stereo]], [[1 Main Vocal Track]] — Kuk Harrell, [[Radio-ready vocal effects with Kuk Harrell]]
-- **Doubler as a permanent lead-vocal width stage, automated up across the song** — iZotope Vocal Doubler inserted directly on the *lead* vocal (not a separate double track), wet mix automated from ~50% in the first half of the song up to ~90% in the second half, for a progressively widening "3D" texture across the arrangement rather than a static setting. Owned equivalent: [[Doubler2]] Dry/Wet automated 50% → 90% on the lead itself → [[Stereo Field]]. — Illangelo, [How Illangelo mixes The Weeknd's vocals](https://youtube.com/shorts/fG2s168La_E?is=dN4ixQppvlexuZOz)
-- **~20% mix, always-on, on everybody** — Kenny's old template ran a subtle doubler on every voice: "doesn't make it sound like two of them or spread — just a little bigger." (By 2022 he dropped it in favor of real doubles; use it when a real double isn't available) — Kenny Beats, [Vocal Template](https://youtu.be/X_iDENABLmk)
+- **The doubler audibility test: never chorus/phasey, and the proof it's working is that pulling it out is audibly worse.**
+  - Greg Wells: "a little bit of kind of a doubler effect is nice if it doesn't sound phasey, if it doesn't sound like a chorus thing." On a "raging rock track," a little doubling avoids having to turn the vocal fader up
+  - Target is you never consciously notice it while it's on, but "if you take the doubler out, it's like — what happened, why doesn't it sound as good." Owned-lane read: keep Modulation Rate/Depth low enough that the doubled voices don't wander into obvious chorus territory — that's the "phasey" failure mode named directly.
+  - *(qualitative — no detune/delay/mix values given)*
+  - → [[Artificial Double Tracking (ADT)]], [[Depth and Space]], [[1 Main Vocal Track]] — Greg Wells (Mix with the Masters), [[Bringing vocals out of the speakers with Greg Wells]]
+- **The "basic" doubler slot in a fixed, always-the-same tracking-vocal chain — light width, not a wide effect.**
+  - Last stage of Kuk Harrell's go-to chain (EQ → light comp → RVox → reverb/delay sends → **this plugin**): "the simple, the basic doubler, just to kind of spread his voice out just a little bit." Reached for on every session identically, alongside a fixed R-Verb medium-hall + H-Delay quarter-note-ping-pong send pair, and built live into the artist's headphone monitor while tracking.
+  - *(qualitative — no voice count/detune/mix values given)*
+  - → [[Modulation]] (effect), [[Width and Stereo]], [[1 Main Vocal Track]] — Kuk Harrell, [[Radio-ready vocal effects with Kuk Harrell]]
+- **Doubler as a permanent lead-vocal width stage, automated up across the song**
+  - iZotope Vocal Doubler inserted directly on the *lead* vocal (not a separate double track), wet mix automated from ~50% in the first half of the song up to ~90% in the second half, for a progressively widening "3D" texture across the arrangement rather than a static setting.
+  - Owned equivalent: [[Doubler2]] Dry/Wet automated 50% → 90% on the lead itself → [[Stereo Field]].
+  - — Illangelo, [How Illangelo mixes The Weeknd's vocals](https://youtube.com/shorts/fG2s168La_E?is=dN4ixQppvlexuZOz)
+- **~20% mix, always-on, on everybody**
+  - Kenny's old template ran a subtle doubler on every voice: "doesn't make it sound like two of them or spread — just a little bigger." (By 2022 he dropped it in favor of real doubles; use it when a real double isn't available)
+  - — Kenny Beats, [Vocal Template](https://youtu.be/X_iDENABLmk)
 
 ## Used in my chains
 

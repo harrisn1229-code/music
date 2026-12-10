@@ -516,7 +516,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q30.** **F♭ = E.** Correct in **C♭ major**, whose fourth degree is F♭.
 > *Also accepted:* A♭ minor · the ♭6 of A♭ minor
-> A heptatonic scale uses each letter exactly once, so the fourth degree of C♭ major has to be written on the letter F. Its pitch is E natural, and E natural spelled as an F is F♭. The near miss worth knowing is G♭ major, which contains C♭ but not F♭ — its seventh degree is F natural, and it has six flats rather than seven.
+> **A heptatonic scale** uses each letter once, so the 4th degree of C♭ major is written on **F**.
+> **Its pitch** is E natural, and E natural spelled as an F is **F♭**.
+> **Near miss:** G♭ major contains C♭ but not F♭. Its 7th degree is F natural, and it has six flats, not seven.
 >
 > **Q31.** m2 → M7 · P5 → P4 · M3 → m6 · d5 → A4
 > The numbers sum to 9 and the quality flips in every case.
@@ -569,23 +571,42 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q48.** **Both describe the same collection — major with a ♭7 — reached from two directions**
 > *Rubric (5):* says Mixolydian is the parallel major scale with a flattened 7th (1) · says a borrowed chord is a chord taken from the parallel mode over an unchanged tonic, and ♭VII is the chord built on the ♭7 of the parallel minor (2) · says parallel mode thinking makes the two descriptions the same operation, since a borrowed chord is just a triad built on an altered scale (2)
-> The two readings only look like rivals if you take one to be about scales and the other about chords. Parallel mode thinking dissolves that. In parallel terms, C Mixolydian is C major with the 7th degree lowered, and the triad built on that lowered 7th is B♭ major. Borrowed-chord thinking arrives at the same B♭ by a different route: keep the tonic and take a chord from C minor, whose ♭7 also gives B♭. So the chord is identical and only the framing differs — the modal reading emphasises the collection the whole passage is drawing from, the borrowing reading emphasises a single import into an otherwise diatonic context. Which you use depends on how much of the passage is affected. One B♭ in an otherwise plain C major progression reads as borrowed. A whole loop built on I–♭VII–IV reads as Mixolydian, because the ♭7 is no longer an exception.
+> **Not rivals:** parallel mode thinking dissolves it.
+> **Modal reading:** C Mixolydian is C major with the 7th lowered. The triad on that lowered 7th is **B♭**.
+> **Borrowing reading:** keep the tonic and take a chord from C minor, whose ♭7 also gives B♭.
+> **Same chord, different framing.** Modal stresses the collection the whole passage draws on; borrowing stresses one import into a diatonic context.
+> **Which to use** depends on how much is affected. One B♭ in a plain C major progression is borrowed. A loop on I – ♭VII – IV is Mixolydian, because ♭7 is no longer an exception.
 >
 > **Q49.** **Take the 3rd out of the pad and put tension in the topline — the vocal defines the harmony**
 > *Rubric (5):* says the pad instruction removes the 3rd so nothing competes with the topline over the chord's identity (2) · says the topline instruction targets 9ths and 7ths so the melody isn't merely restating the chord (2) · says following only one leaves either a pad and vocal fighting, or a line with no tension anywhere in it (1)
-> They're two halves of a single decision about who states the harmony. The pad instruction clears the space: a triad under a busy vocal asserts major or minor on every beat, in the same register the topline is working in, and the two end up arguing about a question only one of them needs to answer. The topline instruction then fills that space with something other than agreement — a 9th or a 7th on the strong beats, so the line has somewhere to go instead of confirming what's already sounding. Do only the first and the pad is out of the way but the topline is still landing on roots, so the section is open and dull. Do only the second and the topline is finally doing something interesting while a triad underneath keeps contradicting it. Together they produce the loop-based ideal: harmony implied rather than stated, and the voice as the thing that decides it.
+> **One decision: who states the harmony.**
+> **Pad instruction clears the space:** a triad under a busy vocal asserts major or minor every beat, in the topline's register. They argue over a question only one needs to answer.
+> **Topline instruction fills it** with something other than agreement: a 9th or 7th on strong beats.
+> **Only the first:** the pad is out of the way but the topline lands on roots. Open and dull.
+> **Only the second:** an interesting topline over a triad that contradicts it.
+> **Together:** harmony implied, not stated, with the voice deciding it.
 >
 > **Q50.** **Blues imposes the collection from outside the chords, where modal thinking derives it from a root**
 > *Rubric (5):* says parallel thinking builds a scale from the tonic by altering degrees, and derivative thinking takes a parent scale and starts on a different degree — both derive the notes from a harmonic relationship (2) · says blues imposes a scale over the chords, so the notes aren't derived from the harmony underneath at all (2) · says this is why the ♭3 over a dominant chord isn't a mistake, since the note was never meant to belong to the chord (1)
-> Course 03 offers two ways of deriving a collection and both are derivations. Parallel thinking starts at the tonic and alters degrees — D minor with a raised 6th. Derivative thinking starts from a parent scale and relocates the tonic. Either way the notes are answerable to a harmonic frame. Blues doesn't work like that. The scale is laid over the changes as a fixed vocabulary, and it stays put while the chords move underneath it, so the same ♭3 sounds over a I7 with a natural 3rd in it. In derived thinking that's a contradiction — you have both the major and minor third of the chord sounding. In blues it's the point: the grind between the two is what "bluesy" means, and it's the third of the reasons the ♭3 isn't wrong. The other two follow from the same premise. The blues isn't functional major or minor, so there's no key-based rule being broken, and the ♭3 is a region rather than a pitch, bent up toward the ♮3 and left sitting between them.
+> **Course 03's two derivations:** parallel thinking starts at the tonic and alters degrees (D minor with a raised 6th); derivative thinking starts from a parent scale and relocates the tonic. Either way the notes answer to a harmonic frame.
+> **Blues doesn't:** the scale is a fixed vocabulary laid over the changes, so the same ♭3 sounds over a I7 containing a natural 3rd.
+> **Derived thinking** calls that a contradiction. **In blues it's the point:** the grind between the two thirds is what "bluesy" means. That is the third of three reasons the ♭3 isn't wrong.
+> **The other two** follow from the same premise: the blues isn't functional major or minor, so no key-based rule is broken; and the ♭3 is a region, bent up toward ♮3 and left between them.
 >
 > **Q51.** **Both exploit an expectation the listener is already holding**
 > *Rubric (5):* says syncopation needs the meter present because displacement is only heard relative to an expected position (2) · says a rhythm rewrite works by moving notes off the positions the ear is anticipating (2) · says the pulse is what both depend on, so neither works if the underlying grid isn't clear (1)
-> The connection is that rhythm is the parameter with a built-in reference. Pitch has to establish its own context before a note can sound surprising, but a listener is tracking a pulse from the first bar, which means every rhythmic placement is already being measured against an expectation before you do anything. Syncopation is the explicit use of that: put the accent where the meter doesn't expect it, and the displacement is heard as an event. A rhythm rewrite on a dull melody is exploiting exactly the same thing less formally — the line was circling even note values on the beat, agreeing with the grid on every attack, so nothing in it was ever unexpected. Displace the phrase, vary the note values, cut a rest into it, and the same pitches start producing events. Both also come with the same caveat: the pulse has to remain audible. Displacement against nothing is arbitrary, which is why the fix is to move notes relative to a clear grid rather than to loosen the grid.
+> **Rhythm has a built-in reference.** Pitch must establish its own context before a note can surprise. A listener tracks a pulse from bar one, so every placement is already measured against an expectation.
+> **Syncopation** uses that: put the accent where the meter doesn't expect it and the displacement is heard as an event.
+> **A rhythm rewrite on a dull melody** does it informally. The line circled even note values on the beat, agreeing with the grid on every attack. Displace the phrase, vary values, cut a rest in, and the same pitches produce events.
+> **Shared caveat:** the pulse must stay audible. Displacement against nothing is arbitrary, so move notes against a clear grid, don't loosen the grid.
 >
 > **Q52.** **One asks how fast the chords move; the other asks what the melody has to do about it**
 > *Rubric (5):* says harmonic rhythm describes the rate of chord change (1) · says the loop-versus-changes distinction is about whether the harmony supplies motion to the topline (2) · says slowing the harmonic rhythm shifts the burden of motion onto the melody, so a topline written over faster changes tends to collapse over slower ones (2)
-> They're one parameter seen from either side of the arrangement. Harmonic rhythm is the harmony's statement about itself: how often it changes. The loop-versus-changes distinction is the melody's problem given that statement: if the chords move, the topline can hold a note and let itself be recontextualized, and if they don't, it has to generate its own movement from rhythm, contour and phrasing. So they aren't two facts, they're a cause and its consequence. The prediction follows immediately. Take a topline written over a progression changing every bar and drop it onto the same chords held for four bars each, and it will go slack — not because anything about the line changed, but because the thing that was moving it slowed down. Nothing was wrong with the melody. Its motion was borrowed, and the loan was called in.
+> **One parameter, two sides.**
+> **Harmonic rhythm:** how often the harmony changes.
+> **Loop-versus-changes:** the melody's problem given that. If the chords move, the topline can hold a note and be recontextualized. If not, it must generate movement from rhythm, contour and phrasing.
+> **Cause and consequence,** not two facts.
+> **Prediction:** a topline over chords changing every bar, dropped onto the same chords held four bars each, goes slack. The melody was fine; its motion was borrowed, and the loan was called in.
 >
 > **Q53.** Grade against `school-eartrain-render.py --list` for `ear-01`
 > Never against a pitch written here — a second copy of the answer can drift from the audio.

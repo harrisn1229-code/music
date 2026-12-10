@@ -17,7 +17,9 @@ briefed: backlog
 
 ## Synopsis
 
-A Patreon-exclusive gear-list image post accompanying Tape Notes' Arlo Parks / Baird episode (TN 183) — no video/audio, just a 5-page interactive PDF (a title/click-through page, an "explore the gear" nav page, then 3 pages of items). Despite the post title crediting both artists, every item shown carries Arlo Parks' own branding/photos — no separate Baird-specific gear appears in this post. Same shape as the other TN gear-list posts: one-line vendor-style "what it is" blurbs, no artist-specific settings or workflow given for any item — an inventory, not a technique breakdown.
+- A Patreon-exclusive gear-list image post accompanying Tape Notes' Arlo Parks / Baird episode (TN 183) — no video/audio, just a 5-page interactive PDF (a title/click-through page, an "explore the gear" nav page, then 3 pages of items).
+  - Despite the post title crediting both artists, every item shown carries Arlo Parks' own branding/photos — no separate Baird-specific gear appears in this post.
+  - Same shape as the other TN gear-list posts: one-line vendor-style "what it is" blurbs, no artist-specific settings or workflow given for any item — an inventory, not a technique breakdown.
 
 ## What's shown
 

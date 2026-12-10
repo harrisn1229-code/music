@@ -21,7 +21,9 @@ briefed: backlog
 
 ## Synopsis
 
-Lophiile (Tyler Acord — her "Avenue," BTS "Paradise," Alina Baraz) lays out his whole sound-design philosophy for Native Instruments: keep synthesis dead simple (one oscillator, one filter) because the complexity should come from the *chords*, treat processing of real instruments as sound design in its own right, and lean on resampling — speed/pitch round-trips through audio — as the main way to get textures no plugin can make. Ends with concrete resources for building the musical side (theory channels, MIDI packs, learning the major scale in all 12 keys). This is the densest of the lophiile batch and pairs directly with his resampling talk on the Help Me Devvon podcast.
+- Lophiile (Tyler Acord — her "Avenue," BTS "Paradise," Alina Baraz) lays out his whole sound-design philosophy for Native Instruments: keep synthesis dead simple (one oscillator, one filter) because the complexity should come from the *chords*, treat processing of real instruments as sound design in its own right, and lean on resampling — speed/pitch round-trips through audio — as the main way to get textures no plugin can make.
+  - Ends with concrete resources for building the musical side (theory channels, MIDI packs, learning the major scale in all 12 keys).
+  - This is the densest of the lophiile batch and pairs directly with his resampling talk on the Help Me Devvon podcast.
 
 ## Techniques
 

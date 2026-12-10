@@ -7,25 +7,37 @@ source: Jens Larsen w/ Aimee Nolte (music_enrich 2026-08-10)
 
 # Jazz Comping — Sharing the Role with Another Comping Instrument
 
-Part of [[Jazz Harmony]] — the **ensemble-etiquette** companion to [[Jazz Comping — Rhythmic Motif and Walking Bassline]] (which is about *what* to play once it's your turn to comp). This note is about *whose turn it is* — how two harmony instruments (typically guitar and piano, but the same logic covers vibes or a second guitar) share the comping role in a small group without colliding. Two comping instruments playing fully independently almost always reads as clutter to the listener, so the two players need an explicit or implicit division of labor.
+Part of [[Jazz Harmony]]. **Ensemble etiquette** — *whose turn it is* to comp. The companion to [[Jazz Comping — Rhythmic Motif and Walking Bassline]] (*what* to play).
+- Applies to guitar + piano, or vibes or a second guitar.
+- Two comping instruments playing independently read as clutter, so split the labour, explicitly or implicitly.
 
 ## Assign roles out loud, before playing
-The single most reliable fix: **call it at the top of the tune**, the same way a bandleader calls a form. A concrete script: *"you comp the head, I'll comp the first solo, you take the second solo, I'll comp the head out, and you can add fills."* This removes the guesswork entirely rather than leaving it to be negotiated in real time. *(General starting point — assign by section: head / solo 1 / solo 2 / head out, alternating or splitting however the tune calls for.)*
+**Best fix — call it at the top of the tune**, like a form.
+- Script: "you comp the head, I'll comp the first solo, you take the second solo, I'll comp the head out, and you can add fills."
+- Assign by section (head, solo 1, solo 2, head out) instead of negotiating live.
 - **Default hierarchy in an unrehearsed jam session:** if there's no time to negotiate, **piano is the default primary comping instrument** and the guitarist defaults to functioning like a horn player — solo when cued, otherwise lay out rather than comp — until/unless the guitarist gets an explicit cue to comp. This isn't a rule about instrument hierarchy in general, just a practical default for a jam session with no rehearsal time.
 - With musicians you know well, the explicit call can shrink to a nonverbal cue: one player just starts comping (plays one or two chords), the other player catches on within a bar or two and drops out/switches roles — same negotiation, compressed to real time because the trust is already there.
 
 ## Comp in the holes, not on top
-When the soloist establishes a **repeating, predictable rhythmic motif**, don't double it — place your comping hits in the *gaps* the motif leaves open. A predictable, repeated idea from the soloist is exactly what makes this possible: by the second or third repetition you can hear where the holes will be and land there instead of on top of the line. This is also framed as the more generally useful comping instinct even outside a two-comper situation: **playing something repetitive and a little predictable gives the soloist a stable surface to build on and interact with** — it reads as more supportive than constantly varying what you play, and a stable comping pattern is also what lets a drummer catch a hit and double it (see below). This pairs directly with the "one repeatable motif, not constant variety" principle already on [[Jazz Comping — Rhythmic Motif and Walking Bassline]] — here it's a *listening* skill (finding the other player's holes) rather than a *producing* one (holding your own motif).
+**Comp in the holes** — when the soloist repeats a rhythmic motif, don't double it; place hits in the gaps.
+- By the 2nd or 3rd repeat you can hear where the holes are.
+- A repetitive, slightly predictable comp is the more supportive default anyway: it gives the soloist a stable surface, and lets a drummer catch and double a hit.
+- Links to the "one repeatable motif" rule in [[Jazz Comping — Rhythmic Motif and Walking Bassline]]. There it is producing a motif; here it is listening for the other player's holes.
 - **Big-band horn kicks as the mental model** for these comping hits/fills — think of the rhythms a horn section would punch in behind a soloist, not a constant harmonic wash. Named explicitly as where these rhythmic ideas come from.
 - **The interaction runs both ways through the whole rhythm section, not just soloist↔comper.** A comping hit can be picked up and doubled by the drummer (or vice versa — the drummer originates a hit and the comper catches it), and a bass player or a second comping instrument (vibes was named as an example) can join the same call-and-response. This is why an *unplanned* second comping instrument is described as "a disaster" — it turns a two-way conversation the whole rhythm section can plug into into an uncoordinated crowd.
 
 ## Stay out of each other's register ("canceling each other out")
-When there's a soloist plus a single comping instrument plus rhythm section, actively track the soloist's register and move opposite it: **soloist goes up → comp lower; soloist goes down → comp higher.** Concretely: watch the neck/hands, and react. This is much easier when a bass player is covering the low end and the comper's only job is comping (not also supplying a bass line) — trying to do both (full harmony + implied bass + register-tracking) at once, e.g. solo guitar comping without a bassist, is harder and gets deprioritized first.
+**Track the soloist's register and move opposite it** — soloist up, comp lower; soloist down, comp higher.
+- Watch the neck and hands, and react.
+- Easier when a bassist covers the low end. Doing full harmony, implied bass and register tracking at once (solo guitar, no bassist) is harder and gets dropped first.
 - Going *higher* than the soloist is flagged as the more delicate move of the two — it risks visibly pulling listener attention off the soloist, so it's used more sparingly than dropping lower.
 - **Extension awareness is part of the same "stay out of the way" skill, but harmonic rather than registral:** if the other comping voice is playing a specific alteration (e.g. a natural 13), don't simultaneously play a clashing alteration of the same extension (e.g. a ♭13) — track what alteration the other harmony instrument has committed to and don't step on it.
 
 ## It's always OK to not play
-**Laying out is a legitimate, valued choice, not a cop-out** — including laying out for an entire tune once roles are assigned at the top (e.g. sitting out completely through another player's solo chorus). Framed explicitly through a conversation analogy: in a group conversation, staying quiet for a while while others talk is a sign of confidence, not insecurity; comping works the same way. Not playing also **buys thinking time** — leaving room lets the soloist define what's actually needed moment to moment, which makes it easier to come back in with something that actually fits, rather than reflexively filling every gap. Named reference points for comping-optional/no-piano playing: McCoy Tyner-less late Coltrane, and Jim Hall laying out extensively in duo playing (the Jim Hall / Bill Evans duo album is cited as the model for two harmony players making constant room for each other rather than both filling space).
+**Laying out is a legitimate, valued choice, not a cop-out** — even for a whole tune once roles are set (e.g. sitting out another player's solo chorus).
+- **Conversation analogy** — staying quiet while others talk shows confidence, not insecurity.
+- **Buys thinking time** — space lets the soloist define what is needed, so you re-enter with something that fits instead of filling every gap.
+- **Models** — late Coltrane without McCoy Tyner; Jim Hall laying out in duo. The Jim Hall / Bill Evans duo album shows two harmony players constantly making room for each other.
 - **This is a practiced skill, not just a preference — comping habitually makes laying out feel effortful.** A player who mostly performs *without* a second harmony instrument (piano-less trio, for example) gets so used to filling all the harmonic space alone that deliberately laying out in a different context (with a comper present) can feel unnatural at first — the adjustment is staying locked to the form (still tracking where you are) while consciously not filling it.
 
 ## Fills as the "other" role

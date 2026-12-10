@@ -19,7 +19,9 @@ tags: [yt-note, music, production, sound-design, expression, velocity, wavetable
 
 ## Synopsis
 
-A genuinely well-structured lesson on the two layers of instrument expressiveness: basic envelope humanizing (Attack/Release/Sustain shaping to avoid a static, clicky, or abrupt sound), and — the more valuable half — velocity mapped to far more than just amplitude. Demoed on Wavetable but explicitly stated to apply to any synth with a mod matrix. The core insight: once a patch is velocity-sensitive at all, that same velocity value can drive amp decay, oscillator wave position, filter cutoff/resonance, and unison amount simultaneously, so a single instrument's character shifts subtly with how hard each note is played — the layered, compounding effect is what reads as "alive."
+- A genuinely well-structured lesson on the two layers of instrument expressiveness: basic envelope humanizing (Attack/Release/Sustain shaping to avoid a static, clicky, or abrupt sound), and — the more valuable half — velocity mapped to far more than just amplitude.
+  - Demoed on Wavetable but explicitly stated to apply to any synth with a mod matrix.
+  - The core insight: once a patch is velocity-sensitive at all, that same velocity value can drive amp decay, oscillator wave position, filter cutoff/resonance, and unison amount simultaneously, so a single instrument's character shifts subtly with how hard each note is played — the layered, compounding effect is what reads as "alive."
 
 ## Techniques
 

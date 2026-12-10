@@ -12,7 +12,8 @@ tags: [chain, keys, style, arca, sound-design, experimental]
 
 # Arca Piano
 
-**Reference/vibe:** the distressed, granular-feeling piano texture found across Arca's work — not a clean acoustic-piano chain like [[1 Acoustic Piano Track|Acoustic Piano Track]], but a deliberately degraded, constantly-moving sound-design patch built as an Instrument Rack with macros. The through-line is **stacking several independent LFO/envelope-driven movements at once** (pitch drift, chorus feedback, filter cutoff, brightness) rather than any single dramatic effect — that stacking habit is the actual "Arca sound," more than any one device setting.
+- **Reference/vibe:** the distressed, granular-feeling piano texture found across Arca's work — not a clean acoustic-piano chain like [[1 Acoustic Piano Track|Acoustic Piano Track]], but a deliberately degraded, constantly-moving sound-design patch built as an Instrument Rack with macros.
+- The through-line is **stacking several independent LFO/envelope-driven movements at once** (pitch drift, chorus feedback, filter cutoff, brightness) rather than any single dramatic effect — that stacking habit is the actual "Arca sound," more than any one device setting.
 
 **Signal source:** built entirely from Ableton stock devices (Upright Piano instrument, Glue Compressor, Chorus-Ensemble ×2, Auto Filter, Expression Control, Multiband Dynamics) — nothing here needs an unowned plugin, see [[Plugin Wishlist]] (nothing added from this video).
 
@@ -25,20 +26,30 @@ Ableton's stock upright piano instrument as the seed sound, dropped into an Inst
 🎬 *From video:* a spacious reverb send/insert, deliberately placed **ahead of** the Glue Compressor in the chain rather than after it (see stage 3's *Why*) — a macro maps the reverb's **Dry/Wet** for to-taste adjustment.
 
 ### 3. [[Glue Compressor]] — flatten, don't glue
-🎬 *From video:* **Threshold pulled all the way down + Makeup gain cranked up** — the opposite of the gentle 1–3 dB bus-glue setting this device normally runs (compare [[Glue Compressor]]'s "Used in my chains" section). Flattening the dynamic range this hard accentuates the piano's mechanical pedal/hammer noise, giving the sound a **stuffy, congested quality** — the compression itself becomes a texture generator, not a leveling tool.
-- **Why reverb sits before it, not after:** because the compressor is driven this hard, it constantly "resets" between hits — and every reset **pushes the reverb's wet signal to the forefront** once the loud dry transient is clamped down. Bypassing the compressor to A/B makes this obvious: with it engaged, the reverb tail seems to **float free of the dry source**, reading as a mirage/apparition of the original piano rather than a normal room tail sitting under it. A concrete, non-mastering-context example of the same "compression exposes a quiet reverb tail" mechanism [[Reverb]] and [[Compression]] already document for mastering — here it's used deliberately as a sound-design effect, not something to avoid. → [[Reverb]], [[Compression]], [[Depth and Space]]
+- 🎬 *From video:* **Threshold pulled all the way down + Makeup gain cranked up** — the opposite of the gentle 1–3 dB bus-glue setting this device normally runs (compare [[Glue Compressor]]'s "Used in my chains" section).
+- Flattening the dynamic range this hard accentuates the piano's mechanical pedal/hammer noise, giving the sound a **stuffy, congested quality** — the compression itself becomes a texture generator, not a leveling tool.
+- **Why reverb sits before it, not after:**
+  - Because the compressor is driven this hard, it constantly "resets" between hits — and every reset **pushes the reverb's wet signal to the forefront** once the loud dry transient is clamped down.
+  - Bypassing the compressor to A/B makes this obvious: with it engaged, the reverb tail seems to **float free of the dry source**, reading as a mirage/apparition of the original piano rather than a normal room tail sitting under it.
+  - A concrete, non-mastering-context example of the same "compression exposes a quiet reverb tail" mechanism [[Reverb]] and [[Compression]] already document for mastering — here it's used deliberately as a sound-design effect, not something to avoid.
+  - → [[Reverb]], [[Compression]], [[Depth and Space]]
 
 ### 4. [[Chorus-Ensemble]] — instance 1, pitch drift
-🎬 *From video:* set to what the source calls **"VA mode"** (the transcript's exact wording — the device's real mode options are Chorus/Ensemble/Vibrato per this note's own Key Parameters table, and the described behavior — pure pitch movement rather than delay-time chorusing — matches **Vibrato mode** most closely; flagged as a transcription-garble, not a confirmed mode name), slow LFO **Rate**, for subtle **pitch drift**. **Amount** mapped to a macro to dial the depth of pitch modulation to taste.
+- 🎬 *From video:* set to what the source calls **"VA mode"** (the transcript's exact wording — the device's real mode options are Chorus/Ensemble/Vibrato per this note's own Key Parameters table, and the described behavior — pure pitch movement rather than delay-time chorusing — matches **Vibrato mode** most closely; flagged as a transcription-garble, not a confirmed mode name), slow LFO **Rate**, for subtle **pitch drift**.
+- **Amount** mapped to a macro to dial the depth of pitch modulation to taste.
 
 ### 5. [[Chorus-Ensemble]] — instance 2, Classic mode
-🎬 *From video:* a second, separate instance kept in **Classic** mode, **Dry/Wet at 100% (fully wet)**, **high-pass filter engaged** on the wet path so the signal's low end stays tight and undisturbed by the chorusing, slow LFO **Rate** again, but **Chorusing Amount maximized** this time (opposite of instance 1's subtle depth). **Feedback** mapped to a new macro to push the effect's intensity further. Meticulous, stacked chorus use like this (two instances, two different jobs) is called out as another Arca staple.
+- 🎬 *From video:* a second, separate instance kept in **Classic** mode, **Dry/Wet at 100% (fully wet)**, **high-pass filter engaged** on the wet path so the signal's low end stays tight and undisturbed by the chorusing, slow LFO **Rate** again, but **Chorusing Amount maximized** this time (opposite of instance 1's subtle depth).
+- **Feedback** mapped to a new macro to push the effect's intensity further.
+- Meticulous, stacked chorus use like this (two instances, two different jobs) is called out as another Arca staple.
 
 ### 6. [[Auto Filter]] + [[Expression Control]] — velocity-linked cutoff
-🎬 *From video:* [[Expression Control]] (MIDI effect) links **incoming MIDI note velocity to the Auto Filter's cutoff frequency** — higher-velocity notes open the filter, lower-velocity notes close it, so filter brightness tracks how hard each note is played. Two more macros: one for the filter's **minimum cutoff frequency**, one for the **glide time between cutoff values** via Auto Filter's **Rise and Fall** parameters (how quickly the filter slides to its new velocity-driven target rather than snapping).
+- 🎬 *From video:* [[Expression Control]] (MIDI effect) links **incoming MIDI note velocity to the Auto Filter's cutoff frequency** — higher-velocity notes open the filter, lower-velocity notes close it, so filter brightness tracks how hard each note is played.
+- Two more macros: one for the filter's **minimum cutoff frequency**, one for the **glide time between cutoff values** via Auto Filter's **Rise and Fall** parameters (how quickly the filter slides to its new velocity-driven target rather than snapping).
 
 ### 7. [[Multiband Dynamics]] — brightness/final stage
-🎬 *From video:* start from the stock **multiband compression preset**, then raise the **output level of each band** for a brighter overall tone, and shorten the **Time Scaling** parameter so all bands' attack/release envelopes are faster — squashing and brightening the signal further. **Amount** mapped to the rack's final macro slot as an overall **brightness control** for the whole patch.
+- 🎬 *From video:* start from the stock **multiband compression preset**, then raise the **output level of each band** for a brighter overall tone, and shorten the **Time Scaling** parameter so all bands' attack/release envelopes are faster — squashing and brightening the signal further.
+- **Amount** mapped to the rack's final macro slot as an overall **brightness control** for the whole patch.
 
 ## Macro rack summary
 
@@ -62,12 +73,16 @@ Ableton's stock upright piano instrument as the seed sound, dropped into an Inst
 
 ## Variations
 
-- **Any acoustic/EP source, not just piano** — the reusable idea is the rack shape (compressor-driven texture → stacked chorus movement → velocity-linked filter → reverb-before-compressor mirage → multiband brightness), not the specific Upright Piano patch. Try it on [[1 Electric Piano Track|Electric Piano Track]] or a Rhodes/EP source for a similar "haunted" character.
+- **Any acoustic/EP source, not just piano**
+  - The reusable idea is the rack shape (compressor-driven texture → stacked chorus movement → velocity-linked filter → reverb-before-compressor mirage → multiband brightness), not the specific Upright Piano patch.
+  - Try it on [[1 Electric Piano Track|Electric Piano Track]] or a Rhodes/EP source for a similar "haunted" character.
 - **Dial back for a usable mix element** — as built, this is an extreme sound-design patch (heavily flattened dynamics, maxed chorus). For something mix-ready, start from lighter Glue Compressor settings and a single chorus instance before adding the reverb-before-comp trick.
 
 ## Notes
 
-- Not a recreation of a specific released Arca track — the source frames this as a general study of Arca's sound-design habits (stacked LFO/envelope movement as a "world-building tool"), with an explicit caution at the end against copying an artist's whole identity rather than learning from technique. That caution is captured on the video page, not repeated here.
+- Not a recreation of a specific released Arca track
+  - The source frames this as a general study of Arca's sound-design habits (stacked LFO/envelope movement as a "world-building tool"), with an explicit caution at the end against copying an artist's whole identity rather than learning from technique.
+  - That caution is captured on the video page, not repeated here.
 - All-stock-plugin build — nothing to add to [[Plugin Wishlist]] from this video.
 
 **Sources:** asd, [ableton sound design | DECONSTRUCTION STUDY [ver. 1] Arca Inspired Piano](https://www.youtube.com/watch?v=equNWJvGVio) — video-derived, 2026-08-11.

@@ -18,7 +18,10 @@ briefed: backlog
 
 # Disclosure - Howard Is Here + Douha (Mali Mali) Breakdown
 
-A 3.5-hr stream: Howard's first Twitch appearance (songwriting chat + a live beat jam), then Guy's solo breakdown of **"Douha (Mali Mali)"** (ENERGY, ft. Malian singer **Fatoumata Diawara** — Whisper mishears the title as "Marley Marley"). The breakdown is dense despite the casual format. Best material: **triggering sidechains from a metronome beep instead of the kick** (and stacking delayed trigger tracks to beat UAD latency), the **remix-a-simple-Motown-song** writing strategy, **odd-bar-count drops**, a **bass "attack layer"**, dirtying clean softsynths on the way in, and using **Melodyne to *rewrite* a melody** to fit new chords. Whisper transcript (no captions) — high confidence; first ~20 min is farm/tree chat.
+- A 3.5-hr stream: Howard's first Twitch appearance (songwriting chat + a live beat jam), then Guy's solo breakdown of **"Douha (Mali Mali)"** (ENERGY, ft. Malian singer **Fatoumata Diawara** — Whisper mishears the title as "Marley Marley").
+  - The breakdown is dense despite the casual format.
+  - Best material: **triggering sidechains from a metronome beep instead of the kick** (and stacking delayed trigger tracks to beat UAD latency), the **remix-a-simple-Motown-song** writing strategy, **odd-bar-count drops**, a **bass "attack layer"**, dirtying clean softsynths on the way in, and using **Melodyne to *rewrite* a melody** to fit new chords.
+  - Whisper transcript (no captions) — high confidence; first ~20 min is farm/tree chat.
 
 ## Techniques
 

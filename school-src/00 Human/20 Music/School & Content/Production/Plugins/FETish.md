@@ -47,7 +47,9 @@ Commonly used as a punchy front-end compressor before a smoother leveling compre
 - **Attack and Release knobs are reverse-scaled** (like the real 1176) — turning the knob one way shortens the time, the opposite of most compressors' knob convention. Attack ranges ~20–800 microseconds (genuinely FET-fast — much quicker than an opto or VCA compressor); Release ranges ~50ms–1.1s.
 - **Ratio is switch-selected, not continuous**: 4:1, 8:1, 12:1, 20:1 — each ratio setting has its own curve/character, not just a steeper slope of the same curve (mirrors the real 1176's discrete ratio buttons).
 - **A "Slam" mode exists for the classic "all buttons in" 1176 trick** — engaging multiple ratio-like settings simultaneously for extreme, ultra-fast, characterful limiting, referencing the famous (originally accidental) hardware technique.
-- **HPF and HF sit in the sidechain/detector path, not the audio path** — HPF (20–500Hz) keeps low end out of the gain-reduction *decision* so bass-heavy sources don't cause the compressor to pump on every low note; HF pushes the detector to react more to high frequencies (FLAT = natural, dialed in = more high-frequency-triggered compression).
+- **HPF and HF sit in the sidechain/detector path, not the audio path**
+  - HPF (20–500Hz) keeps low end out of the gain-reduction *decision* so bass-heavy sources don't cause the compressor to pump on every low note
+  - HF pushes the detector to react more to high frequencies (FLAT = natural, dialed in = more high-frequency-triggered compression).
 - **Mix is built-in parallel compression** — blend crushed/compressed signal with the dry input without a separate bus.
 - Input gain is internally level-compensated across its 0–60dB range so driving the circuit harder for more saturation/compression doesn't blow up the level — Output (-30 to +30dB) is the separate makeup-gain stage.
 

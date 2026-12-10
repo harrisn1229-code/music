@@ -18,7 +18,9 @@ tags: [yt-note, music, history, michael-jackson, studio-lore]
 
 ## Synopsis
 
-Matt Forger (recording engineer on Michael Jackson's sessions) confirms and corrects the studio-lore version of this story: during "Beat It" mix prep, an amplifier failure sent a DC power surge into a Westlake soffit-mounted monitor, overheating the woofer's voice coil until it glowed and smoked — not during Eddie Van Halen's actual guitar solo, and not a literal open flame (speaker cones are made fire-resistant, so it smolders rather than burns). Rod Temperton's dry-humor line about the song being "really hot" is what turned the incident into legend. No production or synthesis technique — studio history only.
+- Matt Forger (recording engineer on Michael Jackson's sessions) confirms and corrects the studio-lore version of this story: during "Beat It" mix prep, an amplifier failure sent a DC power surge into a Westlake soffit-mounted monitor, overheating the woofer's voice coil until it glowed and smoked — not during Eddie Van Halen's actual guitar solo, and not a literal open flame (speaker cones are made fire-resistant, so it smolders rather than burns).
+  - Rod Temperton's dry-humor line about the song being "really hot" is what turned the incident into legend.
+  - No production or synthesis technique — studio history only.
 
 ## What's taught
 

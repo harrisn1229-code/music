@@ -20,12 +20,16 @@ briefed: backlog
 
 ## Synopsis
 
-Q&A + beat-making with Howard, ending in a full "Talk" breakdown. **The Talk-breakdown half duplicates the existing [[Disclosure - 'Talk' with Khalid Twitch Breakdown]] page (different upload) — those tips live there.** Fresh material here: the Latch "flavorsome F minor" story, the dedicated-sidechain-trigger routing (BigKick multi-output), patch pre-highlighting, commit-synths-to-audio, manual Dilla swing, Howard's ninth-chords habit, and the "sneaky stuff" layer philosophy.
+- Q&A + beat-making with Howard, ending in a full "Talk" breakdown.
+  - **The Talk-breakdown half duplicates the existing [[Disclosure - 'Talk' with Khalid Twitch Breakdown]] page (different upload) — those tips live there.**
+  - Fresh material here: the Latch "flavorsome F minor" story, the dedicated-sidechain-trigger routing (BigKick multi-output), patch pre-highlighting, commit-synths-to-audio, manual Dilla swing, Howard's ninth-chords habit, and the "sneaky stuff" layer philosophy.
 
 ## Techniques
 
 ### Songwriting & harmony
-- **Latch is "a sick, flavorsome F minor" (per Jacob Collier) — and the bass avoids the root** — minimal F in the bassline, dark ♭s and "naughty voicings," F-minor pentatonic covering the melodic real estate. Guy: "I was just doing what I thought sounded dope." Root-avoidant basslines = instant sophistication. → [[Arrangement and Song Form]], 🎵 DISCLOSURE - Latch if/when a song page exists
+- **Latch is "a sick, flavorsome F minor" (per Jacob Collier) — and the bass avoids the root** — minimal F in the bassline, dark ♭s and "naughty voicings," F-minor pentatonic covering the melodic real estate.
+  - Guy: "I was just doing what I thought sounded dope."
+  - Root-avoidant basslines = instant sophistication. → [[Arrangement and Song Form]], 🎵 DISCLOSURE - Latch if/when a song page exists
 - **Howard: ninth chords "in nearly every single circumstance"** — the default color extension. → chord craft
 - **Division of labor:** Guy writes drums while Howard writes chords simultaneously; vocals last, written **in the room** with the singer 99% of the time ("it's always about getting in the room"). Howard's studio = laptop + monitors + MIDI keyboard + piano — writing rig, not production rig. → workflow
 - **"Do enough takes, you can make it sound good"** — Howard taught SG Lewis vocal confidence this way: not singing lessons, comping confidence. → [[1 Main Vocal Track|Main Vocal Track]] Step 1.5 spirit

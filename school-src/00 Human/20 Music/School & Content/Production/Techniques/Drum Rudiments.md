@@ -8,13 +8,18 @@ source: Drums Cheat Sheet (single-page poster) — see [[Drums Cheat Sheet - Enr
 
 # Drum Rudiments
 
-**The sticking vocabulary a real drummer builds fills and grooves out of** — and, for a producer who never picks up sticks, the reason a programmed fill sounds programmed. A rudiment is a fixed pattern of which hand hits when; the *rhythm* is often unremarkable, and all the character comes from the hand order and the accents it forces.
+- **The sticking vocabulary a real drummer builds fills and grooves out of**
+  - And, for a producer who never picks up sticks, the reason a programmed fill sounds programmed.
+  - A rudiment is a fixed pattern of which hand hits when; the *rhythm* is often unremarkable, and all the character comes from the hand order and the accents it forces.
 
-Companion to [[Drum Notation]] (how these are written), [[Genre Drum Patterns]] (what genre plays what) and [[Rhythm and Groove]] (humanisation and ghost notes). The 18 rudiments below are the set printed on the vault's cheat-sheet poster — a working selection, **not** the full 40 PAS rudiments (the flam-drag family — flamacue, flam paradiddle, ratamacue, lesson 25 — is absent).
+- Companion to [[Drum Notation]] (how these are written), [[Genre Drum Patterns]] (what genre plays what) and [[Rhythm and Groove]] (humanisation and ghost notes).
+- The 18 rudiments below are the set printed on the vault's cheat-sheet poster — a working selection, **not** the full 40 PAS rudiments (the flam-drag family — flamacue, flam paradiddle, ratamacue, lesson 25 — is absent).
 
 ## The one rule the poster teaches by layout
 
-Every rudiment on the sheet is printed **twice — once right-hand-lead, once left-hand-lead**. That's the instruction: a rudiment you can only start with your strong hand is half-learned. The programming equivalent is that a fill should not always resolve with the same hand/sample landing on the downbeat — alternate which layer lands on the accent and the repetition stops reading as a loop.
+- Every rudiment on the sheet is printed **twice — once right-hand-lead, once left-hand-lead**.
+- That's the instruction: a rudiment you can only start with your strong hand is half-learned.
+- The programming equivalent is that a fill should not always resolve with the same hand/sample landing on the downbeat — alternate which layer lands on the accent and the repetition stops reading as a loop.
 
 ---
 
@@ -79,11 +84,18 @@ Paradiddles exist so a drummer can move accents around the kit without breaking 
 
 The producer-facing half of this note. Each of these is a concrete programming move, not an abstraction:
 
-- **Flam → two hits ~10–25 ms apart, the first at roughly half the velocity of the second** *(general starting point)*. Under ~8 ms it reads as flanging/phase rather than a flam; over ~40 ms it reads as two separate notes. Nudge the grace note off-grid rather than quantising both. Pairs with [[Pocket and Microtiming]].
+- **Flam → two hits ~10–25 ms apart, the first at roughly half the velocity of the second**
+  - *(general starting point)*.
+  - Under ~8 ms it reads as flanging/phase rather than a flam; over ~40 ms it reads as two separate notes.
+  - Nudge the grace note off-grid rather than quantising both.
+  - Pairs with [[Pocket and Microtiming]].
 - **Drag / ruff → a 2-note grace burst (32nd-ish) at low velocity immediately before the accent.** The cheapest way to make a snare hit sound *played* instead of *placed*.
 - **Buzz roll → a dense cluster (32nds or faster) with a velocity ramp**, not a uniform repeat. A flat-velocity roll sounds like a stutter edit — same failure mode already documented for trap hat rolls in [[Genre Drum Patterns]].
 - **Measured double-stroke roll → pairs of hits where the second of each pair is quieter.** A real double stroke has a rebound; equal velocities is the tell.
-- **Paradiddle sticking → alternate between two sample layers** (or two pan positions) following `R L R R`. This is the single most effective way to make a 16th-note hat line stop sounding like one sample retriggered — the "hands" become two slightly different sounds, which is physically what's happening on a real kit. → [[Width and Stereo]], [[Layering and Stacking]]
+- **Paradiddle sticking → alternate between two sample layers**
+  - (or two pan positions) following `R L R R`.
+  - This is the single most effective way to make a 16th-note hat line stop sounding like one sample retriggered — the "hands" become two slightly different sounds, which is physically what's happening on a real kit.
+  - → [[Width and Stereo]], [[Layering and Stacking]]
 - **Ghost notes → the parenthesised strokes** in the funk/shuffle grooves on the cheat sheet, at roughly velocity 25–45 *(general starting point)*. They are the difference between a rock beat and a funk beat far more than the kick pattern is.
 - **Odd-count rolls (5/7/9) as fill lengths.** Reaching a downbeat with an odd burst is why drummer fills land and grid fills float.
 

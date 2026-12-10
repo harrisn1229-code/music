@@ -35,7 +35,9 @@ So the ladder is: minor 2nd · major 2nd · minor 3rd · major 3rd · perfect 4t
 
 Most interval practice is either purely aural (name what you hear) or purely theoretical (count the semitones). This is **neither — it's spatial.** It teaches what each interval *looks and feels like as a shape on the fretboard*, in two forms: along one string, and across strings.
 
-That second form is the one that matters on guitar and the one most players never drill. The same interval has a completely different shape depending on which string pair it crosses, and the B-string tuning offset breaks the pattern. Doing it in order, small to large, is what makes the offsets learnable rather than surprising.
+- That second form is the one that matters on guitar and the one most players never drill.
+  - The same interval has a completely different shape depending on which string pair it crosses, and the B-string tuning offset breaks the pattern.
+  - Doing it in order, small to large, is what makes the offsets learnable rather than surprising.
 
 Pairs naturally with [[FND-C07 — Letter distance decides the interval number]] and [[FND-C06 — Interval quality names]] — this drill supplies the hands, those concepts supply the names.
 

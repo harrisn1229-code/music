@@ -19,7 +19,9 @@ briefed: backlog
 
 ## Synopsis
 
-The payoff video of the series: builds the diatonic triads of a major scale by stacking every scale degree in 3rds (root, +1 scale step, +1 scale step) and shows the result is six usable chords plus one oddball (the vii° diminished chord, set aside for later). Names the qualities-per-degree pattern as a memorizable chant — **Ma-mi-mi-Ma-Ma-mi-dim** — and frames a chord progression as simply reordering those six diatonic chords. Content-wise this duplicates the "Major keys — the pattern" table on [[Chords by Key]] exactly, but the chant format is a genuinely useful memory device the vault didn't have in prose form, so it's worth adding as a quick-recall line.
+- The payoff video of the series: builds the diatonic triads of a major scale by stacking every scale degree in 3rds (root, +1 scale step, +1 scale step) and shows the result is six usable chords plus one oddball (the vii° diminished chord, set aside for later).
+  - Names the qualities-per-degree pattern as a memorizable chant — **Ma-mi-mi-Ma-Ma-mi-dim** — and frames a chord progression as simply reordering those six diatonic chords.
+  - Content-wise this duplicates the "Major keys — the pattern" table on [[Chords by Key]] exactly, but the chant format is a genuinely useful memory device the vault didn't have in prose form, so it's worth adding as a quick-recall line.
 
 ## What's taught
 

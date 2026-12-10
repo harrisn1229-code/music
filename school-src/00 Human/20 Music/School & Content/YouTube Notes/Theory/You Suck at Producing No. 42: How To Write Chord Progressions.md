@@ -19,7 +19,8 @@ briefed: 2026-W31
 📺 [Watch on YouTube](https://www.youtube.com/watch?v=FVQHDTueSIA)
 
 ## What's taught
-A practical, bass-first method for writing a chord progression: since the bass already establishes the root note of every chord, let an existing bassline dictate both the key AND the root of each chord in the progression, then stack triads over those roots by leapfrogging within the scale. The second half fixes the resulting progression's voice-leading by octave-shifting a jumpy top note into an inversion, using shared common tones between adjacent chords as the guide — while making clear that inverting a chord never changes its identity, and the bass still has to play the actual root regardless of which inversion sits on top.
+- A practical, bass-first method for writing a chord progression: since the bass already establishes the root note of every chord, let an existing bassline dictate both the key AND the root of each chord in the progression, then stack triads over those roots by leapfrogging within the scale.
+  - The second half fixes the resulting progression's voice-leading by octave-shifting a jumpy top note into an inversion, using shared common tones between adjacent chords as the guide — while making clear that inverting a chord never changes its identity, and the bass still has to play the actual root regardless of which inversion sits on top.
 
 ## Techniques
 - **Let an existing bassline dictate the chords** — since the bass's main job is playing the root note of whatever chord is currently sounding, a bassline written first has already predetermined which chords can go over it; copy the bassline into a chord track and use its notes as the roots to build from. → [[Bassline Writing]], [[Chord Progressions]]

@@ -12,17 +12,25 @@ lesson: 4
 **Q.** Give the base turnaround, say what job it does, and give the writing habit that goes with it.
 
 > [!question]- Answer
-> **I – vi – ii – V** — in C, `Cmaj7 Am7 Dm7 G7`. Its only job is to end a section by pointing back at the top: the root falls a third, then rises a fourth twice, and it ends on V, which wants the I of the next chorus.
+> **I – vi – ii – V** — in C, `Cmaj7 Am7 Dm7 G7`.
 >
-> The habit: **write the four-chord version first, then compress.** Two bars (`| Cmaj7 A7 | Dm7 G7 |`), one bar (`| Dm7 G7 |`, the commonest ending in the repertoire), or V alone on beats 3–4. Compressing a good turnaround gives a good short one; expanding a bare `Dm7 G7` gives you nothing to work with.
+> Job: end a section by pointing back at the top. Root falls a third, rises a fourth twice, ends on V, which wants the next chorus's I.
+>
+> **Habit: write the four-chord version first, then compress.**
+>
+> Two bars: `| Cmaj7 A7 | Dm7 G7 |`
+>
+> One bar: `| Dm7 G7 |` (commonest ending in the repertoire)
+>
+> Or V alone on beats 3–4.
+>
+> Compressing a good turnaround gives a good short one; expanding a bare `Dm7 G7` gives you nothing.
 
 ## Why it matters
 
-Loop-based music is *all* turnaround — a four-bar loop that repeats is a turnaround by definition, and getting the last bar right is what makes a loop feel circular rather than merely repeated.
-
-Three moves that work directly in production: end on **V7 or ♭II7** for the classic pull; end on **the ii**, softer and very common in neo-soul, leaving the V implied and the loop never fully closed; or **change only the last bar between repeats** — two loops of material for one bar of writing, which is the cheapest arrangement variation available.
-
-Every named variation — VI7, III7–VI7, tritone subs, ♭III7, backdoor, minor — is Lesson 3's substitution rules applied to this one four-chord skeleton, so they can be generated rather than memorised.
+- A repeating four-bar loop *is* a turnaround. The last bar makes it circular, not merely repeated.
+- Production moves: end on **V7 or ♭II7** (classic pull); end on **ii** (softer, neo-soul, loop never closes); or **change only the last bar** between repeats.
+- Named variations (VI7, III7–VI7, tritone subs, ♭III7, backdoor, minor) are Lesson 3's substitutions on this skeleton — generate, don't memorise.
 
 ## Drill
 

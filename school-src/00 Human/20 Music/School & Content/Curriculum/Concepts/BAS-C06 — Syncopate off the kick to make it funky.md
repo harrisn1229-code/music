@@ -12,11 +12,18 @@ lesson: 2
 **Q.** What single move makes a bassline funky, and what's the connective device between phrases?
 
 > [!question]- Answer
-> Switch to a **16th-note grid** and deliberately move some bass notes **off** the kick's strong beats (1, 2, 3, 4) onto the weaker in-between spots — named as "the key to making a bassline funky fresh". Layer octave uppers and downers on top for bounce. Between phrases: a **chromatic walk-up or walk-down**, stepping through out-of-scale passing tones toward the next section's starting note — it works independently of whatever scale the line is in.
+> **Move to a 16th-note grid** and put some bass notes **off** the kick's strong beats (1, 2, 3, 4) onto the weaker in-between spots.
+>
+> Named as "the key to making a bassline funky fresh".
+>
+> Add octave uppers and downers for bounce.
+>
+> **Between phrases:** a **chromatic walk-up or walk-down**, stepping through out-of-scale passing tones toward the next section's first note. It works whatever scale the line is in.
 
 ## Why it matters
 
-Bass has three simultaneous jobs — rhythmic (locking with the kick), harmonic (playing the root) and melodic (carrying hooks and fills). Syncopation is where you deliberately loosen the first one without losing it.
+- Bass has three jobs at once: rhythmic (lock with the kick), harmonic (play the root), melodic (hooks and fills).
+- Syncopation loosens the first job without dropping it.
 
 ## Drill
 

@@ -100,7 +100,10 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q3.** **A limiter isn't a mastering object — it's a compressor squashing so hard nothing is left to work with**
 > *Rubric (5):* says a limiter is the same device at an extreme setting rather than a special mastering tool (2) · says a limiter on the 2-bus removes the dynamic range the next person needs (2) · connects it to the rule about not sending a limited mix to a mastering engineer (1)
-> Once a limiter stops being its own category, the master-chain question answers itself. What a limiter does is hold everything under a ceiling by compressing very hard at the top, and what a mastering engineer needs is the dynamic range that lives up there. Printing one onto the 2-bus doesn't hand over a louder mix — it hands over a mix whose loudest moments have already been decided and can't be undone, so every choice downstream is made against a signal that's already been flattened. The reframe matters because "it's a limiter, that's what masters use" is a category error rather than a mixing preference. Reach for one to audition how the mix will sit when it's loud, then take it off before the file leaves.
+> **A limiter** holds everything under a ceiling by compressing very hard at the top. A mastering engineer needs the dynamic range that lives up there.
+> **On the 2-bus:** it hands over a mix whose loudest moments are already decided and can't be undone, so every downstream choice is made against a flattened signal.
+> **"It's a limiter, that's what masters use"** is a category error, not a preference.
+> **Use:** audition how the mix sits when loud, then take it off before the file leaves.
 >
 > **Q4.** **How abruptly the ratio engages — it isn't ratio, which is how extreme the compression is**
 > The two get conflated constantly, and knee is most of why two compressors at identical settings sound different.
@@ -119,6 +122,10 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q9.** **A return track with a crushed send, or the stock device's Dry/Wet knob — the knob, in a session**
 > *Rubric (5):* describes the return-track version — send the bus to a return, compress that hard, blend it under (2) · describes the one-device version using a Dry/Wet control at around 50% (2) · picks one with a reason, such as the single device being simpler to recall, automate and move with the track (1)
-> The two are the same thing built differently. On a return, you send the drum bus out to a track carrying a heavily compressed copy and ride the return's fader to decide how much body comes back; the original stays untouched on its own channel. In one device, you put a compressor directly on the bus, set it to crush, and use Dry/Wet to blend the untreated signal back in — the device is doing the parallel split internally. Null-tested at matched settings they behave the same. In a session the single device usually wins, because it lives on the channel it belongs to, moves and duplicates with it, and doesn't leave an orphaned return behind when the track gets rearranged. The return version earns its place when several sources should share one crushed copy.
+> **On a return:** send the drum bus to a track with a heavily compressed copy and ride its fader for how much body comes back. The original stays untouched.
+> **In one device:** compressor on the bus set to crush, with Dry/Wet blending the untreated signal back in.
+> **Null-tested at matched settings** they behave the same.
+> **In a session** the single device usually wins: it lives on its channel, moves and duplicates with it, and leaves no orphaned return.
+> **The return earns its place** when several sources should share one crushed copy.
 
 ## ✅ End of test

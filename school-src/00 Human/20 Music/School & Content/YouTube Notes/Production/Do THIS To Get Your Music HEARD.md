@@ -19,7 +19,9 @@ tags: [yt-note, music, comedy, industry-satire]
 
 ## Synopsis
 
-A pure comedy sketch — a satirical "brand ambassador / crypto influencer / head A&R" character (Brent Chambers) parodying music-industry hustle culture: algorithm-chasing genre mashups ("Hyper Future Trillcore"), a chaotic writers'-camp scene demanding contradictory creative directions, self-promotion packages, brand-deal hustling, and a dark-comedy final beat about a client's overdose. No production technique, plugin usage, or actionable creative advice appears anywhere in the transcript — it's a promotion/industry-culture parody, not a lesson. Logged as the per-video master record per workflow convention, but there's nothing to route.
+- A pure comedy sketch — a satirical "brand ambassador / crypto influencer / head A&R" character (Brent Chambers) parodying music-industry hustle culture: algorithm-chasing genre mashups ("Hyper Future Trillcore"), a chaotic writers'-camp scene demanding contradictory creative directions, self-promotion packages, brand-deal hustling, and a dark-comedy final beat about a client's overdose.
+  - No production technique, plugin usage, or actionable creative advice appears anywhere in the transcript — it's a promotion/industry-culture parody, not a lesson.
+  - Logged as the per-video master record per workflow convention, but there's nothing to route.
 
 ## Techniques
 

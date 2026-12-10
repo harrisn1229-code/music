@@ -119,5 +119,7 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q9.** **Conscious access to something the ear already does unconsciously**
 > *Rubric (5):* says the ear already infers the tonic automatically (1) · says the training makes that awareness conscious and reportable (2) · connects it to being able to *act* on it — sing it, name a degree against it, find the key (2)
-> Hearing a tonic is why music sounds structured rather than like noise, and that happens whether or not you're trained. What's missing untrained is access: you can feel that a phrase resolved without being able to say which note did it, sing it on demand, or measure another note against it. The training converts a background process into something you can query mid-listen, which is what every later skill in the course calls into.
+> **Hearing a tonic** is why music sounds structured, trained or not.
+> **What's missing untrained is access:** you feel that a phrase resolved but can't say which note did it, sing it on demand, or measure another note against it.
+> **Training** turns a background process into something you can query mid-listen. Every later skill calls on it.
 ## ✅ End of test

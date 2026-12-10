@@ -120,7 +120,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q5.** perfect 4th · minor 3rd · diminished 5th · major 6th
 > *Also accepted:* P4 · m3 · dim5 (or °5) · M6
-> D→A♭ is a 5th by letter count (D E F G A) — D's perfect 5th is A natural, and flattening it by a half step shrinks a perfect interval to diminished, not minor (5ths aren't in the major/minor family). E→C is a 6th by letter count (E F G A B C) and lands as minor (E is in C major); sharpening the top note to C♯ *grows* the interval by a half step, turning minor into major — sharpening can't produce a smaller (minor) interval.
+> **D → A♭:** a 5th by letter count (D E F G A). D's perfect 5th is A; flattening it gives a **diminished** 5th (5ths aren't major/minor).
+> **E → C♯:** a 6th by letter count (E F G A B C). E to C is a minor 6th; sharpening the top note to C♯ grows it to a **major** 6th.
+> **Rule:** sharpening can't make an interval smaller.
 >
 > **Q6.** An augmented 6th, because the interval number comes from letter distance
 > *Also accepted:* aug 6 · A6
@@ -131,16 +133,23 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q8.** Because the chord needs four alternating letters, and E would break the pattern
 > *Rubric (5):* says a 7th chord must span the letters G–B–D–F (2) · says F♭ is used because the letter has to be F (2) · notes that E is the same pitch but the wrong letter (1)
-> A seventh chord stacks thirds, so it uses every other letter: G, B, D, F. Each note is then altered to fit the quality. A fully diminished 7th needs that top note three semitones above D♭, which is the pitch of E — but the letter has to be F, so it's spelled F♭. Writing E would give G–B–D–E, which skips F and doubles up on the letter pattern, and the chord would stop reading as stacked thirds.
+> **Letters:** a seventh chord stacks thirds, so G, B, D, F.
+> **Alter each to fit:** a fully diminished 7th needs the top note 3 semitones above D♭, which sounds like E, but the letter must be F, so it is **F♭**.
+> **Why not E:** G–B–D–E skips F and stops reading as stacked thirds.
 >
 > **Q9.** In ear training, where a 3rd with no quality attached is half an answer
 > *Rubric (5):* names ear training as the place it breaks (2) · explains that quality is the distinction ear training is built on (2) · notes that on paper the number alone is often unambiguous, which is why the habit survives (1)
-> On paper C→F is unambiguous whether or not you say "perfect", so nothing forces the habit. By ear the number is the easy half — hearing *a* 3rd is much easier than hearing *which* 3rd, and the quality is what carries the emotional content. A number-only vocabulary means the ear was never asked the question that matters.
+> **On paper** C→F is clear with or without "perfect", so nothing forces the habit.
+> **By ear** the number is the easy half. Hearing *a* 3rd is easier than hearing *which* 3rd, and quality carries the emotion.
+> **Number-only vocabulary** never asks the ear the question that matters.
 >
 > **Q10.** An augmented 4th
 > 9 − 5 = 4, and diminished flips back to augmented.
 >
 > **Q11.** Count the letters to get the number, then adjust for quality
 > *Rubric (5):* step 1 is counting letter names inclusively (2) · step 2 is fixing the quality from the accidentals (2) · says that starting from the sound gives the enharmonic wrong name (1)
-> Count letters first, inclusive of both ends, which fixes the number. Then look at the accidentals to decide the quality. Doing it the other way round means starting from how it sounds, which gets you an enharmonically equivalent name that may have the wrong number — the C→A♯ trap, where the sound says minor 7th and the letters say sixth.
+> **1.** Count letters first, inclusive of both ends. That fixes the number.
+> **2.** Then read the accidentals for the quality.
+> **Reverse order** starts from sound and can give an enharmonic name with the wrong number.
+> **The C→A♯ trap:** the sound says minor 7th, the letters say a (augmented) 6th.
 ## ✅ End of test

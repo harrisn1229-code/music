@@ -21,7 +21,9 @@ briefed: backlog
 
 ## Synopsis
 
-A beat-battle-day R&B cook-up whose highlight is Brass Tracks (Ivan) dropping in remotely and playing/recording/comping a full horn section in ~20 minutes. Mostly music and stream banter — thin on spoken technique, but three real takeaways survive: real players over sample packs, the Deco pedal used as deliberate "lag" on the Rhodes, and levels revealing themselves relative to each new element. **Watch-mostly** — the vibe/arrangement lives in the audio, not the transcript.
+- A beat-battle-day R&B cook-up whose highlight is Brass Tracks (Ivan) dropping in remotely and playing/recording/comping a full horn section in ~20 minutes.
+  - Mostly music and stream banter — thin on spoken technique, but three real takeaways survive: real players over sample packs, the Deco pedal used as deliberate "lag" on the Rhodes, and levels revealing themselves relative to each new element.
+  - **Watch-mostly** — the vibe/arrangement lives in the audio, not the transcript.
 
 ## Techniques
 

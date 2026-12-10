@@ -42,7 +42,13 @@ Within one key (worked example: B♭ major), each pentatonic shape is named for 
 
 ## Related
 
-[[Inside-Outside Picking and Pick Slanting]] (the source video opens with the same inside-picking rule — start ascending 2-notes-per-string runs on an upstroke, descending on a downstroke — already fully documented there; not repeated here) · [[Diatonic Modes]] · [[Pentatonic Mastery Practice Routine]] (a different, box-restriction-based pentatonic drill — complementary, not overlapping: that routine deepens ear-led navigation *within* the standard minor pentatonic box; this page's framework is about recognizing and drilling all five *modal* pentatonic shapes across the whole neck) · [[Combining Major and Minor Pentatonic Scales]] · [[Diagonal Pentatonic Blues Soloing]] · [[Dorian from the Minor Pentatonic Box]] · [[Top 3 Pentatonic Melodic Patterns]]
+- [[Inside-Outside Picking and Pick Slanting]] (the source video opens with the same inside-picking rule — start ascending 2-notes-per-string runs on an upstroke, descending on a downstroke — already fully documented there; not repeated here)
+- [[Diatonic Modes]]
+- [[Pentatonic Mastery Practice Routine]] (a different, box-restriction-based pentatonic drill — complementary, not overlapping: that routine deepens ear-led navigation *within* the standard minor pentatonic box; this page's framework is about recognizing and drilling all five *modal* pentatonic shapes across the whole neck)
+- [[Combining Major and Minor Pentatonic Scales]]
+- [[Diagonal Pentatonic Blues Soloing]]
+- [[Dorian from the Minor Pentatonic Box]]
+- [[Top 3 Pentatonic Melodic Patterns]]
 
 ## From videos
 

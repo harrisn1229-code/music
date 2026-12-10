@@ -12,11 +12,18 @@ lesson: 1
 **Q.** Name two ways to pick B-section chords that guarantee contrast without breaking the song.
 
 > [!question]- Answer
-> **The relative key** — find the relative major/minor (up three semitones from a minor root) and centre the B progression there. Identical scale tones, different centre, so contrast is guaranteed and the return resolves cleanly. **The withheld chord** — audit which diatonic chords the verse and chorus never used (say both used C, D, E, G, A but never F) and *open* the bridge on exactly that one; the ear has never heard it in this song, so its arrival alone signals somewhere new.
+> **1. The relative key** — centre the B progression on the relative major/minor (up three semitones from a minor root).
+>
+> Same scale tones, different centre: contrast is guaranteed and the return resolves cleanly.
+>
+> **2. The withheld chord** — list the diatonic chords the verse and chorus never used (say both used C, D, E, G, A but never **F**) and open the bridge on exactly that one.
+>
+> The ear has never heard it in this song, so its arrival alone signals somewhere new.
 
 ## Why it matters
 
-Both solve the same problem — new but not random — from opposite ends. The withheld-chord move costs nothing and works before any instrumentation change lands.
+- Both give new-but-not-random from opposite ends.
+- The withheld chord costs nothing and works before any change of instrumentation.
 
 ## Drill
 

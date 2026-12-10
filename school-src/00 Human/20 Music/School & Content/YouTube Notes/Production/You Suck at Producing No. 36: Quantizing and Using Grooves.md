@@ -19,7 +19,9 @@ tags: [yt-note, music, production, rhythm, quantize, groove, drums]
 📺 [Watch on YouTube](https://www.youtube.com/watch?v=GzOGGLjauPQ)
 
 ## Synopsis
-A short, sharply focused walkthrough of Ableton's Quantize function and Groove Pool, framed as a comedy bit about replacing a flawed human drummer with a machine and then deliberately reintroducing some of his "humanity" back in. Covers the pitfalls of blind quantize (snapping to the wrong grid point), Quantize Settings' explicit-grid + amount-below-100% approach, and the Groove Pool's MPC-folder swing presets with the Commit step that bakes a groove permanently into a clip. Short, but a complete and immediately useful reference on this exact workflow.
+- A short, sharply focused walkthrough of Ableton's Quantize function and Groove Pool, framed as a comedy bit about replacing a flawed human drummer with a machine and then deliberately reintroducing some of his "humanity" back in.
+  - Covers the pitfalls of blind quantize (snapping to the wrong grid point), Quantize Settings' explicit-grid + amount-below-100% approach, and the Groove Pool's MPC-folder swing presets with the Commit step that bakes a groove permanently into a clip.
+  - Short, but a complete and immediately useful reference on this exact workflow.
 
 ## Techniques
 - **Blind quantize (right-click → Quantize) can snap a note to the WRONG grid point** — every note snaps to its nearest grid point, but if the intended target was actually the *next* grid point over, blind quantize gets it wrong; Quantize Settings gives more control (see below) instead of trusting the default "current grid" behavior.

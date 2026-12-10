@@ -35,7 +35,10 @@ Runs inline in the signal/MIDI chain at the point it's inserted; combines with w
 
 ## Techniques
 
-- **Hotkey-mapped instant resampling of the focused track** — map a keyboard shortcut (tilde/backtick in the demo) to resample the currently selected track on the spot, skipping the usual manually-create-and-arm-a-new-audio-track dance; save the mapping into a default project once and it's always available. Demoed right after using [[Gradient]] (see [[Plugin Wishlist]]) to mutate an Operator preset — resample the keeper immediately, no setup friction. → [[Randomized Rack Design]] — dnksaus, [10 Devices You Should Know About (Max For Live)](https://www.youtube.com/watch?v=B0i_S4jbhso)
+- **Hotkey-mapped instant resampling of the focused track**
+  - Map a keyboard shortcut (tilde/backtick in the demo) to resample the currently selected track on the spot, skipping the usual manually-create-and-arm-a-new-audio-track dance; save the mapping into a default project once and it's always available.
+  - Demoed right after using [[Gradient]] (see [[Plugin Wishlist]]) to mutate an Operator preset — resample the keeper immediately, no setup friction.
+  - → [[Randomized Rack Design]] — dnksaus, [10 Devices You Should Know About (Max For Live)](https://www.youtube.com/watch?v=B0i_S4jbhso)
 
 ## Key Parameters
 

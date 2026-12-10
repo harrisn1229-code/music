@@ -9,7 +9,9 @@ updated: 2026-08-03
 
 # Notation
 
-Part of [[Music Theory]]. **How written music encodes pitch and time** — the symbol system itself. The *skill* of turning those symbols into sound in real time is [[Sight Reading]]; the guitar-specific half of it is [[Reading Notation on Guitar]]; the clef most guitarists never learn is [[Reading Bass Clef]]; the clef that encodes no pitch at all is [[Drum Notation]].
+Part of [[Music Theory]].
+
+- **How written music encodes pitch and time** — the symbol system itself. The *skill* of turning those symbols into sound in real time is [[Sight Reading]]; the guitar-specific half of it is [[Reading Notation on Guitar]]; the clef most guitarists never learn is [[Reading Bass Clef]]; the clef that encodes no pitch at all is [[Drum Notation]].
 
 ![[IMG_5762 1.jpeg]]
 
@@ -100,7 +102,11 @@ Each value is exactly **half** the one before:
 
 - **Measure / bar line** — a measure is the beat-grouping bounded by bar lines, per the active time signature. A **double bar line** marks a sectional division; a **final bar line** (thin+thick) ends the piece. Bar lines and measures are a Baroque-era (~1600) innovation, not original to Western notation — Renaissance mensural notation had neither, using proportional durations instead.
 - **Repeats and endings** — a repeat sign covers a measure, group of measures, or full section. **First/second endings** (volta brackets) let a repeated passage conclude differently on the repeat. **Multiple endings with an iteration count** — jazz/vernacular charts often write the repeat count directly above the passage ("3x's") instead of stacking bracket numbers.
-- **Roadmap terms, precisely**: **Da Capo (D.C.)** = "from the head," return to the beginning. **Dal Segno (D.S.)** = "from the sign," return to the 𝄋 segno symbol. **…al Fine** = "to the finish," almost always paired with D.C. — ends the piece at the word *Fine*. **…al Coda** = "to the tail," almost always paired with D.S. — jumps to a separate closing Coda section. Read the roadmap before playing — see §7 below for the symbol table. — [[The Elements of Rhythm - Sound, Symbol, and Time - Enrichment|The Elements of Rhythm]], p.32–39
+- **Roadmap terms, precisely**: **Da Capo (D.C.)** = "from the head," return to the beginning.
+  - **Dal Segno (D.S.)** = "from the sign," return to the 𝄋 segno symbol.
+  - **…al Fine** = "to the finish," almost always paired with D.C. — ends the piece at the word *Fine*.
+  - **…al Coda** = "to the tail," almost always paired with D.S. — jumps to a separate closing Coda section. Read the roadmap before playing — see §7 below for the symbol table.
+  - — [[The Elements of Rhythm - Sound, Symbol, and Time - Enrichment|The Elements of Rhythm]], p.32–39
 
 ## 6. Meter, expression, transposition
 
@@ -139,7 +145,9 @@ Read the roadmap *before* playing a chart. Working out a D.S. al Coda mid-perfor
 ## From videos
 
 - **Solfège as a full national naming-convention alternative to the A–G letter system, not just an ear-training tool.** Most of continental Europe, Latin America, French-speaking Canada, Arabic/Persian-speaking regions, and many Asian countries name pitches Do–Re–Mi–Fa–Sol–La–Ti as their default system (1:1 with C–D–E–F–G–A–B, including modifier words for sharps/flats), while only English and Dutch-speaking countries use the alphabetical letters — worth knowing before assuming a foreign-language theory source or chord chart is using an unfamiliar system rather than just different syllables for the same notes. → [[US vs UK music theory EXPLAINED]] — David Bennett Music Theory, [[Most countries don't use ABCDEFG for music notes (Solfege explained)]]
-- **Where the ♭/♮/♯ symbols actually come from, and why German-tradition countries name B natural "H."** 9th-century Gregorian chant notation used two written forms of the note B to avoid an "undesirable" tritone against F: **B durum** ("hard B," our B natural), written as a squared/Gothic ("black letter") symbol, and **B molle** ("soft B," our B♭), written as a rounded Latin-style symbol — the direct ancestors of ♮ and ♭ respectively (♯ is most likely an adapted form of the same squared symbol). Leading theory for the German "H": the squared hard-B symbol visually resembled the letter H (and/or H stood for "hart," German for hard), freeing the letter "B" to be reassigned to what English calls B♭ — two independently-workable solutions to the same naming problem, which is why English (B/B-flat) and German-tradition (B/H) systems still diverge. **Payoff**: only the German naming lets B♭-A-C-B natural spell B-A-C-H — J.S. Bach used exactly that 4-note motif to encode his own name in several works, a device impossible under English naming. → [[US vs UK music theory EXPLAINED]] (the parallel UK/US note-naming dialect page) — David Bennett Music Theory, [Why does Germany have an H note?](https://www.youtube.com/watch?v=hlafE9fm4_g)
+- **Where the ♭/♮/♯ symbols actually come from, and why German-tradition countries name B natural "H."** 9th-century Gregorian chant notation used two written forms of the note B to avoid an "undesirable" tritone against F: **B durum** ("hard B," our B natural), written as a squared/Gothic ("black letter") symbol, and **B molle** ("soft B," our B♭), written as a rounded Latin-style symbol — the direct ancestors of ♮ and ♭ respectively (♯ is most likely an adapted form of the same squared symbol). Leading theory for the German "H": the squared hard-B symbol visually resembled the letter H (and/or H stood for "hart," German for hard), freeing the letter "B" to be reassigned to what English calls B♭ — two independently-workable solutions to the same naming problem, which is why English (B/B-flat) and German-tradition (B/H) systems still diverge.
+  - **Payoff**: only the German naming lets B♭-A-C-B natural spell B-A-C-H — J.S. Bach used exactly that 4-note motif to encode his own name in several works, a device impossible under English naming. → [[US vs UK music theory EXPLAINED]] (the parallel UK/US note-naming dialect page)
+  - — David Bennett Music Theory, [Why does Germany have an H note?](https://www.youtube.com/watch?v=hlafE9fm4_g)
 
 ## Where this is taught in the vault
 

@@ -12,11 +12,16 @@ lesson: 4
 **Q.** Why does repeating one rhythmic idea beat inventing a new one every bar — and in what order do you introduce variation?
 
 > [!question]- Answer
-> **Repetition is what makes comping read as cohesive and intentional.** Reinventing the rhythm bar to bar reads as scattered even when every individual choice is correct. So **lock one motif first** — hold it for a full pass through the form — *then* depart from it and return. The return only lands because the motif was established as the baseline.
+> **Repetition makes comping cohesive and intentional.** Reinventing the rhythm every bar reads as scattered.
+>
+> **Lock one motif first** — hold it for a full pass through the form.
+>
+> *Then* depart from it and return. The return only lands because the motif was the baseline.
 
 ## Why it matters
 
-A stable comping pattern is also what lets everyone else in the rhythm section interact with you: a drummer can catch a hit and double it, a soloist can build on a surface that stays put. Scaled up, the same idea is **riff comping** — hold one whole melodic-rhythmic figure for eight bars at a time and let the tune's own repetitions tell you when to change it.
+- A stable pattern lets the rhythm section interact: a drummer can catch and double a hit; a soloist builds on a surface that stays put.
+- Scaled up: **riff comping** — hold one melodic-rhythmic figure for eight bars at a time.
 
 ## Drill
 

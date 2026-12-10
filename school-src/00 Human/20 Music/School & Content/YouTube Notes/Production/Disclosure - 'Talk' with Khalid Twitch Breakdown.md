@@ -18,7 +18,9 @@ briefed: backlog
 
 # Disclosure - 'Talk' with Khalid Twitch Breakdown
 
-Guy and Howard break down "Talk" (feat. Khalid). Best material: the **mono→wide drop trick** (make a chorus bigger without turning it up), the guitar-bus chain built around a **Surfer EQ** and a **DBX 160**, Khalid's mostly-pre-processed vocal getting just Inflator + Gem Dopamine + Vocal Rider, and the top-note-first chord-writing method. Whisper transcript (no captions) — high confidence.
+- Guy and Howard break down "Talk" (feat. Khalid).
+  - Best material: the **mono→wide drop trick** (make a chorus bigger without turning it up), the guitar-bus chain built around a **Surfer EQ** and a **DBX 160**, Khalid's mostly-pre-processed vocal getting just Inflator + Gem Dopamine + Vocal Rider, and the top-note-first chord-writing method.
+  - Whisper transcript (no captions) — high confidence.
 
 ## Techniques
 - **Mono→wide on the drop** — make a chorus feel bigger *without volume*: keep the verse mono, then on the drop mute the reverb and **fade in a chorus + rotary (Roto Cab)** so it opens to full width. Fastest tool: the **[[RC-20 Retro Color]] "Whip"/space knob** mono→wide; or just switch on a flanger/ chorus/phaser for the drop. → [[Stereo Field]] + [[Width and Stereo]] + [[Width Send]] + [[Modulation]].

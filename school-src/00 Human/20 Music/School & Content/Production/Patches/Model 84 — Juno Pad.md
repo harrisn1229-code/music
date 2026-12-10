@@ -14,7 +14,8 @@ swept: 2026-07-19
 **Instrument:** [[Model 84 Polyphonic Synthesizer]] · **Slot:** [[BED Slot]] · **Used by:** [[1 Synth Bed Track|Synth Bed Track]]
 
 ## What it's for
-The Juno pad lane — saw + sub, chorus on, slow filter: the 80s/indie warm bed in 30 seconds. A middle-ground standard bed, not as bright as [[Model 84 Polyphonic Synthesizer#Patch Recipes|the 80s polysynth/Synthwave variant]] and not as dark as its bedroom-pop soft-bloom recipe — those two are the bright and dark extremes of this same DCO setup.
+- The Juno pad lane — saw + sub, chorus on, slow filter: the 80s/indie warm bed in 30 seconds.
+- A middle-ground standard bed, not as bright as [[Model 84 Polyphonic Synthesizer#Patch Recipes|the 80s polysynth/Synthwave variant]] and not as dark as its bedroom-pop soft-bloom recipe — those two are the bright and dark extremes of this same DCO setup.
 
 ## Settings
 - ① DCO: saw full + sub ~50%, pulse off

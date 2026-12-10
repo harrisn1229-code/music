@@ -133,7 +133,10 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q3.** **It's probably a Frankenstein comp — put it against your best single full take**
 > *Rubric (5):* identifies it as a comp assembled too finely, where the performance stops being continuous (2) · says every fragment can be locally correct while the whole fails to read as one gesture (1) · gives the check — A/B against the best single pass, and use the single take if the comp doesn't beat it (2)
-> Technical flawlessness is the warning sign rather than the reassurance. Each fragment genuinely is the best version of that word, which is why nothing looks wrong on inspection, but a sung phrase has direction across it — the singer pushing and easing through the line as one movement — and cutting between takes every few hundred milliseconds destroys that even when every join is inaudible. What's left is a run of correct moments that don't add up. Finding out takes two minutes: line the comp up against your best single full pass and listen to both. If the comp doesn't beat it, the comping session was work spent making the take worse, and the honest move is to keep the single take and fix its two worst moments instead.
+> **Flawlessness is the warning sign.** Each fragment is the best version of that word, so nothing looks wrong.
+> **But a sung phrase has direction:** the singer pushes and eases as one movement. Cutting between takes every few hundred milliseconds destroys that even with inaudible joins.
+> **Check in two minutes:** line the comp up against your best single full pass and listen to both.
+> **If the comp doesn't beat it,** keep the single take and fix its two worst moments.
 >
 > **Q4.** **Don't tune when the deviation is the expression — blues and soul most of all**
 > That phrasing lives between the notes, so a scoop or a note leaned into flat is doing the work the correction would remove.
@@ -154,7 +157,12 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q10.** **Because processing that would bury a lyric is free on a part not carrying one**
 > *Rubric (5):* says the lead has to stay parseable word by word, so anything obscuring intelligibility is a cost there (2) · says a part not delivering the lyric has no such constraint, so the same processing becomes an option rather than a cost (1) · gives a specific decision that's right in one place and wrong in another — for example a long wide reverb, or heavy modulation (2)
-> The hierarchy isn't a stylistic convention, it's a consequence of what each part is for. Take a long, wide, heavily wet reverb. On an ad-lib it's exactly right: the part exists to fill space and suggest atmosphere, nobody is transcribing it, and smearing it across the stereo field is the whole point. Put the identical send on the lead and the words stop resolving — the tail of one syllable is still sounding under the next, consonants get lost in the wash, and the listener has to work to follow the line. Nothing about the reverb changed; what changed is whether the part had a job that the reverb interferes with. The same reasoning covers panning and level: a lead has to be centred and forward because attention should land on it without effort, and an ad-lib should be neither because it's supporting the space around the thing you're meant to hear.
+> **The hierarchy follows from what each part is for.**
+> **Example, a long wide wet reverb:**
+> **On an ad-lib:** right. The part fills space and suggests atmosphere; nobody transcribes it.
+> **On the lead:** the words stop resolving. Each syllable's tail sounds under the next and consonants get lost.
+> **Same reverb, different job.**
+> **Panning and level:** a lead is centred and forward so attention lands without effort. An ad-lib is neither, because it supports the space around the thing you're meant to hear.
 >
 > **Q11.** **It's the same performance twice, so it just sums louder — delay it and you get comb filtering or slapback**
 > The variation between two genuine performances is what does the thickening, and a copy has none of it.
@@ -167,6 +175,10 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q14.** **They act on different things — one picks the performance, the other places a syllable**
 > *Rubric (5):* says comping by phrase is about choosing which performance to use (2) · says syllable-level editing is about where a syllable lands in time, once the take is chosen (2) · says the two rules protect continuity of performance and accuracy of pocket respectively, which are different properties (1)
-> The apparent conflict comes from reading both rules as being about edit size, when they're about different operations. Comping is a selection problem: you're deciding which of several performances of a phrase to keep, and the reason to work in phrases is that a performance has continuity across one — chop the selection finer and you get a sequence of correct fragments that no longer reads as somebody singing. Timing editing is a placement problem on material already chosen: the performance is settled, and you're moving where individual syllables land relative to the grid. That has to happen at syllable resolution because pocket is a syllable-scale property — a line can be a few milliseconds late in one word and right everywhere else. So the two rules protect two different things. Phrase-level comping protects continuity of performance; syllable-level timing protects accuracy of pocket. Applying either rule at the other's scale is what causes the damage.
+> **The rules are about different operations, not edit size.**
+> **Comping is selection:** choosing which performance of a phrase to keep. Work in phrases, because a performance has continuity across one. Chop finer and you get correct fragments that no longer sound like someone singing.
+> **Timing editing is placement** on material already chosen. It must be at syllable resolution, because pocket is a syllable-scale property.
+> **Phrase-level comping** protects continuity of performance. **Syllable-level timing** protects accuracy of pocket.
+> **Damage** comes from applying either rule at the other's scale.
 
 ## ✅ End of test

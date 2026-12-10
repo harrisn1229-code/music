@@ -109,7 +109,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q4.** **Repetition turns each change from information into an interruption**
 > *Rubric (5):* says the loop repeats dozens of times (2) · says fast changes keep pulling attention back to the harmony (2) · notes that a piece which never repeats keeps making the changes informative, so they stay worth attending to (1)
-> The first time a progression moves, the movement is content. By the twentieth pass the listener already knows where it goes, so the change stops telling them anything and simply demands attention on a schedule. In a piece that develops, every change is new and the demand is repaid. In a two-bar loop it isn't, and the cost lands on the vocal and the groove, which are the things that actually differ pass to pass.
+> **First time:** the movement is content.
+> **By the twentieth pass:** the listener knows where it goes, so the change just demands attention on a schedule.
+> **In a developing piece** every change is new. **In a two-bar loop** it isn't, and the cost lands on the vocal and groove, the parts that differ pass to pass.
 >
 > **Q5.** **No — it's correctly scoped for a loop that repeats**
 > The interest is meant to come from the drums, the sound design and the vocal, and holding the harmony still is what leaves room for them.
@@ -127,6 +129,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q10.** **Because the chords are rarely the problem — nothing above them is changing**
 > *Rubric (5):* says the progression is usually not what's wrong (2) · identifies the real cause as nothing above the harmony varying (2) · gives a concrete check, such as listing everything that changes across eight bars other than the chords (1)
-> Staleness reads as a harmony problem because the harmony is the part you can name, but a loop that repeats is supposed to repeat. The diagnosis is one list: play eight bars and write down every element that is different at the end from the start — drum variation, filter movement, an added layer, a dropped one, anything in the topline. If that list is short or empty, rewriting the chords will produce a loop that goes stale in a different key. Fix what isn't moving first, and only reharmonize if the list is already full.
+> **Why it looks like harmony:** harmony is the part you can name, but a loop is supposed to repeat.
+> **Diagnosis:** play eight bars and list every element that differs at the end from the start (drum variation, filter movement, an added or dropped layer, the topline).
+> **Short or empty list:** fix what isn't moving first. Rewriting the chords just gives a loop that goes stale in a different key.
+> **Reharmonize only if** the list is already full.
 
 ## ✅ End of test

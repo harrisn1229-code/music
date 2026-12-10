@@ -19,7 +19,9 @@ tags: [yt-note, music, production, jazz-funk, speedrun]
 
 ## Synopsis
 
-A very short, heavily time-lapsed "weekly challenge" speedrun (Max Konyi, made in Studio One, from his Discord community's challenge series #38, titled "Make Me Dance") building a funky, groovy, jazz-funk-flavored dance idea in real time: a stabby funk intro built from cymbals/snares/toms, a slap-bass layer, horns for the guitar-ish role, a deliberate "wrong chord" happy accident kept in, then a separate melodic drop section. Narrated only in short bursts between playback clips — the lowest informational density of the four videos in this batch (comparable to [[Making 70s Classic Rock in Studio One]] from the earlier pass), so there is very little settings/technique detail to extract. Genre-adjacent to the other jazz-fusion-cluster videos ([[How to Make Realistic Jazz Fusion in a DAW (100% MIDI)]], [[Making Funky Jazz Fusion in Studio One (Dorian Mode)]]) but doesn't itself demonstrate chord/theory work the way those do — no chord analysis, key, or mode is stated anywhere in the captions.
+- A very short, heavily time-lapsed "weekly challenge" speedrun (Max Konyi, made in Studio One, from his Discord community's challenge series #38, titled "Make Me Dance") building a funky, groovy, jazz-funk-flavored dance idea in real time: a stabby funk intro built from cymbals/snares/toms, a slap-bass layer, horns for the guitar-ish role, a deliberate "wrong chord" happy accident kept in, then a separate melodic drop section.
+  - Narrated only in short bursts between playback clips — the lowest informational density of the four videos in this batch (comparable to [[Making 70s Classic Rock in Studio One]] from the earlier pass), so there is very little settings/technique detail to extract.
+  - Genre-adjacent to the other jazz-fusion-cluster videos ([[How to Make Realistic Jazz Fusion in a DAW (100% MIDI)]], [[Making Funky Jazz Fusion in Studio One (Dorian Mode)]]) but doesn't itself demonstrate chord/theory work the way those do — no chord analysis, key, or mode is stated anywhere in the captions.
 
 ## Techniques
 

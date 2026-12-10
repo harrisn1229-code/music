@@ -13,7 +13,8 @@ briefed: backlog
 # Roland TR-626
 
 ## What it is
-The [[Roland TR-707|707]]'s successor and the last of the classic TR line — 30 PCM sounds (double the 707), tunable voices at last, latin/orchestral extras, and the same beloved X0X sequencer. Never iconic in the West, it quietly became a workhorse in late-80s budget studios worldwide, most famously in Jamaican digital-riddim production.
+- The [[Roland TR-707|707]]'s successor and the last of the classic TR line — 30 PCM sounds (double the 707), tunable voices at last, latin/orchestral extras, and the same beloved X0X sequencer.
+- Never iconic in the West, it quietly became a workhorse in late-80s budget studios worldwide, most famously in Jamaican digital-riddim production.
 
 ## What makes the sound
 - **Cleaner 12-bit-class PCM than the 707** with **per-voice tune and level** — finally a TR sample box you could pitch, which producers used hard (detuned toms/timbales as melodic riddim voices).

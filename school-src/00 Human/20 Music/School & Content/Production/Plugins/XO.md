@@ -32,7 +32,10 @@ Fast browsing and auditioning of one-shot drum samples (kicks, snares, hats) tag
 
 ## Techniques
 
-- **Percussion loop pulled straight from XO's browser and dropped in unprocessed as a texture/bounce layer under an ambient synth pad.** On an underwater-sounding R&B synth-pad build, a perc loop sourced from XO is layered in alongside a rain-noise texture with no further processing mentioned — it "sounded really good as it is." Auto-captioned "this perk loop from x y," a near-certain caption garble of "XO." *(Flagged uncertain — the source could instead be a same-sounding third-party pack name; logged here as the closest owned match.)* → [[Ambient Texture and Field Recording]], [[Sampling and Sound Selection]] — loner, [how to make melodic r&b beats for tory lanez & chris brown (underwater synth/vocal sample)](https://www.youtube.com/watch?v=7JCup6FVW5o)
+- **Percussion loop pulled straight from XO's browser and dropped in unprocessed as a texture/bounce layer under an ambient synth pad.**
+  - On an underwater-sounding R&B synth-pad build, a perc loop sourced from XO is layered in alongside a rain-noise texture with no further processing mentioned
+  - It "sounded really good as it is." Auto-captioned "this perk loop from x y," a near-certain caption garble of "XO." *(Flagged uncertain — the source could instead be a same-sounding third-party pack name; logged here as the closest owned match.)*
+  - → [[Ambient Texture and Field Recording]], [[Sampling and Sound Selection]] — loner, [how to make melodic r&b beats for tory lanez & chris brown (underwater synth/vocal sample)](https://www.youtube.com/watch?v=7JCup6FVW5o)
 
 ## FX chain notes
 
@@ -48,7 +51,8 @@ Used as the drum instrument source when assembling a kit from one-shot samples.
 - 📄 [[00 Human/20 Music/School & Content/Production/Manuals/XO.pdf|Local PDF]] · [Official getting-started guide](https://support.xlnaudio.com/hc/en-us/articles/6843805387421-XO-getting-started-guide)
 
 **High-level points:**
-- XO's core idea is **"Space"** — a 2D scatter plot where every drum sample in your library (factory content + your own folders) is placed by sonic similarity, not folder location. Browsing is spatial (click/drag through clusters) rather than list-scrolling, so genre/sample-pack silos disappear — a snappy trap clap and a snappy pop clap can sit next to each other regardless of which pack they came from.
+- XO's core idea is **"Space"** — a 2D scatter plot where every drum sample in your library (factory content + your own folders) is placed by sonic similarity, not folder location.
+  - Browsing is spatial (click/drag through clusters) rather than list-scrolling, so genre/sample-pack silos disappear — a snappy trap clap and a snappy pop clap can sit next to each other regardless of which pack they came from.
 - The **Similarity List** is the fast-iteration tool: once you land on a sound you like, it surfaces the closest-sounding neighbors as a one-click swap list — this is how you audition variations without leaving the beat playing.
 - **8 fixed sample slots**, each independently loaded/muted/soloed — XO is built around building one kit at a time (kick, snare, clap, hats, toms, perc, FX), not an unlimited multi-sampler.
 - **Kit Similarity** (shift the whole kit's similarity position at once, optionally locked to a filter like "808" or "short") is the fastest way to re-skin an entire pattern's sound palette without rebuilding the groove — e.g. turn a trap kit into a lo-fi kit in one drag.
@@ -67,7 +71,8 @@ A **drum-sample browser/sequencer** (source tool, not an FX slot) — organizes 
 image: Images/XO.png
 coords: Images/XO.coords.json
 ```
-*Tap a numbered circle for what that control does, the technique, and any artist example. ①③④⑤ only — this capture is the **Space** view. ② Similarity List appears once a sample is selected, and ⑥–⑬ (envelope, pitch, tone, VelSens, FX sends, accentuator, groove, kit bus) all live behind the **Edit** tab.*
+- *Tap a numbered circle for what that control does, the technique, and any artist example. ①③④⑤ only
+- This capture is the **Space** view. ② Similarity List appears once a sample is selected, and ⑥–⑬ (envelope, pitch, tone, VelSens, FX sends, accentuator, groove, kit bus) all live behind the **Edit** tab.*
 
 | # | Parameter | What it is / does | Technique | Artist / record example |
 |---|---|---|---|---|

@@ -14,7 +14,10 @@ source: Bowman, Music Theory Workbook §D; Levine, The Jazz Theory Book
 
 Part of [[Music Theory]]. The hub for the **JAZ** strand.
 
-Jazz was deliberately shallow in this vault until 2026-08-09 — *"dip a toe."* That was reversed: the strand is now built out properly. The reason is practical rather than stylistic. Almost everything that makes modern hip hop, neo-soul, R&B and jazzy pop sound the way it does is jazz harmony arriving second-hand, and the fastest way to write those chords deliberately instead of by accident is to learn where they came from.
+Jazz was deliberately shallow here until 2026-08-09 ("dip a toe"); the strand is now built out properly.
+
+- **Why** — practical, not stylistic: modern hip hop, neo-soul, R&B and jazzy pop get their sound from jazz harmony arriving second-hand
+- **Payoff** — learning where those chords came from is the fastest way to write them on purpose
 
 You do not need to want to play jazz to need this.
 

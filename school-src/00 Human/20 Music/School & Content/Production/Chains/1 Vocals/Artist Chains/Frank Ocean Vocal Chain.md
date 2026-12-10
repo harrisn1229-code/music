@@ -9,7 +9,9 @@ tags: [chain, vocal, style, frank-ocean]
 
 # Frank Ocean Vocal Chain
 
-**Reference/vibe:** bone-dry, dead-center, *breathing* — the anti-Travis. Dynamics kept (whispers stay whispers, belts stay belts), pitch edited by hand not snapped, and the production interest comes from **many differently-treated voice layers placed in 3D** rather than effects on one voice. Garage-recorded intimacy with the confidence to be nearly naked.
+- **Reference/vibe:** bone-dry, dead-center, *breathing* — the anti-Travis.
+- Dynamics kept (whispers stay whispers, belts stay belts), pitch edited by hand not snapped, and the production interest comes from **many differently-treated voice layers placed in 3D** rather than effects on one voice.
+- Garage-recorded intimacy with the confidence to be nearly naked.
 **Signal source:** [[Neumann TLM 102]] close (3–5"), a real room but not a dead booth. Performance-first: comp for *emotion*, not accuracy — the best crack wins.
 
 ## Step 1 — Record (UAD Console)
@@ -49,7 +51,9 @@ Hand-tune → light shape → gentle 2:1 → placement layers. Less chain than a
 | Hook | the fullest 3D placement — 3–5 layers | each layer treated *differently* and placed at a different depth |
 | Outro | strips back to one, or to none | — |
 
-**The move — layers differ by treatment, not by note.** This is the whole method and it's the opposite of a pop stack. Where Dua stacks four identical takes for width, Frank stacks four *differently-processed* voices — one clean, one pitched, one filtered, one drenched — and places them at different depths. The interest is spatial, not harmonic.
+- **The move — layers differ by treatment, not by note.** This is the whole method and it's the opposite of a pop stack.
+- Where Dua stacks four identical takes for width, Frank stacks four *differently-processed* voices — one clean, one pitched, one filtered, one drenched — and places them at different depths.
+- The interest is spatial, not harmonic.
 
 **Dynamics are kept.** Whispers stay whispers and belts stay belts, which means the arrangement can be sparse and still move. Don't compress the sections into one another.
 

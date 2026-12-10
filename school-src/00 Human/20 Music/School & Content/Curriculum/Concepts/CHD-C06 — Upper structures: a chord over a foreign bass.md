@@ -12,11 +12,18 @@ lesson: 2
 **Q.** What is an upper structure, and what decides whether it produces a genuinely new chord or just an inversion?
 
 > [!question]- Answer
-> A chord — usually a triad — played over a bass note that is not its own root. **If the bass note is already a tone of the upper chord you have an inversion and nothing new. If it isn't, you get a new composite chord** with its own name, function and resolution. The reliable home position is the upper structure's root on the **♭6 of a major key** (the natural 7 of a minor key).
+> An upper structure is a chord (usually a triad) over a bass note that isn't its own root.
+>
+> **Bass note is a tone of the upper chord** → an inversion, nothing new.
+>
+> **Bass note isn't** → a new composite chord with its own name, function and resolution.
+>
+> Reliable home position: the upper structure's root on the **♭6 of a major key** (natural 7 of a minor key).
 
 ## Why it matters
 
-One memorised triad becomes six different chords depending on which bass note goes under it — a ♭6 major (maj7♯11), a ♭7 dominant 13, a iv minor 6/9, an altered dominant, and two rarer suspended-dominant readings. That is the fastest route from "I know three shapes" to a large chord vocabulary, and it is the same mechanism as a slash chord pushed further, because here the bass note need not be a chord tone at all. The real skill is the bass motion that connects two readings, not the names.
+- One triad gives six chords depending on the bass note: ♭6 major (maj7♯11), ♭7 dominant 13, iv minor 6/9, altered dominant, and two rarer suspended-dominant readings.
+- It's a slash chord pushed further — the bass needn't be a chord tone. The real skill is the bass motion connecting two readings.
 
 ## Drill
 

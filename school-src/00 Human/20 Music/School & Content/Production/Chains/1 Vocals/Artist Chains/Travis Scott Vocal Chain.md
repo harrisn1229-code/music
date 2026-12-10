@@ -51,7 +51,9 @@ Hard tune → dark EQ → heavy comp → saturate → the space. The intelligibi
 | Hook | tuned lead + pitched doubles (octave down, octave up) | ad-lib bed running underneath continuously |
 | Throw | a line thrown into delay, dry vocal drops out | the throw *is* the transition |
 
-**The move — the effects are the arrangement.** Stated in the vibe line above and worth taking literally: sections change because the space changes. A hall opens, a delay throw carries a line across a bar-line, a pitched layer arrives. Almost nothing changes in the parts.
+- **The move — the effects are the arrangement.** Stated in the vibe line above and worth taking literally: sections change because the space changes.
+- A hall opens, a delay throw carries a line across a bar-line, a pitched layer arrives.
+- Almost nothing changes in the parts.
 
 **Ad-libs are structural, not decoration.** They run continuously and they're the second most important vocal lane — panned hard, pitched, degraded. Budget real time for them.
 
@@ -61,10 +63,15 @@ Hard tune → dark EQ → heavy comp → saturate → the space. The intelligibi
 - **Verse vs hook:** verses = tune + slap + light verb (closer); hooks = everything opens (long verb send up, throws, octave stacks). The wet/dry automation IS the songwriting dynamic.
 - **MY EYES / ambient lane:** slower retune (10–20), more formant layers, verb decay toward 5 s, tempo-synced throbbing delay.
 - **Rage lane (UTOPIA):** distortion forward (Decapitator Punish on a parallel), verb shorter but darker, tune unchanged.
-- 🎬 *From video (God's Country, UTOPIA):* clone the vocal into TWO differently-processed layers rather than one chain doing two jobs. Layer 1 = this chain's default (Auto-Tune → reverb → EQ). Layer 2 = a guitar amp ([[Morgan Amps Suite]]) + EQ, run specifically to cut through the mix — an amp-sim used as a presence stage on a voice, not a guitar tone.
+- 🎬 *From video (God's Country, UTOPIA):* clone the vocal into TWO differently-processed layers rather than one chain doing two jobs.
+  - Layer 1 = this chain's default (Auto-Tune → reverb → EQ).
+  - Layer 2 = a guitar amp ([[Morgan Amps Suite]]) + EQ, run specifically to cut through the mix — an amp-sim used as a presence stage on a voice, not a guitar tone.
 
 ## From videos
 
-- **Clone-into-two-layers with distinct JOBS, not just doubled processing.** God's Country's vocal is recorded once, cloned, and each clone gets a *different* chain: the "any vocal" default (Auto-Tune → reverb → EQ) on Layer 1, and a guitar amp + EQ specifically for cut-through on Layer 2 — two layers solving two different problems (tone vs. presence) rather than a stack of the same processing twice. → [[Auto-Tune Pro]], [[Morgan Amps Suite]], [[Saturation and Distortion]], [[Vocal Stacks and Ad-libs]] — loner, [the secrets behind Travis Scott's 'UTOPIA' production!?](https://www.youtube.com/watch?v=9vHZnAAegfw)
+- **Clone-into-two-layers with distinct JOBS, not just doubled processing.**
+  - God's Country's vocal is recorded once, cloned, and each clone gets a *different* chain: the "any vocal" default (Auto-Tune → reverb → EQ) on Layer 1, and a guitar amp + EQ specifically for cut-through on Layer 2
+  - Two layers solving two different problems (tone vs. presence) rather than a stack of the same processing twice.
+  - → [[Auto-Tune Pro]], [[Morgan Amps Suite]], [[Saturation and Distortion]], [[Vocal Stacks and Ad-libs]] — loner, [the secrets behind Travis Scott's 'UTOPIA' production!?](https://www.youtube.com/watch?v=9vHZnAAegfw)
 
 **Sources:** [VocalPresets — Travis Scott chain breakdown](https://vocalpresets.com/blog/travis-scott-vocal-chain) · [MassiveFM — the space around the voice](https://massivefm.com/inside-travis-scotts-vocal-chain-autotune-reverb-delay-and-the-space-around-the-voice/) · [Rys Up Audio — full chain](https://rysupaudio.com/blogs/news/how-to-sound-like-travis-scott)

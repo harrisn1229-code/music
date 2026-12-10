@@ -12,11 +12,18 @@ lesson: 1
 **Q.** What are the three harmonic functions, which chords carry each in a major key, and what's the normal cycle?
 
 > [!question]- Answer
-> **Tonic (T)** — I, vi, iii — home, at rest. **Predominant (PD)** — IV, ii — departure. **Dominant (D)** — V, vii° — tension wanting to resolve. The normal cycle is **T → PD → D → T**.
+> **Tonic (T)** — I; substitutes **(T)** vi, iii. Home, at rest.
+>
+> **Predominant (PD)** — IV, ii. Departure.
+>
+> **Dominant (D)** — V, vii°. Tension wanting to resolve.
+>
+> Normal cycle: **T → PD → D → T**.
 
 ## Why it matters
 
-The idea the whole course rests on. It is almost never tested directly, which is why its absence shows up everywhere else instead. Once chords are *functions* rather than letters, a progression becomes a shape, and substitution becomes obvious: chords sharing a function can stand in for each other.
+- The idea the whole course rests on.
+- Once chords are *functions*, a progression is a shape and substitution is obvious: chords sharing a function can stand in for each other.
 
 ## Drill
 

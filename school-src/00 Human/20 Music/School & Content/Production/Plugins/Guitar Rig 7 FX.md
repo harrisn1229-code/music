@@ -33,10 +33,22 @@ Used as the amp/effects stage on a DI guitar or bass track.
 
 ## Techniques
 
-- **The crunch/color stage on a Kontakt Scarbee Rickenbacker bass, run specifically "to make it really crunchy and stand out a bit more in the mix."** In a Rhodes-led soulful-sample build, this runs right after the bass instrument and ahead of a very small, all-mono spring reverb and a ~50 Hz low cut — crunch first, then a small amount of space, then clean up the low end. → [[Kontakt 7]], [[Bass Design]], [[BASS Slot]], [[Soulful Sample Stacking Chain]], [[Sound Selection Guide]] — loner, [use this easy technique to take your samples to the next level!? (making a soulful sample)](https://www.youtube.com/watch?v=vN0fgGDxp6E)
-- **Closest owned-lane stand-in for an AmpliTube "washed out" amp-sim pass on a Kontakt guitar-hit sample (both Guitar Rig 7 FX and AmpliTube are unowned here — GR7 runs in demo).** The source chain runs a Kontakt "Evolution Strawberry" guitar bank hit through AmpliTube specifically for a washed-out, degraded texture on a key sample-flip element (Webster Lewis "Open Up Your Eyes," under SZA's *SOS*) — Guitar Rig 7 FX is the same-role amp-sim tool already tracked in this collection; dial in a driven amp model + a duller/lo-fi cab or mic component rather than a clean tone. *(general starting point — no specific AmpliTube model named to match)* → [[Kontakt 7]], [[Sampling and Sound Selection]], [[Plugin Wishlist]] — loner, [the secrets behind sza's 'sos' production!?](https://www.youtube.com/watch?v=qbkFwpExtVQ)
-- **A wah preset applied to a synth part, not a guitar — a processing-type reused off its original instrument.** Jake One's *A Man* (Travis Scott)-style Oberheim SEM-flavored synth chords run through a Guitar Rig wah preset, borrowed directly from a different Jake One production (*Out of Time*, Future) where the same wah processing sits on guitar chords — the lesson stated on camera: there's no reason a processing move has to stay on the instrument it was invented for. → [[Oberheim OB-Xa]], [[Modulation]] — loner, [the secret samplemaker behind Southside's best beats!?](https://www.youtube.com/watch?v=WLOHe9CJChY)
-- **Foundation of the "Jai Paul" guitar-sample chain** — funky patch + [[RC-20 Retro Color]] on top; Kenny's caveat: Guitar Rig presets feel thinner than Kemper/CLA — treat the patch as a starting point and add body after — Kenny Beats, [How to Make a Guitar Sample](https://youtu.be/i86bG2OsOSQ)
+- **The crunch/color stage on a Kontakt Scarbee Rickenbacker bass, run specifically "to make it really crunchy and stand out a bit more in the mix."**
+  - In a Rhodes-led soulful-sample build, this runs right after the bass instrument and ahead of a very small, all-mono spring reverb and a ~50 Hz low cut — crunch first, then a small amount of space, then clean up the low end.
+  - → [[Kontakt 7]], [[Bass Design]], [[BASS Slot]], [[Soulful Sample Stacking Chain]], [[Sound Selection Guide]] — loner, [use this easy technique to take your samples to the next level!? (making a soulful sample)](https://www.youtube.com/watch?v=vN0fgGDxp6E)
+- **Closest owned-lane stand-in for an AmpliTube "washed out" amp-sim pass on a Kontakt guitar-hit sample (both Guitar Rig 7 FX and AmpliTube are unowned here — GR7 runs in demo).**
+  - The source chain runs a Kontakt "Evolution Strawberry" guitar bank hit through AmpliTube specifically for a washed-out, degraded texture on a key sample-flip element (Webster Lewis "Open Up Your Eyes," under SZA's *SOS*)
+  - Guitar Rig 7 FX is the same-role amp-sim tool already tracked in this collection
+  - Dial in a driven amp model + a duller/lo-fi cab or mic component rather than a clean tone.
+  - *(general starting point — no specific AmpliTube model named to match)*
+  - → [[Kontakt 7]], [[Sampling and Sound Selection]], [[Plugin Wishlist]] — loner, [the secrets behind sza's 'sos' production!?](https://www.youtube.com/watch?v=qbkFwpExtVQ)
+- **A wah preset applied to a synth part, not a guitar — a processing-type reused off its original instrument.**
+  - Jake One's *A Man* (Travis Scott)-style Oberheim SEM-flavored synth chords run through a Guitar Rig wah preset, borrowed directly from a different Jake One production (*Out of Time*, Future) where the same wah processing sits on guitar chords
+  - The lesson stated on camera: there's no reason a processing move has to stay on the instrument it was invented for.
+  - → [[Oberheim OB-Xa]], [[Modulation]] — loner, [the secret samplemaker behind Southside's best beats!?](https://www.youtube.com/watch?v=WLOHe9CJChY)
+- **Foundation of the "Jai Paul" guitar-sample chain**
+  - Funky patch + [[RC-20 Retro Color]] on top; Kenny's caveat: Guitar Rig presets feel thinner than Kemper/CLA — treat the patch as a starting point and add body after
+  - — Kenny Beats, [How to Make a Guitar Sample](https://youtu.be/i86bG2OsOSQ)
 
 ## Used in my chains
 

@@ -64,7 +64,10 @@ What a compressor is doing under the presets, which one to reach for, and what o
 **The material**
 - **[[FX-C04 — Multiband vs broadband|Multiband compresses one range; broadband compresses the whole signal.]]** That's the easy half. The reason it matters: with broadband, **one bad band drags everything down with it.**
 - If a vocal's low-mids bloom on certain notes, a broadband compressor ducks the entire vocal on exactly those notes — including the top end that was fine.
-- **[[FX-C05 — Saturation adds harmonics|Saturation adds harmonics]]**, and which harmonics is the choice you're actually making. **Even-order (2nd) sit at octaves and read as warm and full; odd-order (3rd) add edge and grit.** It also rounds transient peaks, so a saturated signal reads louder at the same meter.
+- **[[FX-C05 — Saturation adds harmonics|Saturation adds harmonics]]**; which harmonics is the real choice.
+  - **Even-order (2nd)**: sit at octaves, read warm and full.
+  - **Odd-order (3rd)**: add edge and grit.
+  - It also rounds transient peaks, so a saturated signal reads louder at the same meter.
 - **[[FX-C06 — Chain order: EQ, compression, de-ess|Chain order: subtractive EQ → compression → de-ess → tone-shaping EQ.]]** De-essing after compression is the step most people invert.
 - Clean up **first**, so the compressor isn't reacting to rumble and mic bumps it was never meant to hear. **De-ess after compression**, because pulling the body down *raises* the esses. Boosts **last**, so a presence lift doesn't get immediately squashed.
 - This is the applied form of the "compress first, EQ after" rule in [[Compression]] — with the one exception that note already flags: cut non-musical content *before* the compressor.

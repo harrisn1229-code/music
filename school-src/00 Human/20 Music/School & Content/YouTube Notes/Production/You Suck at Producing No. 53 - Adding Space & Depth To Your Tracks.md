@@ -19,7 +19,9 @@ briefed: 2026-W31
 📺 [Watch on YouTube](https://www.youtube.com/watch?v=y2s6WF1B7ok)
 
 ## Synopsis
-A short, arrangement-focused take on "space" that's distinct from the usual reverb/depth-cue framing — here space comes from where things sit in the stereo field and how many things are sounding at once, not from wet/dry ratio. Three moves in sequence on a cluttered demo: spread simultaneous elements across different points in the stereo field so they don't clump into one spot, thin out how many elements sound at the same instant by staggering entrances/exits, and — if it still feels cluttered after both — simply slow the tempo down so the ear has room to register what's playing. Basic by the channel's later standards but a clean, complementary angle on "depth and space" that's worth having alongside the wet/dry/pre-delay framing already documented.
+- A short, arrangement-focused take on "space" that's distinct from the usual reverb/depth-cue framing — here space comes from where things sit in the stereo field and how many things are sounding at once, not from wet/dry ratio.
+  - Three moves in sequence on a cluttered demo: spread simultaneous elements across different points in the stereo field so they don't clump into one spot, thin out how many elements sound at the same instant by staggering entrances/exits, and — if it still feels cluttered after both — simply slow the tempo down so the ear has room to register what's playing.
+  - Basic by the channel's later standards but a clean, complementary angle on "depth and space" that's worth having alongside the wet/dry/pre-delay framing already documented.
 
 ## Techniques
 - **Spread simultaneous elements to different positions across the stereo field** rather than leaving them all centered — pan overlapping parts to distinct "rooms" in the field so they read as occupying separate space instead of piling into one spot.

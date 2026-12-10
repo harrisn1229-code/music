@@ -12,15 +12,17 @@ lesson: 6
 **Q.** What is the *So What* voicing, and why fourths rather than thirds?
 
 > [!question]- Answer
-> Three perfect fourths with a major third on top — from the bottom, **E A D G B**.
+> **Three perfect fourths with a major third on top** — from the bottom: **E A D G B**.
 >
-> A stack of thirds names a chord, and naming a chord implies a function — which is exactly what modal music is trying to avoid. **Fourths sound open and unassigned**, so they state the mode without committing to a chord. That is where the hollow, floating sound comes from.
+> A stack of thirds names a chord, which implies a function — what modal music avoids.
+>
+> **Fourths sound open and unassigned**: they state the mode without committing to a chord. That's the hollow, floating sound.
 
 ## Why it matters
 
-It transfers straight into production: quartal voicings sit beautifully under a vocal because they are sparse and have no strong 3rd fighting the topline. This is the same problem [[JAZ-C06 — Shell voicings]] solves, answered a different way — the shell keeps the 3rd and drops the 5th, the quartal voicing avoids the 3rd altogether.
-
-Over sixteen bars of one chord it also removes the harmonic commitment that gets tiring, which is why it is the default answer to a long static section.
+- Quartal voicings sit well under a vocal: sparse, no strong 3rd fighting the topline.
+- Same problem as [[JAZ-C06 — Shell voicings]], answered differently: the shell keeps the 3rd and drops the 5th; quartal avoids the 3rd.
+- Over sixteen bars of one chord it removes the harmonic commitment that gets tiring.
 
 ## Drill
 

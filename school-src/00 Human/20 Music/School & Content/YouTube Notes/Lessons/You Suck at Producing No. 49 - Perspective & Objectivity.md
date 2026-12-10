@@ -19,7 +19,8 @@ tags: [yt-note, music, workflow, mindset, mixing, referencing]
 
 ## Synopsis
 
-A workflow/mindset video with five habits for maintaining objectivity on a track you've been staring at too long: taking breaks (the first listen back after time away is the most diagnostically useful), working a little every day so momentum doesn't die on an unfinished song, always checking a section against the full song rather than in isolation, not over-soloing individual tracks (the listener only ever hears the mix as a whole), periodically switching listening environments to reset perspective, and — for those with budget — hiring outside mixing/mastering engineers for a genuinely fresh, trained ear. Light on production technique but solid, reusable workflow discipline that complements the existing referencing/translation and commitment-discipline material in the vault.
+- A workflow/mindset video with five habits for maintaining objectivity on a track you've been staring at too long: taking breaks (the first listen back after time away is the most diagnostically useful), working a little every day so momentum doesn't die on an unfinished song, always checking a section against the full song rather than in isolation, not over-soloing individual tracks (the listener only ever hears the mix as a whole), periodically switching listening environments to reset perspective, and — for those with budget — hiring outside mixing/mastering engineers for a genuinely fresh, trained ear.
+  - Light on production technique but solid, reusable workflow discipline that complements the existing referencing/translation and commitment-discipline material in the vault.
 
 ## Techniques
 

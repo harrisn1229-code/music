@@ -20,7 +20,8 @@ briefed: 2026-W31
 
 ## Synopsis
 
-A bassline-writing checklist: starting from the simplest possible line and adding groove through note-length shortening, octave jumps, and a dedicated slap-preset mindset (a slapped bass isn't just an octave-up hit, it's a different articulation entirely, worth patching separately); pulling ghost-note ideas directly out of the chord track; imitating the groove of other instruments already in the arrangement; and finishing with velocity/timing humanization. Closes with a reminder that a bassline (or any part) can inspire other parts in return, not just the other way around, citing Childish Gambino's "Redbone" bass slap as a specific example.
+- A bassline-writing checklist: starting from the simplest possible line and adding groove through note-length shortening, octave jumps, and a dedicated slap-preset mindset (a slapped bass isn't just an octave-up hit, it's a different articulation entirely, worth patching separately); pulling ghost-note ideas directly out of the chord track; imitating the groove of other instruments already in the arrangement; and finishing with velocity/timing humanization.
+  - Closes with a reminder that a bassline (or any part) can inspire other parts in return, not just the other way around, citing Childish Gambino's "Redbone" bass slap as a specific example.
 
 ## Techniques
 

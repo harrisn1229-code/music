@@ -35,9 +35,18 @@ Used as the instrument source, followed by whatever mix-bus processing the patch
 
 ## Techniques
 
-- **Harmonize 2–3 monophonic synth instances instead of one polyphonic chord voicing** — run three separate monophonic Omnisphere instances (each a slightly different tone), pan them center/left/right, and have each play a single-note line that together outlines a chord or scale — an orchestral/classical way of building harmony from individually-voiced lines rather than one instrument playing a stacked chord. Reused to outline moving chord changes (each voice picking different chord tones) as well as fast harmonized scale runs. → [[Melody Writing]], [[Electro Funk-Hop]] — Max Konyi, [[Beat Breakdown - Groovy Electro Funk-Hop (one of my favourites!)|Beat Breakdown - Groovy Electro Funk-Hop]]
-- **A string/"cello" patch through a randomized pattern generator + a manually-swept filter reads as ensemble harmony**, not a static pad — for a moving, textural chord-outlining layer under a slower harmonic rhythm. → [[Chord Progressions]] — Max Konyi, [[Beat Breakdown - Groovy Electro Funk-Hop (one of my favourites!)|Beat Breakdown - Groovy Electro Funk-Hop]]
-- **Organ chorus-lift layer** — organ patch with an opening filter + widening as the chorus arrival moment; also "Baritone Boardwalk" as a weird chord layer. Counter-tip from the same artist: generic Omnisphere presets are recognizable ("it sounds SO Omnisphere") — swap or process them when a part feels stock — Lophiile, [Paradise breakdown](https://www.youtube.com/watch?v=L968H6x2sBY) & [Fixing an Old Beat](https://www.youtube.com/watch?v=qJJZHz5D3C4)
+- **Harmonize 2–3 monophonic synth instances instead of one polyphonic chord voicing**
+  - Run three separate monophonic Omnisphere instances (each a slightly different tone), pan them center/left/right, and have each play a single-note line that together outlines a chord or scale
+  - An orchestral/classical way of building harmony from individually-voiced lines rather than one instrument playing a stacked chord.
+  - Reused to outline moving chord changes (each voice picking different chord tones) as well as fast harmonized scale runs.
+  - → [[Melody Writing]], [[Electro Funk-Hop]] — Max Konyi, [[Beat Breakdown - Groovy Electro Funk-Hop (one of my favourites!)|Beat Breakdown - Groovy Electro Funk-Hop]]
+- **A string/"cello" patch through a randomized pattern generator + a manually-swept filter reads as ensemble harmony**
+  - , not a static pad — for a moving, textural chord-outlining layer under a slower harmonic rhythm.
+  - → [[Chord Progressions]] — Max Konyi, [[Beat Breakdown - Groovy Electro Funk-Hop (one of my favourites!)|Beat Breakdown - Groovy Electro Funk-Hop]]
+- **Organ chorus-lift layer**
+  - Organ patch with an opening filter + widening as the chorus arrival moment; also "Baritone Boardwalk" as a weird chord layer.
+  - Counter-tip from the same artist: generic Omnisphere presets are recognizable ("it sounds SO Omnisphere") — swap or process them when a part feels stock
+  - — Lophiile, [Paradise breakdown](https://www.youtube.com/watch?v=L968H6x2sBY) & [Fixing an Old Beat](https://www.youtube.com/watch?v=qJJZHz5D3C4)
 
 ## Manual
 

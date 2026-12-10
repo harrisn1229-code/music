@@ -127,7 +127,10 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q8.** **Because contrast and connective tissue are two jobs, and moderate contrast does neither well**
 > *Rubric (5):* names contrast and connective tissue as separate jobs that are easy to confuse (2) · says moderate contrast everywhere is a compromise that fails at both — the boundary isn't felt and nothing links the sections (2) · says one carried element supplies the continuity, which frees everything else to change as much as it likes (1)
-> The mistake is treating cohesion as a dial on the same axis as contrast, so that making a transition smoother means making the two sections more alike. It doesn't work, because a listener needs both a reason to notice the boundary and something that survives it. Split the jobs and both get done properly. Pick one element — the motif, the signature sound, whatever the section is recognisable by — and let it run through untouched. That single thread is now carrying all of the continuity, which means every other element is free to change completely. What you get is a boundary that is unmistakably a boundary and still doesn't feel like the track cut to a different song.
+> **The mistake:** treating cohesion as a dial on the same axis as contrast, so a smoother transition means making the sections more alike.
+> **Why it fails:** a listener needs a reason to notice the boundary and something that survives it.
+> **Split the jobs:** pick one element (motif, signature sound) and let it run through untouched. It carries all the continuity, so everything else can change completely.
+> **Result:** an unmistakable boundary that doesn't feel like a cut to a different song.
 >
 > **Q9.** **Cut all of them — only the most essential element carries into the boundary**
 > The last gesture before maximum is minimum.
@@ -137,6 +140,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q11.** **A listener can't track many simultaneous parts, so less makes what remains read as more**
 > *Rubric (5):* says attention is limited, so removing parts concentrates it on what's left (2) · names a big reverb wash selling an emptied section as intentional (1) · names scheduled silence as legitimate material in its own right (2)
-> Suspense is an attention effect before it's a musical one. With eight things playing, no single one of them is being listened to closely; the ear is sampling a texture. Take six away and the two that remain are suddenly under a magnifying glass, and everything about them — their timing, their tail, the space around them — becomes information. That's why an emptied bar feels like something is about to happen: the listener has been given nothing to do except anticipate. The two related devices work the same way. A big reverb over a stripped section tells the ear the emptiness was a decision rather than a dropout, and scheduled silence goes further still, treating an absence as a written event rather than as the gap between events.
+> **Suspense is an attention effect first.** With eight things playing, none is listened to closely.
+> **Take six away:** the remaining two are under a magnifying glass. Their timing, tail and surrounding space become information.
+> **An emptied bar** feels like something is about to happen, because the listener has nothing to do but anticipate.
+> **Related devices:** a big reverb over a stripped section signals the emptiness was a decision. Scheduled silence treats an absence as a written event.
 
 ## ✅ End of test

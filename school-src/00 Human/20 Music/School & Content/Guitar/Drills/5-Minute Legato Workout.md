@@ -22,9 +22,7 @@ A 5-minute daily play-along drill: hammer-ons and pull-offs, switching note-valu
 - Play through the 5-minute climb daily; log the BPM you got stuck at and try to beat it next session.
 - Focus on hammer-on/pull-off consistency and volume as the note grouping changes, not raw speed alone.
 
-## Why `reinforces: []` is correct here
-
-Pure legato mechanics (hammer-on/pull-off dexterity) — no theory content applied.
+**Why no concepts** — Pure legato mechanics (hammer-on/pull-off dexterity) — no theory content applied.
 
 ## Related
 

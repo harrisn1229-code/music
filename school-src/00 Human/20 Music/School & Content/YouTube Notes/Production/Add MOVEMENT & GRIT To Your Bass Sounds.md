@@ -19,7 +19,9 @@ tags: [yt-note, music, production, sound-design, bass, dubstep, wavetable, wobbl
 
 ## Synopsis
 
-A "DJ Kaybomb" comedy-character video (Burning Man/stoner persona, same recurring bit as the channel's other Kelly-voiced videos) building two wobble-bass patches from scratch in Wavetable. Underneath the joke framing are two genuinely useful, non-obvious techniques: using a **looping amp envelope** as the wobble's core pulse instead of an LFO, and turning OFF an LFO's note-retrigger so it runs free and makes every wobble hit sound subtly different rather than mechanically identical. Rounds out with a standard but well-demonstrated FX chain (Unison → Reverb → OTT → Erosion → Utility) and a second "scary bass" patch reusing the same chain with different Wavetable/filter settings.
+- A "DJ Kaybomb" comedy-character video (Burning Man/stoner persona, same recurring bit as the channel's other Kelly-voiced videos) building two wobble-bass patches from scratch in Wavetable.
+  - Underneath the joke framing are two genuinely useful, non-obvious techniques: using a **looping amp envelope** as the wobble's core pulse instead of an LFO, and turning OFF an LFO's note-retrigger so it runs free and makes every wobble hit sound subtly different rather than mechanically identical.
+  - Rounds out with a standard but well-demonstrated FX chain (Unison → Reverb → OTT → Erosion → Utility) and a second "scary bass" patch reusing the same chain with different Wavetable/filter settings.
 
 ## Techniques
 

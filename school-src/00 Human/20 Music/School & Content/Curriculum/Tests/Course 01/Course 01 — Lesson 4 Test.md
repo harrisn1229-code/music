@@ -124,9 +124,12 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q7.** Because a 2nd in the middle of a voicing is a clash, and the same note up top is a colour
 > *Rubric (5):* says the interval name is unchanged but the sound isn't (1) · says close spacing between the extension and its neighbouring chord tone creates dissonance (2) · says moving it an octave up separates them, so it reads as colour (2)
-> A major 9th and a major 2nd are the same two pitch classes, so nothing about the *name* moves. What moves is the spacing. Voiced in the middle, the D sits a tone from the C and the two grind against each other. Voiced an octave up, they're far enough apart that the ear takes the D as added colour on top of a stable chord rather than as a clash inside it. That's why extensions live at the top of a voicing.
+> **Name:** a major 9th and a major 2nd are the same two pitch classes (C and D).
+> **Spacing:** voiced in the middle, D sits a tone above C and grinds. An octave up, the ear hears D as colour on a stable chord.
+> **So:** extensions live at the top of a voicing.
 >
 > **Q8.** Because a 13 chord stops being a new object once 13 reads as "the 6th, an octave up"
 > *Rubric (5):* names a specific extended chord (1) · reduces its extension to the simple interval (2) · says the extension is a familiar note relabelled rather than new material (2)
-> Take B♭13. Read as a symbol it looks like a chord with thirteen things in it. Reduce the extension — 13 − 7 = 6 — and it's a B♭7 with a G added on top. The same move handles 9ths and 11ths: subtract 7 and every extended chord turns into a chord you already know with one familiar note placed an octave higher than usual. That's the whole bridge.
+> **Example:** B♭13, 13 − 7 = 6, so it is a B♭7 with **G** (the 6th) added on top.
+> **Same move for 9ths and 11ths:** subtract 7 and every extended chord is a chord you know plus one familiar note an octave higher.
 ## ✅ End of test

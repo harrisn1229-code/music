@@ -15,7 +15,8 @@ tags: [gear]
 
 ## What it is
 
-A newly-launched (2026) US-built boutique tube combo positioned as a direct, better-built alternative to the [[Fender Blues Junior]] at the same street price — hand-stuffed, hand-built, and hand-wired in the USA with American parts. Not currently owned — referenced here purely as a comparison point to the owned Blues Junior.
+- A newly-launched (2026) US-built boutique tube combo positioned as a direct, better-built alternative to the [[Fender Blues Junior]] at the same street price — hand-stuffed, hand-built, and hand-wired in the USA with American parts.
+- Not currently owned — referenced here purely as a comparison point to the owned Blues Junior.
 
 ## What it's used for
 

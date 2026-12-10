@@ -118,7 +118,10 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q5.** **Because you end up with two thin sources and the same collision**
 > *Rubric (5):* says cutting both removes low end from each without resolving which one holds it (2) · says the result is two weakened sources still occupying the same region (1) · explains that ownership means committing one source to the sub and accepting the other loses it, rather than splitting the difference (2)
-> Splitting the difference is the instinct and it's the wrong shape of answer. If the kick and the bass both peak at the same frequency, taking a few decibels out of each leaves them both peaking there, just quieter — the overlap is unchanged and now neither one has the weight it needed. What the collision is asking for is a choice. One of them gets the sub and keeps its fundamental fully intact; the other gets high-passed until it stops competing and takes its identity from the range above. That will feel like a loss on the source you cut, heard in solo, and it isn't one in the mix, because the low end it gave up was never audible as its own thing anyway. "Ownership is a decision" is a warning against trying to give both sources most of what they want.
+> **Splitting the difference** is the wrong shape of answer. A few dB off each leaves both peaking at the same frequency, just quieter.
+> **The collision asks for a choice:** one gets the sub and keeps its fundamental intact; the other is high-passed and takes its identity from above.
+> **The cut source** feels diminished in solo and isn't in the mix.
+> **"Ownership is a decision"** warns against giving both sources most of what they want.
 >
 > **Q6.** **Pitch it up an octave or more, tune it there, then drop it back to the sub register**
 > Never guess at pitch down at 40 Hz.
@@ -137,6 +140,8 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q11.** **Selection is the fix; processing is not — both say the fix is upstream of the chain**
 > *Rubric (5):* names the drum-course principle that selection is the fix and processing is not (2) · says both are cases of changing the source rather than treating it (2) · notes that processing refines something already close and can't convert a wrong choice into a right one (1)
-> The drum course opens with a weak kick and the instruction to bypass the channel and audition other samples before touching a device. This is the same instruction with more rungs on it, because a bass patch has more ways to be replaced than a one-shot does — a different preset, a different instrument, a played or sampled bass guitar, a real signal through an amp. What the two share is a claim about where a chain's power actually is. Processing can refine a sound that was already nearly right; it cannot make a source into something it isn't, and the hours spent trying are the most expensive hours in a session because they feel productive throughout. Walking a rung is usually five minutes and settles the question either way.
+> **Same instruction as the drum course** (bypass, audition other samples before touching a device), with more rungs: a different preset, a different instrument, a played or sampled bass guitar, a real signal through an amp.
+> **Shared claim:** processing refines a sound that was nearly right and can't turn a source into something else.
+> **Why it matters:** those hours feel productive throughout and are the most expensive in a session. Walking a rung takes about five minutes and settles it.
 
 ## ✅ End of test

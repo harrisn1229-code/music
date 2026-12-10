@@ -105,7 +105,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 
 > [!danger]- 🔒 Answer key — do not open until you have answered every question
 > **Q1.** **Because random deviation reads as badly played, not as human.**
-> A drummer's timing is *informed* — by feel, by the groove, by which hits are load-bearing. Random scatter puts a few hits in the right place by luck and the rest anywhere, so the pattern loses the dependable anchor a groove needs while gaining nothing that reads as intention. A quantized beat at least sounds deliberately machine-like.
+> **A drummer's timing is informed** by feel, the groove and which hits carry load.
+> **Random scatter** puts a few hits right by luck and the rest anywhere. It loses the anchor and gains nothing that reads as intent.
+> **A quantized beat** at least sounds deliberately machine-like.
 > *Rubric (5):* says the deviation is random rather than informed (2) · says real deviation follows feel/groove/role (2) · notes that the result reads as bad playing rather than as human (1)
 >
 > **Q2.** **Anchors stay on-grid; secondaries take the variation.**
@@ -138,5 +140,8 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q11.** **Whether the anchors are still truly static, and whether the velocity is a range rather than a value**
 > *Rubric (5):* checks that anchors were left alone in timing and velocity (2) · checks velocity is randomised across a narrow range (2) · notes that uniform lateness on the secondaries would also flatten it (1)
-> The two most common ways this still fails after the timing pass: the anchors drifted, so there's nothing dependable for the ear to measure the late hits against; or velocity is a fixed value, so every hit is the same strength no matter where it lands. A third worth checking is whether the secondaries all moved by the *same* amount, which turns the nudge back into a setting.
+> **Two common failures after the timing pass:**
+> **1.** The anchors drifted, so nothing dependable measures the late hits against.
+> **2.** Velocity is a fixed value, so every hit has the same strength.
+> **Third check:** whether the secondaries all moved by the same amount, which turns the nudge back into a setting.
 ## ✅ End of test

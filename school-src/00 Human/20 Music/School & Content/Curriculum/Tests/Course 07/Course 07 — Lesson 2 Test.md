@@ -125,5 +125,7 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q10.** **Because the gaps are structural — they're where the response goes**
 > *Rubric (5):* says the form is call and response (1) · says the space after each call is where the answering phrase belongs (2) · says filling it removes the dialogue, leaving statements with no reply (2)
-> The 12-bar isn't a chord loop that happens to have room in it. It's a conversation with the turns built into the bar count: each four-bar phrase states something and then leaves space, and that space is the other half of the exchange. An arrangement that fills every bar isn't adding density to a neutral structure — it's talking over the reply. What's left is three statements in a row and no dialogue, which is why it sounds busy and static at the same time.
+> **The 12-bar is a conversation:** each four-bar phrase states something, then leaves space for the reply.
+> **An arrangement that fills every bar** talks over the reply.
+> **Result:** three statements and no dialogue, busy and static at once.
 ## ✅ End of test

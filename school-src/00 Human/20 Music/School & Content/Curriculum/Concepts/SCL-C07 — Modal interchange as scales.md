@@ -12,11 +12,15 @@ lesson: 3
 **Q.** What does borrowing from the parallel minor actually mean, in terms of scales?
 
 > [!question]- Answer
-> **Keep the tonic, swap the collection.** In C major you pull from C minor — Fm (iv), A♭ (♭VI), B♭ (♭VII), E♭ (♭III). The key centre never moves, so it reads as colour rather than modulation.
+> **Keep the tonic, swap the collection.**
+>
+> In C major, pull from C minor: **Fm (iv), A♭ (♭VI), B♭ (♭VII), E♭ (♭III)**.
+>
+> The key centre never moves: colour, not modulation.
 
 ## Why it matters
 
-This is the *scale* view of what [[HAR-C08 — Borrowed chords and modal interchange]] covers as chords — those four chords are just the triads you get building on C natural minor. Same idea, two lenses.
+- The *scale* view of [[HAR-C08 — Borrowed chords and modal interchange]]: those four are the triads built on C natural minor.
 
 ## Drill
 

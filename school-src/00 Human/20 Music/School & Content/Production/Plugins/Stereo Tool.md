@@ -34,7 +34,10 @@ Used on the master bus late in the mixing/mastering process.
 
 ## Techniques
 
-- **Mid/side saturation via the Mid Sat / Side Sat controls: drive Mid Sat for a more centered low end, drive Side Sat for expanded stereo highs.** A native-plugin route to a technique the source video otherwise built by hand (duplicate-channel routing + a saturator per image): push ③ Mid Sat to emphasize/thicken the mid image's lows so the center reads more anchored, push ③ Side Sat to emphasize the side image's highs for a stereo-highs expansion — same underlying "harmonics as an imaging tool" mechanism as the ③ Mid Sat/Side Sat entry already below, applied with a frequency-emphasis intent rather than just edge-softening. → [[Saturation and Distortion]], [[Width and Stereo]], [[Roar]] — Sage Audio, [Mid Side Masterclass](https://www.youtube.com/watch?v=SHxih1xc5yM)
+- **Mid/side saturation via the Mid Sat / Side Sat controls: drive Mid Sat for a more centered low end, drive Side Sat for expanded stereo highs.**
+  - A native-plugin route to a technique the source video otherwise built by hand (duplicate-channel routing + a saturator per image): push ③ Mid Sat to emphasize/thicken the mid image's lows so the center reads more anchored, push ③ Side Sat to emphasize the side image's highs for a stereo-highs expansion
+  - Same underlying "harmonics as an imaging tool" mechanism as the ③ Mid Sat/Side Sat entry already below, applied with a frequency-emphasis intent rather than just edge-softening.
+  - → [[Saturation and Distortion]], [[Width and Stereo]], [[Roar]] — Sage Audio, [Mid Side Masterclass](https://www.youtube.com/watch?v=SHxih1xc5yM)
 
 ## Used in my chains
 

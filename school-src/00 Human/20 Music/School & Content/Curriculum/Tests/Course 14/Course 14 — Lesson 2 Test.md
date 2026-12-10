@@ -99,7 +99,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q3.** **Broadband ducks the whole vocal on exactly those notes — multiband ducks only the low-mids**
 > *Rubric (5):* says the broadband compressor sees the low-mid peak and pulls the entire signal down (2) · says the top end that was fine gets ducked along with it, on precisely the notes where the problem occurs (2) · says multiband compresses only the offending range and leaves the rest untouched (1)
-> The detail that matters is *when* it happens. It isn't that broadband makes the vocal generally quieter — it's that the ducking is locked to the notes where the bloom occurs, so the take develops a rhythm of the whole voice dipping on particular words. That reads as a performance problem rather than as a processing artefact, which is why it can go undiagnosed for a long time. Multiband splits the signal so the detector for the low-mid band only sees the low-mids, and the compression it applies stays there. The presence and air keep their level throughout, and what you've fixed is the thing that was actually wrong.
+> **The detail is when:** broadband compression ducks the whole voice on the notes where the bloom occurs, so the take dips on particular words.
+> **It reads as a performance problem,** not a processing artefact, so it can go undiagnosed for a long time.
+> **Multiband** gives the low-mid band its own detector, which only sees low-mids, and the compression stays there. Presence and air keep their level.
 >
 > **Q4.** **It generates new harmonic content that wasn't in the source**
 > Which harmonics is the choice you're actually making, and that's what turns it from a texture into a decision.
@@ -117,6 +119,11 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q9.** **Clean up so the compressor isn't chasing rumble · then compress · then catch the raised esses · boost last**
 > *Rubric (5):* subtractive EQ first protects the compressor from reacting to rumble and mic bumps it was never meant to hear (2) · de-essing after compression catches sibilance that compression has raised (1) · tone-shaping boosts last so a presence lift isn't immediately squashed by the compressor (1) · names the exception — cut non-musical content before the compressor, even though the general rule is compress first and EQ after (1)
-> Each stage exists to hand the next one a signal it can act on sensibly. Corrective cuts go first because a compressor's detector doesn't know that the 60 Hz rumble and the plosive aren't part of the vocal — it just sees level, and it will duck the whole take to control content nobody was ever going to hear. Compression then works on a signal made only of the thing you care about. De-essing comes next because compression has changed the balance it needs to judge: reducing the body raises the esses relative to it, so the amount of sibilance to remove is only knowable after the compressor has run. Tone-shaping boosts go last for the mirror-image reason — a presence lift placed before the compressor is a lift the compressor will immediately pull back down. The exception this makes to "compress first, EQ after" is narrow and deliberate: cut non-musical content before the compressor, and leave everything else until afterward.
+> **Each stage hands the next a signal it can act on.**
+> **1. Corrective cuts first:** the detector can't tell 60 Hz rumble and plosives from the vocal. It would duck the whole take for content nobody hears.
+> **2. Compression** then works on only the thing you care about.
+> **3. De-essing:** compression raises the esses relative to the body, so the amount to remove is only knowable afterward.
+> **4. Tone-shaping boosts last:** a presence lift before the compressor gets pulled straight back down.
+> **The exception to "compress first, EQ after":** narrow and deliberate. Cut non-musical content before the compressor and leave the rest until after.
 
 ## ✅ End of test

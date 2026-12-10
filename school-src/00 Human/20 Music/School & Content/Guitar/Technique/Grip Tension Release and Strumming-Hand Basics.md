@@ -24,7 +24,12 @@ For "which fingers should I strum with": **strum downward with the backs of the 
 
 ## Related
 
-[[Fingerstyle Thumb Independence]] (a different picking-hand skill — independent thumb/finger coordination for fingerstyle, not pick-free strumming) · [[Classical Guitar Expression & Muting]] (adjacent right-hand execution technique, muting rather than strumming) · [[Three-Stage Warm-Up (Physical, Mental, Resonance)]] · [[Guitar Strumming Patterns]] (the 5 named strum patterns this finger-strumming method applies to) · [[Song Practice]] · [[Fretting and Picking Hand Mistakes Checklist]] (the general fretting/picking mistakes list this page's two fixes complement)
+- [[Fingerstyle Thumb Independence]] (a different picking-hand skill — independent thumb/finger coordination for fingerstyle, not pick-free strumming)
+- [[Classical Guitar Expression & Muting]] (adjacent right-hand execution technique, muting rather than strumming)
+- [[Three-Stage Warm-Up (Physical, Mental, Resonance)]]
+- [[Guitar Strumming Patterns]] (the 5 named strum patterns this finger-strumming method applies to)
+- [[Song Practice]]
+- [[Fretting and Picking Hand Mistakes Checklist]] (the general fretting/picking mistakes list this page's two fixes complement)
 
 ## From videos
 

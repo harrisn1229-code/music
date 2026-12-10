@@ -19,7 +19,9 @@ tags: [yt-note, music, composition, melody, theory]
 
 ## Synopsis
 
-A genuinely strong single-melody-writing lesson, more foundational-theory-grounded than most videos in this channel's catalog. Demonstrates the difference between improvising with no constraints (meandering, directionless) and writing with explicit rules: a bounded pitch range, balanced contour (what goes up comes back down), balanced motion (stepwise vs. leaps), and — the standout technique — antecedent/consequent phrase structure (repeat a phrase's first half exactly, vary the second half) as a formula for cohesive, memorable melodies. Substantial enough to expand the vault's [[Melody Writing]] technique note with a new foundational section, since the existing note covered only multi-melody arranging, not single-melody construction.
+- A genuinely strong single-melody-writing lesson, more foundational-theory-grounded than most videos in this channel's catalog.
+  - Demonstrates the difference between improvising with no constraints (meandering, directionless) and writing with explicit rules: a bounded pitch range, balanced contour (what goes up comes back down), balanced motion (stepwise vs. leaps), and — the standout technique — antecedent/consequent phrase structure (repeat a phrase's first half exactly, vary the second half) as a formula for cohesive, memorable melodies.
+  - Substantial enough to expand the vault's [[Melody Writing]] technique note with a new foundational section, since the existing note covered only multi-melody arranging, not single-melody construction.
 
 ## Techniques
 

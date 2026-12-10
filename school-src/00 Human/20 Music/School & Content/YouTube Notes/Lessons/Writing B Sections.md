@@ -19,7 +19,8 @@ tags: [yt-note, music, composition, arrangement, theory, harmony]
 
 ## Synopsis
 
-A short, focused harmony lesson on writing a B section that feels distinct from the A section without clashing with it: keep some elements (drums), change others (chords/bass), and specifically write the new chord progression in the A section's **relative key**. Since a relative major/minor shares the exact same set of notes as the original key, a new progression centered on that different root gives the B section its own tonal color while guaranteeing a smooth, non-clashing transition back into A. Directly complements the relative-key re-keying technique documented elsewhere in the vault (used there for pitch-matching a found sample) — same underlying music-theory tool, applied here to composition rather than sample-fitting.
+- A short, focused harmony lesson on writing a B section that feels distinct from the A section without clashing with it: keep some elements (drums), change others (chords/bass), and specifically write the new chord progression in the A section's **relative key**.
+  - Since a relative major/minor shares the exact same set of notes as the original key, a new progression centered on that different root gives the B section its own tonal color while guaranteeing a smooth, non-clashing transition back into A. Directly complements the relative-key re-keying technique documented elsewhere in the vault (used there for pitch-matching a found sample) — same underlying music-theory tool, applied here to composition rather than sample-fitting.
 
 ## Techniques
 

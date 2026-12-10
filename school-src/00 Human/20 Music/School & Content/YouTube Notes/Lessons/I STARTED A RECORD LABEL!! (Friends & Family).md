@@ -18,7 +18,10 @@ briefed: backlog
 
 # I STARTED A RECORD LABEL!! (Friends & Family)
 
-**Not a production breakdown** — this is Guy's stream announcing his **Friends & Family** label (an outgrowth of his intimate back-to-back club nights, built to put on younger up-and-coming DJs/artists). Most of the hour is label context, the first releases, and playing signed music. The one production-relevant stretch is a **guest artist walking through a track's bass and synths**, which is where the few notes below come from. Whisper transcript (no captions) — high confidence.
+- **Not a production breakdown** — this is Guy's stream announcing his **Friends & Family** label (an outgrowth of his intimate back-to-back club nights, built to put on younger up-and-coming DJs/artists).
+  - Most of the hour is label context, the first releases, and playing signed music.
+  - The one production-relevant stretch is a **guest artist walking through a track's bass and synths**, which is where the few notes below come from.
+  - Whisper transcript (no captions) — high confidence.
 
 ## What's in it
 - **The label:** Friends & Family — springs from Guy's small-club b2b nights; a home for the younger artists he's been playing with, "like how I was starting out." First release out the next day.

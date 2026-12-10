@@ -8,18 +8,29 @@ swept: 2026-08-11
 
 # Chord Melody Arranging
 
-Part of [[Guitar Positions]] and the guitar side of [[Chord Voicings]] — **chord melody** (aka solo guitar arrangement) is playing the melody on top while filling in harmony underneath it, one instrument covering both parts, usually with **rootless chord shapes** (the melody note stands in for the top voice, so the shape only needs the rest of the chord's color). The analytical trick that makes this workable in real time, rather than a slow puzzle, is [[Diatonic Modes|modal]] renumbering applied note-by-note as the harmony moves.
+**What it is** — chord melody (solo guitar arrangement): melody on top, harmony underneath, one instrument. Usually **rootless shapes**, because the melody note is the top voice.
+- Part of [[Guitar Positions]] and the guitar side of [[Chord Voicings]].
+- Two methods below: **live** (renumber by chord, reach for a memorised shape) and **on paper** (four steps per melody note).
 
-## The core idea: renumber off the chord, not the key
-Read every melody note as a scale degree **of whichever chord is sounding right now**, not as a scale degree of the parent key. This is [[Diatonic Modes]]'s "relative approach" (same 7 notes, different tonic) applied live, beat to beat: the same physical note can be "2 of C" while a C chord is under it, then "4 of D" a beat later once the harmony moves to Dm — same pitch, different functional meaning, different go-to shape to reach for. Thinking "1-2 of the C scale" when a Dm chord (the ii chord) is actually sounding hides the real relationship; thinking "4-5 of the current chord's root" reveals it, and it's that revealed relationship that tells you which memorized shape fits.
+## Live method — renumber off the chord, not the key
+**Rule** — call each melody note by its scale degree **of the chord sounding now**, not of the key.
+- Same pitch, new meaning: "2 of C" over C, then "4 of D" a beat later over Dm.
+- Thinking "1–2 of C" over Dm (the ii) hides the relationship. "4–5 of the chord's root" shows it and tells you which shape to use.
+- This is the relative approach of [[Diatonic Modes]], applied beat to beat.
 
-## Memorized "go-to" shapes, moved across roots
-Build a small vocabulary of chord shapes tagged by **which scale degree of the current chord's root the melody note lands on**, then reuse the exact same physical shape over any chord of that quality just by sliding it to the new root — the shape doesn't change, only which chord root it's being renumbered against. Demonstrated over a Let It Be-style G→Am→F→C→G→F passage: a single memorized rootless minor-7 shape (melody note on the 4th, no root voiced — the open A string is available as an optional root if wanted) gets reused as the harmony walks through F ("6-5-5"), C ("4-3-4-3"), and G ("6-5-6-5") — full worked-out passage on [[Chord Melody Made Simple (Part 5): Modes of the C Major Scale]]. This is the direct payoff of the renumbering habit: once you can instantly say "that's the 4th of whatever chord I'm on," you already know which go-to shape covers it, so arranging speeds way up and the choice sticks in memory longer.
+**Go-to shapes**
+1. Tag each memorised chord shape by which degree of the chord's root the melody note sits on.
+2. Slide the same shape to the new root for any chord of that quality.
+3. Example over a Let It Be-style `G | Am | F | C | G | F`: one rootless m7 shape with the melody on the **4th** (open A string optional as root) is reused over F ("6–5–5"), C ("4–3–4–3") and G ("6–5–6–5").
+- Full passage → [[Chord Melody Made Simple (Part 5): Modes of the C Major Scale]].
 
-## The drill: run every mode of the key, saying the numbers out loud
-Homework, done in the open position in the key of C: play up and down the C major scale, but say the scale-degree numbers **relative to whichever chord/mode you're currently drilling**, not relative to C. Same 7 notes each time, renumbered off a different chord tone:
+## Drill — every mode of C, saying the numbers aloud
+**How to practise it**
+1. Open position, key of C. Play the C major scale up and down.
+2. Say the degree numbers **relative to the chord/mode you are drilling**, not to C. Same seven notes each time.
+3. Get each mode right **three times in a row** before the next. No metronome at first.
 
-| Chord (degree) | Mode | Ascending | Descending |
+| Chord | Mode | Ascending | Descending |
 |---|---|---|---|
 | C (I) | Ionian | 1 2 3 4 5 6 7 1 | 1 7 6 5 4 3 2 1 |
 | Dm (ii) | Dorian | 1 2 ♭3 4 5 6 ♭7 1 | 1 ♭7 6 5 4 ♭3 2 1 |
@@ -29,34 +40,49 @@ Homework, done in the open position in the key of C: play up and down the C majo
 | Am (vi) | Aeolian | 1 2 ♭3 4 5 ♭6 ♭7 1 | 1 ♭7 ♭6 5 4 ♭3 2 1 |
 | B° (vii°) | Locrian | 1 ♭2 ♭3 4 ♭5 ♭6 ♭7 1 | 1 ♭7 ♭6 ♭5 4 ♭3 ♭2 1 |
 
-Formulas match [[Diatonic Modes]]'s table exactly (same modes, same parent scale) — this drill is that table converted into a spoken, played exercise rather than a lookup. **Mastery bar:** get each mode's spoken-numbers-while-playing pass correct three times in a row before moving to the next one; no metronome required to start (add timing later once the numbers come without a struggle).
+- Formulas match [[Diatonic Modes]]; the drill turns that table into a spoken exercise.
 
-## Baby-step variant: note, then root
-Before attempting a full up-and-down run in a new mode, alternate **melody note → chord root**, back and forth, to hear the actual interval rather than only reciting its name — e.g. play a note, then immediately play/sound the Dm root, to internalize what "that specific distance" sounds like before trying to name every degree in sequence. Useful specifically as the on-ramp into a mode that still feels unfamiliar (worked example: getting the Dorian sound under your ear before drilling the full Dorian run).
+**Variants and tips**
+- **Baby step: note, then root** — alternate melody note → chord root (e.g. a note, then the Dm root) to hear the interval before naming every degree. Use it as the on-ramp to an unfamiliar mode (e.g. Dorian).
+- **Anchor to the closest root, not the lowest** — mid-neck D as Dorian root: read the run as 4, ♭3, 2, **1**, ♭7, 6, 5.
+- **Fretboard-first or name-first** — either works. Feel the interval first and name it after, or drill the spoken numbers until the fretboard follows. Use whichever you already know better.
+- **Practise perfectly, don't demand perfect playing** — success means full focus and following the drill's rules. Drilling feels unpleasant while a mode is weak; that is expected.
 
-## Lock your view onto the closest root, not always the lowest
-Rather than computing every interval against one fixed low root on the neck, mentally re-anchor to **whichever instance of the current chord's root is physically closest** to the note you're on, wherever that falls on the fretboard — recomputes intervals faster and transfers regardless of which octave or string the phrase sits in. Worked example over a mid-neck D (Dorian root, the ii chord): reading a run of notes around it as 4, ♭3, 2, 1 (root), ♭7, 6, 5 by treating that specific D as "home," not the open low D.
+## On-paper method — four steps per melody note
+Slow, for arranging a lead sheet ahead of time.
+1. **Chord root** — the symbol's letter (G half-diminished → G; C7♭9 → C; Fm6 → F).
+2. **Melody note's letter name** — read it off the staff. The treble-clef spaces spell **F – A – C – E** bottom to top; apply the key's sharps/flats.
+3. **Its chord-tone number from the root** — the hard step.
+   - Use an interval-number chart anchored on the root (e.g. [guitarcientist.com](https://guitarcientist.com)), or count the major scale formula (W W H W W W H) up from the root.
+   - Counting gets you "some kind of 3"; the letter name from step 2 decides major vs. flat.
+4. **A voicing with that chord tone on top.**
+   - Index your reference **by string the melody note lands on** (string 1 / 2 / 3), then by chord type.
+   - Keep a 3-note and a 4-note version per slot, plus a 2-note fallback for non-chord-tone melody notes.
 
-## Two valid ways in — fretboard-first or name-first
-Either on-ramp is fine and they converge with repetition: **fretboard-first** — you already feel/see the shape and interval (e.g. "that's a 4th") and only then attach the scale-degree name to it; or **name-first** — drill the spoken number sequence until you know it cold, and the fretboard association builds from repeating it. Which one is faster depends entirely on what you already know well (an interval you already recognize easily is a shortcut; one you don't, isn't) — don't force one approach if the other is working.
+**No chart**
+- Memorise the natural half steps (**E–F, B–C**); every other adjacent pair of naturals is a whole step.
+- Walk the alphabet to find any note, then apply the major-scale formula from the root.
+- You still need each chord type's spelling (half-diminished = R ♭3 ♭5 ♭7).
 
-## Practice mindset: practice perfectly, don't demand perfect playing
-Set the goal as **getting each mode's drill correct three times in a row**, not flawless execution on the first pass. Reframe "I didn't play it perfectly" (a bad outcome to dread) into "I practiced with full focus and followed the drill's own rules" (a good outcome, achievable every time) — this removes the perfectionism block that otherwise stalls repetitive drilling. The drilling itself can feel genuinely unpleasant while you're still weak at a mode — that's expected and not a sign to stop.
+**Inversions by derivation** — from a known voicing, move every note down to the next-closest chord tone on its own string. Repeat to walk down through the inversions.
 
-## Step-by-step lead-sheet method (the deliberate, on-paper counterpart to the live method above)
+## Playing it — don't harmonise every note
+**Rule** — choose note by note whether to play a full chord or just the melody note. Re-decide every time you play.
 
-Where the section above is the *real-time* method (renumber on the fly, reach for a memorized shape), this is the *slow, working-it-out* method for arranging a full lead sheet ahead of time — four repeatable steps per melody note:
+**Two payoffs**
+- **Easier** — fewer full-hand jumps; you often land the melody note alone first.
+- **Better** — space reads as phrasing, not a wall of block chords. Mostly single notes with occasional chords still sounds harmonised.
 
-1. **Root of the chord** — just the chord symbol's letter name (G half-diminished → G; C7♭9 → C; Fm6 → F).
-2. **Letter name of the melody note** — read it off the staff with the "FACE in the spaces" shortcut (the spaces of a treble-clef staff spell F-A-C-E bottom to top; everything else is alphabetical around them), then apply the key's sharps/flats.
-3. **Chord-tone number of the melody note relative to the root** — the hard step. Two ways in: a visual interval-number chart anchored on the current root (e.g. [guitarcientist.com](https://guitarcientist.com) generates one per root), or counting the major-scale formula (whole, whole, half, whole, whole, whole, half) up from the root by ear/hand. Counting straight up gets you close ("some kind of 3") but not exact — you still need the letter name from step 2 to know major vs. flat.
-4. **Find/build a voicing with that chord tone as the top note.** A hand-built reference works better indexed **by which string the melody note lands on** (string 1 / string 2 / string 3), not just by chord type — that's the actual lookup you need mid-arrangement. Keep a 3-note and a 4-note version per slot, plus a 2-note fallback for when the melody note isn't a chord tone at all.
+**Glide move for a held or repeated melody note across a chord change**
+1. Play the first chord shape.
+2. Glide the fretting finger (often the 4th) down to the next melody note.
+3. Sound it alone.
+4. Land the next full chord from that position.
 
-**No-chart fretboard-only variant:** memorize the natural half-steps (E–F, B–C; every other adjacent natural note is a whole step), walk the alphabet from any known note to find any other note by ear/hand, then apply the major-scale interval formula from the root to get the chord-tone number without a chart — you still need each chord type's own spelling (e.g. half-diminished = root ♭3 ♭5 ♭7) to build the voicing itself. **Deriving inversions the same way:** from a known voicing, find the next-closest chord tone on the same string, moving down, for every note simultaneously — repeat and you walk the shape down through its inversions without a reference at all.
-
-## Physical execution: don't harmonize every note
-
-The single highest-leverage habit for actually *playing* a chord melody smoothly (as opposed to arranging it on paper) is choosing, note by note, when to play a full chord shape and when to just play the single melody note and let the previous harmony (or nothing) carry through. This is a deliberate artistic choice, re-decidable every time you play the piece — not a rule to solve once. Two real payoffs, not just one: it's **physically easier** (fewer full-hand jumps between shapes, since you're often landing the melody note alone with one finger before adding the rest) and it **sounds better** (space between chord grabs reads as phrasing rather than a wall of block chords; even solo/unaccompanied, mostly-single-notes-with-occasional-chords still sounds fully harmonized). A concrete glide move for a sustained/repeated melody note across a chord change: play the first chord shape, glide the fretting finger (often the 4th) down to the next melody note while it holds, sound that note alone, then land the next full chord shape from the same position — smoother than jumping cold into the next shape. Demonstrated across "What Is This Thing Called Love" with rootless dim7-as-C7♭9 and rootless G7-altered voicings (guide-tones-non-optional / root-and-extension-interchangeable logic — see [[Guide Tones]], [[Diminished Chords]], [[Altered Chords]]) and a one-note half-step voice-leading link between a half-diminished ii shape and its rootless V7♭9, described as a "piano left-hand comping" effect. → [[Chord Melody Arranging is Miserable (Until You Do It This Way)]] — Sound Guitar Lessons With Jared, [Chord Melody Arranging is Miserable (Until You Do It This Way)](https://www.youtube.com/watch?v=vwpRSw5HP1Y)
+**Demonstrated on "What Is This Thing Called Love"**
+- Rootless dim7 as C7♭9 and rootless G7alt (guide tones non-optional; root and extension interchangeable). See [[Guide Tones]], [[Diminished Chords]], [[Altered Chords]].
+- A one-note half-step link between a half-diminished ii shape and its rootless V7♭9, like piano left-hand comping.
+- → [[Chord Melody Arranging is Miserable (Until You Do It This Way)]] — Sound Guitar Lessons With Jared, [Chord Melody Arranging is Miserable (Until You Do It This Way)](https://www.youtube.com/watch?v=vwpRSw5HP1Y)
 
 ## Related
 [[Diatonic Modes]] (the mode formulas this drill runs) · [[Chord Voicings]] (rootless-voicing logic this feeds) · [[Chord Inversions]] · [[Chords by Key]] · [[Guitar Positions]] · [[Reading Notation on Guitar]] · [[Guide Tones]] (non-optional 3rd/7th, interchangeable root/extension) · [[Diminished Chords]] (rootless dim7-as-7♭9 shape) · [[Altered Chords]] (rootless G7alt shapes) · [[Song Practice]] (where this drill gets scheduled as guitar practice) · [[Melodic-Harmonic Blending (Comping While Soloing)]] (the improvised, no-fixed-melody counterpart to this page's arrange-ahead-of-time method) · [[Passing Chords]] · [[Solo Analysis and Concept Extraction]] · [[The Five Pillars of Jazz Guitar Practice]] · [[Classical Guitar Expression & Muting]] · [[Fingerstyle Thumb Independence]] · [[🎵 HOAGY CARMICHAEL - Georgia on My Mind (Guitar)]]

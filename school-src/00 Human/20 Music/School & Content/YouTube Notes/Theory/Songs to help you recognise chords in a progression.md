@@ -18,7 +18,9 @@ tags: [yt-note, music, theory, ear-training, chord-progressions]
 
 ## Synopsis
 
-A song-anchor system (same method as the interval videos, applied to chord function) for recognizing where a chord sits relative to the key by ear — hearing chords as scale-degree functions (I, ii, iii, IV, V, vi, plus several chromatic/borrowed functions) rather than as fixed note names, since a given function (e.g. I–V–vi–IV) sounds recognizably similar regardless of what key it's transposed into. Each example is chosen to start on the tonic chord and move directly to the target function, to isolate that one relationship. Major-key functions only — a minor-key companion video is referenced as planned.
+- A song-anchor system (same method as the interval videos, applied to chord function) for recognizing where a chord sits relative to the key by ear — hearing chords as scale-degree functions (I, ii, iii, IV, V, vi, plus several chromatic/borrowed functions) rather than as fixed note names, since a given function (e.g. I–V–vi–IV) sounds recognizably similar regardless of what key it's transposed into.
+  - Each example is chosen to start on the tonic chord and move directly to the target function, to isolate that one relationship.
+  - Major-key functions only — a minor-key companion video is referenced as planned.
 
 ## Techniques
 

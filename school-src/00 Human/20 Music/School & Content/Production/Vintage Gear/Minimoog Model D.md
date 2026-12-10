@@ -32,7 +32,10 @@ The first compact, performance-ready synthesizer — Moog's modular system hard-
 - Kraftwerk — *Autobahn* (1974): Minimoog as the melodic voice of electronic pop's founding document.
 - Pink Floyd — "Shine On You Crazy Diamond" (1975): the singing Minimoog lead.
 - Genre/era: 70s funk/prog/fusion, then the G-funk whistle-lead lane (portamento saw leads on Dre-era records are Minimoog vocabulary — [[Rap Subgenres]] G-funk card); modern trap/pop still reaches for Model D bass patches → [[BASS Slot]], [[LEAD Slot]].
-- **Paired with a [[Korg MS-20]] for a closing clipped white-noise-style texture timed to cymbal hits.** One synth carries a low layer, the other the noise character; the combined element only fills in when the cymbals come in rather than running continuously. *(general starting point — no specific patch settings given)* → [[Layering and Stacking]] — Charli XCX / A.G. Cook / Finn Keane (Tape Notes), [[TN 185 Charli XCX, A. G. Cook, Finn Keane - Full Video Episode]]
+- **Paired with a [[Korg MS-20]] for a closing clipped white-noise-style texture timed to cymbal hits.**
+  - One synth carries a low layer, the other the noise character; the combined element only fills in when the cymbals come in rather than running continuously.
+  - *(general starting point — no specific patch settings given)*
+  - → [[Layering and Stacking]] — Charli XCX / A.G. Cook / Finn Keane (Tape Notes), [[TN 185 Charli XCX, A. G. Cook, Finn Keane - Full Video Episode]]
 
 ## See also
 [[BASS Slot]] · [[LEAD Slot]] · [[Analog]] · [[kHs Ladder Filter]] · [[Roland Juno-106]] · [[Rap Subgenres]] · [[Sound Selection Guide]] · [[Genres Index]]

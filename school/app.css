@@ -1834,3 +1834,15 @@ nav a.navlink:hover{background:var(--sunk);color:var(--ink);}
 .plc-b{font-weight:700;white-space:nowrap;}
 .plc-m{color:var(--ink-2);white-space:nowrap;}
 .plc-n{color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+
+/* Notes on a phone: give the text the width. A reading fold sat 26px in from the checkbox and
+   inside its own padding, leaving a ~300px column; lists and tables spend less on indents. */
+@media (max-width:640px){
+  .reading{flex-basis:100%;margin-left:0;}
+  .rd-b{padding:12px 12px 14px;}
+  .prose{line-height:1.6;}
+  .prose ul,.prose ol{padding-left:1.1em;}
+  .prose li{margin:.4em 0;}
+  .prose td{padding:6px 8px 6px 0;}
+  .callout{padding:10px 12px;}
+}

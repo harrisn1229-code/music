@@ -20,7 +20,9 @@ briefed: 2026-W31
 
 ## Synopsis
 
-A swing-feel explainer: swing is the offbeat 8th note of each beat pushed later in time, applied first to a melody, then to a whole song. Synthet draws a precise line between swing and triplets — remove the middle note of a triplet and the remaining long-short pattern *is* a swung 8th, but a true triplet always keeps that exact 2:1 spacing while swing is more fluid (light swing vs. heavy swing, anywhere in between) — and separates both from a straight offbeat placement. Ends with the practical side: swing is natural when clapped by hand, but in a DAW needs an explicit swing/groove quantize setting.
+- A swing-feel explainer: swing is the offbeat 8th note of each beat pushed later in time, applied first to a melody, then to a whole song.
+  - Synthet draws a precise line between swing and triplets — remove the middle note of a triplet and the remaining long-short pattern *is* a swung 8th, but a true triplet always keeps that exact 2:1 spacing while swing is more fluid (light swing vs. heavy swing, anywhere in between) — and separates both from a straight offbeat placement.
+  - Ends with the practical side: swing is natural when clapped by hand, but in a DAW needs an explicit swing/groove quantize setting.
 
 ## What's taught
 

@@ -22,7 +22,10 @@ David Bennett defines Lydian as major with a raised 4th degree, explains why it'
 
 ## Techniques
 
-- **The raised 4th is the whole story.** Lydian = major with scale degree 4 raised a half-step, giving a bright/magical/ethereal quality. Natural home in film scoring (Yoda's Theme and the *E.T.* flying theme, both John Williams; *Back to the Future*, Alan Silvestri). Rare full-song pop examples: "Waltz No. 2" (Elliott Smith), "When We Dance" (Sting), "Possibly Maybe" (Björk), "Dancing Days" (Led Zeppelin, Lydian + blues ♭3), "Oceans" (Pearl Jam, shifts between two Lydian keys).
+- **The raised 4th is the whole story.**
+  - Lydian = major with scale degree 4 raised a half-step, giving a bright/magical/ethereal quality.
+  - Natural home in film scoring (Yoda's Theme and the *E.T.* flying theme, both John Williams; *Back to the Future*, Alan Silvestri).
+  - Rare full-song pop examples: "Waltz No. 2" (Elliott Smith), "When We Dance" (Sting), "Possibly Maybe" (Björk), "Dancing Days" (Led Zeppelin, Lydian + blues ♭3), "Oceans" (Pearl Jam, shifts between two Lydian keys).
 - **The i–II vamp** — tonic to a major II chord (only possible in Lydian) is the efficient way to state it in two chords.
 - **Why Lydian is harmonically unstable**: its tritone sits between the root and the raised 4th itself (vs. Ionian's tritone between degrees 4 and 7, which resolves cleanly onto the two most consonant scale tones). A I→V move in Lydian tends to get re-heard as IV→I in the plain major scale a 4th below — which is why almost no song stays in Lydian for its full duration.
 - **Tonic ambiguity, demonstrated mid-song**: "Here Comes My Girl" (Tom Petty) — verse vamps A–B, A reads as tonic (A Lydian); chorus uses the identical notes but E now reads as tonic (A Lydian and E major share every note) — an audible modal shift with no pitch changes. Same device in "Man on the Moon" (R.E.M.), C Lydian verse to G major chorus.

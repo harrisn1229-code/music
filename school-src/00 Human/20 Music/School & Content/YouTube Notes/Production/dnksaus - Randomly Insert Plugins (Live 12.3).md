@@ -20,7 +20,9 @@ briefed: 2026-W31
 
 ## Synopsis
 
-A short spotlight on a free Max for Live device dnksaus built the same day Live 12.3 shipped, after reading that its M4L API now allows inserting stock devices into a chain programmatically. The device spawns a random stock Ableton device into the chain on a keymapped shortcut, with a configurable exclude-list, insertion position (left/right/last of the selected device), no-repeat-until-exhausted behavior, and support for custom default presets per device (so a randomly-spawned Vocoder loads *your* preferred starting preset, not its factory default). The creative case for random device insertion is framed explicitly via Ableton-community figure Chuck Sutton's creative-block exercise: spawn three random devices and sculpt something out of them across five notes — a constraint-based way to escape habitual effect choices and rediscover under-used stock devices (Cabinet is called out specifically).
+- A short spotlight on a free Max for Live device dnksaus built the same day Live 12.3 shipped, after reading that its M4L API now allows inserting stock devices into a chain programmatically.
+  - The device spawns a random stock Ableton device into the chain on a keymapped shortcut, with a configurable exclude-list, insertion position (left/right/last of the selected device), no-repeat-until-exhausted behavior, and support for custom default presets per device (so a randomly-spawned Vocoder loads *your* preferred starting preset, not its factory default).
+  - The creative case for random device insertion is framed explicitly via Ableton-community figure Chuck Sutton's creative-block exercise: spawn three random devices and sculpt something out of them across five notes — a constraint-based way to escape habitual effect choices and rediscover under-used stock devices (Cabinet is called out specifically).
 
 ## Techniques
 

@@ -10,11 +10,15 @@ tags: [chain, guitar, bass, style, sampling, vintage, 60s, beatles]
 
 # Beatles Psych-Rock Sample Chain
 
-**Reference/vibe:** a full period-accurate psych-rock "sample" built from scratch (not sourced from a real record) — a Fender Stratocaster guitar and a Höfner violin-bass replica processed to sound like a genuine 1960s/70s recording, using real research into the actual gear the Beatles and their contemporaries used rather than a generic "vintage" preset. Reverse-engineered from a loner (YouTube) breakdown, [these 1960's production secrets will change the way you make samples!?](https://www.youtube.com/watch?v=Ngz_fZraTP4). Nate owns the two lead instruments this chain is built around: [[Fender Stratocaster]] and [[Hofner B-Bass H-Series]].
+- **Reference/vibe:** a full period-accurate psych-rock "sample" built from scratch (not sourced from a real record)
+- a Fender Stratocaster guitar and a Höfner violin-bass replica processed to sound like a genuine 1960s/70s recording, using real research into the actual gear the Beatles and their contemporaries used rather than a generic "vintage" preset.
+- Reverse-engineered from a loner (YouTube) breakdown, [these 1960's production secrets will change the way you make samples!?](https://www.youtube.com/watch?v=Ngz_fZraTP4).
+- Nate owns the two lead instruments this chain is built around: [[Fender Stratocaster]] and [[Hofner B-Bass H-Series]].
 
 ## Chain overview
 
-Two parallel instrument chains (guitar, bass) built on real-gear research, finished with hard L/R panning to opposite sides so the two elements "fill both sides" of the stereo field rather than competing for the same space — the video's own stated first lesson from studying the era.
+- Two parallel instrument chains (guitar, bass) built on real-gear research, finished with hard L/R panning to opposite sides so the two elements "fill both sides" of the stereo field rather than competing for the same space
+- The video's own stated first lesson from studying the era.
 
 ## Guitar chain
 
@@ -22,7 +26,8 @@ Two parallel instrument chains (guitar, bass) built on real-gear research, finis
 - Owned equivalent: [[Morgan Amps Suite]]. Source video used Stark (Klevgrand, unowned — see [[Plugin Wishlist]]): "British Guitar A1" amp model, voiced to Drive, "Wide Large" cabinet preset, **built-in reverb turned OFF** (a dedicated reverb stage handles that later in the chain).
 
 ### 2. Vibrato pedal
-- The pedal, not the amp, is called out as the more important element for the psychedelic character. Owned equivalent: [[Modulation]] (Ableton [[Chorus-Ensemble]] / [[kHs Chorus]] in a slow, shallow vibrato-style setting — no dedicated stock vibrato pedal; a slow LFO-driven pitch wobble is the general substitute).
+- The pedal, not the amp, is called out as the more important element for the psychedelic character.
+  - Owned equivalent: [[Modulation]] (Ableton [[Chorus-Ensemble]] / [[kHs Chorus]] in a slow, shallow vibrato-style setting — no dedicated stock vibrato pedal; a slow LFO-driven pitch wobble is the general substitute).
 
 ### 3. Artificial Double Tracking (width)
 - Waves Real ADT in the source (unowned, see [[Plugin Wishlist]]) — a guitar-widening use case for ADT, distinct from ADT's usual vocal role. Owned equivalent: [[Doubler2]] or [[MicroShift]], see [[Artificial Double Tracking (ADT)]] for settings.
@@ -37,7 +42,8 @@ Two parallel instrument chains (guitar, bass) built on real-gear research, finis
 - "Just to tighten the sound up" — general starting point, no exact ratio/threshold given. Owned: [[Glue Compressor]] or [[API-2500]].
 
 ### 7. Vintage-mic emulation
-- Waves King's Microphones, "King George V" model, 3rd preset — explicitly to compensate for period mic quality, not for character alone. No owned direct equivalent; closest is [[UAD Century Tube Channel Strip]] or [[UAD Neve 1073]] driven for coloration ahead of an EQ roll-off (see stage 8).
+- Waves King's Microphones, "King George V" model, 3rd preset — explicitly to compensate for period mic quality, not for character alone.
+  - No owned direct equivalent; closest is [[UAD Century Tube Channel Strip]] or [[UAD Neve 1073]] driven for coloration ahead of an EQ roll-off (see stage 8).
 
 ### 8. Finishing EQ
 - Cut the low end, boost some of the highs. Owned: [[EQ Eight]].
@@ -48,7 +54,9 @@ Two parallel instrument chains (guitar, bass) built on real-gear research, finis
 ## Bass chain
 
 ### 1. Instrument
-- Höfner 500/1 violin bass. Owned real instrument: [[Hofner B-Bass H-Series]] — DI or mic'd through [[Fender Blues Junior]] per its own note. Source video used a plugin replica ("Moto Bass," near-certainly IK Multimedia MODO Bass — unowned, see [[Plugin Wishlist]]) since a hardware Höfner wasn't tracked live for this build.
+- Höfner 500/1 violin bass.
+  - Owned real instrument: [[Hofner B-Bass H-Series]] — DI or mic'd through [[Fender Blues Junior]] per its own note.
+  - Source video used a plugin replica ("Moto Bass," near-certainly IK Multimedia MODO Bass — unowned, see [[Plugin Wishlist]]) since a hardware Höfner wasn't tracked live for this build.
 
 ### 2. Play style
 - Finger-picking, muted 100% — the damped/muted setting is what reads as period-correct (short, thumpy McCartney decay, not a ringing sustain).
@@ -63,7 +71,8 @@ Two parallel instrument chains (guitar, bass) built on real-gear research, finis
 - Applying a ~100 Hz high-pass (matching the natural roll-off of many period microphones) to the bass specifically was singled out as giving "so much more of a natural feel" — a general lesson worth applying beyond just this chain. → [[EQ]], [[Vintage Gear Worklist]].
 
 ### 6. Pan (opposite the guitar)
-- Panned opposite the guitar for the "fill both sides" effect — kept closer to center in practice on a real mix (bass, unlike the guitar, usually needs to stay mono-safe/centered for low-end translation — see [[Width and Stereo]]'s low-end-mono rule), but the source video panned it as part of the same wide-stereo demo.
+- Panned opposite the guitar for the "fill both sides" effect
+  - Kept closer to center in practice on a real mix (bass, unlike the guitar, usually needs to stay mono-safe/centered for low-end translation — see [[Width and Stereo]]'s low-end-mono rule), but the source video panned it as part of the same wide-stereo demo.
 
 ## Arrangement
 

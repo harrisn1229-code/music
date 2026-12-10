@@ -20,7 +20,10 @@ briefed: backlog
 
 ## Synopsis
 
-A short Aulart masterclass sneak-peek where electronic producer Henry Saiz walks through how he built the backing-vocal layer on one of his tracks. The core idea: instead of recording sung harmonies, he keeps the **lead vocal deliberately clean and minimally processed** (light multiband compression, a touch of delay/reverb) and generates the **harmony layer synthetically** — routing a MIDI chord track through a vocoder into a vocal synthesizer plugin (**Neptune**, in Reason) so the vocoder's carrier plays whatever chord/melody the MIDI track feeds it, using the lead vocal as the modulator. He plays the demo with and without the Neptune layer so the contribution is audible. He mentions using Reason mostly for its effects bundle (specifically Neptune) rather than as his main sequencer.
+- A short Aulart masterclass sneak-peek where electronic producer Henry Saiz walks through how he built the backing-vocal layer on one of his tracks.
+  - The core idea: instead of recording sung harmonies, he keeps the **lead vocal deliberately clean and minimally processed** (light multiband compression, a touch of delay/reverb) and generates the **harmony layer synthetically** — routing a MIDI chord track through a vocoder into a vocal synthesizer plugin (**Neptune**, in Reason) so the vocoder's carrier plays whatever chord/melody the MIDI track feeds it, using the lead vocal as the modulator.
+  - He plays the demo with and without the Neptune layer so the contribution is audible.
+  - He mentions using Reason mostly for its effects bundle (specifically Neptune) rather than as his main sequencer.
 
 ## Techniques
 

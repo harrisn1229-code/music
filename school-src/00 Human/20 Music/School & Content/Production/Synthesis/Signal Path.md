@@ -7,7 +7,9 @@ created: 2026-08-03
 
 # Signal Path
 
-The single most load-bearing fact in synthesis, and the one the placement found missing (SYN-11, blank). Every subtractive synth you own is the same three blocks in the same order. Learn this and every synth stops being a wall of knobs and becomes the same instrument with a different skin.
+- The single most load-bearing fact in synthesis, and the one the placement found missing (SYN-11, blank).
+- Every subtractive synth you own is the same three blocks in the same order.
+- Learn this and every synth stops being a wall of knobs and becomes the same instrument with a different skin.
 
 **Oscillator → Filter → Amplifier.**
 
@@ -38,7 +40,9 @@ This is the half that makes it a synth rather than a tone generator. Envelopes a
              (pitch)      (cutoff)       (level)
 ```
 
-- **The amp envelope is mandatory.** Without it nothing sounds at all — a VCA at zero is silence. This is why every synth has an ADSR wired to the amp by default and why "why can't I hear anything" is almost always a dead amp envelope.
+- **The amp envelope is mandatory.**
+  - Without it nothing sounds at all — a VCA at zero is silence.
+  - This is why every synth has an ADSR wired to the amp by default and why "why can't I hear anything" is almost always a dead amp envelope.
 - **The filter envelope is where the character lives.** A second envelope on cutoff, with an *envelope amount* control, is what produces the bright-then-dark snap of a pluck, the slow open of a pad, the wub of a bass.
 - **LFOs go anywhere.** On pitch → vibrato. On filter cutoff → movement. On amp → tremolo. On pulse width → the classic chorusy thickening. On wavetable position → morphing timbre.
 
@@ -63,7 +67,11 @@ The blocks are in that order for a reason, and reversing them in your head cause
 
 **Filter before amp** means the filter shapes tone while the note is still at full level, and the amp then shapes the *result*. If the amp came first, a fast amp decay would leave the filter nothing to work on.
 
-**The filter is subtractive** — it can only remove what the oscillator generated. A sine wave has one harmonic; no filter can make it brighter, because there's nothing above the fundamental to let through. This is why patches start from saws and squares: you can't carve what isn't there. It's also the core limitation that [[FM Synthesis]] exists to escape.
+- **The filter is subtractive**
+  - It can only remove what the oscillator generated.
+  - A sine wave has one harmonic; no filter can make it brighter, because there's nothing above the fundamental to let through.
+  - This is why patches start from saws and squares: you can't carve what isn't there.
+  - It's also the core limitation that [[FM Synthesis]] exists to escape.
 
 ## What this unlocks
 

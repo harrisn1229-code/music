@@ -19,7 +19,8 @@ tags: [yt-note, music, arrangement, composition, intro]
 
 ## Synopsis
 
-A focused intro-writing lesson: reserve roughly 16 bars for the calmest, least-intense elements of the track's overall palette, treat the choice experimentally (test an element, swap it if it doesn't actually fit rather than forcing it to stay), ease elements in gradually rather than all at once, build intensity steadily toward the drop, and drop one unexpected, unfamiliar texture right before the payoff for a last beat of intrigue. Complements the more detailed tiered-energy-clip material already in the vault with a sharper focus specifically on how to choose and sequence intro material.
+- A focused intro-writing lesson: reserve roughly 16 bars for the calmest, least-intense elements of the track's overall palette, treat the choice experimentally (test an element, swap it if it doesn't actually fit rather than forcing it to stay), ease elements in gradually rather than all at once, build intensity steadily toward the drop, and drop one unexpected, unfamiliar texture right before the payoff for a last beat of intrigue.
+  - Complements the more detailed tiered-energy-clip material already in the vault with a sharper focus specifically on how to choose and sequence intro material.
 
 ## Techniques
 

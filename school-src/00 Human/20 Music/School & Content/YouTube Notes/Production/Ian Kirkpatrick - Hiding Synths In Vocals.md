@@ -21,7 +21,9 @@ briefed: backlog
 
 ## Synopsis
 
-30-second clip of Ian's current obsession: **hiding synths behind vocals** to make a single word stand out. He wanted one word to pop; his first instinct was a reverb throw, but instead he put a **synth playing the same note behind the word, mixed loud enough to feel but low enough that "you don't even know."** The signature move behind a lot of his pop candy.
+- 30-second clip of Ian's current obsession: **hiding synths behind vocals** to make a single word stand out.
+  - He wanted one word to pop; his first instinct was a reverb throw, but instead he put a **synth playing the same note behind the word, mixed loud enough to feel but low enough that "you don't even know."**
+  - The signature move behind a lot of his pop candy.
 
 ## Techniques
 

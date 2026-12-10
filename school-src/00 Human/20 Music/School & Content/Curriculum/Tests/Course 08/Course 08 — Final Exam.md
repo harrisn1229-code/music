@@ -150,7 +150,10 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q5.** **It agrees with the harmony on every downbeat, so nothing is ever in tension**
 > *Rubric (5):* says landing on the root confirms the chord rather than creating anything unresolved (2) · says with no tension anywhere there is nothing for the line to resolve, so it reads as the harmony restated (1) · says to retarget the strong-beat landings onto 3rds, 7ths and 9ths (2)
-> This is the single most common reason a melody sounds boring, and it survives every other fix because it doesn't look like a mistake — each note is correct, in key, and consonant. The problem is that correctness on every downbeat leaves the line with nothing to say. An arpeggio and a melody can be built from identical pitches; what separates them is whether the strong beats confirm the chord or argue with it. Move the landings onto the 3rd, the 7th and the 9th and the same notes start to read as a line, because each strong beat now carries something that has to go somewhere.
+> **Most common reason a melody is boring:** it doesn't look like a mistake. Every note is correct, in key and consonant.
+> **The problem:** correctness on every downbeat leaves the line nothing to say.
+> **Arpeggio vs melody:** same pitches. The difference is whether strong beats confirm the chord or argue with it.
+> **Fix:** move landings onto the 3rd, 7th and 9th, so each strong beat carries something that has to go somewhere.
 >
 > **Q6.** **Over changes the harmony supplies it · over a static loop the melody must generate its own**
 > Over changes you can hold one note and let the chords recontextualize it. Over a loop that doesn't happen, so the movement has to come from rhythm, contour and phrasing.
@@ -175,7 +178,13 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q13.** **Sparse, high, short and rhythmically distinct — contrast is doing most of the work**
 > *Rubric (5):* makes the hook contrast with the verse — sparser, higher, simpler (2) · keeps it short enough to hold after one pass and brings it back (1) · gives it a distinct rhythm that survives being tapped, and a singable range with a clear contour (2)
-> Against a busy, low, dense verse almost every decision is decided by contrast. Take the register up, because the verse has established a floor and the lift is free intensity. Take the density down, because a sparse figure after a crowded one lands harder than a denser one could. Keep it to a couple of bars so it can repeat inside the section rather than being heard once. Give it a rhythm that isn't the verse's rhythm — something with a rest in it, or a syncopation the verse never used, so that tapping it out would still identify the song. Then keep the range singable and the contour a clear arc, because a hook that can't be sung back isn't one. Simplicity is not a compromise here; the hook is the part that has to survive being remembered badly.
+> **Contrast decides everything:**
+> **Register up:** the verse set a floor, so the lift is free intensity.
+> **Density down:** a sparse figure after a crowded one lands harder.
+> **Length:** a couple of bars, so it repeats inside the section.
+> **Rhythm:** not the verse's. Include a rest or a syncopation the verse never used.
+> **Singable range, clear arc:** a hook that can't be sung back isn't one.
+> **Simple on purpose:** the hook must survive being remembered badly.
 >
 > **Q14.** **Change the rhythm · widen it · move where it sits against the chord · add space**
 > After those: displace the phrase off the downbeat, and reharmonize underneath it — the same melody over different chords means something entirely different.
@@ -185,6 +194,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q16.** **Rhythm first, then widen, then retarget the landings — stop at whichever one solves it**
 > *Rubric (5):* runs the three in the right order and stops at the first that works (1) · ties widening to Lesson 1's contour and range material, naming a leap or a higher top note (2) · ties retargeting to Lesson 2's landing notes, naming 9ths and 7ths in place of roots and 5ths (2)
-> Step one draws on Lesson 1 only indirectly and on nothing else: rewrite the rhythm alone, displacing notes off the beat, varying the note values, cutting a rest into a line that currently runs straight through. Play it back before changing a single pitch, because this is the fix that resolves most dull melodies and it costs the least. Step two is Lesson 1's material — contour and range. The line is probably orbiting three notes inside a band it never leaves, so add a real leap and push the top note above anything it has reached, which gives the arc a peak it didn't have. Step three is Lesson 2's — the landing notes. Find where each phrase comes to rest and move those landings off the root and the 5th onto 9ths and 7ths, so the strong beats stop agreeing with the harmony. Working in that order matters more than the individual moves, because each one is cheaper than the one after it and the first is the one most likely to be the actual problem.
+> **Step 1, rhythm only:** displace notes off the beat, vary note values, cut a rest into a line that runs straight through. Play it back before changing any pitch. This fixes most dull melodies and costs least.
+> **Step 2, contour and range (Lesson 1):** the line probably orbits three notes in a narrow band. Add a real leap and push the top note above anything reached so far.
+> **Step 3, landing notes (Lesson 2):** move phrase landings off the root and 5th onto 9ths and 7ths.
+> **Why the order matters:** each step is cheaper than the next, and the first is the most likely real problem.
 
 ## ✅ End of test

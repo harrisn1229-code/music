@@ -12,11 +12,13 @@ lesson: 1
 **Q.** Name the notes of A natural minor. What's the parallel-view formula?
 
 > [!question]- Answer
-> **A B C D E F G** — the white notes from A. Parallel view: **major with ♭3, ♭6 and ♭7**.
+> **A B C D E F G** — the white notes from A.
+>
+> Parallel view: **major with ♭3, ♭6, ♭7**.
 
 ## Why it matters
 
-Two ways in: derivative (same notes as C major, different tonic) and parallel (alter the major from the same root). The parallel formula is the one that lets you spell it from *any* root.
+- Derivative view: same notes as C major, different tonic. Parallel view (alter the major from the same root) lets you spell it from *any* root.
 
 ## Drill
 

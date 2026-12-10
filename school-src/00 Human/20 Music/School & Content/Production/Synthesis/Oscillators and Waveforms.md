@@ -9,7 +9,8 @@ created: 2026-08-03
 
 The first block in the [[Signal Path]]. The oscillator generates the raw tone; everything downstream can only shape what it produces.
 
-**The governing rule: a subtractive filter can only remove harmonics. It can never add them.** So the waveform you start on sets the ceiling on how bright the patch can ever be. Start on a sine and no amount of filter tweaking will give you a lead.
+- **The governing rule: a subtractive filter can only remove harmonics. It can never add them.** So the waveform you start on sets the ceiling on how bright the patch can ever be.
+- Start on a sine and no amount of filter tweaking will give you a lead.
 
 ## The four basic waveforms
 
@@ -28,7 +29,10 @@ The square-vs-saw difference is worth hearing rather than reading: square omits 
 
 A square wave is a pulse at exactly 50% width. Move that width away from 50% and the harmonic content changes — thinner, more nasal as it narrows.
 
-**Pulse width modulation (PWM)** — a slow [[LFOs and Modulation|LFO]] on pulse width — is one of the oldest and best thickening tricks in synthesis. It makes a single oscillator sound like several slightly detuned ones without the CPU cost or the phase issues. The classic string-machine and Juno pad sound is PWM.
+- **Pulse width modulation (PWM)**
+  - a slow [[LFOs and Modulation|LFO]] on pulse width — is one of the oldest and best thickening tricks in synthesis.
+  - It makes a single oscillator sound like several slightly detuned ones without the CPU cost or the phase issues.
+  - The classic string-machine and Juno pad sound is PWM.
 
 ## Stacking oscillators
 
@@ -38,7 +42,10 @@ Most patches use more than one source, summed before the filter.
 - **An octave apart** — adds weight below or sparkle above without muddying.
 - **A fifth apart** — instant power-chord character. Locks the patch to one harmonic function, so use deliberately.
 - **Sub oscillator** — usually a sine or square one or two octaves down, dedicated to low-end weight. Keep it clean: no detune, no drive. In a mix the sub is doing a job the ear reads as *level*, not *tone*.
-- **Noise** — not a pitched oscillator at all. White noise is flat across the spectrum; pink noise falls off with frequency. A short burst of filtered noise on the attack is what gives a patch its "breath" or its pick attack, and it's the cheapest way to make a synth sound less synthetic.
+- **Noise**
+  - Not a pitched oscillator at all.
+  - White noise is flat across the spectrum; pink noise falls off with frequency.
+  - A short burst of filtered noise on the attack is what gives a patch its "breath" or its pick attack, and it's the cheapest way to make a synth sound less synthetic.
 
 ## Phase and retrigger
 
@@ -69,9 +76,30 @@ On [[Analog]], listen to all four waveforms through a wide-open filter, then clo
 
 ## From videos
 
-- **PWM depth must scale DOWN for low-frequency material and can go much heavier on high-frequency material — the same modulation amount reads as rich/chorusy up high but "squirrely"/out of tune down low.** From a Jupiter-8 recreation of The Weeknd's "Blinding Lights" lead: check register before committing to a PWM depth setting, and back it off specifically on bass-register parts. Instrument choice (poly vs. mono) was decided by listening for note-to-note RING/overlap on the reference rather than guessing — sustained ring between overlapping notes ruled out a monophonic synth outright. → [[Layering and Stacking]] — Anthony Marinelli, [[How To Program The Synth Lead From The Weeknds Blinding Lights]]
-- **A square wave can stand in for a "sine-like" tone when the reference itself wasn't a pure sine either — its odd-order harmonics decay perceptually fast enough to read close to a sine while adding a touch of character a literal sine oscillator would lack.** From the Thriller theremin patch: vintage electronics of the reference era couldn't generate a perfect sine and had no filtering to clean one up, so a slightly-imperfect square wave was the historically accurate choice, not a workaround. Worth trying whenever a "should be a sine" patch sounds too clean/sterile against a real-world or period reference. → [[LFOs and Modulation]] — Anthony Marinelli, [[How I Programmed the Theremin Sound On Thriller]]
-- **For synth bass specifically, start on a square wave, not a saw — square gives more focused fundamental with just enough odd-harmonic edge to cut through; a pure sine alone is too boomy to articulate a moving line.** Square skips even harmonics (fundamental, 3rd, 5th, 7th...) so more of its energy concentrates in the fundamental than a saw's full harmonic series does — reads rounder/fatter low-end and thinner/more nasal as pulse width narrows off 50%, consistent with this page's own pulse-width section. If a square still isn't fat enough, add PWM (below) before reaching for a second oscillator. → [[Bass Design]] — Anthony Marinelli, [[10 Tips For Synth Bass]]
-- **Pulse-width modulation from the note's own envelope, not just an LFO, thickens a mono bass oscillator without phasing.** The standard PWM entry uses a slow LFO (documented above); an alternative worth having in the toolkit — route the amp/filter envelope itself (a decay-shaped ramp) into pulse-width instead, so the width changes as the note evolves rather than cycling independently. Reads like "almost two oscillators" (a moving, chorus-like texture) while staying a single, perfectly in-tune source — no detune/phase-cancellation risk since there's only one oscillator. A slow sine LFO into PW gets the same chorusing effect and can be tempo-synced for a rhythmic width-pump. → [[LFOs and Modulation]], [[Envelopes and ADSR]] — Anthony Marinelli, [[10 Tips For Synth Bass]]
-- **A cheap "pipe organ" texture from pure oscillator stacking: layer several octave-related pitches from the same note (sub-octave, unison, an octave up, a further fifth/octave above that — the classic 16'/8'/4'/2' organ-stop ratios), detune them very slightly, and add chorus.** No filter trickery or special waveform needed — the organ-like character comes entirely from stacking harmonically-related octave/fifth intervals of the same note and letting slight detune + chorus do the "breathing" the ear associates with a real organ or string machine. On a synth with multiple detunable oscillators/unison voices (any owned poly synth), this is a direct application of this page's own octave/fifth-stacking guidance above — the addition here is the specific 16'/8'/4'/2' organ-stop ratio and the detune+chorus finish. → [[Voice Architecture]] — Anthony Marinelli & Rob Rosen, [[Rob Rosen Reveals His Ultimate Synth Collection]]
-- **Blend in a sine wave from the SAME oscillator, underneath its main waveform (saw or square), for extra low-end weight with zero tuning/phasing risk — the Yamaha CS-80 trick.** Some synths (the CS-series specifically; on gear without it, use a second oscillator's sine — see the anti-phasing bullet on [[Voice Architecture]]) let you tap a sine-wave output from the same oscillator generating the main waveform and mix it back in. Because it's the same source, it's automatically in tune and phase-locked — pure added fundamental with no risk of the two-oscillator phase cancellation this page's stacking section otherwise carries. The sine alone is too boomy/undefined to carry a line (no articulation), so it's always a *blend under* the main waveform, not a replacement — dial the ratio until the bass reads full on low notes without losing definition on the line. → [[Bass Design]] — Anthony Marinelli, [[10 Tips For Synth Bass]]
+- **PWM depth must scale DOWN for low-frequency material and can go much heavier on high-frequency material — the same modulation amount reads as rich/chorusy up high but "squirrely"/out of tune down low.**
+  - From a Jupiter-8 recreation of The Weeknd's "Blinding Lights" lead: check register before committing to a PWM depth setting, and back it off specifically on bass-register parts.
+  - Instrument choice (poly vs. mono) was decided by listening for note-to-note RING/overlap on the reference rather than guessing — sustained ring between overlapping notes ruled out a monophonic synth outright.
+  - → [[Layering and Stacking]] — Anthony Marinelli, [[How To Program The Synth Lead From The Weeknds Blinding Lights]]
+- **A square wave can stand in for a "sine-like" tone when the reference itself wasn't a pure sine either — its odd-order harmonics decay perceptually fast enough to read close to a sine while adding a touch of character a literal sine oscillator would lack.**
+  - From the Thriller theremin patch: vintage electronics of the reference era couldn't generate a perfect sine and had no filtering to clean one up, so a slightly-imperfect square wave was the historically accurate choice, not a workaround.
+  - Worth trying whenever a "should be a sine" patch sounds too clean/sterile against a real-world or period reference.
+  - → [[LFOs and Modulation]] — Anthony Marinelli, [[How I Programmed the Theremin Sound On Thriller]]
+- **For synth bass specifically, start on a square wave, not a saw — square gives more focused fundamental with just enough odd-harmonic edge to cut through; a pure sine alone is too boomy to articulate a moving line.**
+  - Square skips even harmonics (fundamental, 3rd, 5th, 7th...) so more of its energy concentrates in the fundamental than a saw's full harmonic series does — reads rounder/fatter low-end and thinner/more nasal as pulse width narrows off 50%, consistent with this page's own pulse-width section.
+  - If a square still isn't fat enough, add PWM (below) before reaching for a second oscillator.
+  - → [[Bass Design]] — Anthony Marinelli, [[10 Tips For Synth Bass]]
+- **Pulse-width modulation from the note's own envelope, not just an LFO, thickens a mono bass oscillator without phasing.**
+  - The standard PWM entry uses a slow LFO (documented above)
+  - An alternative worth having in the toolkit — route the amp/filter envelope itself (a decay-shaped ramp) into pulse-width instead, so the width changes as the note evolves rather than cycling independently.
+  - Reads like "almost two oscillators" (a moving, chorus-like texture) while staying a single, perfectly in-tune source — no detune/phase-cancellation risk since there's only one oscillator.
+  - A slow sine LFO into PW gets the same chorusing effect and can be tempo-synced for a rhythmic width-pump.
+  - → [[LFOs and Modulation]], [[Envelopes and ADSR]] — Anthony Marinelli, [[10 Tips For Synth Bass]]
+- **A cheap "pipe organ" texture from pure oscillator stacking: layer several octave-related pitches from the same note (sub-octave, unison, an octave up, a further fifth/octave above that — the classic 16'/8'/4'/2' organ-stop ratios), detune them very slightly, and add chorus.**
+  - No filter trickery or special waveform needed — the organ-like character comes entirely from stacking harmonically-related octave/fifth intervals of the same note and letting slight detune + chorus do the "breathing" the ear associates with a real organ or string machine.
+  - On a synth with multiple detunable oscillators/unison voices (any owned poly synth), this is a direct application of this page's own octave/fifth-stacking guidance above — the addition here is the specific 16'/8'/4'/2' organ-stop ratio and the detune+chorus finish.
+  - → [[Voice Architecture]] — Anthony Marinelli & Rob Rosen, [[Rob Rosen Reveals His Ultimate Synth Collection]]
+- **Blend in a sine wave from the SAME oscillator, underneath its main waveform (saw or square), for extra low-end weight with zero tuning/phasing risk — the Yamaha CS-80 trick.**
+  - Some synths (the CS-series specifically; on gear without it, use a second oscillator's sine — see the anti-phasing bullet on [[Voice Architecture]]) let you tap a sine-wave output from the same oscillator generating the main waveform and mix it back in.
+  - Because it's the same source, it's automatically in tune and phase-locked — pure added fundamental with no risk of the two-oscillator phase cancellation this page's stacking section otherwise carries.
+  - The sine alone is too boomy/undefined to carry a line (no articulation), so it's always a *blend under* the main waveform, not a replacement — dial the ratio until the bass reads full on low notes without losing definition on the line.
+  - → [[Bass Design]] — Anthony Marinelli, [[10 Tips For Synth Bass]]

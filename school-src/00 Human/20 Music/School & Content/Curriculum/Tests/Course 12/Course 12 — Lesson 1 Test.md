@@ -106,7 +106,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q3.** **No amount of subtractive variation on one loop sustains a song — a second loop is unavoidable**
 > *Rubric (5):* says subtraction alone won't carry a full song, so a genuinely second loop becomes necessary (2) · says most attempts at that second loop will be discardable (2) · says the discards are the cost of the method rather than evidence it's failing (1)
-> The ceiling is worth stating plainly because the alternative is discovering it halfway through a project and concluding you've lost the ability to write. Scheduled absence buys a lot — enough to turn eight bars into a couple of minutes — but a song needs somewhere else to go, and eventually that means writing material that didn't exist. Most of what you write at that point will not survive. Expecting the mediocre attempts is part of the technique: you're not auditioning yourself, you're generating candidates, and the ratio is supposed to be bad. The failure mode isn't writing four B sections that don't work, it's stopping after the first one and calling the whole loop dead.
+> **The ceiling:** scheduled absence turns eight bars into a couple of minutes, but a song eventually needs material that didn't exist.
+> **Most of what you write then won't survive.** That is part of the technique. You are generating candidates, and the ratio is supposed to be bad.
+> **The failure mode** isn't four B sections that don't work. It is stopping after the first and calling the loop dead.
 >
 > **Q4.** **Duplicate the drums and strip everything else · write a complementary part · test the return**
 > Bass, keys and melody all come out in step one, so the B section is written over the groove that's already working rather than against a blank clip.
@@ -128,6 +130,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q10.** **Audit the chords already used, then open the bridge on a diatonic one the song never played**
 > *Rubric (5):* describes auditing the chords already used across verse and chorus (1) · says to identify the diatonic chords the song has never played (2) · says to open the bridge on one of those, since its arrival alone signals somewhere new (2)
-> In practice it's a five-minute job on a song you've already written. Go through the verse and the chorus and write down every chord that appears — say the song has used the I, the ii, the iii, the V and the vi and has never once played the IV. That unused chord is a resource the song has been saving without meaning to, because the listener has heard everything else in this context and not that. Open the bridge on it and the section announces itself before a single instrument changes. It costs nothing because it requires no new sound, no new tempo and no modulation plan — the chord is already diatonic, so it can't clash, and the effect lands on the first beat of the section rather than waiting for an arrangement change to arrive.
+> **Five-minute job** on a finished song: write down every chord in the verse and chorus. Say it used I, ii, iii, V, vi and never **IV**.
+> **The unused chord** is a resource the song has been saving. The listener hasn't heard it in this context.
+> **Open the bridge on it** and the section announces itself before any instrument changes.
+> **Costs nothing:** no new sound, tempo or modulation plan. It is diatonic, so it can't clash, and it lands on the first beat of the section.
 
 ## ✅ End of test

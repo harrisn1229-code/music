@@ -11,7 +11,9 @@ What actually defines a woodwind, the four families that make up an orchestral s
 
 ## What makes an instrument a woodwind
 
-Every woodwind makes its sound by **splitting or vibrating blown air against some sort of edge**. That air travels down a pipe, and **the length of the pipe sets the pitch** — keys and holes work by effectively changing that length. The mechanism is shared with brass only in the "air down a pipe" half; the edge is what makes it a woodwind (see the brass comparison below).
+- Every woodwind makes its sound by **splitting or vibrating blown air against some sort of edge**.
+- That air travels down a pipe, and **the length of the pipe sets the pitch** — keys and holes work by effectively changing that length.
+- The mechanism is shared with brass only in the "air down a pipe" half; the edge is what makes it a woodwind (see the brass comparison below).
 
 **Four different edge types, and they're what split the family up:**
 
@@ -40,7 +42,10 @@ The section is built from **four types of player: flutes, oboes, clarinets, bass
 
 ## Range: the bottom is fixed, the top is not
 
-The **bottom note of a woodwind's range is non-negotiable** — it's set by the full length of the pipework. The **top of the range is flexible**, and the trade is quality: the higher you push, the less pleasant and less usable the note becomes. So each instrument has a practical ceiling you don't want to venture far past, rather than a hard one. (Compare [[Brass Section Arranging]], where the ceiling is flexible for the different reason of trained embouchure control.)
+- The **bottom note of a woodwind's range is non-negotiable** — it's set by the full length of the pipework.
+- The **top of the range is flexible**, and the trade is quality: the higher you push, the less pleasant and less usable the note becomes.
+- So each instrument has a practical ceiling you don't want to venture far past, rather than a hard one.
+- (Compare [[Brass Section Arranging]], where the ceiling is flexible for the different reason of trained embouchure control.)
 
 ## Woodwind vs. brass — the one distinct difference
 
@@ -85,7 +90,10 @@ The video's cheat sheet before its guess-the-instrument quiz — useful as timbr
 
 ## From videos
 
-- **The full framework above** — the edge-vibration definition and the four edge types (single reed, double reed, blown-across hole, fipple), the four orchestral families plus the doubling/auxiliary system (piccolo, cor anglais, contrabassoon) worked through Bartók's *Dance Suite*, the fixed-bottom/flexible-top range rule, the woodwind-vs-brass lip-vs-edge distinction, the transposing-instrument convention with the E♭ clarinet D-major→B-major worked example, and the eight-instrument timbre cheat sheet — third installment of the orchestra crash-course series (strings, then brass, then woodwinds). Includes the pinned on-screen correction to the saxophone transposition intervals. → [[String Section Arranging]], [[Brass Section Arranging]] — David Bennett Music Theory, [[Beginner's guide to WOODWIND instruments]]
+- **The full framework above**
+  - The edge-vibration definition and the four edge types (single reed, double reed, blown-across hole, fipple), the four orchestral families plus the doubling/auxiliary system (piccolo, cor anglais, contrabassoon) worked through Bartók's *Dance Suite*, the fixed-bottom/flexible-top range rule, the woodwind-vs-brass lip-vs-edge distinction, the transposing-instrument convention with the E♭ clarinet D-major→B-major worked example, and the eight-instrument timbre cheat sheet — third installment of the orchestra crash-course series (strings, then brass, then woodwinds).
+  - Includes the pinned on-screen correction to the saxophone transposition intervals.
+  - → [[String Section Arranging]], [[Brass Section Arranging]] — David Bennett Music Theory, [[Beginner's guide to WOODWIND instruments]]
 
 ## Related
 

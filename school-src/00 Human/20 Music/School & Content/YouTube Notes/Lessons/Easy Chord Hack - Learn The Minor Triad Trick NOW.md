@@ -18,7 +18,9 @@ tags: [yt-note, music, guitar, triads, chord-voicings, fretboard, inversions]
 
 ## Synopsis
 
-Part 2 of a major/minor triad series (part 1, major triads, is not in the vault). Maps all A minor triads across every string group and all three inversions, then applies the knowledge in a real studio-arrangement scenario: rewriting a chord riff to sit higher on the neck for spacing reasons. BERNTH frames this explicitly as his #1 working-musician skill (three guitarists in his touring band means constant frequency-range conflicts).
+- Part 2 of a major/minor triad series (part 1, major triads, is not in the vault).
+  - Maps all A minor triads across every string group and all three inversions, then applies the knowledge in a real studio-arrangement scenario: rewriting a chord riff to sit higher on the neck for spacing reasons.
+  - BERNTH frames this explicitly as his #1 working-musician skill (three guitarists in his touring band means constant frequency-range conflicts).
 
 ## What's taught
 

@@ -16,7 +16,7 @@ lesson: 1
 
 ## Why it matters
 
-This is the single most important idea in the strand. It explains why one scale works over all three chords, why the ♭3 isn't an error, and why the form circles rather than resolving. Without it, every other blues fact looks like a violation of the rules.
+- The most important idea in the strand. It explains why one scale works over all three chords, why the ♭3 isn't an error, and why the form circles rather than resolves.
 
 ## Drill
 

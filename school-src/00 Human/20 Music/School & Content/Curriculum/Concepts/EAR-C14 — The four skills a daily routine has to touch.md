@@ -12,11 +12,22 @@ lesson: 5
 **Q.** What four recognition skills does a complete ear-training routine cover, and what's the daily shape?
 
 > [!question]- Answer
-> **Melodic scale-degree** · **bass-note** · **chord-quality** · **chord-number/position**. Daily shape: drone practice on sustained degrees · a melody-transcription rep on something simple · improvisation over a drone with conscious degree-tracking · the five-step chord/progression drill (bass alone → add chords → quality swap → position swap → transpose).
+> **Four skills:** melodic scale-degree · bass-note · chord-quality · chord-number/position.
+>
+> **Daily shape:**
+>
+> Drone practice on sustained degrees.
+>
+> One melody-transcription rep on something simple.
+>
+> Improvisation over a drone, consciously tracking degrees.
+>
+> Five-step progression drill: bass alone → add chords → quality swap → position swap → transpose.
 
 ## Why it matters
 
-Three minutes a day beats an hour a month here — this is a perceptual skill, and it's the reason EAR runs as a standing daily drill rather than a course you finish.
+- Three minutes a day beats an hour a month — it's a perceptual skill.
+- That's why EAR is a standing daily drill, not a course you finish.
 
 ## Drill
 

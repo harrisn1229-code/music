@@ -18,12 +18,20 @@ briefed: backlog
 
 # Disclosure - 'Never Enough' Twitch Breakdown
 
-Guy tears down "Never Enough" (the EP lead track), a **hardware-heavy UK-garage** cut written with Andy (aka luxury) and Howard. Three master-classes here: (1) a **break-driven drum arrangement** where *nothing lands on beat 1* — every fill and takeaway engineered to feel "never enough," matching the lyric; (2) a **robot/Todd-Edwards vocal bus** built on Logic Pitch Correction + doubled tremolos + a mono-vocal widener, backed by a *non-tuned gospel choir*; and (3) his signature **"do it live with a mouse, then print it"** philosophy — automate everything DJ-style, bounce unstable FX (Decapitator, granular) to audio. Ends on the full mix bus + an SSL Fusion hardware print. Captions transcript — high confidence.
+- Guy tears down "Never Enough" (the EP lead track), a **hardware-heavy UK-garage** cut written with Andy (aka luxury) and Howard.
+  - Three master-classes here:
+    - (1) a **break-driven drum arrangement** where *nothing lands on beat 1* — every fill and takeaway engineered to feel "never enough," matching the lyric
+    - (2) a **robot/Todd-Edwards vocal bus** built on Logic Pitch Correction + doubled tremolos + a mono-vocal widener, backed by a *non-tuned gospel choir*
+    - (3) his signature **"do it live with a mouse, then print it"** philosophy — automate everything DJ-style, bounce unstable FX (Decapitator, granular) to audio.
+  - Ends on the full mix bus + an SSL Fusion hardware print.
+  - Captions transcript — high confidence.
 
 ## Techniques
 
 ### Drums
-- **Build the whole track on one break, chopped + bounced to a single region.** The breakbeat was the first thing in the session; everything grew around it. Processing chain on the break: **Overdrive → Transient Master (pull *sustain*) → 2nd Transient Master (snappier) → EQ (boost mids + super-highs, scoop low-mids, notch the "tinnitus" resonance) → Limiter.** → [[2 Drums Group|Drums]] chains, [[Parallel Processing]] / [[Compression]].
+- **Build the whole track on one break, chopped + bounced to a single region.**
+  - The breakbeat was the first thing in the session; everything grew around it.
+  - Processing chain on the break: **Overdrive → Transient Master (pull *sustain*) → 2nd Transient Master (snappier) → EQ (boost mids + super-highs, scoop low-mids, notch the "tinnitus" resonance) → Limiter.** → [[2 Drums Group|Drums]] chains, [[Parallel Processing]] / [[Compression]].
 - **Automate Transient-Master *sustain* to build energy** — ride sustain from ~−100 up to ~+32 through a section: it brings the room/space in the sample back as the build rises, then cut it out at the drop so all "the crap" drops away. His go-to energy-builder. → [[Automation]], [[Compression]].
 - **Match transients across a loop** — the first snare had a bad transient/pop, so he chopped just that one note so it matched the rest. → [[2 Drums Group|Drums]].
 - **Kick = short + punchy to leave room for sub** — big kick only ~120 ms with release automation (~40 ms then it opens up); *not* a subby EDM kick, just a pop, because "there's so much sub in this tune." A second **acoustic/clicky kick** copy-pasted (matched MIDI) sits on top for click detail. → [[Kick Design]], [[1 Drums Kick Track|Drums Kick Track]], [[SUB Slot]] / [[BASS Slot]].

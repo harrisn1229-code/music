@@ -15,17 +15,18 @@ music_enriched: true
 
 # 30-Day Sweep Picking Speed-Burst Challenge
 
-A 30-day daily sweep-picking ladder on just two shapes — E minor and E major — alternated, with an escalating fast speed-burst added on top of each repetition as tempo climbs.
+**What it is** — a 30-day daily sweep-picking ladder on two shapes only: **E minor** and **E major**.
+**Twist** — a fast speed-burst added to each repetition as tempo climbs.
 
 ## How to run it
 
-- Play E minor shape → E major shape → alternate between them, tempo climbing session to session.
-- Add a fast burst of sweep picking on each repetition — meant to push past the comfort zone, not to be played clean immediately. Failing to complete the full workout on day one is expected.
-- Log the tempo you got stuck at and try to beat it next session.
+1. Play the E minor shape, then the E major shape, then alternate between them.
+2. Raise the tempo from session to session.
+3. Add a fast burst of sweeping on each repetition. It is meant to push past comfort, not to be clean at once.
+4. Expect not to finish the full workout on day one.
+5. Log the tempo where you got stuck; try to beat it next session.
 
-## Why `reinforces: []` is correct here
-
-Two fixed shapes, pure speed/burst mechanics — no scale/mode/chord-tone decision-making involved.
+**Why no concepts** — two fixed shapes, pure speed and burst mechanics.
 
 ## Related
 

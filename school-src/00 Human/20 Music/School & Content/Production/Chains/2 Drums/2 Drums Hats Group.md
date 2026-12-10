@@ -30,12 +30,18 @@ tags: [chain, drums, group]
 
 ## Variations
 - **Trap:** skip the imager, keep hats fairly centered and dry — modern trap tops are narrow and upfront.
-- 🎬 *From video:* Southside signature exception to "dry" trap hats — reverb specifically on the hats (named example: *Married to the Game*), as either the hats' own insert or a dedicated hi-hat send depending on the session. → [[Reverb]] — loner, [the secret samplemaker behind Southside's best beats!?](https://www.youtube.com/watch?v=WLOHe9CJChY)
+- 🎬 *From video:* Southside signature exception to "dry" trap hats — reverb specifically on the hats (named example: *Married to the Game*), as either the hats' own insert or a dedicated hi-hat send depending on the session.
+  - → [[Reverb]] — loner, [the secret samplemaker behind Southside's best beats!?](https://www.youtube.com/watch?v=WLOHe9CJChY)
 
 ## From videos
 
-- **Reverb specifically on the hi-hats, as a recurring Southside signature** — named example: *Married to the Game*; a deliberate exception to the "keep trap hats dry" default above, worth reaching for on a Southside/Future-adjacent beat specifically. → [[Reverb]] — loner, [the secret samplemaker behind Southside's best beats!?](https://www.youtube.com/watch?v=WLOHe9CJChY)
+- **Reverb specifically on the hi-hats, as a recurring Southside signature**
+  - Named example: *Married to the Game*; a deliberate exception to the "keep trap hats dry" default above, worth reaching for on a Southside/Future-adjacent beat specifically.
+  - → [[Reverb]] — loner, [the secret samplemaker behind Southside's best beats!?](https://www.youtube.com/watch?v=WLOHe9CJChY)
 
 - **"Always overdrive your shakers — ALWAYS"** — chasing the 7-inch-record breakup: distortion on shakers/cabasa as a rule, not a choice — Disclosure, [Prince Edit stream](https://youtu.be/hOvLf9nX500) → [[Saturation and Distortion]]
 - **Pan and de-grid the extras** — hat rolls/open hats/percussion off-center and swung/off-grid; the core hat can stay center but the ornaments shouldn't stack on it — Kenny Beats, [Trap Drums More Interesting](https://youtu.be/fo-E8dY81Nw) → [[Width and Stereo]]
-- **909 hat volume-envelope hold trick — one sample, two lengths.** Pull the volume envelope's hold stage all the way up: hold the key down and the hat sustains for as long as you hold it, release early and it stays short — one key gives you both a long and a short hat, no second sample needed. — Disclosure (Sol State), [How Disclosure Makes A Remix/Edit](https://www.youtube.com/watch?v=jS9rs9y3kFs)
+- **909 hat volume-envelope hold trick — one sample, two lengths.**
+  - Pull the volume envelope's hold stage all the way up: hold the key down and the hat sustains for as long as you hold it, release early and it stays short
+  - One key gives you both a long and a short hat, no second sample needed.
+  - — Disclosure (Sol State), [How Disclosure Makes A Remix/Edit](https://www.youtube.com/watch?v=jS9rs9y3kFs)

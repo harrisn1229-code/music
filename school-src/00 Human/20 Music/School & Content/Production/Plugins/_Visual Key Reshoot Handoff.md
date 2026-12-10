@@ -8,7 +8,9 @@ pairs_with: "[[spec-137-plugin-reshoot-annotation-captures]]"
 
 # Visual Key Re-shoot Hand-off
 
-The home-side annotation task that runs **after [[spec-137-plugin-reshoot-annotation-captures|spec-137]] lands new captures** from the Mac. Pairs with [[_Visual Key Refresh Progress]] (which is at 284/310). Everything here is pre-staged so the live run is just: **look at the new image → place coords for the listed controls → apply → verify the render.**
+- The home-side annotation task that runs **after [[spec-137-plugin-reshoot-annotation-captures|spec-137]] lands new captures** from the Mac.
+- Pairs with [[_Visual Key Refresh Progress]] (which is at 284/310).
+- Everything here is pre-staged so the live run is just: **look at the new image → place coords for the listed controls → apply → verify the render.**
 
 ## When to run
 When spec-137's report says captures synced, OR when the detector below finds a re-shot image with no `visual_key` yet.

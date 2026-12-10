@@ -14,7 +14,9 @@ swept: 2026-07-19
 **Instrument:** [[Keyscape]] · **Slot:** [[BED Slot]] · **Used by:** [[1 Acoustic Piano Track|Acoustic Piano Track]]
 
 ## What it's for
-The flagship studio grand — the default pop/ballad centerpiece piano. Keyscape's duo patches (layering the C7 with a second instrument, e.g. a pad or second piano) are a fast route to instant hybrid color when a plain grand feels thin; browse those from the same patch list rather than building the layer by hand.
+- The flagship studio grand — the default pop/ballad centerpiece piano.
+- Keyscape's duo patches (layering the C7 with a second instrument, e.g. a pad or second piano) are a fast route to instant hybrid color when a plain grand feels thin
+- Browse those from the same patch list rather than building the layer by hand.
 
 ## Settings
 - ⑥ LA Custom C7, main lid/mic position (not a "Cinematic" sub-variant — those are for ballad-specific darker/wider mixes, see [[Instrument Preset Map]])

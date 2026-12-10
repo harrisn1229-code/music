@@ -12,11 +12,16 @@ lesson: 2
 **Q.** Writing bass across a whole song: what changes section to section, and what stays the same?
 
 > [!question]- Answer
-> **A genuinely new rhythm, register and contour for each section — while every line keeps returning to the same root as home.** Rising section, peak, B section, wind-down: four different lines, matched to each section's energy rather than the same pattern played louder or busier. The shared tonal center is what keeps all four reading as one song instead of four sketches.
+> **Each section gets a genuinely new rhythm, register and contour — and every line returns to the same root as home.**
+>
+> Rising section, peak, B section, wind-down: four different lines, matched to each section's energy — not one pattern played louder or busier.
+>
+> The shared tonal centre keeps four lines reading as one song.
 
 ## Why it matters
 
-It's a different scale of decision from the groove-level moves. Syncopating off the kick makes one bar funky; this is what stops a four-minute record sounding like one loop with the faders moved. It also gives you a concrete test for a section that isn't working: if the line is only louder or busier than the last one, it hasn't changed, and if it has wandered off the root, the song has come apart.
+- Syncopation makes one bar funky; this stops a four-minute record sounding like one loop with the faders moved.
+- Test a weak section: if the line is only louder or busier, it hasn't changed. If it left the root, the song has come apart.
 
 ## Drill
 

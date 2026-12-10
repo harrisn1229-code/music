@@ -12,11 +12,15 @@ tags: [chain, keys, synths, trap, plugg, style, sampling, vocal-chop]
 
 # Jetsonmade Bouncy Melodic Sample Chain
 
-**Reference/vibe:** a from-scratch, "oozy," bouncy melodic trap beat built in the style of jetsonmade's work for Playboi Carti and Lil Keed. Reverse-engineered from a loner (YouTube) breakdown, [how jetsonmade makes bouncy/melodic beats for playboi carti & lil keed (from scratch)](https://www.youtube.com/watch?v=OQZbvASWIQE) — a loner build in jetsonmade's style, not an actual jetsonmade session. Unlike the vintage/soul-sample chains elsewhere in this folder (which build toward an old-record character), this build's centerpiece ideas are **structuring a sample-for-flip like an actual song** (hook + verse, signaled purely by reverse/pitch-down processing rather than new material), and a genuinely counterintuitive drum decision: **skip the kick entirely and extract the bassline from the sample's own bounce** rather than programming a fresh 808.
+- **Reference/vibe:** a from-scratch, "oozy," bouncy melodic trap beat built in the style of jetsonmade's work for Playboi Carti and Lil Keed.
+- Reverse-engineered from a loner (YouTube) breakdown, [how jetsonmade makes bouncy/melodic beats for playboi carti & lil keed (from scratch)](https://www.youtube.com/watch?v=OQZbvASWIQE) — a loner build in jetsonmade's style, not an actual jetsonmade session.
+- Unlike the vintage/soul-sample chains elsewhere in this folder (which build toward an old-record character), this build's centerpiece ideas are **structuring a sample-for-flip like an actual song** (hook + verse, signaled purely by reverse/pitch-down processing rather than new material), and a genuinely counterintuitive drum decision: **skip the kick entirely and extract the bassline from the sample's own bounce** rather than programming a fresh 808.
 
 ## Chain overview
 
-Five melodic/textural layers (mallet, bell, two percussion layers, a felt-not-heard sub-fill) stack around a self-recorded, heavily processed vocal chop to form the sample; the whole thing is then bounced, and a reversed/pitched-down-an-octave "verse" version is built from the same material. Drums, added afterward in a fresh project, stay deliberately minimal — the sample already carries the bounce, and the beat's bass comes from the sample itself rather than a new 808.
+- Five melodic/textural layers (mallet, bell, two percussion layers, a felt-not-heard sub-fill) stack around a self-recorded, heavily processed vocal chop to form the sample
+- The whole thing is then bounced, and a reversed/pitched-down-an-octave "verse" version is built from the same material.
+- Drums, added afterward in a fresh project, stay deliberately minimal — the sample already carries the bounce, and the beat's bass comes from the sample itself rather than a new 808.
 
 ## 1. Mallet lead — Kontakt
 
@@ -59,7 +63,8 @@ Five melodic/textural layers (mallet, bell, two percussion layers, a felt-not-he
 
 ## 9. Structuring for handoff
 
-- The whole sample is built like an actual song (hook + verse) specifically so a producer flipping/buying it already knows how to build on it — "it gives the producer who's flipping it, they know how to structure it, it's already done for them." → [[Arrangement and Song Form]], [[Sampling and Sound Selection]]
+- The whole sample is built like an actual song (hook + verse) specifically so a producer flipping/buying it already knows how to build on it — "it gives the producer who's flipping it, they know how to structure it, it's already done for them."
+  - → [[Arrangement and Song Form]], [[Sampling and Sound Selection]]
 
 ## 10. Drums — deliberately minimal
 
@@ -71,7 +76,8 @@ Five melodic/textural layers (mallet, bell, two percussion layers, a felt-not-he
 
 ## Arrangement
 
-**The verse is the same sample, reversed and dropped an octave.** Stage 8 above is the whole arrangement method — no second sample is written. Reverse and re-chop the mallet part to its original rhythmic pattern, pitch the entire thing down twelve semitones, and that *is* the verse section.
+- **The verse is the same sample, reversed and dropped an octave.** Stage 8 above is the whole arrangement method — no second sample is written.
+- Reverse and re-chop the mallet part to its original rhythmic pattern, pitch the entire thing down twelve semitones, and that *is* the verse section.
 
 | Section | Source |
 |---|---|
@@ -85,7 +91,9 @@ Five melodic/textural layers (mallet, bell, two percussion layers, a felt-not-he
 
 ## Variations
 
-- **The reverse-and-pitch-down-an-octave verse trick generalizes to any melodic sample flip** — a cheap way to signal a section change using only the material already built, no new instrumentation required. Directly comparable to the half-time/kick-out toggles used for the same purpose on [[Southside Dark Synth Trap Chain]] and [[Future-Style Vintage Sample Chain]] — a third distinct "signal the section via processing, not new parts" mechanism on this vault.
+- **The reverse-and-pitch-down-an-octave verse trick generalizes to any melodic sample flip**
+  - a cheap way to signal a section change using only the material already built, no new instrumentation required.
+  - Directly comparable to the half-time/kick-out toggles used for the same purpose on [[Southside Dark Synth Trap Chain]] and [[Future-Style Vintage Sample Chain]] — a third distinct "signal the section via processing, not new parts" mechanism on this vault.
 - **Skip-the-kick-when-the-808-already-hits is a reusable rule, not specific to this beat** — any build where the bass/808 has a strong front-end attack is a candidate to drop the kick entirely rather than fight for space.
 - **Extracting a bassline from a finished bounce (instead of writing a fresh 808) is worth trying whenever a sample's own low end already reads right** — see [[Sampling and Sound Selection]] for the owned-lane equivalent (Melodyne-based note extraction).
 

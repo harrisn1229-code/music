@@ -126,6 +126,10 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q10.** **From the copies beating against each other — which is why the patch has to be checked in mono**
 > *Rubric (5):* says the thickening comes from the detuned copies beating against one another rather than from detune as an effect (2) · says unison is what supplies the copies, so it's doing the work detune gets credit for (1) · says wide detuned voices can partially cancel when summed to mono, so the patch must be checked there (2)
-> Detune on its own is not a thickener — it's a pitch offset, and with one voice there's nothing to offset it against. What produces the sound people are after is interference: several near-identical copies slightly out of tune with each other, drifting in and out of phase, so the amplitude and the timbre wander continuously without anything being modulated. Unison supplies the copies and is therefore the half doing the work; detune just makes the copies non-identical enough to interact. The mechanism also tells you the failure mode. Interference that produces reinforcement in one speaker can produce cancellation when the channels are summed, so a huge stereo patch can arrive thin or hollow in mono. That isn't a mixing surprise to discover late — it's a predictable consequence of how the thickness was made, which is why the mono check belongs in the patch design rather than the mixdown.
+> **Detune alone** is a pitch offset, and with one voice there is nothing to offset against.
+> **The thickness is interference:** several near-identical copies slightly out of tune, drifting in and out of phase, so amplitude and timbre wander with nothing modulated.
+> **Unison supplies the copies** and does the work. Detune just makes them different enough to interact.
+> **Failure mode:** interference that reinforces in stereo can cancel when summed to mono, so a huge stereo patch can arrive thin or hollow.
+> **So** the mono check belongs in patch design, not the mixdown.
 
 ## ✅ End of test

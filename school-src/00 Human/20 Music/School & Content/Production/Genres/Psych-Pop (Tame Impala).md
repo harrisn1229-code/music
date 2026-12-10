@@ -9,13 +9,17 @@ swept: 2026-07-19
 
 # Psych-Pop (Tame Impala)
 
-**What makes it the genre:** everything is *slightly wrong on purpose* — pumping over-compression, tape wobble, effects in the "wrong" order, brutal instruments under a soft, buried voice. Kevin Parker's formula: 60s psych sonics + modern pop/hip-hop rhythm section + one-man-band layering. The dreaminess is engineered, not vibes.
+- **What makes it the genre:** everything is *slightly wrong on purpose* — pumping over-compression, tape wobble, effects in the "wrong" order, brutal instruments under a soft, buried voice.
+- Kevin Parker's formula: 60s psych sonics + modern pop/hip-hop rhythm section + one-man-band layering.
+- The dreaminess is engineered, not vibes.
 
 ## The pillars
 
 ### 1. Drums — pumping, crushed, played soft
 - Parker: *"I spend 90% of my time on drums."* Bass first, drums second, everything else follows.
-- The sound: **play/program hits SOFT, then compress violently** — compression creates the energy, not the performance. His hardware move is a DBX 165A pumping; yours: [[UAD Teletronix LA-2A]] or [[Pro-C 2]] slammed (8+ dB GR, fast release so it audibly breathes), or [[Parallel Comp Send]] returned hot enough to *hear* the pump.
+- The sound: **play/program hits SOFT, then compress violently** — compression creates the energy, not the performance.
+  - His hardware move is a DBX 165A pumping
+  - Yours: [[UAD Teletronix LA-2A]] or [[Pro-C 2]] slammed (8+ dB GR, fast release so it audibly breathes), or [[Parallel Comp Send]] returned hot enough to *hear* the pump.
 - Lo-fi capture aesthetic: he tracked whole kits with 3 mics (condenser overhead + 57s on kick/snare). In the box: your drum packs → [[RC-20 Retro Color]]/[[Kramer Tape]] driven hard, or a distorted duplicate tucked under the clean kit ([[Saturation Send]]).
 - Fills: tom/snare rolls in **triplets**, played live and quantized loose ("Let It Happen" era).
 
@@ -63,7 +67,9 @@ swept: 2026-07-19
 - Drums enter on a crash, full kit, no gradual build. When they leave (the breakdown), they leave all at once.
 - The synth pad *layer count* is the section marker — one layer in the verse, two or three stacked at different octaves in the chorus.
 
-**The contrast move — timbre, not subtraction.** The same parts play in the verse and the chorus; what changes is a **global effect pass** — a whole-mix filter sweep, a phaser dragged across two bars, a tape-speed wobble into the change. This is the genre's defining structural habit and the reason its sections feel different without new material being written.
+- **The contrast move — timbre, not subtraction.** The same parts play in the verse and the chorus
+- What changes is a **global effect pass** — a whole-mix filter sweep, a phaser dragged across two bars, a tape-speed wobble into the change.
+- This is the genre's defining structural habit and the reason its sections feel different without new material being written.
 
 **Density rule: high and roughly constant, 5–8 slots.** Psych-pop is a *dense* genre — the opposite of trap. Contrast comes from processing, not from emptying slots. If your verse and chorus differ mainly by element count, you're arranging modern pop with psych sounds.
 

@@ -19,7 +19,9 @@ briefed: backlog
 
 ## Synopsis
 
-A short, heavily time-lapsed "weekly challenge" speedrun (Max Konyi, made in Studio One, Discord community challenge #90) improvising a Studio Ghibli-style orchestral cue in real time: cello and harp first, then pizzicato ("picado"), high strings, glockenspiel accents, trumpet lead, piano, timpani, a main-theme restatement transposed into a new key, flute, and a hummed/"strum" string-ensemble texture. Like [[That Jazz-Funk Fusion Vibe You Love]], this is almost entirely uncommentated live playback with only brief narrated fragments — no settings, patch names, chord analysis, or processing detail anywhere in the captions. The instrumentation list itself (a practical "what's in an anime/Ghibli-style orchestral palette" roster) is the main extractable value, alongside two small but real techniques: restating a theme in a new key on its return, and a sample-library "strum" articulation for humanizing string ensembles.
+- A short, heavily time-lapsed "weekly challenge" speedrun (Max Konyi, made in Studio One, Discord community challenge #90) improvising a Studio Ghibli-style orchestral cue in real time: cello and harp first, then pizzicato ("picado"), high strings, glockenspiel accents, trumpet lead, piano, timpani, a main-theme restatement transposed into a new key, flute, and a hummed/"strum" string-ensemble texture.
+  - Like [[That Jazz-Funk Fusion Vibe You Love]], this is almost entirely uncommentated live playback with only brief narrated fragments — no settings, patch names, chord analysis, or processing detail anywhere in the captions.
+  - The instrumentation list itself (a practical "what's in an anime/Ghibli-style orchestral palette" roster) is the main extractable value, alongside two small but real techniques: restating a theme in a new key on its return, and a sample-library "strum" articulation for humanizing string ensembles.
 
 ## Techniques
 

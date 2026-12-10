@@ -32,8 +32,16 @@ Flexible general-purpose reverb: rooms, halls and plates from a single tweakable
 
 ## Techniques
 
-- **Layer multiple reverb lengths on one source — short/medium/long — rather than committing to a single reverb, then EQ the return (or send) for the final match against a reference.** Andy Wallace's reconstruction method: (1) start with just the longest room/hall return against the dry source, (2) judge what's missing by ear (usually "presence"), (3) blend in a second, shorter reverb layer to restore it, (4) EQ the combined reverb return brighter to close the gap, (5) A/B continuously against a printed reference throughout. **Routing rule for the EQ step:** EQ the RETURN when the reverb is dedicated to one source; EQ the SEND instead when the same reverb bus is shared by multiple sources, so the shared return stays neutral for everything else feeding it. → [[Reverb]], [[Depth and Space]], [[2 Guitar Group|Guitar Group]] — Mix with the Masters (Andy Wallace), [[Jeff Buckley's guitar sound with Andy Wallace]]
-- **A small, contained room setting for a "played next door" vintage-sample vibe** — third stage of a vintage-sample-flip chain (valve compressor → EQ → room reverb → denoiser-as-lowpass) on a dark, soft Rhodes sample (*Percocet and Stripper Joint*, Future); the room read is deliberately small/contained/slightly muffled rather than a hall or plate — sounding like the source is being played in an adjacent room, not the same space as the listener. *(general starting point — room shape/decay/predelay not given on screen; small Room Shape, short-to-moderate Decay, and a darkened EQ are the sensible starting point for the "next door" read)* → [[UAD Tube-Tech CL 1B mkII]], [[EQ Eight]], [[RX Guitar De-noise]], [[Sampling and Sound Selection]] — loner, [the secret samplemaker behind Southside's best beats!?](https://www.youtube.com/watch?v=WLOHe9CJChY)
+- **Layer multiple reverb lengths on one source — short/medium/long — rather than committing to a single reverb, then EQ the return (or send) for the final match against a reference.**
+  - Andy Wallace's reconstruction method: (1) start with just the longest room/hall return against the dry source, (2) judge what's missing by ear (usually "presence"), (3) blend in a second, shorter reverb layer to restore it, (4) EQ the combined reverb return brighter to close the gap, (5) A/B continuously against a printed reference throughout.
+  - **Routing rule for the EQ step:** EQ the RETURN when the reverb is dedicated to one source
+  - EQ the SEND instead when the same reverb bus is shared by multiple sources, so the shared return stays neutral for everything else feeding it.
+  - → [[Reverb]], [[Depth and Space]], [[2 Guitar Group|Guitar Group]] — Mix with the Masters (Andy Wallace), [[Jeff Buckley's guitar sound with Andy Wallace]]
+- **A small, contained room setting for a "played next door" vintage-sample vibe**
+  - Third stage of a vintage-sample-flip chain (valve compressor → EQ → room reverb → denoiser-as-lowpass) on a dark, soft Rhodes sample (*Percocet and Stripper Joint*, Future)
+  - The room read is deliberately small/contained/slightly muffled rather than a hall or plate — sounding like the source is being played in an adjacent room, not the same space as the listener.
+  - *(general starting point — room shape/decay/predelay not given on screen; small Room Shape, short-to-moderate Decay, and a darkened EQ are the sensible starting point for the "next door" read)*
+  - → [[UAD Tube-Tech CL 1B mkII]], [[EQ Eight]], [[RX Guitar De-noise]], [[Sampling and Sound Selection]] — loner, [the secret samplemaker behind Southside's best beats!?](https://www.youtube.com/watch?v=WLOHe9CJChY)
 
 ## Key Parameters
 

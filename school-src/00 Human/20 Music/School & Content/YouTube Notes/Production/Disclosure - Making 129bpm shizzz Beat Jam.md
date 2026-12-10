@@ -18,7 +18,10 @@ briefed: backlog
 
 # Disclosure - Making 129bpm shizzz Beat Jam
 
-Another from-scratch **sample-browsing beat jam** with Howard — even lower technical density than the 134bpm one, mostly hunting through new packs (**Scott Diaz** garage loops, Roland Cloud **Zenology** synths, a Splice kit) plus a running Logic bug (rogue numbers on screen from a Roland Cloud plugin) and banter. Two things here are genuinely worth keeping: the **Pro-Q 3 speed shortcuts** and the **two-drop demo structure**. The rest reinforces notes already in the vault. Captions transcript — high confidence, low density.
+- Another from-scratch **sample-browsing beat jam** with Howard — even lower technical density than the 134bpm one, mostly hunting through new packs (**Scott Diaz** garage loops, Roland Cloud **Zenology** synths, a Splice kit) plus a running Logic bug (rogue numbers on screen from a Roland Cloud plugin) and banter.
+  - Two things here are genuinely worth keeping: the **Pro-Q 3 speed shortcuts** and the **two-drop demo structure**.
+  - The rest reinforces notes already in the vault.
+  - Captions transcript — high confidence, low density.
 
 ## Techniques
 - **Pro-Q 3 speed shortcuts** (worth memorizing): **pull the *ring* around the gain knob → dynamic mode** (instead of dragging the gain); **double-click** on the curve makes a frequency node instantly (great with a touch/Apple mouse); the **scroll wheel adjusts the Q/sharpness** of the selected bell. A scroll-wheel mouse noticeably speeds up EQ work. → [[EQ]].

@@ -20,14 +20,19 @@ briefed: backlog
 
 ## Synopsis
 
-Two halves. First, how he actually mixes while producing: an iterative "that sucks" loop — volume moves first, and only when something fails at every level does a plugin come out (and that plugin is usually Soothe2). Plus the select-all gain-staging move: push the whole beat up to just under the red and the real balance problems reveal themselves. Second, the melody-collage composition method: three unremarkable airy melodies in one key stacked into a drone/texture, then a hard bassline that implies the chord changes — reharmonization without theory chops (the Young Chop Chicago-drill blueprint).
+- Two halves.
+  - First, how he actually mixes while producing: an iterative "that sucks" loop — volume moves first, and only when something fails at every level does a plugin come out (and that plugin is usually Soothe2).
+  - Plus the select-all gain-staging move: push the whole beat up to just under the red and the real balance problems reveal themselves.
+  - Second, the melody-collage composition method: three unremarkable airy melodies in one key stacked into a drone/texture, then a hard bassline that implies the chord changes — reharmonization without theory chops (the Young Chop Chicago-drill blueprint).
 
 ## Techniques
 
 ### Mixing
 - **Volume before plugins — the "that sucks" loop** — louder-sucks/quieter-sucks, 5–20 passes; only when a sound fails at *every* volume does he reach for EQ / [[Soothe2]] / compression / limiting. Level balance is the mix; plugins are for what level can't fix. → [[Gain Staging]], [[Masking and Carving]]
 - **[[Soothe2]] is the first plugin off the bench** — "that's really what I'm using a lot" when a sound sucks at every level: the resonance is the problem, not the volume. → [[Soothe2]]
-- **Select-all, push to just under the red** — Cmd-A the whole beat, raise all faders together until the master almost clips, then back off a touch. At full level the problems announce themselves ("oh, my snare's too loud, my hat's louder than I thought") — quiet mixes hide bad balance. Then re-balance element by element. → [[Gain Staging]], [[Clipping and Loudness]]
+- **Select-all, push to just under the red** — Cmd-A the whole beat, raise all faders together until the master almost clips, then back off a touch.
+  - At full level the problems announce themselves ("oh, my snare's too loud, my hat's louder than I thought") — quiet mixes hide bad balance.
+  - Then re-balance element by element. → [[Gain Staging]], [[Clipping and Loudness]]
 - **Know your loudest beat as the reference point** — if the speakers are cranked and the beat still isn't loud, the mix is quiet, not the speakers; play your hardest-hitting beat back-to-back to calibrate what "loud on this system" feels like. → [[Referencing and Translation]]
 - **Mixing is sculpture, producing is a hammer** — chip-chip-chip vs two good hits; accept the iterative loop instead of hunting one big move. → mindset
 

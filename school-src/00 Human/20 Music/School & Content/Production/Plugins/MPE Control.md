@@ -33,7 +33,11 @@ Runs inline in the signal/MIDI chain at the point it's inserted; combines with w
 
 ## Techniques
 
-- **Slide → Sample Offset as a makeshift sample-start macro** — [[Sampler]] has no native macro-mappable start-point control, and the common workaround (Velocity in Fixed mode → Sample Offset) conflicts with drums that already use velocity for dynamics. Instead, group MPE Control into its own rack and on its Slide section map both the minimum and maximum to a single macro — moving that macro now scrubs the target Sampler's start point. Save the rack once as a reusable utility rather than rebuilding it per kit. → [[Sampler]] — dnksaus, [the last drum kit you'll build](https://www.youtube.com/watch?v=VfOPVl0tzCE)
+- **Slide → Sample Offset as a makeshift sample-start macro**
+  - [[Sampler]] has no native macro-mappable start-point control, and the common workaround (Velocity in Fixed mode → Sample Offset) conflicts with drums that already use velocity for dynamics.
+  - Instead, group MPE Control into its own rack and on its Slide section map both the minimum and maximum to a single macro — moving that macro now scrubs the target Sampler's start point.
+  - Save the rack once as a reusable utility rather than rebuilding it per kit.
+  - → [[Sampler]] — dnksaus, [the last drum kit you'll build](https://www.youtube.com/watch?v=VfOPVl0tzCE)
 
 ## Key Parameters
 

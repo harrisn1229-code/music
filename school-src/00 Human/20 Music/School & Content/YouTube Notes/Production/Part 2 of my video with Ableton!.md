@@ -19,7 +19,9 @@ tags: [yt-note, music, production, arrangement, automation, granulator, neurobas
 
 ## Synopsis
 
-A follow-up to an official Ableton-channel collab, turning a Session-View sketch ("Artificial Light") into a full arrangement. The whole video runs an extended (and fairly dark/crude) "character growing up" comedic metaphor for the arrangement's build, but the underlying arrangement-automation techniques are genuinely solid: a duplicate-track-per-section strategy for giving one part different processing across the song, long-span (whole-section, not single-hit) filter-automation builds that get fully disabled at the payoff moment, staggered slow Utility-Gain fades to introduce new layers organically, a resample-and-reprocess approach for turning a later section's motif into an earlier, "younger"-sounding callback, layering two independently-granulated sources (Granulator II) for atmosphere, and a full subtraction-before-payoff arrangement move. Also swaps in a bass built with the companion "How to make Neurobass" video's techniques.
+- A follow-up to an official Ableton-channel collab, turning a Session-View sketch ("Artificial Light") into a full arrangement.
+  - The whole video runs an extended (and fairly dark/crude) "character growing up" comedic metaphor for the arrangement's build, but the underlying arrangement-automation techniques are genuinely solid: a duplicate-track-per-section strategy for giving one part different processing across the song, long-span (whole-section, not single-hit) filter-automation builds that get fully disabled at the payoff moment, staggered slow Utility-Gain fades to introduce new layers organically, a resample-and-reprocess approach for turning a later section's motif into an earlier, "younger"-sounding callback, layering two independently-granulated sources (Granulator II) for atmosphere, and a full subtraction-before-payoff arrangement move.
+  - Also swaps in a bass built with the companion "How to make Neurobass" video's techniques.
 
 ## Techniques
 

@@ -8,7 +8,9 @@ class: "1"
 
 This book is where the school starts, and it assumes nothing. Its premise is that most of music theory is not a pile of facts to look up but a small set of rules you can apply to any key, any chord and any scale. A student who knows that F♭ is E has learned a fact. A student who knows why the music needs the letter F there has learned a rule, and the rule keeps working in keys they have never played in.
 
-The book has five parts. The first, on derivation rules, covers key signatures, intervals and enharmonics, and ends at the doorway of extended chords. The second asks what chords do rather than what they are called: the three harmonic functions, the four cadences, borrowing from outside the key, and how a melody sits on top of all this. The third builds scales from formulas, so that any mode can be spelled from any root, and then matches scales to chords. The fourth part turns to chord vocabulary, with chords as stacked thirds, seventh chords, extensions, suspensions, alterations, inversions and slash chords. The fifth is about voicings and comping: which notes of a chord to play, where to play them, and how to turn them into rhythm.
+The book has five parts. The first, on derivation rules, covers key signatures, intervals and enharmonics, and ends at the doorway of extended chords. The second asks what chords do rather than what they are called: the three harmonic functions, the four cadences, borrowing from outside the key, and how a melody sits on top of all this.
+
+The third builds scales from formulas, so that any mode can be spelled from any root, and then matches scales to chords. The fourth part turns to chord vocabulary, with chords as stacked thirds, seventh chords, extensions, suspensions, alterations, inversions and slash chords. The fifth is about voicings and comping: which notes of a chord to play, where to play them, and how to turn them into rhythm.
 
 Each part leans on the one before it. Spelling intervals correctly is what makes chord function legible, function is what tells you which scale a chord is asking for, and all three come together in the chord and voicing material at the end. Read the parts in order the first time through. Later, any chapter can be reopened by itself.
 
@@ -160,7 +162,11 @@ This part is about what chords do, not how they are spelled. Many players can sp
 
 ### Numerals instead of letters
 
-Start by replacing each chord's root letter with its scale degree in the key. In C major the chords C, Dm, F and G become I, ii, IV and V. Lower-case numerals mark minor chords, and the small circle in vii° marks a diminished one. The advantage is that the same numerals describe a progression in every key, which makes transposition instant: "vi" behaves the same way wherever you are, while "Am" only tells you which key you happen to be in. Label only the chords that are actually diatonic. A D major chord in the key of C is not "II"; it is a chord from outside the key, which later chapters deal with.
+Replace each chord's root letter with its scale degree in the key. In C major the chords C, Dm, F and G become **I, ii, IV and V**.
+
+- **Lower-case** numerals mark minor chords; **vii°** marks a diminished one.
+- The same numerals fit every key, so transposition is instant: "vi" behaves the same wherever you are, while "Am" only names one key.
+- Label only chords that are diatonic. D major in the key of C is not "II"; it comes from outside the key (see later chapters).
 
 ### The three jobs
 
@@ -169,30 +175,38 @@ Every diatonic chord in a major key does one of three things:
 | Function | Chords | Feel |
 |---|---|---|
 | Tonic (T) | I, with vi and iii as substitutes | home, at rest |
-| Subdominant (SD) | IV, ii | departure, moving away from home |
+| Predominant (PD) | IV, ii | departure, moving away from home |
 | Dominant (D) | V, vii° | tension that wants to resolve |
 
-The tonic is home, and its substitutes vi and iii feel semi-restful. vi and iii can stand in for I because each shares two of its three notes: in C, Am (A C E) and Em (E G B) each have two notes of C (C E G). vi is the stronger of the two, because it contains the tonic note and is also the home chord of the relative minor. IV and ii are similar to each other, sharing the 4th and 6th degrees. Jazz prefers ii (usually as a seventh chord), rock, folk and country prefer IV, and blues uses IV as a dominant seventh.
+- **Tonic substitutes (T):** vi and iii feel semi-restful. Each shares two notes with I: in C, Am (A C E) shares **C and E** with C (C E G), and Em (E G B) shares **E and G**, so they can stand in. vi is the stronger, since it contains the tonic note and is the home chord of the relative minor.
+- **Predominant:** IV and ii are close relatives, sharing the 4th and 6th degrees (F and A in C). Jazz prefers ii (usually as a seventh chord); rock, folk and country prefer IV; blues uses IV as a dominant seventh.
 
 The dominant has the highest tension. V and the leading-tone chord vii° both want to resolve home.
 
-Minor keys follow the same logic with different numbers. The i chord is tonic, ♭III is a substitute tonic, iv and ♭VI are subdominant, and V (or v) is dominant, with ♭VII as a weaker kind of dominant.
+Minor keys follow the same logic with different numbers:
+
+- **T:** i, with ♭III as the substitute tonic (written (T))
+- **PD:** iv, ♭VI (and iiø7)
+- **D:** V (or v), with ♭VII as a weaker dominant, written (D)
 
 ### The normal cycle
 
-The archetypal cycle is T → SD → D → T: rest, departure, tension, return. Reversing it, so that the tension falls back to a subdominant, feels like retreating. The cycle describes most of Western popular music in four symbols. The chorus of Bob Dylan's "Like a Rolling Stone" is I–IV–V, which is T–SD–D, two bars repeated again and again. Gnarls Barkley's "Crazy" runs Im, ♭III, ♭VI, then a suspended V that resolves, which is T, substitute T, SD, D.
+The archetypal cycle is **T → PD → D → T**: rest, departure, tension, return. Reversing it, so that tension falls back to a predominant chord, feels like retreating. Four symbols describe most Western popular music.
+
+- **"Like a Rolling Stone" (Bob Dylan)**, chorus: I – IV – V, which is T – PD – D, two bars repeated again and again.
+- **"Crazy" (Gnarls Barkley)**: i – ♭III – ♭VI, then a suspended V that resolves, which is T, (T), PD, D.
 
 One way to analyse a song is to graph its tension story: start at rest, climb, peak on the dominant, resolve.
 
 ### Why function is useful
 
-Hearing chords as functions turns a progression from a list into a shape, and it makes substitution obvious: chords that share a function can stand in for one another. That is why replacing I with vi barely disturbs a loop, since both are tonic, while replacing I with V transforms it. It also explains why progressions that break the T → SD → D → T cycle are interesting: you can work out what they do instead.
+Hearing chords as functions turns a progression from a list into a shape, and it makes substitution obvious: chords that share a function can stand in for one another. That is why replacing I with vi barely disturbs a loop, since both are tonic, while replacing I with V transforms it. It also explains why progressions that break the T → PD → D → T cycle are interesting: you can work out what they do instead.
 
 This is a concept that is almost never tested directly, which is exactly why its absence shows up everywhere else.
 
-> **Try it.** Take four progressions you have written and label every chord T, SD or D. Find the places that break the cycle and work out what they do instead. Then, at a piano, play a four-chord loop you know with every tonic chord in root position and every dominant chord in first inversion, and notice how much of "function" your hands were already doing by ear.
+> **Try it.** Take four progressions you have written and label every chord T, PD or D. Find the places that break the cycle and work out what they do instead. Then, at a piano, play a four-chord loop you know with every tonic chord in root position and every dominant chord in first inversion, and notice how much of "function" your hands were already doing by ear.
 
-> **In short.** Every diatonic chord does one of three jobs: tonic (I, with vi and iii), subdominant (IV, ii) or dominant (V, vii°). The normal path is T → SD → D → T. Chords with the same function can substitute for each other, and numerals make a progression independent of key.
+> **In short.** Every diatonic chord does one of three jobs: tonic (I, with vi and iii), predominant (IV, ii) or dominant (V, vii°). The normal path is T → PD → D → T. Chords with the same function can substitute for each other, and numerals make a progression independent of key.
 
 ## Cadences
 <!-- lesson: 02.2 -->
@@ -208,7 +222,9 @@ A cadence is how a phrase ends: the last two chords of a phrase, section or piec
 
 ### Authentic: V to I
 
-The authentic cadence is dominant to tonic, the strongest closure in tonal harmony and the default ending of most phrases in most Western music. Without the name you have no way to think about why a phrase feels finished. Play a phrase to the end, then remove the cadence and stop on V instead, and hear what changes. A "perfect" authentic cadence is stricter than the plain one: V to I only (not vii° to I), both in root position, with the top voice ending on the tonic. Miss any of those and it is called imperfect. British usage is different: what is called authentic here is "perfect" in the UK, "imperfect" there means the half cadence, and "interrupted" means deceptive.
+The authentic cadence is dominant to tonic, the strongest closure in tonal harmony and the default ending of most phrases in most Western music. Without the name you have no way to think about why a phrase feels finished. Play a phrase to the end, then remove the cadence and stop on V instead, and hear what changes.
+
+A "perfect" authentic cadence is stricter than the plain one: V to I only (not vii° to I), both in root position, with the top voice ending on the tonic. Miss any of those and it is called imperfect. British usage is different: what is called authentic here is "perfect" in the UK, "imperfect" there means the half cadence, and "interrupted" means deceptive.
 
 ### Plagal: IV to I
 
@@ -253,7 +269,9 @@ A secondary dominant is a dominant chord built on the V of some chord other than
 
 Each contains a note outside the key, its own leading tone, and that is the lift you hear. E7 resolving to Am borrows G♯, the leading tone of A. Diatonically the chord on A is Am; raise its 3rd from C to C♯ and you have A7, a dominant pointing at Dm. In the progression Cmaj7, A7, Dm7, G7, the A7 is V/ii, tonicizing Dm before the fall through G7 to C.
 
-Why does it work? A dominant seventh contains a tritone that wants to resolve. Aim that pull at a chord that is not the tonic and that chord feels briefly like home, and then the progression moves on. The result is instant forward motion with a splash of chromatic colour. By far the most common is V7/vi, which pulls a major-key loop toward its relative minor and is the source of a lot of mellow, introspective R&B and pop. V7 is only the commonest of five dominant-function chords that can serve this way: V, V7, vii° and the half- and fully diminished sevenths on the leading tone can all stand as secondary dominants. In minor keys, secondary dominants were traditionally restricted to chords on iv and V.
+Why does it work? A dominant seventh contains a tritone that wants to resolve. Aim that pull at a chord that is not the tonic and that chord feels briefly like home, and then the progression moves on. The result is instant forward motion with a splash of chromatic colour.
+
+By far the most common is V7/vi, which pulls a major-key loop toward its relative minor and is the source of a lot of mellow, introspective R&B and pop. V7 is only the commonest of five dominant-function chords that can serve this way: V, V7, vii° and the half- and fully diminished sevenths on the leading tone can all stand as secondary dominants. In minor keys, secondary dominants were traditionally restricted to chords on iv and V.
 
 The tell is always a chromatic leading tone, the C♯ that is not in C major. That is the single most common way popular music leaves the key for a moment.
 
@@ -333,7 +351,9 @@ A scale is a sequence of pitches defined by its pattern of half and whole steps.
 
 There are two ways into natural minor. The first is derivative: the white notes from A, A B C D E F G, are the same notes as C major with a different tonic. Every minor scale shares its pitches with one major scale, its relative major, found by going up two scale degrees from the minor tonic (B minor to D major) or down two from the major tonic (C to A minor).
 
-The second is the parallel view: natural minor is the major scale with ♭3, ♭6 and ♭7, so the formula is 1 2 ♭3 4 5 ♭6 ♭7. The parallel formula is the one that lets you spell the scale from any root, and it should be used rather than the relative-major shortcut. Spelling it from D: D major is D E F♯ G A B C♯; flatten the 3rd, 6th and 7th and you get D E F G A B♭ C. From E, E major is E F♯ G♯ A B C♯ D♯, and flattening gives E F♯ G A B C D. From C, C major with E♭, A♭ and B♭ gives C D E♭ F G A♭ B♭.
+The second is the parallel view: natural minor is the major scale with ♭3, ♭6 and ♭7, so the formula is 1 2 ♭3 4 5 ♭6 ♭7. The parallel formula is the one that lets you spell the scale from any root, and it should be used rather than the relative-major shortcut.
+
+Spelling it from D: D major is D E F♯ G A B C♯; flatten the 3rd, 6th and 7th and you get D E F G A B♭ C. From E, E major is E F♯ G♯ A B C♯ D♯, and flattening gives E F♯ G A B C D. From C, C major with E♭, A♭ and B♭ gives C D E♭ F G A♭ B♭.
 
 ```abc
 X:1
@@ -345,7 +365,9 @@ A B c d | e f g a |]
 
 ### Harmonic minor
 
-Harmonic minor raises the 7th of natural minor by a half step. For A that turns G into G♯: A B C D E F G♯. It exists for one reason: the raised 7th creates a real leading tone, a semitone below the tonic, and that gives a minor key a functioning V chord. This is the direct link to chord function. In natural minor the chord on the fifth degree is minor, Em (E G B), and it does not pull home. Raise the 7th and the third of that chord moves up a half step, to E G♯ B, a major chord with a leading tone in it. Without the raised 7th, minor has no dominant. The major V is borrowed from harmonic minor and used constantly because it pulls back to i harder than v does. V sounds classical; v sounds modal.
+Harmonic minor raises the 7th of natural minor by a half step. For A that turns G into G♯: A B C D E F G♯. It exists for one reason: the raised 7th creates a real leading tone, a semitone below the tonic, and that gives a minor key a functioning V chord. This is the direct link to chord function.
+
+In natural minor the chord on the fifth degree is minor, Em (E G B), and it does not pull home. Raise the 7th and the third of that chord moves up a half step, to E G♯ B, a major chord with a leading tone in it. Without the raised 7th, minor has no dominant. The major V is borrowed from harmonic minor and used constantly because it pulls back to i harder than v does. V sounds classical; v sounds modal.
 
 A telltale difference between the two minor scales is simple: check the chord on the fifth degree, or check the 7th in the melody. An unaltered 7th (G in A minor) suggests natural minor; a raised one (G♯) suggests harmonic.
 
@@ -487,7 +509,9 @@ One rule builds nearly the whole vocabulary. The rest of the part is what happen
 
 The standard system of chords rests on one operation. Start on a note, which becomes the root. Skip a scale degree and take the next one. Skip another and take the next. Keep going for as long as you like.
 
-From C in the key of C major, the first step lands on E, the second on G, the third on B, the fourth on D, the fifth on F and the sixth on A. Each note is a third above the one before it, and each time you stop you have a named chord. Two thirds give a triad, C E G, built from degrees 1, 3 and 5. Three thirds give a seventh chord, C E G B, degrees 1, 3, 5 and 7. Continue and you reach the 9th, the 11th and the 13th. The name for this approach is **tertian** harmony, harmony built in thirds. It is the default of the common-practice tradition and of nearly all the popular music that descends from it. It is a convention, not a law of nature, and the end of this chapter looks at where it stops applying.
+From C in the key of C major, the first step lands on E, the second on G, the third on B, the fourth on D, the fifth on F and the sixth on A. Each note is a third above the one before it, and each time you stop you have a named chord. Two thirds give a triad, C E G, built from degrees 1, 3 and 5.
+
+Three thirds give a seventh chord, C E G B, degrees 1, 3, 5 and 7. Continue and you reach the 9th, the 11th and the 13th. The name for this approach is **tertian** harmony, harmony built in thirds. It is the default of the common-practice tradition and of nearly all the popular music that descends from it. It is a convention, not a law of nature, and the end of this chapter looks at where it stops applying.
 
 It is worth seeing why 13 is the practical ceiling. Six applications of the rule use up every note of a seven-note scale: 1, 3, 5, 7, 9, 11, 13 are the seven scale degrees, 1 to 7, just numbered across two octaves. A seventh third would arrive back at the root. So the largest ordinary extension is not an arbitrary limit; it is the point where the stack has used every diatonic note.
 
@@ -562,7 +586,9 @@ Two more chords sit on the diminished triad. **Half-diminished**, written m7♭5
 
 ### Where these chords live
 
-The part of this that repays memorising is where each quality sits in a major key. Dominant 7 occurs on exactly one degree of a major key: the V. Half-diminished occurs on exactly one: the vii. This is useful in practice. If you spot either chord out of context, it tells you the key. A dominant 7th on G points to C major. A half-diminished chord on B points to C major too. A bare major 7th is ambiguous, because major 7ths occur on both I and IV, and a bare minor 7th is worse, since ii, iii and vi are all minor 7ths. Minor-major 7 occurs in neither the major scale nor natural minor. It is the tonic seventh of harmonic and melodic minor, which is why it sounds chromatic and mostly turns up in a line cliché, a bass or inner voice descending by half steps under a static chord.
+The part of this that repays memorising is where each quality sits in a major key. Dominant 7 occurs on exactly one degree of a major key: the V. Half-diminished occurs on exactly one: the vii. This is useful in practice. If you spot either chord out of context, it tells you the key. A dominant 7th on G points to C major. A half-diminished chord on B points to C major too.
+
+A bare major 7th is ambiguous, because major 7ths occur on both I and IV, and a bare minor 7th is worse, since ii, iii and vi are all minor 7ths. Minor-major 7 occurs in neither the major scale nor natural minor. It is the tonic seventh of harmonic and melodic minor, which is why it sounds chromatic and mostly turns up in a line cliché, a bass or inner voice descending by half steps under a static chord.
 
 > **Try it.** Take any four-chord loop of diatonic triads and convert every chord to its diatonic seventh. This is the instant jazz version of a pop progression. Name what each chord turned into: in C, a loop of C, Am, F, G becomes Cmaj7, Am7, Fmaj7, G7.
 
@@ -570,7 +596,9 @@ The part of this that repays memorising is where each quality sits in a major ke
 
 Keep stacking and the next thirds are called the 9th, 11th and 13th. On a dominant series built on C7, C9 adds D, C11 adds F on top of that, and C13 adds A. Major and minor versions exist as well: Cmaj9 is C E G B D, and Cm9 is C E♭ G B♭ D.
 
-There is a shorthand that says 9 = 2, 11 = 4 and 13 = 6, an octave up. It is usually true, and it is not the rule. The rule is a test of role. A note is an extension only when a complete structure is underneath it. For the 9th and 11th, that structure is a full triad. For the 13th, it is a full seventh chord. If the lower structure is incomplete, the note keeps its plain scale-degree name. Pull the 3rd and the added 2 stays a 2. Pull the 7th and the added 6 stays a 6. Octave placement does not enter into it: a D voiced right next to the root is still a 9th if the 3rd and 5th are there, and a D voiced two octaves up is still a 2 if the 3rd is missing.
+There is a shorthand that says 9 = 2, 11 = 4 and 13 = 6, an octave up. It is usually true, and it is not the rule. The rule is a test of role. A note is an extension only when a complete structure is underneath it. For the 9th and 11th, that structure is a full triad. For the 13th, it is a full seventh chord.
+
+If the lower structure is incomplete, the note keeps its plain scale-degree name. Pull the 3rd and the added 2 stays a 2. Pull the 7th and the added 6 stays a 6. Octave placement does not enter into it: a D voiced right next to the root is still a 9th if the 3rd and 5th are there, and a D voiced two octaves up is still a 2 if the 3rd is missing.
 
 This one test settles the cases that actually come up. Cadd9 (C E G D) and Csus2 (C D G) are near-identical in shape and share the same added D, so the only question is whether the 3rd is present. If it is, the D is a 9th. If it is not, the D is a 2nd. And Cmaj7♯11 is never called Cmaj7♯4, because it sits on a complete seventh chord and so the F♯ is a true extension.
 
@@ -591,7 +619,9 @@ The last idea of the chapter turns a few memorised shapes into a big vocabulary.
 
 There are two outcomes. If the bass note is already a note of the upper chord, you simply have an inversion, and nothing new has happened. If it is not, you have a composite chord with its own name, its own function and its own resolution. The most dependable placement is to put the upper structure on the ♭6 of a major key (or the natural 7 of a minor key) and build outward from there.
 
-Take an E minor triad over a bass of C, the ♭6 of E major. The notes are C E G B, a major-seventh sound on the ♭6. Move the same triad over D, the ♭7 of E major, and the notes are D E G B, the 9th, 11th and 13th of a dominant chord on D: a dominant 13th voiced without its lower tones. Move the bass again and the same three upper notes read, in turn, as an altered dominant, as a minor 6/9 chord on iv, and in two rarer cases as suspended-dominant colours. One shape, six chords, with six different jobs: the ♭6 major chord can sit unresolved, the ♭7 dominant has the full range of dominant behaviour, including a backdoor resolution to I, the iv minor 6/9 is dramatic and forgiving about where it goes, and the altered dominant typically resolves down a fifth into a minor chord.
+Take an E minor triad over a bass of C, the ♭6 of E major. The notes are C E G B, a major-seventh sound on the ♭6. Move the same triad over D, the ♭7 of E major, and the notes are D E G B, the 9th, 11th and 13th of a dominant chord on D: a dominant 13th voiced without its lower tones.
+
+Move the bass again and the same three upper notes read, in turn, as an altered dominant, as a minor 6/9 chord on iv, and in two rarer cases as suspended-dominant colours. One shape, six chords, with six different jobs: the ♭6 major chord can sit unresolved, the ♭7 dominant has the full range of dominant behaviour, including a backdoor resolution to I, the iv minor 6/9 is dramatic and forgiving about where it goes, and the altered dominant typically resolves down a fifth into a minor chord.
 
 It is the same mechanism as a slash chord pushed further, because here the bass note need not be a chord tone at all. The real skill is not memorising the six names. It is the bass motion that connects two readings.
 
@@ -648,7 +678,9 @@ A **6th chord** is a major or minor triad with the 6th degree added and no 7th. 
 
 The trap is in the minor version. **The added 6th is always the major 6th, even on a minor triad.** Bm6 is B D F♯ G♯. It is never G natural. The word "minor" describes only the triad. A minor triad with an actual flat 6th is a different chord, written m♭6 or "add ♭6": B D F♯ G.
 
-Two more things about the 6th chord are worth carrying. First, a 6th chord is note-for-note the minor 7th built a minor third below it, its relative minor: C6 is Am7, and B♭6 is Gm7. When there is no bass to anchor a root, both names are defensible. The opening a cappella chord of "Bohemian Rhapsody" is the standing example, a chord that is B♭6 or Gm7 depending on which note you hear as the root, with the notes identical either way. Second, there is a notation collision. Classical figured bass writes a superscript 6 for first inversion, so "C6" in a harmonic analysis means C/E, and "C6" on a jazz chart means C E G A. Which tradition you are reading disambiguates it. Nothing in the symbol does.
+Two more things about the 6th chord are worth carrying. First, a 6th chord is note-for-note the minor 7th built a minor third below it, its relative minor: C6 is Am7, and B♭6 is Gm7. When there is no bass to anchor a root, both names are defensible.
+
+The opening a cappella chord of "Bohemian Rhapsody" is the standing example, a chord that is B♭6 or Gm7 depending on which note you hear as the root, with the notes identical either way. Second, there is a notation collision. Classical figured bass writes a superscript 6 for first inversion, so "C6" in a harmonic analysis means C/E, and "C6" on a jazz chart means C E G A. Which tradition you are reading disambiguates it. Nothing in the symbol does.
 
 > **Try it.** Spell Bm6 and Bm♭6 and hear the difference: a major sixth over a minor triad, then a flat one. Then play B♭6 and Gm7 one after the other, and find a bass note that makes each one unambiguous.
 
@@ -746,7 +778,9 @@ A **chord** is pitch content. C major means C, E and G, in any order, in any oct
 
 The proof that these are separate things is easy to produce. Take a shape and slide it up a fret. The voicing is unchanged, because the notes keep the same spacing and arrangement, while the chord has changed, because every note has moved up a half step.
 
-The distinction matters because the voicing is harmony, not decoration. Register, spacing and doubling change what the ear hears a chord doing, and the same pitch classes arranged differently can stop functioning the same way. The extreme case is the opening chord of "A Hard Day's Night", one of the most analysed sonorities in rock. The sound everyone recognises is an ensemble effect that no single instrument can play: it is built from a twelve-string guitar, a bass, an overdubbed piano and bleed from the room. Even the guitarist who played it did not think of it as a chord he was playing. A twelve-string is not a six-string with the same notes, either. Its four doubled courses are tuned in octaves, so a pitch nobody fingered can be one of the most audible things in the sound. Register and doubling are part of a chord's identity, and no chord symbol can name that.
+The distinction matters because the voicing is harmony, not decoration. Register, spacing and doubling change what the ear hears a chord doing, and the same pitch classes arranged differently can stop functioning the same way. The extreme case is the opening chord of "A Hard Day's Night", one of the most analysed sonorities in rock. The sound everyone recognises is an ensemble effect that no single instrument can play: it is built from a twelve-string guitar, a bass, an overdubbed piano and bleed from the room.
+
+Even the guitarist who played it did not think of it as a chord he was playing. A twelve-string is not a six-string with the same notes, either. Its four doubled courses are tuned in octaves, so a pitch nobody fingered can be one of the most audible things in the sound. Register and doubling are part of a chord's identity, and no chord symbol can name that.
 
 > **Try it.** Play one chord three ways: close and low on the neck, spread across the neck, and up on the top three strings. It is the same chord every time. Say out loud what each version is now fit for.
 
@@ -855,7 +889,9 @@ A **spread** triad takes a close triad and lifts the middle note an octave, so C
 
 One warning about words. "Open position" in this sense means spread spacing. It has nothing to do with the other meaning of "open position" on guitar, which is playing near the nut using open strings. The same words, two unrelated meanings.
 
-Now turn the voice-leading rule into a generator. Start on the tonic triad in a spread voicing, high on the neck. Chain through the diatonic triads a third at a time: I, iii, V, vii°, ii, IV, vi, and back to I. In C that is C, Em, G, B diminished, Dm, F, Am. At each change, move exactly **one** voice, by a half or a whole step, to land on the closest spread voicing of the next chord. Check the first few. C E G becomes E G B: only the C moves, down a half step to B. E G B becomes G B D: only the E moves, down a whole step to D. G B D becomes B D F: only the G moves, a whole step down to F. The chain runs on, and the whole thing is a single descent down the neck.
+Now turn the voice-leading rule into a generator. Start on the tonic triad in a spread voicing, high on the neck. Chain through the diatonic triads a third at a time: I, iii, V, vii°, ii, IV, vi, and back to I. In C that is C, Em, G, B diminished, Dm, F, Am. At each change, move exactly **one** voice, by a half or a whole step, to land on the closest spread voicing of the next chord.
+
+Check the first few. C E G becomes E G B: only the C moves, down a half step to B. E G B becomes G B D: only the E moves, down a whole step to D. G B D becomes B D F: only the G moves, a whole step down to F. The chain runs on, and the whole thing is a single descent down the neck.
 
 Close with a real cadence, not another triad: V7 to I, here G7 to C. It is the only place a true dominant 7th appears, and it lands the study.
 
@@ -894,7 +930,9 @@ Repetition is what makes comping read as cohesive and intentional. Reinventing t
 
 Sequence matters. Lock the motif first, then depart from it, and then return to it. The return only lands as grounded because the motif was established as the baseline. Scaled up, this is riff comping: holding one whole melodic and rhythmic figure for eight bars at a time and letting the tune's own repetitions tell you when to change. A stable pattern is also what lets everyone else interact with you. A drummer can catch one of your hits and double it, and a soloist can build on a surface that stays put.
 
-You can put a walking bass line under the same rhythm. Play the chord's **root on beats 1 and 3**, and on beats 2 and 4 play an **approach note** toward the next root: a half step below it, a half step above it, or a whole step above it. Which sounds best depends on the interval between the two roots, so try more than one direction. It works most cleanly where chords change every two beats; on a chord that lasts a bar, apply the same logic with the root passing to itself and then approaching the next chord. Once the bass line is solid, the chord voicing itself can come off a rigid grid, say to beat 1 and the "and" of beat 3, for a less mechanical feel. The same rule applies throughout: vary only after the base pattern is locked.
+You can put a walking bass line under the same rhythm. Play the chord's **root on beats 1 and 3**, and on beats 2 and 4 play an **approach note** toward the next root: a half step below it, a half step above it, or a whole step above it. Which sounds best depends on the interval between the two roots, so try more than one direction.
+
+It works most cleanly where chords change every two beats; on a chord that lasts a bar, apply the same logic with the root passing to itself and then approaching the next chord. Once the bass line is solid, the chord voicing itself can come off a rigid grid, say to beat 1 and the "and" of beat 3, for a less mechanical feel. The same rule applies throughout: vary only after the base pattern is locked.
 
 > **Try it.** Hold a two-hit-per-bar motif through a whole chorus, the "and" of 1 and beat 3. Then add the walking bass: root on beats 1 and 3, an approach note on 2 and 4.
 
@@ -928,7 +966,9 @@ Two harmony instruments playing independently read as clutter, however good each
 
 ### Dividing the role live
 
-The most reliable fix is to **assign roles out loud, at the top of the tune**, as a bandleader calls a form. "You comp the head, I'll comp the first solo, you take the second, I'll comp the head out, and you can add fills." That removes the guesswork instead of negotiating it in real time. With players you know well, the call can shrink to a nonverbal one: one player starts comping, the other catches on within a bar or two and drops out. If there is no time to negotiate at all, the unrehearsed default in a jam session is that the piano is the primary comper and the guitarist behaves like a horn player, soloing when cued and otherwise laying out.
+The most reliable fix is to **assign roles out loud, at the top of the tune**, as a bandleader calls a form. "You comp the head, I'll comp the first solo, you take the second, I'll comp the head out, and you can add fills." That removes the guesswork instead of negotiating it in real time.
+
+With players you know well, the call can shrink to a nonverbal one: one player starts comping, the other catches on within a bar or two and drops out. If there is no time to negotiate at all, the unrehearsed default in a jam session is that the piano is the primary comper and the guitarist behaves like a horn player, soloing when cued and otherwise laying out.
 
 Three habits keep the division working once the tune is rolling.
 
@@ -942,7 +982,9 @@ Three habits keep the division working once the tune is rolling.
 
 A rhythm part can sit under someone else's comping when it has stopped behaving like comping at all. A **Freddie Green** straight-quarter-note guitar part under a comping piano works precisely because it has become a second drummer: completely predictable and harmonically unassertive. The other route is arrangement, writing a unison hit in advance so both instruments land it together.
 
-Style also decides who carries the groove. On a bossa nova the convention flips, and the **guitar** owns the repeating groove while the piano answers it with sparser harmony and fills. Only one instrument should carry the ostinato at a time. In the classic bossa pattern the thumb keeps a steady half-note bass on beats 1 and 3, and the fingers stab syncopated chord tones above it, so that only about two of the roughly six chord attacks in the two-bar pattern land on the beat. The bounce comes from the offbeats. Learn it by building it up: the bass alone, then one chord attack at a time, isolating the offbeats if they are the sticking point. When accompanying a singer, loosen the strict pattern and keep the pulse unbroken, playing just the root on a chord change if that keeps the timing smooth.
+Style also decides who carries the groove. On a bossa nova the convention flips, and the **guitar** owns the repeating groove while the piano answers it with sparser harmony and fills. Only one instrument should carry the ostinato at a time. In the classic bossa pattern the thumb keeps a steady half-note bass on beats 1 and 3, and the fingers stab syncopated chord tones above it, so that only about two of the roughly six chord attacks in the two-bar pattern land on the beat.
+
+The bounce comes from the offbeats. Learn it by building it up: the bass alone, then one chord attack at a time, isolating the offbeats if they are the sticking point. When accompanying a singer, loosen the strict pattern and keep the pulse unbroken, playing just the root on a chord change if that keeps the timing smooth.
 
 > **Try it.** Play along with a recording that already has a comping instrument. Comp only in its gaps for one chorus. Then lay out completely for the next one and listen to what changed.
 
@@ -981,7 +1023,9 @@ In chord melody you play the tune on top and the harmony underneath. The key hab
 
 That gives you an indexing system for your voicings. File each one by **which chord tone the melody note is, and which string it lands on**. That is the lookup you actually need mid-arrangement, and it is why a shape transfers to any chord of that quality by sliding to the new root.
 
-The other half is physical, and it is the single most useful habit for playing a chord melody smoothly: **do not harmonise every note.** Choose, note by note, when to play a full shape and when to land just the melody note and let the previous harmony, or nothing, carry through. That is physically easier, because you often land the melody note alone with one finger before adding the rest. It also sounds better. The space between grabs reads as phrasing instead of a wall of block chords, and mostly single notes with occasional chords still sounds fully harmonised. For a sustained melody note across a chord change, play the first shape, glide the fretting finger to the next melody note while it holds, sound that note alone, and land the next shape from there.
+The other half is physical, and it is the single most useful habit for playing a chord melody smoothly: **do not harmonise every note.** Choose, note by note, when to play a full shape and when to land just the melody note and let the previous harmony, or nothing, carry through. That is physically easier, because you often land the melody note alone with one finger before adding the rest.
+
+It also sounds better. The space between grabs reads as phrasing instead of a wall of block chords, and mostly single notes with occasional chords still sounds fully harmonised. For a sustained melody note across a chord change, play the first shape, glide the fretting finger to the next melody note while it holds, sound that note alone, and land the next shape from there.
 
 > **Try it.** Take eight bars of a tune you know. Say each melody note's degree relative to the chord under it, out loud, as you play. Harmonise only the notes that start a phrase.
 
@@ -989,7 +1033,9 @@ The other half is physical, and it is the single most useful habit for playing a
 
 Everything above is built on one small thing. What is the smallest thing you can play that still states a dominant chord? **Two notes, the 3rd and the ♭7.** Change the 3rd and the chord flips from major to minor. Change the ♭7 to a major 7th and it stops being a dominant. With a bass player covering the root, that is all the guitar owes the chord.
 
-Take a twelve-bar blues in A. On A7 the two notes are C♯ (the 3rd) and G (the ♭7). For D7, the IV chord, the identical shape slides **down a half step** to give F♯ and C. For E7, the V chord, the same shape slides **up a half step** to give G♯ and D. Notice that the two notes swap roles on the way: on D7, F♯ is the 3rd and C the ♭7, so the C♯ that was the 3rd on A7 has become the 7th. One grip does the whole form: A7, down a half step for D7, up a half step back to A7, up a half step for E7, down a whole step to D7, and home to A7.
+Take a twelve-bar blues in A. On A7 the two notes are C♯ (the 3rd) and G (the ♭7). For D7, the IV chord, the identical shape slides **down a half step** to give F♯ and C. For E7, the V chord, the same shape slides **up a half step** to give G♯ and D.
+
+Notice that the two notes swap roles on the way: on D7, F♯ is the 3rd and C the ♭7, so the C♯ that was the 3rd on A7 has become the 7th. One grip does the whole form: A7, down a half step for D7, up a half step back to A7, up a half step for E7, down a whole step to D7, and home to A7.
 
 The larger sounds grow from this pair. The rootless 9ths and 13ths are these two notes with colour stacked on top. Embellishments fall out of it too: raising the 3rd to the 4th and back gives a sus4 effect, and alternating a low diad against a high-string stab gives register contrast. It is also the arrangement fix for a crowded track. Two notes leave room for a vocal where a barre chord does not. A good build order is to lock the bare diads through the full form first, then add embellishments one layer at a time, and finally apply the approach to other progressions by ear, listening for the rhythmic spaces where a small fragment fits.
 

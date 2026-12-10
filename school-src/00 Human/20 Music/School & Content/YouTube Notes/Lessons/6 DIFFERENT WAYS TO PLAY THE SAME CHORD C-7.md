@@ -24,7 +24,9 @@ tags: [yt-note, music, watch-only, guitar, chords, voicings, cm7]
 
 ## Synopsis
 
-Six voicings of a single chord — **Cm7** — in under a minute. The description keeps it to one line: one guitar chord played multiple different ways. This is the most directly practiceable video in the batch, because the target is fixed and only the grip changes, which makes it a voicing drill rather than a lesson.
+- Six voicings of a single chord — **Cm7** — in under a minute.
+  - The description keeps it to one line: one guitar chord played multiple different ways.
+  - This is the most directly practiceable video in the batch, because the target is fixed and only the grip changes, which makes it a voicing drill rather than a lesson.
 
 ## What to watch for
 

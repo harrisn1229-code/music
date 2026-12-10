@@ -12,15 +12,18 @@ lesson: 1
 **Q.** What is the scan that finds a ii–V on an unfamiliar chart, and what are the two common cases where the promised I never turns up?
 
 > [!question]- Answer
-> **Scan for any m7 chord followed by a dominant 7th a fourth above it.** That is a ii–V, and whatever it points at is the intended I — even when the I never actually sounds.
+> **Scan for any m7 followed by a dominant 7th a fourth above it.** That's a ii–V; its target is the intended I, even if the I never sounds.
 >
-> The two cases: the **deceptive** move, where the ii–V lands on vi or ♭VI instead (`Dm7 G7 Am7`); and the **unresolved** ii–V, which moves straight to the next ii–V without resolving at all.
+> **Two cases where the I never arrives:**
+>
+> **Deceptive** — lands on vi or ♭VI instead: `Dm7 G7 Am7`.
+>
+> **Unresolved** — moves straight into the next ii–V.
 
 ## Why it matters
 
-This is the reading tip that pays for itself. It is also the fix for the commonest misreading of a bebop head — an unresolved chain of ii–Vs makes a chart look like it changes key every two bars when it does not.
-
-The chaining device behind it is worth having as a writing tool, not just an analysis one: make the I of one unit into the ii of the next, or simply drop a ii–V in front of any chord you want to arrive at.
+- Fixes the commonest misreading of a bebop head: a chain of unresolved ii–Vs looks like a key change every two bars, and isn't.
+- As a writing tool: make the I of one unit the ii of the next, or drop a ii–V in front of any chord you want to reach.
 
 ## Drill
 

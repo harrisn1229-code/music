@@ -33,7 +33,10 @@ Used on a send/return for a dedicated shimmer texture layered under the dry sign
 
 ## Used in my chains
 
-- **[[1 Drums FX Track|Drums FX Track]]** — *granular smear texture* (alongside [[Echobode]]): Splice small, Pitch +12, Recycle high for a shimmer cascade over a drum hit or reverse swell. This whole track is the FX lane — go wild, then gain-stage it back down. Not a fixed slot; printed per moment.
+- **[[1 Drums FX Track|Drums FX Track]]**
+  - *granular smear texture* (alongside [[Echobode]]): Splice small, Pitch +12, Recycle high for a shimmer cascade over a drum hit or reverse swell.
+  - This whole track is the FX lane — go wild, then gain-stage it back down.
+  - Not a fixed slot; printed per moment.
 
 ## Key Parameters
 

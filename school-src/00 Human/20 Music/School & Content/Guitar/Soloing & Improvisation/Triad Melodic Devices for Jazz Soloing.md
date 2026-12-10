@@ -7,7 +7,18 @@ source: Jens Larsen (music_enrich 2026-08-11)
 
 # Triad Melodic Devices for Jazz Soloing
 
-Part of [[Jazz Harmony]] and [[Bebop Vocabulary]]. A fourth distinct triad-soloing angle alongside the vault's other three: [[Triads as a Fretboard Map]] relocates **one** triad shape across three neck zones; [[Upper Structure Triads from Seventh Chords]] extracts a triad from **inside** a single seventh chord; [[Harmonized Scale Triads for Soloing]] harmonizes a **whole parent scale** into seven triads used in sequence up the neck. This page instead treats triads as **melodic raw material to be varied** — superimposing diatonic triads onto changes, reordering a triad's notes into different **inversions**, reshuffling the note order into **patterns** (3-1-5 instead of 1-3-5), and stacking a triad into a wide **spread/open voicing** — all worked over jazz ii-V-I and turnaround changes rather than a single vamp.
+Part of [[Jazz Harmony]] and [[Bebop Vocabulary]].
+
+**What it is** — triads as **melodic raw material to vary**, worked over jazz ii–V–I and turnaround changes.
+- Superimpose diatonic triads onto the changes.
+- Play a triad in different **inversions**.
+- Reorder it into **patterns** (3 – 1 – 5 instead of 1 – 3 – 5).
+- Spread it into a wide **open voicing**.
+
+**Other triad angles**
+- [[Triads as a Fretboard Map]] — one triad shape across three neck zones.
+- [[Upper Structure Triads from Seventh Chords]] — a triad from inside one seventh chord.
+- [[Harmonized Scale Triads for Soloing]] — a whole scale as seven triads in sequence.
 
 ## 1. Superimposing diatonic triads onto chords
 The base move: instead of running the full 4-note chord/scale, pick out just a **3-note diatonic triad that sits inside it** and use that as the melodic core of the phrase. Worked example over a **Dm7 – G7 – Cmaj7** ii-V-I:
@@ -19,10 +30,14 @@ The base move: instead of running the full 4-note chord/scale, pick out just a *
 
 **Practice methods (two, use both):**
 1. **Straight through the scale** — take a major scale (worked in C major) and play every diatonic triad in root position, one per scale degree, ascending.
-2. **Along the neck, by string set** — instead of scale-degree order, take one string set (e.g. the middle string set) and find the diatonic triad that sits there physically first, then build outward from that shape rather than from scale-degree order. Requires memorizing where each of the seven diatonic triads (C major, D minor, E minor, F major, G major, A minor, B diminished) sits relative to a given root, and relating each one back to the chord it might be superimposed over (e.g. "if I play F major over D minor, I get the 3rd-5th-7th; if I play B diminished over D minor, I get the 13th-root-3rd").
+2. **Along the neck, by string set** — pick one string set (e.g. the middle strings), find the diatonic triad that sits there first, and build outward from that shape instead of in scale-degree order.
+   - Memorise where each of the seven diatonic triads (C, Dm, Em, F, G, Am, B°) sits relative to a given root.
+   - Relate each to the chord it may be superimposed over. F major over Dm gives the 3rd – 5th – 7th; B diminished over Dm gives the 13th – root – 3rd.
 
 ## 2. Triad inversions as a melodic device
-An inversion just moves the lowest note of a triad up an octave: C major root position **C-E-G** → first inversion **E-G-C** → second inversion **G-C-E**. The technique is deliberately practicing triads **starting from the 3rd or 5th, not the root** — melodically different from root-position triads even though the pitch content is identical, and it forces you to think of the triad's identity independent of where the root falls.
+**Inversion** — move the lowest note up an octave.
+- C major: root position **C – E – G**, 1st inversion **E – G – C**, 2nd inversion **G – C – E**.
+- Practise triads **starting from the 3rd or 5th**. Same pitches, a different melodic shape, and you learn the triad's identity apart from where its root falls.
 
 **First-inversion worked example — a full ii-V-I lick:**
 - **Dm7:** D minor triad in **1st inversion**, starting on the 3rd — **F-A-D**.
@@ -33,12 +48,20 @@ An inversion just moves the lowest note of a triad up an octave: C major root po
 
 *(general starting point, not stated as a rule in the source but implied: augmented and diminished triads behave differently under inversion than major/minor — augmented triads are symmetrical (every inversion is still an augmented triad), diminished triads are not — worth knowing before assuming "invert" always changes the sound the way it does for major/minor.)*
 
-**The hard part, named directly in the source:** you have to start thinking of the triad **from the 3rd**, not the root, which fights the habit of always naming/finding a triad from its root. Drill it through a full scale of 1st-inversion triads to build that reflex — "okay, I'm playing a G major first-inversion triad, so I'm starting on B, then D, then G" — and it's explicitly fine to learn the *melodic shape by ear* first, without naming notes, then backfill the theory once the sound is internalized.
+**The hard part** — thinking of the triad **from the 3rd**, not the root.
+- Drill a full scale of 1st-inversion triads: "a G major first-inversion triad, so I start on B, then D, then G."
+- It is fine to learn the shape by ear first, without naming notes, and backfill the theory later.
 
-**Second-inversion worked example — using a borrowed dominant color:** a passing-chord lick built from **diatonic triads in 2nd inversion** (start on the 5th, up to the root, up to the 3rd): **D minor (2nd inv) → E minor (2nd inv) → F minor (2nd inv) → G major**, resolving with a short scale run to the **3rd of Cmaj7**. The **F minor** triad here is deliberately **borrowed from C harmonic minor** (not diatonic to C major) — sourced from treating the **D7** in this spot as if it were built on **C harmonic minor** rather than plain C major, which is why D minor → E minor → F minor forms a chromatically-connected passing run up to G7 before resolving to C. Named explicitly as **"a nice trick... using material from the minor key on the dominant is a really good idea if you want to get some variation into the lines."** Cross-links [[Borrowed Chords|Borrowed Chords]] and [[Altered Chords]] — the underlying move is the same modal-interchange logic, applied melodically (triad choice) rather than harmonically (chord choice).
+**2nd-inversion example — borrowed dominant colour**
+- **Line** — Dm → Em → Fm (each in 2nd inversion: 5th, root, 3rd) → G major, then a short scale run to the **3rd of Cmaj7**.
+- **Fm is borrowed from C harmonic minor** (not diatonic to C major). It comes from treating the D7 here as built on C harmonic minor. That is why Dm → Em → Fm makes a chromatically connected run up to G7 before resolving.
+- "A nice trick… using material from the minor key on the dominant is a really good idea if you want to get some variation into the lines."
+- Same modal-interchange logic as [[Borrowed Chords]] and [[Altered Chords]], applied to triad choice instead of chord choice.
 
 ## 3. Triad patterns — reordering the notes (3-1-5 instead of 1-3-5)
-Beyond inversion (which note is lowest), the **order you play the notes in** is its own melodic variable. A triad played straight is **1-3-5**; the pattern demonstrated here is **3-1-5** — start on the 3rd, drop down to the root, then jump up to the 5th. This introduces a wide **5th interval as a melodic leap** mid-phrase that a straight 1-3-5 run doesn't have, described as breaking up the line "in a really nice way."
+**Note order is its own variable** — straight is **1 – 3 – 5**; the pattern here is **3 – 1 – 5**.
+- Start on the 3rd, drop to the root, leap up to the 5th.
+- Adds a wide 5th leap mid-phrase that a straight run lacks, breaking up the line "in a really nice way".
 
 **Worked example over a Dm7-G7alt-Cmaj7:**
 - **Dm7:** F major triad played **3-1-5** (A, down to F, up to C), then a **D sus4 triad** (not elaborated further in this lesson), then a small diatonic third (E to G).
@@ -48,7 +71,9 @@ Beyond inversion (which note is lowest), the **order you play the notes in** is 
 Practice the same way as the other triad devices — run the 3-1-5 pattern through every diatonic triad of a scale, ascending, to internalize the shape as a reflex rather than a one-off lick.
 
 ## 4. Spread (open-voiced) triads
-**Construction:** take a close-position triad (C major: **C-E-G**) and move the **middle note up an octave** — C-E-G becomes **C-G-E(up an octave)**, spreading the three notes across a wider interval span. Works as both a **chord voicing** (see [[Quartal Chord Voicings]] and [[Chord Voicings]] for other wide-interval comping shapes) and a strong **arpeggio/melodic shape**, because the large leaps are still fully consonant (it's still just a triad) while sounding much more open than a close-position run.
+**Construction** — take a close triad (C – E – G) and move the **middle note up an octave**: **C – G – E** (E an octave up).
+- Works as a **chord voicing** (see [[Quartal Chord Voicings]], [[Chord Voicings]]) and as an arpeggio shape.
+- The leaps are still fully consonant, but sound far more open than a close-position run.
 
 **Worked example over Dm7-G7alt-Cmaj7:**
 - **Dm7:** **D minor, 1st inversion, spread voicing** — F, then D, then up to A (the 5th) — followed by a **descending scale run**, deliberately resolving the wide-interval opening phrase by stepping back down in the **opposite direction** it opened in (a general shape-balancing principle: after a big ascending leap, resolve with stepwise descending motion).
@@ -61,20 +86,41 @@ Practice the same way as the other triad devices — run the 3-1-5 pattern throu
 - The **string-skipping itself** is worth isolating as its own drill focus, separate from the harmonic/melodic content — "you're skipping different strings all the way up," which is a right-hand coordination problem independent of what triad you're playing.
 
 ## 7. Triad + fixed enclosure on every note (the Charlie Parker device)
-A different generative move from §1–4: instead of varying inversion/order/spread, wrap **every note of a plain diatonic triad** in the same fixed enclosure shape — **one diatonic scale step above** the target, then **one chromatic half step below**, landing on the target. This is a real Charlie Parker line, transcribed off a **C major triad over Cmaj7**, and it's exactly the vault's "diatonic above, chromatic below" enclosure row (see [[Bebop Vocabulary]] §2's table — D–B–C off a target of C) applied systematically to all three notes of a triad rather than to one isolated chord tone. **Triad-agnostic:** the same wrap-every-note treatment was demonstrated off the **G triad** (V, the 5th chord in C) and the **A minor triad** (vi, the 6th chord in C), both confirmed to work — pick any diatonic triad in the key and the device holds.
+**Different move from §1–4 — wrap every note of a diatonic triad in the same enclosure.** Each target gets **one diatonic step above**, then **one chromatic half step below**, then the target.
+- A real Charlie Parker line, transcribed off a **C major triad over Cmaj7**. For target C it is D – B – C ([[Bebop Vocabulary]] §2's "diatonic above, chromatic below" row), applied to all three triad notes.
+- **Triad-agnostic** — also confirmed off the **G triad** (V) and the **A minor triad** (vi). Any diatonic triad works.
 
-**Avoid-note filter for choosing which diatonic triad.** When running this device as a full scalar pass over the tonic (Cmaj7), the source restricts the triad choice to the four diatonic triads that **don't contain the note F** — **C major, E minor, A minor, G major** — leaving out D minor and B diminished, both of which carry F. F is Cmaj7's own **avoid note** (the 4th, a half step above the major 3rd), so this is triad selection built directly on avoid-tone theory: work out which of the seven diatonic triads carry the tonic's avoid tone, exclude them, and apply the enclosure-wrap device freely inside what's left. *(general starting point: the same check generalizes to any diatonic major-7 tonic — find its avoid tone, then find which diatonic triads contain it, before soloing.)*
+**Avoid-note filter — which triads to use**
+- Over a Cmaj7 tonic, use only the four diatonic triads **without F**: **C, Em, Am, G**. Dm and B° both contain F.
+- F is Cmaj7's **avoid note** (the 4th, a half step above the major 3rd).
+- Method: find the tonic's avoid tone, drop the triads containing it, apply the enclosure wrap inside what's left.
+- Generalises to any diatonic major-7 tonic.
 
 ## 8. Harmonized passing-tone triads (targeting between two chord tones)
-A melodic-connective device distinct from the other devices on this page: instead of picking one triad and decorating it, pick **two notes of the underlying chord's own arpeggio to connect** — worked example: **C (root) to E (3rd)** over Cmaj7. Walk the major scale stepwise between them (C-D-E). **Harmonize each scale tone passed through with its own diatonic triad in the key**, treating that passing tone as **the 5th of the harmonizing triad**. Apply **§7's enclosure pattern** (diatonic step above, chromatic half step below) to target each harmonized triad's top note, then **arpeggiate** the triad once landed, before moving to the next passing tone and repeating. The worked C→E line closes with an **E minor triad** tacked on the end (E minor is one of the tonic's non-avoid-note triads from §7). **Generalizes to any two-note stretch of the same arpeggio** — also demonstrated **3rd (E) to 5th (G)** and **5th (G) to 7th (B)**.
+**Harmonised passing tones** — connect two notes of the chord's arpeggio.
+- **Example** — C (root) to E (3rd) over Cmaj7.
+1. Walk the major scale between them (C – D – E).
+2. Harmonise each passing tone with its own diatonic triad, treating that tone as the **5th** of the triad.
+3. Target each triad's top note with §7's enclosure (diatonic step above, chromatic half step below).
+4. Arpeggiate the triad once you land, then move to the next passing tone.
+5. The C → E line closes on an **E minor** triad (one of the non-avoid triads from §7).
+- **Other stretches** — E → G (3rd to 5th) and G → B (5th to 7th).
 
 **Both §7 and §8 transfer across any diatonic chord in the key, by function** — because the material is drawn from the parent scale rather than tied to one specific chord voicing, lines built this way over the tonic also work over whichever other diatonic chord happens to be sounding.
 
-**Transplanted onto the ii chord, via ii/V interchangeability.** Both devices, already drilled over the tonic, get reapplied to **D minor (ii)** — and because ii-chord vocabulary and its paired V chord are treated as functionally interchangeable targets ("you can play D Minor ideas over G7 and vice versa"), a D-minor-built line also plays straight over G7 unmodified. Chained into a full **Dm7 → G7 → Cmaj7** 251: the D-minor-derived material carries the ii-V, then the tonic-based §7/§8 material takes over once the progression resolves. → [[The ii-V-I]] for the cadence/function relationships this leans on. Once the note-choice devices are solid, the video's own next steps are to **add rhythmic variation** (these are taught as straight eighths specifically so rhythm can be layered on after) and to **freely mix with general bebop/jazz language** ([[Bebop Vocabulary]]) rather than treating the triad devices as a closed system.
+**Move it to the ii chord** — ii and its V are interchangeable targets ("you can play D minor ideas over G7 and vice versa").
+- Reapply both devices over **Dm (ii)**; a D-minor line also plays over G7 unmodified.
+- **Full ii–V–I** — `Dm7 | G7 | Cmaj7`: D-minor material carries the ii–V, then the tonic-based §7/§8 material takes over. See [[The ii-V-I]].
+- **Next steps** — add rhythmic variation (the devices are taught in straight eighths), and mix freely with [[Bebop Vocabulary]]. Don't treat the triad devices as a closed system.
 
 ## 5. Modal color triads over a static major7 (worked over Out of Nowhere's opening G major7)
 Beyond the basic diatonic set, a **static** major7 chord (two bars or more, no motion) is an invitation to reach for progressively more "outside" triad families — worked over the tune's opening G major7:
-- **Basic diatonic set (4 triads):** the chord itself (**G major**), the top-three-notes triad (**B minor**, 3-5-7), the extensions triad (**D major**, 5-7-9), and the 6th/13th triad (**E minor**, root-3-6). **Deliberately left out: A minor (ii), C major (IV), F♯ diminished (vii°)** — all three contain the plain natural 4th (C against G major7), the "weak"/avoid note against a major7 sound; with only three notes in a triad, one that contains a note you don't want is a lot less useful than one that doesn't.
+- **Basic diatonic set (4 triads)** over a G major7 sound:
+  - **G major** — the chord itself.
+  - **B minor** — 3 – 5 – 7.
+  - **D major** — 5 – 7 – 9.
+  - **E minor** — R – 3 – 6.
+  - **Left out: Am (ii), C (IV), F♯° (vii°).** All contain the natural 4th (C against Gmaj7), the avoid note. A triad with a note you don't want is far less useful.
 - **Lydian (G major7♯11) reopens those three:** raising the 4th to C♯ removes the avoid-note problem — **C♯ diminished** (still the least useful, diminished triads read unstable), **A major** (genuinely strong — a clear "outside the key but still resolves" color), **F♯ minor** (also solid).
 - **Lydian augmented (= the parent major scale's IV-flavor swapped for melodic minor rooted a major 3rd up — here, E melodic minor over G):** adds **B major** and **G augmented** as further colors, a clear step further out than plain Lydian.
 - **Augmented scale (hexatonic, symmetric — two major triads a major 3rd apart):** for the "augmented major7" sound specifically, combine **G major + E♭ major** triads.
@@ -82,8 +128,10 @@ Beyond the basic diatonic set, a **static** major7 chord (two bars or more, no m
 
 ## 6. Cross-chord connective devices
 Two reusable ways to link triad material *across* a chord change rather than treating each chord as an isolated puzzle, both demonstrated over Out of Nowhere's Gmaj7 → B♭m7-E♭7 move:
-- **Half-step motif transposition:** a triad idea built on one chord (here, the **B minor** triad on Gmaj7) is directly reusable a **half step down** on the following chord (B♭m7-E♭7) — using the shape as a transposable motif, rather than inventing unrelated material per chord, builds continuity across a whole phrase or section. Landing on the target in a **less literal, non-parallel way** is usually the nicer-sounding version of the same idea than a straight parallel slide.
-- **One-note scale-difference trick:** two adjacent chords' soloing scales sometimes differ by **exactly one note** — Gmaj7's own major scale and the G melodic minor used over the following C7 (a Lydian-dominant reharmonization) differ only in the 7th (**B → B♭**). Practical use: take whatever melodic idea is already being played on the first chord and swap that one note for the second chord's version, generating a connected line across the change almost for free (caveat: if the idea is triad-based, the swapped note still has to actually get used somewhere in the phrase, not just theoretically available).
+- **Half-step motif transposition** — a triad idea on one chord (B minor on Gmaj7) is reusable a **half step down** on the next chord (B♭m7 – E♭7). A transposable motif gives continuity across a phrase. Landing on the target in a **less literal, non-parallel** way usually sounds better than a straight parallel slide.
+- **One-note scale-difference trick** — adjacent chords' soloing scales sometimes differ by **exactly one note**. G major (over Gmaj7) and G melodic minor (over the following C7, a Lydian-dominant reading) differ only in the **3rd, B → B♭** (the 7th is F♯ in both).
+  - Take the idea you are already playing and swap that one note for the second chord's version: a connected line across the change, almost free.
+  - Caveat: if the idea is triad-based, the swapped note still has to be used somewhere in the phrase.
 
 ## Practice sequence
 1. Pick a key/progression (start with a static ii-V-I, e.g. Dm7-G7-Cmaj7 in C).

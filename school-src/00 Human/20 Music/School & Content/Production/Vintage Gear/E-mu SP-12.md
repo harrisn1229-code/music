@@ -13,7 +13,8 @@ briefed: backlog
 # E-mu SP-12
 
 ## What it is
-The Sampling Percussion 12-bit — E-mu's follow-up to the Drumulator and the direct ancestor of the [[E-mu SP-1200]]. It fused a drum machine with *user sampling* (1.2 seconds stock, 5 with the Turbo upgrade) and handed mid-80s hip hop its first taste of chopping your own drums into the machine.
+- The Sampling Percussion 12-bit — E-mu's follow-up to the Drumulator and the direct ancestor of the [[E-mu SP-1200]].
+- It fused a drum machine with *user sampling* (1.2 seconds stock, 5 with the Turbo upgrade) and handed mid-80s hip hop its first taste of chopping your own drums into the machine.
 
 ## What makes the sound
 - **12-bit / 27.5 kHz sampling through SSM analog filters** — the same crunchy-digital-into-warm-analog recipe the SP-1200 perfected two years later, a touch rawer here.

@@ -31,8 +31,18 @@ Used as an insert effect anywhere in a chain, independent of the Serum 2 instrum
 
 ## Techniques
 
-- **A MIDI-loopback trick to make Serum 2 FX's own envelopes/LFOs actually fire when it's fed by a different instrument** — Serum 2 FX's internal modulation (envelopes, LFOs synced to note-on) needs a MIDI note-on trigger, but an audio-effect track processing another instrument's audio doesn't normally pass MIDI note data through to it. Fix: create a new empty MIDI track, set its **MIDI From** to the source instrument's track (e.g. an Operator FM patch) so it receives the same note-on events, then set that new track's **MIDI To** back into the track holding Serum 2 FX and set **Monitor to In** — the note-on now reaches Serum 2 FX's own modulation system even though the audio it's actually processing comes from the separate instrument track. Without this, Serum 2 FX's envelopes/LFOs simply never trigger. → [[Operator]] — You Suck at Producing, [Why Ableton's Operator is Better than Serum (for FM)](https://www.youtube.com/watch?v=p60y3Y3dE3M)
-- **Map ONE LFO to several Serum FX parameters at once, for a cohesively "breathing" multi-stage wobble** — rather than modulating just the filter cutoff, route the same LFO (BPM sync off, a slow free rate like ~1.1 Hz, custom-shaped envelope) to multiple stages simultaneously: filter cutoff (the main wobble), an EQ low-cut's frequency (removes low end specifically at the wobble's peak), a distortion stage's Drive (gets more intense at the same peak), and a reverb's Mix (a brief splash of reverb right at the peak that decays slowly after) — every stage swells and recedes together on the same cycle instead of each device doing its own disconnected thing. Hyper/Dimension widening used here with **Size at ~1%** and **Mix maxed** (a narrower, more mix-forward alternative to the Hyper-at-zero/Dimension-only setting documented on [[Serum 2]]). Finish with Multiband + OTT to glue. → [[Randomized Rack Design]] — You Suck at Producing, [Why Ableton's Operator is Better than Serum (for FM)](https://www.youtube.com/watch?v=p60y3Y3dE3M)
+- **A MIDI-loopback trick to make Serum 2 FX's own envelopes/LFOs actually fire when it's fed by a different instrument**
+  - Serum 2 FX's internal modulation (envelopes, LFOs synced to note-on) needs a MIDI note-on trigger, but an audio-effect track processing another instrument's audio doesn't normally pass MIDI note data through to it.
+  - Fix: create a new empty MIDI track, set its **MIDI From** to the source instrument's track (e.g. an Operator FM patch) so it receives the same note-on events, then set that new track's **MIDI To** back into the track holding Serum 2 FX and set **Monitor to In**
+  - The note-on now reaches Serum 2 FX's own modulation system even though the audio it's actually processing comes from the separate instrument track.
+  - Without this, Serum 2 FX's envelopes/LFOs simply never trigger.
+  - → [[Operator]] — You Suck at Producing, [Why Ableton's Operator is Better than Serum (for FM)](https://www.youtube.com/watch?v=p60y3Y3dE3M)
+- **Map ONE LFO to several Serum FX parameters at once, for a cohesively "breathing" multi-stage wobble**
+  - Rather than modulating just the filter cutoff, route the same LFO (BPM sync off, a slow free rate like ~1.1 Hz, custom-shaped envelope) to multiple stages simultaneously: filter cutoff (the main wobble), an EQ low-cut's frequency (removes low end specifically at the wobble's peak), a distortion stage's Drive (gets more intense at the same peak), and a reverb's Mix (a brief splash of reverb right at the peak that decays slowly after)
+  - Every stage swells and recedes together on the same cycle instead of each device doing its own disconnected thing.
+  - Hyper/Dimension widening used here with **Size at ~1%** and **Mix maxed** (a narrower, more mix-forward alternative to the Hyper-at-zero/Dimension-only setting documented on [[Serum 2]]).
+  - Finish with Multiband + OTT to glue.
+  - → [[Randomized Rack Design]] — You Suck at Producing, [Why Ableton's Operator is Better than Serum (for FM)](https://www.youtube.com/watch?v=p60y3Y3dE3M)
 
 ## Key Parameters
 

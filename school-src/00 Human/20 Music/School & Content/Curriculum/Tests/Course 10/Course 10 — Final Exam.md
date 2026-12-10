@@ -182,7 +182,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q8.** **Because real deviation is informed and random deviation isn't**
 > *Rubric (5):* says random scatter is undirected (2) · says a real drummer's timing follows feel, groove and the role of each hit (2) · notes that a few hits landing well by luck doesn't rescue the rest (1)
-> A drummer's timing errors aren't errors — they track what the hit is for, where the groove sits, and how hard the phrase is pushing. Random scatter has none of that structure, so it destroys the dependable anchor a groove needs and replaces it with noise. The result reads as someone playing badly, which is worse than reading as a machine, because a machine at least sounds deliberate.
+> **A drummer's timing** tracks what the hit is for, where the groove sits and how hard the phrase pushes.
+> **Random scatter** has none of that, so it destroys the dependable anchor and adds noise.
+> **Result:** it reads as bad playing, which is worse than a machine, because a machine sounds deliberate.
 >
 > **Q9.** **Anchors on-grid, secondaries take the variation — the rule follows the metric role, not the instrument**
 > A hat marking a strong beat alone is an anchor; the same hat on offbeats is a secondary.
@@ -197,7 +199,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q13.** **The ear leans toward an expected strong beat and gets a syncopated ghost instead**
 > *Rubric (5):* says the listener anticipates the strong beat (2) · says the ghost lands off that expectation (2) · names the displaced anticipation as the tension that makes it groove (1)
-> Expectation is the raw material. The listener's attention leans forward toward where the next strong hit should be, and a ghost note arrives adjacent to it rather than on it. That small gap between anticipated and actual is the push-pull — it's why a groove pulls you along rather than just keeping time, and it's why ghost notes are structural rather than decorative.
+> **Expectation:** the listener's attention leans toward where the next strong hit should be.
+> **A ghost note** arrives next to that hit, not on it. The gap between anticipated and actual is the push-pull.
+> **So:** ghost notes are structural, not decorative. They make a groove pull you along instead of just keeping time.
 >
 > **Q14.** **A range, not a value — too wide reads as inconsistent rather than natural**
 >
@@ -218,5 +222,8 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q20.** **A kit can't ring an open hat through a closed one — enable *cut itself*. Bass tails too**
 > *Rubric (5):* names the open/closed hi-hat constraint (2) · names *cut itself* or an equivalent choke setting (1) · gives a second application — bass or 808 tails, or the four-limb ceiling (2)
-> One pair of hats can only be in one state at a time, so an open hat ringing underneath a closed one is physically impossible and the ear notices even when it can't say why. Enabling *cut itself* on the group makes each new hit stop the previous one. The same reasoning applies to overlapping bass or 808 tails, where the consequence is worse because two sustaining low notes sum unpredictably rather than just sounding odd. The four-limb ceiling is the same constraint applied to what you write rather than to what rings.
+> **Hats:** one pair is in one state at a time, so an open hat ringing under a closed one is impossible and the ear notices.
+> **Fix:** enable choke (cut itself) on the group, so each new hit stops the previous one.
+> **Same logic for bass and 808 tails,** worse because two sustaining low notes sum unpredictably.
+> **Four-limb ceiling:** the same constraint applied to what you write, not to what rings.
 ## ✅ End of test

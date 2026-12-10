@@ -9,7 +9,9 @@ tags: [chain, vocal, style, kenny-beats]
 
 # Kenny Beats Vocal Chain
 
-**Reference/vibe:** the modern rap/melodic-rap *engineer's* chain — not an artist tone but the template that recorded ~150 songs (Vince Staples, 03 Greedo, Dominic Fike lane). Clean, fast, identical on every punch-in: lean tracking chain, **the chain lives on the group**, all space on shared sends, and the tune amount calibrated to the artist's identity. Built by copying Alex Tumay's (Young Thug's engineer) Pro Tools template into Ableton; updated 2022.
+- **Reference/vibe:** the modern rap/melodic-rap *engineer's* chain — not an artist tone but the template that recorded ~150 songs (Vince Staples, 03 Greedo, Dominic Fike lane).
+- Clean, fast, identical on every punch-in: lean tracking chain, **the chain lives on the group**, all space on shared sends, and the tune amount calibrated to the artist's identity.
+- Built by copying Alex Tumay's (Young Thug's engineer) Pro Tools template into Ableton; updated 2022.
 **Signal source:** condenser through a clean pre — [[Neumann TLM 102]]. Delivery: anything from dry rap verse to fully tuned hooks; the chain doesn't change, the Auto-Tune settings do.
 
 ## Step 1 — Record (UAD Console)
@@ -18,11 +20,15 @@ tags: [chain, vocal, style, kenny-beats]
 2. **[[UAD Teletronix LA-2A]]** — his 2A stage, as **peak reduction not tone**: loudest word toward the quietest, "needle never past 7, 10 is really pushing it" on screams
 3. **[[UAD Pultec EQP-1A]]** — low ATTEN only; no air boost printed (the raise happens in the box, adjustable)
 
-**Track every take on TWO tracks** — monitored FX track + ghost latency track (no plugins, monitor off, out to a spare hardware pair); keepers come off the ghost track → [[Latency-Free Tracking]]. Record against a **2-track beat bounce** in a separate session — no limiter on the beat, ever. Lock tempo + key *before* anyone sings.
+- **Track every take on TWO tracks**
+  - Monitored FX track + ghost latency track (no plugins, monitor off, out to a spare hardware pair); keepers come off the ghost track → [[Latency-Free Tracking]].
+  - Record against a **2-track beat bounce** in a separate session — no limiter on the beat, ever.
+  - Lock tempo + key *before* anyone sings.
 
 ## Chain overview
 
-Gate the room → tune per-lane → lean corrective chain **on the group, tracks empty** → everything spatial on shared sends (one EchoBoy family, three reverb tiers) → the "sound-good-izer" lift stays OFF until the song is done. Punch-ins 30 minutes apart sound identical because there is exactly one chain.
+- Gate the room → tune per-lane → lean corrective chain **on the group, tracks empty** → everything spatial on shared sends (one EchoBoy family, three reverb tiers) → the "sound-good-izer" lift stays OFF until the song is done.
+- Punch-ins 30 minutes apart sound identical because there is exactly one chain.
 
 ## Step 2 — Process (Ableton, on [[2 Main Vocal Group|Main Vocal Group]])
 
@@ -55,9 +61,15 @@ Gate the room → tune per-lane → lean corrective chain **on the group, tracks
 
 - **Delays: ALL [[EchoBoy]]** — 1/4, 1/8, 1/16, slap, 1/2 returns share one EchoBoy setting varied only by subdivision; **band-limit with EchoBoy's internal high/low cut**, no EQ after (one plugin per return, one tone family). → [[Delay Send Slap]], [[Delay Send Other]]
 - **Delays sidechain-duck to the lead** — compressor on the returns keyed from the vocal: tails tuck under words, bloom in gaps. → [[Sidechaining]]
-- **Reverb tiers:** short = [[Pro-R 2]] "Vocal Backings Bright" (tweaked; Kenny used the original Pro-R in 2022) — body only, "you don't really hear it" · long + super-long = [[ValhallaVintageVerb]] ("just sounds right on vocals"). 2020 alt-recipe: [[ValhallaRoom]] 3.0 s, 100% wet, ~90% depth, EQ on the return. → [[Reverb Send Room]], [[Reverb Send Long]]
+- **Reverb tiers:**
+  - Short = [[Pro-R 2]] "Vocal Backings Bright" (tweaked; Kenny used the original Pro-R in 2022)
+  - Body only, "you don't really hear it" · long + super-long = [[ValhallaVintageVerb]] ("just sounds right on vocals"). 2020 alt-recipe: [[ValhallaRoom]] 3.0 s, 100% wet, ~90% depth, EQ on the return.
+  - → [[Reverb Send Room]], [[Reverb Send Long]]
 - **Doubler:** dropped from the 2022 chain. 2020 mode: [[Doubler2]] at ~20% on everybody — "a little bigger," never audibly doubled.
-- **Ad-lib group = pan-L + pan-R + phone-filter center track** — the band-limited phone track cuts through *between* the mains; optional [[PanMan]] drifting center ad-lib. Harmony stacks: copy-pairs at stepped pans (25L/25R, then 15L/15R in Live terms) — width with no widener plugin. → [[1 Backup Vocal Track|Backup Vocal Track]], [[1 Double Vocal Track|Double Vocal Track]]
+- **Ad-lib group = pan-L + pan-R + phone-filter center track**
+  - The band-limited phone track cuts through *between* the mains; optional [[PanMan]] drifting center ad-lib.
+  - Harmony stacks: copy-pairs at stepped pans (25L/25R, then 15L/15R in Live terms) — width with no widener plugin.
+  - → [[1 Backup Vocal Track|Backup Vocal Track]], [[1 Double Vocal Track|Double Vocal Track]]
 - **The "effects track"** — drag a line-end word to a dedicated track: loud [[EchoBoy]] **insert** (not send), high end cut, subdivision changed per throw, + long-verb send ducked under the ad-libs. Throws as arrangement events. → [[Automation]]
 
 ## Vocal arrangement
@@ -68,7 +80,8 @@ Gate the room → tune per-lane → lean corrective chain **on the group, tracks
 | Hook | main + a tight double | harmonies + a low octave |
 | Ad-libs | **own track, own group**, panned wide | delay throws on line-ends |
 
-**The move — the arrangement is a template, not a decision.** The chain lives on the group and is identical on every punch-in, so an artist can build a stack in real time without anyone stopping to dial anything. That's what makes ~150 songs possible: the vocal arrangement is *fast* rather than clever.
+- **The move — the arrangement is a template, not a decision.** The chain lives on the group and is identical on every punch-in, so an artist can build a stack in real time without anyone stopping to dial anything.
+- That's what makes ~150 songs possible: the vocal arrangement is *fast* rather than clever.
 
 **Doubles on emphasis words only** — not whole verses. Full-verse doubling flattens the delivery, which is the one thing this lane can't afford.
 

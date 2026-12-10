@@ -117,7 +117,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 > *Also accepted:* F · or the fifth (C) as a deliberate alternative.
 >
 > **Q6.** **Tune up an octave**
-> to the B above (~123 Hz), which keeps it in key and audible. Other legitimate moves: tune to the **fifth** instead of the root; keep the sub in key and let a **click layer** carry the audibility; or accept an out-of-key kick if it's short enough that no pitch registers. The rule is that a kick only needs to be in key when it rings long enough for the ear to hear a pitch.
+> Tune to the **B above (~123 Hz)** (B1 is ~61 Hz), which keeps it in key and audible.
+> **Other legitimate moves:** tune to the **fifth** (F♯) instead of the root; keep the sub in key and let a **click layer** carry audibility; or accept an out-of-key kick if it is short enough that no pitch registers.
+> **Rule:** a kick only needs to be in key when it rings long enough for the ear to hear a pitch.
 > *Rubric (5):* names octave-up as the primary fix (2) · offers a second option — fifth, layered click, or short-kick exemption (2) · notes that pitch only matters when the kick sustains (1)
 >
 > **Q7.** **When the kick is short enough that no pitch registers.**
@@ -130,7 +132,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 > *Also accepted:* anywhere in the 1–6 kHz region · or "the attack/noise layer" without a frequency.
 >
 > **Q10.** **They occupy the same fundamental, so they'll sum unpredictably**
-> — sometimes reinforcing into a boom, sometimes partially cancelling so the low end disappears. That's a **phase** relationship, and the first thing to check is whether flipping the polarity of one makes the low end fuller. After that: sidechain the 808 to the kick, or separate them in time or in register so they aren't both fundamental at once.
+> **Result:** sometimes they reinforce into a boom, sometimes they partly cancel and the low end disappears.
+> **Cause:** a **phase** relationship. First check whether flipping the polarity of one makes the low end fuller.
+> **Then:** sidechain the 808 to the kick, or separate them in time or register so both aren't fundamental at once.
 > *Rubric (5):* identifies the frequency collision / same fundamental (2) · names phase or cancellation as the mechanism (2) · offers a concrete first move — polarity check, sidechain, or separation (1)
 
 ## ✅ End of test

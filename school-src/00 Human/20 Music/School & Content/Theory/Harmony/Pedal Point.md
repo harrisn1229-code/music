@@ -14,7 +14,10 @@ Holding one bass note constant while the chords above it change reframes every o
 
 ## Where the pedal sits
 
-- **Tonic pedal (most common)**: the tonic note held throughout, chords of the key moving above it. "Jump" (Van Halen) — the intro is built entirely on a held C bass under G/C, C, F/C, G/C, and a few suspended chords; reharmonizing the bass to follow each chord root instead "completely loses the character" of the riff. "Eye of the Tiger" (Survivor) — verse 1 pedals the tonic under moving chords, creating sustained tension; verse 2 switches the bass to follow each chord root instead, and that switch itself reads as a release — the song was "being held in place" and then let go.
+- **Tonic pedal (most common)**
+  - The tonic note held throughout, chords of the key moving above it.
+  - "Jump" (Van Halen) — the intro is built entirely on a held C bass under G/C, C, F/C, G/C, and a few suspended chords; reharmonizing the bass to follow each chord root instead "completely loses the character" of the riff.
+  - "Eye of the Tiger" (Survivor) — verse 1 pedals the tonic under moving chords, creating sustained tension; verse 2 switches the bass to follow each chord root instead, and that switch itself reads as a release — the song was "being held in place" and then let go.
 - **Dominant pedal**: same idea, built on the 5th degree instead of the tonic — creates a different, more actively unresolved kind of tension since the pedal note itself wants to resolve.
 - **Inverted pedal**: the held note sits in a **treble/upper voice** instead of the bass — same device, different register. "Eye of the Tiger" actually layers two pedal points at once: the tonic-pedal bass described above, plus an electric guitar chugging on the same tonic note up in the treble range simultaneously — the treble instance is the inverted pedal.
 

@@ -9,7 +9,9 @@ swept: 2026-07-19
 
 # Synthwave
 
-**What makes it the genre:** the imagined 1980s, rebuilt with reverence — Juno chorus on everything harmonic, LinnDrum-family drums with gated reverb, a relentless 16th-note synth bass, and neon brightness as an emotional statement. It's *nostalgia engineering*: period-correct sound sources, but mixed with modern low end and loudness. Nearly always minor-key, mid-tempo, cinematic.
+- **What makes it the genre:** the imagined 1980s, rebuilt with reverence — Juno chorus on everything harmonic, LinnDrum-family drums with gated reverb, a relentless 16th-note synth bass, and neon brightness as an emotional statement.
+- It's *nostalgia engineering*: period-correct sound sources, but mixed with modern low end and loudness.
+- Nearly always minor-key, mid-tempo, cinematic.
 
 ## The pillars
 
@@ -17,7 +19,10 @@ swept: 2026-07-19
 - The center of the harmony: a bright Juno-style poly playing pads and held chords — **[[Model 84 Polyphonic Synthesizer]] "80s polysynth / Synthwave" recipe** (same recipe on [[Serum 2]] and [[Omnisphere]]).
 - It's a **bed that sits forward**: brighter and drier than a normal pad ([[BED Slot]] bright-variant) — filter ~75% open, Chorus II, minimal send. Brightness + dryness = up front without level ([[Stereo Field]] depth rule).
 - Stab variant: same patch, fast attack, short release — played on the off-beats.
-- 🎬 A single Juno-emulation instrument can carry the WHOLE harmonic side of a track — one worked build ran it across five separate roles (main pad, bass, a second "chorus-lift" pad, a pluck texture, a bell counter-melody), each with its own small effects recipe rather than a shared bus. Full per-layer breakdown below. → [[Model 84 Polyphonic Synthesizer]]
+- 🎬 A single Juno-emulation instrument can carry the WHOLE harmonic side of a track
+  - One worked build ran it across five separate roles (main pad, bass, a second "chorus-lift" pad, a pluck texture, a bell counter-melody), each with its own small effects recipe rather than a shared bus.
+  - Full per-layer breakdown below.
+  - → [[Model 84 Polyphonic Synthesizer]]
 
 ### 2. Drums — LinnDrum physics + gated reverb
 - Palette: LinnDrum / Oberheim DMX / TR-707 samples (or 808 kick under a Linn snare). Straight 8ths, four-on-the-floor or the half-time "driving at night" beat.
@@ -77,7 +82,9 @@ swept: 2026-07-19
 - **Reverse reverb + aggressive low-frequency removal as a rising intro transition** — combine a reverse-reverb swell with cutting a large chunk of low end on the same element for a thinning, rising lead-in to the drop. → [[Reverb]]
 - **Filter sweep over the WHOLE intro section**, confirming the general filtered-intro arrangement move for this genre specifically. → [[Arrangement and Song Form]], [[Auto Filter]]
 - **Saw lead: slow LFO on oscillator pitch + flanger + a generous reverb send** — the recipe reached for when a first pass on a saw lead read as flat/dry: modulate pitch gently rather than statically, add a flanger for movement, and lean much harder on reverb send level than feels natural at first.
-- **Melody rhythm placement should dodge whatever rhythmic hit already grabbed the ear elsewhere** — before placing a lead note on a strong beat, check whether another part (a stab, a bass hit) already occupies and "claims" that beat rhythmically; if so, write the melody note somewhere else. → [[Melody Writing]]
+- **Melody rhythm placement should dodge whatever rhythmic hit already grabbed the ear elsewhere**
+  - Before placing a lead note on a strong beat, check whether another part (a stab, a bass hit) already occupies and "claims" that beat rhythmically; if so, write the melody note somewhere else.
+  - → [[Melody Writing]]
 - **Sometimes skip the kick on some beats** rather than four-on-the-floor throughout — a legitimate genre variation, not a mistake.
 - **B-section energy lift: duplicate and "beef up" the SAME bass and kick parts** rather than writing new ones — reads as a structural jump in intensity from the existing material alone. → [[Arrangement and Song Form]]
 - **A IVm7sus-over-tonic ("four sus") cadence chord as a synth-wavy alternate to a plain IV major** — worth filing as a genre-flavored substitution option, even when not fully committed to in a given track. → [[Suspended Chords]]
@@ -88,14 +95,24 @@ swept: 2026-07-19
 
 One Juno-emulation instrument, five roles, each with a distinct small effects chain:
 
-- **Main pad:** attack/envelope pulled down for a dry starting tone → chorus (applied BEFORE the arpeggiator, not after) → tape/cassette warmth → heavy reverb ("it wants to be a big sound," and stacks well with the chorus for extra size) → EQ (cut the audible low notes) → delay. A half-time effect was tried on this chain and then removed for being unused — audition optional stages and cut what isn't earning its keep rather than leaving a dead device in a shipped chain.
+- **Main pad:**
+  - Attack/envelope pulled down for a dry starting tone → chorus (applied BEFORE the arpeggiator, not after) → tape/cassette warmth → heavy reverb ("it wants to be a big sound," and stacks well with the chorus for extra size) → EQ (cut the audible low notes) → delay.
+  - A half-time effect was tried on this chain and then removed for being unused — audition optional stages and cut what isn't earning its keep rather than leaving a dead device in a shipped chain.
 - **Bass, written early ("so I can make sure it's right"):** follows the chord progression's own root notes, with extra notes added on top purely for bounce/rhythm, then [[Decapitator]] afterward for crunch.
 - **Second "chorus-lift" pad,** added once the base pad+bass+drums felt too small for the chorus: same dry-start move (envelope AND frequency pulled down) → EQ (lows + a deeper mid cut than the main pad) → delay → reverb.
 - **Pluck texture layer,** hook-second-half only: reverb → delay → EQ (heavy low cut, since the patch barely has low end to begin with) → auto-panned side to side for movement — a texture/ear-candy layer, not a melodic part.
 - **Bell counter-melody,** end-of-verse only: a **tape, eighth-note, ping-pong delay** (modulation down, drive low, mix pushed up) is effectively the entire processing chain — called a repeat go-to ("I like to use this delay a lot"). Owned lane: [[EchoBoy]].
-- **Drums:** two Splice kits picked specifically for "80s pop kind of drums" character over a generic trap/hip-hop bank (**Oliver's Power Tools pack two**, **"Medicine Hyper Color"**); the now-familiar hi-hat recipe on this channel — shorten the tail, pitch down, then nudge off the kick — reappears here with the exact repeatable keyboard workflow named for the first time: **Select None → Ctrl+A → Shift-right arrow twice**. → [[Pocket and Microtiming]], [[Genre Drum Patterns]]
-- **Priority statement:** "the drums are pretty simple... but for me the main part is the bass, the bass gives it the rhythm and the swing" — bass over drum groove as the primary rhythmic driver, worth weighing against this genre's usual "16th-note bass engine as the groove" framing above (pillar 3) rather than treating as a contradiction — here the bass is a chord-root-following part with bounce notes, not the driving 16th-note mono line.
-- **Arrangement:** quick two-part intro → panned descending toms (high/mid/low) → a plain riser from a Splice "BWB kit" → verse/chorus contrast built entirely from muting the main pad (chorus = pad + arp together; verse = pad OUT, bell fills the tail of each verse) rather than writing new parts per section. A snare roll is built by chopping a section with Ableton's Cut tool (Shift-click to slice) and duplicating the pieces.
+- **Drums:**
+  - Two Splice kits picked specifically for "80s pop kind of drums" character over a generic trap/hip-hop bank (**Oliver's Power Tools pack two**, **"Medicine Hyper Color"**)
+  - The now-familiar hi-hat recipe on this channel — shorten the tail, pitch down, then nudge off the kick — reappears here with the exact repeatable keyboard workflow named for the first time: **Select None → Ctrl+A → Shift-right arrow twice**.
+  - → [[Pocket and Microtiming]], [[Genre Drum Patterns]]
+- **Priority statement:**
+  - "the drums are pretty simple... but for me the main part is the bass, the bass gives it the rhythm and the swing"
+  - Bass over drum groove as the primary rhythmic driver, worth weighing against this genre's usual "16th-note bass engine as the groove" framing above (pillar 3) rather than treating as a contradiction
+  - Here the bass is a chord-root-following part with bounce notes, not the driving 16th-note mono line.
+- **Arrangement:**
+  - Quick two-part intro → panned descending toms (high/mid/low) → a plain riser from a Splice "BWB kit" → verse/chorus contrast built entirely from muting the main pad (chorus = pad + arp together; verse = pad OUT, bell fills the tail of each verse) rather than writing new parts per section.
+  - A snare roll is built by chopping a section with Ableton's Cut tool (Shift-click to slice) and duplicating the pieces.
 
 *Source: loner, [[how to make an 80's synthwave-pop beat for the weeknd.]] — captions, good confidence.*
 

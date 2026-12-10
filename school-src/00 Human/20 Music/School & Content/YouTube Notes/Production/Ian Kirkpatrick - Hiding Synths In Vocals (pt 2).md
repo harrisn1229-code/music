@@ -21,7 +21,9 @@ briefed: backlog
 
 ## Synopsis
 
-Part 2 of the hidden-synth idea, with the actual method: **build the synth patch out of the vocal word itself.** He drags the word "move" into **PadShop** (the granular synth) and makes a patch so the pad sounds like the "ooh" of *move*; then does the same for "me." The synth is literally the vowel of the word, so it fuses invisibly under the vocal.
+- Part 2 of the hidden-synth idea, with the actual method: **build the synth patch out of the vocal word itself.**
+  - He drags the word "move" into **PadShop** (the granular synth) and makes a patch so the pad sounds like the "ooh" of *move*; then does the same for "me."
+  - The synth is literally the vowel of the word, so it fuses invisibly under the vocal.
 
 ## Techniques
 

@@ -21,7 +21,9 @@ tags: [yt-note, music, theory, songwriting, lyrics]
 
 ## Synopsis
 
-A watch-only page — no captions available. Per the video's own description: an investigation of why so many pop choruses end on the word "tonight" as a closing hook — naming Ed Sheeran, Vanessa Carlton, *The Greatest Showman*, Scissor Sisters, Train, Chris de Burgh, Bill Haley, and Jerome Kern as examples of the pattern across nearly a century of popular music. The video is based on/credits a Twin Monarch blog post specifically about this recurring device, referred to there as "the Tonight Trick."
+- A watch-only page — no captions available.
+  - Per the video's own description: an investigation of why so many pop choruses end on the word "tonight" as a closing hook — naming Ed Sheeran, Vanessa Carlton, *The Greatest Showman*, Scissor Sisters, Train, Chris de Burgh, Bill Haley, and Jerome Kern as examples of the pattern across nearly a century of popular music.
+  - The video is based on/credits a Twin Monarch blog post specifically about this recurring device, referred to there as "the Tonight Trick."
 
 ## What to watch for
 

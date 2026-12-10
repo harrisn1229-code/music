@@ -12,11 +12,18 @@ lesson: 2
 **Q.** What does retune speed control, and how is it a stylistic choice?
 
 > [!question]- Answer
-> **How fast correction pulls a note to pitch.** **Slow** preserves scoops, slides and vibrato — inaudible, transparent tuning. **Fast/zero** snaps instantly, killing scoops and stepping the vibrato — the hard Auto-Tune sound. No correct setting: a genre at each end.
+> **How fast correction pulls a note to pitch.**
+>
+> **Slow** — preserves scoops, slides, vibrato; transparent.
+>
+> **Fast/zero** — snaps instantly, kills scoops, steps the vibrato: the hard Auto-Tune sound.
+>
+> No correct setting; a genre sits at each end.
 
 ## Why it matters
 
-The reference points are widely known. The addition worth keeping: **fast retune destroys vibrato**, and the real mistake isn't picking either end — it's reaching for fast retune to fix a pitch problem and getting the effect by accident.
+- **Fast retune destroys vibrato.**
+- The real mistake is reaching for fast retune to fix a pitch problem and getting the effect by accident.
 
 ## Drill
 

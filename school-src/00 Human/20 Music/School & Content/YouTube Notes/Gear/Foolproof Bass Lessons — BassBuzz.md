@@ -19,7 +19,9 @@ briefed: backlog
 
 ## Synopsis
 
-This is BassBuzz's 68-second **channel trailer**, not a lesson — it plays as a mock movie-trailer parody ("In a world where too many bass lessons suck..."), opening with a deliberately bad joke (Josh shredding way too fast with zero explanation, mocking lessons that lose beginners in the dust) before pivoting into a straight pitch for the channel's "foolproof, step-by-step, play-along method." There is no instrument technique, gear recommendation, plugin, theory point, or song being taught anywhere in the 106-word script — it is pure channel branding/marketing copy, functionally an ad for BassBuzz itself rather than instructional content. Filed per the workflow's "every source gets its own page" rule (Step 2), but there is nothing here to route.
+- This is BassBuzz's 68-second **channel trailer**, not a lesson — it plays as a mock movie-trailer parody ("In a world where too many bass lessons suck..."), opening with a deliberately bad joke (Josh shredding way too fast with zero explanation, mocking lessons that lose beginners in the dust) before pivoting into a straight pitch for the channel's "foolproof, step-by-step, play-along method."
+  - There is no instrument technique, gear recommendation, plugin, theory point, or song being taught anywhere in the 106-word script — it is pure channel branding/marketing copy, functionally an ad for BassBuzz itself rather than instructional content.
+  - Filed per the workflow's "every source gets its own page" rule (Step 2), but there is nothing here to route.
 
 ## What's taught
 
@@ -31,7 +33,9 @@ None — no concrete tip, technique, plugin, gear, or theory content exists in t
 
 ## Not routed (and why)
 
-Every routing step (3 through 7 — plugin/tool notes, effect-type pages, technique/song notes, wishlist, chains) has nothing to do here: the video carries zero actionable content, just trailer narration and a subscribe call-to-action. No song is taught, no gear is named or reviewed, no sound/tone selection is discussed, and no vintage gear is mentioned. This page exists solely to record that the video was checked and is content-free, so it isn't re-queued or re-processed later.
+- Every routing step (3 through 7 — plugin/tool notes, effect-type pages, technique/song notes, wishlist, chains) has nothing to do here: the video carries zero actionable content, just trailer narration and a subscribe call-to-action.
+  - No song is taught, no gear is named or reviewed, no sound/tone selection is discussed, and no vintage gear is mentioned.
+  - This page exists solely to record that the video was checked and is content-free, so it isn't re-queued or re-processed later.
 
 ## Source
 

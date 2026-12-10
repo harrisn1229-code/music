@@ -18,7 +18,9 @@ tags: [yt-note, music, culture]
 
 ## Synopsis
 
-A cultural/history explainer of the Eurovision Song Contest — its format, rules (the "Big Five" auto-qualifying countries, native-language vs. English trends, artists who don't have to be from the country they represent), and notable winners (ABBA, Céline Dion, Olivia Newton-John). No music theory or production technique content — this is context/history, honestly noted rather than force-routed anywhere. The one item with any cross-link value is a copyright case, covered below.
+- A cultural/history explainer of the Eurovision Song Contest — its format, rules (the "Big Five" auto-qualifying countries, native-language vs. English trends, artists who don't have to be from the country they represent), and notable winners (ABBA, Céline Dion, Olivia Newton-John).
+  - No music theory or production technique content — this is context/history, honestly noted rather than force-routed anywhere.
+  - The one item with any cross-link value is a copyright case, covered below.
 
 ## What's covered
 

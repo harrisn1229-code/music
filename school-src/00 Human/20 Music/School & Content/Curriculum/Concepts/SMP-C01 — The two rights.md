@@ -12,11 +12,16 @@ lesson: 3
 **Q.** In clearance terms, what's the difference between sampling a record and interpolating it?
 
 > [!question]- Answer
-> A recording is **two** properties. **Sampling** uses the actual audio, so it needs the **master** (label) *and* the **composition/publishing** (songwriters). **Interpolation** — replaying the part yourself — uses only the **composition**, so it needs publishing only.
+> A recording is **two** properties.
+>
+> **Sampling** — uses the actual audio: needs the **master** (label) *and* the **composition/publishing** (songwriters).
+>
+> **Interpolation** — replaying the part yourself: needs **publishing only**.
 
 ## Why it matters
 
-The musical difference is the obvious one; the clearance difference is the one that costs money. This distinction is why interpolation is the standard move on a recognizable hook — it removes the label from the conversation entirely and halves the negotiation.
+- The clearance difference is the one that costs money.
+- Interpolation is the standard move on a recognizable hook: it removes the label and halves the negotiation.
 
 ## Drill
 

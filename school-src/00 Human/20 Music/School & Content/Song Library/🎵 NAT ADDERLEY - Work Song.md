@@ -41,7 +41,13 @@ music_enriched: true
 
 `Fm7 – Fm7 – Fm7 – Fm7 / Fm7 – Fm7 – Cm7 – C7 / Fm7 – Fm7 – Fm7 – Fm7 / Fm7 – B♭7 – G7 – C7` (then back to the top)
 
-Relative to the page's stated key of A♭ major: **Fm7 reads as vi7** (the chord the tune actually treats as "home"), **C7 as V7/vi** (the dominant of that F-minor tonic), **B♭7 as a dominantized ii7**, and **G7 as a passing secondary dominant (V7/V of vi)** that walks the turnaround down to C7 before resolving back to Fm7. Nat Adderley's own recording reportedly plays **F7 throughout** rather than a clean Fm7/F minor split — the same "every chord can be a dominant 7th, the ♭7 is a color not a tension" convention documented on [[Blues Form and Harmony]] § *Why every chord is a dominant 7th*, blurring the line between a minor blues and a straight dominant blues.
+**Reading relative to the stated key of A♭ major**
+- **Fm7** = **vi7**, the chord the tune treats as "home".
+- **C7** = **V7/vi**, the dominant of that F-minor tonic.
+- **B♭7** = a dominantised **ii7**.
+- **G7** = a passing secondary dominant (**V7/V of vi**) that walks the turnaround down to C7 before it resolves to Fm7.
+
+**Nat Adderley's own recording** reportedly plays **F7 throughout** instead of a clean Fm7. That is the "every chord can be a dominant 7th, the ♭7 is a colour not a tension" convention → [[Blues Form and Harmony]] § *Why every chord is a dominant 7th*. It blurs the line between minor blues and straight dominant blues.
 
 Doesn't map cleanly onto this vault's `progressions:` controlled vocabulary — 16 bars rather than a 12-bar form, and the closing B♭7-G7-C7 turnaround is a descending secondary-dominant chain rather than a clean I-vi-ii-V shape — so it's tagged `progressions: []` rather than forced onto the closest-sounding label.
 
@@ -51,7 +57,11 @@ Doesn't map cleanly onto this vault's `progressions:` controlled vocabulary — 
 Three short excerpts, each reduced to one reusable device — see [[Solo Analysis and Concept Extraction]] for the general chunk-analyze-name-concept method this lesson loosely follows (without Jack Ruch's explicit "replay it as your own line" step).
 
 - **Bar 2, over F minor 7:** an **A♭ major 7 arpeggio played over Fm7** — three shared notes plus a G that reads as the **9th of Fm9** — reversible (Fm9 arpeggio over A♭maj7 → A♭ major 13 sound), since A♭maj7 and Fm9 are relative major/minor. → [[Arpeggio Shapes for Playing Over Changes]], [[Extended Chords]]
-- **Bar 8, resolving E♭7 → A♭ (V-I):** a line that hits the **9th**, jumps to the **13th**, then uses the **♭9** resolving down to the **5th** of the A♭ tonic — read on guitar as an **F minor(major7) shape arpeggio** that only "works" over the E♭7 if its ♭3 (A♭) is treated as a **passing tone resolving to the 9th (G)** rather than a static chord tone; sounds like plain F minor without the backing chords underneath it. → [[Extended Chords]], [[Arpeggio Shapes for Playing Over Changes]], [[Chord-Tone Soloing]]
+- **Bar 8, resolving E♭7 → A♭ (V–I)**
+  - **Line** — hits the **9th**, jumps to the **13th**, then the **♭9**, resolving down to the **5th** of the A♭ tonic.
+  - **Guitar reading** — an **F minor(maj7) arpeggio shape**.
+  - **Condition** — it works over E♭7 only if its ♭3 (**A♭**) is treated as a **passing tone resolving to the 9th (G)**, not a static chord tone. Without the backing chords it just sounds like plain F minor.
+  - → [[Extended Chords]], [[Arpeggio Shapes for Playing Over Changes]], [[Chord-Tone Soloing]]
 - **Bar 12, over a diatonic A♭ stretch:** a movable **4-note guitar shape (C-B♭-G-F)** shared with Grant Green, transposable in octaves down the neck and portable across any diatonic chord in the key for an instant extension color — no single "correct" target chord prescribed. → [[Arpeggio Shapes for Playing Over Changes]]
 
 ## Steal this

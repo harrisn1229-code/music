@@ -12,11 +12,20 @@ lesson: 1
 **Q.** What is syncopation?
 
 > [!question]- Answer
-> **Accenting a weak beat or an offbeat** — putting emphasis where the meter doesn't expect it. Three forms: accent a weak position, place a note on a weak position and **tie it over** the strong one, or **rest** on the strong beat.
+> **Accenting a weak beat or offbeat** — emphasis where the meter doesn't expect it.
+>
+> Three forms:
+>
+> Accent a weak position.
+>
+> Put a note on a weak position and **tie it over** the strong one.
+>
+> **Rest** on the strong beat.
 
 ## Why it matters
 
-The single most important rhythmic device in every genre you make. The key insight: the meter has to stay in the listener's head for syncopation to mean anything — remove the steady pulse and there's nothing to syncopate against.
+- The most important rhythmic device in every genre you make.
+- The meter must stay in the listener's head: with no steady pulse there's nothing to syncopate against.
 
 ## Drill
 

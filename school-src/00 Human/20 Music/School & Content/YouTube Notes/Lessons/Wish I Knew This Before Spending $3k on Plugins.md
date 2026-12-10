@@ -19,7 +19,9 @@ briefed: backlog
 
 ## Synopsis
 
-A gear-acquisition-syndrome corrective, built around a blunt confirmation from Disclosure themselves: their biggest hit ("Latch") and another major song used essentially nothing but stock Logic plugins, maybe an H-Delay. The through-line — plugins make an already-good idea 5-10% better; they cannot make a weak idea good, and no amount of spending changes that math. The back half pivots to practical buying philosophy once you've accepted that framing: buy for quality and personal fit over hype/deals, budget speakers can absolutely work if you learn your room, and Laxcity's specific contribution is treating creative limitation (and even deliberately "breaking" plugins/DAW parameters outside their intended range) as a feature, not a constraint to escape by buying more tools.
+- A gear-acquisition-syndrome corrective, built around a blunt confirmation from Disclosure themselves: their biggest hit ("Latch") and another major song used essentially nothing but stock Logic plugins, maybe an H-Delay.
+  - The through-line — plugins make an already-good idea 5-10% better; they cannot make a weak idea good, and no amount of spending changes that math.
+  - The back half pivots to practical buying philosophy once you've accepted that framing: buy for quality and personal fit over hype/deals, budget speakers can absolutely work if you learn your room, and Laxcity's specific contribution is treating creative limitation (and even deliberately "breaking" plugins/DAW parameters outside their intended range) as a feature, not a constraint to escape by buying more tools.
 
 ## Techniques
 

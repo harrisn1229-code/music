@@ -20,7 +20,9 @@ briefed: backlog
 
 ## Synopsis
 
-The marathon: fan-demo listening session (with sharp mix feedback), a full edit built from a **YouTube rip of an unreleased 1987 Prince tune** ("The Line"), and a Talk VIP breakdown. The Prince flip is a masterclass in rescuing lo-fi source audio, and the stream finally explains Guy's **delayed-sidechain rig** — the missing piece behind his UAD/latent-plugin setup. Whisper transcript (no captions), 17k words, high speech density.
+- The marathon: fan-demo listening session (with sharp mix feedback), a full edit built from a **YouTube rip of an unreleased 1987 Prince tune** ("The Line"), and a Talk VIP breakdown.
+  - The Prince flip is a masterclass in rescuing lo-fi source audio, and the stream finally explains Guy's **delayed-sidechain rig** — the missing piece behind his UAD/latent-plugin setup.
+  - Whisper transcript (no captions), 17k words, high speech density.
 
 ## Techniques
 

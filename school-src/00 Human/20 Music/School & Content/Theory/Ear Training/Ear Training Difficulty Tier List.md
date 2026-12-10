@@ -9,7 +9,10 @@ music_enriched: true
 
 # Ear Training Difficulty Tier List
 
-Part of [[Music Theory]] → [[Transcribing and Playing by Ear]]. Brandon D'Eon's S-to-F difficulty ranking of 18 distinct ear-training skills, useful as a **study-sequencing roadmap** — start at F tier and work up rather than jumping straight to S-tier skills like perfect pitch. Complements the vault's other ear-training notes ([[Scale Degree Ear Training]], [[Harmonic Ear Training]], [[Identifying Chord Progressions by Ear]]), which each teach one skill in depth; this note is the map of how those skills compare in difficulty and what else exists beyond them.
+Part of [[Music Theory]] → [[Transcribing and Playing by Ear]]. Brandon D'Eon's S-to-F difficulty ranking of 18 ear-training skills.
+
+- **Use** — a **study-sequencing roadmap**: start at F tier and work up, don't jump to S-tier skills like perfect pitch
+- **Role** — the map of how skills compare in difficulty; the depth lives in [[Scale Degree Ear Training]], [[Harmonic Ear Training]], [[Identifying Chord Progressions by Ear]]
 
 ## The ranking, easiest to hardest
 

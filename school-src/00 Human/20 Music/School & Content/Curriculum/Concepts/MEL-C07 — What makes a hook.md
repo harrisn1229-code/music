@@ -12,11 +12,18 @@ lesson: 3
 **Q.** What makes a hook memorable? Name at least three factors.
 
 > [!question]- Answer
-> **1) Repetition** — it has to come back, and be short enough to hold after one pass. This outranks everything. **2) Rhythmic distinctiveness** — identifiable from its rhythm alone, with the pitches stripped out. **3) Singable range and clear contour.** Then: **contrast** against what surrounds it. **Simplicity usually beats complexity.**
+> **1. Repetition** — it must come back and be short enough to hold after one pass. Outranks everything.
+>
+> **2. Rhythmic distinctiveness** — recognisable from rhythm alone, pitches stripped out.
+>
+> **3. Singable range and clear contour.**
+>
+> Then **contrast** against its surroundings. **Simplicity usually beats complexity.**
 
 ## Why it matters
 
-The test for factor 2 is concrete — tap the hook with no pitches. If it's still recognisable, it's rhythmically distinct. A hook has to survive being remembered badly.
+- Test for factor 2: tap the hook with no pitches. Still recognisable = rhythmically distinct.
+- A hook has to survive being remembered badly.
 
 ## Drill
 

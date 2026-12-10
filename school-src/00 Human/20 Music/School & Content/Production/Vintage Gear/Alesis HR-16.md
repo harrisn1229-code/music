@@ -13,7 +13,8 @@ briefed: backlog
 # Alesis HR-16
 
 ## What it is
-Alesis' $449 shot at the drum-machine market — 16-bit samples at a quarter of the going rate, in a plastic box with rubber pads. It flooded bedrooms and small studios at exactly the moment house, techno, and industrial were being invented in bedrooms and small studios.
+- Alesis' $449 shot at the drum-machine market — 16-bit samples at a quarter of the going rate, in a plastic box with rubber pads.
+- It flooded bedrooms and small studios at exactly the moment house, techno, and industrial were being invented in bedrooms and small studios.
 
 ## What makes the sound
 - **16-bit / 47 kHz samples** — startlingly clean for the price; big roomy toms, crisp hats, and a notoriously polite kick people learned to EQ/saturate into shape.

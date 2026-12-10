@@ -21,7 +21,9 @@ briefed: backlog
 
 ## Synopsis
 
-The clearest statement of Ian's production philosophy: **the complexity of great pop is not the track count — it's knowing when to perfect something and when to leave it alone.** The hardest, most "complex" decisions are the ones where you *don't* fix something. Illustrated with three hits he admires for a single committed imperfect choice.
+- The clearest statement of Ian's production philosophy: **the complexity of great pop is not the track count — it's knowing when to perfect something and when to leave it alone.**
+  - The hardest, most "complex" decisions are the ones where you *don't* fix something.
+  - Illustrated with three hits he admires for a single committed imperfect choice.
 
 ## What's taught (philosophy)
 

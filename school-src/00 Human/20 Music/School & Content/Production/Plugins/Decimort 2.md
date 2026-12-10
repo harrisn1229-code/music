@@ -34,8 +34,12 @@ Placed on an individual track or a drum bus, often before saturation/EQ to shape
 
 ## Techniques
 
-- **Owned best-match for a "Lo-Fi" bitcrush/downsample stage added to a thin, weak percussion loop purely to give it WEIGHT — not brightness, not vintage color, just heft.** Jaycen Joshua, on a "ticky, poofy" tambora loop: "so I just dirty it up a little bit with the Lo-Fi — I love this plugin, you're adding the distortion and saturation that gives it the weight that it needs." Positioned right after a CLA-76-style compressor and before an EQ pass that cedes low end to the 808 — see [[UAD UA 1176LN]], [[Pro-Q 4]]. → [[UAD UA 1176LN]], [[Pro-Q 4]], [[Saturation and Distortion]], [[Masking and Carving]] — Mix with the Masters (Jaycen Joshua), [[Jaycen Joshua on creative drum mixing]]
-- **Fake "drums baked into an old sample" by dropping a plain boom-bap kick+snare pattern through a sample-rate reduction stage** — since real vintage soul samples always have their original drums smeared into the recording, program a simple kick/snare pattern and lower its sample rate (source video used FL Studio's Edison; Decimort 2's Sample Rate control is the direct owned equivalent) for the same washed-out/filtered vintage character, rather than trying to EQ/reverb a clean modern kit into sounding old. → [[Sampling and Sound Selection]] — loner, [[the secrets behind OZ's 'her loss' production!?]]
+- **Owned best-match for a "Lo-Fi" bitcrush/downsample stage added to a thin, weak percussion loop purely to give it WEIGHT — not brightness, not vintage color, just heft.**
+  - Jaycen Joshua, on a "ticky, poofy" tambora loop: "so I just dirty it up a little bit with the Lo-Fi — I love this plugin, you're adding the distortion and saturation that gives it the weight that it needs." Positioned right after a CLA-76-style compressor and before an EQ pass that cedes low end to the 808 — see [[UAD UA 1176LN]], [[Pro-Q 4]].
+  - → [[UAD UA 1176LN]], [[Pro-Q 4]], [[Saturation and Distortion]], [[Masking and Carving]] — Mix with the Masters (Jaycen Joshua), [[Jaycen Joshua on creative drum mixing]]
+- **Fake "drums baked into an old sample" by dropping a plain boom-bap kick+snare pattern through a sample-rate reduction stage**
+  - Since real vintage soul samples always have their original drums smeared into the recording, program a simple kick/snare pattern and lower its sample rate (source video used FL Studio's Edison; Decimort 2's Sample Rate control is the direct owned equivalent) for the same washed-out/filtered vintage character, rather than trying to EQ/reverb a clean modern kit into sounding old.
+  - → [[Sampling and Sound Selection]] — loner, [[the secrets behind OZ's 'her loss' production!?]]
 
 ## Key Parameters
 

@@ -12,11 +12,16 @@ lesson: 2
 **Q.** Which hits get timing variation, which don't, and in which direction?
 
 > [!question]- Answer
-> **Anchor hits** — primary kick, primary snare — stay exactly on-grid at full, static velocity; softening them loses the dependable strength the groove needs. **Secondary hits** — ghost snares, offbeat claps, secondary kicks — take the variation, shifted deliberately **late, never early**, by a *different* amount each occurrence (uniform lateness reads as a setting, not a performance). The rule tracks metric **role**, not instrument: a hi-hat marking a strong beat *alone* stays on-grid because it has inherited the anchoring job.
+> **Anchors** (primary kick, primary snare) stay exactly on-grid at full, static velocity. Softening them loses the strength the groove needs.
+>
+> **Secondaries** (ghost snares, offbeat claps, secondary kicks) take the variation: shifted **late, never early**, by a *different* amount each time. Uniform lateness reads as a setting, not a performance.
+>
+> The rule follows metric **role**, not instrument: a hi-hat marking a strong beat *alone* stays on-grid.
 
 ## Why it matters
 
-This is the rule that makes hip-hop swing read as pocket instead of sloppiness. Late-only is a stylistic law here — loose-and-late is the genre, loose-and-early is a mistake.
+- This makes hip-hop swing read as pocket, not sloppiness.
+- Late-only is a style law: loose-and-late is the genre, loose-and-early is a mistake.
 
 ## Drill
 

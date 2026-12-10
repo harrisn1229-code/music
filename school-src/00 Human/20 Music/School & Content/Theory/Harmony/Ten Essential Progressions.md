@@ -71,7 +71,7 @@ The source sheet is a **checklist** — one tick box per progression per key, 13
 > [!warning] Two errors in the source sheet
 > Both found on import 2026-08-09 and corrected above:
 > - **#1, C♯ major** is given as `C♯–G♯–G♯`. A I–V–I must return to the tonic: it should be **C♯–G♯–C♯**.
-> - **Tab 6 is titled "I-V-ii-IV"** but its header row and every entry are **I–vi–ii–V**. The tab title is the typo, not the content.
+> - **Tab 6 is titled "I–V–ii–IV"** but its header row and every entry are **I–vi–ii–V**. The tab title is the typo, not the content.
 >
 > Worth knowing generally: a free downloadable chord sheet is not an authority. Everything here is derivable from [[Chords by Key]] in a few seconds, and deriving it is more useful than trusting it.
 

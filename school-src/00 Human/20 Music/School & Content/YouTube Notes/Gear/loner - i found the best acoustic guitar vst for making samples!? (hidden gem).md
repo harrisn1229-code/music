@@ -19,7 +19,10 @@ briefed: backlog
 
 ## Synopsis
 
-A gear-demo + workflow video: loner introduces **Fink – Signatures** (Spitfire Audio, £49, standalone — no Kontakt required), an acoustic-guitar toolkit built from performance recordings of songwriter Fink playing a nylon-string (a 2004 Mal Brady Bouchier) and two steel-strings (a 2010 Martin D28, a 1984 Martin D35). The auto-caption text renders the product name as "think signatures" and the nylon-guitar preset family as "brady" — both now resolved via web lookup (see Source). The bulk of the video is a live cook-up: loner builds a full sample from the ground up entirely inside this one instrument (chords, a strummed layer, percussion, vocals, keys), then layers in a couple of outside sounds (a synth bass, a percussion loop) before bouncing the whole thing to audio and running it through his standard chop/pitch/half-time sample-flip pipeline. It's a good demonstration both of what the plugin can do and of loner's repeatable "turn a finished bounce into a sample" process, which matches techniques already logged elsewhere from this channel.
+- A gear-demo + workflow video: loner introduces **Fink – Signatures** (Spitfire Audio, £49, standalone — no Kontakt required), an acoustic-guitar toolkit built from performance recordings of songwriter Fink playing a nylon-string (a 2004 Mal Brady Bouchier) and two steel-strings (a 2010 Martin D28, a 1984 Martin D35).
+  - The auto-caption text renders the product name as "think signatures" and the nylon-guitar preset family as "brady" — both now resolved via web lookup (see Source).
+  - The bulk of the video is a live cook-up: loner builds a full sample from the ground up entirely inside this one instrument (chords, a strummed layer, percussion, vocals, keys), then layers in a couple of outside sounds (a synth bass, a percussion loop) before bouncing the whole thing to audio and running it through his standard chop/pitch/half-time sample-flip pipeline.
+  - It's a good demonstration both of what the plugin can do and of loner's repeatable "turn a finished bounce into a sample" process, which matches techniques already logged elsewhere from this channel.
 
 ## Techniques
 
@@ -43,7 +46,9 @@ A gear-demo + workflow video: loner introduces **Fink – Signatures** (Spitfire
 
 ### Turning the finished bounce into a sample (loner's standard chop/pitch/half-time pipeline)
 - **Bounce the whole arrangement down to a single audio stem first** — everything above collapses to one stem before any of the destructive sample-flip steps below happen; the flip is entirely audio-domain from this point on, not MIDI edits.
-- **Trim the tail, then load the stem into a beat-sliced sampler ("Fruity Slicer" set to "beat" mode) so it chops evenly on the grid.** Bouncing into the slicer drops the perceived volume noticeably, so volume and attack both get pushed back up on reload. Owned-equivalent path: [[Simpler]]/[[Sampler]] "Slice to New MIDI Track" (already the documented Ableton-native substitute for Fruity Slicer elsewhere in this vault). → [[Simpler]], [[Sampler]], [[Sampling and Sound Selection]]
+- **Trim the tail, then load the stem into a beat-sliced sampler ("Fruity Slicer" set to "beat" mode) so it chops evenly on the grid.**
+  - Bouncing into the slicer drops the perceived volume noticeably, so volume and attack both get pushed back up on reload.
+  - Owned-equivalent path: [[Simpler]]/[[Sampler]] "Slice to New MIDI Track" (already the documented Ableton-native substitute for Fruity Slicer elsewhere in this vault). → [[Simpler]], [[Sampler]], [[Sampling and Sound Selection]]
 - **Half-time the chopped result** (tempo dropped to 70 BPM) **then pitch it down 3 semitones** — "straight away that's giving it a completely different vibe," compared explicitly to a Brent Faiyaz-adjacent character.
 - **Reverse a handful of individual chop slices** (not the whole sample) for variation between hits, **then pitch those particular chops down a further 6 semitones** (steeper than the earlier −3, applied selectively rather than globally).
 - **Bounce again to audio, then re-stretch the new stem at a different tempo** (132 BPM) — a second bounce-and-restretch pass on top of the half-time/pitch pass, compounding the character change rather than doing it all in one step.

@@ -19,7 +19,9 @@ tags: [yt-note, music, production, sound-design, fm-synthesis, operator, serum]
 
 ## Synopsis
 
-A genuine FM-synthesis lesson using Operator as the FM engine, then routing the result through Serum's effects section for finishing. Covers the fundamentals clearly (fundamental + sidebands, Coarse as a frequency ratio, Fine for detuning sidebands), the "any waveform is just a specific harmonic recipe" lesson (sine = 1st harmonic only, square = odd harmonics, sawtooth = all harmonics), a genuinely obscure and valuable MIDI-routing fix for getting a non-instrument effects rack's internal modulation to actually trigger, and a "one LFO drives several parameters at once" cohesive wobble-chain technique. Old video (2019) but the FM fundamentals and the MIDI-routing trick are timeless and non-obvious.
+- A genuine FM-synthesis lesson using Operator as the FM engine, then routing the result through Serum's effects section for finishing.
+  - Covers the fundamentals clearly (fundamental + sidebands, Coarse as a frequency ratio, Fine for detuning sidebands), the "any waveform is just a specific harmonic recipe" lesson (sine = 1st harmonic only, square = odd harmonics, sawtooth = all harmonics), a genuinely obscure and valuable MIDI-routing fix for getting a non-instrument effects rack's internal modulation to actually trigger, and a "one LFO drives several parameters at once" cohesive wobble-chain technique.
+  - Old video (2019) but the FM fundamentals and the MIDI-routing trick are timeless and non-obvious.
 
 ## Techniques
 

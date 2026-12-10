@@ -20,13 +20,17 @@ tags: [chain, drums, track, fx]
 
 ## 1 — Sound Selection
 
-- **Selection IS the recording step** — audition in [[XO]] / pack browser. Human-touch sources beat stock sweeps: 🎬 Disclosure use **Splice acapella vocal shouts + a white-noise sweep as impact tools**, and **self-recorded tambourines at different speeds** (varispeed) that lock when pitched together — [Never Enough](https://youtu.be/lGopQwQo9Ag) → [[Sampling and Sound Selection]].
+- **Selection IS the recording step**
+  - Audition in [[XO]] / pack browser.
+  - Human-touch sources beat stock sweeps: 🎬 Disclosure use **Splice acapella vocal shouts + a white-noise sweep as impact tools**, and **self-recorded tambourines at different speeds** (varispeed) that lock when pitched together — [Never Enough](https://youtu.be/lGopQwQo9Ag)
+  - → [[Sampling and Sound Selection]].
 - 🎬 **Layer many small risers instead of one Splice riser** — a freq-mod build + delay build + filtered clap-verb + two tambourines drifting in early, all cresting together — Disclosure, [Never Enough](https://youtu.be/lGopQwQo9Ag).
 
 ## 2 — Programming Best Practice
 
 - FX earn their place at **section boundaries** — risers into drops, impacts on downbeats, reverses as pre-echoes. One per transition; more = noise.
-- 🎬 **"Sneaky stuff":** heavily distorted, near-silent accent layers under loud kick/snare, pumped hard by the sidechain so you never consciously hear them — "all they do is bring out the hi-hat." Texture you feel, not hear — Disclosure, [Making Beats + Talk](https://youtu.be/1GhqAf9lc3A) → [[TEXTURE Slot]].
+- 🎬 **"Sneaky stuff":** heavily distorted, near-silent accent layers under loud kick/snare, pumped hard by the sidechain so you never consciously hear them — "all they do is bring out the hi-hat." Texture you feel, not hear — Disclosure, [Making Beats + Talk](https://youtu.be/1GhqAf9lc3A)
+  - → [[TEXTURE Slot]].
 
 ## 3 — Source → Ableton (UAD front end)
 
@@ -47,7 +51,10 @@ Rarely needed — texture wants character, not fidelity. If a sample is sterile:
 ## 5 — Track FX (optional)
 
 - Reverses, granular smears ([[Crystallizer]]/[[Echobode]]), pitch drops — this whole track IS the FX lane; go wild, then gain-stage it back down.
-- 🎬 **Drop "womp" one-shots: reverb → OTT → multiband compression** — drown a plain synth zap (or a bass hit) in [[Hybrid Reverb]], run [[OTT]] after it, then a multiband compressor on top — turns a basic zap into a huge-impact drop-transition one-shot; works on sub-bass despite the usual low-end caution. Native granular smear alternative to the wishlisted [[Portal]]: [[Granulator 3]] on a resampled kit/clip loop (Cloud mode, Variation up) — dnksaus, [reverb can be POWERFUL](https://www.youtube.com/watch?v=Gi_y81NmoGg) & [granulate EVERYTHING](https://www.youtube.com/watch?v=ZVLM1XMT6Z0)
+- 🎬 **Drop "womp" one-shots: reverb → OTT → multiband compression** — drown a plain synth zap (or a bass hit) in [[Hybrid Reverb]], run [[OTT]] after it, then a multiband compressor on top — turns a basic zap into a huge-impact drop-transition one-shot
+  - Works on sub-bass despite the usual low-end caution.
+  - Native granular smear alternative to the wishlisted [[Portal]]: [[Granulator 3]] on a resampled kit/clip loop (Cloud mode, Variation up)
+  - — dnksaus, [reverb can be POWERFUL](https://www.youtube.com/watch?v=Gi_y81NmoGg) & [granulate EVERYTHING](https://www.youtube.com/watch?v=ZVLM1XMT6Z0)
 
 ## 6 — Bus / Send FX (optional)
 

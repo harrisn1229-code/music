@@ -19,11 +19,16 @@ briefed: backlog
 
 ## Synopsis
 
-Flux Pavilion breaks down "Never Gonna Be Alone," walking through the small layers and deliberately-imperfect choices that turn a decent bass-music track into a professional one. The throughline: perfection isn't the goal — vibe is. A vocal chain built to sound like a "badly recorded old sample," a granular vocal-as-wavetable soundscape, a hand-played filter sweep, and a single reversed ride cymbal buried under the drums all do more for the track than any one "correct" production move. He's explicit that if a flaw disappears once everything else is playing, it's not worth fixing — test on a big system and trust what you hear over what you think should be technically clean.
+- Flux Pavilion breaks down "Never Gonna Be Alone," walking through the small layers and deliberately-imperfect choices that turn a decent bass-music track into a professional one.
+  - The throughline: perfection isn't the goal — vibe is.
+  - A vocal chain built to sound like a "badly recorded old sample," a granular vocal-as-wavetable soundscape, a hand-played filter sweep, and a single reversed ride cymbal buried under the drums all do more for the track than any one "correct" production move.
+  - He's explicit that if a flaw disappears once everything else is playing, it's not worth fixing — test on a big system and trust what you hear over what you think should be technically clean.
 
 ## Techniques
 
-- **Layer an imperfect vocal chop under the lead sample, buried enough it reads as one sound.** He sang "I can't stop" himself and layered it into the vocal part of "Never Gonna Be Alone" — it sounds noticeably different from the finished song in isolation, but "production and general weight of stuff can hide a multitude of sins." If a layer disappears once the mix is full, it did its job; don't chase fixing something nobody will notice. → [[Layering and Stacking]]
+- **Layer an imperfect vocal chop under the lead sample, buried enough it reads as one sound.**
+  - He sang "I can't stop" himself and layered it into the vocal part of "Never Gonna Be Alone" — it sounds noticeably different from the finished song in isolation, but "production and general weight of stuff can hide a multitude of sins."
+  - If a layer disappears once the mix is full, it did its job; don't chase fixing something nobody will notice. → [[Layering and Stacking]]
 - **Lo-fi vocal chain for intentional "bad sample" character:** trash/distortion preset (jumps through presets rather than dialing from scratch) → drive/pre-gain pushed → bitcrusher (dirties it up, makes it read as sampled rather than recorded) → ping-pong delay. Goal is a glitchy, degraded vocal specifically because a clean one would kill the vibe of an otherwise polished track. → [[kHs Bitcrush]]
 - **Vocal-as-wavetable granular manipulation:** loaded a vocal sample into Serum as a wavetable to get granular-style audio manipulation that's hard to achieve with a normal sampler — the technical starting point (chasing a Nero-on-"Tentacles"-style sound) didn't land as planned, but the granular texture it produced became a core soundscape layer. → [[Serum 2]]
 - **Remove OTT from the default spot, or push it to the end of the chain** rather than reaching for it first — a deliberate break from the "OTT on everything" habit. → [[OTT]]

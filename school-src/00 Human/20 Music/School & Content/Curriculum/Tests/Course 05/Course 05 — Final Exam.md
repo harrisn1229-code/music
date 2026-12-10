@@ -175,9 +175,13 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q15.** **Everything moved together, so nothing anchors — nudge only the secondary elements**
 > *Rubric (5):* says a uniform offset shifts the whole grid rather than creating a relationship (2) · says with no on-grid reference the result reads as slow or sloppy (1) · says the fix is to leave kick and snare on the grid and move only the hats or secondary parts (2)
-> Pocket is differential. If every element moves by the same amount, the internal relationships are identical to the quantized version and all you've done is delay the loop — the listener has no on-grid reference to hear the lateness against, so it reads as the track dragging. The fix is to keep the anchors, usually kick and snare, exactly on the grid and push only the hats or secondary percussion behind them. The tension between the two is the feel.
+> **Pocket is differential.** If every element moves by the same amount, the relationships are identical to the quantized loop and you have only delayed it. With no on-grid reference, it reads as dragging.
+> **Fix:** keep the anchors (kick and snare) exactly on the grid and push only the hats or secondary percussion behind.
+> **The feel** is the tension between the two.
 >
 > **Q16.** **The hats run at the written tempo, the backbeat at half — hi-hat subdivision is doing the work**
 > *Rubric (5):* says the hi-hats subdivide the fast written tempo (2) · says the backbeat on 3 sets a slow felt pulse (2) · names hi-hat subdivision as the parameter supplying the fast layer (1)
-> Two clocks. The snare on beat 3 halves the felt tempo, which is what a vocalist phrases against. Meanwhile the hats keep subdividing the actual 140 in 16ths, which is where the density and energy come from. Of the three genre parameters, hi-hat subdivision is the one supplying the fast layer — backbeat placement supplies the slow one, and the tempo itself never changes.
+> **Two clocks.** The snare on beat 3 halves the felt tempo to about 70, which a vocalist phrases against.
+> **Hats:** keep subdividing the actual 140 in 16ths, which supplies density and energy.
+> **Of the three genre parameters:** hi-hat subdivision is the fast layer, backbeat placement the slow one, and the tempo never changes.
 ## ✅ End of test

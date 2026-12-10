@@ -12,11 +12,16 @@ tags: [chain, keys, guitar, bass, drums, style, sampling, vintage, jazz, r&b, pa
 
 # PARTYNEXTDOOR Jazz Sample Chain
 
-**Reference/vibe:** a from-scratch vintage jazzy R&B instrumental built to chase the mood of PARTYNEXTDOOR's "Joy" (off *P3*) — real jazz harmony (minor 9ths, minor 7ths, an inverted major 9th), an unusual 6/8 time signature identified by ear from the drums, and an arrangement built entirely by subtracting elements rather than adding new ones. Reverse-engineered from a loner (YouTube) breakdown, [how to make moody vintage r&b samples for partynextdoor (sounds like a real jazz sample)](https://www.youtube.com/watch?v=wD4RzEKo7vU). Companion build to [[Kendrick Lamar Soul Sample Chain]] and [[Future-Style Vintage Sample Chain]] — same vintage-sample-flip lineage, jazz-forward voicings instead of soul/trap.
+- **Reference/vibe:** a from-scratch vintage jazzy R&B instrumental built to chase the mood of PARTYNEXTDOOR's "Joy" (off *P3*)
+- Real jazz harmony (minor 9ths, minor 7ths, an inverted major 9th), an unusual 6/8 time signature identified by ear from the drums, and an arrangement built entirely by subtracting elements rather than adding new ones.
+- Reverse-engineered from a loner (YouTube) breakdown, [how to make moody vintage r&b samples for partynextdoor (sounds like a real jazz sample)](https://www.youtube.com/watch?v=wD4RzEKo7vU).
+- Companion build to [[Kendrick Lamar Soul Sample Chain]] and [[Future-Style Vintage Sample Chain]] — same vintage-sample-flip lineage, jazz-forward voicings instead of soul/trap.
 
 ## Chain overview
 
-Five elements (piano, guitar, bass, brass, drums) build a single instrumental sample, then the whole thing gets bounced, pitched, and flipped as a second-pass demo. The two biggest reusable ideas: **identify an odd time signature (6/8) by ear from the drums, not the melody**, and **arrange by subtraction across four 8-bar sections** rather than writing new material per section — bass and guitar are toggled off/on and brass drops out for the final section, explicitly reasoned to leave room for whoever eventually flips the sample.
+- Five elements (piano, guitar, bass, brass, drums) build a single instrumental sample, then the whole thing gets bounced, pitched, and flipped as a second-pass demo.
+- The two biggest reusable ideas: **identify an odd time signature (6/8) by ear from the drums, not the melody**, and **arrange by subtraction across four 8-bar sections** rather than writing new material per section
+- Bass and guitar are toggled off/on and brass drops out for the final section, explicitly reasoned to leave room for whoever eventually flips the sample.
 
 ## 0. Time signature — set before writing anything
 
@@ -28,7 +33,9 @@ Five elements (piano, guitar, bass, brass, drums) build a single instrumental sa
 
 - **Instrument:** Teletone Audio "Postcard Piano" — chosen for vintage character/imperfection over a clean modern piano. No owned equivalent tracked; second confirmed use of this library. → [[Sound Selection Guide]], [[Plugin Wishlist]]
 - **Voicing:** roll the chord's bass note slightly ahead of the rest of the notes (not block-triggered) for a natural, bouncy feel. → [[Pocket and Microtiming]]
-- **Progression:** Bm9 (×2, filler notes added) → C♯m7 (×2, top-line notes added) → bars 5–7 repeat bars 1–2 → C♯m7 again → resolves on **Amaj9**, voiced **A as bass note, B (the 9th) inverted up to the top** rather than left in a plain root-position stack. → [[Chord Progressions]], [[Chord Inversions]]
+- **Progression:**
+  - Bm9 (×2, filler notes added) → C♯m7 (×2, top-line notes added) → bars 5–7 repeat bars 1–2 → C♯m7 again → resolves on **Amaj9**, voiced **A as bass note, B (the 9th) inverted up to the top** rather than left in a plain root-position stack.
+  - → [[Chord Progressions]], [[Chord Inversions]]
 - **FX chain:** "Reels"-style tape emulation (Baked preset, hiss/motor down) → **[[Ghz Vulf Compressor 3]]** (owned) to tighten → EQ cutting low end. → [[Kramer Tape]], [[EQ Eight]]
 
 ## 2. Electric guitar — filling the gaps

@@ -19,7 +19,8 @@ tags: [yt-note, music, production, lofi, arrangement, harmony, guitar, drums]
 
 ## Synopsis
 
-The densest and most complete video in this batch — a full lo-fi song build ("Cloud Watching," with Arbor) covering instrument-vs-sample workflow, three free/cheap lo-fi coloring options, a real drum-variation toolkit (duplicate-and-reverb snares, randomized/late hi-hats, layered acoustic drums glued with modulation + OTT, a carefully-tuned Glue Compressor drum-bus pass), a genuinely valuable music-theory workflow for writing a B section (using Ableton's Scale device to reverse-engineer an idea's key, then building the diatonic triad ladder for new chords), and a guest segment from guitarist Arbor walking through his actual guitar signal chains — double-tracked arps, a reverb-vs-dry call-and-response layer, and a deliberately-tinny pitched-up melody via Complex Pro + Formant. Nearly every segment yields a concrete, reusable technique.
+- The densest and most complete video in this batch — a full lo-fi song build ("Cloud Watching," with Arbor) covering instrument-vs-sample workflow, three free/cheap lo-fi coloring options, a real drum-variation toolkit (duplicate-and-reverb snares, randomized/late hi-hats, layered acoustic drums glued with modulation + OTT, a carefully-tuned Glue Compressor drum-bus pass), a genuinely valuable music-theory workflow for writing a B section (using Ableton's Scale device to reverse-engineer an idea's key, then building the diatonic triad ladder for new chords), and a guest segment from guitarist Arbor walking through his actual guitar signal chains — double-tracked arps, a reverb-vs-dry call-and-response layer, and a deliberately-tinny pitched-up melody via Complex Pro + Formant.
+  - Nearly every segment yields a concrete, reusable technique.
 
 ## Techniques
 

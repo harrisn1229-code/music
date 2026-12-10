@@ -60,7 +60,14 @@ Combine the above into a repeatable loop, usable as a drop-in stage inside any [
 
 ## Related
 
-[[The Five Pillars of Jazz Guitar Practice]] · [[Solo Analysis and Concept Extraction]] · [[Woodshedding Changes with a Looper]] · [[Technique Is Part of the Path (The Red-Flag Repair Loop)]] (a different channel's parallel "name the gap specifically" discipline — Jared's "red flag" naming vs. Jens Larsen's recorded-review evaluation checklist, same underlying skill via two different mechanisms) · [[Goal-Tiered Practice and the Self-Taught Bass Commandments]] (bass-side companion — its Commandment 3 exercise-quality checklist is the same "quality of attention, not just repetition" principle this note's "practice crappily" addition names) · [[Noodling as a Scheduled Reward (The Peak-End Rule)]] (a different piece of the same BassBuzz video — the motivation/retention side of practice structure, vs. this note's feedback/correction side) · [[Song Practice]] · [[Practice System Config]]
+- [[The Five Pillars of Jazz Guitar Practice]]
+- [[Solo Analysis and Concept Extraction]]
+- [[Woodshedding Changes with a Looper]]
+- [[Technique Is Part of the Path (The Red-Flag Repair Loop)]] (a different channel's parallel "name the gap specifically" discipline — Jared's "red flag" naming vs. Jens Larsen's recorded-review evaluation checklist, same underlying skill via two different mechanisms)
+- [[Goal-Tiered Practice and the Self-Taught Bass Commandments]] (bass-side companion — its Commandment 3 exercise-quality checklist is the same "quality of attention, not just repetition" principle this note's "practice crappily" addition names)
+- [[Noodling as a Scheduled Reward (The Peak-End Rule)]] (a different piece of the same BassBuzz video — the motivation/retention side of practice structure, vs. this note's feedback/correction side)
+- [[Song Practice]]
+- [[Practice System Config]]
 
 ## From videos
 

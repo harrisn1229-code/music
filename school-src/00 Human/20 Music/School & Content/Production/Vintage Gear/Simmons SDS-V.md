@@ -13,7 +13,8 @@ briefed: backlog
 # Simmons SDS-V
 
 ## What it is
-Not a drum machine but a **drum synthesizer** — an analog brain triggered by Simmons' iconic hexagonal pads, played by an actual drummer. The SDS-V (SDS-5) is the "80s electronic tom" incarnate: the descending *doooom* fill that stamps a record with its decade in half a second.
+- Not a drum machine but a **drum synthesizer** — an analog brain triggered by Simmons' iconic hexagonal pads, played by an actual drummer.
+- The SDS-V (SDS-5) is the "80s electronic tom" incarnate: the descending *doooom* fill that stamps a record with its decade in half a second.
 
 ## What makes the sound
 - **Per-voice analog synthesis, not samples**: a swept oscillator (the pitch-drop envelope is *the* sound), a noise source, and a click/attack component, each with its own filter and envelope — kick, snare, and three toms as five little synthesizers on cards.

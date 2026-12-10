@@ -12,15 +12,21 @@ lesson: 3
 **Q.** Why can D♭7 stand in for G7, which chords qualify for this treatment, and what does the swap buy you?
 
 > [!question]- Answer
-> Both chords contain **the same tritone**. G7's is B and F; D♭7 contains F and C♭, and C♭ is B. The 3rd and 7th simply swap roles, so the tension and the resolution are unchanged.
+> Both chords contain **the same tritone**: G7 has B and F; D♭7 has F and C♭ (= B).
 >
-> **Only dominant chords qualify** — the tritone is what is being preserved, and only a dominant 7th has one. The substitute always sits **a semitone above the target of resolution**. What it buys is chromatic bass motion: `Dm7 G7 Cmaj7` becomes `Dm7 D♭7 Cmaj7`, roots walking D – D♭ – C.
+> The 3rd and 7th swap roles, so tension and resolution are unchanged.
+>
+> **Only dominants qualify** — only a dominant 7th has the tritone to preserve.
+>
+> The substitute sits **a semitone above the target.**
+>
+> **Payoff:** chromatic bass. `Dm7 G7 Cmaj7` → `Dm7 D♭7 Cmaj7`, roots D – D♭ – C.
 
 ## Why it matters
 
-That descending chromatic bass is one of the most recognisable sounds in jazz and neo-soul, and it is available for the price of one chord. Substituting the V of a ii–V–I gives the very common `IIm7 – ♭II7 – Imaj7`.
-
-It is already in pop, found by ear rather than by theory — the chromatic iii → ii → ♭II descent in "Toxic" reads as tritone subs of a 6-2-5, and "One Note Samba" stacks two subs to turn a whole turnaround into a chromatic descending bassline. Worth remembering that the theory is a lens applied after the fact, not necessarily the writer's own model.
+- A descending chromatic bass, one of the most recognisable jazz and neo-soul sounds, for the price of one chord. Common form: `IIm7 – ♭II7 – Imaj7`.
+- Already in pop, found by ear: the chromatic iii → ii → ♭II in "Toxic" reads as tritone subs of a 6-2-5; "One Note Samba" stacks two subs for a chromatic descending bassline.
+- Theory is a lens applied after the fact, not necessarily the writer's model.
 
 ## Drill
 

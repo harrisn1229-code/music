@@ -53,7 +53,9 @@ The value of knowing the four parts is diagnostic. Once you can say "the click i
 
 ### Snares have anatomy too
 
-A synthesised snare is built the same way, from layers with different jobs. The body is a fixed-frequency oscillator, in the region of 160 to 250 Hz, set to retrigger on every hit with a single voice, with short sustain and decay. The punch comes from a pitch envelope on that oscillator, set so the hit reads as percussive rather than as a pitch sweep. The tail is a noise oscillator with a short reverb, equalised so that it does not crowd the body: take out its low end and trim its harmonics so the body still punches through. A second, brighter noise layer under 10 ms can add a click, sometimes placed just before the main hit for tension. Texture layers can sit under or over the whole thing, as long as their decay is capped so they do not ring on. A narrow EQ peak around 200 Hz adds a resonant ring; the narrower the peak, the more it rings.
+A synthesised snare is built the same way, from layers with different jobs. The body is a fixed-frequency oscillator, in the region of 160 to 250 Hz, set to retrigger on every hit with a single voice, with short sustain and decay. The punch comes from a pitch envelope on that oscillator, set so the hit reads as percussive rather than as a pitch sweep.
+
+The tail is a noise oscillator with a short reverb, equalised so that it does not crowd the body: take out its low end and trim its harmonics so the body still punches through. A second, brighter noise layer under 10 ms can add a click, sometimes placed just before the main hit for tension. Texture layers can sit under or over the whole thing, as long as their decay is capped so they do not ring on. A narrow EQ peak around 200 Hz adds a resonant ring; the narrower the peak, the more it rings.
 
 You do not need all of that for every snare. The point is the same as with the kick: each layer exists to do one job, and when a snare is wrong you can name which job is failing.
 
@@ -71,7 +73,9 @@ Two small practical points sit beside this. If a kick is sub-only, it vanishes o
 
 ### Selecting sounds by feeling
 
-Sound selection also has a method. Disclosure-style production is not built from scratch synthesis; it is built by auditioning and re-pitching a pile of samples until a mood assembles, and choosing sounds for the feeling they give rather than for what they literally are. An isolated drum break is the most flexible kind of sample to build on, because a pure drum beat carries no key or tonality and so does not constrain the harmony of the track you put it in. That is why a few old breaks have been reused across wildly different genres and keys. And a raw sound, however it was obtained, is only a starting point. It can be processed until it is quite unrecognisable, but the transformation happens after selection, not instead of it.
+Sound selection also has a method. Disclosure-style production is not built from scratch synthesis; it is built by auditioning and re-pitching a pile of samples until a mood assembles, and choosing sounds for the feeling they give rather than for what they literally are. An isolated drum break is the most flexible kind of sample to build on, because a pure drum beat carries no key or tonality and so does not constrain the harmony of the track you put it in.
+
+That is why a few old breaks have been reused across wildly different genres and keys. And a raw sound, however it was obtained, is only a starting point. It can be processed until it is quite unrecognisable, but the transformation happens after selection, not instead of it.
 
 > **In short.** If a drum does not hit, change the sample before you change the chain; a chain only fixes a near miss. A synthetic kick has four stages (body, pitch envelope, click, saturation), with a hold before the decay, and naming the failing stage turns a vague complaint into a repair. Tune the kick to the song's root, or to the fifth above it when the root is too low to be usable.
 
@@ -240,7 +244,9 @@ There is a polyphonic version of the same instinct. A bass patch can play its ow
 
 One move does most of the work for groove. Switch to a **sixteenth-note grid** and deliberately move some bass notes **off** the kick's strong beats (1, 2, 3 and 4) onto the weaker spots in between. This is named as the key to a funky line. It works because it loosens the rhythmic job, the lock with the kick, without losing it.
 
-Layer octave uppers and downers on top for bounce. Between phrases, connect with a **chromatic walk-up or walk-down**: step by half steps through notes outside the scale towards the next phrase's starting note. It works regardless of the scale the line is in. In C, a walk-up into G might pass through E, F, F-sharp and arrive on G. A chromatic bass line is also worth knowing as harmony. Hold a chord and walk the bass down by half steps from the root through the major seventh and the flat seventh to the sixth, and in C you get C, B, B-flat, A. That is the classic line cliché, and its smooth descent is why it feels inevitable and a little melancholy.
+Layer octave uppers and downers on top for bounce. Between phrases, connect with a **chromatic walk-up or walk-down**: step by half steps through notes outside the scale towards the next phrase's starting note. It works regardless of the scale the line is in. In C, a walk-up into G might pass through E, F, F-sharp and arrive on G.
+
+A chromatic bass line is also worth knowing as harmony. Hold a chord and walk the bass down by half steps from the root through the major seventh and the flat seventh to the sixth, and in C you get C, B, B-flat, A. That is the classic line cliché, and its smooth descent is why it feels inevitable and a little melancholy.
 
 > **Try it.** Take a line locked to the kick and move about a third of its notes onto sixteenth-note offbeats. Then connect two phrases with a chromatic walk-up.
 
@@ -350,7 +356,9 @@ Lil Wayne's "Let the Beat Build" is the standard example. A hi-hat comes in, the
 
 The principle inverts the usual instinct. When a section feels flat, the reflex is to add something. The move is almost always to decide what leaves and when it comes back. **Arrangement interest is scheduled absence, not added layers.** Schedule the absences deliberately: take the kick out for a section, or the 808, or all the drums, or the melody. Drop the claps in some sections. Drop everything at the end of a bar.
 
-There is a middle ground between gone and full: temporarily attenuate an element's top end instead of muting it, and restore it later. A related trick is the filtered intro, where the main loop is played filtered, an octave off or reversed as the intro, so when the real version arrives it feels big because the ear was primed by its lesser twin. The low end can be an arrangement dimension too, with one bass sound in one section and another elsewhere. And a part need not exist throughout the song. A synth texture can lie muted for most of a track and be brought up for only the few bars where it creates tension, then removed so the next thing has room.
+There is a middle ground between gone and full: temporarily attenuate an element's top end instead of muting it, and restore it later. A related trick is the filtered intro, where the main loop is played filtered, an octave off or reversed as the intro, so when the real version arrives it feels big because the ear was primed by its lesser twin.
+
+The low end can be an arrangement dimension too, with one bass sound in one section and another elsewhere. And a part need not exist throughout the song. A synth texture can lie muted for most of a track and be brought up for only the few bars where it creates tension, then removed so the next thing has room.
 
 > **Try it.** Take a full eight-bar loop and stagger every element's first entrance across 32 bars without writing a single new note.
 
@@ -401,7 +409,9 @@ Three shapes are worth knowing:
 - A **macro drop** is the maximum-contrast version: kick filtering, bass removal, a slight detune and a timbre shift.
 - A **wet and dry drop** uses send automation to contrast wet against dry and wide against mono, in place of changing tone.
 
-Mine your own elements for a sweep before you import one. A bass line repurposed as a sweep belongs to the track already. A few other automation moves are worth having: opening a filter slowly across a whole build section, then bypassing it altogether at the payoff, which reads as a more complete release than a value reaching its maximum; fading a new layer in with a gain automation over many bars instead of unmuting it; and, for a lift into a chorus that does not rely on level, raising width and reverb sends together. One cheap standing habit is to delete or silence the note just before the section you want to hit hard; the contrast, not extra level, sells it.
+Mine your own elements for a sweep before you import one. A bass line repurposed as a sweep belongs to the track already. A few other automation moves are worth having: opening a filter slowly across a whole build section, then bypassing it altogether at the payoff, which reads as a more complete release than a value reaching its maximum; fading a new layer in with a gain automation over many bars instead of unmuting it; and, for a lift into a chorus that does not rely on level, raising width and reverb sends together.
+
+One cheap standing habit is to delete or silence the note just before the section you want to hit hard; the contrast, not extra level, sells it.
 
 > **Try it.** Take a transition that is not working. Delete every riser and impact, and rebuild it using only filter and send automation.
 

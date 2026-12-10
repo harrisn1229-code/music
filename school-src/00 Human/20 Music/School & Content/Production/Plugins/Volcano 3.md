@@ -34,7 +34,10 @@ An insert effect, frequently automated or driven by its internal LFO/envelope fo
 
 ## Techniques
 
-- **Sum many band-pass filters into one spectrum-spanning sweeping wave (unowned tool, general lesson)** — the unowned paid Max for Live "Slink Filter" sums a bank of band-pass filters into a single continuous, "jump-rope"-style wave moving across the spectrum, with region-protection (e.g. keep the lows fully untouched), slope control, and built-in "physics" modulation (Gravity, Invert, Ripple, Multiply) driving the offset. Volcano 3's own multi-band-capable filter shapes plus its modulation system can approximate the same idea — layer several filter bands at different cutoffs, each driven by its own LFO/envelope at a different rate, and protect a low band by excluding it from modulation entirely. → [[Plugin Wishlist]] — dnksaus, [10 Devices You Should Know About (Max For Live)](https://www.youtube.com/watch?v=B0i_S4jbhso)
+- **Sum many band-pass filters into one spectrum-spanning sweeping wave (unowned tool, general lesson)**
+  - The unowned paid Max for Live "Slink Filter" sums a bank of band-pass filters into a single continuous, "jump-rope"-style wave moving across the spectrum, with region-protection (e.g. keep the lows fully untouched), slope control, and built-in "physics" modulation (Gravity, Invert, Ripple, Multiply) driving the offset.
+  - Volcano 3's own multi-band-capable filter shapes plus its modulation system can approximate the same idea — layer several filter bands at different cutoffs, each driven by its own LFO/envelope at a different rate, and protect a low band by excluding it from modulation entirely.
+  - → [[Plugin Wishlist]] — dnksaus, [10 Devices You Should Know About (Max For Live)](https://www.youtube.com/watch?v=B0i_S4jbhso)
 
 ## Key Parameters
 

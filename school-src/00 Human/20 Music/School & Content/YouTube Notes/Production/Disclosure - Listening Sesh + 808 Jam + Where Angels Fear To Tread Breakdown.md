@@ -18,7 +18,9 @@ briefed: backlog
 
 # Disclosure - Listening Sesh + 808 Jam + Where Angels Fear To Tread Breakdown
 
-A 3.5-hr multi-part stream: a hands-on **TR-8 (808/909) jam**, a long **songwriting Q&A with Howard** (their chord/melody process — genuinely valuable), and the main event, a full breakdown of **"Where Angels Fear To Tread"** (a **Four Freshmen "Fools Rush In"** flip, the same 40s jazz-acapella source as Blue World). Best material: the **whisper-track-for-clarity** trick, **velocity→sample-*pitch* to humanize claps**, **Logic tremolo at 180° = an auto-panner**, the historical **"one EQ per chord" resonance carve** (why Pro-Q 3 / Soothe were a revolution), and Howard's **chord-and-melody writing method** (+ the "don't mute the chords while writing the bass" cautionary tale). Whisper transcript (no captions) — high confidence.
+- A 3.5-hr multi-part stream: a hands-on **TR-8 (808/909) jam**, a long **songwriting Q&A with Howard** (their chord/melody process — genuinely valuable), and the main event, a full breakdown of **"Where Angels Fear To Tread"** (a **Four Freshmen "Fools Rush In"** flip, the same 40s jazz-acapella source as Blue World).
+  - Best material: the **whisper-track-for-clarity** trick, **velocity→sample-*pitch* to humanize claps**, **Logic tremolo at 180° = an auto-panner**, the historical **"one EQ per chord" resonance carve** (why Pro-Q 3 / Soothe were a revolution), and Howard's **chord-and-melody writing method** (+ the "don't mute the chords while writing the bass" cautionary tale).
+  - Whisper transcript (no captions) — high confidence.
 
 ## Techniques
 

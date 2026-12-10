@@ -18,7 +18,9 @@ briefed: backlog
 
 # How We Made Latch
 
-Guy breaks down "Latch" (feat. Sam Smith) — their breakout — and the through-line is *you don't need fancy gear*: the entire record is **Logic stock plugins** (Logic delay, reverb, compressors, both synths). Most valuable here: the **synthesized kick**, the **Burial-style field-recording texture** that sits under the whole song, the minimal Sam Smith vocal chain (great mic → Neve → barely any plugins), the **whisper-for-air** trick, and the F-minor-that-avoids-its-root chords. Whisper transcript (no captions) — high confidence, spoken.
+- Guy breaks down "Latch" (feat. Sam Smith) — their breakout — and the through-line is *you don't need fancy gear*: the entire record is **Logic stock plugins** (Logic delay, reverb, compressors, both synths).
+  - Most valuable here: the **synthesized kick**, the **Burial-style field-recording texture** that sits under the whole song, the minimal Sam Smith vocal chain (great mic → Neve → barely any plugins), the **whisper-for-air** trick, and the F-minor-that-avoids-its-root chords.
+  - Whisper transcript (no captions) — high confidence, spoken.
 
 ## Techniques
 - **Whole record = Logic stock plugins** — Logic delay/reverb/compressors + both synths (ESP + FM). "It is definitely just Logic; you don't need fancy gear to make a hit." Mixing philosophy over gear GAS.

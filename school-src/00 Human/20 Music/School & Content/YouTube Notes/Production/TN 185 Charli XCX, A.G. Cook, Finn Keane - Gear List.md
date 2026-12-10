@@ -17,7 +17,10 @@ briefed: backlog
 
 ## Synopsis
 
-A Patreon-exclusive gear-list image post accompanying Tape Notes' Charli XCX / A.G. Cook / Finn Keane episode (TN 185) — no video/audio, a 6-page PDF spread (interactive index page + 4 content pages) covering guitar pedals, vocal/mix plugins, and hardware synths. Like the Overmono and Joy Anonymous gear lists, this is an inventory, not a technique breakdown — every entry carries only a one-line vendor-style description, no artist-specific settings, workflow, or stated reason for use. Read directly from the rendered PDF pages (2 images embedded in the post render at low resolution and were unreadable; the full-resolution PDF was rendered to page images and read instead).
+- A Patreon-exclusive gear-list image post accompanying Tape Notes' Charli XCX / A.G.
+  - Cook / Finn Keane episode (TN 185) — no video/audio, a 6-page PDF spread (interactive index page + 4 content pages) covering guitar pedals, vocal/mix plugins, and hardware synths.
+  - Like the Overmono and Joy Anonymous gear lists, this is an inventory, not a technique breakdown — every entry carries only a one-line vendor-style description, no artist-specific settings, workflow, or stated reason for use.
+  - Read directly from the rendered PDF pages (2 images embedded in the post render at low resolution and were unreadable; the full-resolution PDF was rendered to page images and read instead).
 
 ## What's shown
 

@@ -30,7 +30,10 @@ Used as a final stage after saturation/distortion processing, ahead of freeze/pr
 
 ## Techniques
 
-- **Saturation and Color maxed, Release fast, Ceiling pulled down, for a dense "flat sausage" neurobass** — turn **Saturation** all the way up, push **Color** up, pull **Release** down for a fast/responsive limiter, and lower the **Ceiling** to start real gain reduction — the combination flattens a dynamically-uneven, heavily-processed bass into a consistent, dense result while the Color/saturation stage adds extra harmonic thickness rather than just limiting transparently. → [[Bass Design]] — You Suck at Producing, [How to make (and PERFORM) a Neurobass](https://www.youtube.com/watch?v=5RNBLgC455s)
+- **Saturation and Color maxed, Release fast, Ceiling pulled down, for a dense "flat sausage" neurobass**
+  - Turn **Saturation** all the way up, push **Color** up, pull **Release** down for a fast/responsive limiter, and lower the **Ceiling** to start real gain reduction
+  - The combination flattens a dynamically-uneven, heavily-processed bass into a consistent, dense result while the Color/saturation stage adds extra harmonic thickness rather than just limiting transparently.
+  - → [[Bass Design]] — You Suck at Producing, [How to make (and PERFORM) a Neurobass](https://www.youtube.com/watch?v=5RNBLgC455s)
 
 ## See also
 

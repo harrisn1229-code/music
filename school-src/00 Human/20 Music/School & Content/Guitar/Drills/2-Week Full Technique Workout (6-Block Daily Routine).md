@@ -15,20 +15,19 @@ music_enriched: true
 
 # 2-Week Full Technique Workout (6-Block Daily Routine)
 
-A six-block daily workout meant to be run in one 10-minute sitting for two weeks, touching every major technique family in sequence.
+**What it is** — six blocks, one per technique family, run in one 10-minute sitting daily for two weeks.
+**Tempo** — 70 → 150 BPM; each rep climbs.
 
-## The six blocks
+## How to run it
 
-1. Alternate-picking ascending arpeggios in 5/8 (Bb major) — warmup, tempo climbs each rep.
-2. Legato/stretching — hammer-on/pull-off with the fretting thumb positioned behind the index finger for reach; a hybrid-picked note before the last note of each sequence.
-3. Sweep/economy picking through common arpeggio shapes, following a specific picking pattern.
-4. Alternate-picking string transitions across mixed 6/8–7/8 measures — both up- and down-escape motions needed.
-5. Tapping lick with multi-finger tapping and tapping slides — pick held between index and thumb throughout.
-6. Hybrid picking — pick plus middle/ring fingers on D/G/B strings for string-skipping lines.
+1. **Alternate picking** — ascending B♭ major arpeggios in 5/8. Warm-up; tempo climbs each rep.
+2. **Legato / stretching** — hammer-on and pull-off, fretting thumb behind the index finger for reach. A hybrid-picked note before the last note of each sequence.
+3. **Sweep / economy picking** — common arpeggio shapes, following a set picking pattern.
+4. **String transitions** — alternate picking across mixed 6/8 and 7/8 bars. Needs both up and down escape motions.
+5. **Tapping** — multi-finger tapping lick with tapping slides. Pick held between index finger and thumb throughout.
+6. **Hybrid picking** — pick plus middle and ring fingers on the D, G and B strings, string-skipping lines.
 
-## Why `reinforces: []` is correct here
-
-A mixed-technique physical routine — no scale/mode/chord-tone knowledge being taught or tested, just running each hand-technique family through its motions daily.
+**Why no concepts** — a physical routine running each technique family daily; no theory taught or tested.
 
 ## Related
 

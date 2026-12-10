@@ -19,7 +19,8 @@ briefed: backlog
 📺 [Watch on YouTube](https://www.youtube.com/watch?v=yEGqT_Xcezc)
 
 ## Synopsis
-An early, fundamentals-focused video on Ableton's warping engine — how to anchor Live's tempo detection to a song's actual first downbeat, verify the detected BPM is correct both by ear (metronome overlay) and by eye (beat markers lining up with transients throughout the whole song, not just the start), and how to pick a smoother warp algorithm when pushing the tempo far from the original. Not drum-specific, but a genuinely useful piece of core Ableton workflow that several of this batch's other techniques (foley warping, sample speed-matching) build on top of.
+- An early, fundamentals-focused video on Ableton's warping engine — how to anchor Live's tempo detection to a song's actual first downbeat, verify the detected BPM is correct both by ear (metronome overlay) and by eye (beat markers lining up with transients throughout the whole song, not just the start), and how to pick a smoother warp algorithm when pushing the tempo far from the original.
+  - Not drum-specific, but a genuinely useful piece of core Ableton workflow that several of this batch's other techniques (foley warping, sample speed-matching) build on top of.
 
 ## Techniques
 - **Set the start marker to the exact first downbeat/kick before detecting BPM** — find the first kick drum's transient in the waveform, move the play marker right up against it, and make sure the clip's start point lines up exactly with that hit.

@@ -20,7 +20,8 @@ briefed: 2026-W31
 
 ## Synopsis
 
-A one-idea short from Synthet's chord-trick series: instead of jumping straight from one diatonic chord to another (D to A), hold the first chord's shape but raise the bass note two scale steps toward the target — the resulting slash chord (D/E) has a "yearning" pull because its bass note isn't a tone of the chord above it. Synthet frames it as a cheap, ear-first trick (you don't need to know it analyzes as a rootless E11) and generalizes it to any "step down a fourth" move, e.g. F → C via F/G.
+- A one-idea short from Synthet's chord-trick series: instead of jumping straight from one diatonic chord to another (D to A), hold the first chord's shape but raise the bass note two scale steps toward the target — the resulting slash chord (D/E) has a "yearning" pull because its bass note isn't a tone of the chord above it.
+  - Synthet frames it as a cheap, ear-first trick (you don't need to know it analyzes as a rootless E11) and generalizes it to any "step down a fourth" move, e.g. F → C via F/G.
 
 ## What's taught
 

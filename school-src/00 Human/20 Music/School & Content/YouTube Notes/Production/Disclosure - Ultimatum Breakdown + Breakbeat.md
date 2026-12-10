@@ -18,7 +18,9 @@ briefed: backlog
 
 # Disclosure - Ultimatum Breakdown + Breakbeat
 
-A 4-hr stream: a deep breakdown of **"Ultimatum"** (ENERGY's first single, ft. **Fatoumata Diawara**), then a casual Splice-breakbeat jam. This is the batch's richest **mixing / mastering / gear** reference: the definitive **Disclosure master-bus procedure** ("since Ultimatum"), a **500-series vocal-tracking chain**, the **Gem Dopamine "Dolby Trick,"** running a **whole vocal (and drums/claps) through a vintage vocoder**, **808 + pitch-envelope kicks**, the **comp→saturation transient-limiting order**, and **gain-staging by getting the drums to ~−8 dB**. Whisper transcript (no captions) — high confidence; long, with chat asides.
+- A 4-hr stream: a deep breakdown of **"Ultimatum"** (ENERGY's first single, ft. **Fatoumata Diawara**), then a casual Splice-breakbeat jam.
+  - This is the batch's richest **mixing / mastering / gear** reference: the definitive **Disclosure master-bus procedure** ("since Ultimatum"), a **500-series vocal-tracking chain**, the **Gem Dopamine "Dolby Trick,"** running a **whole vocal (and drums/claps) through a vintage vocoder**, **808 + pitch-envelope kicks**, the **comp→saturation transient-limiting order**, and **gain-staging by getting the drums to ~−8 dB**.
+  - Whisper transcript (no captions) — high confidence; long, with chat asides.
 
 ## Techniques
 
@@ -27,7 +29,9 @@ A 4-hr stream: a deep breakdown of **"Ultimatum"** (ENERGY's first single, ft. *
 - **Send *anything* through a vocoder while playing chords** — claps and drums sent through it take on the chords/harmony ("instead of a clap you get a chord"); it thickens the drums and ties them into the song's harmony. A fun, reusable trick (also does it live with Jimmy Napes). → [[Modulation]].
 
 ### The "Dolby Trick" (Gem Dopamine)
-- **[[Gem Dopamine]] simulates the "Dolby Trick"** (a tape-hiss-reduction move, lore says invented by Lennon) — a **high-frequency booster + de-esser in one**: the wet knob adds airy top, the compression knob de-esses so the S/T don't get harsh. The fast way to a clean airy vocal without stacking EQ + de-ess + comp. Think Mariah/Britney: tons of air, no ice-pick S's. → [[De-essing]], [[AIR Slot]].
+- **[[Gem Dopamine]] simulates the "Dolby Trick"** (a tape-hiss-reduction move, lore says invented by Lennon) — a **high-frequency booster + de-esser in one**: the wet knob adds airy top, the compression knob de-esses so the S/T don't get harsh.
+  - The fast way to a clean airy vocal without stacking EQ + de-ess + comp.
+  - Think Mariah/Britney: tons of air, no ice-pick S's. → [[De-essing]], [[AIR Slot]].
 
 ### Drums
 - **808 kick + a *pitch envelope* in Battery** — put a pitch envelope on an 808 to add (or subtract) the ~100 Hz "pop"/punch, turning it into a synth-tunable kick. 3-layer kick = click + crackle + big boom, each EQ'd to its role. → [[Kick Design]].
@@ -52,7 +56,9 @@ A 4-hr stream: a deep breakdown of **"Ultimatum"** (ENERGY's first single, ft. *
 - **44.1 kHz is fine for dance music** — there's already plenty of top end, and everything bounces to 44.1/16-bit for streaming anyway; save 96/192 for orchestral sparkle. → [[Referencing and Translation]].
 
 ### Vocal-tracking chain (500-series)
-- **Neve 1073/1084 preamp (treble boost, roll a little bass) → LA-2A ("one-LA": threshold + gain only, *harder you hit it, higher the ratio*) → Maag EQ4 → Logic.** The **Maag air band boosts up to 40 kHz** — the *slope* toward it gives a beautiful brightness even though the ear tops out ~20 kHz. Reach for the LA-2A on tracked vocals/guitar for shine. → [[De-essing]], [[Compression]].
+- **Neve 1073/1084 preamp (treble boost, roll a little bass) → LA-2A ("one-LA": threshold + gain only, *harder you hit it, higher the ratio*) → Maag EQ4 → Logic.**
+  - The **Maag air band boosts up to 40 kHz** — the *slope* toward it gives a beautiful brightness even though the ear tops out ~20 kHz.
+  - Reach for the LA-2A on tracked vocals/guitar for shine. → [[De-essing]], [[Compression]].
 
 ### Monitoring & referencing
 - **Sit where the bass is** — pull the desk to the center of the room and walk around to find the most neutral spot *before* treating; DIY panels mostly kill echo, not balance. Small rooms help. → [[Gain Staging]].

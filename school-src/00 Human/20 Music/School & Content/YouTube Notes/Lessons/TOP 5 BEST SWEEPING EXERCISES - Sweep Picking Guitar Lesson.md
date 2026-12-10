@@ -22,7 +22,8 @@ A "greatest hits" roundup video, same format as [[TOP 10 BEST GUITAR EXERCISES -
 
 ## What's taught
 
-Nothing independently extractable — an index/highlight-reel video. Per the description, the ranked list (5→1) links to: #5 "Best Beginner Sweeping Exercise" (B_5H1Is0s8M, not yet enriched), #4 (video ID given as `9l3VUW5laSI` in the description, not part of this vault's queue), #3 [[Sweep Picking & Arpeggio Composition - How To Get Creative! [Sweeping Guitar Lesson]|Sweep Picking & Arpeggio Composition]] (wnD82I3RiuU, not yet enriched), #2 "11th Level Of Sweep Picking" (IfH6VvHiCKQ — already routed into [[Sweep Picking Arpeggio Shapes]] from a prior batch's enrichment), #1 "This Trick Makes Sweep Picking MUCH Easier!" (XvMg9HoFsuY, not yet enriched).
+- Nothing independently extractable — an index/highlight-reel video.
+  - Per the description, the ranked list (5→1) links to: #5 "Best Beginner Sweeping Exercise" (B_5H1Is0s8M, not yet enriched), #4 (video ID given as `9l3VUW5laSI` in the description, not part of this vault's queue), #3 [[Sweep Picking & Arpeggio Composition - How To Get Creative! [Sweeping Guitar Lesson]|Sweep Picking & Arpeggio Composition]] (wnD82I3RiuU, not yet enriched), #2 "11th Level Of Sweep Picking" (IfH6VvHiCKQ — already routed into [[Sweep Picking Arpeggio Shapes]] from a prior batch's enrichment), #1 "This Trick Makes Sweep Picking MUCH Easier!" (XvMg9HoFsuY, not yet enriched).
 
 ## Routed to
 

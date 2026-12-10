@@ -44,7 +44,9 @@ swept: 2026-07-19
 
 
 ## Production & Arrangement
-Erik Satie's proto-ambient piano — **sparse, modal, and harmonically unresolved**. Satie stripped Romantic drama away: slow tempo, lots of space, gentle dissonances that hang without resolving (he pioneered the idea of music as atmosphere — 'furniture music,' a century before ambient). The **Gnossiennes** famously have **no bar lines or time signatures** and quirky written directions; the **Gymnopédies** are gentle 3/4 melancholies over a rocking left-hand ostinato.
+- Erik Satie's proto-ambient piano — **sparse, modal, and harmonically unresolved**.
+- Satie stripped Romantic drama away: slow tempo, lots of space, gentle dissonances that hang without resolving (he pioneered the idea of music as atmosphere — 'furniture music,' a century before ambient).
+- The **Gnossiennes** famously have **no bar lines or time signatures** and quirky written directions; the **Gymnopédies** are gentle 3/4 melancholies over a rocking left-hand ostinato.
 
 - **No. 1** is the famous one: a lilting 3/4 with a maj7-drenched, wistful theme over a gentle rocking bass.
 

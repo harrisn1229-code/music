@@ -13,7 +13,8 @@ briefed: backlog
 # Roland TR-505
 
 ## What it is
-The bottom rung of the TR ladder — a ~$300 plastic PCM box with the [[Roland TR-707|707]]'s brain, a smaller speaker-grade kit, and a rack of latin percussion borrowed from the TR-727's world. It was the drum machine you could actually afford in 1986, which made it the *bedroom* machine of early house, techno, and countless demos.
+- The bottom rung of the TR ladder — a ~$300 plastic PCM box with the [[Roland TR-707|707]]'s brain, a smaller speaker-grade kit, and a rack of latin percussion borrowed from the TR-727's world.
+- It was the drum machine you could actually afford in 1986, which made it the *bedroom* machine of early house, techno, and countless demos.
 
 ## What makes the sound
 - **Even shorter, cheaper companded PCM samples than the 707** — thin, papery kick and snare, chirpy toms, plus timbale/conga/cowbell latin voices that give it a distinct flavor the 707 lacks.

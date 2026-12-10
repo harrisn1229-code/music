@@ -135,7 +135,10 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q9.** **It generates motion without changing the chord, so the decision to hold still survives**
 > *Rubric (5):* says CESH creates forward motion without changing the harmony (2) · says adding chords would undo the deliberate choice to keep the harmony static (2) · names a note worth walking — a chord root or a guide tone (1)
-> A static vamp is a decision, not an accident: the interest is supposed to come from melody, voicing and texture rather than from changes. Adding chords does not fix the vamp, it replaces it with a different piece of music. CESH supplies the missing motion inside the constraint — pick a note that matters, a chord root or a guide tone, and walk it by half step across the bars while everything else stays where it is. The ear hears movement and the harmony never moved.
+> **A static vamp is a decision.** Interest comes from melody, voicing and texture, not changes.
+> **Adding chords** replaces the vamp with a different piece.
+> **CESH** adds motion inside the constraint: pick a note that matters (a chord root or guide tone) and walk it by half step across the bars while everything else stays.
+> **Result:** the ear hears movement and the harmony never moved.
 >
 > **Q10.** **Learn by ear · chunk · analyse each chunk · name one concept · improvise**
 > Analyse each chunk against the chord underneath it, then improvise from the concepts rather than the licks. Ruch's method for turning a transcription into vocabulary rather than a memorised part.
@@ -145,5 +148,8 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q12.** **Enclosures, chromatic approaches and bebop passing tones transfer; the note rate does not**
 > *Rubric (5):* names at least two transferable devices — an enclosure on a lead, a chromatic approach into a section, bebop passing tones in a bassline (2) · says density does not transfer (2) · says the note rate is a genre convention rather than a principle (1)
-> Enclosing the second note of a two-note synth hook costs two 16ths and stops the line sounding quantised from scratch. A single chromatic approach into the downbeat of a chorus is the cheapest lift in the arrangement. The bebop scale's added eighth is exactly what makes a walking-ish bassline land its chord tones on the beat. What does not come along is the note rate — that was a genre convention answering the tempos and the instrumentation bebop had, not a claim about how melody works, and importing it wholesale into a trap beat just sounds busy.
+> **Enclosure on the second note of a two-note synth hook:** two 16ths, and the line stops sounding quantised.
+> **One chromatic approach into a chorus downbeat:** the cheapest lift in the arrangement.
+> **The bebop scale's added eighth:** puts chord tones on the beat in a walking-ish bassline.
+> **Does not transfer:** note rate. That was a genre convention for bebop's tempos and instrumentation, and in a trap beat it just sounds busy.
 ## ✅ End of test

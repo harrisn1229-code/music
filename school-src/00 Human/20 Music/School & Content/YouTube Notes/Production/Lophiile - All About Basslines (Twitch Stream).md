@@ -21,7 +21,9 @@ briefed: backlog
 
 ## Synopsis
 
-A 3h20m focus stream where lophiile builds beats over Mat Zara guitar loops specifically to teach how he writes basslines: groove first, root notes by ear, then fills built from octaves and the melody's own rhythm, then ruthless muting of everything that distracts. Along the way he gives his full drum-shaping playbook (the "car EQ" kick curve, mono snares, saturate-don't-limit drums), his limit-not-compress hot take, the UAD Ampex → Pro-L "FL-bump" master trick, 808 slide workflow with warp-mode details, and LFO Tool / Max-for-Live-LFO movement tricks. The single richest bassline-writing resource in the vault — it seeded the new [[Bassline Writing]] technique note.
+- A 3h20m focus stream where lophiile builds beats over Mat Zara guitar loops specifically to teach how he writes basslines: groove first, root notes by ear, then fills built from octaves and the melody's own rhythm, then ruthless muting of everything that distracts.
+  - Along the way he gives his full drum-shaping playbook (the "car EQ" kick curve, mono snares, saturate-don't-limit drums), his limit-not-compress hot take, the UAD Ampex → Pro-L "FL-bump" master trick, 808 slide workflow with warp-mode details, and LFO Tool / Max-for-Live-LFO movement tricks.
+  - The single richest bassline-writing resource in the vault — it seeded the new [[Bassline Writing]] technique note.
 
 ## Techniques
 
@@ -51,11 +53,15 @@ A 3h20m focus stream where lophiile builds beats over Mat Zara guitar loops spec
 - **Don't limit drums — saturate/distort them.** He limits the master and limits bass/keys, but drums get saturation for control instead. → [[Saturation and Distortion]], [[Compression Staging]]
 - **Place the shaker where there's room** — noticed the lo-fi hi-hat had no "high highs," so he boosted the shaker exactly there to poke through: "you don't want things fighting — pick where everything sits." → [[Masking and Carving]], [[AIR Slot]]
 - **Flams: use a real one** — his programmed flam sounded fake, so he searched "flam" in the browser and used a sampled one: "you can't fake everything."
-- **LFO Tool on loops/shakers for groove dynamics** — half-note duck shape to make static loops breathe; it also fakes a snare-side duck. Alternative he explored live: **Max for Live LFO mapped to Auto Filter frequency**, shape tweaked, kept *really subtle*. He prefers Auto Pan's fixed note values over pure random ("random sounds off on some bars"). → [[LFOTool]], [[LFO]], [[Sidechaining]]
+- **LFO Tool on loops/shakers for groove dynamics** — half-note duck shape to make static loops breathe; it also fakes a snare-side duck.
+  - Alternative he explored live: **Max for Live LFO mapped to Auto Filter frequency**, shape tweaked, kept *really subtle*.
+  - He prefers Auto Pan's fixed note values over pure random ("random sounds off on some bars"). → [[LFOTool]], [[LFO]], [[Sidechaining]]
 
 ### Limiting / master (the hot takes)
 - **Limit, don't compress** — "I use limiting 90% of the time on bass, keys, anything that needs control… compression is hard to control and you can always hear it." Waves **L1** all the time on sources. (His own caveat: "I'm a weirdo, don't take it for bible.") → [[Limiting]], [[Compression]]
-- **The FL-bump trick: UAD Ampex ATR-102 (default setting) → [[Pro-L 2]] on the master.** "That's how I get my shit to bump and distort cleanly like an FL beat" — kicks distort "so nice," low end noticeably thicker. Chat suggested the free **Kilohearts limiter** as a stand-in — Nate owns [[kHs Limiter]], so the owned chain is [[Kramer Tape]]/[[Cassette]] → [[kHs Limiter]] or [[Pro-L 2]]. → [[Master Chain]], [[Clipping and Loudness]]
+- **The FL-bump trick: UAD Ampex ATR-102 (default setting) → [[Pro-L 2]] on the master.**
+  - "That's how I get my shit to bump and distort cleanly like an FL beat" — kicks distort "so nice," low end noticeably thicker.
+  - Chat suggested the free **Kilohearts limiter** as a stand-in — Nate owns [[kHs Limiter]], so the owned chain is [[Kramer Tape]]/[[Cassette]] → [[kHs Limiter]] or [[Pro-L 2]]. → [[Master Chain]], [[Clipping and Loudness]]
 - **Pro-L latency caveat** — Pro-L 2 adds noticeable latency (worse than L1); he keeps it on the master anyway while producing but won't stack limiters on individual tracks. *(Check lookahead/true-peak settings to reduce it — general starting point.)* → [[Latency-Free Tracking]]
 - **Legacy Ableton compressor to stop kick clicks** — the old "Compressor (Live 8)" doesn't click on fast attack the way the current one can. *(niche)*
 - **Waves SoundShifter on the master for vibe** — small pitch shifts of the whole beat to audition keys/feel; "I like the sound of the SoundShifter on the master." → [[Pitch and Formant]]

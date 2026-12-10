@@ -12,11 +12,15 @@ lesson: 2
 **Q.** How do you work out the major key from a key signature with flats? What's the exception?
 
 > [!question]- Answer
-> The **second-to-last flat names the key**. B♭ E♭ A♭ D♭ → **A♭ major**. The exception is **one flat = F major**, which you memorize because there's no second-to-last.
+> The **second-to-last flat names the key.**
+>
+> B♭ E♭ A♭ D♭ → **A♭ major**.
+>
+> Exception: **one flat = F major** (no second-to-last), so memorise it.
 
 ## Why it matters
 
-The other half of FND-18, and the rule that would have completed FND-08 — you knew four flats is A♭ major but couldn't produce the flats. With the order memorized (FND-C02) this rule runs in both directions.
+- With the flat order memorised ([[FND-C02 — Order of sharps and flats]]) the rule runs in both directions: key → flats and flats → key.
 
 ## Drill
 

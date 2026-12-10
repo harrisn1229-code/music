@@ -145,5 +145,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q12.** **Is any note the leading note of what follows? No is a passing chord, yes a dominant substitute.**
 > *Rubric (5):* states the test as the leading note of the following chord (2) · no means a passing chord, yes means a dominant substitute that will resolve (1) · gives ♯iv° going to I as the passing case (1) · gives the same ♯iv° going to V as the functional case, because ♯4̂ is the leading note of 5̂ (1)
-> The reference material teaches only the passing half, and the passing half is the less useful one. A diminished chord has no intrinsic function, because symmetry took its root away — so the job it is doing has to be read off the chord after it, not off the chord itself. ♯iv° on the way back to I contains no leading note of I, so it is decoration: it walks 4̂ up to 5̂ and drives nothing. The identical chord on the way to V does contain 5̂'s leading note, so it is a functioning dominant substitute standing in for II7, and it will resolve. One shape, two jobs, and the only thing that changed was what came next.
+> **The reference teaches only the passing half,** the less useful one.
+> **A diminished chord has no intrinsic function** (symmetry took its root), so read its job off the next chord.
+> **♯iv° → I:** no leading note of I, so decoration. It walks 4̂ up to 5̂ and drives nothing.
+> **♯iv° → V:** contains 5̂'s leading note, so it is a dominant substitute for II7 and resolves.
+> **One shape, two jobs;** only what came next changed.
 ## ✅ End of test

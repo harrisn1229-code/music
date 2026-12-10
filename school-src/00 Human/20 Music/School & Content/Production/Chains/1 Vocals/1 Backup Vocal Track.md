@@ -27,11 +27,19 @@ tags: [chain, vocal, track]
 
 ## 2 — Tracking Best Practice
 
-- **Stack discipline (Kuk Harrell):** stacks come in **fours**, panned hard L/R *as you track them* — check the first take's tightness in mono before the pan spreads it wide, and keep every added stack's level identical to the last while tracking so the blend judgment stays honest (see [[1 Double Vocal Track]] for both steps in full); sung softer than the lead, with a softer "give it to me sexy" unison direction when the lead is already powerful (see [[Vocal Stacks and Ad-libs]]); **one shared FX chain across all stacks** — reverb, delay, a little doubler, EQ, compressor, then "the driver" (unconfirmed device), dialed in once and reused for the entire record's stacks, not reinvented per line — simplicity makes a stack read as one instrument. Kuk Harrell (Mix with the Masters), [[Creating vocal stacks with Kuk Harrell]].
+- **Stack discipline (Kuk Harrell):**
+  - Stacks come in **fours**, panned hard L/R *as you track them*
+  - Check the first take's tightness in mono before the pan spreads it wide, and keep every added stack's level identical to the last while tracking so the blend judgment stays honest (see [[1 Double Vocal Track]] for both steps in full)
+  - Sung softer than the lead, with a softer "give it to me sexy" unison direction when the lead is already powerful (see [[Vocal Stacks and Ad-libs]])
+  - **one shared FX chain across all stacks** — reverb, delay, a little doubler, EQ, compressor, then "the driver" (unconfirmed device), dialed in once and reused for the entire record's stacks, not reinvented per line — simplicity makes a stack read as one instrument.
+  - Kuk Harrell (Mix with the Masters), [[Creating vocal stacks with Kuk Harrell]].
 - 🎬 **The Kenny ad-lib architecture: pan-L track + pan-R track + phone-filter track (center)** — two takes alternate sides; the band-limited phone-filter lane cuts through *between* the mains without being louder — [New Vocal Chain 2022](https://youtu.be/-SvBNOBWJ_8) → [[Masking and Carving]].
 - 🎬 **The moving center ad-lib** — a third lane running [[PanMan]], drifting between the wide pair: static width + one moving element — [Auto-Tune Process](https://youtu.be/dyr6F9DLG7c).
 - 🎬 **Vary the tune per lane** — ad-libs Legato when mains run Soft EFX (smoother bed), or *more* retune on reaching stacks — never one setting across mains + ad-libs — [Auto-Tune Process](https://youtu.be/dyr6F9DLG7c).
-- 🎬 **Syllable/consonant sync separates professional from sloppy stacks** — a stacked phrase where one take's consonant lands a fraction off from the others reads as unprofessional; sync syllable timing across takes while tracking, or manually nudge it afterward. Stacking itself also has a performer-facing benefit worth knowing: a self-conscious singer finds their own take easier to accept layered than exposed alone — one more reason to track doubles even on a rough idea. → [[Vocal Harmony]] — Synthet, [the vocal trick to like yourself](https://www.youtube.com/watch?v=dulq8IJR9nI)
+- 🎬 **Syllable/consonant sync separates professional from sloppy stacks** — a stacked phrase where one take's consonant lands a fraction off from the others reads as unprofessional
+  - Sync syllable timing across takes while tracking, or manually nudge it afterward.
+  - Stacking itself also has a performer-facing benefit worth knowing: a self-conscious singer finds their own take easier to accept layered than exposed alone — one more reason to track doubles even on a rough idea.
+  - → [[Vocal Harmony]] — Synthet, [the vocal trick to like yourself](https://www.youtube.com/watch?v=dulq8IJR9nI)
 
 ## 3 — Source → Ableton (UAD Console)
 
@@ -39,7 +47,8 @@ Same console pass as [[1 Main Vocal Track|Main Vocal Track]] §3; for gritty SM5
 
 ## 4 — Ableton Initial Processing
 
-**From the [[0 Vocal Foundation|Vocal Foundation]] →** keeps the skeleton (tune → corrective EQ → level) but is the **one role that deliberately breaks the foundation's "no color" rule *in-chain*** — for backups, *differentness* is the job, so character gets added here instead of deferred. The deltas:
+- **From the [[0 Vocal Foundation|Vocal Foundation]] →** keeps the skeleton (tune → corrective EQ → level) but is the **one role that deliberately breaks the foundation's "no color" rule *in-chain*** — for backups, *differentness* is the job, so character gets added here instead of deferred.
+- The deltas:
 - **Neutral default → varied/off** (§4.1 — match the lead for polished stacks, off for shouted ad-libs, or vary per lane; never one setting across mains + ad-libs)
 - **Corrective HPF/cut → telephone-ish band-limit** (§4.2 — HPF 150–250, LPF 8–10k; they live at the edges)
 - **Leveling 3–5 dB → crush 6–10 dB** (§4.3 — flat and steady)
@@ -71,7 +80,10 @@ Same console pass as [[1 Main Vocal Track|Main Vocal Track]] §3; for gritty SM5
 
 Routing: **Backup Vocal → [[2 Backup Vocals Group|Backup Vocals Group]] → [[3 Vocal Bus|Vocal Bus]] → [[Master Chain]]** — the stack-bus chain (group saturation → 1176 → EQ → Decapitator → group de-ess) lives on the group.
 
-- **Delay treatment:** ad-lib **throws** are inserts on a dedicated throw track (loud [[EchoBoy]], high-end cut, subdivision per throw) — the signature backup move, drag the last word to the throw track. **Cohesion** delay for the whole stack rides the shared group send ([[Delay Send Other]]), sidechain-ducked to the lead → [[Sidechaining]]. Cohesion → group send · moment → insert. · [[Reverb Send Room]] to sit the stack together.
+- **Delay treatment:**
+  - Ad-lib **throws** are inserts on a dedicated throw track (loud [[EchoBoy]], high-end cut, subdivision per throw) — the signature backup move, drag the last word to the throw track.
+  - **Cohesion** delay for the whole stack rides the shared group send ([[Delay Send Other]]), sidechain-ducked to the lead → [[Sidechaining]].
+  - Cohesion → group send · moment → insert. · [[Reverb Send Room]] to sit the stack together.
 
 ## Variations
 

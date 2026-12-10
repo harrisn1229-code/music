@@ -28,7 +28,9 @@ tags: [yt-note, music, theory, ear-training, listen-along, scale-degrees, visual
 
 Two minutes and twenty-two seconds of *Somewhere Over the Rainbow* with a visualizer showing **the scale degree of every note as you hear it**. No commentary. You watch the numbers and listen.
 
-His analogy for why it works is the good part: **it is subtitles in a foreign language.** You are not translating — you are receiving sound and correct label simultaneously, over and over, until the pairing stops needing conscious effort. That is the same **"information soup"** mechanism he describes at length in [[From Ear Training Apps to Real Music]], reduced to its smallest possible form.
+- His analogy for why it works is the good part: **it is subtitles in a foreign language.**
+  - You are not translating — you are receiving sound and correct label simultaneously, over and over, until the pairing stops needing conscious effort.
+  - That is the same **"information soup"** mechanism he describes at length in [[From Ear Training Apps to Real Music]], reduced to its smallest possible form.
 
 Max's stated prerequisite: if scale degrees are new, watch the opening of his Sonofield User Guide first. His production note is worth honouring — **watch in 4K**, since YouTube's compression can smear the numbers.
 

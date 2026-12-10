@@ -12,25 +12,38 @@ swept: 2026-08-01
 
 # Secondary Predominants
 
-Part of [[Music Theory]] → [[Secondary Dominants]]. Extends the secondary-dominant logic one layer further: instead of borrowing a *dominant*-function chord from a related key, borrow a **predominant**-function chord from one. Also called *secondary subdominants* (the older name, from when predominant chords were all called subdominant); this school writes the function as **PD**, and keeps **SD** for the secondary dominant.
+Part of [[Music Theory]] → [[Secondary Dominants]]. Same slash logic as secondary dominants, but borrowing a **predominant (PD)** chord from a related key instead of a dominant.
+
+- Older name: *secondary subdominants* (when every predominant was called subdominant).
+- This school writes the function as **PD**, and keeps **SD** for the secondary dominant.
 
 ## The idea
-- Notated the same slash way as secondary dominants: a predominant-function chord "of" a related key's tonic, e.g. **ii∅7/V** = the ii∅7 chord as if V were the tonic.
-- Predominant-function chords available above the slash: **ii, IV, ii7, IV7, ii°, ii∅7, iv** (the same roster used for plain diatonic and [[Borrowed Chords|borrowed]] predominants).
-- The most common form by far is the **half-diminished supertonic 7th** (ii∅7) as the secondary predominant.
-- Usually resolves straight into the **matching secondary dominant**: ii∅7/V → V7/V.
+- **Notation**: PD chord "of" a related key's tonic, e.g. **iiø7/V** = iiø7 as if V were the tonic (in C: **Aø7**, the ii of G).
+- **Chords available**: ii, IV, ii7, IV7, ii°, iiø7, iv (same roster as plain diatonic and [[Borrowed Chords|borrowed]] predominants).
+- **Most common**: the half-diminished supertonic 7th (**iiø7**).
+- **Usual resolution**: straight into the matching secondary dominant — **iiø7/V → V7/V** (C: **Aø7 → D7**, then G).
 
 ## Caveats (more restricted than secondary dominants)
-- Their existence is **more debatable** among theorists than secondary dominants — some just call the same progression a short modulation instead.
-- Found almost exclusively in **Romantic-era** music.
-- Restricted to only **"of IV"** and **"of V"** (the closest related keys) — composers didn't reach further afield than that.
+- **More debatable** — some theorists call the same progression a short modulation.
+- Found almost only in **Romantic-era** music.
+- Only **"of IV"** and **"of V"** (the closest related keys).
 
 ## Related
-- [[Secondary Dominants]] — the model this is extending; secondary predominants nearly always resolve into a secondary dominant.
+- [[Secondary Dominants]] — the model; secondary predominants nearly always resolve into a secondary dominant.
 - [[Modulation (Key Change)]] · [[Chord Progressions]] · [[Music Theory]]
 
 ## From videos
 
-- **The "IV minor as the way back to the tonic" device (same family as the D♭m6/G♭7 entry below), used TWICE in "Stella By Starlight" — once heading into the tonic and again as the bridge's own way out of a bare predominant.** Worked as **E♭m6/A♭7** (in B♭): Larsen derives the "backdoor dominant" A♭7 as the same chord as an E♭ minor 6 (the expected voicing for a IV-minor in a major key), just with a different bass note — and notes it carries a **♯11 in the melody** when voiced as the minor chord, an almost Lydian-flavored minor-major color rather than a plain dominant. Recommended solo scale: **E♭ melodic minor** (enharmonically the same material as **A♭ Lydian dominant**). Reused a second time as the general rule for escaping ANY bare predominant (stated explicitly): when sitting on a plain predominant chord (not part of a ii-V), the way home is either the dominant OR the IV-minor chord — here the bridge's Cm (ii, treated as a pure predominant) resolves back toward the tonic via the same E♭m6/A♭7 device rather than a V7. Full chord-function map → [[🎵 VICTOR YOUNG - Stella By Starlight]]. → [[Borrowed Chords]], [[Diminished Chords]], [[🎵 VICTOR YOUNG - Stella By Starlight]] — Jens Larsen, [[Analyzing a Standard - Stella By Starlight - Functional Harmony in Jazz -  Jazz Guitar Lesson]]
-- **Secondary predominants borrow a predominant chord instead of a dominant, restricted to "of IV"/"of V," and usually feed straight into the matching secondary dominant** — full breakdown above. → [[Secondary Dominants]] — Toby W. Rush, [[Music Theory for Musicians and Normal People - Enrichment|Music Theory for Musicians and Normal People]], p.45
-- **A real-book chord symbol flagged as simply wrong, with a correction that resolves to the "IV minor" family already documented elsewhere in this vault ([[Borrowed Chords]] — Fm/Fm6/Fm-maj7/B♭7-backdoor/F°/A♭maj7/D♭maj7 in C).** In "All The Things You Are," the coda's real-book D♭m7 (in A♭, the IV chord's minor form) is argued to more accurately read as **D♭m6** or, functionally equivalent, **G♭7** — both point at the same "IV minor as a way back to the tonic" device rather than a plain minor-7 borrowed chord. Generalized: real-book chord symbols for this chord family are frequently written wrong/oversimplified, worth re-deriving by ear rather than trusting the page. → [[Borrowed Chords]], [[🎵 JEROME KERN - All The Things You Are]] — Jens Larsen, [[Jens Larsen - All The Things You Are - Harmonic Analysis|All The Things You Are - Harmonic Analysis]]
+- **"IV minor as the way back to the tonic" — used twice in "Stella By Starlight"**
+  - Worked as **E♭m6 / A♭7** (in B♭): the "backdoor dominant" A♭7 is the same chord as E♭m6 with a different bass note (Larsen).
+  - Voiced as the minor chord it carries a **♯11 in the melody** — a Lydian-flavoured minor-major colour, not a plain dominant.
+  - **Solo scale**: **E♭ melodic minor** (same material as **A♭ Lydian dominant**).
+  - **General rule for escaping any bare predominant** (one not part of a ii–V): go home via the **dominant** *or* the **IV-minor** chord.
+  - Here the bridge's **Cm** (ii, pure predominant) returns via E♭m6 / A♭7 instead of a V7.
+  - Chord-function map → [[🎵 VICTOR YOUNG - Stella By Starlight]]. → [[Borrowed Chords]], [[Diminished Chords]] — Jens Larsen, [[Analyzing a Standard - Stella By Starlight - Functional Harmony in Jazz -  Jazz Guitar Lesson]]
+- **Secondary predominants: "of IV" / "of V" only, usually feeding the matching secondary dominant** — full breakdown above. → [[Secondary Dominants]] — Toby W. Rush, [[Music Theory for Musicians and Normal People - Enrichment|Music Theory for Musicians and Normal People]], p.45
+- **A wrong real-book symbol, corrected — "All The Things You Are"**
+  - The coda's real-book **D♭m7** (in A♭, the minor IV) more accurately reads **D♭m6** or, functionally the same, **G♭7**.
+  - Both are the "IV minor as a way back to the tonic" device, not a plain borrowed minor 7th (family in [[Borrowed Chords]]: Fm / Fm6 / Fm-maj7 / B♭7 backdoor / F° / A♭maj7 / D♭maj7, in C).
+  - Real-book symbols for this family are often wrong or oversimplified; re-derive by ear.
+  - → [[Borrowed Chords]], [[🎵 JEROME KERN - All The Things You Are]] — Jens Larsen, [[Jens Larsen - All The Things You Are - Harmonic Analysis|All The Things You Are - Harmonic Analysis]]

@@ -57,4 +57,14 @@ The sequence isn't just "more reps" — each stage removes a different piece of 
 
 ## Related
 
-[[Bebop Vocabulary]] (the device catalogue this routine trains and files phrases into) · [[Jazz Comping]] · [[Joe Pass Guitar Style - Enrichment]] (full book synopsis, source for every page citation above) · [[Etude-Based Vocabulary Practice]] (the comping-etude sibling method — same play-before-analyze sequencing) · [[Solo Analysis and Concept Extraction]] (the collection-first filing method used in §1 step 3) · [[The Five Pillars of Jazz Guitar Practice]] (Pillar 2 names this exact book as a written transcription-study resource) · [[Rhythm Changes]] · [[Blues Form and Harmony]] · [[Turnarounds]] · [[Guide Tones]] · [[Chord Substitution]]
+- [[Bebop Vocabulary]] (the device catalogue this routine trains and files phrases into)
+- [[Jazz Comping]]
+- [[Joe Pass Guitar Style - Enrichment]] (full book synopsis, source for every page citation above)
+- [[Etude-Based Vocabulary Practice]] (the comping-etude sibling method — same play-before-analyze sequencing)
+- [[Solo Analysis and Concept Extraction]] (the collection-first filing method used in §1 step 3)
+- [[The Five Pillars of Jazz Guitar Practice]] (Pillar 2 names this exact book as a written transcription-study resource)
+- [[Rhythm Changes]]
+- [[Blues Form and Harmony]]
+- [[Turnarounds]]
+- [[Guide Tones]]
+- [[Chord Substitution]]

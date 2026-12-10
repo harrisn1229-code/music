@@ -21,7 +21,9 @@ briefed: backlog
 
 ## Synopsis
 
-Ian walks the lead-vocal chain on "Don't Stop Caring About Me," where the vocal's personality comes from **chopping** it and **smashing it with compression**. He shows the chopped "don't come out" hook (a chop that stops *before* the snare), the LFO Tool duck that automates on at the drop, and the full insert order: clean-sweep EQ → UAD 1176-style smash → responsible OTT → multiband → Pultec highs boost → de-ess. Ends on the demo-vocal lesson and why Pultec is his transparent EQ of choice.
+- Ian walks the lead-vocal chain on "Don't Stop Caring About Me," where the vocal's personality comes from **chopping** it and **smashing it with compression**.
+  - He shows the chopped "don't come out" hook (a chop that stops *before* the snare), the LFO Tool duck that automates on at the drop, and the full insert order: clean-sweep EQ → UAD 1176-style smash → responsible OTT → multiband → Pultec highs boost → de-ess.
+  - Ends on the demo-vocal lesson and why Pultec is his transparent EQ of choice.
 
 ## Techniques
 

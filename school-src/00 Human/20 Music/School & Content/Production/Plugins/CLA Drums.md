@@ -34,7 +34,12 @@ Placed at the end of a drum bus chain, after individual drum processing.
 
 ## Techniques
 
-- **The real tracking-room workflow this plugin's voicing model is built to emulate.** CLA's own per-piece voicing selector (① above) maps directly onto a philosophy he states plainly while getting live drum sounds: direct mics (kick, snare) are where the EQ/compression "heat" belongs, while overhead/room voicings exist to color a signal that's already good rather than to correct one — "the room tracks... they're so good you're not gonna EQ those." Practical takeaway for dialing this plugin in: drive the Kick/Snare voicings harder (Bass/Treble/Compress all doing real work), keep the OH/Room voicings comparatively light — glue and character, not correction. Room-mic processing in the real session was kept to compression only, deliberately no reverb (owned here: this plugin's own Reverb fader, Studio voicing, kept low for the same reason). Full context: [[Drum Mic Technique]]. → [[Drum Mic Technique]], [[EQ]], [[Limiting]] — Chris Lord-Alge (Mix with the Masters), [[Tracking live drums with Chris Lord-Alge]]
+- **The real tracking-room workflow this plugin's voicing model is built to emulate.**
+  - CLA's own per-piece voicing selector (① above) maps directly onto a philosophy he states plainly while getting live drum sounds: direct mics (kick, snare) are where the EQ/compression "heat" belongs, while overhead/room voicings exist to color a signal that's already good rather than to correct one
+  - "the room tracks... they're so good you're not gonna EQ those." Practical takeaway for dialing this plugin in: drive the Kick/Snare voicings harder (Bass/Treble/Compress all doing real work), keep the OH/Room voicings comparatively light — glue and character, not correction.
+  - Room-mic processing in the real session was kept to compression only, deliberately no reverb (owned here: this plugin's own Reverb fader, Studio voicing, kept low for the same reason).
+  - Full context: [[Drum Mic Technique]].
+  - → [[Drum Mic Technique]], [[EQ]], [[Limiting]] — Chris Lord-Alge (Mix with the Masters), [[Tracking live drums with Chris Lord-Alge]]
 
 ## Key Parameters
 

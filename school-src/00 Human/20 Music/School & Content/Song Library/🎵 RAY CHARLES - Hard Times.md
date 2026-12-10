@@ -38,7 +38,12 @@ music_enriched: true
 > A slow blues Jack Ruch's organ trio plays regularly, used as the vehicle for a layered soloing lesson: the same tune, played three times, each pass adding a harder layer of theory over the last. See [[Soloing Over Changes in 3 LEVELS!]] for the full breakdown.
 
 ## Chords
-**Key:** E♭ major — a **12-bar-family jazz-blues** dressed up with several embellishments layered onto the plain I-IV-V skeleton: a **1-6 move** into the relative minor (**E♭ → G7 → Cm7**, I → V7/vi → vi), a full **major ii-V-I landing on the IV chord instead of the I** (**B♭m7 → E♭7 → A♭7**, ii-V-I of A♭), a **passing diminished chord** between IV and I (♯IV°), and a **chromatically-walked VI7 turnaround** (C7 sliding down in half steps) before the closing V (B♭7) sends the form back to the top.
+**Key** — E♭ major
+**Form** — a **12-bar-family jazz-blues** on the plain I – IV – V skeleton, with four embellishments:
+- **1–6 move** into the relative minor — `E♭ → G7 → Cm7` (I → V7/vi → vi).
+- **ii–V–I landing on IV instead of I** — `B♭m7 → E♭7 → A♭7` (ii–V–I of A♭).
+- **Passing diminished chord** between IV and I (♯IV°).
+- **Chromatically walked VI7 turnaround** — C7 sliding down in half steps, then the closing V (B♭7) sends the form back to the top.
 
 → **I – V7/vi – vi – (ii-V-I of IV) – IV – ♯IV°(passing) – I – VI7(turnaround) – V** — the same jazz-blues 1-6-2-5 family already documented on [[Blues Form and Harmony]] and [[Turnarounds]], just with the "6" reached via a secondary dominant (G7) rather than a plain vi chord, and the "2-5" landing on the IV rather than the I. Full bar-by-bar reconstruction (from Jack Ruch's spoken-changes video, not a verified lead sheet) below.
 

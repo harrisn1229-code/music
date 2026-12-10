@@ -12,11 +12,16 @@ lesson: 4
 **Q.** You hear the bass move by a half step inside a major key. What are the only two likely places, and what narrows it further?
 
 > [!question]- Answer
-> **IV→iii (4→3)** or **vii°→I (7→1)**. If you also hear a major chord moving to a *minor* chord a half step below, there's only one diatonic spot that happens: **IV→iii** in major (**♭VI→v** in minor). Related landmark: a **♯4 in the bass** almost always signals either a secondary dominant of V (V/V with its 3rd in the bass — in C, D7/F♯) or a **♯iv half-diminished** (♯ivø7 — in C, F♯ A C E).
+> **IV→iii (4→3)** or **vii°→I (7→1)**.
+>
+> A major chord moving to a *minor* chord a half step below fits one diatonic spot: **IV→iii** in major (**♭VI→v** in minor).
+>
+> Related: a **♯4 in the bass** almost always means either V/V with its 3rd in the bass (in C, D7/F♯) or a **♯ivø7** (in C, F♯ A C E).
 
 ## Why it matters
 
-Bass motion is the primary chord-to-chord landmark in real transcription — you read it first and confirm the quality on top second. One recognised half step can collapse a whole progression's candidate set.
+- Bass motion is the first landmark in transcription; confirm quality on top second.
+- One recognised half step can collapse the candidate set for a whole progression.
 
 ## Drill
 

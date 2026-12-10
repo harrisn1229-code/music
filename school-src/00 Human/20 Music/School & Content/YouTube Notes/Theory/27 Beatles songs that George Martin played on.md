@@ -22,7 +22,9 @@ A survey of George Martin's own instrumental and arranging contributions to Beat
 
 ## Techniques
 
-- **Varispeed piano solo ("In My Life")**: Martin composed a piano solo too intricate to play at the intended tempo, so he recorded it at half speed, then played the tape back at double speed — the notes land correctly, but an octave up and with a harpsichord-like timbre, which is why the solo doesn't sound like a real piano. He'd used the same "wound-up piano" trick previously with Billy J. Kramer. "Rocky Raccoon"'s piano solo is reportedly the same technique.
+- **Varispeed piano solo ("In My Life")**: Martin composed a piano solo too intricate to play at the intended tempo, so he recorded it at half speed, then played the tape back at double speed — the notes land correctly, but an octave up and with a harpsichord-like timbre, which is why the solo doesn't sound like a real piano.
+  - He'd used the same "wound-up piano" trick previously with Billy J. Kramer.
+  - "Rocky Raccoon"'s piano solo is reportedly the same technique.
 - **Real harpsichord**: Martin played actual (and electric) harpsichord on "Fixing a Hole" — distinct from the varispeed-piano solos that only sound like harpsichord.
 - **Harmonium**: Martin's harmonium playing appears on "Cry Baby Cry," "A Day in the Life," and "Being for the Benefit of Mr. Kite!"
 - **Piano performances**: intricate/sophisticated piano parts beyond John/Paul's own playing — "Lovely Rita," "Good Day Sunshine," "In My Life."

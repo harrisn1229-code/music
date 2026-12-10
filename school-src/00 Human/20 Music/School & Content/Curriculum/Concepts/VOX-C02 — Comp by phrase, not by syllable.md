@@ -12,11 +12,17 @@ lesson: 1
 **Q.** How do you comp a vocal — what are you listening for, and where do comps go wrong?
 
 > [!question]- Answer
-> **Comp by phrase, not by syllable.** Listen for **delivery first** (which take means it), then pitch, timing, tone. Watch the seams — **cut on a breath**, keep the breaths, crossfade every edit. The failure mode is a **Frankenstein comp**: technically perfect, assembled from the best fragment of every word, and worse than your best single take because the performance stops being continuous.
+> **Comp by phrase, not by syllable.**
+>
+> Listen for **delivery first** (which take means it), then pitch, timing, tone.
+>
+> Seams: **cut on a breath**, keep the breaths, crossfade every edit.
+>
+> Failure mode: a **Frankenstein comp** — technically perfect, best fragment of every word, but the performance stops being continuous.
 
 ## Why it matters
 
-1.5/5 — you named pitch, timing and delivery, but ranked timing above delivery and had no method. The check that matters: **a comp should beat your best single take. If it doesn't, use the single take.**
+- **A comp should beat your best single take. If it doesn't, use the single take.**
 
 ## Drill
 

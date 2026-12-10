@@ -13,7 +13,10 @@ swept: 2026-08-05
 
 # Upper Structure Chords
 
-Part of [[Music Theory]] → [[Chords]] / [[Chord Naming by Context]]. An **upper structure** is a chord (usually a triad, but any chord type works) played over a *different* bass note. The same upper voicing gets a completely different name, function, and color depending purely on which bass note sits underneath it — the jazz/jazz-fusion cousin of a [[Chord Inversions|slash chord]], pushed further: the bass note isn't necessarily even a tone from the upper chord.
+Part of [[Music Theory]] → [[Chords]] / [[Chord Naming by Context]].
+
+- An **upper structure** is a chord (usually a triad, but any chord type works) played over a *different* bass note.
+- The same upper voicing gets a completely different name, function, and color depending purely on which bass note sits underneath it — the jazz/jazz-fusion cousin of a [[Chord Inversions|slash chord]], pushed further: the bass note isn't necessarily even a tone from the upper chord.
 
 ## The idea
 - Pick any chord as the "upper structure" (triads are typical, but 7th chords and beyond work too).
@@ -44,5 +47,8 @@ Part of [[Music Theory]] → [[Chords]] / [[Chord Naming by Context]]. An **uppe
 
 ## From videos
 
-- **A ♭7 dominant (G7♯9, natural 5th) voiced as a B♭ major triad (1st inversion) over a B bass note — a real worked example of the "6th bass-note option" family (a major 3rd below the upper structure's root), landed on inside a modal, color-first pass through Autumn Leaves' closing G7.** The source explicitly names the device "an upper structure" as he plays it, and separately notes that keeping the 5th **natural** (rather than altered) on this voicing pushes it toward a diminished-scale flavor rather than the altered scale otherwise used throughout the same pass — worth cross-checking against this page's own table (the same B♭-over-B relationship reads as a ♭7-dominant-13-type structure a 4th below the root, per the table above) since the two framings describe closely related but not identical sounds. Same video also uses the *other* "upper structure" sense (extracting a triad from inside a 7th chord, not stacking one over a foreign bass) elsewhere on the same progression — see [[Upper Structure Triads from Seventh Chords]] for the distinction. → [[Upper Structure Triads from Seventh Chords]], [[Diminished Chords]], [[Altered Chords]] — Jens Larsen, [[Autumn Leaves Chords - 5 Useful ways to unlock Extensions]]
+- **A ♭7 dominant (G7♯9, natural 5th) voiced as a B♭ major triad (1st inversion) over a B bass note — a real worked example of the "6th bass-note option" family (a major 3rd below the upper structure's root), landed on inside a modal, color-first pass through Autumn Leaves' closing G7**
+  - The source explicitly names the device "an upper structure" as he plays it, and separately notes that keeping the 5th **natural** (rather than altered) on this voicing pushes it toward a diminished-scale flavor rather than the altered scale otherwise used throughout the same pass — worth cross-checking against this page's own table (the same B♭-over-B relationship reads as a ♭7-dominant-13-type structure a 4th below the root, per the table above) since the two framings describe closely related but not identical sounds.
+  - Same video also uses the *other* "upper structure" sense (extracting a triad from inside a 7th chord, not stacking one over a foreign bass) elsewhere on the same progression — see [[Upper Structure Triads from Seventh Chords]] for the distinction.
+  - → [[Upper Structure Triads from Seventh Chords]], [[Diminished Chords]], [[Altered Chords]] — Jens Larsen, [[Autumn Leaves Chords - 5 Useful ways to unlock Extensions]]
 - **All six bass-note options worked from a single E-minor upper structure, in the key of E major, plus a demo track chaining four of them together** — full breakdown above; the two rarer options (♯4 and ♭9 bass) are given as an ear-training challenge before being explained. → [[Chord Naming by Context]], [[Altered Chords]], [[Secondary Dominants]] — Max Konyi, [The Most Useful Chord in Jazz Fusion](https://www.youtube.com/watch?v=62fFtZLKWPE)

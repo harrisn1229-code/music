@@ -67,7 +67,13 @@ Developed under real time pressure: Jared traces the method back roughly 10 year
 
 ## Related
 
-[[The Practice Priority Pyramid]] (same channel/author — the top-level framework this method's clean-reps-in-a-row gate is a worked example of; see that note's "Milestones" principle) · [[Backward Chaining Practice]] (same channel/author — sibling pyramid-vs-backward-order method, shares the clean-reps-in-a-row gate but drills end-to-start one measure at a time rather than building forward in pairs) · [[Interleaved Practice, Chunking, and Deliberate-Practice Drills]] (Seriff's "additive approach" — also builds a passage piece by piece with a small clean-rep target per addition, but strictly sequential/linear, A → A+B → A+B+C, with no pairing/combination structure or escalating streak target) · [[Recording Yourself for Self-Diagnosis]] (a complementary self-assessment layer once a segment is checked off) · [[The Five Pillars of Jazz Guitar Practice]] · [[The Five Essentials of Guitar Practice]] · [[Song Practice]]
+- [[The Practice Priority Pyramid]] (same channel/author — the top-level framework this method's clean-reps-in-a-row gate is a worked example of; see that note's "Milestones" principle)
+- [[Backward Chaining Practice]] (same channel/author — sibling pyramid-vs-backward-order method, shares the clean-reps-in-a-row gate but drills end-to-start one measure at a time rather than building forward in pairs)
+- [[Interleaved Practice, Chunking, and Deliberate-Practice Drills]] (Seriff's "additive approach" — also builds a passage piece by piece with a small clean-rep target per addition, but strictly sequential/linear, A → A+B → A+B+C, with no pairing/combination structure or escalating streak target)
+- [[Recording Yourself for Self-Diagnosis]] (a complementary self-assessment layer once a segment is checked off)
+- [[The Five Pillars of Jazz Guitar Practice]]
+- [[The Five Essentials of Guitar Practice]]
+- [[Song Practice]]
 
 ## From videos
 

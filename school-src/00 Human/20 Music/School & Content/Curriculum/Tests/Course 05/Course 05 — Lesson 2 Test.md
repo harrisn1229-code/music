@@ -145,5 +145,8 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q12.** **"Nice cup of tea" — *nice* and *of* are the 2, *nice cup tea* are the 3**
 > *Rubric (5):* gives the phrase and assigns the syllables to each side correctly (2) · describes a dotted-quarter pulse against 4/4, three eighths against a bar of eight (2) · says it realigns every three bars (1)
-> "Nice" is the shared downbeat where both cycles start together. "Nice" and "of" fall on the duple side; "nice", "cup" and "tea" fall on the triple side. The practical hemiola is a dotted-quarter pulse laid over 4/4 — each hit is worth three eighths against a bar of eight, so the pattern is out of phase with the barline and drifts through it, coming back into alignment after three bars: eight dotted quarters make twenty-four eighths, which is exactly three 4/4 bars.
+> **Shared downbeat:** "nice", where both cycles start together.
+> **Duple side:** "nice" and "of". **Triple side:** "nice", "cup" and "tea".
+> **Practical hemiola:** a dotted-quarter pulse over 4/4. Each hit is 3 eighths against a bar of 8, so it drifts through the barline.
+> **Realigns after three bars:** 8 dotted quarters = 24 eighths = three bars of 4/4.
 ## ✅ End of test

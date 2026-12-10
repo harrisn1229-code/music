@@ -36,7 +36,13 @@ Used as the instrument source, often followed by saturation and EQ to manage its
 
 ## Techniques
 
-- **Dawn FM synth-pop pad recipe: two waveforms tuned to an interval (not unison), then Chorus → Reverb → Overdrive, then two LFOs in two different cycle modes.** From-scratch build reverse-engineered from The Weeknd's *Dawn FM*: (1) blend a **saw and a square wave**, mix ~70% toward the saw — Osc 1 VA saw, Osc 2 VA pulse; (2) **tune Osc 2 to a major-key interval above Osc 1 instead of unison-detuning it** — an interval (not detune) is what makes the patch read "big," maps to DUNE 3's Osc B semitone/fine-tune offset; (3) effects **in this exact order**: Chorus first (widens the raw blend), Reverb second (spatializes the now-wide signal), Overdrive last (colors the already-spatialized sound rather than distorting dry) — route via the effect bus/insert FX in that sequence; (4) **modulation is two separate LFOs with two different cycle modes, not one LFO doing double duty**: LFO2 → filter (Cutoff, ⑥) cutoff, synced to **quarter notes**, cycle mode set to **Single** (one-shot per-note sweep, not looping) for a filter-opening motion on every note; LFO3 → the effect bus's **Reverb dry/wet** amount, cycle mode set to **Cycle** (continuous loop) specifically to fill the space between chord hits with breathing reverb wetness. → [[BED Slot]], [[Chorus-Ensemble]], [[Overdrive]], [[Modulation]] (Effects), [[Reverb]] (Effects), [[1 Synth Bed Track|Synth Bed Track]] — loner, [the production secrets behind the weeknd's evolving sound!?](https://www.youtube.com/watch?v=GMeZtNImaT0)
+- **Dawn FM synth-pop pad recipe: two waveforms tuned to an interval (not unison), then Chorus → Reverb → Overdrive, then two LFOs in two different cycle modes.**
+  - From-scratch build reverse-engineered from The Weeknd's *Dawn FM*: (1) blend a **saw and a square wave**, mix ~70% toward the saw — Osc 1 VA saw, Osc 2 VA pulse
+  - (2) **tune Osc 2 to a major-key interval above Osc 1 instead of unison-detuning it** — an interval (not detune) is what makes the patch read "big," maps to DUNE 3's Osc B semitone/fine-tune offset
+  - (3) effects **in this exact order**: Chorus first (widens the raw blend), Reverb second (spatializes the now-wide signal), Overdrive last (colors the already-spatialized sound rather than distorting dry) — route via the effect bus/insert FX in that sequence
+  - (4) **modulation is two separate LFOs with two different cycle modes, not one LFO doing double duty**: LFO2 → filter (Cutoff, ⑥) cutoff, synced to **quarter notes**, cycle mode set to **Single** (one-shot per-note sweep, not looping) for a filter-opening motion on every note
+  - LFO3 → the effect bus's **Reverb dry/wet** amount, cycle mode set to **Cycle** (continuous loop) specifically to fill the space between chord hits with breathing reverb wetness.
+  - → [[BED Slot]], [[Chorus-Ensemble]], [[Overdrive]], [[Modulation]] (Effects), [[Reverb]] (Effects), [[1 Synth Bed Track|Synth Bed Track]] — loner, [the production secrets behind the weeknd's evolving sound!?](https://www.youtube.com/watch?v=GMeZtNImaT0)
 
 ## Manual
 
@@ -44,10 +50,13 @@ Used as the instrument source, often followed by saturation and EQ to manage its
 
 **High-level points:**
 - Signal path per voice is classic subtractive (Oscillator → Filter → Amp) plus **four freely-assignable MSEG envelopes** on top of the usual Amp/Filter envelopes — DUNE 3's flexibility comes from routing MSEGs to arbitrary destinations, not from a bigger oscillator section.
-- Oscillators 1 and 2 are each a **stack of up to 32 oscillators** with their own Detune/Spread — DUNE 3 gets "thick" from stacking inside a single oscillator slot, before unison voices are even engaged (8 unison voices × up to 32 stacked oscillators = up to 200 oscillators per note).
+- Oscillators 1 and 2 are each a **stack of up to 32 oscillators** with their own Detune/Spread
+  - DUNE 3 gets "thick" from stacking inside a single oscillator slot, before unison voices are even engaged (8 unison voices × up to 32 stacked oscillators = up to 200 oscillators per note).
 - **Tuning mode** (Linear, Nonlinear, Gaussian, Alternate, Random, Perfect 5th, Minor, Major, Sub Osc, SWARM) changes *how* the stacked oscillators are pitched/weighted around center — this is the single biggest tone-shaping decision in the oscillator section, more impactful than Detune alone.
-- Each oscillator independently picks a synthesis model — **VA** (analog-style saw/pulse/triangle with sync), **WT** (wavetable, with a built-in Wavetable Editor for custom tables), or **FM** (3-operator sine FM) — meaning one patch can mix an analog osc with a wavetable osc with an FM osc simultaneously.
-- The **Filter Route** (Serial / FX-first / Parallel) determines how Filter 1, Filter 2, and the insert FX interact — Parallel routing splits the signal into two differently-filtered layers blended by the Balance knob, the fast way to build "clean top + growly bottom" in one patch.
+- Each oscillator independently picks a synthesis model — **VA** (analog-style saw/pulse/triangle with sync), **WT** (wavetable, with a built-in Wavetable Editor for custom tables), or **FM** (3-operator sine FM)
+  - Meaning one patch can mix an analog osc with a wavetable osc with an FM osc simultaneously.
+- The **Filter Route** (Serial / FX-first / Parallel) determines how Filter 1, Filter 2, and the insert FX interact
+  - Parallel routing splits the signal into two differently-filtered layers blended by the Balance knob, the fast way to build "clean top + growly bottom" in one patch.
 - **Drive** on the filter does double duty: it sets input gain (controlling the resonance-vs-signal mix at high Reso), and on the ladder-style filter models it additionally saturates regardless of resonance — Drive is a tone knob, not just a gain-staging knob.
 - Unison (up to 8 voices, AMT/DETUNE/SPRD) is a *separate* layer from the in-oscillator stacking — combining high oscillator Density with many unison voices multiplies CPU and harshness fast; most patches only need one or the other pushed hard.
 
@@ -63,7 +72,9 @@ A **synth source** (instrument, not an FX slot) — big analog/wavetable-hybrid 
 image: Images/DUNE 3.jpg
 coords: Images/DUNE 3.coords.json
 ```
-*Tap a numbered circle for what that control does, the technique, and any artist example. ③⑥⑦⑧⑨ only — this is a small vendor render, not an in-Live capture (DUNE 3 wouldn't authorise during the capture run), so ① Density, ② Tuning Mode, ⑤ Sync and ⑩ FM Amt can't be located with confidence. Worth re-badging once a real capture exists.*
+- *Tap a numbered circle for what that control does, the technique, and any artist example. ③⑥⑦⑧⑨ only
+- This is a small vendor render, not an in-Live capture (DUNE 3 wouldn't authorise during the capture run), so ① Density, ② Tuning Mode, ⑤ Sync and ⑩ FM Amt can't be located with confidence.
+- Worth re-badging once a real capture exists.*
 
 The 5–15 parameters that actually matter, worst-documented first:
 

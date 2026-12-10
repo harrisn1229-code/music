@@ -30,7 +30,10 @@ Each string instrument is written as if it can only play one note at a time (tru
 
 ## Voice leading the progression
 
-Chords are the *vertical* interaction between the instruments' notes; **voice leading is the horizontal concern** — how smoothly each individual instrument's line moves from chord to chord. The goal is to minimize the distance each part travels between consecutive notes, rather than letting any instrument leap around its range. In the Barber example, each voice is given the closest available note of the next chord to what it just played, so the part moves stepwise/smoothly rather than jumping. See [[Voice Leading]] for the general principle this applies.
+- Chords are the *vertical* interaction between the instruments' notes; **voice leading is the horizontal concern** — how smoothly each individual instrument's line moves from chord to chord.
+- The goal is to minimize the distance each part travels between consecutive notes, rather than letting any instrument leap around its range.
+- In the Barber example, each voice is given the closest available note of the next chord to what it just played, so the part moves stepwise/smoothly rather than jumping.
+- See [[Voice Leading]] for the general principle this applies.
 
 ## Playing techniques worth knowing when writing
 

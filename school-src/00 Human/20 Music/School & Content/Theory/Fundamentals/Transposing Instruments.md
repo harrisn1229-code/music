@@ -35,7 +35,12 @@ Part of [[Music Theory]] → [[Notation]]. Some instruments **sound** a differen
 *(Table condensed from the source's full chart, which also covers cello/viola/trombone/violin/glockenspiel as non-transposing or specific-interval cases — see the enrichment page for the complete visual reference.)*
 
 ## How to use it
-To write for a transposing instrument, figure out the **sounding** pitch you want first, then transpose it by the **opposite** direction/amount before writing it into that instrument's part (e.g. want a written-C-actual-pitch on B♭ clarinet → write a D, since the clarinet sounds a major 2nd lower than written). Most modern notation software automates this once the instrument is set correctly.
+To write for a transposing instrument:
+
+- **Step 1** — decide the **sounding** pitch you want
+- **Step 2** — transpose it the **opposite** way before writing the part
+- **Example** — want concert C from a B♭ clarinet: it sounds a major 2nd below written, so write **D**
+- **Tip** — notation software does this automatically once the instrument is set
 
 ## Related
 - [[Notation]] · [[Music Theory]]

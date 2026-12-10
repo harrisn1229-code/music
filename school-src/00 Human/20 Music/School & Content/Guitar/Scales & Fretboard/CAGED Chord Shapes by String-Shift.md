@@ -8,7 +8,12 @@ music_enriched: true
 
 # CAGED Chord Shapes by String-Shift
 
-Part of [[Guitar Positions]]. Standard CAGED teaching (see [[CAGE System Scale Shapes]]) explains the five shapes as the **same chord walked up and down the neck** — headstock to body. This page documents a different derivation Daniel Seriff calls out as rarely taught: instead of moving a shape *up the neck*, **push it sideways, one string at a time, toward the floor** (thick strings → thin strings), and the E/A/D shapes (and, separately, the G/C/F shapes) fall out of each other mechanically, with **one repeatable fix** for the guitar's one tuning irregularity. The payoff isn't a new shape to learn — it's realizing the E, A, and D shapes are literally **the same interval skeleton with one string cut off each time**, so there is nothing new to memorize once you've built the first shape.
+**What it is** — a second way to derive the CAGED shapes, from Daniel Seriff, who calls it rarely taught. Part of [[Guitar Positions]].
+
+**Standard CAGED** ([[CAGE System Scale Shapes]]) — the same chord walked up and down the neck.
+**This note** — push a shape **sideways, one string at a time, toward the floor** (thick strings → thin). The E, A and D shapes fall out of each other, and so do G, C and F, with **one repeatable fix** for the B string.
+
+**Payoff** — E, A and D are **one interval skeleton with one string cut off each time**. Nothing new to memorise once you have the first shape.
 
 ## The core mechanism: slide down a string, then fix the B string
 
@@ -49,7 +54,15 @@ This one rule — **slide a string, then bump the B string up a fret** — is th
 
 ## Related
 
-[[CAGED Minor Chords by Flatting the Third]] (the minor-chord counterpart to this page's major shapes — flat each shape's major 3rd one fret to convert it, rather than deriving the shape itself) · [[CAGE System Scale Shapes]] (the scale/soloing layer built on the five CAGED root positions — walked up the neck rather than derived by string-shift) · [[Chord Voicings]] (general voicing/comping reference — shell/drop-2/drop-3 families) · [[Chord Inversions]] (triad-relocation-by-nearest-note derivation, a sibling beginner mechanic applied to bare triads rather than full CAGED chord shapes) · [[Triads as a Fretboard Map]] (three fixed triad zones used for soloing/lick transposition, a different fretboard-landmark system) · [[L-Shape Root Map for Blues Chords]] (navigating between shell voicings across a 12-bar form rather than deriving shapes from each other) · [[Weaving Melodic Lines Between Rhythm Guitar Chords]] (uses a CAGE shape — the G shape barred as C — to relocate a whole open-position chord/triad/scale-connecting system up the neck, rather than deriving one chord shape from another) · [[Guitar Positions]] · [[Song Practice]] (apply the derived shapes directly to whatever's in rotation — try building each song's chords in more than one of its shape's E/A/D or G/C/F relatives)
+- [[CAGED Minor Chords by Flatting the Third]] (the minor-chord counterpart to this page's major shapes — flat each shape's major 3rd one fret to convert it, rather than deriving the shape itself)
+- [[CAGE System Scale Shapes]] (the scale/soloing layer built on the five CAGED root positions — walked up the neck rather than derived by string-shift)
+- [[Chord Voicings]] (general voicing/comping reference — shell/drop-2/drop-3 families)
+- [[Chord Inversions]] (triad-relocation-by-nearest-note derivation, a sibling beginner mechanic applied to bare triads rather than full CAGED chord shapes)
+- [[Triads as a Fretboard Map]] (three fixed triad zones used for soloing/lick transposition, a different fretboard-landmark system)
+- [[L-Shape Root Map for Blues Chords]] (navigating between shell voicings across a 12-bar form rather than deriving shapes from each other)
+- [[Weaving Melodic Lines Between Rhythm Guitar Chords]] (uses a CAGE shape — the G shape barred as C — to relocate a whole open-position chord/triad/scale-connecting system up the neck, rather than deriving one chord shape from another)
+- [[Guitar Positions]]
+- [[Song Practice]] (apply the derived shapes directly to whatever's in rotation — try building each song's chords in more than one of its shape's E/A/D or G/C/F relatives)
 
 ## From videos
 

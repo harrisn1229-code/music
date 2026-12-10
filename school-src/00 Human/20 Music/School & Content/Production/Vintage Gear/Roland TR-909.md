@@ -13,11 +13,16 @@ briefed: backlog
 # Roland TR-909
 
 ## What it is
-The TR-808's successor and the drum machine of dance music. Another commercial failure in its day (~10,000 units, killed within two years by the sample-based LinnDrum/DMX wave), the 909 got dumped into pawn shops cheap — which is exactly how Chicago house and Detroit techno producers got hold of them. Its kick, clap, and open hat are the rhythmic DNA of house, techno, and basically every four-on-the-floor genre since.
+- The TR-808's successor and the drum machine of dance music.
+- Another commercial failure in its day (~10,000 units, killed within two years by the sample-based LinnDrum/DMX wave), the 909 got dumped into pawn shops cheap — which is exactly how Chicago house and Detroit techno producers got hold of them.
+- Its kick, clap, and open hat are the rhythmic DNA of house, techno, and basically every four-on-the-floor genre since.
 
 ## What makes the sound
 - **Hybrid architecture — the key fact**: kick, snare, toms, clap are *analog synthesis*; hi-hats and cymbals are *6-bit samples* clocked through analog VCAs. That crunchy, gritty 909 hat sizzle is literally low-bit-rate digital audio — lo-fi by necessity, iconic by accident.
-- **The kick** is a triangle-wave VCO shaped toward sine with a fast pitch envelope and a click transient circuit on top — punchier, more mid-forward and shorter than the 808's sub ring. It's a *dance-floor thump* (energy ~60–100 Hz) where the 808 is a *bass note* → [[Kick Design]], [[TRANSIENT Slot]].
+- **The kick**
+  - Is a triangle-wave VCO shaped toward sine with a fast pitch envelope and a click transient circuit on top — punchier, more mid-forward and shorter than the 808's sub ring.
+  - It's a *dance-floor thump* (energy ~60–100 Hz) where the 808 is a *bass note*
+  - → [[Kick Design]], [[TRANSIENT Slot]].
 - **The clap** = filtered noise retriggered through a multi-tap envelope (the "several people clapping" flam) + a reverb-ish noise tail — the house-music clap.
 - **The open hat's 6-bit crunch** + accent structure defined the offbeat "tsss" of house; **shuffle/flam and per-step accent** gave 909 patterns their swing.
 - MIDI (it was one of the first drum machines with it) + the 16-step X0X sequencer made it the live techno instrument.

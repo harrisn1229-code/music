@@ -23,7 +23,10 @@ UA's desktop Thunderbolt interface with Unison mic preamps (impedance-modeling p
 
 The studio hub: [[Neumann TLM 102]]/[[Shure SM57]] go in through Unison preamps, monitors out to the [[Yamaha HS8]] pair; Console app handles low-latency tracking with effects printed or monitored.
 
-- **A small Apollo is the anchor of a deliberately bare-bones mobile writing rig** — Myles Smith / Peter Fenn: desk + a small Apollo + a vocal mic + guitars + a MIDI controller + speakers, chosen specifically to feel like a living room rather than a studio (low-pressure creative environment); paired with [[UAD Spark]] (unowned, needs only an internet connection, no Apollo DSP) so the same plugin chains travel from the anchor studio to any Airbnb/hotel room. → [[Creative Process and Idea Capture]] — Myles Smith / Peter Fenn (Tape Notes), [[TN 184 Myles Smith & Peter Fenn - Full Video Episode]]
+- **A small Apollo is the anchor of a deliberately bare-bones mobile writing rig**
+  - Myles Smith / Peter Fenn: desk + a small Apollo + a vocal mic + guitars + a MIDI controller + speakers, chosen specifically to feel like a living room rather than a studio (low-pressure creative environment)
+  - Paired with [[UAD Spark]] (unowned, needs only an internet connection, no Apollo DSP) so the same plugin chains travel from the anchor studio to any Airbnb/hotel room.
+  - → [[Creative Process and Idea Capture]] — Myles Smith / Peter Fenn (Tape Notes), [[TN 184 Myles Smith & Peter Fenn - Full Video Episode]]
 
 ## Signal chain notes
 

@@ -24,7 +24,10 @@ Release-day track-by-track Q&A over the whole ENERGY album — anecdote-dense ra
 
 ## Techniques
 
-- **Lavender's lead vocal: SM-58 straight into a Distressor + "a bunch of distortion" — on the released album.** "It sounds banging — it depends how you use it." The $99 dynamic + hard commitment beats a precious chain when the song wants attitude. Owned lane: [[Shure SM57]] → [[UAD UA 1176LN]] slammed → [[Decapitator]]. → [[1 Main Vocal Track|Main Vocal Track]] variations, [[Sound Selection Guide]] lo-fi mics
+- **Lavender's lead vocal: SM-58 straight into a Distressor + "a bunch of distortion" — on the released album.**
+  - "It sounds banging — it depends how you use it."
+  - The $99 dynamic + hard commitment beats a precious chain when the song wants attitude.
+  - Owned lane: [[Shure SM57]] → [[UAD UA 1176LN]] slammed → [[Decapitator]]. → [[1 Main Vocal Track|Main Vocal Track]] variations, [[Sound Selection Guide]] lo-fi mics
 - **Different mics for different sections** — the hook sung into a **harmonica mic** for the crushed old-school lo-fi sound, verses on a clean upfront mic: section contrast built at the SOURCE, not with automation. → [[1 Main Vocal Track|Main Vocal Track]], [[Gorillaz Vocal Chain]] lane
 - **One chord + a busy bassline = implied harmony** — Watch Your Step "has only one chord — the bassline is so busy it implies the I-IV / I-V movement"; Howard wrote it on a bass guitar while waiting for the session. Third independent confirmation of bass-implies-harmony. → [[Arrangement and Song Form]]
 - **Vocoder + sidechain glue a too-weird part** — a swung section that felt wrong sat perfectly once the vocoder unified the timbre and the sidechain locked the rhythm. → [[Sidechaining]]

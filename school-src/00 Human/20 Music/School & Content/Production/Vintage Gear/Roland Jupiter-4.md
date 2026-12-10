@@ -27,7 +27,8 @@ Roland's first polyphonic synth — four voices, one VCO each, "Compuphonic" pat
 - **Free:** the Drift + TAL-Chorus recipe above.
 
 ## Used on
-- Genre/era: 1979–82 European new wave and early synthpop (it appears constantly in that scene's studio photos and gear lists — Duran Duran's earliest records, the Numan/Visage orbit), before the Jupiter-8/Juno wave replaced it; specific record-level credits are muddier than its successors', so most associations stay era-level.
+- Genre/era: 1979–82 European new wave and early synthpop (it appears constantly in that scene's studio photos and gear lists — Duran Duran's earliest records, the Numan/Visage orbit), before the Jupiter-8/Juno wave replaced it
+  - Specific record-level credits are muddier than its successors', so most associations stay era-level.
 
 ## See also
 [[BED Slot]] · [[Roland Jupiter-8]] · [[Roland Juno-6 - Juno-60]] · [[Synthwave]] · [[Drift]] · [[Sound Selection Guide]] · [[Genres Index]]

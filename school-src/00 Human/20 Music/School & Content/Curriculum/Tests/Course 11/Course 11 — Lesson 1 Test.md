@@ -118,7 +118,10 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q5.** **It's an ear-training gap, not a writing gap — that's what Course 09 is for**
 > *Rubric (5):* identifies it as an ear gap rather than a failure of writing ability (2) · says the step is diagnostic, so failing it tells you something specific rather than something general (1) · sends the answer to the ear-training method running alongside this course (2)
-> The distinction matters because the two failures look identical from the inside — you sit there, nothing comes, and the natural conclusion is that you can't write bass. But hearing the root under a chord is a perceptual skill with its own training path, and it's the one place in this course where a production problem is really an ear problem. It doesn't mean the writing is weak, and it doesn't mean you need more theory. It means the drill is tonic recognition and pitch matching, and it belongs in the ear-training routine that runs daily alongside this course rather than in another attempt at the bassline.
+> **The two failures look identical:** nothing comes, so you conclude you can't write bass.
+> **Hearing the root under a chord** is a perceptual skill with its own training path, the one place here where a production problem is an ear problem.
+> **It doesn't mean** the writing is weak or you need more theory.
+> **The drill:** tonic recognition and pitch matching, in the daily ear-training routine, not another attempt at the bassline.
 >
 > **Q6.** **Jump up the octave and back — occasionally through a passing tone, the 5th above being the classic**
 > A strong line can be mainly octaves with the occasional tiny fill. That motion is where a disco or funk line's bounce comes from, because it mimics how a player physically moves around the neck.
@@ -137,6 +140,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q11.** **The ear can't separate two melodic lines that low, so they read as mud rather than as richness**
 > *Rubric (5):* says two distinct low lines clash and read as mud instead of richness (2) · contrasts with chords and melody, which sit high enough to be separated by the ear (1) · says most muddy low ends are an arrangement problem rather than an EQ problem (2)
-> Up in the mid and high range the ear separates simultaneous parts easily — that's how a chord, a topline and a counter-melody can all be present and individually followed. Low down that separation collapses. Two independent lines an octave below middle C don't read as two voices in dialogue, they read as one indistinct rumble whose pitch keeps changing for no apparent reason, and no amount of panning or EQ recovers the distinction because the information the ear needs isn't there to begin with. Which is the practical point: when a low end is muddy the reflex is to reach for EQ, and the actual cause is usually that two things are playing that shouldn't both be playing. Count the distinct melodic lines in your soloed low end before you touch a filter.
+> **Mid and high:** the ear separates simultaneous parts easily (chord, topline and counter-melody all followed).
+> **Low down:** that collapses. Two lines an octave below middle C read as one rumble whose pitch keeps changing. Panning and EQ can't recover it.
+> **Practical point:** muddy low end is usually two things playing that shouldn't both play.
+> **First step:** count the distinct melodic lines in your soloed low end before touching a filter.
 
 ## ✅ End of test

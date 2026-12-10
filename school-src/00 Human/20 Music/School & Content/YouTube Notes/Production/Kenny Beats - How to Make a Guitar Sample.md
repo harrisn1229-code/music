@@ -20,7 +20,9 @@ briefed: backlog
 
 ## Synopsis
 
-A live tutorial recording DI guitar into Ableton and turning it into a sample: clean signal in, his named "Jai Paul" Guitar Rig + RC-20 preset chain, CLA Guitars as first-aid for thin DI, stack-and-pan doubles, a contrasting layer, then "f*** it up like a sample." Music-heavy stream — transcript covers the spoken segments (which carry all the technique). **Directly relevant to the comp-tool guitar-loop lane and [[1 Electric Guitar DI Track|Electric Guitar DI Track]].**
+- A live tutorial recording DI guitar into Ableton and turning it into a sample: clean signal in, his named "Jai Paul" Guitar Rig + RC-20 preset chain, CLA Guitars as first-aid for thin DI, stack-and-pan doubles, a contrasting layer, then "f*** it up like a sample."
+  - Music-heavy stream — transcript covers the spoken segments (which carry all the technique).
+  - **Directly relevant to the comp-tool guitar-loop lane and [[1 Electric Guitar DI Track|Electric Guitar DI Track]].**
 
 ## Techniques
 

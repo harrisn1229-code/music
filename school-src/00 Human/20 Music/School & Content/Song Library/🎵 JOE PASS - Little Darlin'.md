@@ -35,9 +35,16 @@ music_enriched: true
 ## Chords
 **Key:** C major (this arrangement) · **Form:** 32-bar-family swing standard — Neal Hefti's "Li'l Darlin'," famous from the Count Basie Orchestra's 1958 recording at a notoriously slow ~64 BPM ("an object lesson in how to swing at a slow tempo"); this page covers Joe Pass's solo-guitar chord-melody reading of it, in C.
 
-The arrangement never opens on the tonic — **D7 → G7 → Cmaj7 (V7/V → V7 → I)** — before the same phrase recurs twice more, reharmonized differently each time (see the arrangement breakdown below). Recurring devices across the excerpt: the diatonic **iii (Em) turned into its own dominant, E7**, a Joe Pass trademark that doesn't need to resolve anywhere; a basic **I–IV–I** passage under the F6–B♭7–C6 phrase (IV7 borrowed as a color, not a real modulation); and, by bars 17–20, the same opening phrase harmonized a third time as a **straight ii–V throughout** (a Dm11-type ii moving to G7) — denser than the V7/V opening, the clearest ii–V–I stretch in the excerpt.
+**Opening** — never on the tonic: `D7 → G7 → Cmaj7` = **V7/V → V7 → I**. The same phrase recurs twice more, reharmonised differently each time (see the arrangement breakdown below).
 
-This is one specific arrangement's harmonization, not "the" one published chart for the tune — Pass reharmonizes the same phrase differently every time it returns, by design (see Steal this below). The analyzed excerpt covers roughly the first 20 bars (opening through the approach to the bridge), harmonized as chord melody (block chords under the melody, fills in the sustained-note gaps). See [[Secondary Dominants]], [[The ii-V-I]], [[Chord Melody Arranging]].
+**Recurring devices**
+- **iii turned dominant** — diatonic **Em → E7**, a Joe Pass trademark that need not resolve anywhere.
+- **I – IV – I** under the F6 – B♭7 – C6 phrase. The IV7 is borrowed colour, not a real modulation.
+- **Bars 17–20** — the opening phrase harmonised a third time as a **straight ii – V** (a Dm11-type ii moving to G7). Denser than the V7/V opening, and the clearest ii–V–I stretch in the excerpt.
+
+- This is one specific arrangement's harmonization, not "the" one published chart for the tune — Pass reharmonizes the same phrase differently every time it returns, by design (see Steal this below).
+- The analyzed excerpt covers roughly the first 20 bars (opening through the approach to the bridge), harmonized as chord melody (block chords under the melody, fills in the sustained-note gaps).
+- See [[Secondary Dominants]], [[The ii-V-I]], [[Chord Melody Arranging]].
 
 ## Arrangement breakdown (Jens Larsen's transcription, opening ~20 bars)
 

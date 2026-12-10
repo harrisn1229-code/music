@@ -32,7 +32,16 @@ Key of B♭ minor. One of Chopin's most lyrical nocturnes — slow, expressive, 
 ## Chords
 Classical piano, not a jazz/pop chord-changes tune — no `progressions:` tag applies here (tagged `progressions: []` deliberately), and this is a harmonic outline rather than a chord-symbol chart.
 
-**Ternary (ABA) form**, 85 measures in 6/4: the primary theme opens and closes the piece, flanking a contrasting secondary theme starting at measure 19, with a varied, more ornamented reprise of the primary theme from measure 70. The opening measures **oscillate between the tonic (i, B♭ minor) and the submediant (VI, C♭ major)** — a chromatic-mediant-adjacent color relationship (B♭ minor and C♭ major share no diatonic function but sit a half step apart at the root) that gives the opening its wistful, harmonically "floating" character before the phrase resolves back to B♭ minor. The piece is a well-known example of Chopin's habit of stretching functional harmony with chromatic passing motion under a long-breathed melodic line — treat any full Roman-numeral reduction as secondary to just hearing where the tonic pulls resolve.
+**Form** — ternary (ABA), 85 measures in 6/4
+- **A** — primary theme opens and closes the piece.
+- **B** — contrasting secondary theme from measure 19.
+- **A′** — varied, more ornamented reprise from measure 70.
+
+**Opening harmony** — oscillates between **i (B♭ minor)** and **VI (C♭ major)** before resolving back to B♭ minor.
+- The two roots sit a half step apart and share no diatonic function, a chromatic-mediant-adjacent colour.
+- That gives the opening its wistful, "floating" character.
+
+**Listening tip** — Chopin stretches functional harmony with chromatic passing motion under a long-breathed melody. Treat a full Roman-numeral reduction as secondary to hearing where the tonic pulls resolve.
 
 ## Why I like it
 

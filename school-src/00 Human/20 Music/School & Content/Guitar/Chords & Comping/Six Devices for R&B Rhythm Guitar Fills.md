@@ -8,11 +8,18 @@ music_enriched: true
 
 # Six Devices for R&B Rhythm Guitar Fills
 
-Part of [[Guitar Positions]]. Six concrete, genre-specific tools for filling the gaps between a lead vocal/melody's phrases with rhythm-guitar fills, worked over a three-chord R&B backing track (**A major – B minor – F♯ minor**, all diatonic to A major — I–ii–vi). Where [[Comping Fills]] gives the jazz-comping *philosophy* of fills (fill only when the soloist rests, connect forward to the next chord/section, build simple-then-color) and [[9th and 13th Chord Voicings for Blues Rhythm]] gives two specific fill licks for a blues 9th/13th-chord comping part, this page is the R&B/gospel-lineage **device catalog** — six distinct interval/shape vocabularies (not fill placement theory) any of which can decorate a chord voicing or bridge two chords. The theory-of-when framing from [[Comping Fills]] still applies here (fill in the space the vocal/melody leaves); this page is the theory-of-what.
+Part of [[Guitar Positions]].
+
+**What it is** — six R&B/gospel device vocabularies for filling the gaps between a vocal or melody's phrases. Each can decorate a chord or bridge two chords.
+- **Versus** [[Comping Fills]] — the *when* (fill only in the space the vocal leaves). This note is the *what*.
+- **Versus** [[9th and 13th Chord Voicings for Blues Rhythm]] — two specific blues fill licks.
+- **Backing track** — `A | Bm | F♯m |` (I – ii – vi in A).
 
 ## The setup
 
-All six devices are demonstrated over the same progression, so the harmonic groundwork is shared: **A – Bm – F♯m**, all three chords diatonic to A major. That means the **A major scale / A major pentatonic** supplies every note for every device below — over the A chord it sounds like plain A major; over F♯m the same A-major-pentatonic notes are heard as **F♯ minor pentatonic** (its relative-minor reframing), which is what gives that chord its different color despite using identical fingerings/notes to the A-major fills.
+**Shared ground**
+- All three chords are diatonic to A major, so the **A major scale / A major pentatonic** supplies every note of every device.
+- Over A it sounds like A major pentatonic. Over F♯m the same notes are heard as **F♯ minor pentatonic** (relative-minor reframing), so identical fingerings colour that chord differently.
 
 ## 1 — Butterfly fills (fast hammer-on/pull-off licks)
 
@@ -30,7 +37,9 @@ Uses the **three-string triad groupings** (top three strings / upper-middle thre
 
 ## 3 — Sixths (double stops a 6th apart)
 
-Two notes separated by a **6th** (in A major: A up to F♯ is a 6th), diatonically harmonized and moved through the A major scale under the chord progression. Cited as the classic **Steve Cropper / Memphis Soul** sound. Because the shapes are diatonic 6th intervals inside A major, the same double-stop shape slides scale-degree to scale-degree and stays in key without any per-chord adjustment — move it under A, Bm, or F♯m and it still fits.
+Two notes a **6th** apart (in A major: A up to F♯), moved diatonically through the A major scale.
+- The classic **Steve Cropper / Memphis Soul** sound.
+- Diatonic 6ths stay in key, so the same shape fits under A, Bm and F♯m with no per-chord adjustment.
 - **Drill:** play the 6th-interval shape as a straight ascending/descending run through the A major scale first (no rhythm, just the shapes), then apply it as fills on beats/subdivisions that land in the gaps of the vocal melody.
 
 ## 4 — Fourths (double stops a 4th apart)
@@ -43,7 +52,9 @@ Two notes separated by a **4th** (E up to A is a 4th in this key). Also a defini
 
 ## 5 — Thirds (double stops a 3rd apart)
 
-Two notes separated by a **3rd** (A up to C♯ is a 3rd), moved diatonically through the A major scale and across different string sets. Framed as a general-purpose device: **any scale (or any scale that fits a chord progression) can be harmonized in 3rds** to generate fills and counter-melodies — this video's R&B application is one instance of a broadly reusable idea (cf. the jazz-side analogue in [[Pentatonic Scale Harmonized in Thirds]], which stacks pentatonic-scale-degree "3rds" rather than diatonic 3rds — same family of device, different scale source).
+Two notes a **3rd** apart (A up to C♯), moved diatonically through A major and across string sets.
+- **General idea** — any scale that fits a progression can be harmonised in 3rds to make fills and counter-melodies.
+- Jazz-side cousin → [[Pentatonic Scale Harmonized in Thirds]] (pentatonic "3rds" instead of diatonic 3rds).
 - **Drill:** pick one string-set for the 3rds shape and run it straight through the A major scale (root to root) before trying to place any of it rhythmically as a fill; then try the same shape on a second string set to compare the fingering.
 
 ## 6 — Single-note pentatonic lines
@@ -56,11 +67,22 @@ Straight single-note lines from the **A major pentatonic scale** (reframed as F�
 
 ## Practice order across all six
 
-The video's own progression is device-by-device, not simultaneous — the natural drill order: (1) loop the A-Bm-F♯m backing track (or any I-ii-vi/I-IV-V diatonic progression) at a slow tempo; (2) work one device at a time until it's comfortable over all three chords; (3) once 2–3 devices are solid, mix them freely within one pass through the form — e.g., a butterfly fill on the A chord, a 6th-interval fill into the Bm, a pentatonic call-and-response line answering the melody over F♯m — since all six draw from the same A-major-scale pool, they combine without needing separate vocabulary per device.
+**How to practise it**
+1. Loop `A | Bm | F♯m` (or any I – ii – vi / I – IV – V diatonic progression) slowly.
+2. Work one device at a time until it is comfortable over all three chords.
+3. Once two or three are solid, mix them in one pass. All six share the A major pool, so they combine freely.
+- Example mix: butterfly fill on A, 6th-interval fill into Bm, pentatonic call-and-response over F♯m.
 
 ## Related
 
-[[Comping Fills]] (the jazz-comping fill-*placement* philosophy — when/why to fill — this page's R&B device catalog is the what-to-play counterpart) · [[9th and 13th Chord Voicings for Blues Rhythm]] (two specific blues-rhythm fill licks over 9th/13th comping shapes, same channel) · [[Triads as a Fretboard Map]] and [[Layering Rhythm Guitar Parts with Triads]] (the three-string triad-grouping system device 2 draws on) · [[Weaving Melodic Lines Between Rhythm Guitar Chords]] (same channel, sibling rhythm-guitar note — triad-fragment-plus-scale connecting lines between chords rather than this page's six standalone fill devices) · [[Pentatonic Scale Harmonized in Thirds]] (a pentatonic-scale-degree version of device 5's diatonic-3rds idea) · [[Combining Major and Minor Pentatonic Scales]] (the major/relative-minor pentatonic reframing device 6 relies on over the F♯m chord) · [[Mapping 6ths Across the Five CAGED Positions]] (the deeper, full-fretboard sibling to this page's device 3 — same 6th interval, but mapped through all five CAGED scale positions with per-position fingering rather than one movable fill shape in a single area) · [[Guitar Positions]] · [[Song Practice]]
+- [[Comping Fills]] — when and why to fill; this note is the what-to-play counterpart.
+- [[9th and 13th Chord Voicings for Blues Rhythm]] — two blues fill licks, same channel.
+- [[Triads as a Fretboard Map]] · [[Layering Rhythm Guitar Parts with Triads]] — the three-string triad grouping device 2 draws on.
+- [[Weaving Melodic Lines Between Rhythm Guitar Chords]] — triad fragments plus scale lines between chords.
+- [[Pentatonic Scale Harmonized in Thirds]] — pentatonic version of device 5's 3rds.
+- [[Combining Major and Minor Pentatonic Scales]] — the relative-minor reframing device 6 uses over F♯m.
+- [[Mapping 6ths Across the Five CAGED Positions]] — full-fretboard version of device 3.
+- [[Guitar Positions]] · [[Song Practice]]
 
 ## From videos
 

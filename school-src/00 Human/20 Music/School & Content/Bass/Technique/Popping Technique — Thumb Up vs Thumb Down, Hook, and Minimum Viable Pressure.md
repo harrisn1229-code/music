@@ -9,27 +9,52 @@ music_enriched: true
 
 # Popping Technique — Thumb Up vs Thumb Down, Hook, and Minimum Viable Pressure
 
-BassBuzz's dedicated breakdown of the **pop** itself — the finger-hook-and-pull half of slap-and-pop that [[Teeter-Totter Slap-Pop Technique]] assumes is already in place before it teaches the single-cycle motion that connects it to the slap. Where that note covers *when* the pop happens in the cycle, this note covers *how the popping finger is actually shaped and pressured* — the base hand shape (thumb-up vs. thumb-down), two named variations, one explicit anti-pattern, and the pressure-control concept ("minimum viable pressure") that keeps a beginner's pop finger from getting shredded.
+BassBuzz's breakdown of the **pop**: the finger-hook-and-pull half of slap-and-pop.
+
+- **Assumed first** — [[Teeter-Totter Slap-Pop Technique]] teaches *when* the pop falls in the cycle, and assumes this is in place.
+- **This note** — *how the popping finger is shaped and pressured*:
+  - base hand shape (thumb-up vs. thumb-down)
+  - two named variations
+  - one anti-pattern
+  - "minimum viable pressure", which keeps a beginner's pop finger from getting shredded
 
 ## Base mechanic: hook, rotate, pull — not a finger-only motion
 
-Get the arm into slap position and hook the popping finger **under the target string**, then **rotate the forearm back** (the same forearm-driven motion slap technique uses, not an isolated finger flick) with some tension held in the finger — the string pulls up and off the fretboard, creating the pop/snap sound. **Very little actual finger movement** — like slap, it's the forearm doing the work, the finger just holds its hooked shape and tension while the arm supplies the pull. It's easiest to learn on the **G string** first, since there are no strings above it to catch on the way in.
+1. Arm in slap position.
+2. Hook the popping finger **under the target string**.
+3. **Rotate the forearm back** (the slap motion, not an isolated finger flick), holding some tension in the finger.
+4. The string pulls up and off the fretboard: the pop/snap.
+
+- **Very little finger movement** — the forearm does the work. The finger just holds its hooked shape and tension.
+- **Learn it on the G string first** — no strings above it to catch on the way in.
 
 ## Thumb-up popping (Larry Graham, Victor Wooten, Rhonda Smith, Les Claypool)
 
-Hook the **index finger** under the G string, rotate the forearm back with tension in the finger. The string should trace a **diagonal line across the finger, on the edge closest to the thumb** — that diagonal-on-the-thumb-side-edge contact point is the tell that the hand angle is right for this style. This is the style BassBuzz teaches in the slap module of the paid Beginner to Badass course.
+- **Hook** — **index finger** under the G string. Rotate the forearm back with tension in the finger.
+- **Tell that the angle is right** — the string traces a **diagonal across the finger, on the edge nearest the thumb**.
+- **Source** — the style BassBuzz teaches in the slap module of the paid Beginner to Badass course.
 
 ## Thumb-down popping (Tim Commerford, Chris Wolstenholme, + a third artist)
 
-Same core mechanic — hook the index finger under the string, take the forearm back — but because the **thumb-down hand angle is different**, the string ends up **centered on the finger** instead of riding the thumb-side edge the way it does in thumb-up popping. *(The video also names a third thumb-down reference alongside Tim Commerford and Chris Wolstenholme — the auto-captions garble the name as "Brian martini dirt lands," which doesn't resolve to a known slap bassist; left unresolved here rather than guessed, per the transcript-grounded-only rule.)*
+Same hook-and-forearm mechanic, but the thumb-down hand angle puts the string **centered on the finger**, not on the thumb-side edge as in thumb-up popping.
+
+*(The video names a third thumb-down reference besides Tim Commerford and Chris Wolstenholme. The auto-captions garble it as "Brian martini dirt lands", which doesn't resolve to a known slap bassist. Left unresolved rather than guessed.)*
 
 ## Variation 1 — Flea's middle-finger pop
 
-Flea (Red Hot Chili Peppers), in his own words: *"I will slap down with my thumb, and then with my middle finger it will go underneath the D string and pull up."* Using the **middle finger** instead of the index finger to hook and pop can feel more natural specifically **if the slapping thumb sits at an extreme downward angle** — the middle finger reaches the string more naturally from that hand position than the index finger would. This is the same on-camera Flea quote already documented in [[Slap Thumb Technique — Angle, Anchoring, and Muting]]'s "From videos" section (sourced from [[Flea Teaches His Stupidly Simple Slap Drill (For Insane Speed)]]) — this note adds the specific *reason* to reach for it (extreme thumb-down angle), which that source didn't spell out.
+**Flea (Red Hot Chili Peppers), in his own words:** *"I will slap down with my thumb, and then with my middle finger it will go underneath the D string and pull up."*
+
+- **When the middle finger fits** — if the slapping thumb sits at an **extreme downward angle**, the middle finger reaches the string more naturally than the index.
+- **Where else** — the same quote is in [[Slap Thumb Technique — Angle, Anchoring, and Muting]] "From videos" (source: [[Flea Teaches His Stupidly Simple Slap Drill (For Insane Speed)]]). This note adds the *reason* (extreme thumb-down angle), which that source didn't spell out.
 
 ## Variation 2 — Louis Johnson's arm-assisted pop
 
-Louis Johnson ("Thunder Thumbs," one of the grandfathers of slap bass) sometimes added **arm motion to snap the string off the fretboard**, layered on top of the normal forearm rotation rather than replacing it. Effect: **more muscle behind the pop and more of a visual performance** (arms flailing) — but at the cost of some **technique efficiency**. Named as a variation to try, not a default recommendation. This is a distinct mechanic from Louis Johnson's hit-force-as-tone-control lesson already documented in [[Slap Bass Dynamics — Contrast, Force, and Restraint]] §2 (that note covers *how hard* he hits for tone; this is *how* he adds extra arm travel specifically to the pop motion) — same artist, two different technique lessons from two different videos.
+**Louis Johnson ("Thunder Thumbs")** sometimes added **arm motion to snap the string off the fretboard**, on top of the normal forearm rotation.
+
+- **Gain** — more muscle behind the pop, and more visual performance.
+- **Cost** — some technique efficiency.
+- **Status** — a variation to try, not a default.
+- **Different lesson from** his hit-force-as-tone-control in [[Slap Bass Dynamics — Contrast, Force, and Restraint]] §2 (*how hard* he hits). This is *how* he adds arm travel to the pop.
 
 ## Anti-pattern: don't isolate the finger or flex the wrist upward
 
@@ -47,7 +72,10 @@ A beginner learning to slap **will get blisters** — the fix isn't toughing it 
 - **Too much tension** → extra resistance the string didn't need, which wears the finger out faster than necessary for the same sound.
 - **Way too much tension** → the pop doesn't happen at all — the finger just holds onto the string instead of releasing it.
 
-**Action height affects how much pressure MVP actually requires:** if the action (string-to-fretboard clearance) is too high, it takes more finger pressure to get the same pop sound, which wears the pop finger out faster than a properly set-up bass would. Quick-check threshold given in the video: **more than ~5 mm of clearance between the E string and the 12th fret wire → get a setup.** This is a slap-specific framing of the same measurement [[Bass Setup — Truss Rod, Action, Intonation, and Pickup Height]] Step 2 already covers in detail (that note's own medium-action starting point is ~2–3 mm on the E string, measured the same way, for general playability — this video's ~5 mm figure is a looser "you're now actively damaging your pop finger" ceiling, not a target to dial toward).
+**Action height changes how much pressure MVP takes.** If action is too high, the same pop needs more finger pressure and wears the pop finger out faster.
+
+- **Quick check from the video** — more than ~**5 mm** between the E string and the 12th fret wire → **get a setup**.
+- **Not a target** — [[Bass Setup — Truss Rod, Action, Intonation, and Pickup Height]] Step 2 uses the same measurement and aims for ~2–3 mm on the E string for general playability. The 5 mm figure is a looser "you are now damaging your pop finger" ceiling.
 
 ## Related
 

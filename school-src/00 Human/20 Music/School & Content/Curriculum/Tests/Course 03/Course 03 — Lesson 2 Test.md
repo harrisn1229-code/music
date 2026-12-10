@@ -133,9 +133,13 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q10.** **It's D minor — a mode doesn't exist until its characteristic note sounds**
 > *Rubric (5):* identifies it as D natural minor / Aeolian (2) · says the ♮6 is what distinguishes Dorian from minor (1) · says a mode is defined by the sounding of its characteristic note, not by the label or the scale you had in mind (2)
-> D Dorian and D natural minor differ by exactly one note: the 6th. If B never sounds, every note played is also in D minor, so nothing in the music distinguishes the two and the listener hears plain minor. The general lesson is that a mode is a property of what's audible rather than of what you intended — the characteristic note isn't a detail of the scale, it's the entire evidence for it.
+> **One note differs:** the 6th (**B** in Dorian, B♭ in natural minor).
+> **If B never sounds:** every note is also in D minor, so the listener hears plain minor.
+> **Lesson:** a mode is what is audible, not what you intended. The characteristic note is the entire evidence.
 >
 > **Q11.** **They stop needing a parent scale, and start hearing the mode against a baseline they already know**
 > *Rubric (5):* says the derivative view requires locating a parent scale first (1) · says the parallel view works directly from the root you're playing on (2) · says it foregrounds the one altered note, which is the note that has to sound (2)
-> Thinking "white notes from D" means the reference point is C major, so the ear keeps resolving toward C and every new mode requires finding a different parent first. Thinking "D minor with a raised 6th" keeps D as home and reduces the whole mode to one alteration against something already fluent. That matters twice over: it makes spelling possible on any root without hunting for a parent, and it puts the characteristic note — the one that has to actually sound for the mode to exist — at the front of your attention instead of buried in a collection.
+> **"White notes from D":** the reference is C major, so the ear resolves toward C and every mode needs a different parent.
+> **"D minor with a raised 6th":** D stays home and the mode is one alteration against a scale you already know.
+> **Payoff:** you can spell it on any root, and the characteristic note is front of mind.
 ## ✅ End of test

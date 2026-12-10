@@ -19,7 +19,9 @@ briefed: backlog
 
 ## Synopsis
 
-Timbaland talks career mindset rather than technique in this one — no gear, no DAW moves, just how he's stayed relevant across decades. The through-line is humility paired with hunger: don't chase hits consciously (that breeds ego and complacency), don't get comfortable off a past win, and don't isolate — younger producers, trusted collaborators like Missy Elliott, and even remote sessions over Skype/FaceTime are all treated as ways to get pushed past his own ceiling rather than threats to his authority. He also gets concrete about process (a permanent team built around his own gaps, an idea-collection-then-batch-assembly rhythm through the month) and about resilience (reframing "no" as a timing problem, naming his own post-success ego trip as his biggest career setback, and keeping Diddy's work ethic in view as an ongoing standard to chase).
+- Timbaland talks career mindset rather than technique in this one — no gear, no DAW moves, just how he's stayed relevant across decades.
+  - The through-line is humility paired with hunger: don't chase hits consciously (that breeds ego and complacency), don't get comfortable off a past win, and don't isolate — younger producers, trusted collaborators like Missy Elliott, and even remote sessions over Skype/FaceTime are all treated as ways to get pushed past his own ceiling rather than threats to his authority.
+  - He also gets concrete about process (a permanent team built around his own gaps, an idea-collection-then-batch-assembly rhythm through the month) and about resilience (reframing "no" as a timing problem, naming his own post-success ego trip as his biggest career setback, and keeping Diddy's work ethic in view as an ongoing standard to chase).
 
 ## Techniques
 

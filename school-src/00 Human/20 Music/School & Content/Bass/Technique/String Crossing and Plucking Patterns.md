@@ -9,101 +9,183 @@ music_enriched: true
 
 # String Crossing and Plucking Patterns
 
-A BassBuzz coach's live-coaching fix for a bassist whose self-diagnosed weakness was finger speed/accuracy when improvising fast 16th-note lines — specifically fumbling *which string* to hit next, not fretting-hand errors. The root-cause framing: stumbling happens when a fast line pulls the plucking hand **outside a pattern it has actually rehearsed**, so the fingers hesitate ("wait, which finger goes now?"). The fix is to pre-drill a small set of string-crossing patterns in isolation so that, when improvising, the hand is drawing on rehearsed muscle memory more of the time instead of guessing live.
+BassBuzz live-coaching fix for fumbling *which string* to hit next in fast 16th-note improvising (a plucking-hand problem, not a fretting-hand one).
+
+- **Cause** — a fast line pulls the plucking hand **outside a pattern it has rehearsed**, so the fingers hesitate ("wait, which finger goes now?").
+- **Fix** — pre-drill a small set of string-crossing patterns in isolation, so improvising draws on muscle memory instead of guessing live.
 
 ## The core method: break improvisation into rehearsable chunks
 
-Fast improvised playing is too complex to drill directly — break it into simpler, isolatable pieces first ("that's working... now this is working... now this is working"), get each piece solid on its own, then let them recombine into the complex skill. The specific pieces to isolate here are **how many plucks you play per string before crossing to the next one**, and **which picking-hand fingering you use across the crossing**.
+Fast improvising is too complex to drill directly. Isolate the pieces, get each solid, then let them recombine.
 
-## Drill 1 — N-notes-per-string, ascending/descending across the string set
+**The two pieces to isolate**
+1. **Plucks per string** before crossing to the next.
+2. **Fingering across the crossing** (alternate or rake).
 
-Pick a fixed number of plucks per string and walk it up and down the strings (can be done on open strings, or on any fretted note — the drill is about the plucking-hand pattern, not the pitches):
-- **2 plucks per string** — two, two, two, two, working up and down the set. The easiest version; a good starting point before adding the others. *(general starting point)*
-- **3 plucks per string** — noticeably harder than 2; work it the same way.
-- **4 plucks per string** — named as one of the two or three counts (2, 3, or 4 notes per string) that cover **most of the crossings you'll actually need in real playing**, so these three counts are the priority set, not an arbitrary progression.
-- **1 pluck per string** — the other end of the range; every string is a crossing, so it's the purest test of the finger-choice decision below.
+## Drill 1 — N notes per string, up and down the strings
 
-**Finding the productive tempo (edge-of-ability loading):** for each pattern, notice there's a speed where it's easy, and a faster speed where it starts feeling stumbly — that boundary is the practice edge, not a flaw to avoid. With a metronome: find the tempo where you're nailing the pattern **100%** of the time, then creep the tempo up until you're missing it roughly **10% of the time**, and drill at that edge rather than either the too-easy tempo or maxing out (see [[Interleaved Practice, Chunking, and Deliberate-Practice Drills#Practice at the edge of your ability ("deep practice")|Practice at the edge of your ability]] for the same threshold-pushing principle applied on guitar).
+Fixed number of plucks per string, walked up and down the string set. Open strings or any fretted note — the drill is about the plucking hand, not the pitches.
+
+- **2 per string** — easiest; start here.
+- **3 per string** — noticeably harder.
+- **4 per string** — 2, 3 and 4 per string cover **most crossings you will meet in real playing**, so they are the priority set.
+- **1 per string** — every string is a crossing, so it is the purest test of the finger-choice decision in Drill 2.
+
+**Finding the productive tempo**
+1. Find the tempo where you nail the pattern **100%** of the time.
+2. Creep up until you miss about **10%** of the time.
+3. Drill at that edge, not at the too-easy tempo and not at your maximum.
+
+Same principle on guitar: [[Interleaved Practice, Chunking, and Deliberate-Practice Drills#Practice at the edge of your ability ("deep practice")|Practice at the edge of your ability]].
 
 ## Drill 2 — decide rake vs. alternate on every direction change
 
-This is the piece that actually fixes the stumbling, and it's presented as the more important half of the method. Going **one direction** across the strings, the plucking hand naturally alternates fingers the whole way (e.g. index-middle-index-middle…) — there's no decision to make. Coming **back the other direction**, there's a real fork, and an un-rehearsed hand will stumble exactly at that fork because it hasn't decided which option to take:
-- **Alternate the whole way** — keep strictly alternating fingers through the direction change (e.g. up: index-middle-index-middle; back down: continue index-middle-index-middle without a repeat).
-- **Rake** — repeat the same finger across the string change instead of alternating (e.g. up: index-middle, index-middle; back down: middle-middle, middle-middle — the finger that lands on the last string of the first pass "rakes" into the first string of the return pass rather than alternating).
-- Drill **both versions**, and also the **flipped starting finger** for each (start on middle instead of index) — that's 1-note-per-string alone yielding four distinct rehearsed patterns (alternate/rake × index-start/middle-start).
+This is the half that fixes the stumbling.
 
-**Why indecision, not speed, is the actual cause of stumbling:** the flub happens specifically when the hand reaches the direction-change fork without having already decided rake-or-alternate — the fingers freeze mid-choice and a finger ends up somewhere it shouldn't. The fix isn't "practice more reps," it's **pre-deciding** which option a given line uses and drilling that specific choice slowly until it's automatic, the same way you'd pre-decide up-stroke vs. down-stroke on a guitar pick rather than leaving it to chance in the moment (conceptual analog, not the same mechanism — see [[Directional Alternate Picking System]]).
+- **One direction** — the hand alternates the whole way (index-middle-index-middle…). No decision.
+- **Coming back** — a real fork. An unrehearsed hand stumbles here because it has not chosen.
 
-**Worked example on a real fretted riff, not just open strings.** A separate BassBuzz daily-practice riff (a one-finger-per-fret pattern spanning frets 2–6) names its own two rake spots directly: coming **down from the octave, G string → D string**, reusing the plucking finger there, and again **D string → A string**. Presented as one concrete option against **strict alternate** (index-middle the whole way) as the simpler default — same alternate-vs-rake fork as Drill 2 above, just anchored to specific string crossings in a real exercise rather than an open-string drill. Recovery tip if the fingering falls apart at speed: drop tempo back down until the plucking is clean, then rebuild toward the target BPM. Full exercise: [[One-Finger-Per-Fret 5-Level Daily Drill]]. → BassBuzz, [[Practice THIS Daily (10 Mins)]]
+**The two options at the fork**
+- **Alternate the whole way** — up: I-M-I-M; back down: carry on I-M-I-M with no repeat.
+- **Rake** — repeat the finger across the string change. Up: I-M, I-M; back down: M-M, M-M (the finger that lands on the last string of the first pass rakes into the first string of the return).
 
-## The parity math hack — predicting rake vs. alternate without trying both
+**Drill both, and both start fingers** — start on middle as well as index. One note per string alone gives four rehearsed patterns (alternate/rake × index-start/middle-start).
 
-A companion BassBuzz "versus battle" video adds a fast heuristic for the same rake/alternate fork Drill 2 drills, letting you predict the winner **before** working out both fingerings by hand: look at how the string-crossing notes group.
-- **Even-numbered groups (twos, fours) → strict alternating wins.** An even group matches the even number of plucking fingers (two: index, middle) — e.g. an octave-fifth-root line played two-notes-per-string alternates cleanly (I‑M‑I‑M‑I‑M) with no decision needed.
-- **Odd-numbered groups (ones, threes) → raking wins.** Raking is specifically what lets an odd-numbered group land cleanly on the two-finger rotation — a 1-note-per-string line raked gives an easy all-index or all-middle option; a 3-note group raked lets the same short pattern (e.g. I‑M‑I) repeat identically every time instead of drifting out of phase.
-- **Mixed basslines get decided chunk by chunk**, not with one global rule for the whole song — apply the parity check per string-crossing section.
-- Often more than one fingering works equally well for a given chunk — when that's true, there's no single "correct" choice; pick a favorite and stay consistent with it rather than re-deciding every time you play the line.
+**Why indecision, not speed, causes the stumble**
+- The flub happens when the hand reaches the fork undecided. The fingers freeze mid-choice and a finger lands where it shouldn't.
+- The fix is not more reps. **Pre-decide** which option the line uses, then drill that choice slowly until automatic.
+- Loose analogue: pre-deciding up- vs. down-stroke with a guitar pick (not the same mechanism — see [[Directional Alternate Picking System]]).
 
-**Three worked rounds, each a real bassline scored against the hack:**
-- **"Just What I Needed" (The Cars) — even grouping, alternating wins.** Chugging eighth notes, crossing A string → E string. Alternating keeps I‑M‑I‑M straight through the crossing; raking reuses the middle finger on the crossing and flips the rest of the bar to M‑I‑M‑I. Raking adds a finger-lead switch (more coordination) for **no efficiency gain**, since the notes are evenly grouped — named as the case where raking is actively pointless rather than merely unnecessary.
-- **"My Friend of Misery" (Metallica) — odd/mixed grouping, raking wins clearly.** Alternating the riff's second bar gives an unbroken I‑M‑I‑M‑I‑M‑I‑M; raking gives I‑I‑I‑M‑M‑M‑I‑I — far fewer finger changes, and the version that actually delivers the riff's flowing, ringing-notes feel. Genuinely hard to play clean with strict alternating (had to be practiced specifically to demo, starting at half speed).
-- **"Johnny, Kick a Hole in the Sky" (Red Hot Chili Peppers, *Mother's Milk*) — a real draw, split within one riff.** Bar one (notes grouped in twos, fast tempo): alternating wins, keeping I‑M rocking with no change, vs. raking's mid-bar flip (I‑M‑M‑I) that adds complication for no gain. Bar two (notes grouped in **threes**): raking wins — I‑M‑I repeats identically on every group, vs. alternating drifting out of a clean pattern. The proof case that the parity hack applies **per chunk**, not per song — see the mixed-basslines note above.
+**Worked example on a real riff** — the one-finger-per-fret daily riff (frets 2–6) names two rake spots, coming down from the octave:
+- **G string → D string**, reusing the plucking finger.
+- **D string → A string**, same again.
+- Strict alternate (index-middle throughout) is the simpler default alternative.
+- **If it falls apart at speed** — drop the tempo until the plucking is clean, then rebuild toward the target BPM.
+- Full exercise: [[One-Finger-Per-Fret 5-Level Daily Drill]]. → BassBuzz, [[Practice THIS Daily (10 Mins)]]
 
-**No universally "correct" technique — most pro bassists use both, chosen per line.** The video explicitly debunks bass-forum wisdom that certain named players "only strictly alternate" (the cited examples turn out to rake themselves) and that raking is inherently slower (countered with fast players who rake regularly). The practical takeaway isn't the specific names — it's that standardizing on one technique for everything is the wrong instinct; the parity hack above is how to make the per-line call quickly instead of guessing.
+## The parity hack — predict rake vs. alternate without trying both
 
-**The plucking trap — why beginners must drill clean alternating even on lines simple enough to fake.** At slow tempos almost any plucking habit "works" — most simple basslines are even playable with a single finger — so sloppy alternating (a finger repeating on a string it shouldn't) or lazy raking (raking when the line calls for strict alternating) goes unnoticed. Push the same habit to a faster tempo and it causes stumbling, and it's easy to miss in the moment because attention is usually locked on the fretting hand rather than the plucking hand. **The fix is to deliberately drill clean, decisive alternating even on basslines simple enough to get away with sloppy technique** — skipping that discipline at slow tempo is what causes stumbling later at speed. Same root-cause shape as Drill 2's "indecision at the fork" diagnosis above, just from the tempo-tolerance angle rather than the decision-fork angle. Raking can also become a **crutch for bad alternating technique** rather than a deliberate choice — one stated reason a couple of go-to reference tracks for raking done right are worth knowing: raking is called essential for funky rake patterns ("Strut," The Meters) and funky ghost notes ("Girls on Film," Duran Duran). → BassBuzz, [[Are You Plucking the Wrong Way? (Raking v. Alternating Showdown)]]
+From a BassBuzz "versus battle" video. Look at how the notes group at the string crossing.
+
+- **Even groups (twos, fours) → alternating wins.** Even count matches the two plucking fingers. Octave-fifth-root line, two notes per string: I-M-I-M-I-M, no decision.
+- **Odd groups (ones, threes) → raking wins.**
+  - One note per string, raked: all-index or all-middle.
+  - Three-note group, raked: I-M-I repeats identically every time instead of drifting out of phase.
+- **Mixed basslines** — decide chunk by chunk, not with one rule for the whole song.
+- **If two fingerings work equally** — pick a favorite and stay consistent rather than re-deciding each time.
+
+**Three worked rounds**
+- **"Just What I Needed" (The Cars) — alternating wins.** Chugging eighths, A string → E string.
+  - Alternating keeps I-M-I-M straight through the crossing.
+  - Raking reuses the middle finger on the crossing and flips the rest of the bar to M-I-M-I.
+  - Raking adds coordination for **no gain** on evenly grouped notes.
+- **"My Friend of Misery" (Metallica) — raking wins clearly.** Odd/mixed grouping, bar two.
+  - Alternating: I-M-I-M-I-M-I-M.
+  - Raking: I-I-I-M-M-M-I-I — far fewer finger changes, and it delivers the riff's flowing, ringing feel.
+  - Hard to play clean with strict alternating (practised from half speed to demo).
+- **"Johnny, Kick a Hole in the Sky" (Red Hot Chili Peppers, *Mother's Milk*) — split within one riff.**
+  - Bar one (groups of two, fast): alternating wins (I-M rocking). Raking's mid-bar flip (I-M-M-I) only complicates it.
+  - Bar two (groups of **three**): raking wins. I-M-I repeats on every group; alternating drifts.
+  - Proves the hack applies **per chunk**, not per song.
+
+**No universally correct technique** — most pros use both, chosen per line.
+- The video debunks "certain players only strictly alternate" (the cited ones rake) and "raking is inherently slower" (fast players rake regularly).
+- Use the parity hack to make the per-line call quickly.
+
+**The plucking trap — drill clean alternating even on lines simple enough to fake**
+- At slow tempos almost any habit "works" (most simple lines can be played with one finger), so sloppy alternating (a finger repeating on a string it shouldn't) or lazy raking goes unnoticed.
+- At speed the same habit causes stumbling, and you miss it because attention sits on the fretting hand.
+- **Fix** — deliberately drill clean, decisive alternating on lines simple enough to get away with sloppy technique.
+- Same root cause as Drill 2's "indecision at the fork", seen from the tempo-tolerance angle.
+- Raking can become a **crutch for bad alternating**. Reference tracks for raking done right: "Strut" (The Meters, funky rake patterns) and "Girls on Film" (Duran Duran, funky ghost notes). → BassBuzz, [[Are You Plucking the Wrong Way? (Raking v. Alternating Showdown)]]
 
 ## The failure mode to eliminate
 
-**Never let one finger end up jumping to play multiple notes in a row** — that's the concrete symptom of an undecided rake/alternate choice colliding with a fast line, and the tell that a pattern needs to be pulled out and drilled in isolation via Drills 1–2 rather than pushed through at speed.
+**One finger jumping to play several notes in a row.** It is the symptom of an undecided rake/alternate choice colliding with a fast line. Pull the passage out and drill it with Drills 1–2.
 
 ## Applying it back to real playing
 
-Once the isolated patterns are solid, bring the fix back into an actual riff/line: play it a notch **slower** than performance tempo, and shift attention specifically to **the plucking hand and the feel of the fingertips on the strings** rather than the fretting hand — de-emphasizing the fretting side on purpose so the plucking-hand decision-making gets full attention while it's still being consolidated.
+1. Take the riff a notch **slower** than performance tempo.
+2. Put attention on **the plucking hand and the feel of the fingertips on the strings**, not the fretting hand.
+3. Keep de-emphasizing the fretting side until the plucking decisions are consolidated.
 
-## Four plucking approaches to any bassline (drill-as-vocabulary framing)
+## Four plucking approaches to any bassline
 
-A second BassBuzz lesson ("String Crossing Crusher," exercise two of a three-exercise beginner routine — see [[Fretting-Hand Finger Independence Drill]] for exercise one, [[Bass Note Muting Technique]] for exercise three) reframes the same alternate/rake × index-start/middle-start choice from Drill 2 above as **four named, reusable plucking approaches** worth being consciously fluent in on *any* bassline, not just as a stumbling-fix drill. Worked example — a string-only pattern crossing A-D-G-D-A:
-- **Alternate, index-start** — index-middle-index-middle-index. Called the plucking-hand default on bass.
-- **Alternate, middle-start** — middle-index-middle-index-middle.
-- **Rake, index-start** — index-middle-index-index-index (repeating a finger on the string-crossing-back-down move, for efficiency).
-- **Rake, middle-start** — middle-index-middle-middle-middle.
+From "String Crossing Crusher", exercise two of a three-exercise beginner routine (exercise one: [[Fretting-Hand Finger Independence Drill]]; exercise three: [[Bass Note Muting Technique]]). It turns Drill 2's choice into **four named approaches** to be fluent in on *any* bassline.
 
-The point isn't picking one "correct" approach — it's building comfort with all four so the choice becomes **intuitive per-bassline** rather than a fixed habit. Practice value: running an unfamiliar bassline through more than one of these four exposes which one actually fits it best, which a single default approach never reveals.
+Worked example, string pattern A-D-G-D-A:
+- **Alternate, index-start** — I-M-I-M-I. The plucking-hand default on bass.
+- **Alternate, middle-start** — M-I-M-I-M.
+- **Rake, index-start** — I-M-I-I-I (repeats a finger on the crossing back down, for efficiency).
+- **Rake, middle-start** — M-I-M-M-M.
 
-## A finger-*count* axis: one-finger plucking vs. alternating (consistency vs. speed)
+**Goal** — comfort with all four so the choice is intuitive per bassline.
+**Practice value** — running an unfamiliar line through more than one approach shows which fits best; a single default never does.
 
-A distinct choice from everything above — Drills 1–2 and the four-approach vocabulary all assume **two-finger alternating** as the baseline; this is about whether to use **one** plucking finger at all, on lines simple enough to allow it. Standard teacher advice pushes alternating index/middle specifically so you can keep up with fast material. The counter-case: some pros still favor **one-finger plucking** for its **consistency of attack** — every note gets hit by the exact same finger, doing the exact same motion, which removes the index-vs-middle tonal/volume mismatch this note's own **Dynamics control** section above is built to train out. **The catch, stated directly by the teacher himself despite liking one-finger plucking:** beginners still have to force themselves to consistently practice alternating, or they'll never get comfortable with it — and even moderately fast one-finger plucking is genuinely hard, so skipping alternating practice creates a real speed ceiling later. **Verdict: alternating is still the default to build first** (same "don't let a simple line's forgiveness hide sloppy fundamentals" logic as this note's plucking-trap warning above); one-finger plucking is a legitimate tone-consistency choice to reach for deliberately once alternating isn't a crutch you're avoiding. → BassBuzz, [[The 10 Rules of Bass Playing (That Pros Break)]]
+## One finger vs. alternating (consistency vs. speed)
 
-## Finger roll technique (pinky) for root-fifth-octave shapes
+Everything above assumes **two-finger alternating**. This section asks whether to use **one** plucking finger at all, on lines simple enough to allow it.
 
-For the **fretted** side of the same exercise (not the plucking hand): instead of the default index-ring-pinky-per-group fingering, a **finger roll** — index, pinky, pinky — is offered as a more efficient alternative for common **root-fifth-octave** bassline shapes. Mechanics: the pinky **fingertip** frets the first of the two pinky notes (e.g. the 5th on the D string); for the second pinky note (e.g. the octave on the G string), **straighten the pinky's end joint and/or rock the arm back**, fretting closer to the **first knuckle** instead of the tip — effectively using two different contact points on the same finger to hit two adjacent strings without a full hand shift. Flagged as genuinely challenging at first and dependent on individual finger length/hand geometry — expect to experiment with the joint-straighten/arm-rock balance to find what works for your hand. Optional add-on to the plucking-pattern choice above, not a replacement for it — combine any of the four plucking approaches with either the standard index-ring-pinky fretting or this finger-roll alternative.
+- **Standard advice** — alternate index/middle so you can keep up with fast material.
+- **Case for one finger** — **consistency of attack**: every note is hit by the same finger with the same motion, so there is no index-vs-middle volume mismatch (the problem the Dynamics control section below trains out).
+- **The catch (from the teacher, who likes one-finger plucking)**
+  - Beginners must still force themselves to practice alternating, or they never get comfortable with it.
+  - Even moderately fast one-finger plucking is hard, so skipping alternating sets a speed ceiling.
+- **Verdict** — **build alternating first.** One-finger is a legitimate tone-consistency choice once alternating is no longer a crutch you are avoiding. Same logic as the plucking trap above. → BassBuzz, [[The 10 Rules of Bass Playing (That Pros Break)]]
 
-**A second finger-roll variant — index finger, knuckle-to-fingertip, across adjacent strings at the same fret.** Distinct from the pinky root-fifth-octave roll above (different finger, different geometry, and rolling *across strings at one fret* rather than *up strings across two frets*): in the 21 Guns chorus (Green Day, bassist Mike Dirnt), the riff asks for the 1st fret of the A string immediately followed by the 1st fret of the E string, with no time to reposition the whole hand. Fix: fret the A-string note on the **back of the index finger's knuckle**, then **roll the pressure forward toward the fingertip** to land the E-string note at the same fret with the same finger, instead of physically jumping the fingertip between strings. Explicitly optional — jumping the fingertip works too, "just a little bit sloppier." **This is the free-tier demonstration of a move [[5 Beginner Bass Riffs (You Can’t F*** Up)]] only named without showing** — that video's "Under Pressure" section offers an index-finger finger roll as one of two valid fingerings but couldn't demonstrate the mechanics (gated behind BassBuzz's paid course there); this 21 Guns riff is where the free-tier BassBuzz catalog actually teaches it end to end. → BassBuzz, [[3 Beginner Bass Riffs (You Can’t F*** Up)]]
+## Finger roll (pinky) for root-fifth-octave shapes
 
-## "Finger syncing" — the anti-pattern of mirroring plucking fingers to fretting fingers
+This is on the **fretting** side of the same exercise. A **finger roll** (index, pinky, pinky) replaces the default index-ring-pinky-per-group fingering for common **root-fifth-octave** shapes.
 
-A separate BassBuzz lesson names and bans a specific beginner habit: **"finger syncing"** — matching plucking-hand finger choice to fretting-hand finger choice (fret with index → pluck with index; fret with middle → pluck with middle), because it feels natural when you're new. The video is blunt about it: "never ever think of bass fingering that way — just stop it." It's a super inflexible approach that breaks the instant a line needs to pluck the same note twice in a row, or fret with the ring/pinky — both of which happen in basically every real bassline.
+**Mechanics**
+1. The pinky **fingertip** frets the first pinky note (e.g. the 5th on the D string).
+2. For the second pinky note (e.g. the octave on the G string), **straighten the pinky's end joint and/or rock the arm back**.
+3. Fret nearer the **first knuckle** instead of the tip. Two contact points on one finger reach two adjacent strings without a hand shift.
 
-**The fix: treat fretting fingering and plucking fingering as two fully independent systems that don't relate to each other.** Work out each hand's pattern on its own terms rather than deriving one from the other:
-- **Worked example** — a riff mixing open strings with 2nd/3rd-fret notes: fretting uses index for every 2nd-fret note and middle for every 3rd-fret note (`open, open, index, middle, middle, index, open, open, middle, index, middle, open`), while plucking is simply **straight alternating** (`index, middle, index, middle...`) for the entire line **regardless of what the fretting hand is doing** — including the open strings, which have no fretting-hand equivalent to sync to in the first place. Syncing the plucking pattern to the fretting pattern here would force inefficient same-finger repeats for no reason.
-- This is the same underlying decouple-the-two-hands logic as the rake-vs-alternate fork above (Drill 2) — both are ways the plucking hand's pattern is chosen independently of what the fretting hand happens to be doing — but "finger syncing" is the more fundamental, earlier-stage myth to bust: it targets beginners who haven't yet separated the two hands into independent systems at all, before rake-vs-alternate decisions are even on the table.
+**Notes**
+- Hard at first; depends on finger length and hand geometry. Experiment with the joint-straighten / arm-rock balance.
+- Optional add-on: combine any of the four plucking approaches with either the standard fingering or this roll.
+
+**A second roll — index finger, knuckle to fingertip, across strings at one fret**
+- Different from the pinky roll: it rolls *across strings at one fret*, not *up strings across two frets*.
+- **Where** — 21 Guns chorus (Green Day, Mike Dirnt): fret 1 on the A string, then fret 1 on the E string, with no time to reposition.
+- **How** — fret the A-string note with the **back of the index knuckle**, then **roll the pressure forward to the fingertip** for the E-string note. No fingertip jump.
+- Optional — jumping the fingertip works, "just a little bit sloppier."
+- **Why it matters here** — [[5 Beginner Bass Riffs (You Can’t F*** Up)]] names this move for "Under Pressure" but cannot show it (paid course). This riff is where the free BassBuzz catalog teaches it end to end. → BassBuzz, [[3 Beginner Bass Riffs (You Can’t F*** Up)]]
+
+## "Finger syncing" — the anti-pattern
+
+**Finger syncing** is matching plucking fingers to fretting fingers (fret with index, pluck with index; fret with middle, pluck with middle). It feels natural to beginners. The video: "never ever think of bass fingering that way — just stop it."
+
+- **Why it fails** — it breaks the moment a line plucks the same note twice running, or frets with ring or pinky. Real basslines do both.
+- **Fix** — treat fretting and plucking fingering as **two independent systems**. Work out each on its own terms.
+- **Worked example** — a riff mixing open strings with 2nd- and 3rd-fret notes.
+  - Fretting: index for every 2nd-fret note, middle for every 3rd-fret note (`open, open, index, middle, middle, index, open, open, middle, index, middle, open`).
+  - Plucking: **straight alternating** (`index, middle, index, middle…`) for the whole line, whatever the fretting hand does, open strings included (they have no fretting finger to sync to).
+  - Syncing here would force same-finger repeats for no reason.
+- **Relation to Drill 2** — both choose the plucking pattern independently of the fretting hand. Syncing is the earlier, more basic myth: it hits beginners who have not yet separated the two hands.
 
 ## Dynamics control — even volume in alternate plucking
 
-A distinct plucking-hand skill from the rest of this note: not *which* finger crosses where, but whether alternating fingers deliver **equal volume**. New to alternate plucking, the index and middle fingers typically don't yet — most audible on a repetitive **"chugging"** driving-note pattern, where uneven volume between the two fingers reads as an obvious wobble rather than a clean, driving line.
+Not *which* finger crosses where, but whether alternating fingers give **equal volume**. New players' index and middle rarely do. It shows most on a repetitive **"chugging"** line, where the unevenness reads as a wobble.
 
-**Prep drill (BassBuzz):**
-1. **Intentionally play uneven first** — loud, soft, loud, soft on alternating fingers. The point: uneven isn't inherently *wrong*, it's just not what you want in this context — playing it on purpose builds awareness of what uneven actually feels/sounds like before trying to eliminate it.
-2. **Flip the pattern** — soft, loud, soft, loud — so both fingers get practice on both dynamic roles rather than one finger always being "the loud one."
-3. **Push further to same-dynamic pairs** — loud-loud and soft-soft on consecutive plucks (breaking strict alternation) to isolate each individual finger's weak spot rather than only ever testing them in an alternating pair.
-4. **Switch between all the patterns** to build conscious, on-demand volume control per finger, rather than accepting whatever volume difference happens to fall out of habit.
+**Prep drill (BassBuzz)**
+1. **Play uneven on purpose** — loud, soft, loud, soft on alternating fingers. Uneven is not wrong, just not wanted here; doing it deliberately builds awareness.
+2. **Flip it** — soft, loud, soft, loud, so each finger plays both roles.
+3. **Same-dynamic pairs** — loud-loud and soft-soft on consecutive plucks, breaking strict alternation, to expose each finger's weak spot.
+4. **Switch between all the patterns** for on-demand volume control per finger.
 
-This is a training-wheels step, not the destination — done, the plucking hand should be able to produce even volume on a chugging line *by default*, with the loud/soft control now available intentionally rather than being an unmanaged inconsistency.
+**Goal** — even volume on a chugging line by default, with loud/soft available on purpose. The uneven patterns are training wheels.
 
-## A fifth plucking approach: the back-and-forth strum (Geddy Lee)
+## A fifth approach: the back-and-forth strum (Geddy Lee)
 
-A distinct right-hand motion from every pattern above — none of Drills 1–2's alternate/rake string-by-string plucking is strumming. Covering Chris Squire's fingerstyle-friendly bass parts, BassBuzz names Geddy Lee's actual approach to playing the "Roundabout" (Yes) riff fingerstyle: rather than picking individual notes with alternating or raked fingers, Geddy plays it as a **back-and-forth strum with a single finger (the index)** — closer to a miniature strumming motion than a per-note pluck. Offered alongside a second, more familiar option for the same riff — **clacky downward plucks** (the same approach BassBuzz documents for Steve Harris, and one Geddy also reaches for often) — as two named alternatives for a fingerstyle player working through a pick-oriented riff without a pick. Not mapped onto this note's four-approach vocabulary above (alternate/rake × index/middle-start) because it isn't a per-string plucking pattern at all — worth treating as a fifth, separate tool in the plucking-hand toolkit for riffs with a strummy, chordal-adjacent feel rather than a clean single-note line. → [[🎵 YES - Roundabout]], [[Pick vs. Fingers on Bass — Tone and Technique Tradeoffs]] — BassBuzz, [[Why This Bass Line Effin’ Kills It → Roundabout by Yes (+Tab)]]
+A different right-hand motion from everything above: strumming, not per-string plucking. BassBuzz, covering Chris Squire's parts, names Geddy Lee's fingerstyle approach to the "Roundabout" (Yes) riff.
+
+- **Strum** — a back-and-forth strum with a **single finger (the index)**, like a miniature strum.
+- **Alternative** — **clacky downward plucks** (same approach BassBuzz documents for Steve Harris; Geddy also uses it often).
+- **Why it is separate** — it does not fit the four-approach vocabulary (alternate/rake × index/middle-start). Treat it as a fifth tool for strummy, chordal-adjacent riffs, not clean single-note lines.
+- → [[🎵 YES - Roundabout]], [[Pick vs. Fingers on Bass — Tone and Technique Tradeoffs]] — BassBuzz, [[Why This Bass Line Effin’ Kills It → Roundabout by Yes (+Tab)]]
+
 
 ## Related
 

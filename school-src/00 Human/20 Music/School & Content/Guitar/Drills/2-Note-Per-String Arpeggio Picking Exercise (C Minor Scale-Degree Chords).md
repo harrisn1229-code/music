@@ -15,19 +15,21 @@ music_enriched: true
 
 # 2-Note-Per-String Arpeggio Picking Exercise (C Minor Scale-Degree Chords)
 
-Four-note chord arpeggios (2 notes per string), one built on every scale degree of the C minor scale, targeting the often-neglected mid-tempo (120–130 BPM) alternate-picking range.
+**What it is** — 4-note chord arpeggios, 2 notes per string, one chord on each degree of C minor.
+**Why** — it targets the neglected mid-tempo range, **120–130 BPM**, in alternate picking.
+**Tempo** — 80 → 130 BPM.
 
 ## How to run it
 
-- One 4-note chord shape per scale degree of C minor, picked 2 notes per string.
-- Consistent picking angle (even grouping) — pick should clear the strings after each down-up pair, not get trapped between them.
-- Total picking-hand relaxation is required, not optional — tension collapses the exercise (multiple strings ring together) rather than just degrading it.
-- Curled (not flat) fretting fingers keep each arpeggiated note cleanly separated — this is the single biggest factor in how clean it sounds.
-- Doubles as a fretting-hand independence exercise: one fretted note per string against two picking strokes.
+1. Take one 4-note chord shape per degree of C minor. Pick it 2 notes per string (one down–up pair per string).
+2. Keep the picking angle even: the pick should clear the strings after each down–up pair, not get trapped between them.
+3. Stay fully relaxed. Tension makes several strings ring together.
+4. Curl the fretting fingers (not flat) so each note stays separate. This matters most for how clean it sounds.
+5. Climb from 80 towards 130 BPM.
 
-## Why `reinforces: []` is correct here
+**Also trains** — fretting-hand independence: one fretted note per string against two pick strokes.
 
-Picking-hand/fretting-hand coordination and relaxation at a specific tempo range — the C minor scale-degree shapes are a vehicle for the technique, not a theory concept being tested.
+**Why no concepts** — the C minor shapes are a vehicle for technique, not a theory concept being tested.
 
 ## Related
 

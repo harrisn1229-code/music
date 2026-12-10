@@ -21,12 +21,17 @@ briefed: backlog
 
 ## Synopsis
 
-Live cookup from a drum loop into a bossa-flavored idea. The keeper technique is his reverse-chords workflow: make played chords feel like a sample (speed up + octave up + freeze + flatten + stretch back), then reverse **each chord separately** — not the whole clip — so chord tones never smear over the wrong chord, yielding lines "I would never play." Also honest live decision-making: auditioning bass sounds (synth → DI bass guitar), filtering the whole mix to think, and the "fix it in the mix" attitude while the idea is hot.
+- Live cookup from a drum loop into a bossa-flavored idea.
+  - The keeper technique is his reverse-chords workflow: make played chords feel like a sample (speed up + octave up + freeze + flatten + stretch back), then reverse **each chord separately** — not the whole clip — so chord tones never smear over the wrong chord, yielding lines "I would never play."
+  - Also honest live decision-making: auditioning bass sounds (synth → DI bass guitar), filtering the whole mix to think, and the "fix it in the mix" attitude while the idea is hot.
 
 ## Techniques
 
 - **Make played chords "samply":** speed up + put up an octave → freeze with all FX on → flatten to audio → stretch back down. (Same family as his flagship resample trick; here judged per-sound — it squared off a guitar patch badly but worked on piano. Always audition.) → [[Sampling and Sound Selection]]
-- **Reverse each chord SEPARATELY.** "You can't just hit reverse on the whole thing — you've got to reverse each chord separately, or you'll have chord tones going over the wrong chord." Chop at the chord boundaries, reverse each slice in place: harmonic motion preserved, texture reversed. Result: "lines I would never play... a million times cooler." → [[Sampling and Sound Selection]], [[TEXTURE Slot]]
+- **Reverse each chord SEPARATELY.**
+  - "You can't just hit reverse on the whole thing — you've got to reverse each chord separately, or you'll have chord tones going over the wrong chord."
+  - Chop at the chord boundaries, reverse each slice in place: harmonic motion preserved, texture reversed.
+  - Result: "lines I would never play... a million times cooler." → [[Sampling and Sound Selection]], [[TEXTURE Slot]]
 - **Dry the source before reversing** — he pulled the reverb off (kept only a short one) before the reverse pass so the tails don't wash the chord changes; reverse-then-verb, not verb-then-reverse. → [[Reverb]], [[Depth and Space]]
 - **[[Kickstart 2|Kickstart]] on the reversed bed** to pump it into the groove immediately.
 - **Audition bass sounds in tiers:** tried a synth bass ("not sold"), a G-funk-style patch, then "one last thing — let's try it on a bass guitar," DI'd in and put "in the pump" (sidechain). When a part is right but the sound is wrong, walk the sound-source ladder: synth → different synth → real instrument. → [[Bassline Writing]], [[Sound Selection Guide]]

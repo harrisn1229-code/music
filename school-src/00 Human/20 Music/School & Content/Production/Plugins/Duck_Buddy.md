@@ -34,7 +34,11 @@ Inserted on the track to be ducked, triggered by a chosen source track.
 
 ## Techniques
 
-- **A "pumper" (sidechain-style ducking) run purely for vibe/breathing character on a background vocal texture layer, not for masking or level control.** On a re-purposed background "effects vocal" part running throughout "Dancing With A Stranger": "we added a little pumper to it to give it a vibe, but it's verbed out... add a little pumper behind it, just added a little vibe to the song" — one stage of a chain also running channel-strip character (Scheps, unowned — see [[Plugin Wishlist]]), [[Solid Bus Comp]], and reverb, each A/B'd against bypass. *(qualitative only — no depth/length settings given, and the pump's trigger source isn't specified)* → [[Solid Bus Comp]], [[Vocal Stacks and Ad-libs]], [[Sidechaining]] — Kevin Davis (Mix with the Masters), [Mixing Vocals from 'Dancing With A Stranger' with Kevin Davis](https://www.youtube.com/watch?v=bQIZONdZvk8)
+- **A "pumper" (sidechain-style ducking) run purely for vibe/breathing character on a background vocal texture layer, not for masking or level control.**
+  - On a re-purposed background "effects vocal" part running throughout "Dancing With A Stranger": "we added a little pumper to it to give it a vibe, but it's verbed out... add a little pumper behind it, just added a little vibe to the song"
+  - One stage of a chain also running channel-strip character (Scheps, unowned — see [[Plugin Wishlist]]), [[Solid Bus Comp]], and reverb, each A/B'd against bypass.
+  - *(qualitative only — no depth/length settings given, and the pump's trigger source isn't specified)*
+  - → [[Solid Bus Comp]], [[Vocal Stacks and Ad-libs]], [[Sidechaining]] — Kevin Davis (Mix with the Masters), [Mixing Vocals from 'Dancing With A Stranger' with Kevin Davis](https://www.youtube.com/watch?v=bQIZONdZvk8)
 
 ## Used in my chains
 

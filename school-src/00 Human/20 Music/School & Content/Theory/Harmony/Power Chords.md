@@ -32,7 +32,12 @@ Outside a distorted-guitar context, "power chord" stops being the natural name �
 
 ## From videos
 
-- **The full mechanism plus real examples across all the contexts above.** Mostly-power-chord songs: "Smells Like Teen Spirit" (Nirvana), "You Really Got Me" (The Kinks), "I Bet You Look Good on the Dancefloor" (Arctic Monkeys). **Inverted voicing** (5th on the bottom, technically a perfect 4th / slash chord): "Smoke on the Water" (Deep Purple). **Vocal completes the chord quality**: "American Idiot" (Green Day) — guitar plays bare power chords throughout the chorus; the vocal melody adds the major 3rd, making the overall sound major despite the guitar part containing no 3rd at all. **Chord-vs-interval, worked both ways**: "Yesterday" (Beatles, opening F5, reads as a chord) vs. "Seven Nation Army" (White Stripes, the SAME riff-melody restated in power-chord harmony later in the song — a harmonized melodic line, not a chord progression). **Bare fifth off the guitar**: "All of Me" (John Legend, piano) and "Defying Gravity" (*Wicked*, main motif on D♭5). — David Bennett Music Theory, [[Songs that use Power Chords]]
+- **The full mechanism plus real examples across all the contexts above**
+  - Mostly-power-chord songs: "Smells Like Teen Spirit" (Nirvana), "You Really Got Me" (The Kinks), "I Bet You Look Good on the Dancefloor" (Arctic Monkeys).
+  - **Inverted voicing** (5th on the bottom, technically a perfect 4th / slash chord): "Smoke on the Water" (Deep Purple).
+  - **Vocal completes the chord quality**: "American Idiot" (Green Day) — guitar plays bare power chords throughout the chorus; the vocal melody adds the major 3rd, making the overall sound major despite the guitar part containing no 3rd at all.
+  - **Chord-vs-interval, worked both ways**: "Yesterday" (Beatles, opening F5, reads as a chord) vs. "Seven Nation Army" (White Stripes, the SAME riff-melody restated in power-chord harmony later in the song — a harmonized melodic line, not a chord progression).
+  - **Bare fifth off the guitar**: "All of Me" (John Legend, piano) and "Defying Gravity" (*Wicked*, main motif on D♭5). — David Bennett Music Theory, [[Songs that use Power Chords]]
 
 ## Related
 

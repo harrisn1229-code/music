@@ -12,11 +12,14 @@ lesson: 3
 **Q.** You want a pad that evolves over eight bars. What do you modulate, and with what?
 
 > [!question]- Answer
-> A **slow LFO or a long envelope** on **filter cutoff or wavetable position** — the *timbre*, not the level. Layer modulators at different rates (an 8-bar LFO on cutoff, a 1–2 bar one on position) so nothing repeats obviously.
+> A **slow LFO or long envelope** on **filter cutoff or wavetable position** — the *timbre*, not the level.
+>
+> Layer modulators at different rates (8-bar LFO on cutoff, 1–2 bar on position) so nothing repeats obviously.
 
 ## Why it matters
 
-'Use an LFO' with no target is the incomplete version. The rule: **modulate timbre, not level.** Level changes read as volume automation; timbre changes read as the sound being alive. Mixing envelopes with LFOs matters too — an LFO is periodic and eventually reveals its loop; an envelope fires once per note.
+- **Modulate timbre, not level.** Level reads as volume automation; timbre reads as the sound being alive.
+- LFOs are periodic and reveal their loop; an envelope fires once per note.
 
 ## Drill
 

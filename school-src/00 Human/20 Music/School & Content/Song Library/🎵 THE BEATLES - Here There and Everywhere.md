@@ -85,7 +85,16 @@ Revolver (1966) — McCartney wrote it right after hearing **Pet Sounds**, and i
 
 **Form.** A classic two-bridge model with one verse between the bridges, no instrumental break, opened by one of their rare ad-lib intros. Intro 4 bars; verse 8 as **2 + 2 + 4 (AAB)**, where the B is itself a miniature AAB at half the durations (1 + 1 + 2); bridge strictly 6 bars, but the melody and lyric **elide into the next verse** by repeating the back half of its first phrase, so the section boundary is hard to locate; outro is the first half of the verse with a new melody set to the title words.
 
-**Harmony.** `Intro: I – ♭III – ii – V` · `Verse: I – IV · I – IV(=VI of e) · ii°ø – V-of-e · ii°ø – V-of-e · vi – ii · IV – V` · `Bridge (B♭): I – vi – ii · (g minor) iv – V – i – iv – V` · `Outro: … I – IV – I`. Home is G, but the song also visits **its relative minor, its parallel minor, and the relative major of that parallel minor** — none of them full modulations, all furtive sidesteps, and the restlessness under a placid surface is the whole design. The **second chord of the song gives the game away**: B♭ against the preceding G, a chromatic-mediant cross-relation that pre-announces the bridge ([[POP-C11 — Chromatic mediants and pop modulation]]). Two deceptive cadences do the emotional work ([[HAR-C04 — Deceptive cadence]], [[POP-C08 — Relative-key switching]]) — into B♭ to open the bridge, the slip to G minor, then back into the parallel major at the top of the next verse. The ending is a **plagal I–IV–I** ([[HAR-C03 — Plagal cadence]]); substitute V and the difference is immediate.
+**Harmony**
+- `Intro: I – ♭III – ii – V`
+- `Verse: I – IV · I – IV(=VI of e) · ii°ø – V-of-e · ii°ø – V-of-e · vi – ii · IV – V`
+- `Bridge (B♭): I – vi – ii · (g minor) iv – V – i – iv – V`
+- `Outro: … I – IV – I`
+- .
+- Home is G, but the song also visits **its relative minor, its parallel minor, and the relative major of that parallel minor** — none of them full modulations, all furtive sidesteps, and the restlessness under a placid surface is the whole design.
+- The **second chord of the song gives the game away**: B♭ against the preceding G, a chromatic-mediant cross-relation that pre-announces the bridge ([[POP-C11 — Chromatic mediants and pop modulation]]).
+- Two deceptive cadences do the emotional work ([[HAR-C04 — Deceptive cadence]], [[POP-C08 — Relative-key switching]]) — into B♭ to open the bridge, the slip to G minor, then back into the parallel major at the top of the next verse.
+- The ending is a **plagal I–IV–I** ([[HAR-C03 — Plagal cadence]]); substitute V and the difference is immediate.
 
 **Notable.** By strict reckoning G major isn't formally established until the verse's final bar, and the chord on F♯ in bars 5–6 is a **half-diminished seventh** he could not find anywhere else in the catalogue. Paul's lead was recorded low and slow and sped up on playback; the lead vocal and the bridge guitar licks are **selectively** double-tracked rather than shadowed throughout.
 

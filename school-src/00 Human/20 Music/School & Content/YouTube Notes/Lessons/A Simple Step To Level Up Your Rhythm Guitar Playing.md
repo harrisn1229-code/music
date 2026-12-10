@@ -21,7 +21,9 @@ Full transcript: [[A Simple Step To Level Up Your Rhythm Guitar Playing (transcr
 
 ## Synopsis
 
-Jack Ruch's core pitch here is deliberately small-scale: rhythm-guitar parts built from **diads (2-note chord fragments) and triads (3-note fragments)** rather than full bar chords, because full chords crowd out a bass player, keyboard player, or second guitarist in a band mix. He works the whole lesson over one backing track — a 12-bar blues shuffle in A (A7-D7-E7) — and builds up a single comping part in layers, from bare guide-tone diads to an embellished, drum-mimicking two-register part, ending with a second diad vocabulary built from a different triad's outer notes. It's a leaner, more foundational cousin of his other rhythm-guitar lessons (already covered on this channel): where [[9th and 13th Chord Voicings for Blues Rhythm]] and [[Rootless 9th Chords and Chromatic Movement in Blues Rhythm Guitar]] work from bigger 4-note rootless extended-chord grips, this lesson starts from the smallest possible unit — just the two notes (3rd and ♭7) that actually define a dominant chord's quality — and treats everything else as embellishment layered on top of that core shape.
+- Jack Ruch's core pitch here is deliberately small-scale: rhythm-guitar parts built from **diads (2-note chord fragments) and triads (3-note fragments)** rather than full bar chords, because full chords crowd out a bass player, keyboard player, or second guitarist in a band mix.
+  - He works the whole lesson over one backing track — a 12-bar blues shuffle in A (A7-D7-E7) — and builds up a single comping part in layers, from bare guide-tone diads to an embellished, drum-mimicking two-register part, ending with a second diad vocabulary built from a different triad's outer notes.
+  - It's a leaner, more foundational cousin of his other rhythm-guitar lessons (already covered on this channel): where [[9th and 13th Chord Voicings for Blues Rhythm]] and [[Rootless 9th Chords and Chromatic Movement in Blues Rhythm Guitar]] work from bigger 4-note rootless extended-chord grips, this lesson starts from the smallest possible unit — just the two notes (3rd and ♭7) that actually define a dominant chord's quality — and treats everything else as embellishment layered on top of that core shape.
 
 ## What's taught
 
@@ -33,7 +35,9 @@ A dominant 7 chord's four notes are root-3rd-5th-♭7, but only the **3rd and �
 - The whole I-IV-V cycle in the key of A is covered by **one movable 2-note shape**, relocated by half steps: A7 → (down ½ step) → D7 → (back up) → A7 → (up ½ step) → E7 → (back down) → D7 → A7.
 
 **2. Embellishment 1 — sus4 slide-and-raise (~3:00-5:00)**
-Layered on top of the same guide-tone diad: **slide into the diad rhythmically**, then **raise the 3rd up a half step to the 4th** (a sus4 color), landing briefly on the suspension before it's implied to resolve back. Applied across all three chords with the same shape (the 3rd's physical position moves — e.g. on D7 the 3rd sits on the *bottom* of the grip, so the raise-to-4th move has to be adapted to that string). On the A chord specifically, an alternative to the plain sus4 hit is grabbing a **full D-triad fragment** and **hammering on** from a lower note up to the 3rd — one more embellishment option layered on the same base shape.
+- Layered on top of the same guide-tone diad: **slide into the diad rhythmically**, then **raise the 3rd up a half step to the 4th** (a sus4 color), landing briefly on the suspension before it's implied to resolve back.
+  - Applied across all three chords with the same shape (the 3rd's physical position moves — e.g. on D7 the 3rd sits on the *bottom* of the grip, so the raise-to-4th move has to be adapted to that string).
+  - On the A chord specifically, an alternative to the plain sus4 hit is grabbing a **full D-triad fragment** and **hammering on** from a lower note up to the 3rd — one more embellishment option layered on the same base shape.
 
 **3. Embellishment 2 — high/low "kick and snare" register alternation (~5:00-9:30)**
 Ruch names this explicitly as a technique he uses a lot: alternate **low bass-register notes** (fretted with the thumb wrapped over the neck, or a bar-chord shape) against **high chord stabs on the top two strings**, mimicking a kick drum (low) and snare (high) rhythmically.

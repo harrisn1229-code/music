@@ -19,7 +19,9 @@ briefed: backlog
 
 ## Synopsis
 
-Max Konyi's repeatable process for writing dense, extended-harmony neo-soul/R&B chords: drums first, then a simple diatonic melody written in the upper-mid register as the top line of the eventual chord progression, THEN harmonize underneath it — either by ear (grab a diatonic bass note, add diatonic notes until it sounds good) or with theory (chord-tone role, extension choice, inversions for bass movement, functional passing chords). The distinctive move is inverting the usual write-chords-then-melody workflow, and the payoff example — resolving to A minor via a B♭9 chord (a tritone substitution for E7, the "real" V) voiced in 3rd inversion — is a genuinely useful concrete illustration of tritone substitution the vault didn't have a worked example of before. Confidence: high (clean creator captions, spoken-lesson format transcribes cleanly).
+- Max Konyi's repeatable process for writing dense, extended-harmony neo-soul/R&B chords: drums first, then a simple diatonic melody written in the upper-mid register as the top line of the eventual chord progression, THEN harmonize underneath it — either by ear (grab a diatonic bass note, add diatonic notes until it sounds good) or with theory (chord-tone role, extension choice, inversions for bass movement, functional passing chords).
+  - The distinctive move is inverting the usual write-chords-then-melody workflow, and the payoff example — resolving to A minor via a B♭9 chord (a tritone substitution for E7, the "real" V) voiced in 3rd inversion — is a genuinely useful concrete illustration of tritone substitution the vault didn't have a worked example of before.
+  - Confidence: high (clean creator captions, spoken-lesson format transcribes cleanly).
 
 ## What's taught
 

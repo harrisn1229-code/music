@@ -13,7 +13,12 @@ concepts: 0
 
 # Course 26 — Reading I — First Position, Part Two
 
-The second half of Section One of Leavitt's *A Modern Method for Guitar, Volume 1* — pages 30 to 59, which finishes everything the book does without leaving the open first position: six more major keys, three minors in all three of their forms, sixteenths and triplets and dotted figures, three right-hand techniques, and the eleven movable chord forms the section ends on.
+The second half of Section One of Leavitt's *A Modern Method for Guitar, Volume 1*: pages 30–59, finishing everything the book does without leaving open first position.
+
+- Six more major keys; three minors in all three forms.
+- Sixteenths, triplets and dotted figures.
+- Three right-hand techniques.
+- The eleven movable chord forms the section ends on.
 
 **What it assumes**
 
@@ -28,19 +33,29 @@ The second half of Section One of Leavitt's *A Modern Method for Guitar, Volume 
 
 **What this unlocks**
 
-- [[Course 27 — Reading II — Position Playing, Part One]] — Section Two, which drops open strings entirely and moves the hand up the neck. It assumes the first position is fluent, because everything after page 60 is the same reading skill relocated.
+- [[Course 27 — Reading II — Position Playing, Part One]] — Section Two: drops open strings entirely and moves the hand up the neck. Assumes first position is fluent; everything after p. 60 is the same reading skill relocated.
 - First-position reading in C, G, F, B♭, D, A and E♭, plus A minor, E minor and D minor in all three minor forms.
 - The eleven movable chord forms and the Chord Simplification and Substitution Chart (p. 58) — enough comping vocabulary to play the accompaniment to a song in any key.
 - Alternate picking, reverse alternate picking and the older down-stroke-per-string technique, each taught as its own etude rather than as a note in the margin.
 
 ## How to run it
 
-- **It teaches reading through repertoire, not drills.** Concept pages are sparse — across pages 30 to 59 it is pp. 31, 37 and 42, plus the scale page that opens each new key. The rest is melodies, duets and etudes you sight-read, and progress comes from playing them.
-- **The duets need a second part.** Leavitt is explicit that there is no student/teacher division — both guitar parts are written to be studied, and almost all of them stand alone musically. A recording, a teacher, or DAW playback of the other line all work.
-- **Review is not optional.** *"REVIEW ALL MATERIAL"* is printed at pp. 37 and 52, after the milder *"Regular review of all material is a must!"* at p. 9 and *"Review of all material is a must"* at p. 18. Finished pages stay in rotation, and that includes everything from Part One.
+- **It teaches reading through repertoire, not drills.**
+  - Concept pages are sparse: across pp. 30–59 only pp. 31, 37 and 42, plus the scale page that opens each new key.
+  - The rest is melodies, duets and etudes you sight-read.
+- **The duets need a second part.**
+  - No student/teacher division: both guitar parts are written to be studied, and almost all stand alone musically.
+  - A recording, a teacher, or DAW playback of the other line all work.
+- **Review is not optional.**
+  - *"REVIEW ALL MATERIAL"* at pp. 37 and 52, after the milder *"Regular review of all material is a must!"* (p. 9) and *"Review of all material is a must"* (p. 18).
+  - Finished pages stay in rotation, including everything from Part One.
 - **From the preface:** *"Do not skip or 'slight' anything, and also do not attempt to 'completely perfect' any one lesson before going on. Playing technique is an accumulative process."*
-- **Page numbers below are the book's own printed numbers.** One of them is absent from the vault's scan — p. 34 (Another Duet in G). It is named in the homework anyway, because it is part of the lesson; source it elsewhere or skip it knowingly.
-- **The keys arrive one page at a time.** Each new key opens with its scale in the first position and its rhythm-accompaniment chord diagrams on the same page, then the duet or solo that reads it. Play the scale before the piece, every time.
+- **Page numbers below are the book's own printed numbers.**
+  - p. 34 (Another Duet in G) is absent from the vault's scan.
+  - It's named in the homework anyway, as part of the lesson: source it elsewhere or skip it knowingly.
+- **The keys arrive one page at a time.**
+  - Each new key opens with its first-position scale and its rhythm-accompaniment chord diagrams on the same page, then the duet or solo that reads it.
+  - Play the scale before the piece, every time.
 
 ## The lessons
 
@@ -76,7 +91,9 @@ The second half of Section One of Leavitt's *A Modern Method for Guitar, Volume 
 **The material**
 
 - **Pages 45–59.** The remaining open-position keys, the chromatic scale, three right-hand techniques taught as etudes, and the chord chapter the whole rhythm track has been building toward.
-- **The principle of movable chord forms, p. 45** — a form with no open strings can be slid up the neck, which is what makes eleven shapes enough for any key. It is also the idea Section Two applies to scales from p. 60 on.
+- **The principle of movable chord forms, p. 45**
+  - A form with no open strings can be slid up the neck, so eleven shapes are enough for any key.
+  - Section Two applies the same idea to scales from p. 60.
 - **Page 58 collects all eleven movable forms** and adds the Chord Simplification and Substitution Chart. Leavitt's own caveat: *"having only eleven chord forms at your command will cause you to move up and down the fingerboard much more than is desirable… The more forms you know, the less distance you have to travel."*
 - **Page 59 teaches a second picking technique** — attack each new string with a down stroke — and is explicit that it is an addition to alternate picking, not a replacement: *"THE MOST CONCENTRATED EFFORT MUST STILL BE PLACED ON ALTERNATE PICKING."*
 
@@ -101,7 +118,9 @@ The second half of Section One of Leavitt's *A Modern Method for Guitar, Volume 
 
 A **performance check**, not a test page. There are no `type: school-test` pages in this course and nothing here enters the spaced-repetition drip — sight reading is a motor skill, and the drip is for facts.
 
-The check is a rep. Open the book at an unseen page at or below p. 59, play it **once, at tempo, with no practice run**, and keep an even tempo through the wrong notes rather than stopping to fix them. Pass is your own honest read of whether it held together. Nothing in the system can hear the guitar, so nothing here pretends to grade it.
+**The check is a rep.** Open the book at an unseen page at or below p. 59. Play it **once, at tempo, no practice run**, keeping an even tempo through wrong notes instead of stopping to fix them.
+
+**Pass** = your own honest read that it held together. Nothing here can hear the guitar, so nothing pretends to grade it.
 
 Reading decays the way ear training does. The course closing is not a reason to stop reading — it is the point at which [[Course 27 — Reading II — Position Playing, Part One]] takes over and Section One becomes review material.
 

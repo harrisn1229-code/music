@@ -19,7 +19,8 @@ briefed: backlog
 📺 [Watch on YouTube](https://www.youtube.com/watch?v=ClY0nuiGHak)
 
 ## Synopsis
-A 2-minute rapid-fire visual explainer of secondary dominants, built entirely around one idea: "put a dominant 7th chord on the fifth of whatever note you're trying to go to." Max walks the same logic across four different targets (C, A minor, F, G) inside a single key-of-C progression, color-codes the chord chart on screen (purple = secondary dominants, red = "extra fancy" chords for a future video), and demonstrates that the secondary dominant doesn't have to sit in root position — putting its 3rd in the bass still pulls into the target chord.
+- A 2-minute rapid-fire visual explainer of secondary dominants, built entirely around one idea: "put a dominant 7th chord on the fifth of whatever note you're trying to go to."
+  - Max walks the same logic across four different targets (C, A minor, F, G) inside a single key-of-C progression, color-codes the chord chart on screen (purple = secondary dominants, red = "extra fancy" chords for a future video), and demonstrates that the secondary dominant doesn't have to sit in root position — putting its 3rd in the bass still pulls into the target chord.
 
 ## Techniques
 - **The core recipe: dominant 7th built on the 5th of your target = a secondary dominant that pulls into it** — worked four times: G7 → C (V7/I, the plain case), E7 → Am (V7/vi), C9 (C7 with an added 9) over G in the bass → F (V9/IV in first inversion), D9 over F♯ (its 3rd) → G (V9/V in first inversion). Matches the V7/x notation and full example set already on [[Secondary Dominants]]. → [[Secondary Dominants]], [[Chord Progressions]]

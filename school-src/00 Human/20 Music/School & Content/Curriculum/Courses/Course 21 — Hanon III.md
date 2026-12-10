@@ -14,6 +14,8 @@ concepts: 0
 
 The opening of Hanon's Part II, the transcendent series — exercises 21 to 31, where both hands trade the same figure across the bar and the writing leaves the single-page format.
 
+**How to play every exercise** — fingers lifted high and precise; both hands carry the same difficulty.
+
 **What it assumes**
 
 - [[Course 20 — Hanon II]] — Hanon is cumulative and these exercises assume the ones before them are still in the warm-up.
@@ -61,7 +63,7 @@ These are Hanon's own instructions, printed in the book, and they are the method
 
 **Homework**
 
-- [ ] **Play** (~10 min) — Exercise 21, pp. 21–22 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — the block mark Part II carries through exercise 31. Fingers lifted high and precisely, both hands carrying the same difficulty.
+- [ ] **Play** (~10 min) — Exercise 21, pp. 21–22 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — the block mark Part II carries through exercise 31.
 
 ### Lesson 2 — Exercise 22: The Same Object as Exercise 21, 3-4-5
 
@@ -72,7 +74,7 @@ These are Hanon's own instructions, printed in the book, and they are the method
 
 **Homework**
 
-- [ ] **Play** (~10 min) — Exercise 22, pp. 23–24 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — the block mark Part II carries through exercise 31. Fingers lifted high and precisely, both hands carrying the same difficulty.
+- [ ] **Play** (~10 min) — Exercise 22, pp. 23–24 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — the block mark Part II carries through exercise 31.
 
 ### Lesson 3 — Exercise 23: The Transcendent Series Continues: 3-4-5-Type Pattern
 
@@ -83,7 +85,7 @@ These are Hanon's own instructions, printed in the book, and they are the method
 
 **Homework**
 
-- [ ] **Play** (~10 min) — Exercise 23, pp. 25–26 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — the block mark Part II carries through exercise 31. Fingers lifted high and precisely, both hands carrying the same difficulty.
+- [ ] **Play** (~10 min) — Exercise 23, pp. 25–26 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — the block mark Part II carries through exercise 31.
 
 ### Lesson 4 — Exercise 24: The Transcendent Series Continues
 
@@ -94,7 +96,7 @@ These are Hanon's own instructions, printed in the book, and they are the method
 
 **Homework**
 
-- [ ] **Play** (~10 min) — Exercise 24, pp. 27–28 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — the block mark Part II carries through exercise 31. Fingers lifted high and precisely, both hands carrying the same difficulty.
+- [ ] **Play** (~10 min) — Exercise 24, pp. 27–28 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — the block mark Part II carries through exercise 31.
 
 ### Lesson 5 — Exercise 25: The Transcendent Series Continues
 
@@ -105,7 +107,7 @@ These are Hanon's own instructions, printed in the book, and they are the method
 
 **Homework**
 
-- [ ] **Play** (~10 min) — Exercise 25, pp. 29–30 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — the block mark Part II carries through exercise 31. Fingers lifted high and precisely, both hands carrying the same difficulty.
+- [ ] **Play** (~10 min) — Exercise 25, pp. 29–30 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — the block mark Part II carries through exercise 31.
 
 ### Lesson 6 — Exercise 26: The Transcendent Series Continues
 
@@ -116,7 +118,7 @@ These are Hanon's own instructions, printed in the book, and they are the method
 
 **Homework**
 
-- [ ] **Play** (~10 min) — Exercise 26, pp. 31–32 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — the block mark Part II carries through exercise 31. Fingers lifted high and precisely, both hands carrying the same difficulty.
+- [ ] **Play** (~10 min) — Exercise 26, pp. 31–32 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — the block mark Part II carries through exercise 31.
 
 ### Lesson 7 — Exercise 27: The Transcendent Series Continues
 
@@ -127,7 +129,7 @@ These are Hanon's own instructions, printed in the book, and they are the method
 
 **Homework**
 
-- [ ] **Play** (~10 min) — Exercise 27, pp. 33–34 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — the block mark Part II carries through exercise 31. Fingers lifted high and precisely, both hands carrying the same difficulty.
+- [ ] **Play** (~10 min) — Exercise 27, pp. 33–34 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — the block mark Part II carries through exercise 31.
 
 ### Lesson 8 — Exercise 28: The Transcendent Series Continues
 
@@ -138,7 +140,7 @@ These are Hanon's own instructions, printed in the book, and they are the method
 
 **Homework**
 
-- [ ] **Play** (~10 min) — Exercise 28, pp. 35–36 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — the block mark Part II carries through exercise 31. Fingers lifted high and precisely, both hands carrying the same difficulty.
+- [ ] **Play** (~10 min) — Exercise 28, pp. 35–36 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — the block mark Part II carries through exercise 31.
 
 ### Lesson 9 — Exercise 29: The Transcendent Series Continues
 
@@ -149,7 +151,7 @@ These are Hanon's own instructions, printed in the book, and they are the method
 
 **Homework**
 
-- [ ] **Play** (~10 min) — Exercise 29, pp. 37–38 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — the block mark Part II carries through exercise 31. Fingers lifted high and precisely, both hands carrying the same difficulty.
+- [ ] **Play** (~10 min) — Exercise 29, pp. 37–38 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — the block mark Part II carries through exercise 31.
 
 ### Lesson 10 — Exercise 30: The Transcendent Series Continues, Closing the Paired-Page Run
 
@@ -160,7 +162,7 @@ These are Hanon's own instructions, printed in the book, and they are the method
 
 **Homework**
 
-- [ ] **Play** (~10 min) — Exercise 30, pp. 39–40 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — the block mark Part II carries through exercise 31. Fingers lifted high and precisely, both hands carrying the same difficulty.
+- [ ] **Play** (~10 min) — Exercise 30, pp. 39–40 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — the block mark Part II carries through exercise 31.
 
 ### Lesson 11 — Exercise 31: Extensions on 1-2-3-4-5, in 3/4 Time
 
@@ -171,13 +173,15 @@ These are Hanon's own instructions, printed in the book, and they are the method
 
 **Homework**
 
-- [ ] **Play** (~10 min) — Exercise 31, pp. 41–42 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — the block mark Part II carries through exercise 31. Fingers lifted high and precisely, both hands carrying the same difficulty.
+- [ ] **Play** (~10 min) — Exercise 31, pp. 41–42 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — the block mark Part II carries through exercise 31.
 
 ## Course final
 
 A **performance check**, not a test page. There are no `type: school-test` pages in this course and nothing here enters the spaced-repetition drip — finger facility is a motor skill, and the drip is for facts.
 
-The check is a rep: play exercises 21 through 31 back to back, in order, at the tempo each one is marked for, fingers high and precise, both hands equal. Pass is your own honest read of whether it was clean and even. Nothing in the system can hear the piano, so nothing here pretends to grade it.
+**The check is a rep.** Play exercises 21 through 31 back to back, in order, each at its marked tempo, fingers high and precise, both hands equal.
+
+**Pass** = your own honest read that it was clean and even. Nothing here can hear the piano, so nothing pretends to grade it.
 
 ## Related
 

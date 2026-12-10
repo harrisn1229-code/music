@@ -19,7 +19,10 @@ briefed: backlog
 📺 [Watch on YouTube](https://www.youtube.com/watch?v=OShjrHa7rSE)
 
 ## Synopsis
-One of the channel's earliest and shortest entries (2017) — almost entirely a visual bit rather than a lesson. The entire spoken content is "we're going to learn how to flange," followed by dragging Ableton's Flanger device onto a track and playing it, then a sign-off joke. No parameter names, settings, or reasoning are given anywhere in the video; whatever teaching happens is purely visual (watching the device get dragged on and hearing the wet/dry result), which the transcript can't recover. Re-running the caption fetch returned the identical 83-word transcript, confirming this is the video's actual content, not a transcription failure.
+- One of the channel's earliest and shortest entries (2017) — almost entirely a visual bit rather than a lesson.
+  - The entire spoken content is "we're going to learn how to flange," followed by dragging Ableton's Flanger device onto a track and playing it, then a sign-off joke.
+  - No parameter names, settings, or reasoning are given anywhere in the video; whatever teaching happens is purely visual (watching the device get dragged on and hearing the wet/dry result), which the transcript can't recover.
+  - Re-running the caption fetch returned the identical 83-word transcript, confirming this is the video's actual content, not a transcription failure.
 
 ## Techniques
 - **The Flanger device exists in Ableton and can be dragged directly onto a track's device chain to flange a beat** — no settings, parameters, or reasoning are stated; this is the entirety of the video's spoken instruction.

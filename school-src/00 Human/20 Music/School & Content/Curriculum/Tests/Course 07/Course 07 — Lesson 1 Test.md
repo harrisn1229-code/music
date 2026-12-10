@@ -127,5 +127,8 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q10.** **Why the blues scale works over everything · why the ♭3 isn't wrong · why the form circles**
 > *Rubric (5):* names three consequences, one point each (3) · connects at least two of them back to blues not being functional (2)
-> If the dominant 7th is home rather than tension, three things follow. The blues scale works over all three chords because it isn't derived from any of them — it's imposed over the whole form. The ♭3 against a major 3rd isn't an error because there's no functional grammar being violated, only friction being used deliberately. And the form circles rather than resolving, because a tonic that's already a dominant 7th never fully settles — which is exactly why it needs a turnaround to hand it back to bar 1.
+> **If the dominant 7th is home,** three things follow:
+> **1.** The blues scale works over all three chords because it is imposed on the whole form, not derived from any chord.
+> **2.** ♭3 against a major 3rd isn't an error: no functional grammar is violated, only friction used on purpose.
+> **3.** The form circles rather than resolves, so it needs a turnaround to hand it back to bar 1.
 ## ✅ End of test

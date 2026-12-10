@@ -29,7 +29,9 @@ Per-interval sound/use notes (root A throughout):
 - **Perfect 4th** — "underrated"; it's the top interval of a power chord without the root doubled, but its more interesting function is substituting for the 3rd in a major/minor voicing to build a **sus4** chord (deliberately neither major nor minor).
 - **Augmented 4th / diminished 5th (tritone)** — the maximally dissonant, "evil"-sounding interval, common in metal/rock riffs specifically for the tension it creates; resolves by stepping up to the 5th or down to the 4th.
 - **Perfect 5th** — the power-chord interval, "the backbone of any iconic riff," commonly extended with an octave on top via the pinky.
-- **Minor 6th / Major 6th** — memorization hook: minor 6th shares the minor 3rd's sad color, major 6th shares the major 3rd's happy color. Minor 6th commonly resolves back down into the perfect 5th in rock/metal riffs. **Major 6th over a minor triad is the defining Dorian color tone** — natural minor + major 6th = Dorian, so adding this interval directly onto a minor chord's root produces an instant Dorian character shift.
+- **Minor 6th / Major 6th** — memorization hook: minor 6th shares the minor 3rd's sad color, major 6th shares the major 3rd's happy color.
+  - Minor 6th commonly resolves back down into the perfect 5th in rock/metal riffs.
+  - **Major 6th over a minor triad is the defining Dorian color tone** — natural minor + major 6th = Dorian, so adding this interval directly onto a minor chord's root produces an instant Dorian character shift.
 - **Minor 7th / Major 7th** — mainly heard stacked onto minor/major triads to form minor-7 and major-7 ("jazz") chords, giving a noticeably more sophisticated sound than the plain triads.
 
 No production/gear content.

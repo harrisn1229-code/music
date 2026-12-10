@@ -19,7 +19,9 @@ briefed: backlog
 
 ## Synopsis
 
-A head-to-head "beat flip" challenge between **loner** (the uploader) and **@theloopholeco**: each producer gets three tries to pick a sample from a website that pulls randomly-generated clips off YouTube (skip a pick and it's gone for good), then has a fixed window (framed as 30 minutes, edited down to ~9) to flip whatever they land on into a beat, with the audience voting a winner in the comments. It's an entertainment/challenge format, not a tutorial — there's a lot of on-camera reacting and very little stated process. The auto-captions are music-heavy and thin (481 words over ~9 minutes) with no plugin names, DAW callouts, or settings audible in the transcript — **flagging low confidence/low extractable content** rather than guessing at what isn't there.
+- A head-to-head "beat flip" challenge between **loner** (the uploader) and **@theloopholeco**: each producer gets three tries to pick a sample from a website that pulls randomly-generated clips off YouTube (skip a pick and it's gone for good), then has a fixed window (framed as 30 minutes, edited down to ~9) to flip whatever they land on into a beat, with the audience voting a winner in the comments.
+  - It's an entertainment/challenge format, not a tutorial — there's a lot of on-camera reacting and very little stated process.
+  - The auto-captions are music-heavy and thin (481 words over ~9 minutes) with no plugin names, DAW callouts, or settings audible in the transcript — **flagging low confidence/low extractable content** rather than guessing at what isn't there.
 
 ## What's shown (loosely, no settings given)
 

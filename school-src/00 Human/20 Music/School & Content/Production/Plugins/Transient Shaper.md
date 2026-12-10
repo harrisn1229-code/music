@@ -34,7 +34,12 @@ Used before or in parallel with compression, since it directly reshapes transien
 
 ## Techniques
 
-- **Owned best-match for a Sonnox Oxford Envolution transient designer sitting on a percussion aux bus — push Attack noticeably up, trim Sustain down slightly, then blend only a small amount of the processed signal back in rather than running fully wet.** Praised specifically for "really, really good sensitivity, a really good threshold" for grabbing internal transients "a little bit better than some of the other ones can," plus independent sustain control — language that matches this note's own **Mode/Sensitivity** parameter directly. Pushed "a little bit over the top," it "adds a nice amount of attack" while cutting sustain, but reads "a little bit process sounding" at full strength — the fix was mixing in "just a tiny bit" of the processed signal (parallel-blend the transient shaper itself, not just insert it straight). *(General starting point: Attack pushed up noticeably, Sustain trimmed down slightly, then Mix/blend brought back to roughly 15–25% rather than fully wet.)* → [[3 Drums Bus|Drums Bus]], [[TRANSIENT Slot]], [[Compression Staging]], [[Parallel Processing]] — Mix with the Masters (Alan Meyerson), [[Adding impact to percussions with Alan Meyerson]]
+- **Owned best-match for a Sonnox Oxford Envolution transient designer sitting on a percussion aux bus — push Attack noticeably up, trim Sustain down slightly, then blend only a small amount of the processed signal back in rather than running fully wet.**
+  - Praised specifically for "really, really good sensitivity, a really good threshold" for grabbing internal transients "a little bit better than some of the other ones can," plus independent sustain control — language that matches this note's own **Mode/Sensitivity** parameter directly.
+  - Pushed "a little bit over the top," it "adds a nice amount of attack" while cutting sustain, but reads "a little bit process sounding" at full strength
+  - The fix was mixing in "just a tiny bit" of the processed signal (parallel-blend the transient shaper itself, not just insert it straight).
+  - *(General starting point: Attack pushed up noticeably, Sustain trimmed down slightly, then Mix/blend brought back to roughly 15–25% rather than fully wet.)*
+  - → [[3 Drums Bus|Drums Bus]], [[TRANSIENT Slot]], [[Compression Staging]], [[Parallel Processing]] — Mix with the Masters (Alan Meyerson), [[Adding impact to percussions with Alan Meyerson]]
 
 ## Key Parameters
 

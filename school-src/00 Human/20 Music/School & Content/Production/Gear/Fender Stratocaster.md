@@ -32,20 +32,31 @@ Into the pedalboard ([[Wah Pedal]] → [[Big Muff Pi]] / [[Boss DS-2]] → [[Lin
 ## Manual
 
 - 📄 [[00 Human/20 Music/School & Content/Production/Manuals/Fender Stratocaster.pdf|Local PDF — Fender Electric Guitars Owner's Manual]] · [Official manual](https://www.fmicassets.com/Damroot/Original/10001/leg_gtr_2013_Fender_Electric_Guitars_Owners_Manual_(English).pdf)
-- 📄 [[00 Human/20 Music/School & Content/Production/Manuals/Fender Stratocaster (American Deluxe Tutorial).pdf|American Deluxe Strat Plus tutorial]] · [source](https://www.fmicassets.com/Damroot/Original/10001/leg_gtr_2014_Am_Dlx_Strat_Plus_Tutorial.pdf) — closest model-specific doc to the "likely American Deluxe" guess in the header above; confirm exact model from the neck plate to be sure this is the right variant.
+- 📄 [[00 Human/20 Music/School & Content/Production/Manuals/Fender Stratocaster (American Deluxe Tutorial).pdf|American Deluxe Strat Plus tutorial]] · [source](https://www.fmicassets.com/Damroot/Original/10001/leg_gtr_2014_Am_Dlx_Strat_Plus_Tutorial.pdf) — closest model-specific doc to the "likely American Deluxe" guess in the header above
+  - Confirm exact model from the neck plate to be sure this is the right variant.
 
 **High-level points** (the mental model, not a feature list):
 - Fender ships one universal electric-guitar owner's manual (no per-model booklet for the Strat itself) — model-specific detail lives in the "Specs" tab on fender.com and the parts/service manuals, not a printed manual.
 - Every Strat leaves the factory hand-adjusted to Fender's factory setup spec — string height, relief, and intonation are all interrelated, so change one and expect to recheck the others.
-- **Truss rod** counteracts string tension by bowing the neck; too much forward relief (concave, "bowed away from strings") needs the rod tightened (clockwise), too little relief / back-bow (convex) needs it loosened (counterclockwise). Check with a capo at fret 1 + fretting the low E at the last fret, then measure the gap at the 8th fret.
-- **Intonation** is set per-string at the bridge saddles, front-to-back, using the string's own gauge as the spacing reference between adjacent saddles (the manual gives an exact worked example: measure 1st string nut-to-saddle-center, then offset the 2nd saddle back by that string's gauge, and so on) — this is the step most bedroom players skip and then wonder why chords go out of tune up the neck.
-- **Pickup height** is set per-pickup by ear/feel, not a fixed number — closer to the strings = louder and more midrange bite but more risk of magnetic pull dulling sustain (especially on the low E/high E), farther = cleaner/quieter. Adjust with the 5-way selector in each pickup's own position so you're only hearing that pickup.
+- **Truss rod**
+  - Counteracts string tension by bowing the neck; too much forward relief (concave, "bowed away from strings") needs the rod tightened (clockwise), too little relief / back-bow (convex) needs it loosened (counterclockwise).
+  - Check with a capo at fret 1 + fretting the low E at the last fret, then measure the gap at the 8th fret.
+- **Intonation**
+  - Is set per-string at the bridge saddles, front-to-back, using the string's own gauge as the spacing reference between adjacent saddles (the manual gives an exact worked example: measure 1st string nut-to-saddle-center, then offset the 2nd saddle back by that string's gauge, and so on)
+  - This is the step most bedroom players skip and then wonder why chords go out of tune up the neck.
+- **Pickup height**
+  - Is set per-pickup by ear/feel, not a fixed number — closer to the strings = louder and more midrange bite but more risk of magnetic pull dulling sustain (especially on the low E/high E), farther = cleaner/quieter.
+  - Adjust with the 5-way selector in each pickup's own position so you're only hearing that pickup.
 - **String height (action)** is personal-preference-driven — the manual's own reference point is ~4/64" at the 12th fret on the low E (12th-fret radius gauge method), treble side lower — but tone/feel tradeoffs (buzz vs. stiffness) matter more than hitting a spec number.
 - Body/neck wood and finish shift slightly with humidity/temperature over the guitar's life — a setup that felt right at purchase can drift and is worth rechecking seasonally, not a sign anything is "broken."
 
 ## Techniques
 
-- **This is the exact guitar demonstrated in a from-scratch 60s/70s psych-rock sample-flip build** — a Stratocaster was confirmed as the historically-accurate choice (commonly used by the Beatles, Pink Floyd, etc. on psych-rock records) before the video's producer reached for the real instrument they own. Full recipe: amp sim ("British Guitar A1" model, Drive-voiced, "Wide Large" cab, built-in reverb OFF) → vibrato pedal (called out as *more* important than the amp for the psychedelic character) → ADT for width (Waves Real ADT — a guitar use case for ADT, see [[Artificial Double Tracking (ADT)]]) → Abbey Road Chambers reverb → tape delay → compressor → vintage-mic emulation (Waves King's Microphones, compensating for period mic quality) → EQ (cut lows, boost highs) → hard-pan to one side, collapsed almost to mono. Full chain note: [[Beatles Psych-Rock Sample Chain]]. → [[Modulation]], [[Reverb]], [[Delay]], [[EQ]], [[Width and Stereo]] — loner, [these 1960's production secrets will change the way you make samples!?](https://www.youtube.com/watch?v=Ngz_fZraTP4)
+- **This is the exact guitar demonstrated in a from-scratch 60s/70s psych-rock sample-flip build**
+  - a Stratocaster was confirmed as the historically-accurate choice (commonly used by the Beatles, Pink Floyd, etc. on psych-rock records) before the video's producer reached for the real instrument they own.
+  - Full recipe: amp sim ("British Guitar A1" model, Drive-voiced, "Wide Large" cab, built-in reverb OFF) → vibrato pedal (called out as *more* important than the amp for the psychedelic character) → ADT for width (Waves Real ADT — a guitar use case for ADT, see [[Artificial Double Tracking (ADT)]]) → Abbey Road Chambers reverb → tape delay → compressor → vintage-mic emulation (Waves King's Microphones, compensating for period mic quality) → EQ (cut lows, boost highs) → hard-pan to one side, collapsed almost to mono.
+  - Full chain note: [[Beatles Psych-Rock Sample Chain]].
+  - → [[Modulation]], [[Reverb]], [[Delay]], [[EQ]], [[Width and Stereo]] — loner, [these 1960's production secrets will change the way you make samples!?](https://www.youtube.com/watch?v=Ngz_fZraTP4)
 
 ## Key Parameters
 

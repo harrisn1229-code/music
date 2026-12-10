@@ -12,11 +12,22 @@ lesson: 3
 **Q.** A transition sounds stitched together. Why is reaching for a riser the wrong first move?
 
 > [!question]- Answer
-> Because it papers over a transition that doesn't work. An analysis of ~100 reference tracks found most weren't leaning on reverse cymbals, swooshes or snare rolls at all — those are icing once parts already connect. The real technique happens earlier: **automating existing devices** (filters, detune, sends, wet/dry) *across* the section so one part flows into the next. Three shapes: a **micro drop** (instant filter wet/dry snap plus a gradual percussion sweep), a **macro drop** (max-contrast section change via kick filtering, bass removal, slight detune, timbre shift), and a **wet/dry drop** (send automation contrasting wet-vs-dry and wide-vs-mono instead of tone).
+> **A riser papers over a transition that doesn't work.**
+>
+> Analysis of ~100 reference tracks: most didn't lean on reverse cymbals, swooshes or snare rolls. Those are icing once parts already connect.
+>
+> The real technique is **automating existing devices** (filters, detune, sends, wet/dry) *across* the section so one part flows into the next.
+>
+> **Micro drop** — instant filter wet/dry snap plus a gradual percussion sweep.
+>
+> **Macro drop** — max-contrast change: kick filtering, bass removal, slight detune, timbre shift.
+>
+> **Wet/dry drop** — send automation contrasting wet vs dry and wide vs mono, instead of tone.
 
 ## Why it matters
 
-It relocates the transition from an inserted object to a property of the two sections. Also worth mining your own elements — a bassline repurposed as a sweep — before importing a sample.
+- The transition becomes a property of the two sections, not an inserted object.
+- Mine your own elements first (a bassline repurposed as a sweep) before importing a sample.
 
 ## Drill
 

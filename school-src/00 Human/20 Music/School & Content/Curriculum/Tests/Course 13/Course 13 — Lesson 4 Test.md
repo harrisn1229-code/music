@@ -127,7 +127,11 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q8.** **Because a filter can attenuate a partial but can't move one to a non-integer position**
 > *Rubric (5):* says a subtractive oscillator's partials are harmonic by construction — all integer multiples of the fundamental (2) · says a filter can only attenuate or pass what's already there (1) · says getting a bell requires partials at non-integer positions, which no amount of filtering can create or relocate (2)
-> The limitation isn't about quality or effort, it's about what's available to work with. A saw or a square contains a great many partials, but every one of them sits at an exact whole-number multiple of the fundamental — that's what makes the waveform periodic and pitched in the first place. A filter's entire vocabulary is "let this through, take this away", so whatever it does, the surviving partials are still at integer positions. A bell's overtones are not; they fall between the harmonics at ratios that no periodic waveform contains. So there is nothing to uncover and nothing to bend into place. FM gets there because it doesn't filter anything — it generates new sidebands at positions the ratio decides, and non-integer ratios put them exactly where a bell's are.
+> **Not about quality or effort,** but about what is available.
+> **A saw or square** has many partials, all at exact whole-number multiples of the fundamental. That is what makes it periodic and pitched.
+> **A filter** only lets through or takes away, so the survivors are still at integer positions.
+> **A bell's overtones** fall between the harmonics, at ratios no periodic waveform contains. Nothing to uncover, nothing to bend into place.
+> **FM gets there** because it filters nothing. It generates sidebands where the ratio puts them, and non-integer ratios put them where a bell's are.
 >
 > **Q9.** **Chops audio into grains of roughly 1 to 100 ms and replays them — position, size, density and pitch**
 > Each grain is short enough that it reads as texture rather than as a fragment of the source.
@@ -137,6 +141,10 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q11.** **As a resampling target — print something, granulate it, print again**
 > *Rubric (5):* names resampling as the best use rather than glitch effects (2) · describes the loop of bouncing a source, granulating it, and printing the result (2) · says the decoupling is what makes the wider uses possible — texture, pads, extreme stretching, clouds from a very short source (1)
-> Treating granular as an effect you put on something misses that it's a way of turning material you already have into material you don't. The workflow is a loop: bounce something — a chord, a vocal phrase, half a second of a bounce you'd otherwise throw away — load it in, and use position, grain size and density to find what's inside it. A 5 ms grain, a 40 ms grain and a 150 ms grain on the same source give three genuinely different instruments, because at those lengths you're hearing a buzzy pitch produced by the grain rate itself, a smooth texture, and recognisable fragments of the source respectively. Then print the result and treat it as a new source, either to play or to granulate again. What makes all of it work is the decoupling: because position and pitch are independent, you can sit still inside a sound and explore it, rather than being carried through it at whatever rate the recording was made.
+> **Granular is a way to turn material you have into material you don't,** not an effect.
+> **The loop:** bounce something (a chord, a vocal phrase, half a second of discarded audio), load it, and use position, grain size and density to explore it.
+> **Same source, three instruments:** 5 ms is a buzzy pitch from the grain rate, 40 ms a smooth texture, 150 ms recognisable fragments.
+> **Then print it** and treat the file as a new source, to play or granulate again.
+> **Why it works:** position and pitch are independent, so you can sit still inside a sound instead of being carried through it.
 
 ## ✅ End of test

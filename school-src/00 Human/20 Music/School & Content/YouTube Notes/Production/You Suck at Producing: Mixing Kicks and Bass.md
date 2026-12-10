@@ -19,7 +19,8 @@ briefed: backlog
 📺 [Watch on YouTube](https://www.youtube.com/watch?v=MSyMma9M6AA)
 
 ## Synopsis
-A tight, practical mixing lesson wrapped in the channel's signature crude-comedy framing ("who gets to be on top" standing in for "who owns the sub"). The actual content is a clean, complete example of diagnosing and fixing a kick/bass frequency clash: find where each element's fundamental actually peaks using an EQ's analyzer view, decide which one gets to keep the sub, high-pass the other, and — the video's most useful real-world wrinkle — recognize when high-passing the kick has gutted its punch and swap in a different kick sample rather than continuing to EQ a lost cause.
+- A tight, practical mixing lesson wrapped in the channel's signature crude-comedy framing ("who gets to be on top" standing in for "who owns the sub").
+  - The actual content is a clean, complete example of diagnosing and fixing a kick/bass frequency clash: find where each element's fundamental actually peaks using an EQ's analyzer view, decide which one gets to keep the sub, high-pass the other, and — the video's most useful real-world wrinkle — recognize when high-passing the kick has gutted its punch and swap in a different kick sample rather than continuing to EQ a lost cause.
 
 ## Techniques
 - **Find each element's actual resonant frequency with an EQ's analyzer/spectrum view before touching any knobs** — add an EQ Eight to both the kick and the bass, open the frequency-spectrum display on each, play them together, and visually + audibly identify where each one's energy is actually concentrated rather than guessing. In the video's example, both the kick and the bass turn out to peak at the same ~55 Hz, with the kick carrying a secondary overtone bump around ~120 Hz.

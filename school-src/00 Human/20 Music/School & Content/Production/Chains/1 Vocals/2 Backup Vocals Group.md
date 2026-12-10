@@ -36,7 +36,8 @@ Carve → glue harder than the main group → widen slightly → duck under the 
 - **Why:** Automatic priority — backups bloom in the gaps and tuck when the lead speaks.
 
 ## Send FX
-- Backups feed the **same shared vocal send bank** as the mains (dialed on [[2 Main Vocal Group|Main Vocal Group]]) — one delay/reverb space for every vocal lane. Backups typically run the delay **hotter** than the lead (throws + wetter tails are on-brand), sidechain-ducked to the lead → [[Sidechaining]].
+- Backups feed the **same shared vocal send bank** as the mains (dialed on [[2 Main Vocal Group|Main Vocal Group]]) — one delay/reverb space for every vocal lane.
+  - Backups typically run the delay **hotter** than the lead (throws + wetter tails are on-brand), sidechain-ducked to the lead → [[Sidechaining]].
 - **Ad-lib word throws are inserts, not sends** — a dedicated throw track (loud [[EchoBoy]], high-end cut, subdivision), per [[1 Backup Vocal Track|Backup Vocal Track]] §6. Cohesion → shared group send · moment → insert.
 
 ## Variations
@@ -45,5 +46,12 @@ Carve → glue harder than the main group → widen slightly → duck under the 
 
 ## From videos
 
-- **De-ess doubles noticeably harder than the lead — the ear can't discern multiple simultaneous S sounds unless they land out of time — and repurpose a redundant double (EQ out the low end, compress hard) into a distinct "breathy" high-frequency lift instead of muting it.** Tony Maserati, on K.Flay's "Dreamers": two main doubles carry body, a repurposed third carries breathy energy. Vary the blend section-to-section (a phrase before the chorus, or the end of a chorus) rather than repeating the same treatment every time, specifically to hold listener attention. → [[De-essing]], [[RX De-ess]], [[Vocal Stacks and Ad-libs]], [[Layering and Stacking]] — Tony Maserati (Mix with the Masters), [[Background Vocals  - Tony Maserati]]
-- **The Disclosure stack-bus chain** — per track: Tube-Tech-style EQ (lows out) + de-esser; on the GROUP: **overdrive (saturate in) → stereo 1176 (LA-3A auditioned for group vocals, passed) → EQ → [[Decapitator]] → de-ess AGAIN** ("a lot of S's as a group"). De-ess before AND after the group color — Disclosure, [Remix Stems Stream](https://youtu.be/IOSPhXcXT_8) → [[Compression Staging]]
+- **De-ess doubles noticeably harder than the lead — the ear can't discern multiple simultaneous S sounds unless they land out of time — and repurpose a redundant double (EQ out the low end, compress hard) into a distinct "breathy" high-frequency lift instead of muting it.**
+  - Tony Maserati, on K.Flay's "Dreamers": two main doubles carry body, a repurposed third carries breathy energy.
+  - Vary the blend section-to-section (a phrase before the chorus, or the end of a chorus) rather than repeating the same treatment every time, specifically to hold listener attention.
+  - → [[De-essing]], [[RX De-ess]], [[Vocal Stacks and Ad-libs]], [[Layering and Stacking]] — Tony Maserati (Mix with the Masters), [[Background Vocals  - Tony Maserati]]
+- **The Disclosure stack-bus chain**
+  - Per track: Tube-Tech-style EQ (lows out) + de-esser
+  - On the GROUP: **overdrive (saturate in) → stereo 1176 (LA-3A auditioned for group vocals, passed) → EQ → [[Decapitator]] → de-ess AGAIN** ("a lot of S's as a group").
+  - De-ess before AND after the group color — Disclosure, [Remix Stems Stream](https://youtu.be/IOSPhXcXT_8)
+  - → [[Compression Staging]]

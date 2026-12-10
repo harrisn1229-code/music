@@ -38,10 +38,19 @@ Intros, breakdowns, and post-chorus moments where the vocal exits: open the bed'
 
 ## Drum lanes in this slot (from books)
 
-- **This is the drum kit's boxiness slot.** Toms: cut **300–800 Hz** to remove boxiness (sweep a narrow boost through the range to find the honk, then flip to a 3–5 dB cut — *general starting point, the source gives ranges only*). Snare body/"umph" shelf **200–300 Hz** lands on this slot's bottom edge, and the drum-bus mud cut on [[2 Drums Group]] (250–400 Hz) sits right here too — so the tom boxiness cut and the kit mud cut are the same move at two scales. → [[EQ]], [[Masking and Carving]], [[Snare Design]] — Whipped Cream Sounds, [[Drum Mixing EQ Guide - Enrichment|Drum Mixing EQ Guide]]
+- **This is the drum kit's boxiness slot.**
+  - Toms: cut **300–800 Hz** to remove boxiness (sweep a narrow boost through the range to find the honk, then flip to a 3–5 dB cut — *general starting point, the source gives ranges only*).
+  - Snare body/"umph" shelf **200–300 Hz** lands on this slot's bottom edge, and the drum-bus mud cut on [[2 Drums Group]] (250–400 Hz) sits right here too — so the tom boxiness cut and the kit mud cut are the same move at two scales.
+  - → [[EQ]], [[Masking and Carving]], [[Snare Design]] — Whipped Cream Sounds, [[Drum Mixing EQ Guide - Enrichment|Drum Mixing EQ Guide]]
 
 ## Bass tone lanes in this slot (from videos)
 
-- **"Honky the dwarf" — ~500 Hz nasal quality; "Muddy the dwarf" — ~250 Hz mush sits on this slot's bottom edge.** Cut Honky (a 500 Hz slider, or a bass's own contour switch as a workaround when there's no dedicated 500 Hz control) to fix a persistent nasal tone; boost it deliberately (Honky's alter-ego is Growly) plus switch to the neck pickup to chase Steve Harris's snarl on Iron Maiden's "Power Slave." Muddy is a genuine two-way control here, not just a cut — thin tones can take more mud added back in for fullness; John McVie's "Rhiannon" tone lives on the balance point between too much (muddy) and too little (hollow). Full breakdown: [[Bass EQ Frequency Zones — The Five Dwarves]]. → [[EQ]], [[BASS Slot]] — BassBuzz, [[How to Get the PERFECT Bass Tone]]
+- **"Honky the dwarf" — ~500 Hz nasal quality; "Muddy the dwarf" — ~250 Hz mush sits on this slot's bottom edge.**
+  - Cut Honky (a 500 Hz slider, or a bass's own contour switch as a workaround when there's no dedicated 500 Hz control) to fix a persistent nasal tone
+  - Boost it deliberately (Honky's alter-ego is Growly) plus switch to the neck pickup to chase Steve Harris's snarl on Iron Maiden's "Power Slave." Muddy is a genuine two-way control here, not just a cut
+  - Thin tones can take more mud added back in for fullness
+  - John McVie's "Rhiannon" tone lives on the balance point between too much (muddy) and too little (hollow).
+  - Full breakdown: [[Bass EQ Frequency Zones — The Five Dwarves]].
+  - → [[EQ]], [[BASS Slot]] — BassBuzz, [[How to Get the PERFECT Bass Tone]]
 
 *Neighbors: [[BASS Slot]] below · [[MIDS Slot]] above. Index: [[Sound Palette]].*

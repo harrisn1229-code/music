@@ -33,7 +33,10 @@ Sits before the instrument in a MIDI chain, generating the notes the instrument 
 
 ## Techniques
 
-- **"Multi-textural" hi-hat/stab via a chain selector of Chord presets** — build a rack containing many Chord Generator instances, each set to a different chord-type preset, chosen through a chain selector (a "chord selector"), with the Strum parameter (limited to roughly ±50) and Tension/Crescendo also macro-mappable — strumming an otherwise plain hi-hat or stab sample through this gives it an expressive, multi-note "flare." The same rack repurposes directly as a "snare enhancer" by applying the identical chain-selector-of-chord-presets trick to a different drum role. → [[Randomized Rack Design]] — dnksaus, [the last drum kit you'll build](https://www.youtube.com/watch?v=VfOPVl0tzCE)
+- **"Multi-textural" hi-hat/stab via a chain selector of Chord presets**
+  - Build a rack containing many Chord Generator instances, each set to a different chord-type preset, chosen through a chain selector (a "chord selector"), with the Strum parameter (limited to roughly ±50) and Tension/Crescendo also macro-mappable
+  - Strumming an otherwise plain hi-hat or stab sample through this gives it an expressive, multi-note "flare." The same rack repurposes directly as a "snare enhancer" by applying the identical chain-selector-of-chord-presets trick to a different drum role.
+  - → [[Randomized Rack Design]] — dnksaus, [the last drum kit you'll build](https://www.youtube.com/watch?v=VfOPVl0tzCE)
 
 ## Key Parameters
 

@@ -156,7 +156,10 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q3.** **A filter can only remove harmonics the oscillator generated**
 > *Rubric (5):* states the corollary correctly — subtraction can't add content (1) · draws the consequence that patches start from saws, since the richest waveform gives the filter the most to work with (2) · draws the consequence that FM had to exist, because escaping the limit requires generating content rather than removing it (2)
-> The corollary is the most load-bearing sentence in the course, because it converts a whole class of problems from mysterious to obvious. Two things follow from it directly. The first is a workflow habit: initialize a patch on a saw rather than a sine, because a saw hands the filter a dense spectrum to carve and a sine hands it nothing. Every bright, aggressive or evolving subtractive sound is a subtraction from something that was already richer than the result. The second is historical and conceptual: if the only operation available is removal, then the ceiling on a subtractive synth is whatever its oscillators can produce, and its oscillators are harmonic by construction. FM exists because that ceiling is real, and it works by generating sidebands instead of removing partials — a different operation, not a better filter.
+> **The corollary** is the most load-bearing sentence in the course: it turns a class of problems from mysterious to obvious. Two consequences:
+> **1. Workflow:** initialise a patch on a saw, not a sine. A saw hands the filter a dense spectrum to carve; a sine hands it nothing. Every bright, aggressive or evolving subtractive sound is a subtraction from something richer.
+> **2. Ceiling:** if removal is the only operation, a subtractive synth is limited to what its oscillators produce, and those are harmonic by construction.
+> **FM exists because that ceiling is real.** It generates sidebands instead of removing partials: a different operation, not a better filter.
 >
 > **Q4.** **Sustain is the only level · attack, decay and release are times**
 > Decay measures the fall from the attack peak down to the sustain level. It sets how long the fall takes, not how far. How far is sustain's job.
@@ -194,13 +197,22 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q16.** **Non-integer ratios put sidebands between the harmonics — a filter can't relocate a partial**
 > *Rubric (5):* says the carrier-to-modulator ratio sets where FM's sidebands land (1) · says integer ratios give harmonic results and non-integer ratios give inharmonic ones the ear can't fuse into a pitch (2) · says a bell is physically inharmonic, and that a filter can only attenuate existing partials rather than move one to a non-integer position (2)
-> Start with what a bell is. Struck metal vibrates in modes that don't line up as whole-number multiples of a fundamental, so its overtones sit between the harmonics and the ear never quite fuses them into a single clear pitch. That unfused quality is what "metallic" means. FM reaches it because the carrier-to-modulator ratio decides where the sidebands fall: set an integer ratio and they land on harmonics, giving pitched sounds like basses and electric pianos; set something like 1:1.41 and they land between, which is exactly the bell's arrangement. Subtractive can't follow because both of its operations are wrong for the job. Its oscillators produce harmonic partials by construction — that's what makes them periodic — and its filter can only make an existing partial quieter or louder. Nothing in the chain can put energy at a non-integer position, so the target is outside the method rather than merely difficult within it.
+> **A bell:** struck metal vibrates in modes that aren't whole-number multiples of a fundamental. The overtones sit between the harmonics and the ear never fuses them into one pitch. That is "metallic".
+> **FM reaches it:** the carrier-to-modulator ratio decides where sidebands fall. An integer ratio lands them on harmonics (basses, electric pianos). Something like 1:1.41 lands them between, which is the bell's arrangement.
+> **Subtractive can't:** its oscillators are harmonic by construction, and its filter can only make existing partials quieter or louder.
+> **So** the target is outside the method, not just difficult within it.
 >
 > **Q17.** **Audio chopped into 1 to 100 ms grains and replayed — position and pitch are decoupled**
 > The four controls are position, size, density and pitch. The decoupling means you can freeze a moment indefinitely or stretch enormously without transposing.
 >
 > **Q18.** **Granulate something you already have, then print the result and treat it as a new source**
 > *Rubric (5):* describes loading an existing bounce or recording rather than hunting for a sample (1) · uses grain size, position and density to find different material inside it — very short grains produce tone from the grain rate, longer ones keep the source's identity (2) · describes printing the result and re-granulating it, so the method compounds rather than being a one-off effect (2)
-> The move is to stop looking for the texture and make it out of something at hand. Bounce a source — a chord you wrote, a vocal phrase, half a second of a take you were going to delete — and load it in. Then explore rather than process: hold the position still and sweep grain size, and the same half-second gives you three unrelated instruments, because at 5 ms you're hearing a buzzy pitch generated by the grain rate itself, at 40 ms you're hearing a smooth texture, and at 150 ms you're hearing recognisable fragments of the source. Grain size is the character control: very short grains stop sounding like the source at all, and longer ones keep its identity. Density decides whether it's a cloud or a stutter, and spray is what stops high density reading as a periodic buzz. When something works, print it. That printed file is now a source with no relationship to anything in a library, and it can be granulated again — which is why this scales. Each pass moves further from the origin, so the method is a way of generating material indefinitely rather than an effect you apply once.
+> **Stop looking for the texture; make it from something at hand.** Bounce a source (a chord you wrote, a vocal phrase, half a second of a deleted take) and load it in.
+> **Explore, don't process:** hold the position still and sweep grain size. One half-second gives three instruments:
+> **5 ms:** a buzzy pitch from the grain rate itself.
+> **40 ms:** a smooth texture.
+> **150 ms:** recognisable fragments of the source.
+> **Grain size is the character control.** Density decides cloud or stutter; spray stops high density reading as a periodic buzz.
+> **When something works, print it.** The printed file is a new source, and it can be granulated again. Each pass moves further from the origin, so the method generates material indefinitely.
 
 ## ✅ End of test

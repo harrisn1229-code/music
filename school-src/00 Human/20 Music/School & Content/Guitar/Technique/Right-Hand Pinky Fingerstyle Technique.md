@@ -62,7 +62,13 @@ In Jared's own "Georgia on My Mind" solo-guitar arrangement, several early passa
 
 ## Related
 
-[[Fingerstyle Thumb Independence]] (adjacent picking-hand independence skill — thumb vs. fingers rather than finger vs. finger) · [[Travis Picking Patterns]] (adjacent named picking-hand pattern vocabulary, same channel) · [[Classical Guitar Expression & Muting]] (same channel, adjacent right-hand execution technique) · [[Guitar Nail Care]] (nail angle/shape tuning referenced in exercise 3) · [[Chord Melody Arranging]] (exercise 9's chord-inversions-over-a-pedal-tone is a chord-melody building block) · [[Hybrid Picking Exercises]] (same channel, same "planting" concept taught for pick+fingers instead of pure fingerstyle — this note's exercises 1–2 calibration and exercise 5 full-plant/sequential-plant contrast are the direct fingerstyle counterpart) · [[Song Practice]]
+- [[Fingerstyle Thumb Independence]] (adjacent picking-hand independence skill — thumb vs. fingers rather than finger vs. finger)
+- [[Travis Picking Patterns]] (adjacent named picking-hand pattern vocabulary, same channel)
+- [[Classical Guitar Expression & Muting]] (same channel, adjacent right-hand execution technique)
+- [[Guitar Nail Care]] (nail angle/shape tuning referenced in exercise 3)
+- [[Chord Melody Arranging]] (exercise 9's chord-inversions-over-a-pedal-tone is a chord-melody building block)
+- [[Hybrid Picking Exercises]] (same channel, same "planting" concept taught for pick+fingers instead of pure fingerstyle — this note's exercises 1–2 calibration and exercise 5 full-plant/sequential-plant contrast are the direct fingerstyle counterpart)
+- [[Song Practice]]
 
 ## From videos
 

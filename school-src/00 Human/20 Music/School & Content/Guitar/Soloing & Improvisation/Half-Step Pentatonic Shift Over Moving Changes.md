@@ -7,19 +7,29 @@ source: Jens Larsen (music_enrich 2026-08-11)
 
 # Half-Step Pentatonic Shift Over Moving Changes
 
-A lighter-weight sibling to [[Single-Note Pentatonic Substitutions Over Changes]] — that page swaps one note within a static pentatonic box as the chord changes; this page instead **slides the whole box (or arpeggio shape) up a half step**, timed to land exactly when the harmony itself moves up a half step. Worked over the [[🎵 TADD DAMERON - Lady Bird|Lady Bird]] changes, where — per Jens Larsen — "a lot of the harmony tends to move up" a half step repeatedly through the form, which is what makes the device recur so often in this particular tune.
+**What it is** — slide the **whole pentatonic box (or arpeggio shape) up a half step**, timed to land exactly when the harmony moves up a half step.
+- Lighter sibling of [[Single-Note Pentatonic Substitutions Over Changes]], which swaps one note in a static box.
+- **Worked over** [[🎵 TADD DAMERON - Lady Bird|Lady Bird]], where per Jens Larsen "a lot of the harmony tends to move up" a half step, so the device recurs.
 
 ## The core move: pick the "color" pentatonic specifically because its relative sits one fret from where you're headed
 
-Over Cmaj7, **E minor pentatonic** is a common "10th line" color choice (built off the major 7th's — or more precisely a third above the root's — relative minor). The reason it's chosen *here*, specifically, isn't just that it sounds good over the tonic: its relative, **F minor pentatonic**, sits exactly a half step up on the fretboard — which happens to be the next chord (Fm7). So the same movable pentatonic shape just slides one fret when the chord changes; there's no new box to learn, no arpeggio to switch to mid-phrase. The line keeps moving in **its own logic** (a half step up) rather than tracking the chord change note-for-note, which reads as a mild counterpoint against the bass — it doesn't sound like the melody is "just laying there" restating the harmony.
+**Pentatonic shift over Cmaj7 → Fm7**
+- Over Cmaj7, **E minor pentatonic** is a common "10th line" colour (built a third above the root).
+- Its relative-position partner **F minor pentatonic** sits exactly **one fret up** — and the next chord is Fm7.
+- So the same movable shape slides one fret on the change: no new box, no arpeggio switch.
+- The line follows its own logic (a half step up), not the chord note for note. It reads as mild counterpoint to the bass, not "just laying there" restating the harmony.
 
 ## Generalizes beyond pentatonic boxes: half-step-planed arpeggios
 
-The same device shows up in the source video as a **half-step-up arpeggio plane**, not just a pentatonic shift: over a B♭7-to-Cmaj7 move, playing a **D♭ major 7 arpeggio** (a half step above the target Cmaj7) resolves down cleanly onto the real chord. The stated mental model matters: even while playing notes that spell a D♭maj7 shape over a chord that isn't D♭, the player is still *hearing/tracking the real underlying chord* the whole time — the half-step-up shape is a **melodic observation** (an interval relationship that happens to produce good target notes), not a conscious reharmonization. This distinction is worth keeping explicit: you're not "thinking in D♭," you're borrowing D♭'s shape as a source of notes that resolve well.
+**Same device as a half-step-up arpeggio plane**
+- Over **B♭7 → Cmaj7**, play a **D♭maj7 arpeggio** (a half step above the target). It resolves down onto the real chord.
+- **Mental model** — you still hear the real chord. The D♭ shape is a **melodic observation** (an interval relationship that yields good targets), not a reharmonisation. You are not "thinking in D♭".
 
 ## Why the underlying pentatonic/arpeggio choice works: shared chord tones, not coincidence
 
-The reason the "10th line" pentatonic (built a third above the chord) sits comfortably over the tonic chord in the first place is ordinary chord-scale overlap — see [[Single-Note Pentatonic Substitutions Over Changes]] for the same logic worked from the opposite direction (starting from the tonic's own pentatonic and adding one note per chord change, rather than starting from a related pentatonic and shifting the whole thing). The half-step-shift device here is really a special case: it only works cleanly when the *next* chord happens to sit a half step above the *current* color choice's relative — so identifying which pentatonic/arpeggio has that lucky half-step relationship to the next chord is the actual skill, not a fixed formula that applies everywhere.
+**Why the "10th line" pentatonic fits the tonic** — ordinary chord-scale overlap. [[Single-Note Pentatonic Substitutions Over Changes]] works the same logic from the other direction (start from the tonic's pentatonic, add one note per change).
+- The shift only works cleanly when the *next* chord sits a half step above the current colour's relative.
+- The skill is spotting which pentatonic or arpeggio has that lucky half-step relationship to the next chord. It is not a fixed formula.
 
 ## Caution: don't lean on it as a crutch
 

@@ -12,11 +12,16 @@ lesson: 2
 **Q.** Why voice pads as sus2/sus4/add9 rather than plain triads under a vocal? And what does a topline landing on the 9th add?
 
 > [!question]- Answer
-> Sus and add9 voicings **remove or blur the 3rd** — the note defining major or minor — so the pad stops colliding with the topline and lets the vocal define the harmony. A **topline on the 9th** adds colour without changing function: the 9th isn't in the triad, so it sounds open and floating rather than settled.
+> Sus and add9 **remove or blur the 3rd** (the note defining major or minor).
+>
+> The pad stops colliding with the topline and lets the vocal define the harmony.
+>
+> A **topline on the 9th** adds colour without changing function: the 9th isn't in the triad, so it sounds open and floating.
 
 ## Why it matters
 
-Both blank. These are the two voicing decisions that matter most in loop-based music, because the same voicing is heard dozens of times. A plain triad under a busy vocal fights it.
+- The two voicing decisions that matter most in loop music, since the same voicing is heard dozens of times.
+- A plain triad under a busy vocal fights it.
 
 ## Drill
 

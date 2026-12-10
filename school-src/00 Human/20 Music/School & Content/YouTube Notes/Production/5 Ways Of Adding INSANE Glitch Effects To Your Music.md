@@ -19,7 +19,8 @@ tags: [yt-note, music, production, sound-design, glitch, warping, sampling]
 
 ## Synopsis
 
-Underbelly (a recurring You Suck at Producing collaborator, working on a real track with Scroll called "I Guess I'm Alone") runs through five ways to add glitch effects, in escalating order of hands-on effort: starting from a free glitch sample pack and taming it with Ableton's Beats-mode warp settings; glitching your own material with the same warp tools plus Tones/Texture warp modes and automated grain size; a paid spectral bin-editor plugin (Spec Ops) for surgical, drawable glitch patterns; two free lossy-MP3-emulation plugins (Codec, and an unconfirmed LAME-based one) for a "downloaded off Limewire" digital-decay character; and finally a live-resample-and-splice workflow to capture a hands-on glitch performance and drop it back into the arrangement. Every technique is demoed on real material (a drum break, Scroll's guitar) rather than described abstractly.
+- Underbelly (a recurring You Suck at Producing collaborator, working on a real track with Scroll called "I Guess I'm Alone") runs through five ways to add glitch effects, in escalating order of hands-on effort: starting from a free glitch sample pack and taming it with Ableton's Beats-mode warp settings; glitching your own material with the same warp tools plus Tones/Texture warp modes and automated grain size; a paid spectral bin-editor plugin (Spec Ops) for surgical, drawable glitch patterns; two free lossy-MP3-emulation plugins (Codec, and an unconfirmed LAME-based one) for a "downloaded off Limewire" digital-decay character; and finally a live-resample-and-splice workflow to capture a hands-on glitch performance and drop it back into the arrangement.
+  - Every technique is demoed on real material (a drum break, Scroll's guitar) rather than described abstractly.
 
 ## Techniques
 

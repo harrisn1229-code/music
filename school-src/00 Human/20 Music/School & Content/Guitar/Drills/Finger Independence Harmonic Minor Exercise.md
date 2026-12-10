@@ -23,9 +23,7 @@ A 3-level fretting-hand exercise on a harmonic minor shape, targeting finger ind
 - Resist widening the motion as tempo increases; stay small and relaxed even under speed pressure.
 - Prioritize control and independent finger feel over raw speed — work through the 3 levels slowly before attempting a faster pass.
 
-## Why `reinforces: []` is correct here
-
-Pure fretting-hand dexterity/economy-of-motion — no scale/mode/chord-tone decision-making applied (the harmonic minor shape is a vehicle, not the point).
+**Why no concepts** — Pure fretting-hand dexterity/economy-of-motion — no scale/mode/chord-tone decision-making applied (the harmonic minor shape is a vehicle, not the point).
 
 ## Related
 

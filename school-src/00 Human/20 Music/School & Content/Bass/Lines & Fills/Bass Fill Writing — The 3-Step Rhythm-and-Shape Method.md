@@ -61,4 +61,4 @@ Named as the next-level skill once the mechanics above are solid, deliberately l
 
 ## From videos
 
-- **Full method above** — the 3-step rhythm/shape/combine process, the drum-fill-rhythm-borrowing intensity dial, the root-fifth-octave fill application, the new major/minor triangle shape (with its ♭3/♭7 minor-side reading), the worked G-Em-D and Gm-Eb-Cm-Gm examples, and the closing "when not to fill" point. → BassBuzz, [[3 Steps to Killer Bass Fills (for Beginners)]]
+- **Full method above** — the 3-step rhythm/shape/combine process, the drum-fill-rhythm-borrowing intensity dial, the root-fifth-octave fill application, the new major/minor triangle shape (with its ♭3/♭7 minor-side reading), the worked G – Em – D and Gm – E♭ – Cm – Gm examples, and the closing "when not to fill" point. → BassBuzz, [[3 Steps to Killer Bass Fills (for Beginners)]]

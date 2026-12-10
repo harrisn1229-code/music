@@ -7,24 +7,40 @@ video_enriched: true
 
 # Voice Leading
 
-Choosing WHICH inversion/voicing of each chord in a progression to play, rather than defaulting to root position, so the individual notes move by the smallest possible steps from one chord to the next. Companion to [[Species Counterpoint]] (the same melodic-line-independence discipline, applied here to chord voicing rather than free counterpoint) and [[Part-Writing]] (the four-voice chorale-writing tradition this technique generalizes from).
+**Voice leading** = choose the inversion/voicing of each chord so every note moves the **smallest possible step** to the next chord, instead of defaulting to root position.
+
+- Companion to [[Species Counterpoint]] — same independent-line discipline, applied to chord voicing.
+- Generalises from [[Part-Writing]] — the four-voice chorale tradition.
 
 ## The algorithm
 
-1. **Find the note(s) shared between the current chord and the next chord in the progression** — a note common to both.
-2. **Keep that shared note exactly where it is** (don't move it at all) — it becomes the pivot the hand/voicing rotates around.
-3. **Move the remaining notes to the nearest available note of the next chord** — by the smallest possible interval, usually a step, not a leap.
-4. Repeat chord-to-chord through the whole progression.
+1. **Find the shared note(s)** — a note common to both chords.
+2. **Keep it exactly where it is** — it's the pivot the voicing rotates around.
+3. **Move the other notes to the nearest note of the next chord** — usually a step, not a leap.
+4. Repeat chord to chord through the progression.
 
-You don't need to identify which inversion results (root position, first inversion, etc.) to do this — the method is entirely about minimizing motion between chords, not about naming the resulting voicing. Worked example: Am → F, sharing the note C — keep C fixed, move A→A (already shared) note stays, and the remaining note moves by step (E→F) rather than leaping down to the next chord's root.
+- No need to name the resulting inversion; the method only minimises motion.
+
+**Example: Am → F** (A–C–E → F–A–C)
+- Shared notes: **A** and **C** — both stay put.
+- **E → F** moves up a step.
+- Result: **C–E–A** (Am) → **C–F–A** (F), the F in 2nd inversion, instead of leaping to a root-position F.
 
 ## Why it works — the choir analogy
 
-Give each note of a chord to a different singer in a choir. If every chord is played in root position, each singer has to leap around unpredictably from chord to chord (root-position-to-root-position motion can be a large jump even between closely related chords). Voice-led inversions let most singers hold their note or move by a single step, which is both easier to sing/play AND reads as smoother, more melodic motion to the ear — the individual voices stop sounding like they're "randomly jumping around the scale."
+Give each note of a chord to a different singer.
+
+- **All root position** — singers leap around from chord to chord, even between closely related chords.
+- **Voice-led inversions** — most singers **hold or step**.
+- Easier to sing/play *and* smoother to hear; voices stop "randomly jumping around the scale."
 
 ## The bass exception
 
-**The lowest voice in an arrangement (the piano left hand, a bass part) is usually NOT voice-led** — it stays on each chord's actual root note throughout, even while the upper voices are inverted and voice-led above it. Voice-leading the bass too would smooth out the bass motion but lose the harmonic clarity and character the root-motion bassline provides — a full arrangement's overall chord identity (root position vs. inversion) is usually judged from the bass note regardless of how the upper voices are voiced.
+**The lowest voice (piano left hand, bass part) is usually NOT voice-led.**
+
+- It stays on each chord's **root** while the upper voices invert above it.
+- Voice-leading the bass too would smooth it but lose the clarity and character of root motion.
+- Chord identity (root position vs inversion) is judged from the **bass note**, whatever the upper voices do.
 
 ## Related
 
@@ -32,4 +48,9 @@ Give each note of a chord to a different singer in a choir. If every chord is pl
 
 ## From videos
 
-- **The common-tone-pivot method demonstrated on "Clocks" (Coldplay), plus the bass-exception rule.** Right-hand voicing: E♭ (1st inversion, G on bottom) → B♭m (2nd inversion) → B♭m → Fm (root position) — chosen entirely by finding each pair's shared tone and moving the other notes by step (E♭→B♭m share the note B♭; B♭m→Fm share the note F). Playing the identical progression in strict root position instead "completely loses the character" despite being the same chords. The left hand, meanwhile, stays on each chord's plain root note throughout (E♭, B♭, B♭, F) — NOT voice-led along with the right hand — demonstrating the bass-exception rule directly: the overall chord is still heard/analyzed as root position because of the bass, even while the right hand plays inverted voicings above it. → David Bennett Music Theory, [How to voice lead a chord progression](https://www.youtube.com/watch?v=FNl6bb755Z4)
+- **Common-tone pivot on "Clocks" (Coldplay), plus the bass exception**
+  - **Right hand**: **E♭** (1st inversion, G on bottom) → **B♭m** (2nd inversion) → **B♭m** → **Fm** (root position).
+  - Chosen by finding each pair's shared tone and stepping the rest: E♭ → B♭m share **B♭**; B♭m → Fm share **F**.
+  - The same chords in strict root position "completely lose the character."
+  - **Left hand** stays on plain roots (**E♭, B♭, B♭, F**), not voice-led — the chord is still heard as root position because of the bass.
+  - → David Bennett Music Theory, [How to voice lead a chord progression](https://www.youtube.com/watch?v=FNl6bb755Z4)

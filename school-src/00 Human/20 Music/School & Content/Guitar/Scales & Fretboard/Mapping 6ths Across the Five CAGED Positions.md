@@ -8,7 +8,14 @@ music_enriched: true
 
 # Mapping 6ths Across the Five CAGED Positions
 
-Part of [[Guitar Positions]]. A full-fretboard mapping drill for the **diatonic 6th** (two scale notes played together, a 6th apart — in C major, C up to A) worked through **all five CAGED scale-form positions** of a single scale (C major, worked example) rather than one fixed string-set shape. Where [[Six Devices for R&B Rhythm Guitar Fills]] §3 treats 6ths as one movable double-stop fill run diatonically through a scale in a single area, this page is the deeper, position-by-position version of the same interval: learn the plain scale-form fingering in each of the five CAGED positions first, *then* harmonize each position's shape into 6ths, so the interval is available anywhere on the neck rather than in one comfortable spot. Stated motivation, generalizable to any interval or lick: **"extract a sound that I love and get control over it everywhere so I can be fully creative with it."**
+**What it is** — a drill that maps the **diatonic 6th** (two scale notes a 6th apart, e.g. C up to A in C major) through **all five CAGED scale-form positions** of C major. Part of [[Guitar Positions]].
+
+**How it differs from [[Six Devices for R&B Rhythm Guitar Fills]] §3** — that is one movable 6ths fill in a single area. This is position by position:
+1. Learn each position's plain scale fingering.
+2. Then harmonise it in 6ths.
+3. The interval is then available anywhere on the neck, not in one comfortable spot.
+
+**Motive** (works for any interval or lick) — "extract a sound that I love and get control over it everywhere so I can be fully creative with it."
 
 ## The five positions, in order
 
@@ -41,7 +48,16 @@ The tab/notes are the easy part — **the fingering choice is where the drill ac
 
 ## Related
 
-[[Guitar Positions]] · [[CAGE System Scale Shapes]] (the CAGED chord-shape-to-scale anchoring system this page's five positions are built on — pentatonic/major-scale overlay rather than a harmonized-interval overlay) · [[CAGED Chord Shapes by String-Shift]] (derives the A/D and C/F shapes sideways from E and G rather than walking up the neck, but the same five-shape family) · [[Six Devices for R&B Rhythm Guitar Fills]] §3 Sixths (the lighter-footprint sibling — one movable 6th double-stop shape used as a fill in a single area, vs. this page's full five-position fretboard map) · [[Pentatonic Scale Harmonized in Thirds]] (the pentatonic/3rds analogue of the same "harmonize the scale, cycle the shape through every position" idea, different interval and scale source) · [[One-Position Fretboard Overview Drill]] (the complementary practice philosophy — master one position deeply before connecting outward — this page's steps 1–3 are that same logic applied specifically to a harmonized-6ths vocabulary) · [[Combining Major and Minor Pentatonic Scales]] (another five-position practice ladder built on the same "map each position, then connect them" structure) · [[Circle-of-Fourths One-Position Scale Drill]] · [[Vision-Driven Practice and the Overwhelm Reflex]] (same channel — no single fretboard-visualization system is objectively better, use whichever reference you already know) · [[Song Practice]]
+- [[Guitar Positions]]
+- [[CAGE System Scale Shapes]] (the CAGED chord-shape-to-scale anchoring system this page's five positions are built on — pentatonic/major-scale overlay rather than a harmonized-interval overlay)
+- [[CAGED Chord Shapes by String-Shift]] (derives the A/D and C/F shapes sideways from E and G rather than walking up the neck, but the same five-shape family)
+- [[Six Devices for R&B Rhythm Guitar Fills]] §3 Sixths (the lighter-footprint sibling — one movable 6th double-stop shape used as a fill in a single area, vs. this page's full five-position fretboard map)
+- [[Pentatonic Scale Harmonized in Thirds]] (the pentatonic/3rds analogue of the same "harmonize the scale, cycle the shape through every position" idea, different interval and scale source)
+- [[One-Position Fretboard Overview Drill]] (the complementary practice philosophy — master one position deeply before connecting outward — this page's steps 1–3 are that same logic applied specifically to a harmonized-6ths vocabulary)
+- [[Combining Major and Minor Pentatonic Scales]] (another five-position practice ladder built on the same "map each position, then connect them" structure)
+- [[Circle-of-Fourths One-Position Scale Drill]]
+- [[Vision-Driven Practice and the Overwhelm Reflex]] (same channel — no single fretboard-visualization system is objectively better, use whichever reference you already know)
+- [[Song Practice]]
 
 ## From videos
 

@@ -19,7 +19,9 @@ briefed: backlog
 
 ## Synopsis
 
-An analytical breakdown (Sol State studied 9-10 Disclosure records directly) of what makes Disclosure's kick sound distinctive, paired with Guy's own explanation of his synthesis process. The single most transferable idea: decompose any kick into transient/body/tail and diagnose problems by section instead of judging "the kick" as one whole thing. The analytical finding: Disclosure kicks are short, dark, and deliberately sit *behind* the bassline in the mix — the bass, not the kick, usually owns the low-end spotlight.
+- An analytical breakdown (Sol State studied 9-10 Disclosure records directly) of what makes Disclosure's kick sound distinctive, paired with Guy's own explanation of his synthesis process.
+  - The single most transferable idea: decompose any kick into transient/body/tail and diagnose problems by section instead of judging "the kick" as one whole thing.
+  - The analytical finding: Disclosure kicks are short, dark, and deliberately sit *behind* the bassline in the mix — the bass, not the kick, usually owns the low-end spotlight.
 
 ## Techniques
 

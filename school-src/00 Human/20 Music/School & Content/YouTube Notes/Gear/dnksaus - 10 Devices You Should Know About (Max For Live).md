@@ -20,7 +20,10 @@ briefed: 2026-W31
 
 ## Synopsis
 
-A grab-bag rundown of ten favorite Max for Live devices (five free, five paid) by other developers — not dnksaus's own tools this time. Each gets a short demo and a stated use case. One of the ten, **BIP**, resolves a long-standing gap in the vault: the existing (owned, but previously unconfirmed-function) `BIP for L9` note turns out to be exactly this — a hotkey-mapped instant-resample utility. The other nine are unowned and route to the wishlist, each also cross-linked to its closest owned equivalent per the best-match rule: EQ Eight (MIDI to EQ Eight), Envelope Follower/Granulator 3 (Granular Mirror Maze), Soothe2 (High Frequency Limiter), Sidechaining (Chain Shaper), Randomized Rack Design (Gradient's preset-morph-and-mutate), LFO (LFO Cluster), Volcano 3 (Slink Filter), and Snare Design (Palmas, for clap-variation generation).
+- A grab-bag rundown of ten favorite Max for Live devices (five free, five paid) by other developers — not dnksaus's own tools this time.
+  - Each gets a short demo and a stated use case.
+  - One of the ten, **BIP**, resolves a long-standing gap in the vault: the existing (owned, but previously unconfirmed-function) `BIP for L9` note turns out to be exactly this — a hotkey-mapped instant-resample utility.
+  - The other nine are unowned and route to the wishlist, each also cross-linked to its closest owned equivalent per the best-match rule: EQ Eight (MIDI to EQ Eight), Envelope Follower/Granulator 3 (Granular Mirror Maze), Soothe2 (High Frequency Limiter), Sidechaining (Chain Shaper), Randomized Rack Design (Gradient's preset-morph-and-mutate), LFO (LFO Cluster), Volcano 3 (Slink Filter), and Snare Design (Palmas, for clap-variation generation).
 
 ## Techniques
 

@@ -34,7 +34,10 @@ Used as a corrective mastering-stage tool, often before final EQ and limiting.
 
 ## Techniques
 
-- **Phase-cancel a source-separation split against the source before trusting the rebalance.** Same QA discipline documented in full on [[RX Music Rebalance]] (Giles Martin's Beatles "demixing" remixes): sum the AI-separated stems and phase-invert against the original stereo file — it should cancel to silence — before nudging any stem's level, so the separation itself is confirmed to add or remove nothing. → [[RX Music Rebalance]] — Tape Notes (Giles Martin), [[TN 190 The Beatles (Giles Martin) - Full Video Episode]]
+- **Phase-cancel a source-separation split against the source before trusting the rebalance.**
+  - Same QA discipline documented in full on [[RX Music Rebalance]] (Giles Martin's Beatles "demixing" remixes): sum the AI-separated stems and phase-invert against the original stereo file
+  - It should cancel to silence — before nudging any stem's level, so the separation itself is confirmed to add or remove nothing.
+  - → [[RX Music Rebalance]] — Tape Notes (Giles Martin), [[TN 190 The Beatles (Giles Martin) - Full Video Episode]]
 
 ## Key Parameters
 

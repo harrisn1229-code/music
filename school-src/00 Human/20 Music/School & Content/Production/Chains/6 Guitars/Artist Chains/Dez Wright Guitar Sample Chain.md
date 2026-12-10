@@ -10,11 +10,13 @@ tags: [chain, guitar, style, sampling, dez-wright]
 
 # Dez Wright Guitar Sample Chain
 
-**Reference/vibe:** a processed, textured guitar sample built for a trap/R&B flip — clicked in blind first, matched to a real guitar recording second, then run through a full color/movement/space chain rather than left dry. Reverse-engineered from a loner (YouTube) breakdown of Dez Wright's production on A Boogie's "Numbers," [dez wright's synth secrets will elevate your melodies!?](https://www.youtube.com/watch?v=_8vOz54DTiY).
+- **Reference/vibe:** a processed, textured guitar sample built for a trap/R&B flip — clicked in blind first, matched to a real guitar recording second, then run through a full color/movement/space chain rather than left dry.
+- Reverse-engineered from a loner (YouTube) breakdown of Dez Wright's production on A Boogie's "Numbers," [dez wright's synth secrets will elevate your melodies!?](https://www.youtube.com/watch?v=_8vOz54DTiY).
 
 ## Chain overview
 
-Write the harmony blind → identify + look up the chords → record a real guitar playing them → preamp → amp → tape saturation → flanger → spring reverb → EQ, with a separate perc loop + texture layer mixed in underneath for ambience. Every stage after the amp is a color/movement/space device, stacked in that specific order — saturation first (grit), then movement (flanger), then space (reverb), then a final tonal cleanup (EQ).
+- Write the harmony blind → identify + look up the chords → record a real guitar playing them → preamp → amp → tape saturation → flanger → spring reverb → EQ, with a separate perc loop + texture layer mixed in underneath for ambience.
+- Every stage after the amp is a color/movement/space device, stacked in that specific order — saturation first (grit), then movement (flanger), then space (reverb), then a final tonal cleanup (EQ).
 
 ## Step 1 — Write and match the chords
 

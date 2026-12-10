@@ -34,7 +34,10 @@ Inserted directly on the track to be modulated, often for sidechain-pump-style e
 
 ## Techniques
 
-- **Groove dynamics on static loops/shakers** — half-note duck shape on percussion loops "to get it to groove better"; also stands in for a snare-side duck. Keep it subtle; for evenness he prefers fixed note-value shapes over random ("random sounds off on some bars") — Lophiile, [All About Basslines stream](https://www.youtube.com/watch?v=Tnruvmw_OWc)
+- **Groove dynamics on static loops/shakers**
+  - Half-note duck shape on percussion loops "to get it to groove better"; also stands in for a snare-side duck.
+  - Keep it subtle; for evenness he prefers fixed note-value shapes over random ("random sounds off on some bars")
+  - — Lophiile, [All About Basslines stream](https://www.youtube.com/watch?v=Tnruvmw_OWc)
 
 ## Used in my chains
 

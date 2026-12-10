@@ -9,15 +9,30 @@ music_enriched: true
 
 # Bass EQ Frequency Zones — The Five Dwarves
 
-A named-zone framework for troubleshooting and shaping bass tone with EQ, borrowed from a sound engineer's in-joke T-shirt ("The 7 Bad System Dwarves" of the frequency spectrum) — sound engineers' shorthand for the recurring tonal problems every source can develop. Five of the seven dwarves map onto bass-relevant territory. Each zone works two ways: **cut it to fix a specific symptom**, or **boost it deliberately (while taming the others) to chase a specific bassist's tone** — the same knob, opposite direction, depending on what you're going for. Companion to [[Bass Tone Chain Priority]] (the *order* to check the whole signal chain in) — this note is specifically the EQ-frequency layer of that chain, which that note's Link 5 flags as important without breaking down which frequencies to reach for.
+Named-zone framework for shaping and troubleshooting bass tone with EQ. It comes from a sound engineer's in-joke T-shirt, "The 7 Bad System Dwarves"; five of the seven are bass-relevant.
+
+- **Each zone works two ways**
+  - **Cut** it to fix a specific symptom.
+  - **Boost** it on purpose (while taming the others) to chase a specific bassist's tone.
+- **Companion to** [[Bass Tone Chain Priority]], which gives the *order* to check the chain. This is the EQ-frequency layer of that note's Link 5, which flags EQ as important without saying which frequencies.
 
 ## Why EQ matters this much: it's the LAST link in the chain
 
-Tone is a chain — **fingers → strings → pickups → amp settings → EQ**. EQ's outsized power comes specifically from being last: a genuinely great chain up to that point (great fingers, fresh strings, the right pickups, good amp settings) can still be ruined by bad EQ at the very end — turned into "a muffled blob you'd never be able to hear in the song." The reverse also holds across every example below: dialing in the right zone gets a mediocre setup surprisingly close to an iconic reference tone, EQ alone. Neither direction works without the other — see the Bitey and Edgy entries below, where the artist recipe explicitly requires fresh strings *and* the EQ boost, not EQ alone.
+Tone is a chain: **fingers → strings → pickups → amp settings → EQ**.
+
+- **EQ is last, so it has outsized power.** A great chain (fingers, fresh strings, right pickups, good amp settings) can be ruined by bad EQ: "a muffled blob you'd never be able to hear in the song."
+- **The reverse holds too.** The right zone gets a mediocre setup surprisingly close to an iconic tone.
+- **Neither direction works alone.** The Bitey and Edgy artist recipes need fresh strings *and* the EQ boost.
 
 ## Beginner starting method — walk to the extremes, then back off
 
-A simpler, pre-dwarves method for anyone still on a basic 3–4-knob amp EQ (bass/mid/treble, no graphic EQ) — a deliberate mistake-first pass that calibrates the ear before ever settling on a value, rather than guessing straight at a target. **Set every knob to noon first.** Work **bass** and **treble** one at a time, and **deliberately skip mid as a beginner** (see below) — this is the fast on-ramp to the zone-by-zone framework above, not a replacement for it once mid-territory (Honky/Growly) is worth tackling.
+A simpler, pre-dwarves method for a basic 3–4-knob amp EQ (bass/mid/treble, no graphic EQ). It is a mistake-first pass that calibrates your ear.
+
+1. **Set every knob to noon.**
+2. Work **bass** and **treble** one at a time.
+3. **Skip mid as a beginner** (see below).
+
+It is the on-ramp to the zone framework, not a replacement once mid territory (Honky/Growly) is worth tackling.
 - **Bass knob:** pluck an open **E** string as the reference note. Roll **all the way counterclockwise** first and listen — thin, "where did the bass go" (this note's own Tubby-adjacent failure territory, from the other direction). Roll **all the way clockwise** and listen — boomy, "earthquake in your house" (straight into Tubby). *Then* roll back to roughly the middle, nudging by ear for the room/gear.
 - **Treble knob:** switch to an open **D** string as the reference — treble's effect is easier to hear here than on the low E. Roll **all the way counterclockwise** — muffled, dull, "like a blanket" over the tone. Roll **all the way clockwise** — nasty, overly bright/zingy (Edgy territory). Roll back to roughly the middle.
 - **Why skip mid:** mids have too many "right answers," and different amps' mid controls behave differently from one another — a beginner is safer leaving mid at noon and mastering bass/treble first, rather than fighting a control that doesn't have one obvious correct direction. Once bass/treble are solid, the Honky/Growly zone above is the natural next step.
@@ -41,8 +56,17 @@ A simpler, pre-dwarves method for anyone still on a basic 3–4-knob amp EQ (bas
 ## Honky — ~500 Hz (nasal)
 
 **Symptom:** low end is fine, no rumble, but the tone has a persistent nasal quality — "the business end of a pissed off goose."
-**Fix:** push the ~500 Hz slider/knob down. **No dedicated 500 Hz control?** Don't assume that means new gear is needed — improvise with what's near it: demonstrated live on a bass whose only nearby controls were a 280 Hz low-mid (Muddy's territory) and a 1200 Hz high-mid (Bitey's territory, too high); the actual fix used was the bass's own **contour switch** (cut ~670 Hz + a little low-mid) — "not a perfect fix, but enough to probably de-honk you in whatever room or situation you're dealing with." Myth-bust: claims that sub-$800 basses commonly honk and need replacing are explicitly rejected — "almost never a reason you actually need to buy more bass stuff" once you know how to tame the zone with what you have.
-**Boost for — Honky's alter-ego is Growly.** Harnessed deliberately, this zone gives tasty/snarly/growly tone. The Steve Harris lane (Iron Maiden, "Power Slave"): heavy activity right at 500 Hz. Recipe = **boost ~500 Hz** + **switch to the neck pickup** (Harris's original P-Bass only had the neck pickup — on a multi-pickup bass, solo the neck pickup for the same effect; visibly dials up 500 Hz energy on a spectrum view even before the EQ boost is added).
+**Fix** — push the ~**500 Hz** slider or knob down.
+
+- **No 500 Hz control?** Don't assume you need new gear. Improvise with what is near it.
+- **Demo** — a bass with only a 280 Hz low-mid (Muddy's zone) and a 1200 Hz high-mid (Bitey's zone, too high). The fix was the bass's own **contour switch** (cuts ~670 Hz plus a little low-mid). "Not a perfect fix, but enough to probably de-honk you in whatever room or situation you're dealing with."
+- **Myth-bust** — "sub-$800 basses honk and need replacing" is rejected. "Almost never a reason you actually need to buy more bass stuff."
+**Boost for — Honky's alter-ego is Growly.** Used on purpose, this zone is tasty, snarly, growly.
+
+- **Steve Harris lane** (Iron Maiden, "Power Slave") — heavy activity right at 500 Hz.
+- **Recipe** — **boost ~500 Hz** and **switch to the neck pickup**.
+  - Harris's original P-Bass had only the neck pickup. On a multi-pickup bass, solo the neck pickup.
+  - It visibly adds 500 Hz energy on a spectrum view even before the EQ boost.
 → [[BED Slot]] (250–800 Hz)
 
 ## Bitey — ~1.5 kHz (harsh edge)
@@ -56,7 +80,12 @@ A simpler, pre-dwarves method for anyone still on a basic 3–4-knob amp EQ (bas
 ## Edgy — ~3 kHz, extending to ~5 kHz+ (unlistenable top end: clank + hiss)
 
 **Symptom:** every other zone is tamed, but the band still cringes — an "unlistenable top end" that's actually **two separate sub-problems** at two different points in the range: clankiness around 3 kHz, and hiss/sizzle at 5 kHz and above.
-**Fix:** the amp's stock treble knob is often the wrong tool for this — on the Fender Rumble it's centered at **10 kHz**, "kind of ridiculously high for a bass EQ knob"; it reduces hiss but doesn't touch clank. A graphic EQ handles both as separate moves: **3 kHz slider down** fixes clankiness (attack improves, though hiss can remain), then a **5 kHz+ slider down** separately kills remaining hiss. **No graphic EQ** → the passive tone knob gets a similar, less-precise effect.
+**Fix** — the amp's stock treble knob is often the wrong tool. On the Fender Rumble it is centered at **10 kHz**, "kind of ridiculously high for a bass EQ knob". It reduces hiss but doesn't touch clank.
+
+- **With a graphic EQ** (two separate moves)
+  1. **3 kHz slider down** — fixes clankiness (attack improves; hiss can remain).
+  2. **5 kHz+ slider down** — kills the remaining hiss.
+- **No graphic EQ** — the passive tone knob gives a similar, less precise effect.
 **Boost for — two lanes:**
 - **Tim Commerford lane** (Rage Against the Machine, "Bombtrack") — heavy 3–5 kHz activity gives his brutal, clean, metallic cut-through-the-mix sound. Recipe = **fresh strings** (max available high end) + **a nudge to the high-mids** (Bitey territory, just below Edgy) + **boost Edgy**.
 - **Modern metal / Nolly (Periphery) lane** — goes further: **play with a pick instead of fingers** (a pick puts noticeably more energy in the bitey/edgy range than fingers do) + **distortion** (Darkglass named directly as the go-to unit) on top of the EQ boost.

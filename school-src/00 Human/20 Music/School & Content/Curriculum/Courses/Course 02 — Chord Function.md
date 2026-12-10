@@ -68,8 +68,10 @@ Teaches what chords **do**, not how to spell them. Every diatonic chord has one 
 - The [[HAR-C03 — Plagal cadence|plagal cadence]] (IV–I) is gentler because IV has **no leading tone** — nothing pulls up by a semitone, so it settles rather than resolves. That's why it's everywhere in gospel and rock.
 - The [[HAR-C04 — Deceptive cadence|deceptive cadence]] (V–vi) swerves, and it's believable precisely because vi shares two of its three notes with I. The ear accepts a near-miss.
 - **The [[HAR-C05 — Half cadence|half cadence]] is the one worth internalising.** It ends *on* the dominant rather than resolving to it, which makes an antecedent phrase demand an answer — and that's what builds 8- and 16-bar sections out of 4-bar ones.
-- Underneath all four sits [[HAR-C06 — Why V–I resolves: the tritone|the tritone]]. G7 contains one between **B and F** — maximally unstable, and each note is a semitone from a tonic chord tone. B rises to C, F falls to E; both resolve by half step into consonance.
-- That's *why* V–I feels inevitable rather than merely conventional. It's also the same fact that explains tritone substitution later.
+- Underneath all four sits [[HAR-C06 — Why V–I resolves: the tritone|the tritone]].
+  - G7 contains one between **B and F**: maximally unstable.
+  - Each note is a semitone from a tonic chord tone: **B → C**, **F → E**.
+  - That's *why* V–I feels inevitable rather than merely conventional, and the same fact explains tritone substitution later.
 
 **Concepts**
 - [[HAR-C02 — Authentic cadence]]
@@ -92,8 +94,14 @@ Teaches what chords **do**, not how to spell them. Every diatonic chord has one 
 
 **The material**
 - Two ways to use a chord from outside the key, and they do opposite things.
-- **[[HAR-C07 — Secondary dominants|Secondary dominants]] borrow tension.** Any diatonic chord can be treated as a temporary tonic by putting *its* dominant in front of it. In C major the chord on A is Am; raise its 3rd to C♯ and you get A7, which now points at Dm. That's **V/ii**, and the C♯ is a borrowed leading tone.
-- **[[HAR-C08 — Borrowed chords and modal interchange|Borrowed chords]] borrow colour.** Keep the tonic, raid the parallel minor: Fm (iv), A♭ (♭VI), B♭ (♭VII), E♭ (♭III) in C major. The key centre never moves, so it reads as shade rather than a key change. The classic move is **IV → iv → I**.
+- **[[HAR-C07 — Secondary dominants|Secondary dominants]] borrow tension.**
+  - Any diatonic chord can be tonicised by putting *its* dominant in front of it.
+  - In C major, Am → raise its 3rd (C → **C♯**) → **A7**, which points at Dm.
+  - That's **V7/ii**; C♯ is the borrowed leading tone.
+- **[[HAR-C08 — Borrowed chords and modal interchange|Borrowed chords]] borrow colour.**
+  - Keep the tonic, raid the parallel minor: **Fm** (iv), **A♭** (♭VI), **B♭** (♭VII), **E♭** (♭III) in C major.
+  - The key centre never moves, so it reads as shade, not a key change.
+  - Classic move: `IV → iv → I`.
 - Label: **SD** (secondary dominant), written SD → target, e.g. A7 is an SD → Dm. (**PD** is the predominant function from Lesson 1, a different thing.)
 - The distinction is the whole lesson: **secondary dominants add pull, borrowed chords add colour.** One creates motion, the other creates mood.
 - A useful tell: a secondary dominant is nearly always a *dominant 7th* that isn't diatonic, and it resolves down a fifth. A borrowed chord usually isn't a dominant at all, and it resolves to the tonic or simply sits there.
@@ -120,7 +128,9 @@ Teaches what chords **do**, not how to spell them. Every diatonic chord has one 
 - **Tonicization** points at a chord for a moment — a secondary dominant leaning on ii — then leaves. **No new key.**
 - **Modulation** relocates the tonic and *confirms* it with a cadence. The ear resets.
 - It's a spectrum rather than a binary, set by **how long you stay and whether you cadence there**. Four bars of V/V–V is genuinely borderline.
-- What makes a modulation smooth is the **pivot chord** — diatonic to both keys, so it can be heard either way. Approach it in the old key, reinterpret it, cadence in the new one. Am is vi in C and ii in G, which is why C→G is the easiest modulation there is.
+- A smooth modulation uses a **pivot chord**: diatonic to both keys, so it can be heard either way.
+  - Approach it in the old key, reinterpret it, cadence in the new one.
+  - **Am** is vi in C and ii in G, so C → G is the easiest modulation there is.
 
 **Concepts**
 - [[HAR-C09 — Non-harmonic tones]]

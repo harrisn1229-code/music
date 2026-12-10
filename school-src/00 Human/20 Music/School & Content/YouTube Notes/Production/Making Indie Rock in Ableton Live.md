@@ -19,7 +19,8 @@ tags: [yt-note, music, production, indie-rock, guitar, tension, sound-design]
 
 ## Synopsis
 
-A lighter breakdown of an indie-rock track ("Eyeliner," with Tyler Aaron) built around a real-guitarist collaboration and a genuinely clever fake-guitar trick: Ableton's own physical-modeling **Tension** instrument standing in for a real "damp" guitar pluck. Covers a Simpler loop+fade technique for turning a one-shot bell/chime sample into an indefinitely-sustaining pad, the Tension-based fake guitar chain (amp preset → modulation → reverb → distortion, duplicated and left to diverge L/R over time), real double-tracked electric guitar glued with OTT/Glue Compressor, and a section-level instrumentation swap (synth bass → live electric bass) for the breakdown.
+- A lighter breakdown of an indie-rock track ("Eyeliner," with Tyler Aaron) built around a real-guitarist collaboration and a genuinely clever fake-guitar trick: Ableton's own physical-modeling **Tension** instrument standing in for a real "damp" guitar pluck.
+  - Covers a Simpler loop+fade technique for turning a one-shot bell/chime sample into an indefinitely-sustaining pad, the Tension-based fake guitar chain (amp preset → modulation → reverb → distortion, duplicated and left to diverge L/R over time), real double-tracked electric guitar glued with OTT/Glue Compressor, and a section-level instrumentation swap (synth bass → live electric bass) for the breakdown.
 
 ## Techniques
 

@@ -8,7 +8,11 @@ music_enriched: true
 
 # Music Theory Concepts Tier List
 
-Part of [[Music Theory]]. David Bennett's S-to-F importance ranking of ~28 theory concepts — a **study-sequencing roadmap** for what to actually learn, not a completeness checklist. His framing: work top to bottom, stop wherever you like, and each concept you pick up expands your musicianship regardless of where you stop. Complements [[Ear Training Difficulty Tier List]] (same tier-list shape, applied to ear skills instead of theory topics).
+Part of [[Music Theory]]. David Bennett's S-to-F importance ranking of ~28 theory concepts.
+
+- **Use** — a **study-sequencing roadmap**, not a completeness checklist
+- **How** — work top to bottom, stop wherever you like; every concept adds musicianship
+- **Sibling** — [[Ear Training Difficulty Tier List]] (same shape, for ear skills)
 
 ## The ranking, most to least essential
 

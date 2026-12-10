@@ -12,11 +12,18 @@ lesson: 3
 **Q.** How do you tell root position from an inversion by ear, without identifying the full chord first?
 
 > [!question]- Answer
-> By the **bass note's own scale-degree feeling**. A root-position bass note carries the "1" feeling — solid, landed, *this is it*. An inverted bass note carries whatever that degree feels like: a 3rd in the bass feels like 3, a 5th feels like 5. So you can know a chord is inverted **before** you know which chord it is, purely from the bass not feeling like home.
+> Listen to the **bass note's own scale-degree feeling.**
+>
+> Root-position bass carries the "1" feeling — solid, landed, *this is it*.
+>
+> An inverted bass carries its own degree: a 3rd in the bass feels like 3, a 5th like 5.
+>
+> So you know a chord is inverted **before** you know which chord, because the bass doesn't feel like home.
 
 ## Why it matters
 
-Inversions are their own feeling states, not the root chord plus a formula applied afterward. This is also the doorway into bass-motion tracking, which is the main landmark in real transcription.
+- Inversions are their own feeling states, not root chord plus a formula.
+- It opens bass-motion tracking, the main landmark in real transcription.
 
 ## Drill
 

@@ -20,7 +20,8 @@ briefed: 2026-W31
 
 ## Synopsis
 
-A short diminished-chord primer aimed at demystifying them: dim triads and dim7 chords are just stacks of equal intervals (minor 3rds), which is why they sound tense/spooky (the classic "falling arpeggiated diminished" horror-movie cliché) and why there are only three unique dim7 chords total — every dim7 is enharmonically one of three shapes, transposed. The practical payoff is using a diminished chord as a passing chord between two diatonic chords (e.g. C major → D minor) for extra tension, and randomly trying dim7 insertions between chords in a progression until one sounds good.
+- A short diminished-chord primer aimed at demystifying them: dim triads and dim7 chords are just stacks of equal intervals (minor 3rds), which is why they sound tense/spooky (the classic "falling arpeggiated diminished" horror-movie cliché) and why there are only three unique dim7 chords total — every dim7 is enharmonically one of three shapes, transposed.
+  - The practical payoff is using a diminished chord as a passing chord between two diatonic chords (e.g. C major → D minor) for extra tension, and randomly trying dim7 insertions between chords in a progression until one sounds good.
 
 ## What's taught
 

@@ -11,13 +11,24 @@ reinforces: [RHY-C01, RHY-C09]
 
 # Rhythm Notation & Meter-Reading Practice
 
-Five short written/analytical drills, lifted directly from [[The Elements of Rhythm - Sound, Symbol, and Time - Enrichment|The Elements of Rhythm]]'s own end-of-section exercise sets (Ch. 1, a college theory textbook). That book was mined as a source, not split into a linear practice unit — every fact it teaches now lives on [[Time Signatures & Note Values]] and [[Notation]] — but its exercises themselves had no home. This is that home: a hands-on set for actually *doing* rhythm notation and meter identification, not just reading about it. Instrument-independent (pencil-and-paper, or a metronome and a clock), which is why it sits in the Theory lane rather than under Guitar or Bass.
+Five short written/analytical drills, lifted directly from [[The Elements of Rhythm - Sound, Symbol, and Time - Enrichment|The Elements of Rhythm]]'s own end-of-section exercise sets (Ch. 1, a college theory textbook).
 
-Unlike the tempo-progressed drills in the instrument Practice Method folders, none of this is a motor skill you ramp up over weeks — it's closer to a worksheet plus two physical/aural drills. Run all five in one sitting (30–45 min) when you want a rhythm-reading refresher, or pull one section at a time. No tempo targets, no status tracking — work it, check it against the book, move on.
+- That book was mined as a source, not split into a linear practice unit — every fact it teaches now lives on [[Time Signatures & Note Values]] and [[Notation]] — but its exercises themselves had no home.
+- This is that home: a hands-on set for actually *doing* rhythm notation and meter identification, not just reading about it.
+- Instrument-independent (pencil-and-paper, or a metronome and a clock), which is why it sits in the Theory lane rather than under Guitar or Bass.
+
+Unlike the tempo-progressed drills in the instrument Practice Method folders, this is not a motor skill you ramp up over weeks.
+
+- **Format** — a worksheet plus two physical/aural drills
+- **Session** — all five in one sitting (30–45 min) as a refresher, or one section at a time
+- **No** tempo targets or status tracking: work it, check it against the book, move on
 
 ## 1. Hand-draw durational values, rests, and their divisions
 
-**What the book is testing (pp. 17–19):** that you can produce the proportional durational-value chain by hand, not just recognize it. The chain is a strict halving: double-whole → whole → half → quarter → eighth → 16th → 32nd → 64th, each exactly half the one before it (see [[Notation]] for the full chain and the tremolo/slash shorthand reading of it). Rests are the exact durational equivalents for silence — same chain, same dotting rules, different symbol.
+**What the book is testing (pp. 17–19):** that you can produce the proportional durational-value chain by hand, not just recognize it.
+
+- The chain is a strict halving: double-whole → whole → half → quarter → eighth → 16th → 32nd → 64th, each exactly half the one before it (see [[Notation]] for the full chain and the tremolo/slash shorthand reading of it).
+- Rests are the exact durational equivalents for silence — same chain, same dotting rules, different symbol.
 
 The harder part is dotted values, which the book insists have **three separate, simultaneously-true readings**, not one:
 1. **Addition** — the dot adds half the note's own value again (dotted half = half + quarter). This is the reading everyone already knows.
@@ -38,7 +49,10 @@ Check yourself: if the dotted half's three readings don't all land on the same t
 
 This is the book's single most load-bearing idea, already ported to [[Time Signatures & Note Values#The Time Signature Table — a method for graphing any meter|the Time Signature Table section]] — but reading about the method and actually filling the table from a blank sheet are different skills. This drill is the second one.
 
-**The table, as a reminder:** three rows — **Pulse** (the felt beat), **First Division** (does the pulse split into 2 or 3?), **Subdivisions** (one more split down). For **simple meter**, every row just halves, and the written time signature *is* the Pulse row. For **compound and asymmetrical meter, the written time signature is actually the First Division row** — you have to derive Pulse by grouping First Division into sets of three (compound) or a mix of twos and threes (asymmetrical) and summing each group into one dotted value.
+**The table, as a reminder:** three rows — **Pulse** (the felt beat), **First Division** (does the pulse split into 2 or 3?), **Subdivisions** (one more split down).
+
+- For **simple meter**, every row just halves, and the written time signature *is* the Pulse row.
+- For **compound and asymmetrical meter, the written time signature is actually the First Division row** — you have to derive Pulse by grouping First Division into sets of three (compound) or a mix of twos and threes (asymmetrical) and summing each group into one dotted value.
 
 **Worked walkthrough, 6/8 (compound duple), to run before drilling:**
 1. Write the six eighth notes of 6/8 into the **First Division** row, grouped as two sets of three: `♪♪♪ | ♪♪♪`.
@@ -92,7 +106,10 @@ The book's own reverse-engineering exercise (p. 41, worked examples on p. 42): g
 
 ## How to run this
 
-Work sections 1 and 2 first — they're the written foundation everything else depends on. Sections 3 and 4 are short physical breaks that reinforce what you just wrote down. Section 5 is the synthesis: it only works once 1–4 are solid, since it asks you to reconstruct the notation system from a rhythm instead of following it. If you only have ten minutes, do section 2's simple/compound pairs and section 4's metronome conducting — that combination covers both halves of the book's core idea (the mechanical table method and the felt-in-the-body version of it) fastest.
+Work sections 1 and 2 first — they're the written foundation everything else depends on. Sections 3 and 4 are short physical breaks that reinforce what you just wrote down.
+
+- Section 5 is the synthesis: it only works once 1–4 are solid, since it asks you to reconstruct the notation system from a rhythm instead of following it.
+- If you only have ten minutes, do section 2's simple/compound pairs and section 4's metronome conducting — that combination covers both halves of the book's core idea (the mechanical table method and the felt-in-the-body version of it) fastest.
 
 ## Related
 

@@ -70,12 +70,15 @@ coords: Images/UAD UA 610-B.coords.json
 ## Manual
 
 - 📄 [[00 Human/20 Music/School & Content/Production/Manuals/UAD UA 610-B (hardware - 2-610).pdf|Local PDF]] · [Official manual](http://media.uaudio.com/assetlibrary/2/-/2-610-manual.pdf)
-- Hardware original: the UAD 610-B models the tube preamp channel from Bill Putnam's original 610 modular console (1960, cut Pet Sounds and countless Bill Putnam-era records); the linked PDF is Universal Audio's **2-610** — the modern 2-channel reissue that carries the same circuit topology and control layout as the vintage 610 channel, used here as the closest available manual since the original console documentation isn't published as a standalone PDF.
+- Hardware original: the UAD 610-B models the tube preamp channel from Bill Putnam's original 610 modular console (1960, cut Pet Sounds and countless Bill Putnam-era records)
+  - The linked PDF is Universal Audio's **2-610** — the modern 2-channel reissue that carries the same circuit topology and control layout as the vintage 610 channel, used here as the closest available manual since the original console documentation isn't published as a standalone PDF.
 
 **High-level points**:
 - The 610 is a **two-gain-stage, all-tube, class-A single-ended** preamp — the tube stages (not a solid-state gain block) are what add the "round" character, and driving Gain harder pushes more of that coloration before Level trims it back down.
 - **Gain vs. Level is a drive/loudness split**, same as any tube preamp: high Gain + low Level = more tube saturation at a controlled output loudness; low Gain + high Level = cleaner, more headroom.
-- **Impedance switching is a real tone control**, not a technical afterthought — changing input impedance changes how a mic or DI "sees" the preamp, audibly shifting brightness and low-end body; the manual explicitly frames it as something to sweep by ear per source, not leave on a default.
+- **Impedance switching is a real tone control**
+  - , not a technical afterthought — changing input impedance changes how a mic or DI "sees" the preamp, audibly shifting brightness and low-end body
+  - The manual explicitly frames it as something to sweep by ear per source, not leave on a default.
 - The built-in **Hi/Lo shelving EQ is program EQ**, not surgical — broad, musical shelves meant for a light pre-color, not corrective work (leave surgical cuts to a linear-phase EQ downstream).
 - As a **Unison** plugin in the Apollo ecosystem, selecting it changes the physical input impedance/gain staging of the interface itself while tracking — it only behaves like the hardware when loaded in the Unison-enabled input slot, not as an insert after the fact.
 - Originally built into 610-series modular console channels (not sold as a standalone box until later reissues like the 2-610/SOLO-610) — the UAD emulation models the channel-strip preamp section specifically.

@@ -22,7 +22,9 @@ visual_key: 2026-07-20
 
 ## What it is
 
-Overloud's **enhancer** — an emulation of two classic Dolby-A-style tape-encoding processors. It adds airy top-end sheen by dynamically re-balancing the harmonics *already* in the signal (not synthesizing new ones like a typical exciter), and its dynamic action de-esses as it brightens. Endorsed by Guy Lawrence (Disclosure) — "super useful for getting a nice, airy, clean sound quickly."
+- Overloud's **enhancer** — an emulation of two classic Dolby-A-style tape-encoding processors.
+- It adds airy top-end sheen by dynamically re-balancing the harmonics *already* in the signal (not synthesizing new ones like a typical exciter), and its dynamic action de-esses as it brightens.
+- Endorsed by Guy Lawrence (Disclosure) — "super useful for getting a nice, airy, clean sound quickly."
 
 > [!warning] Corrected 2026-07-18 — this page previously described a "fuzz/boost guitar pedal." That's wrong: Gem **Dopamine** is a vocal-air enhancer/de-esser (the "Dolby Trick"), which is how every chain below uses it. ([Overloud](https://www.overloud.com/products/dopamine) · [DJBooth review](https://djbooth.net/pro-audio/gem-dopamine/))
 
@@ -36,16 +38,25 @@ Placed **before** the harshness/de-ess stages (it adds air *and* tames the S's i
 
 ## Techniques
 
-- **It simulates the "Dolby Trick"** — the tape-hiss-reduction move (Lennon-lore) that's really a **high-frequency booster + de-esser in one**: the wet knob adds airy top, the compression knob de-esses so the S/T don't get harsh. The one-move way to a clean airy vocal without stacking EQ + de-ess + comp (Mariah/Britney-style air with no ice-pick S's). → [[De-essing]] — Disclosure, [Ultimatum](https://youtu.be/uWe3UvI4KlU)
+- **It simulates the "Dolby Trick"**
+  - The tape-hiss-reduction move (Lennon-lore) that's really a **high-frequency booster + de-esser in one**: the wet knob adds airy top, the compression knob de-esses so the S/T don't get harsh.
+  - The one-move way to a clean airy vocal without stacking EQ + de-ess + comp (Mariah/Britney-style air with no ice-pick S's).
+  - → [[De-essing]] — Disclosure, [Ultimatum](https://youtu.be/uWe3UvI4KlU)
 - **Air *with* compression, not a raw HF boost** — instead of a big additive treble EQ, add the highs while de-essing/compressing so the vocal gets air without harsh boosted S's — Disclosure, [Help Me Lose My Mind](https://youtu.be/FPgLRkgKoMU)
-- **Disclosure use it as a vocal brighten/de-ess, not a guitar fuzz** — it boosts the highs *while* de-essing for breathy top without harsh sibilance; the first stage of the vocal air chain, followed by a subtractive de-esser — Disclosure, [Waterfall](https://youtu.be/sL5CG444qwQ), [Higher Than Ever Before](https://youtu.be/9XkHSronZck) & [You've Got To Let Go](https://youtu.be/1iRPvK1gaOI)
+- **Disclosure use it as a vocal brighten/de-ess, not a guitar fuzz**
+  - It boosts the highs *while* de-essing for breathy top without harsh sibilance; the first stage of the vocal air chain, followed by a subtractive de-esser
+  - — Disclosure, [Waterfall](https://youtu.be/sL5CG444qwQ), [Higher Than Ever Before](https://youtu.be/9XkHSronZck) & [You've Got To Let Go](https://youtu.be/1iRPvK1gaOI)
 - **Front of the Anderson .Paak vocal chain** as brighten/de-ess before EQ — Disclosure, [NO CAP](https://youtu.be/kz5dmb3QdI8)
 
 ## Used in my chains
 
 The **air-with-de-ess front end** of the vocal top-end chain — adds sheen *before* the harshness stages so the highs come up without the S's turning to ice picks:
 
-- **[[1 Main Vocal Track|Main Vocal Track]]** — ***slot 8, "final air" (optional)*** — took this slot from [[Fresh Air]] on 2026-07-20. Wet 30–40%, Compression engaged, Frequency/Tone on the top octave, Mix to taste. Sits dead last so it airs the *finished* texture; its built-in de-ess action is why it works there, where a plain enhancer would just amplify whatever sibilance survived [[Pro-DS]]. Keep the [[Pro-Q 4]] presence boost small (+2–3 dB, dynamic), and skip this stage entirely if that shelf already gave enough air.
+- **[[1 Main Vocal Track|Main Vocal Track]]**
+  - ***slot 8, "final air" (optional)*** — took this slot from [[Fresh Air]] on 2026-07-20.
+  - Wet 30–40%, Compression engaged, Frequency/Tone on the top octave, Mix to taste.
+  - Sits dead last so it airs the *finished* texture; its built-in de-ess action is why it works there, where a plain enhancer would just amplify whatever sibilance survived [[Pro-DS]].
+  - Keep the [[Pro-Q 4]] presence boost small (+2–3 dB, dynamic), and skip this stage entirely if that shelf already gave enough air.
 - **[[3 Vocal Bus|Vocal Bus]]** — add air at the front with Dopamine so the top stays breathy, *then* the harshness/de-ess stages ([[Soothe2]], manual de-essing) do the taming.
 
 ## Key Parameters

@@ -52,12 +52,17 @@ The **extreme-crush** option — reached for when a part should sound destroyed,
 - 📄 Hardware original: Shure Level-Loc (Model M62 Audio Level Controller) — a late-1960s podium-mic brickwall limiter; no manual link found (consumer PA hardware, pre-digital), background sourced from the Devil-Loc Deluxe manual's own history section.
 
 **High-level points** (the mental model — signal flow, modes, things the manual says that nobody discovers by knob-twisting):
-- Devil-Loc Deluxe models the **Shure Level-Loc**, a 1960s podium-mic limiter never intended as a musical tool — its "unintentional mojo" (dirty, nasty, trashy leveling + saturation) was repurposed by engineer Tchad Blake to build massive drum sounds from its gritty, pumping character. The plugin's whole design brief is: keep that accidental character, add studio-friendly control over it.
+- Devil-Loc Deluxe models the **Shure Level-Loc**, a 1960s podium-mic limiter never intended as a musical tool — its "unintentional mojo" (dirty, nasty, trashy leveling + saturation) was repurposed by engineer Tchad Blake to build massive drum sounds from its gritty, pumping character.
+  - The plugin's whole design brief is: keep that accidental character, add studio-friendly control over it.
 - **Signal flow is Crush → (gain reduction/limiting) → Crunch (post-limit makeup gain into an output amp stage) → Darkness (post-distortion high-cut) → Mix.** Crush and Crunch are two separate gain stages driving two separate nonlinear circuits (compressor, then output amp) — cranking both compounds distortion multiplicatively, not additively.
-- **Crush drives the gain-reduction circuit itself** — more signal in, more compression, and if driven hard enough the gain-reduction circuit **saturates and changes its own release time** (see Specifications: normal vs. "saturated" release times differ by a factor of ~13). This is a real circuit-behavior coupling, not two independent knobs — pushing Crush hard changes how Release behaves even if the Release switch hasn't moved.
+- **Crush drives the gain-reduction circuit itself**
+  - More signal in, more compression, and if driven hard enough the gain-reduction circuit **saturates and changes its own release time** (see Specifications: normal vs. "saturated" release times differ by a factor of ~13).
+  - This is a real circuit-behavior coupling, not two independent knobs — pushing Crush hard changes how Release behaves even if the Release switch hasn't moved.
 - **Crunch is not "more of the same" as Crush** — it's a distinct downstream stage: post-limiting makeup gain that also drives a separate output-amplifier distortion stage. Use Crush for pumping/leveling character, Crunch for adding output-stage grit on top.
 - **Darkness's high-cut filter sits *after* distortion** — it's there specifically to shape/tame the harmonics Crunch just generated, not to EQ the input.
-- **Release is a 2-position switch (Slow/Fast), not a continuous knob** — Fast is exactly half of Slow's release time (~1.7s vs ~0.85s normal; ~22s vs ~11s saturated). The "saturated" release times (10-20x longer than normal) only kick in once Crush is driven hard enough to saturate the gain-reduction circuit.
+- **Release is a 2-position switch (Slow/Fast), not a continuous knob**
+  - Fast is exactly half of Slow's release time (~1.7s vs ~0.85s normal; ~22s vs ~11s saturated).
+  - The "saturated" release times (10-20x longer than normal) only kick in once Crush is driven hard enough to saturate the gain-reduction circuit.
 - **Attack is fixed at ~1.3ms** — there's no attack control; all the shaping happens via Crush (compression amount + release behavior), Crunch (output distortion), and Darkness (post-distortion tone).
 - **Mix is a straight dry/wet blend** (0 = fully dry, 10 = fully wet) — built-in parallel processing, useful for keeping some clean signal under an extreme Crush/Crunch setting.
 

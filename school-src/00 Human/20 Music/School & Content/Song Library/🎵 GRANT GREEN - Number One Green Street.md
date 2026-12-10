@@ -38,7 +38,10 @@ music_enriched: true
 
 ## Chords
 
-**Key:** B♭ · **Form:** 12-bar jazz blues, swing feel (from *Green Street*, 1961 — track listed as "No. 1 Green Street"). Bars 1–4: **B♭7 (I)**. Bars 5–8: a **ii–V–I into IV** — **Fm7 – B♭7 – E♭** → **ii7 – V7 – I** (of E♭) — before working back toward the top. Bars 9–12: the jazz-blues turnaround — **G7 – Cm7 – F7 – B♭7** → **VI7 – ii7 – V7 – I**, the same "6-2-5-1" as [[🎵 GRANT GREEN - Miss Ann's Tempo]]. → [[Blues Form and Harmony]], [[Turnarounds]] § *VI7*, [[The ii-V-I]]
+- **Key:** B♭ · **Form:** 12-bar jazz blues, swing feel (from *Green Street*, 1961 — track listed as "No. 1 Green Street").
+- Bars 1–4: **B♭7 (I)**.
+- Bars 5–8: a **ii–V–I into IV** — **Fm7 – B♭7 – E♭** → **ii7 – V7 – I** (of E♭) — before working back toward the top.
+- Bars 9–12: the jazz-blues turnaround — **G7 – Cm7 – F7 – B♭7** → **VI7 – ii7 – V7 – I**, the same "6-2-5-1" as [[🎵 GRANT GREEN - Miss Ann's Tempo]]. → [[Blues Form and Harmony]], [[Turnarounds]] § *VI7*, [[The ii-V-I]]
 
 ## Solo breakdown (Jack Ruch's transcription, first chorus)
 
@@ -48,7 +51,9 @@ music_enriched: true
 - **Landing on IV (E♭):** the same I→IV chromatic pivot as [[🎵 GRANT GREEN - Miss Ann's Tempo]] — hitting the **♭7 of E♭7 (D♭)**, confirming it's genuine recurring Green vocabulary rather than a one-off. → [[Chord-Tone Soloing]]
 - **Back to I:** more minor-pentatonic blues vocabulary bridging back to the top of the form. → [[Blues Scales and Blue Notes]]
 - **Bars 9–12 (6-2-5-1 turnaround):** the same signature move as the companion tune — target the **♭9 of G7 (A♭)** for the altered/bebop color — followed by a **C minor arpeggio/triad** over Cm7, then F7, back to B♭7. Closes the turnaround with a **chromatic walk up to the 3rd of the I chord (B♭7)**, a guide-tone-targeting resolution mirroring the ♭9-then-chromatic-walk device used on the VI7. → [[Turnarounds]] § *VI7*, [[Bebop Vocabulary]] § *Target the guide tones* / *Approach notes*
-- **[[Transcribing Licks And Making Them Your Own]]'s reading of the same I→IV→VI→ii stretch:** the I→IV move is described as the **B♭ altered scale over B♭7, shifted down a half step over E♭7** to outline an **E♭♯11 (Lydian dominant)** color — a slightly different framing of the same chromatic pivot documented above. Going into the VI chord (G7), the ♭9 color is attributed to a **diminished-7th arpeggio** device (stated rule: dim7 built a half step above the dominant's root — standard half-whole-diminished; the specific worked instance named in that video is ambiguous between that and a same-root G-dim7-over-G7 reading — confirm by ear). Over the ii chord (Cm7), Green plays a short phrase and then **immediately transposes it up a minor third and repeats it** — called out as "a really common theme in a lot of Grant's phrasing," and not documented from the first video. → [[Diminished Chords]], [[Connecting Licks Into Longer Lines]] § *Transposition device*
+- **[[Transcribing Licks And Making Them Your Own]]'s reading of the same I→IV→VI→ii stretch:** the I→IV move is described as the **B♭ altered scale over B♭7, shifted down a half step over E♭7** to outline an **E♭♯11 (Lydian dominant)** color — a slightly different framing of the same chromatic pivot documented above.
+  - Going into the VI chord (G7), the ♭9 color is attributed to a **diminished-7th arpeggio** device (stated rule: dim7 built a half step above the dominant's root — standard half-whole-diminished; the specific worked instance named in that video is ambiguous between that and a same-root G-dim7-over-G7 reading — confirm by ear).
+  - Over the ii chord (Cm7), Green plays a short phrase and then **immediately transposes it up a minor third and repeats it** — called out as "a really common theme in a lot of Grant's phrasing," and not documented from the first video. → [[Diminished Chords]], [[Connecting Licks Into Longer Lines]] § *Transposition device*
 
 ## Steal this
 

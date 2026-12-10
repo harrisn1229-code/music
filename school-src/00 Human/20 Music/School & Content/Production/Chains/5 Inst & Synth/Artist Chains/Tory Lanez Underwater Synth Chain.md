@@ -12,11 +12,19 @@ tags: [chain, keys, synth, vocals, style, sampling, r&b, tory-lanez]
 
 # Tory Lanez Underwater Synth Chain
 
-**Reference/vibe:** a from-scratch "underwater synth + vocal chop" melodic R&B beat, reverse-engineered from Tory Lanez's "Take Care," name-checking Chris Brown and Drake as the same stylistic lane. Reverse-engineered from a loner (YouTube) breakdown, [how to make melodic r&b beats for tory lanez & chris brown (underwater synth/vocal sample)](https://www.youtube.com/watch?v=7JCup6FVW5o). Unlike the richer multi-take builds in [[Kendrick Lamar Soul Sample Chain]] or [[Future-Style Vintage Sample Chain]], this beat is deliberately minimal — only two melodic elements (the synth pad and the vocal chop) for almost the entire runtime, with a flute added only to salvage a weak hook late in the build.
+- **Reference/vibe:** a from-scratch "underwater synth + vocal chop" melodic R&B beat, reverse-engineered from Tory Lanez's "Take Care," name-checking Chris Brown and Drake as the same stylistic lane.
+- Reverse-engineered from a loner (YouTube) breakdown, [how to make melodic r&b beats for tory lanez & chris brown (underwater synth/vocal sample)](https://www.youtube.com/watch?v=7JCup6FVW5o).
+- Unlike the richer multi-take builds in [[Kendrick Lamar Soul Sample Chain]] or [[Future-Style Vintage Sample Chain]], this beat is deliberately minimal
+- Only two melodic elements (the synth pad and the vocal chop) for almost the entire runtime, with a flute added only to salvage a weak hook late in the build.
 
 ## Chain overview
 
-A single reversed one-shot, hand-trimmed and driven by a repeating 4-chord progression, is processed into a submerged-sounding pad; a Splice vocal chop gets a parallel heavy-processing treatment; two low-level texture layers sit underneath both; a 3-layer hi-hat kit plus a bounce-varied kick and long 808 carry the drums; a flute is bolted on late purely to strengthen the hook. The reusable core idea: **reverse + hand-trim a one-shot for pulse, then bury the result under progressively heavier filtering/reverb until it stops reading as a clean synth** — the "underwater" character is entirely a processing choice, not a special patch.
+- A single reversed one-shot, hand-trimmed and driven by a repeating 4-chord progression, is processed into a submerged-sounding pad
+- a Splice vocal chop gets a parallel heavy-processing treatment
+- Two low-level texture layers sit underneath both
+- a 3-layer hi-hat kit plus a bounce-varied kick and long 808 carry the drums
+- a flute is bolted on late purely to strengthen the hook.
+- The reusable core idea: **reverse + hand-trim a one-shot for pulse, then bury the result under progressively heavier filtering/reverb until it stops reading as a clean synth** — the "underwater" character is entirely a processing choice, not a special patch.
 
 ## 1. Synth pad — reversed/trimmed one-shot
 
@@ -69,7 +77,9 @@ A single reversed one-shot, hand-trimmed and driven by a repeating 4-chord progr
 3. **Hook:** half-time device lifted (brighter, more energy).
 4. **Verse:** vocal chop muted entirely — the mute itself signals "verse, write here" to the artist.
 5. **Second pre-hook variation:** hi-hats + snare removed, kick + 808 kept, for contrast on repeat.
-- 🎬 *From video:* the whole song's structure comes from selective muting/toggling of just two melodic elements — no new musical material was written per section. Stated philosophy: a catchy chord progression + strong sound selection + bouncy drums is enough; you don't need to keep adding elements. → [[Arrangement and Song Form]]
+- 🎬 *From video:* the whole song's structure comes from selective muting/toggling of just two melodic elements — no new musical material was written per section.
+  - Stated philosophy: a catchy chord progression + strong sound selection + bouncy drums is enough; you don't need to keep adding elements.
+  - → [[Arrangement and Song Form]]
 
 ## Variations
 
@@ -80,6 +90,7 @@ A single reversed one-shot, hand-trimmed and driven by a repeating 4-chord progr
 
 - No exact numeric settings (reverb decay/wet%, delay time/feedback, EQ frequencies, half-time device parameters) were given on screen beyond the qualitative descriptions above — treat every device's setting as a starting point to dial in by ear.
 - Two plugins named in the source video remain unresolved: the "intensity/infinity" reverb and the half-time "quarter preset" device — both logged on [[Plugin Wishlist]], not guessed here.
-- Sibling in the same lane: [[2000s R&B Piano Sample Chain]] — a fuller, four-melodic-source build (piano+counter-melody+strings+vocal) rather than this chain's deliberately minimal two-element approach, also from a Ne-Yo/T-Pain/Chris Brown-referenced era and flipped for Tory Lanez/Bryson Tiller. The "Intensity" reverb gets a third confirmed sighting there, on a lead vocal this time.
+- Sibling in the same lane: [[2000s R&B Piano Sample Chain]] — a fuller, four-melodic-source build (piano+counter-melody+strings+vocal) rather than this chain's deliberately minimal two-element approach, also from a Ne-Yo/T-Pain/Chris Brown-referenced era and flipped for Tory Lanez/Bryson Tiller.
+  - The "Intensity" reverb gets a third confirmed sighting there, on a lead vocal this time.
 
 **Sources:** loner — [how to make melodic r&b beats for tory lanez & chris brown (underwater synth/vocal sample)](https://www.youtube.com/watch?v=7JCup6FVW5o) (00:08:07, 2022-04-03) · full note: [[how to make melodic r&b beats for tory lanez & chris brown (underwater synth-vocal sample)]]

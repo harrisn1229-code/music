@@ -36,8 +36,14 @@ Used as the instrument source, often followed by saturation and multiband proces
 
 ## Techniques
 
-- **One-osc/one-filter bed patch recipe** — smooth square wavetable with bend +/- for an old-school analog-ish saw → low-pass with an opening envelope → unison stack in the Voicing tab (Restart via Gate on) → white noise low for hiss → copy the filter envelope onto the amp → subtle LFO on pitch for drift. His philosophy: complexity comes from the chords, not the patch — Lophiile, [Sound Design With a Musical Mindset](https://www.youtube.com/watch?v=spPaJzYPgzk)
-- **Combo-macro patches ("RnB Twinkles")** — build one macro that opens the filter AND raises reverb together, then automate just that macro over a simple line for an expressive bridge layer; also his "machine plucks" = simple patch + harsh noise layer for deliberate weirdness in a chorus stack — Lophiile, [How I Made Paradise by BTS](https://www.youtube.com/watch?v=L968H6x2sBY)
+- **One-osc/one-filter bed patch recipe**
+  - Smooth square wavetable with bend +/- for an old-school analog-ish saw → low-pass with an opening envelope → unison stack in the Voicing tab (Restart via Gate on) → white noise low for hiss → copy the filter envelope onto the amp → subtle LFO on pitch for drift.
+  - His philosophy: complexity comes from the chords, not the patch
+  - — Lophiile, [Sound Design With a Musical Mindset](https://www.youtube.com/watch?v=spPaJzYPgzk)
+- **Combo-macro patches ("RnB Twinkles")**
+  - Build one macro that opens the filter AND raises reverb together, then automate just that macro over a simple line for an expressive bridge layer
+  - Also his "machine plucks" = simple patch + harsh noise layer for deliberate weirdness in a chorus stack
+  - — Lophiile, [How I Made Paradise by BTS](https://www.youtube.com/watch?v=L968H6x2sBY)
 
 ## Manual
 

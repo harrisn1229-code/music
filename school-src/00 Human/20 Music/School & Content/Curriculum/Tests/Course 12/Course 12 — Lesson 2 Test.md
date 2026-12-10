@@ -133,7 +133,10 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q8.** **Instinct says build steadily and never let up — both flatten the thing they're trying to create**
 > *Rubric (5):* says the instinct at a boundary is to change things gradually, which reads as drift rather than as a transition (2) · says the instinct after the peak is to hold the energy up, which retroactively flattens the peak (2) · notes that both rules are about contrast being what the listener actually perceives (1)
-> The first rule fails because a listener registers change, not level. Easing elements in one at a time across eight bars means no single moment is different enough from the moment before it to be heard as an event, so the section arrives without anyone noticing it started. Moving three or four things at once, on the same downbeat, is what makes the boundary audible. The second fails for the same reason from the other direction. An apex is only an apex relative to what surrounds it, so a track that reaches maximum and stays there has no peak — it has a plateau, and a plateau is tiring in a way that a peak never is. Coming down a notch after it is not a loss of energy; it's what retrospectively tells the listener where the top was.
+> **Rule 1 fails:** listeners register change, not level. Easing elements in over eight bars means no moment differs enough to be heard as an event.
+> **Fix:** move three or four things at once, on the same downbeat.
+> **Rule 2 fails the same way:** an apex is only an apex relative to its surroundings. Holding at maximum is a plateau, which tires.
+> **Coming down a notch** tells the listener where the top was.
 >
 > **Q9.** **House is a flat 16 bars everywhere · pop is a proportional template**
 > The pop shape is roughly a 4-bar intro, with verse, pre-chorus and chorus each about double that. It holds across songs that otherwise sound nothing alike.
@@ -146,6 +149,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q12.** **The listener hears it as off, not as interesting — trim to 8**
 > *Rubric (5):* says the mismatch between a 10-bar loop and 8-bar vocal phrasing just reads as wrong (2) · says the fix is to trim the loop to 8 rather than leave the odd length in (1) · distinguishes this from deliberate rule-breaking, which needs the convention to be established and the break to be legible as a choice (2)
-> An odd section length isn't automatically a bold structural choice. The listener has no access to your intentions — they have the phrasing of the vocal, which is arriving in eights, and a loop that keeps landing two more bars out of step with it on every repeat. That mismatch reads as a mistake because it is indistinguishable from one. Deliberate rule-breaking works the other way round: the convention has to be firmly established first, and the break has to be big and clean enough that it registers as a decision rather than as drift. Cutting a chorus short, or running a 3-bar buildup where the ear expects 4, does that. A 10-bar loop fighting an 8-bar vocal just sounds like nobody counted. Trim it to 8, and if you want the extra material, spend it somewhere the listener can hear that you meant it.
+> **An odd length** isn't automatically a bold choice. The listener has only the vocal's phrasing in eights, and a loop landing two bars out of step on every repeat reads as a mistake.
+> **Deliberate rule-breaking:** the convention is firmly established first, and the break is big and clean enough to register as a decision. Examples: a chorus cut short, or a 3-bar buildup where the ear expects 4.
+> **A 10-bar loop against an 8-bar vocal** sounds like nobody counted.
+> **Fix:** trim to 8, and spend the extra material where the listener can tell you meant it.
 
 ## ✅ End of test

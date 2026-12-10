@@ -448,7 +448,7 @@ dialog h2{margin:0 0 .75rem;font:800 1.75rem/1 var(--display)}
     if (/Chrome\/|Edg\//.test(ua)) return "chrome";
     return "other";
   }
-  const CARRY = "The installed app keeps its own storage, separate from Safari. Turn on sync there (the cloud button on this screen) and your charts and ratings come along.";
+  const CARRY = "The installed app has its own storage, separate from Safari. Turn on sync there (cloud button) to bring your charts and ratings.";
   const INSTALL = {
     ios: { title: "Add to Home Screen", steps: [
       "<b>Tap the Share button</b> (the square with an arrow).",
@@ -457,7 +457,7 @@ dialog h2{margin:0 0 .75rem;font:800 1.75rem/1 var(--display)}
     "mac-safari": { title: "Add to Dock", steps: [
       "<b>In the menu bar, choose File, then Add to Dock.</b> Or click the Share button in Safari’s toolbar and choose Add to Dock.",
       "<b>Click Add.</b> Music opens in its own window from the Dock, Launchpad and Spotlight."],
-      note: "No Add to Dock in the File menu? It needs macOS Sonoma or later: update macOS, or open this page in Chrome or Edge and use the install icon in the address bar. " + CARRY },
+      note: "No Add to Dock in the File menu? Needs macOS Sonoma or later. Otherwise use Chrome or Edge and the install icon in the address bar. " + CARRY },
     "mac-old": { title: "Install Music", steps: [
       "<b>Update macOS</b> to Sonoma or later (System Settings, General, Software Update), then choose File, Add to Dock in Safari.",
       "<b>Or open this page in Chrome or Edge</b> and click the install icon at the right end of the address bar."],
@@ -623,7 +623,7 @@ dialog h2{margin:0 0 .75rem;font:800 1.75rem/1 var(--display)}
     body.dataset.mode = acct.mode;
     $("sync-title").textContent = up ? "Create your account" : "Sign in to Music";
     body.innerHTML =
-      '<p class="sheet-text">One account for all of Music. Your charts, ratings and School progress are saved to it and follow you to every device.</p>' +
+      '<p class="sheet-text">One account for all of Music. Charts, ratings and School progress follow you to every device.</p>' +
       '<form class="acct-form" id="acct-form" data-kind="' + (up ? "up" : "in") + '" novalidate>' +
         '<input id="acct-email" type="email" autocomplete="email" inputmode="email" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Email" aria-label="Email" value="' + escHtml(acct.email) + '">' +
         '<input id="acct-pw" type="password" autocomplete="' + (up ? "new-password" : "current-password") + '" placeholder="Password" aria-label="Password">' +
@@ -634,7 +634,7 @@ dialog h2{margin:0 0 .75rem;font:800 1.75rem/1 var(--display)}
           : '<button class="sheet-plain" type="button" data-acct-mode="up">Create an account</button>' +
             '<button class="sheet-plain" type="button" id="acct-reset">Forgot password</button>') +
       '<p class="sheet-note">' + (account.token()
-        ? "This device is syncing through GitHub for now. Once you sign in, your tools sync through your account instead; what is on this device comes with you."
+        ? "This device syncs through GitHub for now. Sign in to switch to your account; what is here comes with you."
         : "Without an account everything still works, and stays on this device.") + "</p>";
     acct.err = ""; acct.note = "";
   }
@@ -679,7 +679,7 @@ dialog h2{margin:0 0 .75rem;font:800 1.75rem/1 var(--display)}
     if (!on) {
       $("sync-title").textContent = "Sync between devices";
       $("sync-body").innerHTML =
-        '<p class="sheet-text">Keep your charts and ratings the same on your phone and computer. Each tool keeps its data in a secret gist on your GitHub account, and each device connects once with a GitHub token.</p>' +
+        '<p class="sheet-text">Each tool saves to a secret gist on your GitHub account. Each device connects once with a token.</p>' +
         '<ol class="steps">' +
           '<li><span><b>Open <a href="' + TOKEN_URL + '" target="_blank" rel="noopener">GitHub’s token page</a></b> and sign in.</span></li>' +
           '<li><span><b>Keep only gist ticked</b> and pick an expiration (“No expiration” means you won’t do this again). Tap Generate token.</span></li>' +
@@ -687,7 +687,7 @@ dialog h2{margin:0 0 .75rem;font:800 1.75rem/1 var(--display)}
         "</ol>" +
         '<form class="token-row" id="token-form" novalidate><input id="token-in" type="password" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="ghp_…" aria-label="GitHub token"><button type="submit" id="token-go">Connect</button></form>' +
         '<p class="sheet-err" id="token-err" hidden></p>' +
-        '<p class="sheet-note">The token can only read and write gists, and it stays on this device. A secret gist isn’t listed on your profile or in search, but anyone with its link can open it.</p>';
+        '<p class="sheet-note">The token can only read and write gists and stays on this device. A secret gist is unlisted, but anyone with its link can open it.</p>';
       return;
     }
     const who = account.user();

@@ -12,11 +12,16 @@ lesson: 2
 **Q.** When do you write ghost notes, and what do they actually do to a listener?
 
 > [!question]- Answer
-> **After** the main pattern is finished — kick, snare and basic hat complete, then a distinct second pass hunting for the gaps where nothing is hitting. Mechanically: the ear leans toward an expected strong beat, gets a syncopated ghost hit instead, and that **displaced anticipation is the pleasurable tension of groove**. Not decoration — the mechanism.
+> Write them **after** the main pattern is finished (kick, snare, basic hat), as a distinct second pass hunting for gaps.
+>
+> Mechanism: the ear leans toward an expected strong beat, gets a syncopated ghost instead, and that **displaced anticipation is the pleasurable tension of groove**.
+>
+> Not decoration — the mechanism.
 
 ## Why it matters
 
-Writing them simultaneously with the main pattern produces clutter, because you can't see the gaps until the anchors exist. And knowing *why* they work tells you where to put them: at the point of maximum expectation, not evenly.
+- Written alongside the main pattern they make clutter; you can't see the gaps until the anchors exist.
+- Put them at the point of maximum expectation, not evenly.
 
 ## Drill
 

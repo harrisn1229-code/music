@@ -164,7 +164,10 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q6.** **Count the distinct melodic lines in the soloed low end — two of them is the usual cause**
 > *Rubric (5):* says to solo the low end and count how many distinct melodic lines are running (2) · says two different low lines read as mud rather than as richness, where doubling one line is fine (2) · says muddy low ends are usually an arrangement problem rather than an EQ problem (1)
-> The reason this is the more likely cause is that the ear stops separating simultaneous parts as they get lower. Two independent lines in the mid range are heard as two voices; the same two an octave below middle C are heard as one rumble that keeps changing pitch for no reason a listener can follow. No filter recovers that, because the information the ear needs to separate them was never available. So the first move is to count: solo the low end and see whether there is a bass and an 808 both playing something of their own, or a synth bass and a sub with different notes. If there are two, the fix is to delete one or make them the same line, and the EQ decision you were about to make disappears.
+> **The ear stops separating simultaneous parts as they get lower.** Two mid-range lines are two voices. The same two an octave below middle C are one rumble changing pitch for no reason a listener can follow.
+> **No filter recovers that,** because the information was never there.
+> **First move:** solo the low end and count. A bass and an 808 each playing something, or a synth bass and a sub on different notes?
+> **If two:** delete one or make them the same line. The EQ decision disappears.
 >
 > **Q7.** **Busyness is decided by what else is moving — and two chords means the riffs are the line**
 > Showcase lines work over static held chords. Static harmony moves all the interest into the fills between roots, where one perfectly placed fill can be the whole event.
@@ -189,7 +192,11 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q14.** **You get two thin sources and the same collision — sidechaining is the version made in time**
 > *Rubric (5):* says cutting both weakens each without resolving the overlap (2) · says ownership means one source keeps its fundamental intact and the other gives it up (2) · names sidechaining, or automating kick length by section, as the same decision made in time rather than frequency (1)
-> Two sources peaking at the same frequency still peak at the same frequency after you've taken a few decibels out of each — the overlap is unchanged and now neither has the weight it needed. The decision the collision is asking for is which one holds the low end, and the answer has to be one of them. What you cut will sound diminished in solo and won't sound diminished in the mix, because the range it gave up was never audible as its own thing there. The alternative framing is to separate them in time instead: sidechain the bass to the kick so the two never occupy that region on the same instant, or automate the kick's length by section so it gets out of the way where the bass is sustaining. Same decision, different axis.
+> **Cutting a few dB from each:** both still peak at the same frequency, and neither has the weight it needed.
+> **The collision asks for a choice:** one holds the low end.
+> **What you cut** sounds diminished in solo and not in the mix, since the range it gave up was never audible as its own thing.
+> **Alternative axis:** separate in time. Sidechain the bass to the kick, or automate the kick's length by section.
+> **Same decision,** different axis.
 >
 > **Q15.** **Pitch it up an octave or more, tune it there, drop it back — sub pitch is inaudible as pitch**
 > The ear genuinely can't do the job at 40 Hz on most systems, so tuning in place is guessing. Same principle as tuning the kick: a low end on the wrong note fights the song.
@@ -202,6 +209,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q18.** **The sound ladder for tone, and swapping the kick rather than gutting it in the sub decision**
 > *Rubric (5):* names the sound ladder — changing the source before processing a patch that was never going to get there (2) · names swapping the kick for one with more high-end character when high-passing guts it, rather than cutting harder (2) · states the shared principle that the fix is upstream, and processing only refines a source that was already close (1)
-> Both are the same instruction arriving in different clothes. On the tone side, a bass patch that isn't the sound you want does not become that sound through a chain, so the escalation is to change the instrument — a different preset, a different synth, a played or sampled bass, a real signal through an amp — one rung at a time until the source is right. On the low-end side, a kick that falls apart when you high-pass it is telling you it had nothing above the sub to begin with, and the answer is a different kick rather than a more careful filter. The principle underneath both is that a chain refines and does not transform. It's also the drum course's opening claim, which is why it appears in three separate places in the school: the most expensive mistake in production is spending an hour improving something that was the wrong choice five minutes in.
+> **Tone side:** a bass patch that isn't the sound you want won't become it through a chain. Change the instrument (preset, synth, played or sampled bass, real signal through an amp), one rung at a time.
+> **Low-end side:** a kick that falls apart when high-passed had nothing above the sub. Use a different kick, not a more careful filter.
+> **Principle:** a chain refines and does not transform. The drum course opens with it too.
+> **Costliest mistake:** an hour spent improving the wrong choice you could have swapped in five minutes.
 
 ## ✅ End of test

@@ -49,7 +49,9 @@ music_enriched: true
 
 **Turnback into the closing vamp:** A7 → G7 (see *Solo concepts* below — this is the tune's trickiest single move)
 
-**The literal chord symbols behind the above:** E♭maj7 → A13 (V7 of the next key) → Dmaj7 (I, a clean 5–1) → A♭7 (tritone sub standing in for D7, itself V of the next key) → Gmaj7 (I) → F♯7♯9 → Bm7 → C7♯11 → Bm7 → Bm7/A → A♭m7♭5 → Gm7 → C7 (a genuine **ii–V** into F) → Fmaj7 (I) → B7 (tritone sub setting up B♭) → B♭maj7 → A7 (V7, turning the form back around into the top G7 vamp). This lines up with the vault's own key-center summary above (E♭ → D → G → B minor → F/B♭/D minor). See [[The ii-V-I]], [[Chord Substitution]].
+- **The literal chord symbols behind the above:** E♭maj7 → A13 (V7 of the next key) → Dmaj7 (I, a clean 5–1) → A♭7 (tritone sub standing in for D7, itself V of the next key) → Gmaj7 (I) → F♯7♯9 → Bm7 → C7♯11 → Bm7 → Bm7/A → A♭m7♭5 → Gm7 → C7 (a genuine **ii–V** into F) → Fmaj7 (I) → B7 (tritone sub setting up B♭) → B♭maj7 → A7 (V7, turning the form back around into the top G7 vamp).
+- This lines up with the vault's own key-center summary above (E♭ → D → G → B minor → F/B♭/D minor).
+- See [[The ii-V-I]], [[Chord Substitution]].
 
 ## Solo concepts by chord (Nathan Borton's breakdown)
 

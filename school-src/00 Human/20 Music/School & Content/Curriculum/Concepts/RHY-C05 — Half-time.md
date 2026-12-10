@@ -12,11 +12,14 @@ lesson: 3
 **Q.** What is a half-time feel, and what happens to the backbeat?
 
 > [!question]- Answer
-> **The backbeat moves to beat 3** instead of 2 and 4, so the groove **feels half as fast at the same tempo**. A track written at 140 feels like ~70.
+> **The backbeat moves to beat 3** (not 2 and 4).
+>
+> The groove **feels half as fast at the same tempo**: a track at 140 feels like ~70.
 
 ## Why it matters
 
-It's the defining rhythmic fact of your primary genre. The ear judges groove speed almost entirely from snare placement, which is why this works. It's the trick that lets trap be fast enough for busy hi-hats and slow enough to rap over, simultaneously.
+- Defining rhythmic fact of your primary genre.
+- The ear judges groove speed mostly from snare placement — so trap can be fast enough for busy hats and slow enough to rap over.
 
 ## Drill
 

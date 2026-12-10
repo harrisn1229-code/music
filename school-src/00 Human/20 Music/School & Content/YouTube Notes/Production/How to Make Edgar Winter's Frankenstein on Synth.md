@@ -23,8 +23,12 @@ A deep, three-part breakdown of Edgar Winter's "Frankenstein" on an ARP 2600: th
 ## Techniques
 
 **Lead patch + wah processing:**
-- **3-oscillator lead**: VCO1 square wave, VCO2 a pulse wave with its pulse-width hardwired to be modulated by the ADSR envelope generator (a standing patch he keeps wired rather than a one-off), VCO3 a sawtooth — all three feed the filter. Filter envelope: slow decay to a sustain level, no attack, quick release. No VCA — filter output goes straight to the mixer.
-- **Wah pedal signal chain**: filter output → a preamp (to get line level ready for a pedal) → a Crybaby wah with a TDK chip. **Critical addition: blend a straight (unprocessed) copy of the signal back in alongside the wah'd signal** — the wah-affected signal alone loses fundamental/pitch clarity as the wah sweeps; adding the dry signal back in keeps a constant fundamental/pitch reference under the moving wah color, producing a fuller, more "real" instrument-like result than either signal alone. A general parallel-processing principle: process a sound, then reintroduce an unprocessed copy alongside it rather than replacing the source entirely.
+- **3-oscillator lead**: VCO1 square wave, VCO2 a pulse wave with its pulse-width hardwired to be modulated by the ADSR envelope generator (a standing patch he keeps wired rather than a one-off), VCO3 a sawtooth — all three feed the filter.
+  - Filter envelope: slow decay to a sustain level, no attack, quick release.
+  - No VCA — filter output goes straight to the mixer.
+- **Wah pedal signal chain**: filter output → a preamp (to get line level ready for a pedal) → a Crybaby wah with a TDK chip.
+  - **Critical addition: blend a straight (unprocessed) copy of the signal back in alongside the wah'd signal** — the wah-affected signal alone loses fundamental/pitch clarity as the wah sweeps; adding the dry signal back in keeps a constant fundamental/pitch reference under the moving wah color, producing a fuller, more "real" instrument-like result than either signal alone.
+  - A general parallel-processing principle: process a sound, then reintroduce an unprocessed copy alongside it rather than replacing the source entirely.
 - **Old vs. new ARP 2600 keyboard note**: the vintage keyboard's pitch-bend wheel behaves differently (bipolar, no center detent, exponential response, effectively "takes off" from a floor rather than a fixed center) than a modern reissue's — a specific patch/performance move sometimes genuinely requires period-correct hardware to replicate exactly.
 
 **Bass patch:**

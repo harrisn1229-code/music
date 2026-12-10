@@ -19,7 +19,9 @@ briefed: backlog
 
 ## Synopsis
 
-Beginner-level overview of drum kit anatomy (kick/snare/hi-hat/toms/cymbals) and percussion's supporting role, part of the [[Beat Making 101 - Elements of a Beat|Beat Making 101]] series. **Note for Nate:** this is a "what is a drum kit" explainer aimed at someone who has never identified individual kit pieces by ear — kick/snare/hi-hat roles, crash-vs-ride distinction, "listen for the drums" ear-training advice. Nothing here goes beyond what's already deeply covered (with actual settings, sample-selection, and pattern technique) in [[Sample Selection and Manipulation - Realistic Drum Programming - The Ultimate Guide (Part 1)]] and [[Pattern Creation - Realistic Drum Programming - The Ultimate Guide (Part 2)]] — no new routing warranted.
+- Beginner-level overview of drum kit anatomy (kick/snare/hi-hat/toms/cymbals) and percussion's supporting role, part of the [[Beat Making 101 - Elements of a Beat|Beat Making 101]] series.
+  - **Note for Nate:** this is a "what is a drum kit" explainer aimed at someone who has never identified individual kit pieces by ear — kick/snare/hi-hat roles, crash-vs-ride distinction, "listen for the drums" ear-training advice.
+  - Nothing here goes beyond what's already deeply covered (with actual settings, sample-selection, and pattern technique) in [[Sample Selection and Manipulation - Realistic Drum Programming - The Ultimate Guide (Part 1)]] and [[Pattern Creation - Realistic Drum Programming - The Ultimate Guide (Part 2)]] — no new routing warranted.
 
 ## Techniques
 

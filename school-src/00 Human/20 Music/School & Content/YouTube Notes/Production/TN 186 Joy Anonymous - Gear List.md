@@ -19,7 +19,9 @@ briefed: backlog
 
 ## Synopsis
 
-A Patreon-exclusive gear-list PDF (6 pages) accompanying Tape Notes' Joy Anonymous episode (TN 186) — no video/audio, a clickable "explore the gear" spread with one item per page, each carrying only a one-line vendor-style description, no artist-specific settings or technique (same shape as [[TN 187 Overmono - Gear List]]). Companion piece to [[TN 186 Joy Anonymous - Full Video Episode]] (processed separately). Shorter list than Overmono's — 12 items, split fairly evenly between plugins, hardware synths/samplers, and studio mics.
+- A Patreon-exclusive gear-list PDF (6 pages) accompanying Tape Notes' Joy Anonymous episode (TN 186) — no video/audio, a clickable "explore the gear" spread with one item per page, each carrying only a one-line vendor-style description, no artist-specific settings or technique (same shape as [[TN 187 Overmono - Gear List]]).
+  - Companion piece to [[TN 186 Joy Anonymous - Full Video Episode]] (processed separately).
+  - Shorter list than Overmono's — 12 items, split fairly evenly between plugins, hardware synths/samplers, and studio mics.
 
 ## What's shown
 

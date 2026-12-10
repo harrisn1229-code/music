@@ -62,4 +62,9 @@ Practical use: pick the mechanism before you pick the parts. Arranging a psych-p
 
 ## How new genres actually diverge
 
-New genres form when an established one gets ONE of its defining pillars changed, not several at once — change tempo/drum-groove/instrumentation/harmony all together and the result reads as unrelated noise, not a new genre listeners can place ("break all the rules and you're not making house music anymore — you're not making anything people can latch onto"). Example: Led Zeppelin's hard rock → folk-rock songs swap only the guitar (electric → acoustic); tempo, song structure, vocal delivery, and everything else stays put, which is exactly why the folk-rock songs still read as recognizably Led Zeppelin rather than a different band. Practical takeaway when building a genre-fusion idea: identify which single pillar (tempo, drum groove, harmony vocabulary, primary timbre/instrumentation) is changing, and hold the others to genre-standard so the listener has a bridge in. — David Bennett, [[David Bennett on Music Theory, Composition & the YouTube Life Sonic Sorcery Podcast No. 04]]
+- New genres form when an established one gets ONE of its defining pillars changed, not several at once
+- Change tempo/drum-groove/instrumentation/harmony all together and the result reads as unrelated noise, not a new genre listeners can place ("break all the rules and you're not making house music anymore — you're not making anything people can latch onto").
+- Example: Led Zeppelin's hard rock → folk-rock songs swap only the guitar (electric → acoustic)
+- Tempo, song structure, vocal delivery, and everything else stays put, which is exactly why the folk-rock songs still read as recognizably Led Zeppelin rather than a different band.
+- Practical takeaway when building a genre-fusion idea: identify which single pillar (tempo, drum groove, harmony vocabulary, primary timbre/instrumentation) is changing, and hold the others to genre-standard so the listener has a bridge in.
+- David Bennett, [[David Bennett on Music Theory, Composition & the YouTube Life Sonic Sorcery Podcast No. 04]]

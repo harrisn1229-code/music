@@ -9,12 +9,16 @@ tags: [chain, guitar, style, rnb, texture]
 
 # SZA R&B Guitar Chain
 
-**Reference/vibe:** a nostalgic, ambient R&B guitar sound built from **two layers of the same guitar part** — a dry, tightly processed signal chain, plus a second reamped pass through a hardware pedal that detunes/delays the signal out of time, layered on top as a wash. Recreated (not a confirmed session breakdown) by loner from *Blind*, on SZA's *SOS* — [the secrets behind sza's 'sos' production!?](https://www.youtube.com/watch?v=qbkFwpExtVQ).
+- **Reference/vibe:** a nostalgic, ambient R&B guitar sound built from **two layers of the same guitar part** — a dry, tightly processed signal chain, plus a second reamped pass through a hardware pedal that detunes/delays the signal out of time, layered on top as a wash.
+- Recreated (not a confirmed session breakdown) by loner from *Blind*, on SZA's *SOS*
+- — [the secrets behind sza's 'sos' production!?](https://www.youtube.com/watch?v=qbkFwpExtVQ).
 **Signal source:** a clean electric guitar, arpeggiated chord progression, for a nostalgic feel. Works over [[1 Electric Guitar DI Track|Electric Guitar DI Track]].
 
 ## Chain overview
 
-Layer 1 (dry) sets the main tone: EQ → compressor → spring reverb → short slap delay → flanger → shaper box. Layer 2 (texture) re-runs the *same performance* through a Montreal Assembly Count to 5 hardware pedal (set to detune/delay the signal out of time), then shaper box → EQ → reverb → pan, and sits underneath/behind Layer 1 as an ambient wash rather than replacing it. The two layers are meant to be heard together — Layer 1 carries the part, Layer 2 blurs it.
+- Layer 1 (dry) sets the main tone: EQ → compressor → spring reverb → short slap delay → flanger → shaper box.
+- Layer 2 (texture) re-runs the *same performance* through a Montreal Assembly Count to 5 hardware pedal (set to detune/delay the signal out of time), then shaper box → EQ → reverb → pan, and sits underneath/behind Layer 1 as an ambient wash rather than replacing it.
+- The two layers are meant to be heard together — Layer 1 carries the part, Layer 2 blurs it.
 
 ## Step 1 — Layer 1: dry signal chain
 
@@ -27,13 +31,18 @@ Clean guitar, arpeggiated, tracked simply — no drive/distortion at the source,
 5. **Flanger** — [[Phaser-Flanger]] or [[kHs Flanger]] for movement/width after the delay.
 6. **Shaper box** — a rhythmic/transient/volume-shaping stage as the final coloring device on the dry layer. No ShaperBox (Cableguys) owned — see [[Plugin Wishlist]] (medium-impact item, already reused across multiple videos).
 
-**Why:** each stage in Layer 1 is doing one job — EQ shapes tone, compressor levels dynamics, reverb + delay set space, flanger + shaper add movement/texture right at the end — a fairly standard "clean guitar → space → movement" build, but kept restrained so it reads as the main, in-focus part.
+- **Why:** each stage in Layer 1 is doing one job
+- EQ shapes tone, compressor levels dynamics, reverb + delay set space, flanger + shaper add movement/texture right at the end
+- a fairly standard "clean guitar → space → movement" build, but kept restrained so it reads as the main, in-focus part.
 
 ## Step 2 — Layer 2: reamped ambient texture layer
 
 Re-run the *exact same guitar performance* (not a new take) through a second processing path:
 
-1. **Montreal Assembly Count to 5** (hardware pedal) — set to delay/detune the signal so it reads as slightly out of time with the original. No hardware equivalent owned/tracked; substitute a modulated pitch/delay device (e.g. [[Shifter]] or [[Pitch Loop 89]] detuned + a short delay) to approximate the "out of time" character. → [[Plugin Wishlist]]
+1. **Montreal Assembly Count to 5**
+   - (hardware pedal) — set to delay/detune the signal so it reads as slightly out of time with the original.
+   - No hardware equivalent owned/tracked; substitute a modulated pitch/delay device (e.g. [[Shifter]] or [[Pitch Loop 89]] detuned + a short delay) to approximate the "out of time" character.
+   - → [[Plugin Wishlist]]
 2. **Shaper box** — same role as Layer 1's shaper stage, on the reamped signal.
 3. **EQ** — carve this layer so it sits behind/around Layer 1 rather than competing with it (e.g. scoop the frequencies Layer 1 already owns). → [[EQ Eight]]
 4. **Reverb** — a second, likely larger/washier reverb than Layer 1's spring, to push this pass further back in the mix. → [[Reverb]] (effect)

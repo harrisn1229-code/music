@@ -18,7 +18,9 @@ tags: [yt-note, music, guitar, theory, chords, inversions, reggae, fingerstyle]
 
 ## Synopsis
 
-Minor-triad inversion practice built entirely around one short, real song segment — Bob Marley's "Natural Mystic" (the Dm–Am reggae verse vamp) — rather than an abstract drill. Teaches the three inversion shapes of a minor triad on the top three strings, voice-leads between them, then layers a fingerstyle reggae bass line underneath to produce a solo-guitar arrangement playing chords and bass simultaneously. A worked example of Jared's stated general practice philosophy: extract a small, real musical segment, isolate the technical concept it demonstrates, and loop that segment as the actual exercise rather than drilling the concept in the abstract or performing the whole song.
+- Minor-triad inversion practice built entirely around one short, real song segment — Bob Marley's "Natural Mystic" (the Dm–Am reggae verse vamp) — rather than an abstract drill.
+  - Teaches the three inversion shapes of a minor triad on the top three strings, voice-leads between them, then layers a fingerstyle reggae bass line underneath to produce a solo-guitar arrangement playing chords and bass simultaneously.
+  - A worked example of Jared's stated general practice philosophy: extract a small, real musical segment, isolate the technical concept it demonstrates, and loop that segment as the actual exercise rather than drilling the concept in the abstract or performing the whole song.
 
 ## What's taught
 

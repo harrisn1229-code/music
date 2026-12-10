@@ -18,7 +18,9 @@ briefed: backlog
 
 ## Synopsis
 
-Guy Lawrence's (Disclosure) very first Twitch stream — a studio tour + live beat-making session recorded from his home studio just before the *ENERGY* album release (Aug 2020). Unlike the later, more focused production-breakdown streams, this one is a loose "welcome to the studio" hang: he walks through his hardware (Roland Boutique series, Novation Peak, vintage Juno-106/Andromeda/Sub Phatty, monitor chain), explains his Logic template philosophy (a pre-built 81-track "studio already plugged in" session rather than starting from blank), talks through his signature effects chains (H-Delay, Valhalla reverbs, Logic Chorus + Roto Cab for the classic "Disclosure sound"), makes a rough beat live using the TB-303/SH-101/Dilla-style samples, then opens the actual "My Hi" session (the ENERGY-era single) to walk through its real drum-bus and bass-track processing chains. Heavy on workflow/mindset advice (keep writing through blocks, draw inspiration freely, don't over-perfect swing early) alongside genuinely concrete plugin/hardware technique.
+- Guy Lawrence's (Disclosure) very first Twitch stream — a studio tour + live beat-making session recorded from his home studio just before the *ENERGY* album release (Aug 2020).
+  - Unlike the later, more focused production-breakdown streams, this one is a loose "welcome to the studio" hang: he walks through his hardware (Roland Boutique series, Novation Peak, vintage Juno-106/Andromeda/Sub Phatty, monitor chain), explains his Logic template philosophy (a pre-built 81-track "studio already plugged in" session rather than starting from blank), talks through his signature effects chains (H-Delay, Valhalla reverbs, Logic Chorus + Roto Cab for the classic "Disclosure sound"), makes a rough beat live using the TB-303/SH-101/Dilla-style samples, then opens the actual "My Hi" session (the ENERGY-era single) to walk through its real drum-bus and bass-track processing chains.
+  - Heavy on workflow/mindset advice (keep writing through blocks, draw inspiration freely, don't over-perfect swing early) alongside genuinely concrete plugin/hardware technique.
 
 ## Techniques
 

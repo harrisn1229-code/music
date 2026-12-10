@@ -15,17 +15,15 @@ music_enriched: true
 
 # Finger Independence and Grip Control (Three Fixes)
 
-Three short fretting-hand fixes targeting index-finger over-anchoring and excess grip tension.
+**What it is** — three short fretting-hand fixes for two faults: the index finger over-anchoring, and too much grip tension.
 
-## The three exercises
+## How to run it
 
-1. **Open-string finger workout** — incorporate open strings into a chromatic pattern so every finger must lift off between notes; run it with no wrist assistance, isolating the motion to the fingers alone.
-2. **Non-anchored lick** — play a lick where the index finger deliberately can't stay planted on one string, forcing the other fingers to work without its support.
-3. **Decreasing-grip chromatic workout** — the open-string pattern from exercise 1, this time deliberately reducing grip pressure rep by rep until notes start to die, to find the real minimum-pressure sweet spot by feel.
+1. **Open-string finger workout** — weave open strings into a chromatic pattern so every finger must lift between notes. No wrist help: only the fingers move.
+2. **Non-anchored lick** — a lick where the index finger can't stay planted on one string, so the other fingers work without its support.
+3. **Decreasing-grip chromatic** — repeat the pattern from step 1 and press a little lighter each rep. Stop where notes start to die; that is your real minimum pressure.
 
-## Why `reinforces: []` is correct here
-
-Pure fretting-hand finger-independence and grip-tension calibration — no scale, mode or chord-tone knowledge involved.
+**Why no concepts** — finger independence and grip calibration only.
 
 ## Related
 

@@ -138,7 +138,8 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q4.** C — a semitone **above** B
 > *Also accepted:* C · up a semitone from B · the C above it
-> Sharpening always raises, so B♯ is the pitch a semitone above B, which is C. Because B is the last letter before the alphabet restarts, that step lands on the next octave's C. In C♯ major it has to be spelled B♯ rather than C so the scale keeps one note per letter, with B♯ as the leading tone resolving up to C♯.
+> **Sharpening always raises:** B♯ is a semitone above B, which is C (the next octave's C).
+> **Why spell it B♯:** in C♯ major the scale needs one note per letter, so the leading tone is B♯, resolving up to C♯.
 >
 > **Q5.** Context — the key you're in and which letter the music needs next
 > *Rubric (5):* names context/key (2) · names the letter-sequence requirement (2) · gives a concrete example (1)

@@ -42,7 +42,9 @@ swept: 2026-07-19
 **Main loop:** Fmaj7 – C – E7 – Am
 → **IVmaj7 – I – V7/vi – vi**
 
-The E7 is a **[[Secondary Dominants|secondary dominant]] (V7/vi)** that tonicizes the Am, pulling the loop toward its minor relative before landing there — that pull is where the mellow, introspective feel comes from. The whole loop lives on [[Seventh Chords|7th chords]] (Fmaj7 → E7), which is what gives it the jazzy, Frank-Ocean softness rather than a plain pop-major feel. See [[Chord Progressions]] · [[Chords by Key]].
+- The E7 is a **[[Secondary Dominants|secondary dominant]] (V7/vi)** that tonicizes the Am, pulling the loop toward its minor relative before landing there — that pull is where the mellow, introspective feel comes from.
+- The whole loop lives on [[Seventh Chords|7th chords]] (Fmaj7 → E7), which is what gives it the jazzy, Frank-Ocean softness rather than a plain pop-major feel.
+- See [[Chord Progressions]] · [[Chords by Key]].
 
 *User-verified chords (corrects an earlier unverified Hooktheory/Ultimate Guitar reading).*
 

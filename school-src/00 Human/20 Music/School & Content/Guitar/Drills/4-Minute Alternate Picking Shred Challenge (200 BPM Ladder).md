@@ -15,18 +15,19 @@ music_enriched: true
 
 # 4-Minute Alternate Picking Shred Challenge (200 BPM Ladder)
 
-A short daily play-along: an ascending 3-note pattern (×4) then a descending 3-note pattern (×4), then alternating between the two, run through tempo blocks climbing toward 200 BPM in straight 16th notes.
+**What it is** — a short daily play-along in straight 16th notes, tempo blocks climbing from 100 to **200 BPM**.
+**Pattern** — ascending 3-note pattern ×4, then descending 3-note pattern ×4, then alternating the two.
 
 ## How to run it
 
-- Strict alternate picking throughout (no economy shortcuts) — down/up/down/up regardless of string change.
-- Stay relaxed; a fully locked/tensed wrist is both a speed ceiling and an injury risk at this tempo.
-- Log the tempo where you get stuck plus the date, come back the next day, and try to push past it — day-over-day overload, not a one-off run.
-- Good finisher once basic wrist-unlocking work (see [[Directional Alternate Picking System]]) is already in place — this drill is pure speed ladder, no technique-building content of its own.
+1. Strict alternate picking: down–up–down–up, whatever the string change. No economy shortcuts.
+2. Stay relaxed. A locked wrist caps your speed and risks injury at this tempo.
+3. Log the date and the tempo where you got stuck.
+4. Next day, push past it. Day-over-day overload, not a one-off run.
 
-## Why `reinforces: []` is correct here
+**Use it as** — a finisher once wrist-unlocking work (see [[Directional Alternate Picking System]]) is in place. It builds no technique of its own.
 
-Pure alternate-picking speed on a fixed pattern — no scale, mode, or chord-tone knowledge involved. Per the Drill Index's drill-vs-routine test, this is a drill you can run on autopilot once the pattern is memorized.
+**Why no concepts** — a fixed pattern you can run on autopilot once memorised.
 
 ## Related
 

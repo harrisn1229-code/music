@@ -191,7 +191,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q11.** **Both tritone notes sit a semitone from a tonic chord tone. Tritone substitution shares the fact.**
 > *Rubric (5):* names the tritone as the source of the instability (1) · says each note resolves by half step into a chord tone of I (2) · names tritone substitution, or another technique built on the same interval (2)
-> A dominant 7th contains a tritone, the most unstable interval in the system, so the chord is heard as needing to go somewhere. The resolution is inevitable rather than merely likely because it's maximally efficient: both voices move a semitone and both land on tonic chord tones. Tritone substitution follows directly — two dominant chords a tritone apart share the same tritone, so they can stand in for each other and resolve to the same place.
+> **Tritone:** a dominant 7th contains one, the most unstable interval, so the chord needs to go somewhere.
+> **Why V–I is inevitable:** the resolution is maximally efficient. Both voices move a semitone and land on tonic chord tones.
+> **Tritone substitution:** two dominants a tritone apart share the same tritone, so they can stand in for each other and resolve to the same place.
 >
 > **Q12.** **E7, made by raising the 3rd of Em to G♯ — labelled V/vi**
 > *Also accepted:* E7 · five of six
@@ -210,7 +212,8 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q17.** **Secondary dominants add pull; borrowed chords add colour**
 > *Rubric (5):* states the pull-versus-colour distinction (2) · gives a correct secondary-dominant example in C with its target (1) · gives a correct borrowed-chord example in C (1) · says one creates motion and the other mood (1)
-> A secondary dominant inserts tension aimed at a specific chord: E7 in front of Am pulls into it, because the G♯ is a borrowed leading tone. A borrowed chord recolours a slot without redirecting anything: swapping F for Fm keeps the same predominant job and the same destination, and only the shade changes. One acts horizontally, on where the progression is going; the other vertically, on how a moment feels.
+> **Secondary dominant:** E7 before Am pulls into it, because **G♯** is a borrowed leading tone. It acts horizontally, on where the progression goes.
+> **Borrowed chord:** F → Fm keeps the same predominant job and destination, and only the shade changes. It acts vertically, on how a moment feels.
 >
 > **Q18.** **Approached by step, left by step, same direction — and they're what lifts a melody past arpeggio**
 > A line of chord tones only outlines the harmony; the notes in between create the momentary friction that reads as melodic motion.
@@ -220,5 +223,7 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q20.** **Am — vi in C and ii in G — confirmed by D7–G; without a pivot the new key arrives unprepared**
 > *Rubric (5):* names Am and gives both functions correctly (2) · gives D7–G or an equivalent confirming cadence (2) · says that without the pivot the change is abrupt or unconvincing (1)
-> Am is diatonic to both keys, so it can be approached as vi in C and heard as ii in G without anything sounding wrong at the moment of reinterpretation. Following it with D7–G supplies the cadence that resets the ear's sense of home, which is what makes it a modulation rather than a visit. Without the pivot you'd be dropping into G with no shared ground — either an abrupt lurch, or a passage the ear keeps trying to hear as V of C rather than as a new tonic.
+> **Pivot:** Am is diatonic to both keys, so it is vi in C and ii in G with no jolt at the reinterpretation.
+> **The cadence:** D7 – G (V7 – I in G) resets the ear's sense of home, which makes it a modulation rather than a visit.
+> **Without a pivot:** an abrupt lurch into G, or a passage the ear keeps hearing as V of C.
 ## ✅ End of test

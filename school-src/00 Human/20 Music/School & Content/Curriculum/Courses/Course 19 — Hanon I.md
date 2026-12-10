@@ -14,6 +14,8 @@ concepts: 0
 
 The first ten exercises of Hanon's *The Virtuoso Pianist* — Part I's preparatory work on agility, finger independence and evenness, one exercise per lesson, hands an octave apart in C.
 
+**How to play every exercise** — fingers lifted high and precise; both hands carry the same difficulty.
+
 **What it assumes**
 
 - Nothing. Hanon starts from zero, and Part I is where it starts.
@@ -60,7 +62,7 @@ These are Hanon's own instructions, printed in the book, and they are the method
 
 **Homework**
 
-- [ ] **Play** (~10 min) — Exercise 1, p. 1 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — Part I's block mark. Fingers lifted high and precisely, both hands carrying the same difficulty.
+- [ ] **Play** (~10 min) — Exercise 1, p. 1 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — Part I's block mark.
 
 ### Lesson 2 — Exercise 2: 3–4 Fingers, Played Together With Exercise 1
 
@@ -71,7 +73,7 @@ These are Hanon's own instructions, printed in the book, and they are the method
 
 **Homework**
 
-- [ ] **Play** (~10 min) — Exercise 2, pp. 2–3 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — Part I's block mark. Fingers lifted high and precisely, both hands carrying the same difficulty.
+- [ ] **Play** (~10 min) — Exercise 2, pp. 2–3 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — Part I's block mark.
 
 ### Lesson 3 — Exercise 3: 2-3-4 Fingers
 
@@ -82,7 +84,7 @@ These are Hanon's own instructions, printed in the book, and they are the method
 
 **Homework**
 
-- [ ] **Play** (~10 min) — Exercise 3, p. 3 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — Part I's block mark. Fingers lifted high and precisely, both hands carrying the same difficulty.
+- [ ] **Play** (~10 min) — Exercise 3, p. 3 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — Part I's block mark.
 
 ### Lesson 4 — Exercise 4: 3-4-5 Fingers, Special Exercise
 
@@ -93,7 +95,7 @@ These are Hanon's own instructions, printed in the book, and they are the method
 
 **Homework**
 
-- [ ] **Play** (~10 min) — Exercise 4, p. 4 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — Part I's block mark. Fingers lifted high and precisely, both hands carrying the same difficulty.
+- [ ] **Play** (~10 min) — Exercise 4, p. 4 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — Part I's block mark.
 
 ### Lesson 5 — Exercise 5: 1-2-3-4-5, All Fingers Lifted High and Precisely
 
@@ -104,7 +106,7 @@ These are Hanon's own instructions, printed in the book, and they are the method
 
 **Homework**
 
-- [ ] **Play** (~10 min) — Exercise 5, p. 5 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — Part I's block mark. Fingers lifted high and precisely, both hands carrying the same difficulty.
+- [ ] **Play** (~10 min) — Exercise 5, p. 5 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — Part I's block mark.
 
 ### Lesson 6 — Exercise 6: Daily Consolidation of Exercises 1–5
 
@@ -116,7 +118,7 @@ These are Hanon's own instructions, printed in the book, and they are the method
 
 **Homework**
 
-- [ ] **Play** (~10 min) — Exercise 6, p. 6 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — Part I's block mark. Fingers lifted high and precisely, both hands carrying the same difficulty.
+- [ ] **Play** (~10 min) — Exercise 6, p. 6 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — Part I's block mark.
 
 ### Lesson 7 — Exercise 7: 3-4-5 Fingers, of the Greatest Importance
 
@@ -127,7 +129,7 @@ These are Hanon's own instructions, printed in the book, and they are the method
 
 **Homework**
 
-- [ ] **Play** (~10 min) — Exercise 7, p. 7 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — Part I's block mark. Fingers lifted high and precisely, both hands carrying the same difficulty.
+- [ ] **Play** (~10 min) — Exercise 7, p. 7 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — Part I's block mark.
 
 ### Lesson 8 — Exercise 8: 1-2-3-4-5, Very Important for All Five Fingers
 
@@ -138,7 +140,7 @@ These are Hanon's own instructions, printed in the book, and they are the method
 
 **Homework**
 
-- [ ] **Play** (~10 min) — Exercise 8, p. 8 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — Part I's block mark. Fingers lifted high and precisely, both hands carrying the same difficulty.
+- [ ] **Play** (~10 min) — Exercise 8, p. 8 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — Part I's block mark.
 
 ### Lesson 9 — Exercise 9: 4–5 Extension, General Finger Exercise
 
@@ -149,7 +151,7 @@ These are Hanon's own instructions, printed in the book, and they are the method
 
 **Homework**
 
-- [ ] **Play** (~10 min) — Exercise 9, p. 9 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — Part I's block mark. Fingers lifted high and precisely, both hands carrying the same difficulty.
+- [ ] **Play** (~10 min) — Exercise 9, p. 9 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — Part I's block mark.
 
 ### Lesson 10 — Exercise 10: 3–4 Trill Preparation, Left Hand Ascending / Right Hand Descending
 
@@ -160,13 +162,15 @@ These are Hanon's own instructions, printed in the book, and they are the method
 
 **Homework**
 
-- [ ] **Play** (~10 min) — Exercise 10, p. 10 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — Part I's block mark. Fingers lifted high and precisely, both hands carrying the same difficulty.
+- [ ] **Play** (~10 min) — Exercise 10, p. 10 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — Part I's block mark.
 
 ## Course final
 
 A **performance check**, not a test page. There are no `type: school-test` pages in this course and nothing here enters the spaced-repetition drip — finger facility is a motor skill, and the drip is for facts.
 
-The check is a rep: play exercises 1 through 10 back to back, in order, at the tempo each one is marked for, fingers high and precise, both hands equal. Pass is your own honest read of whether it was clean and even. Nothing in the system can hear the piano, so nothing here pretends to grade it.
+**The check is a rep.** Play exercises 1 through 10 back to back, in order, each at its marked tempo, fingers high and precise, both hands equal.
+
+**Pass** = your own honest read that it was clean and even. Nothing here can hear the piano, so nothing pretends to grade it.
 
 ## Related
 

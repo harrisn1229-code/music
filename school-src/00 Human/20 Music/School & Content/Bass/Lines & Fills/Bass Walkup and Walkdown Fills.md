@@ -9,7 +9,11 @@ music_enriched: true
 
 # Bass Walkup and Walkdown Fills
 
-BassBuzz's **no-theory-required** version of the chromatic connective-tissue device also covered (from the theory side) on [[Chromatic Bass Lines]] and (from Jamerson's specific three-fret formula) on [[Jamerson's Root-Fifth-Octave Exercise]]: a short chromatic run that leads INTO a target root note rather than landing on it cold. The pitch is deliberately beginner-friendly — "count two frets and walk this way," no scale/key knowledge required — which makes it the right first stop for someone who isn't ready for Jamerson's three-fret/root-fifth-octave version yet. Fill gap: this is the vault's first note built specifically around this **two-fret**, rhythm-placed version of the device, worked on three real, fully-named recorded basslines rather than a single exercise; [[The BassBuzz 55-Step Bass Learning Roadmap]] step 40 ("Walk-ups and walk-downs") previously pointed only at [[Chromatic Bass Lines]], which covers the harmony/reharmonization side of chromatic bass motion, not this melodic-approach-fill version — now updated to point here too.
+BassBuzz's **no-theory-required** version of the chromatic connective-tissue device: a short chromatic run that leads INTO a target root instead of landing on it cold.
+
+- **The rule** — "count two frets and walk this way". No scale or key knowledge.
+- **First stop** for anyone not ready for Jamerson's three-fret version: [[Jamerson's Root-Fifth-Octave Exercise]]. Theory side: [[Chromatic Bass Lines]].
+- **Fill gap** — the first note built on this **two-fret**, rhythm-placed version of the device.
 
 ## The two-fret rule
 
@@ -31,9 +35,24 @@ The walk isn't just *which* frets — *when* it starts relative to the target ma
 
 ## Worked examples
 
-- **Walkup — Pixies, "Hey" (bassist Kim Deal).** Target notes B, D, G, F#, back to B. Walks up into D (two frets below, eighth-note lead-in) and into F# (open string → 1st fret → 2nd fret, same walkup pattern) using the two-eighth-note rhythm above; the G target uses a different (not walkup) pattern the video doesn't break down; the return to B (2nd fret, A string) uses the same two-frets-below walkup again. Named payoff: the walkup notes add "suspense that makes you want to hear the next bar" — they're a forward-propulsion device, not decoration for its own sake.
-- **Walkdown — Fleetwood Mac, "Gold Dust Woman" (bassist John McVie).** Target notes D, G, C, back to G, back to D. Goes straight from D to G with **no walkdown at all** (confirms rule 5 above — not every change gets one); walks down into C starting two frets above (5th → 4th → 3rd fret); a different, not-walkdown pattern into G; then a walkdown back into D starting two frets above (7th → 6th → 5th fret), using the two-sixteenth-note rhythm. Named payoff: "those walk patterns give this bass line all of its character" — a direct A/B against the plain root-only version is the fastest way to hear what the fills are actually doing.
-- **Combined walkup + walkdown — Earth, Wind & Fire, "Can't Hide Love" (bassist Verdine White).** Target notes F, Bb, G, C, F. Walks *down* into Bb, walks *up* into G, goes straight to C (no walk), then walks *down* into F — proof the two directions combine freely within one bassline rather than being an either/or per-song choice. Uses the same two-sixteenth-note rhythm as "Gold Dust Woman."
+- **Walkup — Pixies, "Hey" (bassist Kim Deal).** Targets: `B  D  G  F♯  B`.
+  - **Into D** — walkup from two frets below, eighth-note lead-in.
+  - **Into F♯** — open string → 1st fret → 2nd fret, same walkup and rhythm.
+  - **G** — a different, non-walkup pattern the video doesn't break down.
+  - **Back to B** (2nd fret, A string) — the same two-frets-below walkup.
+  - **Payoff** — the walkup adds "suspense that makes you want to hear the next bar": forward propulsion, not decoration.
+- **Walkdown — Fleetwood Mac, "Gold Dust Woman" (bassist John McVie).** Targets: `D  G  C  G  D`.
+  - **D → G** — straight, **no walkdown** (confirms rule 5: not every change gets one).
+  - **Into C** — walkdown from two frets above: 5th → 4th → 3rd fret.
+  - **Into G** — a different, non-walkdown pattern.
+  - **Back into D** — walkdown from two frets above: 7th → 6th → 5th fret, two-sixteenth-note rhythm.
+  - **Payoff** — "those walk patterns give this bass line all of its character". A/B it against the root-only version to hear what the fills do.
+- **Combined walkup + walkdown — Earth, Wind & Fire, "Can't Hide Love" (bassist Verdine White).** Targets: `F  B♭  G  C  F`.
+  - **Into B♭** — walks *down*.
+  - **Into G** — walks *up*.
+  - **Into C** — straight, no walk.
+  - **Into F** — walks *down*.
+  - **Point** — the two directions combine freely in one line. Same two-sixteenth-note rhythm as "Gold Dust Woman".
 
 ## Writing your own — apply it to a progression
 

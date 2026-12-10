@@ -12,11 +12,14 @@ tags: [chain, keys, synth, bass, style, sampling, r&b, ambient, chill, frank-oce
 
 # Frank Ocean Chill Ambient Chain
 
-**Reference/vibe:** a minimal, restrained chill/ambient R&B beat built to sound like it "could be on *Blonde*" — reverse-engineered from an early (2022) loner breakdown, [how to make chill ambient beats for frank ocean (sad/melodic chord technique)](https://www.youtube.com/watch?v=whI75NJcom8). Unlike the richer, more heavily-processed builds in [[Tory Lanez Underwater Synth Chain]] or [[Kendrick Lamar Soul Sample Chain]], this chain's whole ethos is stated directly on camera: **"that's the key to Frank Ocean's beats — they're all very simple, some of them are literally just one instrument and him singing over the top."** Every individual FX chain here is short (2–5 stages); the density comes from stacking many *quiet*, restrained layers rather than processing any one of them hard.
+- **Reference/vibe:** a minimal, restrained chill/ambient R&B beat built to sound like it "could be on *Blonde*" — reverse-engineered from an early (2022) loner breakdown, [how to make chill ambient beats for frank ocean (sad/melodic chord technique)](https://www.youtube.com/watch?v=whI75NJcom8).
+- Unlike the richer, more heavily-processed builds in [[Tory Lanez Underwater Synth Chain]] or [[Kendrick Lamar Soul Sample Chain]], this chain's whole ethos is stated directly on camera: **"that's the key to Frank Ocean's beats — they're all very simple, some of them are literally just one instrument and him singing over the top."** Every individual FX chain here is short (2–5 stages)
+- The density comes from stacking many *quiet*, restrained layers rather than processing any one of them hard.
 
 ## Chain overview
 
-Eight melodic/textural layers plus a three-piece drum kit, each kept deliberately short and simple. The reusable core idea: **write the counter-melody first (even if most of it gets cut later), keep the harmony plain (three major triads, sad only because the progression descends), then build outward with one real or organic-feeling instrument per layer, each given a short, distinct FX chain and its own space in the mix (mono+pan, EQ carving) rather than competing for the same register.**
+- Eight melodic/textural layers plus a three-piece drum kit, each kept deliberately short and simple.
+- The reusable core idea: **write the counter-melody first (even if most of it gets cut later), keep the harmony plain (three major triads, sad only because the progression descends), then build outward with one real or organic-feeling instrument per layer, each given a short, distinct FX chain and its own space in the mix (mono+pan, EQ carving) rather than competing for the same register.**
 
 ## 1. Chords — Lounge Lizard, unedited first preset
 
@@ -29,7 +32,9 @@ Eight melodic/textural layers plus a three-piece drum kit, each kept deliberatel
 
 - **Source:** the video's stated compositional order — this flute originally carried the FULL counter-melody the chords were written under; most of it got cut once the progression was locked in, leaving one short closing run.
 - **Chain:** Reversed Rhythm reverb (textured) → medium [[ValhallaVintageVerb]] → half-time [[Cassette]] "Crushed" preset → EQ (low + some mids cut) → [[Portal]] "Dreamy Music Box" preset, dry/wet ~50%.
-- 🎬 *From video:* a soft flute + Cassette's Crushed preset is a repeat go-to combination — "when you have a soft sound and you add this to it, it gives a nice little bit of crunch to it without doing too much and sounding too weird." → [[Kontakt 7]], [[ValhallaVintageVerb]], [[Cassette]], [[Portal]], [[EQ]], [[Melody Writing]]
+- 🎬 *From video:* a soft flute + Cassette's Crushed preset is a repeat go-to combination
+  - "when you have a soft sound and you add this to it, it gives a nice little bit of crunch to it without doing too much and sounding too weird."
+  - → [[Kontakt 7]], [[ValhallaVintageVerb]], [[Cassette]], [[Portal]], [[EQ]], [[Melody Writing]]
 
 ## 3. Bell synth — one-shot kit
 
@@ -60,7 +65,8 @@ Eight melodic/textural layers plus a three-piece drum kit, each kept deliberatel
 
 - **Source:** Postcard Piano, discovered via an Instagram ad.
 - **Chain:** EQ (cut low AND high, specifically to separate it register-wise from the Lounge Lizard/Rhodes chord bed) → valve compressor ([[UAD Tube-Tech CL 1B mkII]] best-match) → [[ValhallaVintageVerb]] → [[ValhallaDelay]].
-- 🎬 *From video:* "I wanted to separate it from the Roads, so I added this EQ cutting the low end and cut some high end as well" — a register-carving EQ move as the FIRST stage when two harmonic layers share a beat. → [[EQ]], [[UAD Tube-Tech CL 1B mkII]], [[ValhallaVintageVerb]], [[ValhallaDelay]], [[Layering and Stacking]]
+- 🎬 *From video:* "I wanted to separate it from the Roads, so I added this EQ cutting the low end and cut some high end as well" — a register-carving EQ move as the FIRST stage when two harmonic layers share a beat.
+  - → [[EQ]], [[UAD Tube-Tech CL 1B mkII]], [[ValhallaVintageVerb]], [[ValhallaDelay]], [[Layering and Stacking]]
 
 ## 8. Drums — minimalistic and textural
 
@@ -81,7 +87,8 @@ Eight melodic/textural layers plus a three-piece drum kit, each kept deliberatel
 | Lift | + bell · violin (forced mono, hard-panned) |
 | Ambient bed | perc loop + water SFX, running under everything |
 
-**The move — hard-pan a single mono element instead of widening it.** The violin is forced to mono and thrown to one side. Placement does the work width tools would do, and it keeps the center clear for the voice — the same logic as [[Stereo Field]]'s MIDS opposing-pairs rule.
+- **The move — hard-pan a single mono element instead of widening it.** The violin is forced to mono and thrown to one side.
+- Placement does the work width tools would do, and it keeps the center clear for the voice — the same logic as [[Stereo Field]]'s MIDS opposing-pairs rule.
 
 **Density: 2 → 5, and the drums stay textural throughout.** Same restraint-first ethos as [[Brent Faiyaz Ambient Synth Chain]]; both are density genres running at a low ceiling.
 

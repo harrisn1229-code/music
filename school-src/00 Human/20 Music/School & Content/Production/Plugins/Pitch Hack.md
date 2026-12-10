@@ -30,7 +30,11 @@ Insert on a texture/transition layer; the Recycle-feedback behavior means small 
 
 ## Techniques
 
-- **Recycle feeds the already-transposed signal back through the delay for compounding pitch drift; duplicate + pitch back down for a self-reversing "recycle reception"** — the device reverses the incoming sound while pitch-shifting it (with a random-pitch option); the **Recycle** knob sends that *already-transposed* output back into the delay's own cycle, so e.g. a +5-semitone signal runs back through the delay again already shifted, compounding further each pass. Abuse case: duplicate the device and pitch the copy back down, so the chain reverses itself while a self-sustaining "recycle reception" loop keeps building on top. → [[Delay]] — dnksaus, [Ableton Delay Sound Design](https://www.youtube.com/watch?v=DCIEayyv1bk)
+- **Recycle feeds the already-transposed signal back through the delay for compounding pitch drift; duplicate + pitch back down for a self-reversing "recycle reception"**
+  - The device reverses the incoming sound while pitch-shifting it (with a random-pitch option)
+  - The **Recycle** knob sends that *already-transposed* output back into the delay's own cycle, so e.g. a +5-semitone signal runs back through the delay again already shifted, compounding further each pass.
+  - Abuse case: duplicate the device and pitch the copy back down, so the chain reverses itself while a self-sustaining "recycle reception" loop keeps building on top.
+  - → [[Delay]] — dnksaus, [Ableton Delay Sound Design](https://www.youtube.com/watch?v=DCIEayyv1bk)
 
 ## See also
 

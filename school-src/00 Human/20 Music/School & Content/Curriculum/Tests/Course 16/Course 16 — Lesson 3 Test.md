@@ -118,6 +118,12 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q9.** **Decide before you build: could you interpolate it, and is the song worth a possible majority split?**
 > *Rubric (5):* checks first whether the source is identified and whether it came from a licensed library (1) · asks whether interpolation would work, dropping the master side (2) · frames the real question as whether you're prepared to clear it before release or shelve it, decided now rather than after the mix (2)
-> Run the checklist in order and most of it resolves quickly. Do you actually know what the source recording is — an unidentified sample can't be cleared at all, whatever you're willing to pay. Did it come from a licensed library, in which case it's already handled. Could you interpolate it instead, replaying the part yourself so the label drops out of the conversation and only the publisher remains. If it has to be full clearance on a specific famous recording, the arithmetic gets real: holders routinely ask for a significant publishing share, sometimes a majority, plus a piece of the master and a fee up front. The real question underneath all of it is the last one, and it's a decision about your time rather than about law: are you prepared to clear this before release, or to shelve it? A great flip you can't release is a beat, not a song, and deciding that now is much cheaper than deciding it after the mix.
+> **Run the checklist in order:**
+> **1.** Do you know the source recording? An unidentified sample can't be cleared at any price.
+> **2.** Did it come from a licensed library? Then it is handled.
+> **3.** Could you interpolate? Replay the part yourself, so the label drops out and only the publisher remains.
+> **4.** Full clearance on a famous recording: holders routinely ask for a significant publishing share (sometimes a majority), a piece of the master and an upfront fee.
+> **The real question** is about your time: will you clear this before release, or shelve it?
+> **Decide now.** A great flip you can't release is a beat, not a song.
 
 ## ✅ End of test

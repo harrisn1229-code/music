@@ -14,7 +14,9 @@ swept: 2026-07-19
 **Instrument:** [[Model 84 Polyphonic Synthesizer]] · **Slot:** [[LEAD Slot]] · **Used by:** [[1 Synth Lead Track|Synth Lead Track]]
 
 ## What it's for
-The Juno lane for warm analog mono leads — adds real BBD chorus for instant vintage width, the fastest route to an 80s/synthwave lead tone. Model 84's other recipes cover its BASS and BED roles ([[Model 84 — Juno Bass]], [[Model 84 — Juno Pad]]); this is the LEAD-slot patch, built from the same Key Parameters, not a published recipe on the instrument note.
+- The Juno lane for warm analog mono leads — adds real BBD chorus for instant vintage width, the fastest route to an 80s/synthwave lead tone.
+- Model 84's other recipes cover its BASS and BED roles ([[Model 84 — Juno Bass]], [[Model 84 — Juno Pad]])
+- This is the LEAD-slot patch, built from the same Key Parameters, not a published recipe on the instrument note.
 
 ## Settings
 - ① DCO: saw + sub moderate, pulse off (saw carries the lead's harmonic edge)

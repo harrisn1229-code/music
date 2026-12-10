@@ -18,7 +18,9 @@ briefed: backlog
 📺 [Watch on YouTube](https://www.youtube.com/watch?v=P-0vQIKHu4k)
 
 ## Synopsis
-Sol State pulls a run of concrete production habits out of a since-deleted Wolfgang Gartner Twitch stream, moving fast across arrangement, sound design, vocal doubling, songwriting ritual, and mastering. The throughline is specificity — square-wave subs get a per-note harmonic notch rather than a generic EQ pass, kick and bass get named problem frequencies instead of "cut the mud," and the master chain gets both a volume-automation move and a two-limiter split rather than one blanket limiter. It closes with an unusually candid look at his own songwriting ritual: visualizing a finished song by the pool before ever touching an instrument.
+- Sol State pulls a run of concrete production habits out of a since-deleted Wolfgang Gartner Twitch stream, moving fast across arrangement, sound design, vocal doubling, songwriting ritual, and mastering.
+  - The throughline is specificity — square-wave subs get a per-note harmonic notch rather than a generic EQ pass, kick and bass get named problem frequencies instead of "cut the mud," and the master chain gets both a volume-automation move and a two-limiter split rather than one blanket limiter.
+  - It closes with an unusually candid look at his own songwriting ritual: visualizing a finished song by the pool before ever touching an instrument.
 
 ## Techniques
 - **Build the pre-drop fill as its own dedicated section, not an afterthought** — the moment where the track's effects/elements sequentially cut off and fall away, opening space right before the drop, is treated as its own composition problem worth "days" of isolated work; the strength of that suspense directly sets how big the drop reads when it lands. → [[Arrangement and Song Form]] — Wolfgang Gartner (Sol State), [7 Music Producer Tricks From Wolfgang Gartner's Deleted Twitch Stream (kick EQ, sub bass, pools)](https://www.youtube.com/watch?v=P-0vQIKHu4k)

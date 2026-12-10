@@ -19,7 +19,9 @@ briefed: backlog
 
 ## Synopsis
 
-Part 1 of Max Konyi's 5-part beginner chord-progressions series. Pure conceptual groundwork: harmony = any two-or-more notes sounding together, a chord is identified by root note + quality (any quality can sit on any root), major and minor are the two primary qualities in modern music and each always sounds the way it sounds regardless of root, chords carry emotional weight because of the intervals between their notes, and a chord's feeling is subtly modulated by the chords around it and the key it's heard in (foreshadowing chord progressions in later parts). No settings, exercises, or formulas yet — this is definitions only, aimed at someone who has never thought about what a chord "is."
+- Part 1 of Max Konyi's 5-part beginner chord-progressions series.
+  - Pure conceptual groundwork: harmony = any two-or-more notes sounding together, a chord is identified by root note + quality (any quality can sit on any root), major and minor are the two primary qualities in modern music and each always sounds the way it sounds regardless of root, chords carry emotional weight because of the intervals between their notes, and a chord's feeling is subtly modulated by the chords around it and the key it's heard in (foreshadowing chord progressions in later parts).
+  - No settings, exercises, or formulas yet — this is definitions only, aimed at someone who has never thought about what a chord "is."
 
 ## What's taught
 

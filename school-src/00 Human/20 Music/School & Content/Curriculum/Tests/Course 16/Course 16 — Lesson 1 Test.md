@@ -108,7 +108,10 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q6.** **Over-commit and they work around you · under-commit and they mix somebody else's record**
 > *Rubric (5):* says over-committing removes decisions the engineer needs, forcing them to undo or work around what's printed (2) · says under-committing hands over parts whose identity isn't settled, so the engineer ends up making creative choices that were yours (2) · notes that the boundary exists to split creative decisions from relational ones (1)
-> The two failures are opposite and both expensive. Over-committing means printing relational choices — the track-by-track EQ, the bus compression, a bit of level riding — into files the engineer can't unpick. They now have to fight the mix decisions already in the audio before making their own, and some of them can't be undone at all. Under-committing is the subtler one. If the creative distortion isn't printed, if the tuning is live, if the timing edits are unrendered, then the sound the engineer receives isn't the sound you wrote, and the choices they make to finish it are creative choices you handed over by accident. The boundary is drawn where it is because it splits the two kinds of decision cleanly: what the part is belongs to you, how the parts sit together belongs to them.
+> **Two opposite failures, both expensive.**
+> **Over-committing:** printing relational choices (track EQ, bus compression, level riding) into files the engineer can't unpick. They fight your mix before making their own.
+> **Under-committing:** creative distortion not printed, tuning live, timing edits unrendered. The engineer receives a sound you didn't write and finishes it with creative choices you gave away by accident.
+> **The boundary:** what the part is belongs to you; how the parts sit together belongs to them.
 >
 > **Q7.** **Multitracks are every individual track · stems are grouped submixes — send multitracks**
 > Each mic, each synth, each vocal layer, unbundled. Send multitracks unless they've specifically asked otherwise.
@@ -118,6 +121,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q9.** **They can't touch the snare without also touching the kick**
 > *Rubric (5):* says a drum stem is already a mixed group, so any move on the snare hits everything in that group (2) · says the request is answerable with multitracks and effectively isn't with stems (1) · says the two words describe different deliverables and are routinely used as if they were the same thing (2)
-> A four-stem delivery has already made the decision the engineer was hired to make. The snare lives inside a drum submix that also contains the kick, the hats and the percussion, printed at a fixed balance, so bringing it forward means bringing the whole kit forward — or reaching for something desperate like dynamic EQ around the snare's fundamental, which is repair rather than mixing. With multitracks the request is a fader move and takes two seconds. That's the whole reason the distinction matters and the reason the loose usage is worth correcting: stems are a legitimate deliverable for remixers, live playback and sync, where a small number of pre-balanced files is exactly what's wanted. They just aren't what a mixing engineer asked for, and sending them looks like cooperation while removing most of what they were going to do.
+> **Four stems have made the engineer's decision already.** The snare is inside a drum submix with kick, hats and percussion at a fixed balance. Bringing it forward brings the whole kit forward, or needs dynamic EQ around the snare's fundamental, which is repair, not mixing.
+> **With multitracks** the request is a two-second fader move.
+> **Stems are legitimate** for remixers, live playback and sync, where a few pre-balanced files are wanted.
+> **For a mixing engineer** they look cooperative and remove most of what the engineer was going to do.
 
 ## ✅ End of test

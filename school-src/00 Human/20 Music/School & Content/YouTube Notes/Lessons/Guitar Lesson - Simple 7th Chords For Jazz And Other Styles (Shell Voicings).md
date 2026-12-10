@@ -19,11 +19,16 @@ briefed: backlog
 
 ## Synopsis
 
-Daniel Seriff introduces **shell voicings** — the stripped-down 3-note version of a 7th chord (root, 3rd, 7th — no 5th) — as the entry point into jazz-guitar comping, explicitly framed as workable "beginner, intermediate, or advanced." This is the first video in a four-part series (the next three cover applying these exact shapes to a jazz blues and other jazz tunes). The whole lesson is two movable hand shapes — one rooted on the low E string, one rooted on the A string — each manipulated through five 7th-chord qualities (major 7, dominant 7, minor 7, minor 7♭5, diminished 7) by flatting the 3rd and/or 7th one half step at a time, rather than learning five unrelated grips. Confidence: high — clean creator captions, spoken lesson with explicit fret numbers called out chord by chord for both shapes.
+- Daniel Seriff introduces **shell voicings** — the stripped-down 3-note version of a 7th chord (root, 3rd, 7th — no 5th) — as the entry point into jazz-guitar comping, explicitly framed as workable "beginner, intermediate, or advanced."
+  - This is the first video in a four-part series (the next three cover applying these exact shapes to a jazz blues and other jazz tunes).
+  - The whole lesson is two movable hand shapes — one rooted on the low E string, one rooted on the A string — each manipulated through five 7th-chord qualities (major 7, dominant 7, minor 7, minor 7♭5, diminished 7) by flatting the 3rd and/or 7th one half step at a time, rather than learning five unrelated grips.
+  - Confidence: high — clean creator captions, spoken lesson with explicit fret numbers called out chord by chord for both shapes.
 
 ## What's taught
 
-- **What a shell voicing is and why it works.** A shell voicing = the smallest usable version of a 7th chord: **root + 3rd + 7th only, no 5th**. The 3rd and 7th are the guide tones that actually define a chord's quality (major/minor, dominant/major-7), so dropping everything else still reads unambiguously as the chord — "that's all you really need in this voicing in order to kind of hear the tonality of it."
+- **What a shell voicing is and why it works.**
+  - A shell voicing = the smallest usable version of a 7th chord: **root + 3rd + 7th only, no 5th**.
+  - The 3rd and 7th are the guide tones that actually define a chord's quality (major/minor, dominant/major-7), so dropping everything else still reads unambiguously as the chord — "that's all you really need in this voicing in order to kind of hear the tonality of it."
 - **Two movable shapes cover the whole neck** — one with the root on the low E string, one with the root on the A string, a fifth apart (worked here as C-rooted and F-rooted, but both are fully movable to any root). Having both means never having to jump far for the next chord in a progression.
 - **Playing technique:** strum with all non-shape strings muted, or pluck with hybrid picking (pick plus fingers) since only 3–4 of the 6 strings are used per shape.
 - **E-string-root shape family (root-7th-3rd string order, low E–A–D–G–B–e):**

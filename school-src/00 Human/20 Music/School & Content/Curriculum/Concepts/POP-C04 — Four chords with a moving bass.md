@@ -12,11 +12,16 @@ lesson: 2
 **Q.** What does "four chords with a moving bass" mean, and why does it feel like more movement than it is?
 
 > [!question]- Answer
-> **The chords stay the same; the bass walks through inversions underneath them.** `C – G/B – Am – F` gives a descending bass line over plain I–V–vi–IV. It reads as more harmonic movement because **the ear takes the lowest note as the root**, so changing the bass changes the perceived chord.
+> **Chords stay the same; the bass walks through inversions under them.**
+>
+> `C – G/B – Am – F` = descending bass over plain I–V–vi–IV.
+>
+> It reads as more movement because **the ear takes the lowest note as the root**, so changing the bass changes the perceived chord.
 
 ## Why it matters
 
-It's the cheapest way to make four chords feel like eight, and it pairs with the inverse move — hold the bass, move the chords ([[POP-C03 — Pedal point]]) — and with [[Chromatic Bass Lines]], which the vault already covered.
+- Cheapest way to make four chords feel like eight.
+- Inverse move: hold the bass, move the chords ([[POP-C03 — Pedal point]]). Also see [[Chromatic Bass Lines]].
 
 ## Drill
 

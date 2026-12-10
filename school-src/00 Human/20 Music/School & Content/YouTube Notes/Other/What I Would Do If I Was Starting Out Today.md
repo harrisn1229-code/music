@@ -18,7 +18,9 @@ tags: [yt-note, music, career, mindset, interview]
 
 ## Synopsis
 
-A career-advice and mindset conversation — authenticity on camera/social media, learning from other creators' mistakes rather than repeating them, and the emotional/expressive side of making music that Marinelli says pure technical skill doesn't capture. No synthesis, mixing, or arrangement technique in this one; it's philosophy and career framing, not a production breakdown. Honestly has no home in the production/theory/technique notes this workflow routes into — captured as a source page only.
+- A career-advice and mindset conversation — authenticity on camera/social media, learning from other creators' mistakes rather than repeating them, and the emotional/expressive side of making music that Marinelli says pure technical skill doesn't capture.
+  - No synthesis, mixing, or arrangement technique in this one; it's philosophy and career framing, not a production breakdown.
+  - Honestly has no home in the production/theory/technique notes this workflow routes into — captured as a source page only.
 
 ## What's taught
 

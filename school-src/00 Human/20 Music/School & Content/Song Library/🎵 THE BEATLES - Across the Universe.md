@@ -78,9 +78,20 @@ A floating, meditative drone-song built on a **tanpura/tambura drone** and Lenno
 
 *Extracted from [[AWP — Across The Universe]] — Alan W. Pollack, "Notes On…" #169.*
 
-**Form.** A flat folk-ballad shape whose repeated group is *two verses → Mantra → Refrain*, run three times. The interpolated **"Mantra" section before every refrain** is the unorthodox part, and the two near-identical verse variants are reordered each time round (V/V′, then V/V, then V′/V) so the listener registers freshness without being able to name what changed ([[ARR-C06 — Section-length conventions, and breaking them on purpose]]). Almost nothing is four-square: intro 6 bars, verse 8 (with an extra half bar in the later verse of the first two pairs), verse′ 7, Mantra 6, refrain 16.
+**Form**
+- A flat folk-ballad shape whose repeated group is *two verses → Mantra → Refrain*, run three times.
+- The interpolated **"Mantra" section before every refrain** is the unorthodox part, and the two near-identical verse variants are reordered each time round (V/V′, then V/V, then V′/V) so the listener registers freshness without being able to name what changed ([[ARR-C06 — Section-length conventions, and breaking them on purpose]]).
+- Almost nothing is four-square: intro 6 bars, verse 8 (with an extra half bar in the later verse of the first two pairs), verse′ 7, Mantra 6, refrain 16.
 
-**Harmony.** `Verse: I – vi – iii · ii – V` · `Verse′: I – vi – iii · ii – iv` · `Mantra: I (4) – V (2)` · `Refrain: V (4) – IV (2) – I (2), ×4`. Diatonic apart from the **minor iv**, a Lennon staple ([[HAR-C08 — Borrowed chords and modal interchange]]). His argument is that the interest is entirely in where sections *stop*: only the refrain closes, everything else opens out to V, and verse′ is aimed at minor iv purely to break the monotony of a repeated target. The refrain's V–IV–I is the blues trope, and he flags how differently it reads from IV–V–I.
+**Harmony**
+- `Verse: I – vi – iii · ii – V`
+- `Verse′: I – vi – iii · ii – iv`
+- `Mantra: I (4) – V (2)`
+- `Refrain: V (4) – IV (2) – I (2), ×4`
+- .
+- Diatonic apart from the **minor iv**, a Lennon staple ([[HAR-C08 — Borrowed chords and modal interchange]]).
+- His argument is that the interest is entirely in where sections *stop*: only the refrain closes, everything else opens out to V, and verse′ is aimed at minor iv purely to break the monotony of a repeated target.
+- The refrain's V–IV–I is the blues trope, and he flags how differently it reads from IV–V–I.
 
 **Notable.** Every section gets its own contour ([[MEL-C01 — Melodic contour]]) — a patter-syllabic inverted arch, then a descending syllabic verse, then the Mantra as a rising triadic fanfare, then sixth-leaps in the refrain. The outro shortens the Mantra so its two-bar move to V disappears, leaving it over a drone into the fade.
 

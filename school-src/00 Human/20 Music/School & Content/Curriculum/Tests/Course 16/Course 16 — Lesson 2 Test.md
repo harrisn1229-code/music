@@ -134,7 +134,10 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q8.** **You lose dynamics and gain nothing, because the platform turns it back down**
 > *Rubric (5):* says the platform normalizes to its target regardless of how loud the master is (2) · says the loudness advantage is therefore erased on playback (1) · says the dynamic range spent achieving it is not restored, so the track ends up at the same level with less life in it (2)
-> The trade only made sense in an era when louder actually played louder. Now the platform measures integrated loudness and adjusts playback gain to hit its target, so two masters delivered at −7 and −14 arrive at the listener's ears at the same level. What differs is what happened on the way. The −7 master bought its loudness by limiting and compressing the peaks away, and that reduction is printed into the audio — normalization turns the whole file down uniformly, which restores the level but not the transients. The result is a track that plays no louder than the competition and has less punch, less depth and less distance between its quiet and loud sections. The one honest exception is material heard outside normalized playback, which is a small enough case that it shouldn't drive the master.
+> **The trade only made sense when louder played louder.** Now the platform measures integrated loudness and adjusts playback gain, so masters at −7 and −14 reach the ear at the same level.
+> **The −7 master** got loudness by limiting peaks away. That is printed in the audio, and normalization turns the file down uniformly, restoring level but not transients.
+> **Result:** no louder than the rest, with less punch, depth and gap between quiet and loud.
+> **One honest exception:** material heard outside normalized playback, too small a case to drive the master.
 >
 > **Q9.** **A finished commercial record in the same lane, used as an external anchor — level-match it**
 > Anything louder sounds better, so an unmatched reference only tells you that it's louder.
@@ -147,6 +150,11 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q12.** **An already-limited mix · sample-rate conversion · an MP3 in the lineage · a problem buried in the mix**
 > *Rubric (5):* names an already-limited mix as the first and worst (2) · names sample-rate conversion and an MP3 anywhere in the lineage (1) · names a problem buried in the mix, which mastering can only make louder rather than fix (1) · identifies the limiting, the conversion and the MP3 as irreversible, since all three delete information from the file (1)
-> Three of the four are permanent and one merely wastes everyone's time. A limiter that pulled the peaks down has removed dynamic range that no process can reconstruct. Sample-rate conversion introduces artifacts that stay in the file whatever is done afterward. An MP3 anywhere in the chain — even a bounce that was compressed once and re-imported — has discarded content the encoder judged inaudible, and it is not coming back. Those are the irreversible three, and they share a shape: information deleted before the file changed hands. The fourth is different in kind. A problem buried in the mix, a boxy low-mid or a vocal sitting too far back, is still fixable, just not by mastering — the tools there act on the whole programme, so all mastering can do is make the problem louder along with everything else. The fix for that one is a message and a revised bounce.
+> **Three of four are permanent;** one merely wastes everyone's time.
+> **Limiter:** removed dynamic range no process reconstructs.
+> **Sample-rate conversion:** artifacts stay in the file.
+> **MP3 anywhere in the chain,** even a bounce encoded once and re-imported: content judged inaudible is gone.
+> **Shared shape:** information deleted before the file changed hands.
+> **The fourth** (a boxy low-mid, a vocal too far back) is fixable, but not by mastering, which acts on the whole programme and raises the problem too. Fix: a message and a revised bounce.
 
 ## ✅ End of test

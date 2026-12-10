@@ -12,11 +12,14 @@ lesson: 1
 **Q.** What is a motif, and name at least two ways to develop one.
 
 > [!question]- Answer
-> **A short musical fragment used as raw material to generate much more music.** Nine named techniques: **repetition · sequence · inversion · interval contraction · interval expansion · diminution · augmentation · rhythmic metamorphosis · imitation.**
+> **A short fragment used as raw material to generate much more music.**
+>
+> Nine techniques: **repetition · sequence · inversion · interval contraction · interval expansion · diminution · augmentation · rhythmic metamorphosis · imitation.**
 
 ## Why it matters
 
-[[Motivic Development]] has had a table of all nine in the vault the whole time. The point that generalizes: **most strong melodies are one short idea developed, not a long line invented.**
+- Most strong melodies are one short idea developed, not a long line invented.
+- Table of all nine: [[Motivic Development]].
 
 ## Drill
 

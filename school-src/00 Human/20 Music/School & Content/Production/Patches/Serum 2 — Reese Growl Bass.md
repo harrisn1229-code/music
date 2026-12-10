@@ -14,7 +14,8 @@ swept: 2026-07-19
 **Instrument:** [[Serum 2]] · **Slot:** [[BASS Slot]] · **Used by:** [[1 Digital Bass Track|Digital Bass Track]]
 
 ## What it's for
-EDM-lane reese/growl bass — a clean sub layer under a moving, detuned growl layer. Different technique from [[Serum 2#Patch Recipes|Serum 2's Dubstep/trap growl recipe]] (which uses FM "talking" movement on a single osc pair): this is the classic two-layer reese build the chain note calls for.
+- EDM-lane reese/growl bass — a clean sub layer under a moving, detuned growl layer.
+- Different technique from [[Serum 2#Patch Recipes|Serum 2's Dubstep/trap growl recipe]] (which uses FM "talking" movement on a single osc pair): this is the classic two-layer reese build the chain note calls for.
 
 ## Settings
 - Osc A: sine, unprocessed — the SUB-slot foundation. Route it to its own output/chain and keep it clean of any distortion or filter movement downstream

@@ -12,15 +12,22 @@ lesson: 6
 **Q.** Give the characteristic note of Dorian, Lydian, Mixolydian and Phrygian, and say what happens if you avoid it.
 
 > [!question]- Answer
-> **Dorian — the natural 6** (against natural minor) · **Lydian — the ♯4** (against major) · **Mixolydian — the ♭7** (against major) · **Phrygian — the ♭2** (against natural minor).
+> **Dorian** — natural 6 (vs natural minor)
 >
-> Land on it and the mode is established; avoid it and the music collapses into plain major or minor. In D Dorian the note is B: hit B and it is Dorian, dodge B and it is D minor.
+> **Lydian** — ♯4 (vs major)
+>
+> **Mixolydian** — ♭7 (vs major)
+>
+> **Phrygian** — ♭2 (vs natural minor)
+>
+> Land on it and the mode is established; avoid it and the music collapses into plain major or minor.
+>
+> D Dorian: the note is **B**. Hit B = Dorian; dodge B = D minor.
 
 ## Why it matters
 
-**A loop that never plays the ♯4 is not Lydian, it is major with a Lydian label.** The colour has to be sounded, not declared — which is the single commonest way a modal idea fails to arrive in a finished track.
-
-The advanced case is the same rule applied in miniature: in a short vamp of several chords that are not functionally connected, treat each chord as its own **modal island** with its own scale, rather than hunting for one key that explains the whole progression.
+- **A loop that never plays the ♯4 isn't Lydian, it's major with a Lydian label.** Sound the colour; don't just declare it.
+- Advanced: in a short vamp of functionally unconnected chords, treat each chord as its own **modal island** with its own scale instead of hunting for one key.
 
 ## Drill
 

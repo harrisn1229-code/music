@@ -12,11 +12,17 @@ tags: [chain, guitar, bass, keys, style, rnb, time-signature]
 
 # Smooth R&B 6-8 Chain
 
-**Reference/vibe:** a from-scratch "smooth/sexy R&B in 6/8" beat build, reverse-engineered from loner's own breakdown, [making a smooth/sexy rnb beat in 6/8 time signature](https://www.youtube.com/watch?v=mMZaktspUAA). Not a specific record recreation — the target is a genre/feel (name-checked as "Kehlani/Ty Dolla $ign"-adjacent) built around a single structural lever: the whole project runs in **6/8** instead of 4/4, which reshapes the chords, the drum programming, and the guitar's processing depth. The guitar chain here (9 stages) is the deepest single processing chain logged from this channel to date — most of the "reusable" value in this chain lives in that ordered device list.
+- **Reference/vibe:** a from-scratch "smooth/sexy R&B in 6/8" beat build, reverse-engineered from loner's own breakdown, [making a smooth/sexy rnb beat in 6/8 time signature](https://www.youtube.com/watch?v=mMZaktspUAA).
+- Not a specific record recreation — the target is a genre/feel (name-checked as "Kehlani/Ty Dolla $ign"-adjacent) built around a single structural lever: the whole project runs in **6/8** instead of 4/4, which reshapes the chords, the drum programming, and the guitar's processing depth.
+- The guitar chain here (9 stages) is the deepest single processing chain logged from this channel to date — most of the "reusable" value in this chain lives in that ordered device list.
 
 ## Chain overview
 
-Kontakt guitar (4-chord harmonic-minor progression) carries the harmonic/melodic weight through a 9-stage FX chain. A simple root-following bass gets one widening move. Piano thickens the bed. Kontakt Session Horns and Spitfire Studio Strings (demo) are reserved for the hook only — the verse runs on guitar + bass alone to leave room for a vocalist. Drums are the other half of the "6/8-ness": same physical snare placement as a 4/4 beat, reinterpreted entirely by counting in 3s instead of 4s.
+- Kontakt guitar (4-chord harmonic-minor progression) carries the harmonic/melodic weight through a 9-stage FX chain.
+- A simple root-following bass gets one widening move.
+- Piano thickens the bed.
+- Kontakt Session Horns and Spitfire Studio Strings (demo) are reserved for the hook only — the verse runs on guitar + bass alone to leave room for a vocalist.
+- Drums are the other half of the "6/8-ness": same physical snare placement as a 4/4 beat, reinterpreted entirely by counting in 3s instead of 4s.
 
 ## 1. Foundation — project time signature
 
@@ -66,7 +72,8 @@ Kontakt guitar (4-chord harmonic-minor progression) carries the harmonic/melodic
 
 ## Variations
 
-- The 9-stage guitar chain (amp → reverb → chorus → EQ → chorus → comp → tape → sidechain-pump → reverb) generalizes to any "vintage, wide, sexy" guitar/keys part — the width specifically comes from stacking THREE separate devices (2 choruses + tape), not one wide-sounding plugin.
+- The 9-stage guitar chain (amp → reverb → chorus → EQ → chorus → comp → tape → sidechain-pump → reverb) generalizes to any "vintage, wide, sexy" guitar/keys part
+  - The width specifically comes from stacking THREE separate devices (2 choruses + tape), not one wide-sounding plugin.
 - The snare-stays-put / recount-in-3s trick is the cheapest way to test whether an existing 4/4 idea has a usable 6/8 or 3/4 alternate feel before rebuilding a pattern from scratch.
 
 ## Source

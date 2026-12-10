@@ -8,7 +8,12 @@ music_enriched: true
 
 # CAGED Minor Chords by Flatting the Third
 
-Part of [[Guitar Positions]]. [[CAGE System Scale Shapes]] and [[CAGED Chord Shapes by String-Shift]] both cover the five **major** CAGED shapes (C-A-G-E-D). This page is the minor-chord counterpart Jesse Glick says his students keep asking for: there is no separate "minor CAGED system" to learn — **every one of the five major CAGED shapes becomes its minor equivalent by finding the note that's the chord's major 3rd and flatting it one fret (one half step)**, leaving every other fretted note in the shape untouched. The whole lesson is one mechanical rule applied five times, plus the reminder that it's really "you know the chord, you can find the third in the chord" — a general chord-tone skill, not five things to memorize.
+**What it is** — the minor counterpart to the five major CAGED shapes (C A G E D). Jesse Glick says students keep asking for it. Part of [[Guitar Positions]].
+**Major shapes** — see [[CAGE System Scale Shapes]] and [[CAGED Chord Shapes by String-Shift]].
+
+**The rule** — there is no separate minor CAGED system. In each major shape, find the note that is the chord's **major 3rd** and **flat it one fret**. Every other fretted note stays.
+
+**Real skill** — "you know the chord, you can find the third in the chord". One mechanical rule applied five times, not five things to memorise.
 
 ## The core mechanism
 
@@ -36,7 +41,15 @@ Once the 3rd inside a shape is identified, the same knowledge tells you what to 
 
 ## Related
 
-[[CAGE System Scale Shapes]] (the scale/soloing layer anchored to the same five CAGED root positions) · [[CAGED Chord Shapes by String-Shift]] (derives the A/D and C/F major shapes from E and G sideways rather than up the neck — this page assumes those major shapes as its starting point and converts each to minor) · [[Chord Voicings]] (general guitar voicing/comping reference) · [[Chord-Tone Labeling by Scale-Degree Counting]] (the "find the 3rd by counting up the major scale" skill this page's whole method depends on) · [[Triads as a Fretboard Map]] (the bare-triad relocation system this page's D-triad examples plug directly into) · [[Intervals]] (the major 3rd / minor 3rd interval-quality theory this page executes physically on the fretboard) · [[Pat Martino Minor Conversion Method]] (a different, unrelated sense of "minor conversion" — a jazz reharmonization rule that reinterprets any chord quality as a minor chord off a different scale degree, not a shape-derivation trick like this page's single-note flat-a-fret move) · [[Guitar Positions]] · [[Song Practice]]
+- [[CAGE System Scale Shapes]] (the scale/soloing layer anchored to the same five CAGED root positions)
+- [[CAGED Chord Shapes by String-Shift]] (derives the A/D and C/F major shapes from E and G sideways rather than up the neck — this page assumes those major shapes as its starting point and converts each to minor)
+- [[Chord Voicings]] (general guitar voicing/comping reference)
+- [[Chord-Tone Labeling by Scale-Degree Counting]] (the "find the 3rd by counting up the major scale" skill this page's whole method depends on)
+- [[Triads as a Fretboard Map]] (the bare-triad relocation system this page's D-triad examples plug directly into)
+- [[Intervals]] (the major 3rd / minor 3rd interval-quality theory this page executes physically on the fretboard)
+- [[Pat Martino Minor Conversion Method]] (a different, unrelated sense of "minor conversion" — a jazz reharmonization rule that reinterprets any chord quality as a minor chord off a different scale degree, not a shape-derivation trick like this page's single-note flat-a-fret move)
+- [[Guitar Positions]]
+- [[Song Practice]]
 
 ## From videos
 

@@ -13,7 +13,9 @@ briefed: backlog
 # Akai MPC60
 
 ## What it is
-The MIDI Production Center — Roger Linn's post-Linn-Electronics design for Akai, fusing a 12-bit sampler, a 99-track MIDI sequencer, and the now-universal **4×4 velocity pad grid** into one box. The MPC turned sampling into an instrument you *play*, and its sequencer timing became the feel of hip hop. Every pad controller and every DAW drum grid descends from this machine.
+- The MIDI Production Center — Roger Linn's post-Linn-Electronics design for Akai, fusing a 12-bit sampler, a 99-track MIDI sequencer, and the now-universal **4×4 velocity pad grid** into one box.
+- The MPC turned sampling into an instrument you *play*, and its sequencer timing became the feel of hip hop.
+- Every pad controller and every DAW drum grid descends from this machine.
 
 ## What makes the sound
 - **12-bit / 40 kHz sampling** with Akai's converters + filtering — grittier than modern digital but brighter and cleaner than the [[E-mu SP-1200]]; "punchy" is the usual word.

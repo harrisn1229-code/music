@@ -159,7 +159,10 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q4.** **Because the balance is already printed — they can't move the snare without moving the kick**
 > *Rubric (5):* gives a concrete request that stems make impossible, such as bringing the snare forward without the rest of the kit (2) · says a stem is a pre-balanced group, so the decisions the engineer was hired to make are already baked in (2) · notes that it looks cooperative because it's fewer, tidier files (1)
-> Four neat files feel like a considerate handoff, and that's exactly the problem — the tidiness came from making decisions that weren't yours. Ask for the snare to come up two decibels and there's no snare to move: it's inside a drum submix printed at a fixed balance alongside the kick, the hats and the percussion. The engineer can reach for dynamic EQ around the snare's fundamental, which is repair rather than mixing and audibly so, or they can raise the whole kit. With multitracks it's a fader move that takes a second. Stems are a real deliverable with real uses — remixers, live playback, sync — where a small number of pre-balanced files is precisely what's wanted. They're just not what a mixing engineer asked for, and sending them removes most of what they were going to do.
+> **Four neat files feel considerate,** but the tidiness came from decisions that weren't yours.
+> **Example:** ask for the snare up 2 dB and there is no snare to move. It is inside a drum submix printed at a fixed balance with kick, hats and percussion.
+> **The engineer's options:** dynamic EQ around the snare's fundamental (repair, audibly), or raise the whole kit. With multitracks it is a one-second fader move.
+> **Stems are a real deliverable** for remixers, live playback and sync. They are not what a mixing engineer asked for, and they remove most of what the engineer was going to do.
 >
 > **Q5.** **Nothing on the 2-bus — peaks at −6 to −3 dBFS, reached with a gain move**
 > A fader or clip-gain move rather than a processor.
@@ -191,7 +194,13 @@ The full key is in the collapsed block below, but grading writes the answers inl
 > **Q14.** **A limited mix, rate conversion and an MP3 are permanent · a buried mix problem isn't**
 > The four are an already-limited mix, sample-rate conversion, an MP3 anywhere in the lineage, and a problem buried in the mix.
 > *Rubric (5):* names all four (1) · identifies the limiting, the conversion and the MP3 as irreversible, since each deletes information from the file (2) · says a buried mix problem is still fixable but not by mastering, whose tools act on the whole programme and can only make the problem louder (2)
-> The three irreversible ones share a shape: something was thrown away before the file changed hands. A limiter that pulled the peaks down removed dynamic range no process can reconstruct. Sample-rate conversion leaves artifacts baked into the audio. An MP3 anywhere in the chain, including a bounce that was encoded once and re-imported, has discarded content the encoder judged inaudible and it isn't coming back. None of those is a preference the engineer can work around — they're subtractions from the material itself. The fourth is different in kind rather than degree. A boxy low-mid or a vocal sitting too far back is entirely fixable, just not with mastering tools, which act on the whole programme and will therefore raise the problem along with everything else. That one has a cheap remedy the others don't: a message and a revised bounce.
+> **Three irreversible ones:** something was thrown away before the file changed hands.
+> **Limiter:** removed dynamic range no process reconstructs.
+> **Sample-rate conversion:** artifacts baked in.
+> **MP3 anywhere in the chain,** including a bounce encoded once and re-imported: content judged inaudible is gone.
+> **These are subtractions from the material,** not preferences to work around.
+> **The fourth differs in kind:** a boxy low-mid or a vocal too far back is fixable, but not with mastering tools, which act on the whole programme and raise the problem too.
+> **Its remedy is cheap:** a message and a revised bounce.
 >
 > **Q15.** **Master is the recording, composition is the song · sampling needs both, interpolation one**
 > Interpolation needs the composition only.
@@ -207,6 +216,12 @@ The full key is in the collapsed block below, but grading writes the answers inl
 > **Q18.** **Interpolate it if you can · otherwise full clearance**
 > Either way, decide now whether the song is worth a possible majority publishing split.
 > *Rubric (5):* checks whether the source is identified and whether it came from a licensed library or royalty-free pack (1) · proposes interpolation as the route that drops the master side and halves the negotiation (2) · says full clearance through a service or attorney is the only route to a specific famous recording, and is slow enough that next month may not be realistic (1) · frames the decision as whether the song is worth a possible majority publishing split, decided before release rather than after (1)
-> Start by ruling out the easy exits. If the sample came from a licensed library or a royalty-free pack, both rights are already handled and there's nothing to do. If the source isn't identified, nothing can be cleared at all and that has to be solved first. Then the real fork: can you replay the part yourself? Interpolation uses only the composition, which takes the label out of the conversation entirely and leaves a single publisher to negotiate with — usually faster, usually cheaper, always fewer parties. If the specific recording is the point and interpolation won't do, the only remaining route is full clearance through a service or an attorney, and that is the slow and expensive one, slow enough that a release next month is probably not a realistic plan. What decides it is the last question rather than any of the technical ones: on a recognizable sample, holders routinely ask for a significant publishing share and a piece of the master, so is this song worth that trade? Answer it now. A great flip you can't release is a beat, not a song, and finding that out after the mix is the expensive way to learn it.
+> **Rule out the easy exits:**
+> **Licensed library or royalty-free pack:** both rights handled, nothing to do.
+> **Source not identified:** nothing can be cleared, so solve that first.
+> **The real fork, can you replay the part yourself?** Interpolation uses only the composition. The label drops out and one publisher remains: usually faster, cheaper, fewer parties.
+> **If the specific recording is the point:** full clearance through a service or attorney. Slow and expensive; a release next month is probably unrealistic.
+> **What decides it:** holders routinely ask for a significant publishing share plus a piece of the master. Is the song worth that trade?
+> **Answer it now.** A great flip you can't release is a beat, not a song.
 
 ## ✅ End of test

@@ -19,7 +19,9 @@ tags: [yt-note, music, production, sound-design, constraint-exercise, sampling]
 
 ## Synopsis
 
-A timed, one-take constraint exercise: build a full beat (kick, snare, hats, bass) out of a single source sound, using only pitch-shifting, length changes, and Drum Rack pad duplication — no additional samples. Closes with a quick Beat Repeat glitch pass and a Re-Pitch-mode Simple Delay for texture. Loose and improvised, but the core constraint (one source, many roles, via pitch/length alone) is a genuinely useful practice exercise for getting more mileage out of a single well-chosen sound.
+- A timed, one-take constraint exercise: build a full beat (kick, snare, hats, bass) out of a single source sound, using only pitch-shifting, length changes, and Drum Rack pad duplication — no additional samples.
+  - Closes with a quick Beat Repeat glitch pass and a Re-Pitch-mode Simple Delay for texture.
+  - Loose and improvised, but the core constraint (one source, many roles, via pitch/length alone) is a genuinely useful practice exercise for getting more mileage out of a single well-chosen sound.
 
 ## Techniques
 

@@ -15,17 +15,17 @@ music_enriched: true
 
 # 15-Minute Play-Along Guitar Workout
 
-A six-block daily play-along session (scrolling on-screen tabs, no fixed BPM ladder): Warm-up → Left-Hand Technique → Stretching → 3-Notes-Per-String Patterns → Hand Synchronization 1 → Hand Synchronization 2 → Speed Exercise.
+**What it is** — a daily play-along with scrolling on-screen tabs and no fixed BPM ladder.
+**Blocks, in order** — warm-up → left-hand technique → stretching → 3-notes-per-string patterns → hand synchronization 1 → hand synchronization 2 → speed exercise.
 
 ## How to run it
 
-- Play all six blocks back to back in one 15-minute sitting — the shape is the point, not any single block in isolation.
-- Left-hand fingers stay close to the fretboard throughout; picking motion stays relaxed and economical, not full-arm.
-- Log the tempo/point you got stuck at and try to beat it next session.
+1. Play all six blocks back to back in one 15-minute sitting. The sequence is the point.
+2. Keep left-hand fingers close to the fretboard throughout.
+3. Keep picking relaxed and economical, not full-arm.
+4. Log where you got stuck; try to beat it next session.
 
-## Why `reinforces: []` is correct here
-
-Pure warm-up/synchronization mechanics — no scale, mode, or chord-tone knowledge applied. Motor skill only.
+**Why no concepts** — warm-up and synchronization mechanics only; motor skill.
 
 ## Related
 

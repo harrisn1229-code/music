@@ -19,7 +19,8 @@ briefed: backlog
 📺 [Watch on YouTube](https://www.youtube.com/watch?v=djQlIr1ZYt8)
 
 ## Synopsis
-A dense, ground-up build of a lofi hip-hop chord progression from scratch instead of sampling one: build a major scale, convert it to minor, save that scale as a reusable clip, stack triads and then 7th chords on every degree, tell major-7 apart from dominant-7 by ear/half-step count, assemble a jazz-borrowed ii–V–I progression, and then dress it up with 9ths, voicing balance, an applied dominant on the ii chord, root-octave doubling, held common tones, and a raised 5th for extra color — using the Melodics app afterward to actually practice playing the result. Most valuable as a full worked example of taking a progression from bare scale to a finished, genre-specific voicing, one deliberate decision at a time.
+- A dense, ground-up build of a lofi hip-hop chord progression from scratch instead of sampling one: build a major scale, convert it to minor, save that scale as a reusable clip, stack triads and then 7th chords on every degree, tell major-7 apart from dominant-7 by ear/half-step count, assemble a jazz-borrowed ii–V–I progression, and then dress it up with 9ths, voicing balance, an applied dominant on the ii chord, root-octave doubling, held common tones, and a raised 5th for extra color — using the Melodics app afterward to actually practice playing the result.
+  - Most valuable as a full worked example of taking a progression from bare scale to a finished, genre-specific voicing, one deliberate decision at a time.
 
 ## Techniques
 - **Build a major scale from the W W H W W W H formula, then convert it to minor by flattening 3, 6, 7** — demoed in E major → E minor (same method as [[Diatonic Modes|Aeolian's parallel-formula build]]). → [[Scales]]

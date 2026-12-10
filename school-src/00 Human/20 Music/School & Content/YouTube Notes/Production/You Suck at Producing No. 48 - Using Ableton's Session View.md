@@ -19,7 +19,8 @@ tags: [yt-note, music, production, workflow, session-view, arrangement, automati
 
 ## Synopsis
 
-A genuinely substantial Session View workflow lesson — dense enough to warrant a new dedicated technique note. Covers using Session View as a flexible drafting tool for section order/length before committing to a linear arrangement, building smooth intro variations by duplicating and progressively stripping/adding elements, a Session-View-specific per-clip automation mechanic (the clip's own Envelopes button) with an important reset-before-the-next-clip gotcha, managing scene "stop-clip" behavior so new scenes can layer onto what's already playing instead of cutting it off, and finally recording a live Session View performance directly into Arrangement View via the global Record button plus the Session/Arrangement play-source toggle.
+- A genuinely substantial Session View workflow lesson — dense enough to warrant a new dedicated technique note.
+  - Covers using Session View as a flexible drafting tool for section order/length before committing to a linear arrangement, building smooth intro variations by duplicating and progressively stripping/adding elements, a Session-View-specific per-clip automation mechanic (the clip's own Envelopes button) with an important reset-before-the-next-clip gotcha, managing scene "stop-clip" behavior so new scenes can layer onto what's already playing instead of cutting it off, and finally recording a live Session View performance directly into Arrangement View via the global Record button plus the Session/Arrangement play-source toggle.
 
 ## Techniques
 

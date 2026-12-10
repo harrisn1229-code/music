@@ -19,7 +19,9 @@ tags: [yt-note, music, production, sidechain, auto-filter, gate, ableton]
 📺 [Watch on YouTube](https://www.youtube.com/watch?v=gej-sIZDTVU)
 
 ## Synopsis
-A short, joke-heavy but technically dense tour of sidechaining beyond the classic kick-into-bass compressor duck. Underbelly builds the same trigger routing (kick → sidechain input) into three different Ableton devices in turn — a Compressor for the classic pump, an Auto Filter for an envelope-driven filter sweep, and a Gate for rhythmic chopping — showing that "sidechain" is really just "let one signal's envelope control another device's behavior," not something limited to compressors. It closes by pointing the sidechain source at a different pad in the same drum rack (hi-hats instead of kick), which is the most useful buried detail in the video: any element of a kit can be a trigger, not just the kick.
+- A short, joke-heavy but technically dense tour of sidechaining beyond the classic kick-into-bass compressor duck.
+  - Underbelly builds the same trigger routing (kick → sidechain input) into three different Ableton devices in turn — a Compressor for the classic pump, an Auto Filter for an envelope-driven filter sweep, and a Gate for rhythmic chopping — showing that "sidechain" is really just "let one signal's envelope control another device's behavior," not something limited to compressors.
+  - It closes by pointing the sidechain source at a different pad in the same drum rack (hi-hats instead of kick), which is the most useful buried detail in the video: any element of a kit can be a trigger, not just the kick.
 
 ## Techniques
 - **Classic compressor sidechain** — Compressor on the target, Sidechain enabled and keyed from the kick, Ratio pushed all the way up and Threshold pulled all the way down for an extreme, obvious pump/duck. → [[Sidechaining]]

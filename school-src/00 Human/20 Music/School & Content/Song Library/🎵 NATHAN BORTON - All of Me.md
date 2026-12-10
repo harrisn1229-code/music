@@ -34,7 +34,11 @@ enrich_checked: 2026-08-26
 | F | Fm | C – Em7 | A7 |
 | Dm7 | G7 | C6 | |
 
-→ **I – VI7 – II7 – ii** (a **1-6-2 "turnaround" shape** opening the tune, the dominant VI7/II7 pair working as secondary dominants that keep circling back to the ii chord rather than resolving straight home) **– VI7 – vi – II7 – ii-V** (repeats, then closes) **– IV – iv (borrowed) – I/iii – V7 – ii – V7 – I**, a genuine **ii-V-I** (Dm7-G7-C6) closing out the final phrase. Both the opening 1-6-2 shape and the closing ii-V-I are why this page is tagged `progressions: [ii-V-I, turnaround]`.
+**Roman numerals**
+- **Opening** — a **1–6–2 "turnaround" shape** (`I – VI7 – II7 – ii`). The dominant VI7/II7 pair work as secondary dominants that keep circling back to ii instead of resolving home.
+- **Repeat** — `VI7 – vi – II7 – ii–V`, then it closes.
+- **Close** — `IV – iv (borrowed) – I/iii – V7 – ii – V7 – I`, with a genuine **ii–V–I (Dm7 – G7 – C6)** in the final phrase.
+- The opening 1–6–2 and the closing ii–V–I are why this page is tagged `progressions: [ii-V-I, turnaround]`.
 
 The **opening phrase's harmonization below (Borton's actual arrangement)** voices bar 4 as **F major13** rather than the Real Book's plain Dm7 — not a different chord, just a different bass/root choice: **Dm7 and F6 share every pitch** (D-F-A-C = the same four notes read from either root), the identical relative-major/relative-minor overlap already logged on this vault's [[🎵 ANTÔNIO CARLOS JOBIM - The Girl from Ipanema]] page. → [[Chord Naming by Context]]
 

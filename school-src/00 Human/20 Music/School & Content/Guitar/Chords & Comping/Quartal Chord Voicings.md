@@ -8,21 +8,36 @@ music_enriched: true
 
 # Quartal Chord Voicings
 
-Chords built by stacking **4ths instead of 3rds** — the guitar-fretboard companion to the theory-side [[Chords]] tertial/quartal/quintal breakdown and [[20th-Century Harmony]]'s Stravinsky entry, and the concrete fingerings behind [[Modal Jazz]]'s "quartal voicings" section (the *So What* chord). Jared Borkowski (Sound Guitar Lessons With Jared) devotes a full lesson to defining the sound, mapping shapes to the fretboard, and — the most reusable part — using quartal shapes as a reharmonization tool **over ordinary tertian chords**, not just in modal contexts.
+**What it is** — chords built by stacking **4ths instead of 3rds**. Guitar companion to the [[Chords]] tertial/quartal/quintal breakdown, [[20th-Century Harmony]] (Stravinsky) and the *So What* chord in [[Modal Jazz]].
+- Source: Jared Borkowski (Sound Guitar Lessons With Jared).
+- Most reusable part: quartal shapes as a **reharmonisation tool over ordinary tertian chords**, not only in modal playing.
 
 ## What it is
 
-Where a normal ("tertiary"/tertial) chord takes 1-3-5(-7) of a scale, a quartal chord takes 1-4-7(-…) — stack 4ths instead of 3rds, off any scale degree, and keep stacking as far as you want. Building through the scale of C major on the 5th-4th-3rd strings gives **3-note quartal chords**; extend the stack across the middle 4 strings and you get **4-note quartal chords**. Sound: open, ambiguous, "less traditional" than tertiary harmony — because a stack of 3rds names a chord quality and therefore implies a function, while a stack of 4ths states a set of notes without committing to major/minor/dominant. That's also why it reads as **more dissonant/modern** to the ear trained on common-practice harmony.
+**Build**
+- A tertian chord takes 1 – 3 – 5 (– 7); a quartal chord takes 1 – 4 – 7 (– …), stacked off any scale degree.
+- C major on strings 5-4-3 gives **3-note** quartal chords; across the middle four strings, **4-note** ones.
+
+**Sound** — open and ambiguous. A stack of 3rds names a quality and implies a function; a stack of 4ths gives notes without committing to major, minor or dominant. It reads as more dissonant and modern.
 
 ## Why it pairs with modal harmony
 
-In [[Modal Jazz]]'s terms: modal harmony has a tonal center (the root) but treats every other scale degree as equal — nothing resolves anywhere, there's no harmonic motion to track, which is what makes a mode "jammable" indefinitely. Tertiary chords built from that scale start to smuggle back in a sense of function/resolution; quartal chords stay neutral and nebulous, so they're the natural harmonic vocabulary for staying inside a mode without accidentally re-implying a key center. **Historical note:** tertiary/functional harmony dominated Western classical music through the 19th century; in the 20th century, Stravinsky, Ravel, Debussy, Schoenberg and others deliberately stacked voices in 4ths to escape the sense of a traditional key center — see [[20th-Century Harmony]] for the fuller Stravinsky/Hindemith split.
+**Why it suits modal playing** ([[Modal Jazz]])
+- A mode has a tonal centre, but every other degree is equal and nothing resolves.
+- Tertian chords from the scale smuggle function and resolution back in; quartal chords stay neutral, so you stay in the mode without implying a key.
+
+**History** — functional harmony dominated Western classical music through the 19th century. In the 20th, Stravinsky, Ravel, Debussy, Schoenberg and others stacked 4ths to escape a key centre. See [[20th-Century Harmony]].
 
 ## The *So What* voicing (Miles Davis, *Kind of Blue*, 1959)
 
-The best-known real-world example, and the birth of the term "modal jazz." "So What" sits in **D Dorian** — D is the tonal center, every other note of D Dorian is equally fair game to improvise with, no note besides the root carries extra weight. Bill Evans's signature comping chord between melody phrases: **a stack of four perfect 4ths with a major 3rd on top** — from the bottom, **E-A-D-G-B** — so it's not purely quartal (that top major-3rd breaks the pure-4ths stack), but close enough that it's the standard reference "quartal chord" in jazz vocabulary. Move the top note (B, on the high E string) down an octave to the low E string at the same fret and the five notes reorder into **pure perfect-4th stacks all the way up** — a genuine 5-note quartal chord, same pitches, different voicing.
+**Example — "So What"** (D Dorian; the birth of the term "modal jazz")
+- D is the centre; every other D Dorian note is equal game.
+- Bill Evans's comping chord: four perfect 4ths plus a **major 3rd on top**, from the bottom **E – A – D – G – B**. Not purely quartal, but the standard reference quartal chord.
+- Drop the top B an octave to the low E string (same fret) and the five notes reorder into a **pure 5-note quartal stack** (same pitches).
 
-**On a lead sheet, "So What" is usually written as a static Dm11 for 16 bars** — that's the closest a chord symbol (built from tertiary-harmony vocabulary) can get to naming a Dorian modal sound. Derivation: take Dm7, replace the 5th with the 11 (= the 4, a whole step above the 5) → the resulting shape is one of the stacked-perfect-4ths quartal voicings above. **The more accurate framing is "playing in D Dorian," not "playing over Dm11"** — the chord symbol is a functional-harmony approximation of a modal sound, not the actual thing being played.
+**On a lead sheet** — "So What" is a static **Dm11** for 16 bars.
+- Derivation: Dm7 with the 5th replaced by the 11 (the 4th, a whole step above the 5th) gives a stacked-4ths shape.
+- Better framing: "playing in D Dorian", not "playing over Dm11". The symbol is a functional approximation of a modal sound.
 
 ## Fretboard shapes
 
@@ -69,19 +84,38 @@ Both inversions are worth cycling through as a deliberate variation set once the
 Jens Larsen's practice-focused companion lesson to the definitional material above — less about what quartal chords are, more about how to actually get them into your hands and ears in a usable order.
 
 1. **Voicings first, on a couple of string sets.** Get the 3-note quartal shapes under the fingers before doing anything else with them — Larsen says he personally reaches for the **top two string sets** the most, though drilling every string set is worth it for thoroughness.
-2. **Then drill over a pedal point, starting with the ii chord.** Hold a static root (drone, backing track, or looper — see below) and practice the quartal voicings over it, beginning with **the ii chord** (D minor in a C-major context) because it's the most forgiving entry point. Of the seven diatonic 3-note quartal voicings, only **one** actually spells a "normal"-sounding Dm7 on its own — the rest are intentionally incomplete and work by **accumulation**: stack several of them in sequence and let the sum of the notes convey the chord, rather than expecting any single grip to sound complete. Move to the **V chord** next (G — the plain major-scale quartal voicing there already reads as a "G7 with a 13"), then the **I chord** last (see the avoid-note problem below). Scope the whole drill to a plain **2-5-1**, not all seven scale degrees at once.
-3. **Melody-first practice technique: improvise a one-string single-note melody, then drop a quartal chord underneath it.** The natural next step once the harmonized-scale voicings are comfortable — you've already practiced playing the scale harmonized on one string, so picking a melody note there and adding a quartal voicing under it is a small step. This is the bridge from "I know the shapes" to actually using them expressively, and it's also how several of the worked ii–V–I examples below are built (a melody line doing more of the harmonic-identity work than any single chord grip).
+2. **Drill over a pedal point, starting with the ii.**
+   - Hold a static root (drone, backing track or looper) and play the voicings over it.
+   - **ii first** (Dm in C): it is the most forgiving. Of the seven diatonic 3-note quartal voicings only **one** spells a normal-sounding Dm7. The rest are incomplete and work by **accumulation**: stack several in sequence.
+   - **V next** (G): the plain major-scale quartal voicing already reads as G7 with a 13.
+   - **I last** (see the avoid-note problem below).
+   - Scope the drill to a plain **ii – V – I**, not all seven degrees.
+3. **Melody first, then chord.** Improvise a one-string single-note melody, then drop a quartal chord under a melody note.
+   - The bridge from "I know the shapes" to using them expressively.
+   - Several of the ii–V–I examples below are built this way (a melody line does more of the identity work than any one grip).
 4. **Practice against a drone/loop, not a self-played root.** On camera the root gets played by hand to demonstrate the sound, but the recommended practice setup is a backing track or a **loop pedal holding the pedal tone**, freeing both hands for the quartal voicings and melody.
 
-**The tonic (I) chord is the hardest of the three — the "avoid note" problem.** Over C major 7, any quartal voicing containing **F** (the 4th/11th) clashes with the major 3rd (E) and stops reading as a resting tonic sound — three of the seven diatonic 3-note quartal voicings contain F and work mainly as **passing chords**, not landing points. **Explicit advice: don't reach for a Lydian sound to dodge this at the start** — raising the 4th to a ♯11 (Lydian) does remove the clash and is common advice for quartal-tonic voicings, but it's framed here as unnecessary complexity for a beginner; stay inside the plain major scale first, add Lydian later once the basic vocabulary is comfortable. → [[Modal Jazz]] (Lydian as the natural "easier tonic" mode for quartal/modal playing generally)
+**The I chord is hardest — the avoid-note problem**
+- Over Cmaj7, any quartal voicing containing **F** (the 11th) clashes with the major 3rd **E** and stops sounding like a resting tonic.
+- Three of the seven diatonic 3-note quartal voicings contain F: use them as **passing chords**, not landing points.
+- **Advice** — don't dodge it with Lydian at first. Raising F to **F♯** (♯11) removes the clash, but is extra complexity for a beginner. Stay in the plain major scale, add Lydian later.
+- → [[Modal Jazz]] (Lydian as the easier tonic mode for quartal playing)
 
 ## Quartal voicings for altered dominants (melodic-minor harmonization)
 
 Same harmonize-every-scale-degree-in-4ths method used for the major scale, applied to the **melodic minor scale** instead, to get quartal voicings usable over an **altered dominant**. For a G7alt sound, harmonize **Ab melodic minor** — a half step above the dominant root ("a flat melodic minor, which is the same as G7 altered") — in stacked 3-note 4th-voicings. Stated as a repeatable template: cover other dominant colors the same way later (Lydian dominant, tonic-minor chords, etc.) by harmonizing the matching parent scale in 4ths. → [[Altered Chords]], [[Jens Larsen - Melodic Minor - Altered Scale]]
 
-**Worked ii–V–I application (four examples, Dm7 → G7alt → C69 in C major).** The core device: make the altered dominant *audible* by voicing G7alt with notes **absent** from the preceding Dm7 voicing, not by nailing one textbook-correct chord shape. Open on a quartal Dm7-area voicing chosen to sound unambiguously like D minor 7 (or a one-string melody line doing the same job — examples 3 and 4 lean on this instead of a fixed grip), then move to a quartal G7alt voicing built from the Ab-melodic-minor harmonization — the ♭9/♯9-family notes (Ab, Eb, Bb) weren't present in the Dm7 voicing, so the ear registers "something changed, this is altered" even without any single voicing spelling G7alt cleanly. Example 4 goes furthest: it **avoids the major 3rd of G7 entirely** and still reads as altered purely from the ♭9/♯9-family color notes. All four resolve to a **C69** tonic voicing (not a plain Cmaj7) — consistent with the plain-major-scale (not Lydian) tonic voicings from the practice method above. → [[The ii-V-I]] — Jens Larsen, [[Jazz Chord Essentials 3 part Quartal Harmony]]
+**Worked ii–V–I (four examples) — `Dm7 → G7alt → C69` in C**
+- **Device** — make the altered dominant *audible* by voicing G7alt with notes **absent** from the Dm7 voicing, rather than one textbook shape.
+1. Open on a quartal Dm7-area voicing that sounds clearly like Dm7 (examples 3 and 4 use a one-string melody for this instead).
+2. Move to a quartal G7alt voicing from the A♭ melodic minor harmonisation. Its ♭9/♯9-family notes (A♭, E♭, B♭) weren't in the Dm7 voicing, so the ear hears "altered".
+3. Example 4 goes furthest: it **leaves out G7's major 3rd** and still reads as altered from the colour notes alone.
+4. All four resolve to a **C69** tonic (not plain Cmaj7), consistent with plain-major (not Lydian) tonic voicings.
+- → [[The ii-V-I]] — Jens Larsen, [[Jazz Chord Essentials 3 part Quartal Harmony]]
 
-**Two extensions named but not developed in the source lesson** (flag for a future enrichment pass if covered elsewhere): using quartal voicings **melodically inside improvised lines**, not just as chords; and building quartal harmony by harmonizing **pentatonic scales** instead of the full major/melodic-minor scale — "another way to approach this and get some other sounds." **The pentatonic-harmonization extension is now covered** — [[Pentatonic Scale Harmonized in Thirds]] does the tertian (3rds) sibling of this technique: stacking the pentatonic scale's own notes in scale-step thirds rather than 4ths, cycled through every scale degree for a second, differently-colored family of voicings from the same five notes — Nathan Borton, [[Joe Henderson's Pentatonic Secrets]].
+**Two extensions the source named but did not develop**
+- Quartal voicings used **melodically inside lines**, not just as chords.
+- Quartal harmony from **pentatonic scales** ("another way… some other sounds"). Covered by the tertian sibling [[Pentatonic Scale Harmonized in Thirds]]: pentatonic notes stacked in scale-step 3rds at every degree, a second family of voicings from the same five notes — Nathan Borton, [[Joe Henderson's Pentatonic Secrets]].
 
 ## From videos
 

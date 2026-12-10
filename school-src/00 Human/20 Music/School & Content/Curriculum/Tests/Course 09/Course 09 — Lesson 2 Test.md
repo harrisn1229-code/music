@@ -122,12 +122,16 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q8.** **They're hearing size and not quality, and quality is the half that carries the emotion**
 > *Rubric (5):* says the number is being heard but not the quality (2) · says quality is what carries the emotional content (2) · notes that a number-only answer is incomplete in a way paper theory never forces you to notice (1)
-> Hearing "a 3rd" locates the note but says nothing about what it does. Major and minor 3rds are one semitone apart and produce opposite emotional readings, so the half that's missing is the half a listener actually responds to. On paper the gap stays hidden, because C→E and C→E♭ are visibly different and nobody has to hear anything. By ear it's the whole question.
+> **"A 3rd"** locates the note and says nothing about what it does.
+> **Major and minor 3rds** are one semitone apart and read as opposite emotions. That is the half a listener responds to.
+> **On paper** C→E and C→E♭ look different, so the gap hides. **By ear** it is the whole question.
 >
 > **Q9.** **It holds the reference; you stop needing it once the mind holds a virtual tonic.**
 > Every feeling state is measured against the tonic, so the tonic has to stay put. In real listening the music establishes it for you. While learning, the drone is what stops the reference drifting.
 >
 > **Q10.** **Because the words are scaffolding for the recognition, and eventually they slow it down**
 > *Rubric (5):* says the words are a route to the recognition rather than the thing itself (2) · says your own words work better than someone else's because the association is yours (2) · says the end state is direct recognition without the verbal step (1)
-> The point of a feeling word is to give a nameless sensation a handle so you can hold it and check it. Someone else's word only works if their association happens to match yours, which is why you replace it. Once the recognition is solid the word becomes an extra step between hearing and knowing — you want to hear "♭3", not to hear a feeling, retrieve the word "gloomy", and then map the word to a degree.
+> **A feeling word** gives a nameless sensation a handle so you can hold and check it.
+> **Someone else's word** only works if their association matches yours, so replace it with your own.
+> **Later:** once recognition is solid, the word is an extra step. You want to hear "♭3" directly, not hear "gloomy" and map it to a degree.
 ## ✅ End of test

@@ -88,7 +88,9 @@ A section repeats to the end.
 
 ## Fingerstyle arrangement
 
-Jared Borowski also built a **full solo fingerstyle chord-melody arrangement** of the tune (same channel, also key of C) — melody, harmony and a moving bass line all fingerpicked at once on one guitar, rather than strummed chords. Full measure-by-measure breakdown lives on [[🎵 HOAGY CARMICHAEL - Georgia on My Mind (Guitar)]] and the source video is [[Georgia on My Mind Fingerstyle Guitar Tutorial (With Sheet Music & Tab)]]. Highlights:
+- Jared Borowski also built a **full solo fingerstyle chord-melody arrangement** of the tune (same channel, also key of C) — melody, harmony and a moving bass line all fingerpicked at once on one guitar, rather than strummed chords.
+- Full measure-by-measure breakdown lives on [[🎵 HOAGY CARMICHAEL - Georgia on My Mind (Guitar)]] and the source video is [[Georgia on My Mind Fingerstyle Guitar Tutorial (With Sheet Music & Tab)]].
+- Highlights:
 - Opens with a Travis-picking/Chet-Atkins-style alternating bass under a plain C chord, then a **chromatic walking bassline** carries the harmony down toward E major — at one point there's no chord at all, just a moving bass note doing the harmonic work.
 - Structure: **A section (measures 1–5) repeats with a 1st/2nd ending**, into a **B section**, then **DC al Coda** (repeat to the top, jump to the Coda after measure 5 the second time) — a compact, through-composed AABA-shaped form matching this note's `structure` field.
 - The song's signature "Georgia... on my mind" hook is voiced with a "haunting," out-of-key neighbor chord **rearticulated** multiple times (fingering forces the re-strike) rather than sustained once — an intentional ornamentation device, not a limitation.

@@ -12,11 +12,14 @@ lesson: 2
 **Q.** In ADSR, which parameters are *times* and which are *levels*?
 
 > [!question]- Answer
-> **Sustain is the only level. Attack, decay and release are all times.**
+> **Sustain is the only level.**
+>
+> **Attack, decay and release are all times.**
 
 ## Why it matters
 
-Filing decay as a level is the classic ADSR misread, and the reason decay knobs never behave the way people expect. Decay is a time because it describes a journey: how long to fall *from* the attack peak *down to* the sustain level. Sustain is a destination, not a duration, and it lasts exactly as long as you hold the key.
+- Filing decay as a level is the classic misread.
+- Decay is how long to fall *from* the attack peak *to* the sustain level. Sustain is a destination, lasting as long as you hold the key.
 
 ## Drill
 

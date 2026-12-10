@@ -23,9 +23,16 @@ tags:
 
 ## Pollack's analysis
 
-A 28-second fragment over one static chord, not even listed on the album sleeve. Two things make it worth studying: **prose-like phrasing that refuses to line up with the bar grid**, and the fact that the released version is an act of editing — it was excerpted from a longer take at the "I Will" session, and the haunting mid-verse fade is, in the source performance, a plain complete coda. The crop made the song.
+- A 28-second fragment over one static chord, not even listed on the album sleeve.
+- Two things make it worth studying: **prose-like phrasing that refuses to line up with the bar grid**, and the fact that the released version is an act of editing — it was excerpted from a longer take at the "I Will" session, and the haunting mid-verse fade is, in the source performance, a plain complete coda.
+- The crop made the song.
 
-**Form.** One verse plus a second fading out. The verse is **12 bars** counted internally as 3 × 4, but the three sung phrases straddle that division rather than sitting inside it. The first starts on a downbeat and ends on a hard accent just *before* the downbeat of bar 4, with the guitar vamp filling the rest. The second starts on a downbeat but plants its sustained high note in exactly the rhythmic slot where the first ended, tying across into the next four-bar group. The third is squeezed onto the tail of the second and melismas out to bar 12.
+**Form**
+- One verse plus a second fading out.
+- The verse is **12 bars** counted internally as 3 × 4, but the three sung phrases straddle that division rather than sitting inside it.
+- The first starts on a downbeat and ends on a hard accent just *before* the downbeat of bar 4, with the guitar vamp filling the rest.
+- The second starts on a downbeat but plants its sustained high note in exactly the rhythmic slot where the first ended, tying across into the next four-bar group.
+- The third is squeezed onto the tail of the second and melismas out to bar 12.
 
 **Harmony.** One chord — a dominant seventh on the tonic, held throughout. The ♭3s in the tune grind against its major third, so a **cross-relation runs continuously** ([[BLU-C07 — Why the ♭3 isn't wrong]]).
 

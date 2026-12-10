@@ -12,11 +12,16 @@ lesson: 2
 **Q.** What ADSR settings make a plucky bass, and why does that produce a "pluck"?
 
 > [!question]- Answer
-> **Attack near zero, short decay, sustain at or near ZERO, short release.** All the energy is front-loaded and then gone — that's what 'pluck' means. Put the same envelope on the **filter** with a healthy envelope amount for the bright-then-dark snap that sells it.
+> **Attack near zero, short decay, sustain at or near ZERO, short release.**
+>
+> Energy is front-loaded, then gone — that's a pluck.
+>
+> Put the same envelope on the **filter** with healthy amount for the bright-then-dark snap.
 
 ## Why it matters
 
-Attack and decay are the intuitive two; the other two matter more. **Sustain 0 is the pluck** — with sustain up, the note holds and it's a bass, not a pluck. And the filter-envelope half is what separates a synth patch from a volume shape.
+- **Sustain 0 is the pluck.** With sustain up the note holds and it's a bass.
+- The filter envelope separates a synth patch from a volume shape.
 
 ## Drill
 

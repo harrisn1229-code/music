@@ -52,7 +52,9 @@ What a synth is actually doing, from the three blocks every one of them shares t
 
 **Homework**
 - [ ] **Review** — open [[Analog]] and identify the three blocks on the panel. Play all four waveforms through a wide-open filter, then set the same cutoff on each and hear how much of each one is left.
-- [ ] **Apply** (~15 min) — build a patch from an initialized [[Analog]], one oscillator with the filter wide open, then close the filter to taste on each of the four waveforms. Save all four, naming each preset after what the filter left behind. Then close the oscillator entirely and push resonance until the filter self-oscillates into a sine.
+- [ ] **Apply** (~15 min) — from an initialized [[Analog]], one oscillator, filter wide open. Close the filter to taste on each of the four waveforms.
+  - Save all four, naming each preset after what the filter left behind.
+  - Then close the oscillator entirely and push resonance until the filter self-oscillates into a sine.
 - [ ] **Test** — [[Course 13 — Lesson 1 Test]]
 
 ### Lesson 2 — Envelopes
@@ -81,7 +83,9 @@ What a synth is actually doing, from the three blocks every one of them shares t
 - [ ] [[LFOs and Modulation]], then [[Voice Architecture]]
 
 **The material**
-- **[[SYN-C04 — LFOs modulate parameters, not audio|An LFO is an oscillator below hearing range wired to a *parameter* rather than to the output.]]** You never hear the LFO — you hear what it moves. Push it past about 20 Hz and it becomes FM; the only difference is speed.
+- **[[SYN-C04 — LFOs modulate parameters, not audio|An LFO is an oscillator below hearing range wired to a *parameter*, not to the output.]]**
+  - You never hear the LFO; you hear what it moves.
+  - Past about 20 Hz it becomes FM. Only the speed differs.
 - **[[SYN-C05 — Modulate timbre to make it evolve|To make something evolve, modulate its timbre rather than its level]]** — filter cutoff or wavetable position. Level changes read as volume automation; timbre changes read as alive.
 - Then thickness. **[[SYN-C06 — Unison needs detune|Unison stacks copies, detune spreads them, and unison without detune does almost nothing]]** — identical copies at the same pitch just sum to a louder version of the same sound.
 - The rule that matters in bass-heavy genres: **no detune on subs and 808s.** Detuning the low fundamental turns a defined pitch into a beating, undefined smear.
@@ -93,7 +97,9 @@ What a synth is actually doing, from the three blocks every one of them shares t
 
 **Homework**
 - [ ] **Review** — on [[Serum 2]] or [[DUNE 3]], walk unison from 1 to 7 voices with detune at zero and confirm almost nothing happens. Then bring detune up and say what changed.
-- [ ] **Apply** (~15 min) — build a [[Wavetable]] pad with two LFOs at different rates, one on cutoff and one on position. Hold a chord for 16 bars and record it; it should never repeat. Then rebuild the same chord in [[Serum 2]] and record unison 1 → 7 with detune coming up.
+- [ ] **Apply** (~15 min) — build a [[Wavetable]] pad with two LFOs at different rates: one on cutoff, one on position.
+  - Hold a chord for 16 bars and record it; it should never repeat.
+  - Rebuild the same chord in [[Serum 2]] and record unison 1 → 7 with detune coming up.
 - [ ] **Test** — [[Course 13 — Lesson 3 Test]]
 
 ### Lesson 4 — The Four Methods

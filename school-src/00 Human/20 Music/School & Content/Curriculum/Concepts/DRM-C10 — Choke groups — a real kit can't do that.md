@@ -12,11 +12,16 @@ lesson: 3
 **Q.** An open hi-hat rings through the following closed-hat hit. Why is that wrong, and what fixes it?
 
 > [!question]- Answer
-> A physical kit can't do it — one hand, one hat. Enable **"cut itself"** on the sampler channel or group so a new hit truncates the previous tail; a zero-velocity note at the cutoff point is an alternative or a stack. Watch the same problem in the low end, where overlapping tails are far uglier — bass sample tracks have it too.
+> A physical kit can't do it: one hand, one hat.
+>
+> **Fix:** enable **"cut itself"** on the sampler channel or group so a new hit truncates the previous tail. Alternative: a zero-velocity note at the cutoff point, or a stack.
+>
+> Same problem in the low end, where overlapping tails are uglier. Bass sample tracks have it too.
 
 ## Why it matters
 
-Part of a family of physical-plausibility constraints that make programmed drums read as played — the four-limb ceiling (a real drummer has two hands and two feet) is the same idea applied to pattern writing rather than tails.
+- One of the physical-plausibility constraints that make programmed drums read as played.
+- The four-limb ceiling (two hands, two feet) is the same idea applied to pattern writing.
 
 ## Drill
 

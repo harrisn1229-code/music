@@ -12,11 +12,24 @@ lesson: 3
 **Q.** What's different about recording and producing a rap vocal versus a sung one?
 
 > [!question]- Answer
-> **Rap is a rhythmic performance — you're producing pocket, not pitch.** Workflow follows: **punch-ins line by line**, timing edits at the **syllable** level, **doubles on bar-ends and key phrases** rather than the whole verse, and a **dedicated ad-lib pass**. Processing leans on **compression and presence for intelligibility**; pitch correction is absent or an obvious effect. **Keep the breaths** — in a dense verse they're punctuation.
+> **Rap is a rhythmic performance — you're producing pocket, not pitch.**
+>
+> **Punch-ins** line by line.
+>
+> Timing edits at the **syllable** level.
+>
+> **Doubles on bar-ends and key phrases**, not the whole verse.
+>
+> A **dedicated ad-lib pass**.
+>
+> **Compression and presence** for intelligibility; pitch correction absent or an obvious effect.
+>
+> **Keep the breaths** — punctuation in a dense verse.
 
 ## Why it matters
 
-It's your core lane. The syllable-level timing rule is deliberately the opposite of the phrase-level comping rule ([[VOX-C02 — Comp by phrase, not by syllable]]): comp *performance* by phrase, fix *timing* by syllable. Doubling a whole verse flattens it — the double is an accent, not a texture.
+- Opposite of the phrase-level comping rule ([[VOX-C02 — Comp by phrase, not by syllable]]): comp *performance* by phrase, fix *timing* by syllable.
+- Doubling a whole verse flattens it; the double is an accent, not a texture.
 
 ## Drill
 

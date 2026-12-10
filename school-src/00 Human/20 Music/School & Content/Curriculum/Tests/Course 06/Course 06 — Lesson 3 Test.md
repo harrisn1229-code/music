@@ -118,10 +118,14 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q5.** **Because a section's mood can be flipped without changing a single chord**
 > *Rubric (5):* says the mood changes while the chords stay identical (2) · says only the starting point — where the bar line falls — moves (1) · gives a concrete use, such as verse on vi and chorus on I with the same loop (2)
-> The reason this matters more than most theory facts is that it costs nothing to try. You already have the loop; rotating it is a drag of the clip start, not a rewrite. So the move that would otherwise be "write a darker chorus" becomes "play the chorus from the vi and listen". Verse on vi and chorus on I is the standard shape, and it gives a lift into the chorus that the listener reads as a key change even though nothing was borrowed and no note is new.
+> **It costs nothing to try:** rotating the loop is dragging the clip start, not a rewrite.
+> **So:** "write a darker chorus" becomes "play the chorus from the vi and listen".
+> **Standard shape:** verse on vi, chorus on I. The lift reads as a key change though nothing was borrowed and no note is new.
 >
 > **Q6.** **All three functions present · IV–I plagal at the loop point · the chords share notes**
-> Tonic is covered twice by I and vi, IV is the predominant and V the dominant, so the full cycle fits in four chords. The IV–I at the seam closes gently enough to repeat without reading as a full stop. And the shared notes — C and Am hold C and E in common, F and Am hold A and C — mean it loops with smooth voice leading and no seam.
+> **Functions:** I and vi cover tonic twice, IV is the predominant, V the dominant, so the full cycle fits in four chords.
+> **IV–I at the seam:** closes gently enough to repeat without a full stop.
+> **Common tones:** C and Am share C and E; F and Am share A and C. Smooth voice leading, no seam.
 >
 > **Q7.** **Change the rotation between sections · move the bass under it · reharmonize the last bar**
 > *Also accepted:* swap one chord for a borrowed neighbour, such as F becoming Fm on the last pass · change the harmonic rhythm to two bars per chord · add a secondary dominant in front of a chord
@@ -137,6 +141,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q11.** **Read from C it's home; read from Am it's ♭III, a lift rather than a resting point**
 > *Rubric (5):* says starting on C makes it the tonic and the loop reads as C major (1) · says starting on Am makes A minor the tonic and recasts the C as ♭III (2) · says the pitch content is identical, so the whole difference is which chord is heard as home (2)
-> The loop is the same four chords in the same order either way. What moves is the listener's reference point. Heard from C, the C chord is arrival — everything else is departure from it and the Am is a passing shade on the way back. Heard from Am, the C chord is no longer a destination but a brightening partway through a minor loop, the ♭III that gives a minor key its one moment of relief before returning to the tonic. Neither reading is more correct; the ear commits to whichever chord the loop keeps coming back to, which is why the bar line is doing all the work.
+> **Same chords, same order.** What moves is the reference point.
+> **Heard from C:** C is arrival and Am is a passing shade on the way back.
+> **Heard from Am:** C is the ♭III, a brightening partway through a minor loop, the one moment of relief before the tonic.
+> **Neither is more correct:** the ear commits to the chord the loop keeps returning to, so the bar line does the work.
 
 ## ✅ End of test

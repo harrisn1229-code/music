@@ -30,7 +30,11 @@ Used as the instrument source, typically followed by an amp-sim/cabinet preset (
 
 ## Techniques
 
-- **A believable "fake acoustic/electric guitar" pluck: Tension → amp-sim preset → modulation → reverb → distortion, doubled and diverged L/R** — run Tension's plucked-string output through a guitar amp-sim preset (a clean rhythm/funk-style setting) for amp/cabinet color, add a phasing modulation stage and light reverb, then a saturation/distortion stage on top for character. Duplicate the finished chain onto two tracks, pan them slightly left and right, and — the distinguishing move — let the two copies diverge from each other partway through the arrangement (different automation, different processing) rather than staying identical duplicates, so the sound reads as two related-but-independent parts rather than one mono source split in two. → [[Width and Stereo]] — You Suck at Producing (Underbelly ft. Tyler Aaron), [Making Indie Rock in Ableton Live](https://www.youtube.com/watch?v=prIrIHWWo70)
+- **A believable "fake acoustic/electric guitar" pluck: Tension → amp-sim preset → modulation → reverb → distortion, doubled and diverged L/R**
+  - Run Tension's plucked-string output through a guitar amp-sim preset (a clean rhythm/funk-style setting) for amp/cabinet color, add a phasing modulation stage and light reverb, then a saturation/distortion stage on top for character.
+  - Duplicate the finished chain onto two tracks, pan them slightly left and right, and
+  - The distinguishing move — let the two copies diverge from each other partway through the arrangement (different automation, different processing) rather than staying identical duplicates, so the sound reads as two related-but-independent parts rather than one mono source split in two.
+  - → [[Width and Stereo]] — You Suck at Producing (Underbelly ft. Tyler Aaron), [Making Indie Rock in Ableton Live](https://www.youtube.com/watch?v=prIrIHWWo70)
 
 ## See also
 

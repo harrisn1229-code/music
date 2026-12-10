@@ -195,7 +195,12 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q4.** **A shell or rootless voicing, placed up out of the vocal's register**
 > *Rubric (5):* keeps 3rd and 7th and says why (2) · drops root and 5th, naming the bass as why the root is safe to drop (2) · addresses register, comping higher to leave the low mids clear (1)
-> The 3rd and 7th are what make it that chord and cannot go. The 5th contributes nothing to identity and leaves first; the root is covered by the bass and its finger is better spent on the extension you want to hear. That leaves a shell or a rootless grip, which is also the fastest thing to find on a tune you do not know, because it transposes without thought. Register is the other half of the answer: the same chord low on the neck is mud under a voice and fine as a solo statement, so when the low mids are occupied you comp higher. That is an arrangement fix for what would otherwise arrive at the mix as a masking problem.
+> **3rd and 7th** make it that chord and cannot go.
+> **5th:** adds nothing to identity, leaves first.
+> **Root:** covered by the bass. Spend that finger on the extension you want to hear.
+> **Result:** a shell or rootless grip. It is also the fastest to find on an unknown tune and transposes without thought.
+> **Register is the other half:** the same chord low on the neck is mud under a voice, fine as a solo statement. When the low mids are taken, comp higher.
+> **That is an arrangement fix** for what would otherwise reach the mix as masking.
 >
 > **Q5.** **Perfect 4ths instead of 3rds — a stack of 3rds names a quality and so implies a function**
 > Quartal harmony states a set of notes without committing to major, minor or dominant, so nothing in it wants to resolve anywhere.
@@ -221,7 +226,10 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q12.** **Each change keeps its shared note fixed and moves the others by step, over plain roots in the bass**
 > *Rubric (5):* applies the hold-the-common-tone rule correctly across the loop (2) · describes at least two changes concretely, naming the held note and where the others went (2) · states the bass stays on the roots and is not voice-led (1)
-> A correct answer walks the loop change by change: name the note both chords share, state that it does not move, and account for every other note's destination and distance. The result should be mixed inversions with most voices holding or moving a step, not a row of root-position chords. Underneath, the left hand or bass plays the plain roots throughout — which is why the progression still reads as root position however the top is voiced, and why voice-leading the bass as well would cost the harmonic clarity the root motion supplies.
+> **A correct answer walks the loop change by change:** name the note both chords share, say it does not move, and account for every other note's destination and distance.
+> **Result:** mixed inversions, with most voices holding or moving a step. Not a row of root-position chords.
+> **Underneath:** the left hand or bass plays plain roots throughout. That keeps it reading as root position however the top is voiced.
+> **Voice-leading the bass too** would cost the clarity the root motion gives.
 >
 > **Q13.** **A close triad with the middle note up an octave (1-5-3) · chain by thirds, moving one voice per change**
 > Because the one-note rule always lands on the closest voicing of the next chord, every quality recurs in a different inversion and full coverage falls out for free.
@@ -245,7 +253,10 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q19.** **Comp lower as the soloist climbs, place hits in the other player's holes, and be willing to lay out**
 > *Rubric (5):* moves opposite the soloist's register and says why (2) · places hits in the gaps rather than doubling the other comper or the soloist (1.5) · treats laying out as an available and legitimate choice (1.5)
-> With the soloist climbing you drop, because two voices converging on one register cancel each other out and going above a soloist pulls attention off them. Against the other comping instrument you listen for its pattern and land in its gaps rather than alongside it, which is easier when either of you is holding something repetitive. If the roles were never assigned, the honest move is to take the horn-player default and lay out until cued — silence is a real choice, it buys thinking time, and it lets the soloist define what is actually needed before you commit to filling it.
+> **Soloist climbing:** drop. Two voices converging on one register cancel, and going above the soloist pulls attention off them.
+> **Other comping instrument:** listen for its pattern and land in its gaps, not alongside it. Easier when either of you holds something repetitive.
+> **Roles never assigned:** take the horn-player default and lay out until cued.
+> **Why silence is a real choice:** it buys thinking time and lets the soloist define what is needed before you fill it.
 >
 > **Q20.** **Closed triads — three notes, no doublings — separated by string group, position and tone**
 > They are lean on purpose, which is what lets three stack without turning to mud. The layers use one triad vocabulary relocated, not different material.
@@ -261,5 +272,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q24.** **Everything larger is the 3rd and ♭7 with something added, and every rule above it is the same economy**
 > *Rubric (5):* identifies the 3rd and ♭7 as the minimum that fixes a chord's quality (1.5) · shows the larger voicings as that pair plus additions (1.5) · connects it to register or staying out of another part's way (1) · connects it to one movable shape relocated across a form (1)
-> The diad is the drop-priority rule followed all the way down: keep the guide tones, and everything else was optional. Building back up, a shell is the diad plus the root, a rootless 9th or 13th is the diad plus an extension, and a full drop-2 voicing is the diad plus whatever the hand can still reach — every one of them is the same two load-bearing notes with colour stacked on. The register decision is the same argument in a different direction: two notes leave room under a voice or beside another comping instrument where a six-string chord does not, so the reduction that makes the chord legible is also the one that keeps the arrangement clear. And the economy is identical to the string-group and multifunctional material — one movable shape relocated across a whole form, half step down for the IV and half step up for the V, instead of a grip memorised per chord. Knowing which notes are load-bearing is what makes it safe to leave the rest out, and that single judgement is what the whole course teaches.
+> **The diad is the drop-priority rule followed all the way down:** keep the guide tones, everything else was optional.
+> **Building back up:** shell = diad + root. Rootless 9th or 13th = diad + extension. Full drop-2 = diad + whatever the hand can reach. Always the same two load-bearing notes with colour stacked on.
+> **Register:** two notes leave room under a voice or beside another comper where a six-string chord doesn't. The reduction that makes the chord legible also keeps the arrangement clear.
+> **Economy:** one movable shape across a whole form (half step down for IV, half step up for V), not a grip per chord.
+> **The course in one judgement:** knowing which notes are load-bearing makes it safe to leave the rest out.
 ## ✅ End of test

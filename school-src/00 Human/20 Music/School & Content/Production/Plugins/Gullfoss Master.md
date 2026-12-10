@@ -39,13 +39,27 @@ Used early in a mastering chain, before final EQ and limiting.
 - 📄 [[00 Human/20 Music/School & Content/Production/Manuals/Gullfoss Master.pdf|Local PDF]] · [Official manual](https://www.soundtheory.com/static/Gullfoss%20Operation%20Manual.pdf)
 
 **High-level points** (the mental model — signal flow, modes, things the manual says that nobody discovers by knob-twisting):
-- Gullfoss is not a static EQ — it runs a real-time **auditory-perception model** (~1000 model updates/sec, ~300 EQ updates/sec) that continuously re-adjusts a fully adaptive curve to reveal frequency content that's being **masked** by other content, the same way your brain adapts to a bad-sounding room. It's designed to be **artifact-free even at extreme settings** — it never forces the signal into a fixed target curve the way a match-EQ or a "smart" tonal-balance tool does.
-- **Recover and Tame are the two primary controls, and they do opposite jobs**: Recover boosts components that are *dominated* (masked by something louder), Tame cuts components that are *dominant* (doing the masking). Both range 0–200%. Because unmasking always works as a cut-and-boost pair, the perceived loudness and dynamics of the signal are preserved — it doesn't just get generically brighter or louder.
-- **Bias and Brighten are secondary controls that only do anything once Recover or Tame is non-zero.** Bias (-100% to +100%) decides which frequency *range* gets classified as needing recovery vs. taming — positive gives Recover more territory, negative gives Tame more. Brighten (-100% to +100%) is different: for a masked/masking pair, there's a whole continuum of possible "correct" unmasking outcomes (make the quiet tone just loud enough to poke out, vs. quiet the loud tone until it stops masking) — Brighten picks where on that continuum the fix lands, controlling perceived brightness without touching clarity.
+- Gullfoss is not a static EQ — it runs a real-time **auditory-perception model** (~1000 model updates/sec, ~300 EQ updates/sec) that continuously re-adjusts a fully adaptive curve to reveal frequency content that's being **masked** by other content, the same way your brain adapts to a bad-sounding room.
+  - It's designed to be **artifact-free even at extreme settings** — it never forces the signal into a fixed target curve the way a match-EQ or a "smart" tonal-balance tool does.
+- **Recover and Tame are the two primary controls, and they do opposite jobs**
+  - Recover boosts components that are *dominated* (masked by something louder), Tame cuts components that are *dominant* (doing the masking).
+  - Both range 0–200%.
+  - Because unmasking always works as a cut-and-boost pair, the perceived loudness and dynamics of the signal are preserved — it doesn't just get generically brighter or louder.
+- **Bias and Brighten are secondary controls that only do anything once Recover or Tame is non-zero.**
+  - Bias (-100% to +100%) decides which frequency *range* gets classified as needing recovery vs. taming — positive gives Recover more territory, negative gives Tame more.
+  - Brighten (-100% to +100%) is different: for a masked/masking pair, there's a whole continuum of possible "correct" unmasking outcomes (make the quiet tone just loud enough to poke out, vs. quiet the loud tone until it stops masking)
+  - Brighten picks where on that continuum the fix lands, controlling perceived brightness without touching clarity.
 - **Boost is a separate, global bass/mid tilt control (-50dB to +50dB, unit is dB)** that simulates the perceived frequency-balance shift humans hear at different playback volumes (the equal-loudness-contour effect) — it's not part of the unmasking engine at all, and works independently even with Recover/Tame at zero.
-- **The two frequency-range limiters in the EQ graph restrict where Tame/Recover are allowed to act** — drag them in from the graph edges. Default order excludes processing outside the two markers; reversing their order instead excludes the range *between* them. Use this to keep Gullfoss out of a sub-bass region or an already-clean high end it shouldn't touch.
-- **A sidechain input exists (v1.9.0+)**: feed a different signal into the analyzer while the main input still gets processed and output — built for stem-mastering (drive per-stem instances off the sum of all stems so they behave like one mix-bus pass) or creative ducking. Gullfoss is timing-sensitive here — host sidechain-delay-compensation mismatches will throw off the result; check/fix manually if it sounds off.
-- **Gullfoss Master is the same engine/UI as standard Gullfoss**, just shipped with mastering-appropriate default settings — there's no functional difference in the parameters themselves, just what they default to. (Gullfoss Live is a separate low-latency variant — ~2ms vs ~20ms — that trades some transient accuracy for tracking/live use; not the Master version.)
+- **The two frequency-range limiters in the EQ graph restrict where Tame/Recover are allowed to act**
+  - Drag them in from the graph edges.
+  - Default order excludes processing outside the two markers; reversing their order instead excludes the range *between* them.
+  - Use this to keep Gullfoss out of a sub-bass region or an already-clean high end it shouldn't touch.
+- **A sidechain input exists (v1.9.0+)**
+  - Feed a different signal into the analyzer while the main input still gets processed and output — built for stem-mastering (drive per-stem instances off the sum of all stems so they behave like one mix-bus pass) or creative ducking.
+  - Gullfoss is timing-sensitive here — host sidechain-delay-compensation mismatches will throw off the result; check/fix manually if it sounds off.
+- **Gullfoss Master is the same engine/UI as standard Gullfoss**
+  - , just shipped with mastering-appropriate default settings — there's no functional difference in the parameters themselves, just what they default to.
+  - (Gullfoss Live is a separate low-latency variant — ~2ms vs ~20ms — that trades some transient accuracy for tracking/live use; not the Master version.)
 
 ## Key Parameters
 

@@ -31,14 +31,20 @@ Clean-to-edge-of-breakup Fender tone for the [[Fender Stratocaster]] and [[Hofne
 
 Mic'd with the [[Shure SM57]] (dust-cap edge, ~1" off grille); Master low + Volume high = earlier tube grit at bedroom levels.
 
-🎬 *From video:* a third source confirms the small-clean-Fender-as-pedal-platform lane this amp occupies — "all these old Fender amps have a great balanced, clean tone and are a really nice starting place for adding pedals," demoed on a vintage Princeton Reverb (volume ≈3–4) for studio work and a bigger Pro Reverb for more headroom live with a louder drummer. New, reusable dial-in tip for this amp's own pedal platform: **amp volume changes the whole downstream pedal calculation** — at a quiet studio volume, boost/overdrive pedal settings can be more assertive; pushed toward the live end of this amp's own Volume 5–7 "edge of breakup" range (see ① below), the amp's own tubes/speaker are already compressing on their own, so pedal-side volume/boost settings need to come back down from wherever they sat at bedroom volume. Re-tune the pedalboard any time this amp's own Volume/Master setting changes, rather than assuming one pedal dial-in transfers across a quiet mix session and a loud live set. → [[1 Electric Guitar Amp Track|Electric Guitar Amp Track]] — Jack Ruch, [Dial In Your Amps and Pedals for Great Clean and Overdriven TONES!](https://www.youtube.com/watch?v=45s77xBLZBU)
+- 🎬 *From video:* a third source confirms the small-clean-Fender-as-pedal-platform lane this amp occupies
+- "all these old Fender amps have a great balanced, clean tone and are a really nice starting place for adding pedals," demoed on a vintage Princeton Reverb (volume ≈3–4) for studio work and a bigger Pro Reverb for more headroom live with a louder drummer.
+- New, reusable dial-in tip for this amp's own pedal platform: **amp volume changes the whole downstream pedal calculation** — at a quiet studio volume, boost/overdrive pedal settings can be more assertive
+- Pushed toward the live end of this amp's own Volume 5–7 "edge of breakup" range (see ① below), the amp's own tubes/speaker are already compressing on their own, so pedal-side volume/boost settings need to come back down from wherever they sat at bedroom volume.
+- Re-tune the pedalboard any time this amp's own Volume/Master setting changes, rather than assuming one pedal dial-in transfers across a quiet mix session and a loud live set.
+- → [[1 Electric Guitar Amp Track|Electric Guitar Amp Track]] — Jack Ruch, [Dial In Your Amps and Pedals for Great Clean and Overdriven TONES!](https://www.youtube.com/watch?v=45s77xBLZBU)
 
 ## Manual
 
 - 📄 [[00 Human/20 Music/School & Content/Production/Manuals/Fender Blues Junior.pdf|Local PDF — Blues Junior IV Owner's Manual]] · [Official manual](https://www.fmicassets.com/Damroot/Original/10001/2231500_gamp_manual.pdf)
 
 **High-level points** (the mental model, not a feature list):
-- VOLUME is preamp gain, not output level — raising it pushes the 12AX7 preamp tubes into distortion/sustain; MASTER is the true output-level control, set *after* VOLUME has dialed in the desired amount of preamp breakup. This VOLUME→grit / MASTER→loudness split is the whole "recordable tube crunch at bedroom volume" trick this amp is known for (matches the note's own house convention: Master low + Volume high = earlier grit at low SPL).
+- VOLUME is preamp gain, not output level — raising it pushes the 12AX7 preamp tubes into distortion/sustain; MASTER is the true output-level control, set *after* VOLUME has dialed in the desired amount of preamp breakup.
+  - This VOLUME→grit / MASTER→loudness split is the whole "recordable tube crunch at bedroom volume" trick this amp is known for (matches the note's own house convention: Master low + Volume high = earlier grit at low SPL).
 - FAT is a preamp gain boost switch (extra distortion/sustain), footswitchable — plugging in a footswitch disables the panel FAT button and hands control to the pedal instead, they don't work simultaneously.
 - TREBLE/BASS/MIDDLE are simple passive tone-stack controls shaping overall character, not surgical EQ — think broad tonal tilt, not per-band correction.
 - REVERB is a real spring tank (physical spring reverb), not digital — expect the characteristic "boing"/splash on hard transients (footswitch taps, palm-mute hits) that solid-state or plugin spring emulations often miss.
@@ -47,7 +53,12 @@ Mic'd with the [[Shure SM57]] (dust-cap edge, ~1" off grille); Master low + Volu
 
 ## Alternatives / Comparisons
 
-- **[[Mara S10V]] ($799, single 6L6)** — a US-built boutique amp pitched directly at Blues Junior buyers: 6L6 (American clean-to-breakup) vs. the Blues Junior's EL84 pair (British voice, earlier breakup); Canadian Hammond transformers vs. stock imports; solid pine cab vs. the Blues Junior's particle board; hand-wired USA build at the same street price — sales-pitch framing (affiliate link, no real A/B), worth a look if ever shopping a Blues Junior replacement/second amp, but not a verified tone upgrade. — Daniel Seriff, [Don't Buy A Blues Junior Before Watching This Video](https://www.youtube.com/watch?v=VXbj448lntQ)
+- **[[Mara S10V]] ($799, single 6L6)**
+  - a US-built boutique amp pitched directly at Blues Junior buyers: 6L6 (American clean-to-breakup) vs. the Blues Junior's EL84 pair (British voice, earlier breakup)
+  - Canadian Hammond transformers vs. stock imports
+  - Solid pine cab vs. the Blues Junior's particle board
+  - Hand-wired USA build at the same street price — sales-pitch framing (affiliate link, no real A/B), worth a look if ever shopping a Blues Junior replacement/second amp, but not a verified tone upgrade.
+  - — Daniel Seriff, [Don't Buy A Blues Junior Before Watching This Video](https://www.youtube.com/watch?v=VXbj448lntQ)
 
 ## Key Parameters
 

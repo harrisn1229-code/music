@@ -11,9 +11,11 @@ status: reference
 
 # Arlo Parks Vocal Chain
 
-**Reference/vibe:** a deliberately restrained, un-fussed vocal system — a small saved insert chain ("Really Really Basic Vocal Chain") plus a handful of named, characterful parallel sends, wrapped around a lead performance built on trained, punch-in-free doubling accuracy rather than comp-and-align editing. The whole approach mirrors the record's production philosophy: keep the moving parts to the minimum that still lets the vocal feel embedded in the track rather than sitting dry and in-front.
+- **Reference/vibe:** a deliberately restrained, un-fussed vocal system — a small saved insert chain ("Really Really Basic Vocal Chain") plus a handful of named, characterful parallel sends, wrapped around a lead performance built on trained, punch-in-free doubling accuracy rather than comp-and-align editing.
+- The whole approach mirrors the record's production philosophy: keep the moving parts to the minimum that still lets the vocal feel embedded in the track rather than sitting dry and in-front.
 
-**Signal source:** Shure SM7, used for the entire *Ambiguous Desire* album (documented, not owned — see [[Shure SM7]]) — "that's the microphone we used for the entire project... I've tried so many other mics that are fancier or whatever and I just... I'm a creature of habit."
+- **Signal source:** Shure SM7, used for the entire *Ambiguous Desire* album (documented, not owned — see [[Shure SM7]])
+- "that's the microphone we used for the entire project... I've tried so many other mics that are fancier or whatever and I just... I'm a creature of habit."
 
 ## Chain overview
 
@@ -21,7 +23,9 @@ Track (SM7, full album) → doubled/tripled/quadrupled full takes, no comping, n
 
 ## Step 1 — Tracking: trained doubling accuracy, no comping
 
-- Arlo sings every take **start to finish, never punching in**, and doubles/triples/quadruples the vocal by singing the whole song again from scratch rather than comping sections together — described by Baird as "extremely precise," landing in near-alignment without correction tools. The skill traces back to not knowing comping was an option as a teenager, so every home recording had to be perfect start to finish — a constraint that became a trained ability. → [[Vocal Comping and Takes]]
+- Arlo sings every take **start to finish, never punching in**, and doubles/triples/quadruples the vocal by singing the whole song again from scratch rather than comping sections together — described by Baird as "extremely precise," landing in near-alignment without correction tools.
+  - The skill traces back to not knowing comping was an option as a teenager, so every home recording had to be perfect start to finish — a constraint that became a trained ability.
+  - → [[Vocal Comping and Takes]]
 - On Senses, the guide vocal was recorded as a wordless freestyle over the instrumental first (no lyrics yet, just a repeating "dulled my senses" motif), with real lyrics written afterward around that emotional/lyrical center. → [[Creative Process and Idea Capture]]
 
 ## Step 2 — Insert chain: "Really Really Basic Vocal Chain" (saved preset)
@@ -42,8 +46,12 @@ A small saved preset used as a starting point on most vocals:
 
 ## Notes / variations
 
-- **The goal stated explicitly is embedding, not front-and-center clarity:** "I always enjoy when my vocal feels like it's kind of embedded into the tapestry of the music but also still having that definition" — a deliberate move away from the drier, more up-front vocal treatment on Arlo's earlier records, part of this album's wider electronic/nocturnal palette shift.
-- **Vocal-as-percussion is a second, separate technique layered on top of this chain, not a replacement for it** — on Jetta and Heaven, short chopped slices of the SAME lead vocal are used rhythmically/percussively alongside the sung lead. → [[Vocal Stacks and Ad-libs]], [[Sampling and Sound Selection]]
+- **The goal stated explicitly is embedding, not front-and-center clarity:**
+  - "I always enjoy when my vocal feels like it's kind of embedded into the tapestry of the music but also still having that definition"
+  - a deliberate move away from the drier, more up-front vocal treatment on Arlo's earlier records, part of this album's wider electronic/nocturnal palette shift.
+- **Vocal-as-percussion is a second, separate technique layered on top of this chain, not a replacement for it**
+  - On Jetta and Heaven, short chopped slices of the SAME lead vocal are used rhythmically/percussively alongside the sung lead.
+  - → [[Vocal Stacks and Ad-libs]], [[Sampling and Sound Selection]]
 - **This chain is a starting point, not a fixed formula** — the send balance and which effects are active are described as "kind of different for every song."
 
 **Source:** Tape Notes, [[TN 183 Arlo Parks & Baird - Full Video Episode]] ([watch](https://www.patreon.com/posts/160593609)) — real subtitles, high confidence.

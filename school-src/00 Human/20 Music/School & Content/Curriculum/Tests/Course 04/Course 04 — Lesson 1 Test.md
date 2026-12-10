@@ -144,5 +144,7 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q12.** **It skips the first two moves, and navigation errors lose your place rather than costing one note**
 > *Rubric (5):* says the answer omits returning to the sign and playing up to the To Coda mark (2) · says the jump is where readers get lost (1) · says a navigation mistake breaks the whole performance, unlike a single wrong note (2)
-> "Go to the coda" names only the third move and drops the return to the sign and the stretch you play before jumping. That matters more than most notation details because of what failure looks like. Misread a dot and you play one note for the wrong length; misread the roadmap and you're in the wrong part of the chart with the band somewhere else, and there's no recovering mid-phrase. That's exactly why the 30-second scan in Lesson 3 checks the roadmap before anything except the key and time signature.
+> **"Go to the coda"** names only the third move. It drops the return to the sign and the stretch you play before jumping.
+> **Why it matters:** misread a dot and one note is the wrong length; misread the roadmap and you are in the wrong part of the chart with the band elsewhere.
+> **Link:** the 30-second scan in Lesson 3 checks the roadmap right after key and time signature.
 ## ✅ End of test

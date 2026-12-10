@@ -914,7 +914,9 @@ When you finish, you will have completed Part II. Exercises 32 to 43 together gi
 # Hanon V
 <!-- course: 23 -->
 
-This part opens Hanon's Part III, the virtuoso section, with Exercises 44 to 52. It covers repeated notes, the trill for every finger, the first wrist work in the book in detached thirds and sixths, and legato thirds. Every exercise prints its own metronome mark, and the marks vary from 40 up to 120. What the stretch builds is a hand that can repeat a note cleanly, trill on any finger and move in thirds, and the finger stretches and legato thirds that the octave work in the last part assumes. Part III is available to you rather than expected, since for a writer and producer the first twenty exercises do most of the work. Treat this part as optional depth.
+This part opens Hanon's Part III, the virtuoso section, with Exercises 44 to 52. It covers repeated notes, the trill for every finger, the first wrist work in the book in detached thirds and sixths, and legato thirds. Every exercise prints its own metronome mark, and the marks vary from 40 up to 120.
+
+What the stretch builds is a hand that can repeat a note cleanly, trill on any finger and move in thirds, and the finger stretches and legato thirds that the octave work in the last part assumes. Part III is available to you rather than expected, since for a writer and producer the first twenty exercises do most of the work. Treat this part as optional depth.
 
 ## Exercise 44: Notes Repeated in Groups of Three
 <!-- lesson: 23.1 -->

@@ -19,7 +19,10 @@ briefed: backlog
 
 ## Synopsis
 
-A live-stream "weekly challenge" entry (week 17, chill-hop, stock instruments, made in **Studio One** — a different DAW than Nate's Ableton Live, techniques below are DAW-agnostic) where Max Konyi builds a chill-hop/lo-fi-hip-hop beat from scratch in real time at 86 BPM. The session is a hybrid of real physical instruments (his own guitar and bass) and stock synths/samplers, built off a beatboxed groove template rather than programmed drums first. He walks a full signal path: beatbox the feel → program drums to match → sketch a jazzy chord progression → lock harmony with a quick guitar take → design a wobbling muted-saw synth lead → smash the bass for sub weight → layer a distorted/filtered piano texture and a stock pad → arrange a drop/fill/return → cut a quick pitch-corrected vocal ad-lib → end on a single sustained note. It's a compact, instructive demonstration of "sketch loose and human first, refine after" composition, plus several concrete chill-hop drum-kit and sound-design choices.
+- A live-stream "weekly challenge" entry (week 17, chill-hop, stock instruments, made in **Studio One** — a different DAW than Nate's Ableton Live, techniques below are DAW-agnostic) where Max Konyi builds a chill-hop/lo-fi-hip-hop beat from scratch in real time at 86 BPM.
+  - The session is a hybrid of real physical instruments (his own guitar and bass) and stock synths/samplers, built off a beatboxed groove template rather than programmed drums first.
+  - He walks a full signal path: beatbox the feel → program drums to match → sketch a jazzy chord progression → lock harmony with a quick guitar take → design a wobbling muted-saw synth lead → smash the bass for sub weight → layer a distorted/filtered piano texture and a stock pad → arrange a drop/fill/return → cut a quick pitch-corrected vocal ad-lib → end on a single sustained note.
+  - It's a compact, instructive demonstration of "sketch loose and human first, refine after" composition, plus several concrete chill-hop drum-kit and sound-design choices.
 
 ## Techniques
 

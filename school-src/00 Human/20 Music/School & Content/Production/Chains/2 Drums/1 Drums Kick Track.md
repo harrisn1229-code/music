@@ -25,7 +25,10 @@ tags: [chain, drums, track]
 - 🎬 **The "all-knock" kick** — energy ~100 Hz, "nothing at 50 Hz" (old UK garage) — for when a bendy sub or 808 already owns the [[SUB Slot]] and the kick only needs to knock through the [[BASS Slot]] — Disclosure, [NO CAP](https://youtu.be/kz5dmb3QdI8).
 - 🎬 **[[LinnDrum]] click layered low on a dead kick** — "use it for the click, not very loud" — attack layer only — Disclosure, [Making Beats + Talk](https://youtu.be/1GhqAf9lc3A).
 - 🎬 **Or skip the kick entirely** — modern trap often runs an 808 with enough front-end attack alone; audition a harder 808 before adding kick + duck — Kenny Beats, [808 & Kick](https://youtu.be/4iAKvWWlCvY).
-- 🎬 **A live-tracking-stage version of "layer two":** a physically distinct 28" marching band bass drum set up in front of the main kit kick and damped with blankets over the top, for character — mic'd with an NS10 monitor driver (reversed as a mic) + D12 on the front head for the tonal split, then a subtle sample layer blended in on top via a Logic drum-replacement plugin ("Trigger" per the transcript, name uncertain — [[Plugin Wishlist]]). Full mic/damping detail on [[Drum Mic Technique]]. → [[Drum Mic Technique]], [[Kick Design]], [[Layering and Stacking]] — Mix with the Masters (Paul Epworth), [[Paul Epworth opens up the session for Adele's "Rolling In The Deep"]]
+- 🎬 **A live-tracking-stage version of "layer two":** a physically distinct 28" marching band bass drum set up in front of the main kit kick and damped with blankets over the top, for character
+  - Mic'd with an NS10 monitor driver (reversed as a mic) + D12 on the front head for the tonal split, then a subtle sample layer blended in on top via a Logic drum-replacement plugin ("Trigger" per the transcript, name uncertain — [[Plugin Wishlist]]).
+  - Full mic/damping detail on [[Drum Mic Technique]].
+  - → [[Drum Mic Technique]], [[Kick Design]], [[Layering and Stacking]] — Mix with the Masters (Paul Epworth), [[Paul Epworth opens up the session for Adele's "Rolling In The Deep"]]
 
 ## 2 — Programming Best Practice
 
@@ -38,8 +41,10 @@ tags: [chain, drums, track]
 
 Optional analog pass when a sample feels sterile — UAD plugins acting as the console input, printed to audio:
 
-- 🎬 *From video:* **parallel-distorted kick** — duplicate the direct/close kick to a second channel, run it through a guitar-distortion-pedal-style stage (Nick Launay uses a hardware SansAmp; owned stand-in [[Decapitator]] or [[Devil-Loc Deluxe]]), and blend under the direct signal for thickness — a named repeatable trick, not a one-off. Full recipe on [[Parallel Processing]] — Mix with the Masters (Nick Launay), [[Parallel distortion by Nick Launay]].
-- 🎬 *From video:* **tuned parallel-distorted kick, variant with a note.** Same SansAmp-duplicate idea, but driven for a musical NOTE instead of pure thickness: a very narrow, sweepable EQ tunes the distorted low end to the song's key ("I like to keep things musical"), then a gate (Drawmer DS201; owned stand-in [[Gate]]) shapes the note's length before it's blended under the clean, clear-topped close mic. Full recipe on [[Saturation and Distortion]] (effect) and [[Gate]] — Mix with the Masters (Nick Launay), [[Mixing Nick Cave & The bad seeds - Nick Launay]].
+- 🎬 *From video:* **parallel-distorted kick** — duplicate the direct/close kick to a second channel, run it through a guitar-distortion-pedal-style stage (Nick Launay uses a hardware SansAmp; owned stand-in [[Decapitator]] or [[Devil-Loc Deluxe]]), and blend under the direct signal for thickness — a named repeatable trick, not a one-off.
+  - Full recipe on [[Parallel Processing]] — Mix with the Masters (Nick Launay), [[Parallel distortion by Nick Launay]].
+- 🎬 *From video:* **tuned parallel-distorted kick, variant with a note.** Same SansAmp-duplicate idea, but driven for a musical NOTE instead of pure thickness: a very narrow, sweepable EQ tunes the distorted low end to the song's key ("I like to keep things musical"), then a gate (Drawmer DS201; owned stand-in [[Gate]]) shapes the note's length before it's blended under the clean, clear-topped close mic.
+  - Full recipe on [[Saturation and Distortion]] (effect) and [[Gate]] — Mix with the Masters (Nick Launay), [[Mixing Nick Cave & The bad seeds - Nick Launay]].
 
 ### 1. [[UAD Neve 1073]] — Preamp plugin
 - Light iron drive · ~0 VU
@@ -54,8 +59,11 @@ Optional analog pass when a sample feels sterile — UAD plugins acting as the c
 
 ### 1. [[Pro-Q 4]] — Shape
 - HPF 25–30 Hz · define the thump (boost or notch ~50–60 Hz, wherever this kick's fundamental is) · cut box 250–400 Hz · click +1–2 dB @ 3–5 kHz if it needs attack definition
-- 📖 *From book:* trap/808 alternative HPF — **40–60 Hz** (not 25–30) when an [[Bass Design|808]] owns the sub outright and this kick only needs knock; thump shelf **80–100 Hz**, snap **2–4 kHz**, click band **8–10 kHz** (printed as a "notch," almost certainly meant as a boost — see the caveat on [[Kick Design]]) — Whipped Cream Sounds, [[Drum Mixing EQ Guide - Enrichment|Drum Mixing EQ Guide]]
-- 🎬 *From video:* if the kick reads "too loud and too quiet at the same time" with the low end already sitting right, the fix is usually a missing beater/attack transient, not more low end — add **1–3 kHz** presence for the "smack" of the beater hitting the head, A/B'd on/off before touching anything else. → [[TRANSIENT Slot]], [[Kick Design]] — Andy Wallace (Mix with the Masters), [[Mixing Avenged Sevenfold - Andy Wallace]]
+- 📖 *From book:* trap/808 alternative HPF — **40–60 Hz** (not 25–30) when an [[Bass Design|808]] owns the sub outright and this kick only needs knock
+  - Thump shelf **80–100 Hz**, snap **2–4 kHz**, click band **8–10 kHz** (printed as a "notch," almost certainly meant as a boost — see the caveat on [[Kick Design]]) — Whipped Cream Sounds, [[Drum Mixing EQ Guide - Enrichment|Drum Mixing EQ Guide]]
+- 🎬 *From video:* if the kick reads "too loud and too quiet at the same time" with the low end already sitting right, the fix is usually a missing beater/attack transient, not more low end
+  - Add **1–3 kHz** presence for the "smack" of the beater hitting the head, A/B'd on/off before touching anything else.
+  - → [[TRANSIENT Slot]], [[Kick Design]] — Andy Wallace (Mix with the Masters), [[Mixing Avenged Sevenfold - Andy Wallace]]
 - **Why:** Decide the kick's fundamental *now* — the bass carve ([[1 Electric Bass DI Track|Electric Bass DI Track]]/[[1 Digital Bass Track|Digital Bass Track]]) is built around it.
 
 ### 2. [[Transient Master]] — Punch
@@ -88,18 +96,41 @@ Routing: **Drums Kick → [[2 Drums Group|Drums Group]] → [[3 Drums Bus|Drums 
 
 ## From books
 
-- **Kick EQ starting points, and one printed contradiction worth knowing about.** Low cut **40–60 Hz** (rumble — the trap/808 alternative to this chain's 25–30 Hz HPF) · low shelf **80–100 Hz** for thump · boost **2–4 kHz** for snap (this chain's own "click +1–2 dB @ 3–5 kHz" is the same move) · a band at **8–10 kHz** for click, printed as a **notch** despite "for click" being its stated reason — read as a boost, or as a narrow notch for a clicky resonance. Compare Lophiile's opposing rule above: don't low-pass the kick's top off, shelf the lower-highs down instead. See the inline 📖 line in §4 above. → [[Kick Design]], [[EQ]], [[Masking and Carving]] — Whipped Cream Sounds, [[Drum Mixing EQ Guide - Enrichment|Drum Mixing EQ Guide]]
+- **Kick EQ starting points (and one printed contradiction)** — full four-move list on [[Kick Design]].
+  - **Low cut 40–60 Hz** is the trap/808 alternative to this chain's 25–30 Hz HPF.
+  - **Boost 2–4 kHz** for snap is the same move as this chain's "click +1–2 dB @ 3–5 kHz".
+  - **8–10 kHz band** "for click" is printed as a **notch**; read it as a boost, or a narrow notch for a clicky resonance.
+  - Compare Lophiile's opposing rule above: don't low-pass the kick's top off, shelf the lower-highs down instead.
+  - See the inline 📖 line in §4 above.
+  → [[Kick Design]], [[EQ]], [[Masking and Carving]] — Whipped Cream Sounds, [[Drum Mixing EQ Guide - Enrichment|Drum Mixing EQ Guide]]
 
 ## From videos
 
-- **Diagnose "too loud and too quiet at the same time" as a missing beater/attack transient, fixed by boosting 1–3 kHz rather than touching the low end.** Andy Wallace, with zero upper-range EQ applied yet: "the too loud component can happen because when you have the low end feeling where it should be, you're not getting enough smack on it." See the inline 🎬 line in §4 above. → [[Kick Design]], [[TRANSIENT Slot]] — Mix with the Masters (Andy Wallace), [[Mixing Avenged Sevenfold - Andy Wallace]]
-- **A tuned variant of the parallel-SansAmp kick trick: the distorted low end is deliberately tuned to the song's key and gated for note length, then blended under a clean close mic.** Nick Launay, on a Nick Cave kick that was already good on its own: "I want it to have a little bit more clarity in the top end, so I'll get that from the close mic... and I usually tune that note to the song because I like to keep things musical." Full recipe with the Drawmer DS201 gate on §3 above. → [[Saturation and Distortion]] (effect), [[Gate]], [[SUB Slot]] — Mix with the Masters (Nick Launay), [[Mixing Nick Cave & The bad seeds - Nick Launay]]
-- **A dull, "cardboard"-sounding raw bass drum fixed by layering in a sample — no EQ/compression chain shown, just the added layer.** Bob Clearmountain, A/B'ing before/after on Squeeze's "The Knowledge": "that's the original bass drum, a bit dull, it sort of sounds like cardboard. I add that in and it just adds a bit of punch to it... a little point to the bass which is nice." → [[Kick Design]], [[Sound Selection Guide]] — Mix with the Masters (Bob Clearmountain), [[Bob Clearmountain's mixing techniques]]
-- **A named, repeatable parallel-distortion trick: guitar distortion pedal (SansAmp) on a duplicated kick channel, blended under the direct mic for thickness.** Nick Launay: "that trick I've explained before on other Mix with the Masters sessions" — confirming it's a standing go-to, not improvised for this session. Same shape reused one drum over on the snare (Distressor, low end only — see [[1 Drums Snare-Clap Track|Drums Snare-Clap Track]]). No exact drive/blend amount given. → [[Parallel Processing]], [[Saturation and Distortion]], [[Drum Mic Technique]], [[Plugin Wishlist]] — Mix with the Masters (Nick Launay), [[Parallel distortion by Nick Launay]]
-- **"Oliver Power Tools Vol. 3" (Splice) chosen specifically for a disco-poppy kit character, reused twice in the same beat — once for the main kick/hat foundation (a 4-step kick fill), and again later for the snare layer.** Genre-appropriate kit choice named as the reason for reaching for it, ahead of any processing. → [[Sound Selection Guide]], [[Rhythm and Groove]] — loner, [making a billboard number 1 pop beat for post malone's next album from scratch!?](https://www.youtube.com/watch?v=WX_IB6K-xIo)
-- **"My Hi" kick is two full layers plus a clicky top-end layer, stacked over an already kick-heavy garage loop:** one kick tuned for punch/attack (low end mostly rolled off), a separate sub kick underneath for the felt weight and low-end "collapse," and a third short/clicky layer riding on top purely for transient click — three lanes doing three different jobs rather than one kick doing everything. → [[Layering and Stacking]] — Disclosure (Sol State), [In The Studio: Disclosure "My High" breakdown [Twitch]](https://www.youtube.com/watch?v=hOJafQO-LyY)
+- **Diagnose "too loud and too quiet at the same time" as a missing beater/attack transient, fixed by boosting 1–3 kHz rather than touching the low end.**
+  - Andy Wallace, with zero upper-range EQ applied yet: "the too loud component can happen because when you have the low end feeling where it should be, you're not getting enough smack on it." See the inline 🎬 line in §4 above.
+  - → [[Kick Design]], [[TRANSIENT Slot]] — Mix with the Masters (Andy Wallace), [[Mixing Avenged Sevenfold - Andy Wallace]]
+- **A tuned variant of the parallel-SansAmp kick trick: the distorted low end is deliberately tuned to the song's key and gated for note length, then blended under a clean close mic.**
+  - Nick Launay, on a Nick Cave kick that was already good on its own: "I want it to have a little bit more clarity in the top end, so I'll get that from the close mic... and I usually tune that note to the song because I like to keep things musical." Full recipe with the Drawmer DS201 gate on §3 above.
+  - → [[Saturation and Distortion]] (effect), [[Gate]], [[SUB Slot]] — Mix with the Masters (Nick Launay), [[Mixing Nick Cave & The bad seeds - Nick Launay]]
+- **A dull, "cardboard"-sounding raw bass drum fixed by layering in a sample — no EQ/compression chain shown, just the added layer.**
+  - Bob Clearmountain, A/B'ing before/after on Squeeze's "The Knowledge": "that's the original bass drum, a bit dull, it sort of sounds like cardboard. I add that in and it just adds a bit of punch to it... a little point to the bass which is nice."
+  - → [[Kick Design]], [[Sound Selection Guide]] — Mix with the Masters (Bob Clearmountain), [[Bob Clearmountain's mixing techniques]]
+- **A named, repeatable parallel-distortion trick: guitar distortion pedal (SansAmp) on a duplicated kick channel, blended under the direct mic for thickness.**
+  - Nick Launay: "that trick I've explained before on other Mix with the Masters sessions" — confirming it's a standing go-to, not improvised for this session.
+  - Same shape reused one drum over on the snare (Distressor, low end only — see [[1 Drums Snare-Clap Track|Drums Snare-Clap Track]]).
+  - No exact drive/blend amount given.
+  - → [[Parallel Processing]], [[Saturation and Distortion]], [[Drum Mic Technique]], [[Plugin Wishlist]] — Mix with the Masters (Nick Launay), [[Parallel distortion by Nick Launay]]
+- **"Oliver Power Tools Vol. 3" (Splice) chosen specifically for a disco-poppy kit character, reused twice in the same beat — once for the main kick/hat foundation (a 4-step kick fill), and again later for the snare layer.**
+  - Genre-appropriate kit choice named as the reason for reaching for it, ahead of any processing.
+  - → [[Sound Selection Guide]], [[Rhythm and Groove]] — loner, [making a billboard number 1 pop beat for post malone's next album from scratch!?](https://www.youtube.com/watch?v=WX_IB6K-xIo)
+- **"My Hi" kick is two full layers plus a clicky top-end layer, stacked over an already kick-heavy garage loop:**
+  - One kick tuned for punch/attack (low end mostly rolled off), a separate sub kick underneath for the felt weight and low-end "collapse," and a third short/clicky layer riding on top purely for transient click
+  - Three lanes doing three different jobs rather than one kick doing everything.
+  - → [[Layering and Stacking]] — Disclosure (Sol State), [In The Studio: Disclosure "My High" breakdown [Twitch]](https://www.youtube.com/watch?v=hOJafQO-LyY)
 
-- **The "car EQ" kick curve + 1k dip** — shelf (don't filter) the lower-highs, filter only the extreme top, ~1 kHz dip for boxy kicks; mono the sample; shorten the low tail for punch — Lophiile, [All About Basslines stream](https://www.youtube.com/watch?v=Tnruvmw_OWc) & [Make Your Drums Slap](https://www.youtube.com/watch?v=v4ZhwlhF5yE)
+- **The "car EQ" kick curve + 1k dip**
+  - Shelf (don't filter) the lower-highs, filter only the extreme top, ~1 kHz dip for boxy kicks; mono the sample; shorten the low tail for punch
+  - — Lophiile, [All About Basslines stream](https://www.youtube.com/watch?v=Tnruvmw_OWc) & [Make Your Drums Slap](https://www.youtube.com/watch?v=v4ZhwlhF5yE)
 ## Sources
 
 Disclosure — [Latch](https://youtu.be/u-0Q41XB7U4) · [NO CAP](https://youtu.be/kz5dmb3QdI8) · [Making Beats + Talk](https://youtu.be/1GhqAf9lc3A) · Kenny Beats — [808 & Kick + Subtractive EQ](https://youtu.be/4iAKvWWlCvY) · [[Kick Design]] for synthesis

@@ -12,11 +12,20 @@ lesson: 2
 **Q.** Explain why V–I feels resolved, in terms of the tritone.
 
 > [!question]- Answer
-> **V7 contains a tritone** — in G7, between the 3rd (B) and the ♭7 (F). That interval is maximally unstable, and each note has a **half-step target** in the tonic triad: **B rises to C, F falls to E.** Both voices resolve by semitone into consonance, so the resolution feels inevitable.
+> **V7 contains a tritone.** In G7 it's between the 3rd (**B**) and the ♭7 (**F**).
+>
+> The interval is maximally unstable, and each note has a **half-step target** in the tonic triad:
+>
+> **B → C** (rises)
+>
+> **F → E** (falls)
+>
+> Both voices resolve by semitone into consonance, so it feels inevitable.
 
 ## Why it matters
 
-It's the mechanism under every cadence. It also explains tritone substitution — D♭7 works in place of G7 because it contains the *same* tritone.
+- The mechanism under every cadence.
+- It also explains tritone substitution: D♭7 replaces G7 because it contains the *same* tritone (F and C♭ = B).
 
 ## Drill
 

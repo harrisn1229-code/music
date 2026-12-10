@@ -23,7 +23,9 @@ tags: [yt-note, music, watch-only, guitar, jazz, walking-bass, comping, standard
 
 ## Synopsis
 
-Despite a title that reads like a speed drill, the description says plainly what this is: **a walking bassline played on guitar over *All The Things You Are***. The "fast chord changes" are the tune's — it modulates constantly — not a picking-speed exercise. Fifty-seven seconds of chord-and-bass comping over one of the hardest standards to walk.
+- Despite a title that reads like a speed drill, the description says plainly what this is: **a walking bassline played on guitar over *All The Things You Are***.
+  - The "fast chord changes" are the tune's — it modulates constantly — not a picking-speed exercise.
+  - Fifty-seven seconds of chord-and-bass comping over one of the hardest standards to walk.
 
 ## What to watch for
 

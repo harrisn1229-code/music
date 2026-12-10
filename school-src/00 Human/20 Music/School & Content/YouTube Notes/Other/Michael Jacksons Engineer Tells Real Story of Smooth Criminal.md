@@ -22,7 +22,8 @@ Matt Forger explains the origin of "Annie, are you OK?" from "Smooth Criminal" �
 
 ## What's taught
 
-- **Don't discard "gibberish" placeholder lyrics sung during early melody-writing — they often contain a buried suggestion of what the song is actually about.** Forger's generalized point (echoed by a lyricist he'd separately spoken with): when a writer starts singing nonsense syllables/words to find a melody, specific words that surface aren't always random — treat them as worth investigating before rewriting the lyric from scratch, since they can point toward the song's real subject the way "Annie, are you OK?" did once Jackson recognized the hook and built "Smooth Criminal"'s narrative around it.
+- **Don't discard "gibberish" placeholder lyrics sung during early melody-writing — they often contain a buried suggestion of what the song is actually about.**
+  - Forger's generalized point (echoed by a lyricist he'd separately spoken with): when a writer starts singing nonsense syllables/words to find a melody, specific words that surface aren't always random — treat them as worth investigating before rewriting the lyric from scratch, since they can point toward the song's real subject the way "Annie, are you OK?" did once Jackson recognized the hook and built "Smooth Criminal"'s narrative around it.
 - Jackson's described songwriting order: start from the hook (the chorus), then flesh out a verse narrative that leads into it — hook first, story built around it, not the reverse.
 
 ## Routed to

@@ -42,11 +42,17 @@ Notation as **rules you can apply cold**, and the reason a written line is harde
 
 **The material**
 - Five rules that decide whether a chart plays back correctly. None of them are guessable from the page, and all five are in [[Notation]].
-- **[[NOT-C01 — Accidentals last one measure|An accidental lasts for the rest of that measure only]]** — and only on that exact line or space. The bar line cancels it, and it does *not* carry to the same letter in another octave. The octave half is the one that catches people.
+- **[[NOT-C01 — Accidentals last one measure|An accidental lasts for the rest of that measure only]]**
+  - Only on that exact line or space; the bar line cancels it.
+  - It does **not** carry to the same letter in another octave. That half catches people.
 - **A [[NOT-C02 — Ties vs slurs|tie]] joins two notes of the *same* pitch** — attack the first, hold through the second. **A slur joins *different* pitches** — play legato, which on guitar means a hammer-on or a pull-off. One curved line, two unrelated instructions.
-- **A [[NOT-C03 — Dotted and double-dotted notes|dot adds half the note's own value]]**, so a dotted half is 3 beats. **A second dot adds half of what the first dot added** — a double-dotted half is 2 + 1 + ½ = **3½ beats**. Not 4; the second dot doesn't repeat the first.
+- **A [[NOT-C03 — Dotted and double-dotted notes|dot adds half the note's own value]]**
+  - Dotted half = 3 beats.
+  - **A second dot adds half of what the first added**: double-dotted half = 2 + 1 + ½ = **3½ beats**, not 4.
 - **[[NOT-C04 — Octave signs: 8va and loco|`8va` means play an octave higher than written]]**, cancelled by *loco* or by the end of the dotted bracket. `8vb` below the staff is the octave-lower version. Both exist to keep ledger lines off the page.
-- **[[NOT-C05 — Navigation: D.S. al Coda|`D.S. al Coda` is three moves]]**: back to **the sign (𝄋)**, play from there to the *To Coda* mark, **then** jump to the Coda. Going straight to the Coda is the standard misread, and it's why the chart scan in Lesson 3 checks the roadmap first.
+- **[[NOT-C05 — Navigation: D.S. al Coda|`D.S. al Coda` is three moves]]**
+  - Back to **the sign (𝄋)**, play to the *To Coda* mark, **then** jump to the Coda.
+  - Going straight to the Coda is the standard misread; it's why the Lesson 3 chart scan checks the roadmap first.
 
 **Concepts**
 - [[NOT-C01 — Accidentals last one measure]]
@@ -67,9 +73,13 @@ Notation as **rules you can apply cold**, and the reason a written line is harde
 
 **The material**
 - Two facts explain why the same page is harder on guitar than on piano, and only one of them is the one usually named.
-- **[[NOT-C06 — Guitar sounds an octave lower|Guitar sounds an octave lower than written]].** It's a transposing instrument: written pitch sits an octave *above* sounding pitch, effectively a permanent 8vb. Direction is the entire content of the fact — the reverse is the common wrong answer — and it's why guitar parts fit in treble clef at all.
+- **[[NOT-C06 — Guitar sounds an octave lower|Guitar sounds an octave lower than written]].**
+  - Written pitch sits an octave *above* sounding pitch (a permanent 8vb).
+  - Direction is the whole fact; the reverse is the common wrong answer.
+  - It's why guitar parts fit in treble clef at all.
 - **[[NOT-C07 — Why guitar reading is hard: position|The difficulty is position, not ledger lines]].** The same written pitch exists in five or six different places on the fretboard. Notation tells you *what*, not *where*. On a piano the mapping is one-to-one, so the decision never comes up.
-- **The fix is the position system** — a fixed four-fret window, one finger per fret, which makes the mapping unambiguous again. That's why Leavitt holds Volume 1 of [[A Modern Method for Guitar - Enrichment|Modern Method]] in first position for 24 pages, and it's the reason [[Sight Reading]]'s lesson plans are built the way they are.
+- **The fix is the position system**: a fixed four-fret window, one finger per fret.
+  - That's why Leavitt keeps Volume 1 of [[A Modern Method for Guitar - Enrichment|Modern Method]] in first position for 24 pages, and why [[Sight Reading]]'s lesson plans are built as they are.
 - Bass clef is the same skill on a different set of lines. Learn it here rather than in the moment you need to read a bass part — [[Reading Bass Clef]] is a short note and it removes a whole category of stall.
 
 **Concepts**
@@ -93,8 +103,13 @@ Notation as **rules you can apply cold**, and the reason a written line is harde
 3. **Range** — highest and lowest note, so you can pick a position that holds the whole phrase
 4. **Rhythm hotspots** — tuplets, syncopation, dotted figures, counted silently first
 5. **A tempo you can hold through the hardest bar**, not the easiest
-- Step 1 is the one everybody does, and on its own it doesn't prevent the derailment. Steps 2 and 5 are what actually save the read: the roadmap stops you playing into a repeat you didn't see, and the hardest-bar tempo stops you outrunning yourself in bar 9.
-- Then the rule that saves a performance: **[[NOT-C09 — Keep the pulse when you fall behind|when you fall behind, keep the pulse]].** Drop notes, thin the chord, play only the downbeats, rejoin at the next downbeat. Never stop and never go back — the continuity *is* the skill being trained. "Slow down until I can play it" turns the exercise into a different one and trains hesitation.
+- Step 1 is what everybody does, and alone it doesn't prevent derailment.
+  - **Step 2** (roadmap) stops you playing into a repeat you didn't see.
+  - **Step 5** (hardest-bar tempo) stops you outrunning yourself in bar 9.
+- Then the rule that saves a performance: **[[NOT-C09 — Keep the pulse when you fall behind|when you fall behind, keep the pulse]].**
+  - Drop notes, thin the chord, play only downbeats, rejoin at the next downbeat.
+  - Never stop, never go back: continuity *is* the skill.
+  - "Slow down until I can play it" trains hesitation instead.
 
 > [!warning] This lesson is reps, not reading
 > Reading is a perceptual-motor skill and no note will close it. The lesson test measures the *reference* layer; the skill itself comes from the daily lesson plans in [[Sight Reading]] running through the `theory` practice lane. **Treat the test as the floor, not the goal.**

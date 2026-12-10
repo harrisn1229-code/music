@@ -9,41 +9,105 @@ music_enriched: true
 
 # Jamerson's Root-Fifth-Octave Exercise
 
-**James Jamerson** (Motown's uncredited house bassist, the Funk Brothers, Rock and Roll Hall of Fame) taught this exercise one-on-one to Ron Brown (bassist on later West Coast Motown sessions) as a way to drill his own **chromatic approach to bass playing**; it's documented in the *Standing in the Shadows of Motown* book, though that book only writes it out in a handful of keys. It's not just a finger-warmup — it's a compressed formula for how Jamerson generated hit basslines on the fly, and BassBuzz reverse-engineers it into three combinable ingredients: **root-fifth-octave** as the harmonic skeleton, **chromatic approach walks** as the connective tissue, and **syncopation** as the rhythmic engine. Fill gap: this is the vault's first dedicated note for Jamerson's formula and the step-39 ("Roots, fifths, and octaves") entry on [[The BassBuzz 55-Step Bass Learning Roadmap]] had no linked note until this one.
+**James Jamerson** (Motown's uncredited house bassist, the Funk Brothers, Rock and Roll Hall of Fame) taught this exercise to Ron Brown (bassist on later West Coast Motown sessions) to drill his **chromatic approach**. It is documented in *Standing in the Shadows of Motown*, which writes it out in only a few keys.
+
+It is a compressed formula for how Jamerson built hit basslines on the fly. BassBuzz splits it into three combinable ingredients:
+1. **Root-fifth-octave** — the harmonic skeleton.
+2. **Chromatic approach walks** — the connective tissue.
+3. **Syncopation** — the rhythmic engine.
+
+*Fill gap: this was the first dedicated Jamerson note, and step 39 ("Roots, fifths, and octaves") of [[The BassBuzz 55-Step Bass Learning Roadmap]] had no linked note until this one.*
 
 ## The exercise itself
 
-Played over a static C: root-fifth-octave (**C, G, C**) as the skeleton, then a **chromatic walk starting three frets below the target**, working up chromatically into the fifth, and the same walk-up into the octave — Jamerson deliberately re-inserts the fifth *in between* the walk-up notes to "hammer home" the target rather than just running straight chromatic scale tones. Rhythmically it's played in **swing eighths** (offbeat notes land two-thirds of the way past the beat rather than the even halfway point of straight eighths) — noted as sounding "kind of lumpy" compared to a straight-eighths read, and worth learning in **all 12 keys**, not just C, so the shape is recognizable by ear in any song's key rather than only in the one key it was first learned in. *(general starting point for the walk: three chromatic notes leading into each target — adjust the walk's length to fit however many beats are available before the target lands.)*
+Played over a static **C**.
+
+1. **Skeleton** — root-fifth-octave: `C  G  C`.
+2. **Walk into the fifth** — start **three frets below** the target and climb chromatically (e.g. E – F – F♯ – G).
+3. **Walk into the octave** — same walk (e.g. A – B♭ – B – C).
+4. **Re-insert the fifth** between the two walk-ups to "hammer home" the target, rather than running straight chromatic scale tones.
+
+- **Feel** — **swing eighths** (offbeat notes land two-thirds of the way past the beat, not halfway). Sounds "kind of lumpy" against straight eighths.
+- **Keys** — learn it in **all 12**, so the shape is recognizable by ear in any song's key.
+- *(General starting point: three chromatic notes into each target. Adjust the walk length to the beats available before the target lands.)*
 
 ## Ingredient 1 — Root, fifth, octave as the harmonic skeleton
 
 - **Root** — the home-base note for the current key/chord.
 - **Octave** — the same note name, one octave up.
 - **Fifth** — a strong supportive note that adds movement without adding new harmonic color (i.e. it doesn't change the listener's read of the chord).
-- This is deliberately the most generic possible note set — "the bread and butter of bass playing" (cross-referenced from a sibling BassBuzz video, see [[Bass Pentatonic Riff-Writing Recipe]]'s method-3 safety note: songs as different as "Sittin' On the Dock of the Bay," "I Just Called to Say I Love You," and "Have You Ever Seen the Rain" all share root-fifth skeletons without anyone calling it a copy). Root-fifth-octave alone is what today's bassists still reach for by default, largely *because* of how thoroughly Jamerson normalized it in the '60s.
+- **Deliberately the most generic note set** — "the bread and butter of bass playing". Songs as different as "Sittin' On the Dock of the Bay", "I Just Called to Say I Love You" and "Have You Ever Seen the Rain" all share root-fifth skeletons, and nobody calls it a copy (see [[Bass Pentatonic Riff-Writing Recipe]], method-3 safety note).
+- **Why it is still the default** — today's bassists reach for root-fifth-octave largely because Jamerson normalized it in the '60s.
 - → links the [[BASS Slot]] directly: root-fifth-octave is the low-end harmonic scaffold this slot is built around.
 
 ## Ingredient 2 — Chromatic approach walks (tension and release)
 
-**Chromatic** = drawing from any of the 12 notes rather than staying inside a 5-or-7-note scale. Played *without a destination*, chromatic notes just sound wrong; played *toward* a target (the fifth or the octave, in this exercise), the out-of-scale notes create tension that resolves the instant the target lands — "tension and release is a huge part of what makes life non-boring," and specifically what gives Motown's bass parts their depth/journey quality rather than sitting flat on scale tones. Jamerson's own habit: start the walk **three frets below the target**, step up chromatically, and interpose the fifth partway through the walk-up to the octave so the ear re-anchors on a scale tone before the final chromatic step lands.
+**Chromatic** = drawing on any of the 12 notes, not a 5- or 7-note scale.
 
-**Worked example — "Bernadette" (Four Tops):** the riff moves E♭ → D♭. On the E♭ chord, root-fifth-octave = **E♭, B♭, E♭**; on D♭, it's **D♭, A♭, D♭** — between the two chords that accounts for nearly every note in the riff, plus the third of each chord (also present). The one note root-fifth-octave *can't* explain is a **D natural** — which only makes sense as a chromatic approach tone connecting the two chord centers, i.e. exactly ingredient 2 in action.
+- **Without a destination**, chromatic notes just sound wrong.
+- **Toward a target** (here the fifth or octave), the out-of-scale notes create tension that resolves the moment the target lands. "Tension and release is a huge part of what makes life non-boring." This is what gives Motown bass parts their sense of journey.
+- **Jamerson's habit** — start the walk **three frets below the target**, step up chromatically, and put the fifth partway through the walk-up to the octave. The ear re-anchors on a scale tone before the final chromatic step.
 
-**Worked example — "For Once in My Life" (Stevie Wonder), key of F:** F is root/octave, C is the fifth — the line is described as "hard... to be more literally copy-pasted from Jamerson's exercise": heavy root-fifth-octave usage, a **three-fret chromatic walk up to the fifth** (with a small interruption, close to but not identical to the plain exercise), then a **three-fret chromatic walk straight to the octave**.
+**Worked example — "Bernadette" (Four Tops)** — the riff moves E♭ → D♭.
 
-**Two more directions on the same device — walk down, and swap chromatic for the scale.** A separate BassBuzz daily-practice exercise (root-fifth-octave-fifth-root over one bar, same three-note skeleton as this note's exercise) names two additional walking patterns beyond the chromatic walk-up above: a **chromatic walk down** (the same three-half-steps-ignoring-the-scale logic as the walk-up, just descending back toward the root — visually a "weird looking shape" since it crosses strings, but mechanically the walk-up device in reverse), and a **scale walk down** (using the diatonic major scale instead of chromatic motion to walk back down to the root — tension-and-release from stepwise motion rather than from chromatic dissonance). Framed the same way as this note's own devices: portable well past the bluesy context it's demonstrated in, named as usable for walking jazz bass, gospel, and even the "Smoke on the Water" intro. **Applied to a chord change (moving roots):** the same walking logic connects two different chords rather than just returning to one static root — worked example moving from C to F: the first three bars sit on C, then a **scale walk-up** in the beat before the change leads into F, and the return trip back to C uses a **scale-walk-down variation** that resolves onto F first before dropping to the new root — the general recipe (chord roots as the anchor, walk the beats before a change into the next target) matches this note's own "Applying the formula to write a bassline" section below, just demonstrated on a single static exercise rather than a full progression. Full exercise: [[One-Finger-Per-Fret 5-Level Daily Drill]]. → BassBuzz, [[Practice THIS Daily (10 Mins)]]
+- **E♭ chord** — root-fifth-octave = **E♭, B♭, E♭**.
+- **D♭ chord** — **D♭, A♭, D♭**.
+- Together with each chord's third, that accounts for nearly every note.
+- **The one exception: D natural.** It only makes sense as a chromatic approach tone joining the two chord centers — ingredient 2 in action.
 
-This is the bass-playing-technique counterpart to the harmony-side chromatic-bass-line devices on [[Chromatic Bass Lines]] (line clichés, tritone-substitution-driven ascending/descending basslines) — that note covers chromatic motion as *reharmonization* under a held/moving chord; this note covers chromatic motion as a *melodic approach device* leading into a target chord tone within one bassist's line. Same underlying ear (stepwise chromatic tension → resolution), different mechanism and different musical context — cross-link both when either shows up. → [[Non-Harmonic Tones]] (the passing-tone/approach-tone taxonomy this device is a specific bass-idiom instance of).
+**Worked example — "For Once in My Life" (Stevie Wonder), key of F** — F is root and octave, C is the fifth. Described as about as close to a literal copy of Jamerson's exercise as a song gets:
+- heavy root-fifth-octave
+- a **three-fret chromatic walk up to the fifth** (with a small interruption)
+- a **three-fret chromatic walk straight to the octave**
+
+**Two more directions on the same device — walk down, and swap chromatic for the scale.** From a BassBuzz daily-practice exercise (root-fifth-octave-fifth-root over one bar, same three-note skeleton).
+
+- **Chromatic walk down** — the walk-up in reverse, three half-steps back toward the root. It looks like a "weird shape" because it crosses strings.
+- **Scale walk down** — walk back to the root on the major scale. Tension and release come from stepwise motion, not chromatic dissonance.
+- **Portable** — usable for walking jazz bass, gospel, even the "Smoke on the Water" intro.
+
+**Applied to a chord change (moving roots), C to F**
+1. Three bars sit on C.
+2. A **scale walk-up** in the beat before the change leads into F.
+3. The return to C uses a **scale-walk-down variation** that resolves onto F first, then drops to the new root.
+4. **Recipe** — chord roots are the anchors. Walk the beats before a change into the next target. This is the same as "Applying the formula to write a bassline" below, shown on one static exercise instead of a progression.
+
+Full exercise: [[One-Finger-Per-Fret 5-Level Daily Drill]]. → BassBuzz, [[Practice THIS Daily (10 Mins)]]
+
+**Related harmony-side note** — [[Chromatic Bass Lines]] (line clichés, tritone-substitution basslines) covers chromatic motion as *reharmonization* under a held or moving chord.
+- **This note** — chromatic motion as a *melodic approach device* into a chord tone within one bassist's line.
+- **Same ear** (stepwise chromatic tension → resolution), different mechanism and context. Cross-link both.
+- → [[Non-Harmonic Tones]] — the passing/approach-tone taxonomy this is a bass-idiom instance of.
 
 ## Ingredient 3 — Syncopation (the rhythmic secret ingredient)
 
-Jamerson didn't build syncopation into the written exercise itself, but it's called the ingredient most central to his sound. **Syncopation = emphasizing notes that land off the beat** (the "e" and "a" of a beat, in 16th-note terms) rather than on it — exactly the same tension-and-release logic as ingredient 2, just applied to rhythm instead of pitch: non-syncopated notes (quarter notes, on-beat eighths) sound straight/unresolved-tension-free ("just chugging along"); syncopated notes build tension that only resolves when the line lands back on a strong beat. Distinct from **swing eighths** (a feel/timing choice — offbeat notes delayed to 2/3 past the beat instead of the even halfway point) — the exercise itself is played with swing eighths, but syncopation is a separate, additional rhythmic device layered on top in Jamerson's real basslines. → [[Syncopation and Metric Displacement]] for the general theory (the three ways to syncopate: accent a weak position, tie a weak-position note over the strong beat, or rest on the strong beat).
+Jamerson didn't write syncopation into the exercise, but it is called the ingredient most central to his sound.
 
-**Worked example — "Darling Dear" (Jackson 5):** across two bars, essentially every note after the initial C lands on an "e" or an "a" — maximally syncopated — building tension that resolves only when the line lands squarely on beat 1 of the F chord. The same two bars also carry ingredient 1 (root-fifth-octave on the C chord) and ingredient 2 (a chromatic walk to the fifth on the F chord), making this the single clearest three-ingredients-at-once worked example in the lesson.
+- **Syncopation** — emphasizing notes that land **off the beat** (the "e" and "a" in 16ths). Same tension and release as ingredient 2, applied to rhythm instead of pitch.
+- **Non-syncopated** notes (quarters, on-beat eighths) just "chug along". Syncopated notes build tension that resolves when the line lands on a strong beat.
+- **Not the same as swing eighths**, a feel choice (offbeats delayed to two-thirds). The exercise is played swung. Syncopation is a separate device layered on top in his real basslines.
+- → [[Syncopation and Metric Displacement]] — the three ways to syncopate: accent a weak position, tie a weak-position note over the strong beat, or rest on the strong beat.
+
+**Worked example — "Darling Dear" (Jackson 5)** — two bars, and the clearest three-ingredients-at-once example in the lesson.
+- **Ingredient 3** — nearly every note after the first C lands on an "e" or "a", maximally syncopated. Tension resolves only on beat 1 of the F chord.
+- **Ingredient 1** — root-fifth-octave on the C chord.
+- **Ingredient 2** — a chromatic walk to the fifth on the F chord.
 
 ## Applying the formula to write a bassline
 
-Worked demo over a **G major7 – B minor7 – A minor7 – D7 – G major** progression (a 1‑3‑2‑5‑1, in a "What's Going On"-style soul feel): start from the baseline default of hitting each chord's root on the downbeat, then upgrade it — G chord: play Jamerson's exercise directly (root-fifth-octave + chromatic walk); chromatic walk into the root of the B chord; a little octave-fifth-root motion there; chromatic walk into A; more root-fifth-octave; chromatic walk into D; repeat; chromatic walk back into G. **The general recipe for turning a plain root-note bassline into a Jamerson-style one:** hit the chord roots on schedule as the fallback, then layer in root-fifth-octave shapes on longer-held chords and chromatic walks in the beats leading into each chord change, with syncopated placement on the connecting notes rather than everything landing squarely on the beat.
+Worked demo over `| Gmaj7 | Bm7 | Am7 | D7 | Gmaj7 |` (I – iii – ii – V – I, "What's Going On"-style soul feel). Start from the default of each chord's root on the downbeat, then upgrade:
+
+1. **G chord** — Jamerson's exercise directly (root-fifth-octave + chromatic walk).
+2. **Into B** — chromatic walk into the B root; a little octave-fifth-root there.
+3. **Into A** — chromatic walk; more root-fifth-octave.
+4. **Into D** — chromatic walk; repeat.
+5. **Back to G** — chromatic walk home.
+
+**General recipe**
+- Chord roots on schedule as the fallback.
+- Root-fifth-octave shapes on longer-held chords.
+- Chromatic walks in the beats leading into each change.
+- Syncopated placement on the connecting notes, not everything squarely on the beat.
 
 ## Gear and technique for the tone
 

@@ -16,7 +16,8 @@ lesson: 2
 
 ## Why it matters
 
-Both blank. Without a turnaround the form sounds finished every twelve bars — ending on V is what makes it circular. Any short sequence that creates motion and lands on V will do the job.
+- Without a turnaround the form sounds finished every twelve bars. Ending on V makes it circular.
+- Any short sequence that creates motion and lands on V will do.
 
 ## Drill
 

@@ -29,7 +29,8 @@ A from-scratch chord-construction lesson: every chord type as a scale-degree rec
 
 ## Not routed (and why)
 
-Every technique above is already covered in comparable or greater depth by the vault's existing theory notes — [[Chords]] (major/minor/triad construction), [[Suspended Chords]] (sus2/sus4), [[Extended Chords]] (9ths and the extension-naming rules, including the exact "extensions stay natural unless specified" point and a far more detailed root/5th-substitution system), and [[Guide Tones]] (the 3rd-and-7th-carry-the-harmony principle, already the anchor note of the vault's whole jazz-harmony strand). No new note created and no `## From videos` bullets added to those pages, per the workflow's dedupe standard — this video adds a beginner-friendly worked-example walkthrough but no technique, rule, or framing not already documented.
+- Every technique above is already covered in comparable or greater depth by the vault's existing theory notes — [[Chords]] (major/minor/triad construction), [[Suspended Chords]] (sus2/sus4), [[Extended Chords]] (9ths and the extension-naming rules, including the exact "extensions stay natural unless specified" point and a far more detailed root/5th-substitution system), and [[Guide Tones]] (the 3rd-and-7th-carry-the-harmony principle, already the anchor note of the vault's whole jazz-harmony strand).
+  - No new note created and no `## From videos` bullets added to those pages, per the workflow's dedupe standard — this video adds a beginner-friendly worked-example walkthrough but no technique, rule, or framing not already documented.
 
 ## Source
 

@@ -19,7 +19,9 @@ tags: [yt-note, music, lesson, piano, practice, melodics, theory]
 
 ## Synopsis
 
-A straightforward product walkthrough of Melodics (a gamified keys/pads/drums practice app), following on from an Ionian-scale theory lesson the previous week — the point being that intellectual theory understanding needs to become finger-level intuition through repetition. Light on production technique but genuinely useful as a practice-methodology reference: Melodics' course/lesson structure (isolated technical drill → applying the same idea in a musical context), its rhythm-game-style performance scoring, and two practice-mode features worth knowing about for learning a hard passage — slowing the tempo down, and a "Wait Mode" that pauses progression until the correct note is actually played, rather than plowing ahead at a fixed tempo regardless of accuracy. Chords are labeled by name/inversion during lessons, reinforcing theory recognition alongside the physical playing.
+- A straightforward product walkthrough of Melodics (a gamified keys/pads/drums practice app), following on from an Ionian-scale theory lesson the previous week — the point being that intellectual theory understanding needs to become finger-level intuition through repetition.
+  - Light on production technique but genuinely useful as a practice-methodology reference: Melodics' course/lesson structure (isolated technical drill → applying the same idea in a musical context), its rhythm-game-style performance scoring, and two practice-mode features worth knowing about for learning a hard passage — slowing the tempo down, and a "Wait Mode" that pauses progression until the correct note is actually played, rather than plowing ahead at a fixed tempo regardless of accuracy.
+  - Chords are labeled by name/inversion during lessons, reinforcing theory recognition alongside the physical playing.
 
 ## Techniques
 

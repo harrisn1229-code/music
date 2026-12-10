@@ -17,7 +17,9 @@ Read it in order. The chapters on reading build from the symbols to the instrume
 # Reading & Position Play
 <!-- course: 04 -->
 
-Reading is two skills wearing one name. One is a reference layer: a set of rules about what the marks on a page mean, which you can learn from a book and apply cold. The other is a perceptual skill, the ability to take in a line of music and play it in time, which only comes from many repetitions. This part covers both, and it also deals with a stubborn misconception about why reading is hard on guitar. The reference layer matters because every unfamiliar sign stops a read dead; the position idea matters because it names the real obstacle; and the habits at the end matter because they are what you do when a read starts to go wrong.
+Reading is two skills wearing one name. One is a reference layer: a set of rules about what the marks on a page mean, which you can learn from a book and apply cold. The other is a perceptual skill, the ability to take in a line of music and play it in time, which only comes from many repetitions.
+
+This part covers both, and it also deals with a stubborn misconception about why reading is hard on guitar. The reference layer matters because every unfamiliar sign stops a read dead; the position idea matters because it names the real obstacle; and the habits at the end matter because they are what you do when a read starts to go wrong.
 
 ## The Reference Layer
 <!-- lesson: 04.1 -->
@@ -28,7 +30,9 @@ Five rules decide whether a chart plays back correctly. None of them can be gues
 
 A key signature sharp or flat applies to the whole piece, in every octave, until the key signature changes. An accidental that is not in the key signature is far more limited. It applies for the rest of that measure only, and only on that exact line or space. The bar line cancels it.
 
-Both halves are easy to miss, but the octave half is the one that catches people. Suppose a sharp appears on the C in the third space of the treble staff. It sharpens that C, and any repeat of that C later in the same bar. It does not sharpen the C an octave higher on a ledger line, because that is a different line or space on the staff. The same holds for the bar line: in the next measure the note is back to what the key signature says. When a natural sign is printed at the start of that next measure it is a courtesy accidental, technically redundant, printed to stop you second-guessing. A natural that cancels a sharp or flat from the key signature is likewise good only to the end of its measure.
+Both halves are easy to miss, but the octave half is the one that catches people. Suppose a sharp appears on the C in the third space of the treble staff. It sharpens that C, and any repeat of that C later in the same bar. It does not sharpen the C an octave higher on a ledger line, because that is a different line or space on the staff.
+
+The same holds for the bar line: in the next measure the note is back to what the key signature says. When a natural sign is printed at the start of that next measure it is a courtesy accidental, technically redundant, printed to stop you second-guessing. A natural that cancels a sharp or flat from the key signature is likewise good only to the end of its measure.
 
 There is one exception worth knowing. A tie carries an accidental across the bar line, but only for that one held note.
 
@@ -121,7 +125,9 @@ Bass clef is the same skill on a different set of lines, and it is better learne
 
 The bass clef is the F clef: its two dots straddle the fourth line, which is the F below middle C. The treble clef's spiral wraps the second line, the G above middle C. On the grand staff the two clefs are placed so that middle C sits between them, one ledger line below the treble staff and one ledger line above the bass staff. That is one note, printed two ways, and absorbing it is most of the battle.
 
-Learn three anchors rather than nine positions. In bass clef they are the F on line 4, middle C one ledger line above, and the G on the bottom line. From an anchor you move by step to the adjacent line or space, or by a skip of a third to the next line or space of the same kind. Read intervals, not letters. For the treble clef the corresponding anchors are middle C one ledger line below, the G on line 2, and the high C in the third space. Mnemonics remain a backstop: bass lines read G B D F A and spaces A C E G; treble lines read E G B D F and spaces spell FACE. They break once you meet a ledger line, which anchors do not.
+Learn three anchors rather than nine positions. In bass clef they are the F on line 4, middle C one ledger line above, and the G on the bottom line. From an anchor you move by step to the adjacent line or space, or by a skip of a third to the next line or space of the same kind. Read intervals, not letters.
+
+For the treble clef the corresponding anchors are middle C one ledger line below, the G on line 2, and the high C in the third space. Mnemonics remain a backstop: bass lines read G B D F A and spaces A C E G; treble lines read E G B D F and spaces spell FACE. They break once you meet a ledger line, which anchors do not.
 
 Do not read bass clef as treble clef shifted. The bottom line is E in treble and G in bass, a difference of a third, not a clean octave, so any shifting rule is right some of the time and wrong the rest. Learn bass clef as its own alphabet anchored on F, and fluency comes in days, not weeks.
 

@@ -105,7 +105,10 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q5.** **A low-end EQ cut — and at the source it costs nothing**
 > *Rubric (5):* names a low-end or low-shelf cut as the equivalent move (2) · says the source fix costs nothing, where the EQ fix removes real signal after the fact (2) · notes that the distance is a performance decision, so it's available before there's anything to repair (1)
-> Moving back six inches and cutting the low end with an EQ arrive at a similar tonal place by very different routes. The EQ is subtractive repair: the boominess was captured, it's in the file, and you're attenuating a band that also contains parts of the voice you'd rather keep. The distance change means the boominess was never recorded, so nothing has to be taken away and nothing useful goes with it. It's also available earlier and costs nothing — no device, no decision to revisit at mix time, no CPU. That's the general shape of the argument for source fixes, and proximity effect is the cleanest example of one because a single physical adjustment gives you a continuously variable low-end control before a single plugin is loaded.
+> **Moving back six inches:** the boominess was never recorded, so nothing is removed and nothing useful goes with it.
+> **EQ cut:** subtractive repair. The boominess is in the file, and the band you cut also holds voice you want.
+> **Source fix is also earlier and free:** no device, no decision to revisit at mix time, no CPU.
+> **Proximity effect is the cleanest example:** one physical adjustment gives continuously variable low-end control before any plugin loads.
 >
 > **Q6.** **By phrase — delivery first, then pitch, then timing, then tone**
 > Delivery means which take actually means it.
@@ -120,6 +123,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 > **Q9.** **A comp assembled from the best fragment of every word**
 > Technically perfect, and worse than the best full pass.
 > *Rubric (5):* describes assembling from tiny fragments, best-of on every syllable (1) · says the result is technically flawless but the performance stops being continuous (2) · gives the check — a comp should beat your best single take, and if it doesn't, use the single take (2)
-> The failure is subtle because every decision that produced it was locally correct. Each fragment genuinely is the best version of that word, so the comp is unimprovable syllable by syllable and still doesn't work. What's lost is continuity: a sung phrase has direction — the singer is going somewhere across it, pushing and easing and shaping the line as one gesture — and cutting between takes every few hundred milliseconds destroys that even when the joins are inaudible. What you're left with is a sequence of correct moments that don't add up to a performance. The check is simple enough to run every time and it settles the question honestly: put the comp against your best single full pass and listen to both. If the comp doesn't beat it, the comp was work spent making the take worse, and the single take is the one to keep.
+> **Subtle because every decision was locally correct.** Each fragment is the best version of that word.
+> **What's lost is continuity:** a sung phrase has direction, and cutting between takes every few hundred milliseconds destroys it even with inaudible joins.
+> **The check, every time:** put the comp against your best single full pass and listen to both.
+> **If the comp doesn't beat it,** the work made the take worse. Keep the single take.
 
 ## ✅ End of test

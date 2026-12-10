@@ -25,7 +25,9 @@ The deep-dive on the vocal FX in Charli XCX's "Move Me": how the hidden-synth-be
 
 ## Techniques
 
-- **Hidden synth from the vocal word — the full PadShop method** — drag a sung word ("move," "me") into **PadShop** (granular synth); the pad becomes the "ooh"/"ee" of the word. He **records PadShop's live output** (doesn't print a patch), so every key press plays different random grains — "10 minutes of noodling → a quarter-second I use." A more fun, different-texture alternative to reverb/delay throws. → [[PadShop]], [[Ear Candy and Hiding Synths]], [[Pitch and Formant]]
+- **Hidden synth from the vocal word — the full PadShop method** — drag a sung word ("move," "me") into **PadShop** (granular synth); the pad becomes the "ooh"/"ee" of the word.
+  - He **records PadShop's live output** (doesn't print a patch), so every key press plays different random grains — "10 minutes of noodling → a quarter-second I use."
+  - A more fun, different-texture alternative to reverb/delay throws. → [[PadShop]], [[Ear Candy and Hiding Synths]], [[Pitch and Formant]]
 - **Granular control knobs** — randomize grain count/length (e.g. 5 grains @ 8 ms vs 5 @ 100 ms), position, and "air"; randomizing position is how you get the shimmery cloud. → [[PadShop]], [[Modulation]]
 - **Same trick on "Look At Her Now" (~0:54)** — the "uh-huh" + trailing gibberish throw is the same PadShop-from-the-word move. → [[Ian Kirkpatrick - Look At Her Now Breakdown]]
 - **Mono→stereo-double for emotional dynamics** — verse vocal is **mono, right in front of you** (intimate); the hook brings in a **stereo double**, so it opens from "just you and her" → "the group" → back. "Not much volume difference — a *spatial* difference to increase contrast." → [[Width and Stereo]], [[Stereo Field]], [[Depth and Space]], [[Dua Lipa Vocal Chain]]

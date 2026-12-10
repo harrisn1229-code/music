@@ -37,10 +37,20 @@ Beat-switch moments, drum fills, the trap hat-roll, the iconic break: percussion
 
 ## Drum lanes in this slot (from books)
 
-- **The four-lane EQ map for kick/snare/hats/toms** — which band makes each hit read as a transient: kick snap **2–4 kHz** (+ a click band at **8–10 kHz**, printed as a "notch" but almost certainly a boost — see [[Kick Design]]) · snare crack **5–7 kHz** · toms stick attack **5–10 kHz** · hat sizzle high-shelf **7–10 kHz+**. Body counterparts, set first: kick **80–100 Hz**, snare **200–300 Hz**, toms **100–300 Hz**. Every lane also gets a high-pass, ascending down the kit (kick 40–60 · toms 60–200 · snare 100–200 · hats 200–300) — that ladder *is* the kit's internal lane assignment. → [[EQ]], [[Pro-Q 4]], [[Masking and Carving]], [[2 Drums Group]] — Whipped Cream Sounds, [[Drum Mixing EQ Guide - Enrichment|Drum Mixing EQ Guide]]
+- **Four-lane EQ map: which band makes each hit read as a transient**
+  - **Kick** — snap **2–4 kHz**, plus a click band at **8–10 kHz** (printed as a "notch", almost certainly a boost; see [[Kick Design]]).
+  - **Snare** — crack **5–7 kHz**.
+  - **Toms** — stick attack **5–10 kHz**.
+  - **Hats** — sizzle, high shelf **7–10 kHz+**.
+  - **Body counterparts, set first** — kick 80–100 Hz, snare 200–300 Hz, toms 100–300 Hz.
+  - **High-pass ladder** — ascending down the kit (kick 40–60 · toms 60–200 · snare 100–200 · hats 200–300 Hz); that ladder is the kit's internal lane assignment. Full version on [[Masking and Carving]].
+  → [[EQ]], [[Pro-Q 4]], [[Masking and Carving]], [[2 Drums Group]] — Whipped Cream Sounds, [[Drum Mixing EQ Guide - Enrichment|Drum Mixing EQ Guide]]
 
 ## From videos
 
-- **Rebuild transient life lost to heavy bus compression/limiting via a dedicated parallel aux, rather than backing off the crush itself.** Jaycen Joshua's "Transformer" aux on a drum bus: [[Decapitator]] (dark tone, mid-aggressive drive) → an SSL-style "Cross-Eyed" comp (Attack 30, Release 1, Ratio 2:1, ~8 dB GR — fast-ish attack lets the transient sneak through before the comp grabs it) → low end stripped so only top-end "spark" returns. "I always try to remove stuff so things can be on its own and separated." Full four-aux system on [[3 Drums Bus]]. → [[Decapitator]], [[Glue Compressor]], [[Parallel Processing]], [[3 Drums Bus]] — Mix with the Masters (Jaycen Joshua), [[Jaycen Joshua on creative drum mixing]]
+- **Rebuild transient life lost to heavy bus compression/limiting via a dedicated parallel aux, rather than backing off the crush itself.**
+  - Jaycen Joshua's "Transformer" aux on a drum bus: [[Decapitator]] (dark tone, mid-aggressive drive) → an SSL-style "Cross-Eyed" comp (Attack 30, Release 1, Ratio 2:1, ~8 dB GR — fast-ish attack lets the transient sneak through before the comp grabs it) → low end stripped so only top-end "spark" returns.
+  - "I always try to remove stuff so things can be on its own and separated." Full four-aux system on [[3 Drums Bus]].
+  - → [[Decapitator]], [[Glue Compressor]], [[Parallel Processing]], [[3 Drums Bus]] — Mix with the Masters (Jaycen Joshua), [[Jaycen Joshua on creative drum mixing]]
 
 *Overlay across all slots. Index: [[Sound Palette]].*

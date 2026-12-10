@@ -18,12 +18,16 @@ briefed: backlog
 
 # Disclosure - Watch Your Step with Kelis Twitch Breakdown
 
-Breakdown of "Watch Your Step" (ENERGY, with **Kelis**) — a breakbeat/garage cut written bass-line-first in a day at Capitol. Best material: the **lo-fi "megaphone" post-chorus vocal** built by recording Kelis through *the worst mic in the building* (a Shure 520DX harmonica mic) into a Decapitator chain; a clear statement of the **"a DAW loses the analog interaction — saturate/compress groups together to get it back"** philosophy; **layering three *different* saw synths** so a stacked chord has character; the **Dilla-clap-ahead-of-the-beat flam**; and a signature **dub-siren noise reused across the album for cohesion** (nicked from Pearson Sound's "Wad"). Whisper transcript (no captions) — high confidence.
+- Breakdown of "Watch Your Step" (ENERGY, with **Kelis**) — a breakbeat/garage cut written bass-line-first in a day at Capitol.
+  - Best material: the **lo-fi "megaphone" post-chorus vocal** built by recording Kelis through *the worst mic in the building* (a Shure 520DX harmonica mic) into a Decapitator chain; a clear statement of the **"a DAW loses the analog interaction — saturate/compress groups together to get it back"** philosophy; **layering three *different* saw synths** so a stacked chord has character; the **Dilla-clap-ahead-of-the-beat flam**; and a signature **dub-siren noise reused across the album for cohesion** (nicked from Pearson Sound's "Wad").
+  - Whisper transcript (no captions) — high confidence.
 
 ## Techniques
 
 ### Writing & arrangement
-- **Write to the bass line, add chords last for texture** — unusually for them, the breakbeat came first, then the bassline, then chords only for texture (normally chords-first). The chords are literally **one chord (B minor) in two inversions** with a 9th/7th on top; the moving bass makes it feel like two. Fits the album ethos: get the initial idea out fast, keep it fun; "the song wrote itself" — if it's the one it's easy, else write something else (no 30 versions / 5 masters). → songwriting.
+- **Write to the bass line, add chords last for texture** — unusually for them, the breakbeat came first, then the bassline, then chords only for texture (normally chords-first).
+  - The chords are literally **one chord (B minor) in two inversions** with a 9th/7th on top; the moving bass makes it feel like two.
+  - Fits the album ethos: get the initial idea out fast, keep it fun; "the song wrote itself" — if it's the one it's easy, else write something else (no 30 versions / 5 masters). → songwriting.
 
 ### Drums (breakbeat + 909)
 - **Dilla clap pushed *ahead* of the beat for a human flam** — layer 2–3 snares + a Dilla clap that lands early, so it flams against the breakbeat and reads as a real hand clap that wouldn't be perfectly in time. → [[Sampling and Sound Selection]], [[2 Drums Group|Drums]].

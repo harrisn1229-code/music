@@ -34,8 +34,16 @@ Used as a container hosting a chain of other Soundtoys effects.
 
 ## Techniques
 
-- **The "1-2 knob custom pedal" design pattern: chain several devices, but expose only the 2-3 macros that actually matter for real-time use.** FL Studio's Patcher (a routing/container plugin — the direct sibling of this device and Ableton's Audio Effect Rack) chains a reverb into a chorus into an EQ, but the design goal is explicit: "I want to make this kind of like a one or two knob pedal... this is the effect it's going to give you, but I want to let the person decide" — everything upstream (preset choice, pitch amount, internal chain order) stays baked-in and unmapped; only the 1-2 controls someone would actually want to ride live (e.g. a half-time mix, a low-pass cutoff) get a macro. Framed as the general fix for the guitar-pedal-envy problem (rare/expensive/hard-to-learn hardware) — replicate the character with owned plugins, then package it exactly like a real pedal's simple front panel. Full worked chain: [[Sparkle Texture Rack]]. → [[Randomized Rack Design]], [[ValhallaVintageVerb]], [[Portal]] — loner, [this secret plugin will change the way you process your melodies!?](https://www.youtube.com/watch?v=xwuodd40bug)
-- **Save FX-rack chains as reusable "sounds"** — the feature that converted him to Ableton: hours of sound design saved as an audio-effect-rack chain becomes a recallable instrument in your palette; build a library of signature chains, not just presets — Lophiile, [Help Me Devvon interview](https://www.youtube.com/watch?v=-v7NEBcX830)
+- **The "1-2 knob custom pedal" design pattern: chain several devices, but expose only the 2-3 macros that actually matter for real-time use.**
+  - FL Studio's Patcher (a routing/container plugin — the direct sibling of this device and Ableton's Audio Effect Rack) chains a reverb into a chorus into an EQ, but the design goal is explicit: "I want to make this kind of like a one or two knob pedal... this is the effect it's going to give you, but I want to let the person decide"
+  - Everything upstream (preset choice, pitch amount, internal chain order) stays baked-in and unmapped
+  - Only the 1-2 controls someone would actually want to ride live (e.g. a half-time mix, a low-pass cutoff) get a macro.
+  - Framed as the general fix for the guitar-pedal-envy problem (rare/expensive/hard-to-learn hardware) — replicate the character with owned plugins, then package it exactly like a real pedal's simple front panel.
+  - Full worked chain: [[Sparkle Texture Rack]].
+  - → [[Randomized Rack Design]], [[ValhallaVintageVerb]], [[Portal]] — loner, [this secret plugin will change the way you process your melodies!?](https://www.youtube.com/watch?v=xwuodd40bug)
+- **Save FX-rack chains as reusable "sounds"**
+  - The feature that converted him to Ableton: hours of sound design saved as an audio-effect-rack chain becomes a recallable instrument in your palette; build a library of signature chains, not just presets
+  - — Lophiile, [Help Me Devvon interview](https://www.youtube.com/watch?v=-v7NEBcX830)
 
 ## Key Parameters
 

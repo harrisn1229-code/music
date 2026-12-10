@@ -21,7 +21,9 @@ briefed: backlog
 
 ## Synopsis
 
-The full 2-hour source stream behind the Move Me tips — the deepest single breakdown in the batch. Beyond the synths and vocal-FX (see [[Ian Kirkpatrick - Charli XCX Move Me Synths]] and [[Ian Kirkpatrick - Charli XCX Vocal FX Production]]), it carries three career-level lessons: the **additive-EQ revelation** ("EQ *is* a volume knob"), the **full lead vocal chain** with **peak-reduction automation as dynamic control**, and **post-de-ess air-boost** for loud-but-not-harsh vocals. Also the DecapBeats loop foundation, Reaktor "The Mouth," and the Max-Martin-treats-tracks-like-a-sample story.
+- The full 2-hour source stream behind the Move Me tips — the deepest single breakdown in the batch.
+  - Beyond the synths and vocal-FX (see [[Ian Kirkpatrick - Charli XCX Move Me Synths]] and [[Ian Kirkpatrick - Charli XCX Vocal FX Production]]), it carries three career-level lessons: the **additive-EQ revelation** ("EQ *is* a volume knob"), the **full lead vocal chain** with **peak-reduction automation as dynamic control**, and **post-de-ess air-boost** for loud-but-not-harsh vocals.
+  - Also the DecapBeats loop foundation, Reaktor "The Mouth," and the Max-Martin-treats-tracks-like-a-sample story.
 
 ## Techniques — the big lessons
 

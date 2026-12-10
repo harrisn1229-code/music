@@ -41,9 +41,14 @@ Recognising what you're hearing by its **feeling against a tonic**, rather than 
 ## The lessons
 
 > [!tip] There is a listening lane in this course, not just a singing one
-> Three hour-long **listen-along** drills from Max Konyi — whose method this whole course is built on — sit alongside the daily routines: [[Immersive Ear Training - Major Scale (1-Hour)|Major]], [[Immersive Ear Training - Minor Scale (1-Hour)|Minor]] and [[Immersive Ear Training - Chromatic Scale (1-Hour)|Chromatic]]. Each plays a tone against a drone, speaks the correct degree, then replays the tone so the feeling and the number bind. They are designed for a walk or a commute and ask for no concentration at all.
+> Three hour-long **listen-along** drills from Max Konyi (whose method this course is built on): [[Immersive Ear Training - Major Scale (1-Hour)|Major]], [[Immersive Ear Training - Minor Scale (1-Hour)|Minor]], [[Immersive Ear Training - Chromatic Scale (1-Hour)|Chromatic]].
+> Each plays a tone against a drone, speaks the degree, then replays the tone so the feeling and the number bind.
+> Made for a walk or commute; no concentration needed.
 >
-> **They do not replace the routines.** The daily blocks make you *produce* the feeling by singing it, which is what locks it in; these give you volume of exposure, which is what makes recognition automatic. Do both — the listening is free time you were not otherwise using.
+> **They do not replace the routines.**
+> - Daily blocks make you *produce* the feeling by singing it. That locks it in.
+> - These give volume of exposure. That makes recognition automatic.
+> - Do both; the listening is free time.
 
 ### Lesson 1 — The Tonic, and Being Able to Sing It
 
@@ -52,7 +57,9 @@ Recognising what you're hearing by its **feeling against a tonic**, rather than 
 
 **The material**
 - Two prerequisites, worth being honest about before anything else.
-- **[[EAR-C02 — Pitch matching is the fallback the whole method rests on|Pitch matching]]** — can you sing back a heard note, find a heard pitch on the instrument, and sing a random pitch then locate it? Every later skill falls back on "sing it or find it" the moment recognition fails, so a shaky fallback means getting **stuck** rather than getting slower.
+- **[[EAR-C02 — Pitch matching is the fallback the whole method rests on|Pitch matching]]**: can you sing back a heard note, find a heard pitch on the instrument, sing a random pitch then locate it?
+  - Every later skill falls back on "sing it or find it" when recognition fails.
+  - A shaky fallback means getting **stuck**, not just slower.
 - **[[EAR-C01 — Tonic recognition, and the three levels of practising it|Tonic recognition]]** is the other, and the ear already does it automatically — that's what makes music sound structured rather than like noise. The training is becoming consciously aware of something already happening.
 - Three escalating levels: stop a scale one note short and *sing* the resolution; stop a progression on a non-tonic chord and sing the resolution; then do it with a song you've never heard, stopped at random.
 - **Singing the resolution trains it harder than listening for it.** Producing the feeling is what locks it in.
@@ -64,9 +71,9 @@ Recognising what you're hearing by its **feeling against a tonic**, rather than 
 **The routine** — this is the homework. ~10 minutes, daily, not a reading block.
 - [ ] **Review** — stop a C major scale on B and sing the resolution before playing it. Then A minor. Then a key you don't play.
 - [ ] **Daily routine** (~10 min) — one song you know: flag the tonic chord every time it recurs, including mid-phrase. Then one song you don't, paused at random, singing the resolution before you check.
-- [ ] **Technique** (~5–10 min) — [[Improvising Over a Drone Track]] · bass or guitar. Hold a drone on the tonic and improvise against it, so the resolution you have been *singing* gets found under the fingers. Not the reading's vocal drone method — it trains [[EAR-C01 — Tonic recognition, and the three levels of practising it|the same recognition]] generatively.
-- [ ] **Technique** (~10 min) — [[Three-Stage Warm-Up (Physical, Mental, Resonance)]] · guitar, Stage 3 (resonance) — sing every note while playing the day's warm-up pattern. The note-with-your-voice check is [[EAR-C02 — Pitch matching is the fallback the whole method rests on|pitch matching]] itself, folded into a physical routine instead of run as a standalone drill.
-- [ ] **Listen** (background, ~1 hr) — [[Immersive Ear Training - Major Scale (1-Hour)]] · put it on during a walk or a commute. Passive exposure to the whole degree set against a drone, with the answer spoken after every tone. It asks nothing of you — that is the point, and it is the cheapest hour in this course.
+- [ ] **Technique** (~5–10 min) — [[Improvising Over a Drone Track]] · bass or guitar. Drone on the tonic, improvise against it: the resolution you've been *singing* gets found under the fingers. It trains [[EAR-C01 — Tonic recognition, and the three levels of practising it|the same recognition]] generatively.
+- [ ] **Technique** (~10 min) — [[Three-Stage Warm-Up (Physical, Mental, Resonance)]] · guitar, Stage 3 (resonance). Sing every note while playing the day's warm-up pattern. That check is [[EAR-C02 — Pitch matching is the fallback the whole method rests on|pitch matching]] folded into a physical routine.
+- [ ] **Listen** (background, ~1 hr) — [[Immersive Ear Training - Major Scale (1-Hour)]] · walk or commute. The whole degree set against a drone, answer spoken after every tone. Asks nothing of you; the cheapest hour in the course.
 - [ ] **Test** — [[Course 09 — Lesson 1 Test]]
 
 ### Lesson 2 — The Twelve Feeling States, Against a Drone
@@ -88,11 +95,13 @@ Recognising what you're hearing by its **feeling against a tonic**, rather than 
 - [[EAR-C05 — Close in pitch is not close in feeling]]
 
 **The routine** — this is the homework. ~10 minutes, daily, not a reading block.
-- [ ] **Listen** (2 min) — [[Visual Ear Training - The Perfect Melody]] · the gentlest thing in this lane: a familiar melody with every degree labelled on screen as it sounds. Nothing to answer, nothing to identify. Run it a few times before the hour-long drills if twelve feeling states feels like a lot.
+- [ ] **Listen** (2 min) — [[Visual Ear Training - The Perfect Melody]] · the gentlest thing in this lane: a familiar melody with every degree labelled on screen as it sounds. Nothing to answer. Run it a few times before the hour-long drills if twelve feeling states feels like a lot.
 - [ ] **Review** — against a C drone, alternate E and E♭, saying the feeling word before the degree name. Twenty reps, then move the drone to A.
 - [ ] **Daily routine** (~10 min) — drone practice with sustained tones on each degree. Familiarity over speed.
-- [ ] **Listen** (background, ~1 hr) — [[Immersive Ear Training - Chromatic Scale (1-Hour)]] · all twelve feeling states against a drone, which is this lesson's title as an hour of audio. [[Immersive Ear Training - Minor Scale (1-Hour)]] is the gentler way in if twelve at once is too much. Key changes every few minutes, so a degree that only feels right in one key gets exposed.
-- [ ] **Listen** (2 min) — [[Visual Ear Training - The Perfect Melody]] · the gentlest thing in this lane: a familiar melody with every degree labelled on screen as it sounds. Nothing to answer, nothing to identify. Run it a few times before the hour-long drills if twelve feeling states feels like a lot.
+- [ ] **Listen** (background, ~1 hr) — [[Immersive Ear Training - Chromatic Scale (1-Hour)]] · all twelve feeling states against a drone: this lesson's title as an hour of audio.
+  - Key changes every few minutes, so a degree that only feels right in one key gets exposed.
+  - Too much at once? Start with [[Immersive Ear Training - Minor Scale (1-Hour)]].
+- [ ] **Listen** (2 min) — [[Visual Ear Training - The Perfect Melody]] again, if twelve feeling states feels like a lot.
 - [ ] **Test** — [[Course 09 — Lesson 2 Test]]
 
 ### Lesson 3 — Chords as Meta Feeling States
@@ -102,10 +111,13 @@ Recognising what you're hearing by its **feeling against a tonic**, rather than 
 - [ ] [[Seventh Chords]] and [[Chord Inversions]]
 
 **The material**
-- The counter-intuitive part, and the one that unlocks chord recognition: **[[EAR-C07 — A chord is a gestalt, not a stack of degrees|a chord is not the sum of its component degree feelings.]]** Combining them produces a genuinely new, higher-level experience — the way syllables fuse into a word you hear whole.
+- The counter-intuitive part, which unlocks chord recognition: **[[EAR-C07 — A chord is a gestalt, not a stack of degrees|a chord is not the sum of its component degree feelings.]]**
+  - Combined, they give a genuinely new, higher-level experience, like syllables fusing into a word you hear whole.
 - So don't decompose chords into degrees in real time. Train **each quality × position combination as its own flavour.**
 - That's the direct fix for confusing the sevenths. **[[EAR-C06 — Which seventh is it — dominant, major, or half-diminished|Cmaj7, C7 and Cm7♭5 are three memorised flavours]]**, not one triad with three different arithmetic operations applied to it.
-- **[[EAR-C08 — Inversions are heard from the bass note's own degree feeling|Inversions are their own feeling states too]]**, driven by the bass note's degree feeling. A 3rd in the bass doesn't feel like 1, so an inverted chord never feels landed — which is how you can call *inverted* before you can call *which chord*.
+- **[[EAR-C08 — Inversions are heard from the bass note's own degree feeling|Inversions are their own feeling states too]]**, driven by the bass note's degree feeling.
+  - A 3rd in the bass doesn't feel like 1, so an inverted chord never feels landed.
+  - So you can call *inverted* before you can call *which chord*.
 - One honest caveat from the source: hearing **inner voices** works against the ear's natural fusing instinct and stays effortful even when trained. The fallback for a genuinely hard voicing is brute force — outer notes first, then inward.
 
 **Concepts**
@@ -126,9 +138,20 @@ Recognising what you're hearing by its **feeling against a tonic**, rather than 
 
 **The material**
 - Progressions are where ear training usually stalls. **[[EAR-C09 — I–V–vi–IV and ii–V–I by ear|Start with the two most worth owning: I–V–vi–IV and ii–V–I]]**, drilled as single fused gestures — a ii–V is eventually heard as one chunk, not two lookups.
-- The five-step progression drill is the engine: bass notes alone with the degree numbers sung → chords back in, naming each quality out loud → **quality swap** (change one chord's quality, hold everything else) → **position swap** (hold the quality, move the degree) → transpose and repeat. The swaps are what isolate the variable.
-- Then the landmarks that make real songs tractable. **[[EAR-C10 — Half-step bass motion is a diatonic landmark|Half-step bass motion]]** in a major key is almost always IV→iii or vii°→I — and a major chord dropping to a minor chord a half step below is IV→iii, the only diatonic place that happens.
-- **♯4 in the bass** means a V/V with its 3rd in the bass (D7/F♯ in C) or a **♯iv half-diminished** (♯ivø7 — F♯ A C E in C), before you test anything. **[[EAR-C11 — Cadences by ear|Cadences by ear]]** are the same trick at phrase scale: the ending tells you where the harmony thought it was going.
+- The five-step progression drill is the engine:
+  1. Bass notes alone, degree numbers sung.
+  2. Chords back in, naming each quality aloud.
+  3. **Quality swap**: change one chord's quality, hold everything else.
+  4. **Position swap**: hold the quality, move the degree.
+  5. Transpose and repeat.
+  - The swaps isolate the variable.
+- Then the landmarks that make real songs tractable.
+  - **[[EAR-C10 — Half-step bass motion is a diatonic landmark|Half-step bass motion]]** in a major key is almost always `IV → iii` or `vii° → I`.
+  - A major chord dropping to a minor chord a half step below is IV → iii, the only diatonic place that happens.
+- **♯4 in the bass** means one of two things, before you test anything:
+  - a V7/V with its 3rd in the bass (D7/F♯ in C), or
+  - a **♯iv half-diminished**: ♯ivø7 (F♯ A C E in C).
+  - **[[EAR-C11 — Cadences by ear|Cadences by ear]]** are the same trick at phrase scale: the ending tells you where the harmony thought it was going.
 - Three modes of working out a chord, escalating as familiarity runs out: **immediate recognition** → **deduction** (narrow with clues, then test candidates) → **brute force** (outer notes first). Label whatever you work out and drill it, so it moves permanently into the first category.
 
 **Concepts**
@@ -145,7 +168,9 @@ Recognising what you're hearing by its **feeling against a tonic**, rather than 
 
 **Read**
 - [ ] [[Transcribing and Playing by Ear]] in full — *Finding the key*, *Playing a melody by ear*, *The daily practice routine*
-- [ ] [[From Ear Training Apps to Real Music]] — why app skill does not transfer, and the five exercises that bridge it. **The one to take away:** melody wants the arrangement pushed to the background, chords want it left to fuse into a single quality. Opposite instructions, and mixing them up is why chord transcription stalls.
+- [ ] [[From Ear Training Apps to Real Music]] — why app skill does not transfer, and the five exercises that bridge it.
+  - **Take away:** melody wants the arrangement pushed to the background; chords want it left to fuse into one quality.
+  - Opposite instructions; mixing them up is why chord transcription stalls.
 
 **The material**
 - The move that makes all of this work without perfect pitch: **[[EAR-C12 — Finding the key with no perfect pitch|sing the note that feels like the tonic, play any random note, judge what degree *that* is against what you sang, and back-calculate.]]**
@@ -162,7 +187,8 @@ Recognising what you're hearing by its **feeling against a tonic**, rather than 
 **The routine** — this is the homework. ~10 minutes, daily, not a reading block.
 - [ ] **Review** — unknown song: sing the tonic, play a random note, back-calculate the key, check against a tuner. Five songs.
 - [ ] **Daily routine** (~10 min) — one melody transcribed end to end by the five steps, logged with the degree you got wrong.
-- [ ] **Technique** (~10 min) — [[Steal Like a Bassist — Ear-Training from Known Melodies]] · bass or guitar. [[EAR-C13 — The five-step melody-by-ear process|The five steps]] run on a melody you can already sing cold, where the ear cannot be wrong — sing the root, sing the melody, then find it in the shape. Its stumbling block is the useful part: not every melody starts on degree 1.
+- [ ] **Technique** (~10 min) — [[Steal Like a Bassist — Ear-Training from Known Melodies]] · bass or guitar. [[EAR-C13 — The five-step melody-by-ear process|The five steps]] on a melody you can already sing cold: sing the root, sing the melody, find it in the shape.
+  - Stumbling block (the useful part): not every melody starts on degree 1.
 - [ ] **Test** — [[Course 09 — Lesson 5 Test]]
 
 ## Course final

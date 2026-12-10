@@ -62,7 +62,16 @@ Guitarists who skip it end up able to name intervals on paper and unable to find
 
 ## Related
 
-[[Drill Index]] · [[Intervals]] · [[FND-C05 — Interval inversion]] · [[FND-C06 — Interval quality names]] · [[FND-C07 — Letter distance decides the interval number]] · [[Guitar Positions]] · [[Full Scale Workout]] · [[Chord-Tone Soloing]] · [[Scale Degree Ear Training]] · [[Harmonic Ear Training]] (the ear-training/singing layer applied to this exact interval ladder)
+- [[Drill Index]]
+- [[Intervals]]
+- [[FND-C05 — Interval inversion]]
+- [[FND-C06 — Interval quality names]]
+- [[FND-C07 — Letter distance decides the interval number]]
+- [[Guitar Positions]]
+- [[Full Scale Workout]]
+- [[Chord-Tone Soloing]]
+- [[Scale Degree Ear Training]]
+- [[Harmonic Ear Training]] (the ear-training/singing layer applied to this exact interval ladder)
 
 ## From videos
 

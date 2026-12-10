@@ -36,11 +36,15 @@ Key: E♭ minor (natural/Aeolian) — the same handful of chords do double duty 
 
 **De La Soul rap verse:** Dm – Am – Gm – Am → **i – v – iv – v** (concert pitch: E♭m – B♭m – A♭m – B♭m)
 
-→ Everything here is **minor i–v–iv** in one order or another — a natural-minor loop with no raised leading tone anywhere, so that "v" never actually functions as a real dominant (it's a plain minor v, not a V7). Worth checking directly against the brief's hunch: this is **not** the axis progression or the I–vi–IV–V doo-wop loop — both are major-key devices built on a leading-tone V7, and this track never leaves E♭ natural minor. It reads more like a repeating modal loop, though at three chords deep it's a shade busier than the "static one/two-chord vamp" the vault's `modal-vamp` tag is defined around, so it's left untagged here rather than stretched to fit.
+- → Everything here is **minor i–v–iv** in one order or another — a natural-minor loop with no raised leading tone anywhere, so that "v" never actually functions as a real dominant (it's a plain minor v, not a V7).
+- Worth checking directly against the brief's hunch: this is **not** the axis progression or the I–vi–IV–V doo-wop loop — both are major-key devices built on a leading-tone V7, and this track never leaves E♭ natural minor.
+- It reads more like a repeating modal loop, though at three chords deep it's a shade busier than the "static one/two-chord vamp" the vault's `modal-vamp` tag is defined around, so it's left untagged here rather than stretched to fit.
 
 ## The riff: fretting and plucking as two independent systems
 
-The riff mixes open strings (0) with fretted notes (2nd and 3rd fret) — the beginner trap is **"finger syncing"**: matching plucking-hand finger choice to fretting-hand finger choice (fret-with-index → pluck-with-index, fret-with-middle → pluck-with-middle). Never do this — it's inflexible and collapses the moment a line needs to pluck the same note twice or fret with the ring/pinky, which happens constantly in real basslines. Treat the two hands as unrelated systems:
+- The riff mixes open strings (0) with fretted notes (2nd and 3rd fret) — the beginner trap is **"finger syncing"**: matching plucking-hand finger choice to fretting-hand finger choice (fret-with-index → pluck-with-index, fret-with-middle → pluck-with-middle).
+- Never do this — it's inflexible and collapses the moment a line needs to pluck the same note twice or fret with the ring/pinky, which happens constantly in real basslines.
+- Treat the two hands as unrelated systems:
 
 - **Fretting:** index on every 2nd-fret note, middle on every 3rd-fret note — `open, open, index, middle, middle, index, open, open, middle, index, middle, open`.
 - **Plucking:** straight alternating regardless of what the fretting hand is doing — `index, middle, index, middle, index, middle` for the full 12-note riff, twice through.
@@ -55,11 +59,17 @@ The riff's notes mix on-beat and off-beat hits — genuine syncopation, not a st
 
 ## Note length / muting
 
-Right notes + right rhythm still sounds wrong if the notes don't *end* on time — a held note has to be actively stopped (touch the string with the fretting hand or the plucking hand), it won't stop on its own. For this riff's rest on beat 4: release the fretting pressure on the last note before the rest, adding a safety mute if needed so the silence is actually silent. Full technique → [[Bass Note Muting Technique]].
+- Right notes + right rhythm still sounds wrong if the notes don't *end* on time — a held note has to be actively stopped (touch the string with the fretting hand or the plucking hand), it won't stop on its own.
+- For this riff's rest on beat 4: release the fretting pressure on the last note before the rest, adding a safety mute if needed so the silence is actually silent.
+- Full technique → [[Bass Note Muting Technique]].
 
 ## The slide
 
-Written with a scoop mark and no note leading into it — it's about the **destination**, not the starting fret. Slide up to the **7th fret**, starting a few frets below (a middle distance — one fret away reads as anticlimactic, the max distance is excessive). Use the **pinky** (least shifting required afterward). Press down for the full slide but **don't over-press** or the hand sticks partway through; keep your eyes on where you're going, not where you started. Full method → [[Bass Slide Technique]].
+- Written with a scoop mark and no note leading into it — it's about the **destination**, not the starting fret.
+- Slide up to the **7th fret**, starting a few frets below (a middle distance — one fret away reads as anticlimactic, the max distance is excessive).
+- Use the **pinky** (least shifting required afterward).
+- Press down for the full slide but **don't over-press** or the hand sticks partway through; keep your eyes on where you're going, not where you started.
+- Full method → [[Bass Slide Technique]].
 
 ## The bass solo
 
@@ -70,7 +80,9 @@ Short, and explicitly a synthesis of everything above rather than new material:
 
 ## Tuning
 
-The riff is in **E♭**. Retune only the **E string** down a half step to E♭ — this riff stays entirely on the E and A strings, so the D and G strings can be left standard. Confirmed by Gorillaz's own bassist Shay Adelican: *"the riff is E flat, so I detune my E string to E flat... yeah, the song is in E flat."*
+- The riff is in **E♭**.
+- Retune only the **E string** down a half step to E♭ — this riff stays entirely on the E and A strings, so the D and G strings can be left standard.
+- Confirmed by Gorillaz's own bassist Shay Adelican: *"the riff is E flat, so I detune my E string to E flat... yeah, the song is in E flat."*
 
 **Advanced variant (Shay's actual live approach):** rather than crossing from the low string to the A string the way BassBuzz teaches it to beginners, Shay plays the **entire** main riff on the single detuned low string — notes read fatter on the thicker string, and it means less retuning to manage on stage. BassBuzz teaches the cross-string version first because it's easier to learn, but flags the single-string version as the "cooler" thing to graduate to once the basic riff is solid.
 

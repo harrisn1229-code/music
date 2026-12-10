@@ -12,7 +12,9 @@ concepts: 16
 
 # Course 30 — Voicings & Comping
 
-Teaches what to do with a chord once you can spell it — which notes to keep, where to put them, when to strike them, and how to stay out of the way of whoever else is playing. It is the playing half of harmony, and it happens entirely on the instrument.
+Teaches what to do with a chord once you can spell it: which notes to keep, where to put them, when to strike them, and how to stay out of the way of whoever else is playing.
+
+The playing half of harmony; it happens entirely on the instrument.
 
 **What it assumes**
 
@@ -35,7 +37,8 @@ Teaches what to do with a chord once you can spell it — which notes to keep, w
 - Practically: sitting down with a chart and a guitar and getting through it, instead of getting through it by ear and hoping.
 
 > [!info] The gap this course closes
-> [[School Config]] created the VOI strand for a specific reason: *"CHD covers whether you can **spell** a chord and nothing covered whether you can **arrange and play** one — the actual guitar skill."* That reasoning was recorded on 2026-08-03 and no concepts were written against it. This is that gap closed. It is a playing course — every Apply item puts hands on an instrument.
+> [[School Config]] created the VOI strand for a specific reason: *"CHD covers whether you can **spell** a chord and nothing covered whether you can **arrange and play** one — the actual guitar skill."*
+> That gap was recorded 2026-08-03 with no concepts written; this course closes it. Every Apply item puts hands on an instrument.
 
 ## The lessons
 
@@ -59,11 +62,18 @@ Teaches what to do with a chord once you can spell it — which notes to keep, w
 > says so and refuses to guess. Do not try to reconstruct the voicing from it.
 
 **The material**
-- The idea the course rests on: [[VOI-C01 — Chord, voicing, shape|chord, voicing and shape are three different things]]. A **chord** is pitch content — C major is C-E-G in any order. A **voicing** is the specific order, spacing and register. A **shape** is one fingering that realises a voicing.
+- The idea the course rests on: [[VOI-C01 — Chord, voicing, shape|chord, voicing and shape are three different things]].
+  - **Chord**: pitch content. C major is C–E–G in any order.
+  - **Voicing**: the specific order, spacing and register.
+  - **Shape**: one fingering that realises a voicing.
 - Slide a shape up a fret and the voicing is unchanged while the chord changes. That is the proof they are separate.
 - Ch13 is the strongest case in the library for treating the voicing as harmony rather than decoration: the sonority everyone recognises is **an ensemble effect no single instrument can play**, built from a 12-string, a bass, an overdubbed piano and room bleed. Even the guitarist who played it did not think of it as a chord he was playing.
 - A 12-string is not a 6-string with the same notes — four courses tuned in octaves means a pitch nobody fingered is one of the most audible things in the sound. **Register and doubling are chord identity.**
-- Then the practical half: [[VOI-C02 — Which notes to drop: shell and rootless voicings|which notes you can drop]]. Guide tones first — 3rd and 7th define quality and function. Then the extension you want. Then the root, which the bass has. The 5th goes first unless it is altered.
+- Then the practical half: [[VOI-C02 — Which notes to drop: shell and rootless voicings|which notes you can drop]].
+  1. **Guide tones** first: 3rd and 7th define quality and function.
+  2. Then the extension you want.
+  3. Then the root, which the bass has.
+  - The 5th goes first unless it's altered.
 - **Shell** is root, 3rd, 7th. **Rootless** is 3rd, 7th, extensions. **Drop 2** moves the 2nd-highest note of a close voicing down an octave and is the workhorse; **drop 3** moves the 3rd-highest and spaces it wider.
 - And the one that is ambiguous on purpose: [[VOI-C03 — Quartal voicings: ambiguity on purpose|quartal voicings]] stack 4ths, so they state a set of notes without committing to a quality — which is why nothing in them wants to resolve anywhere.
 - One quartal grip reads as minor 11, sus4, 6/9 or major 13 depending only on which note the ear takes as the root. The fingers never move.
@@ -84,16 +94,24 @@ Teaches what to do with a chord once you can spell it — which notes to keep, w
 **Read**
 - [ ] [[Octave-Shift Voicing Discovery]] → *The method*, *Collision-resolution mechanic, generalized*
 - [ ] [[Major Triads Across the Fretboard (String-Group Inversions)]] → in full, it is a short note
-- [ ] [[Multifunctional Voicings]] → *The core mechanism*, *Three worked shapes, three functions each*
+- [ ] [[Multifunctional Voicings]] → *Devices 1–3 — one shape, several roles*
 
 **The material**
 - Three ways to end up with more voicings than you memorised, and none of them is a chord chart.
-- The first is generative: [[VOI-C04 — Octave shift, and the collision fix|move one note of a shape up or down an octave]] and see what you land on. If two notes collide on a string, move the **newly-colliding** note to its own nearest octave and cascade until every note has a string of its own.
-- That mechanic is what makes it terminate instead of dead-ending, and it is also the definition of open position: a close voicing becomes a spread one exactly by lifting an interior note an octave. Move the root of a close C major up and you get another close inversion; move the middle note up and you get the open 1-5-3.
+- The first is generative: [[VOI-C04 — Octave shift, and the collision fix|move one note of a shape up or down an octave]] and see what you land on.
+  - Two notes collide on a string? Move the **newly-colliding** note to its own nearest octave, and cascade until every note has its own string.
+  - That's what makes it terminate instead of dead-ending.
+- It's also the definition of **open position**: a close voicing becomes spread by lifting an interior note an octave.
+  - Move the root of a close C major up: another close inversion.
+  - Move the middle note up: the open **1–5–3**.
 - The second is inventory: [[VOI-C05 — One triad, every string group|one triad lives in twelve places]] — three inversions on each of four adjacent 3-string groups.
-- Because the guitar is tuned in fourths except between G and B, the two groups crossing that pair reuse the E-A-D / A-D-G shapes with every note **above** the pair a fret higher — **D-G-B shifts the top note, G-B-E the top two**. Twelve locations, not twelve grips.
+- The guitar is tuned in fourths except G–B, so the two groups crossing that pair reuse the E-A-D / A-D-G shapes with every note **above** the pair a fret higher.
+  - **D-G-B** shifts the top note; **G-B-E** the top two.
+  - Twelve locations, not twelve grips.
 - The payoff is not "more shapes to know". It is that you pick each chord by **proximity to the previous one** rather than defaulting to root position, which cuts hand travel, raises the tempo you can play cleanly, and sounds less generic.
-- The third is reinterpretation: [[VOI-C06 — One shape, several chords|one shape covers several chords]] depending on which chord tone you play it from. A min7♭5 or half-diminished grip played off the **♭7 of a dominant** reads as that dominant, altered; the same family off the **3rd** reads as a dominant 9.
+- The third is reinterpretation: [[VOI-C06 — One shape, several chords|one shape covers several chords]], depending on which chord tone you play it from.
+  - m7♭5 grip off the **♭7 of a dominant** → that dominant, altered.
+  - Same family off the **3rd** → a dominant 9.
 - That is the efficiency argument for the whole strand. You are not finding a grip for G7alt mid-tune — you are re-pointing one you already own.
 
 **Concepts**
@@ -118,8 +136,11 @@ Teaches what to do with a chord once you can spell it — which notes to keep, w
 - Find the note both chords share. Do not move it. Move everything else to the nearest available note of the next chord. Repeat through the progression. You never have to name the inversion you land on.
 - **The bass is the exception.** The lowest voice stays on each chord's actual root while the upper voices invert above it, because the ear reads the chord's identity from the bass. Voice-leading it too would smooth the motion and lose the harmony.
 - The test is audible: the same progression in strict root position throughout keeps every note and loses the character.
-- Then the rule turned into a generator: [[VOI-C08 — Spread triads, and one note per change|chain triads by thirds and move exactly one voice]]. A **spread** triad is a close triad with the middle note up an octave — 1-5-3, with a string skip and a wider, harp-like spacing.
-- Chain the diatonic triads a third at a time — I, iii, V, vii°, ii, IV, vi — moving one voice by a half or whole step at each change, always to the closest spread voicing of the next chord. Land it with a real cadence, V7 to I.
+- Then the rule turned into a generator: [[VOI-C08 — Spread triads, and one note per change|chain triads by thirds and move exactly one voice]].
+  - A **spread** triad is a close triad with the middle note up an octave: 1–5–3, a string skip, harp-like spacing.
+- Chain the diatonic triads a third at a time: I, iii, V, vii°, ii, IV, vi.
+  - Move one voice by a half or whole step at each change, to the closest spread voicing of the next chord.
+  - Land it with a real cadence, V7 to I.
 - **Coverage falls out as a side effect.** Because the closest-voicing rule forces a different inversion each time a quality recurs, the chain touches every diatonic triad of the key in every inversion without inversions ever being drilled separately.
 - Watch the terminology: "open position" here means spread spacing, not playing near the nut. Same words, unrelated meanings.
 
@@ -167,18 +188,22 @@ Teaches what to do with a chord once you can spell it — which notes to keep, w
 
 **Read**
 - [ ] [[Jazz Comping — Sharing the Role with Another Comping Instrument]] → in full
-- [ ] [[Layering Rhythm Guitar Parts with Triads]] → *The core idea*, *Why triads specifically*
+- [ ] [[Layering Rhythm Guitar Parts with Triads]] → *The three parts*
 - [ ] [[Bossa Nova Comping Pattern]] → skim, for the case where the guitar owns the groove
 
 **The material**
 - Two harmony instruments playing independently reads as clutter no matter how good each part is. So: [[VOI-C12 — Two comping instruments divide register and time|divide the role explicitly]].
-- **Assign it out loud at the top of the tune** — you comp the head, I comp the first solo, you take the second. That removes the guesswork rather than negotiating it live. Unrehearsed, the default is that piano is primary and the guitarist behaves like a horn player until cued.
+- **Assign it out loud at the top of the tune**: you comp the head, I comp the first solo, you take the second.
+  - That removes the guesswork instead of negotiating it live.
+  - Unrehearsed, the default is piano primary and the guitarist behaving like a horn player until cued.
 - **Comp in the holes.** When the soloist settles into a repeating motif, place your hits in the gaps it leaves rather than doubling it. By the second repetition you can hear where the holes will be.
 - **Track register and move opposite.** Soloist goes up, you comp lower. Going higher than the soloist is the more delicate move — it pulls attention off them — so it is used sparingly.
 - **Laying out is a real choice**, including for a whole tune. It also buys thinking time: leaving room lets the soloist define what is needed, so you come back in with something that fits.
 - The exception proves the rule. A Freddie Green straight-quarter-note part sits under a comping piano precisely because it has stopped being comping and become a second drummer — completely predictable, harmonically unassertive.
 - On a bossa the convention flips: the **guitar** owns the repeating groove and the piano answers it. Only one instrument carries the ostinato at a time.
-- Same problem, recorded instead of live: [[VOI-C13 — Layered rhythm parts stay small|stacked rhythm parts have to stay lean]]. Closed triads — three notes, no doublings — are small on purpose, which is what lets three of them sit on top of each other.
+- Same problem, recorded instead of live: [[VOI-C13 — Layered rhythm parts stay small|stacked rhythm parts have to stay lean]].
+  - Closed triads (three notes, no doublings) are small on purpose.
+  - That's what lets three of them sit on top of each other.
 - What separates the layers is **string group, neck position and tone**, not different material. One triad vocabulary relocated: a bed part low and arpeggiated, a backbeat part on the top three strings, a double-stop melody above.
 
 **Concepts**
@@ -194,7 +219,7 @@ Teaches what to do with a chord once you can spell it — which notes to keep, w
 
 **Read**
 - [ ] [[Reading and Interpreting a Jazz Lead Sheet]] → *The core method*, steps 1–5
-- [ ] [[Chord Melody Arranging]] → *The core idea*, *Physical execution: don't harmonize every note*
+- [ ] [[Chord Melody Arranging]] → *Live method*, *Playing it*
 - [ ] [[Guide-Tone Diads for Blues Rhythm Guitar]] → *The core shape*, *Drill*
 - [ ] [[Playing Chord Charts]] → the tool, worked as reading rather than as a drill
 
@@ -204,10 +229,15 @@ Teaches what to do with a chord once you can spell it — which notes to keep, w
 - **Use the form to predict.** In an AABA tune starting on the tonic, the last two bars of each A are a turnaround about ninety percent of the time. That is a chunk of the chart solved before it is read.
 - **Reduce to named devices.** A secondary ii-V into the IV chord is "the IV chord". A four-bar reset is "a turnaround". The point is recognising the same device in the *next* tune.
 - **The printed harmonisation is a starting point.** When a chord clashes with the melody, substituting is normal practice, not a liberty. Judge it against the melody, not the page.
-- Then playing melody and harmony at once: [[VOI-C15 — Renumber off the chord, not the key|read every melody note as a degree of the chord under it]], not of the parent key. The same pitch is "5 of C" under a C chord and "4 of D" a beat later under Dm.
-- Index your voicings by **which chord tone the melody note is and which string it lands on** — that is the lookup you need mid-arrangement, and it is why the shape transfers to any chord of that quality by sliding to the new root.
+- Then playing melody and harmony at once: [[VOI-C15 — Renumber off the chord, not the key|read every melody note as a degree of the chord under it]], not of the parent key.
+  - The same pitch is "5 of C" under a C chord and "4 of D" a beat later under Dm.
+- Index your voicings by **which chord tone the melody note is and which string it lands on**.
+  - That's the lookup you need mid-arrangement.
+  - It's why the shape transfers to any chord of that quality: slide to the new root.
 - **Do not harmonise every note.** Landing the melody note alone with one finger and adding the rest only sometimes is both physically easier and better sounding; the space reads as phrasing rather than a wall of block chords.
-- And the floor everything else is built on: [[VOI-C16 — Guide-tone diads: the minimum viable voicing|two notes, the 3rd and the ♭7]], state a dominant chord on their own. Change the 3rd and it flips major to minor; change the ♭7 and it stops being a dominant.
+- The floor everything else is built on: [[VOI-C16 — Guide-tone diads: the minimum viable voicing|two notes, the 3rd and the ♭7]], state a dominant chord on their own.
+  - Change the 3rd: major flips to minor.
+  - Change the ♭7: it stops being a dominant.
 - Through a blues in A the identical shape moves **down a half step for the IV and up a half step for the V**. One grip, the whole form. The rootless 9ths and 13ths are this pair with colour stacked on top.
 
 **Concepts**

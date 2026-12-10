@@ -19,7 +19,8 @@ briefed: backlog
 
 ## Synopsis
 
-A fast, heavily time-lapsed "weekly challenge" speedrun (Max Konyi, made in Studio One, from his Discord community's challenge series) constrained to writing entirely diatonically in **Dorian mode** — no notes outside the key — aimed at an uptempo, "proggy," jazzy-fusion feel (name-checks Weather Report as a reference). Lower spoken-commentary density than the other three videos in this batch (it's largely a live improvised build with short narrated fragments), but it still yields real, extractable content: a practical ear-based method for identifying Dorian by ear, a couple of concrete sound choices (a piano+Rhodes layered patch, a pad playing the whole mode as a drone/bed), a chords-with-no-bass-notes voicing choice, and a dramatic full-stop arrangement device around the drum fills.
+- A fast, heavily time-lapsed "weekly challenge" speedrun (Max Konyi, made in Studio One, from his Discord community's challenge series) constrained to writing entirely diatonically in **Dorian mode** — no notes outside the key — aimed at an uptempo, "proggy," jazzy-fusion feel (name-checks Weather Report as a reference).
+  - Lower spoken-commentary density than the other three videos in this batch (it's largely a live improvised build with short narrated fragments), but it still yields real, extractable content: a practical ear-based method for identifying Dorian by ear, a couple of concrete sound choices (a piano+Rhodes layered patch, a pad playing the whole mode as a drone/bed), a chords-with-no-bass-notes voicing choice, and a dramatic full-stop arrangement device around the drum fills.
 
 ## Techniques
 

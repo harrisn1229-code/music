@@ -9,11 +9,15 @@ tags: [chain, vocal, style, dijon]
 
 # Dijon Vocal Chain
 
-**Reference/vibe:** cracked, desperate, *performed* — a voice breaking up at the edges with the whole room bleeding in. The character is mostly capture, not plugins: omni mic in an untreated room, monitors blasting, take-one energy kept. What sounds like "processing" on Absolutely is largely **bleed** — the entire song coming back through the vocal mic ("It's literally just his voice… you're hearing the entire song coming through" — Tommy King).
+- **Reference/vibe:** cracked, desperate, *performed* — a voice breaking up at the edges with the whole room bleeding in.
+- The character is mostly capture, not plugins: omni mic in an untreated room, monitors blasting, take-one energy kept.
+- What sounds like "processing" on Absolutely is largely **bleed** — the entire song coming back through the vocal mic ("It's literally just his voice… you're hearing the entire song coming through" — Tommy King).
 **Signal source:** a raw, committed take. Comp *lightly* — imperfections are the genre.
 
 ## Step 1 — Record (this chain lives or dies here)
-- **Mic:** [[Neumann TLM 102]] in **omni** if available — otherwise back off the mic 1–3 ft in an untreated room. His album chain was an AKG 414 (omni) → Neve 1073 — yours: **UAD Neve 1073 (Unison)**, driven harder than a clean pop vocal (the 1073 pushed = the first distortion stage).
+- **Mic:**
+  - [[Neumann TLM 102]] in **omni** if available — otherwise back off the mic 1–3 ft in an untreated room.
+  - His album chain was an AKG 414 (omni) → Neve 1073 — yours: **UAD Neve 1073 (Unison)**, driven harder than a clean pop vocal (the 1073 pushed = the first distortion stage).
 - **Record with the speakers ON** (moderate, or one small speaker) — the bleed is the glue. Or the [[Shure SM57]] handheld with monitors up for the aggressive lane.
 - Sing it like a take, not a comp — punch full phrases, keep cracks, breaths, mic handling. No **UAD 1176LN** needed on the way in unless peaks are wild (2 dB max); **UAD Pultec EQP-1A** bypass.
 

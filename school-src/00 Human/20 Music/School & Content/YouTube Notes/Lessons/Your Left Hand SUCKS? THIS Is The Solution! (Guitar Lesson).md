@@ -22,7 +22,9 @@ A pinky-finger-control workout built around a stated practice philosophy — iso
 
 ## Techniques
 
-- **Diagnosed problem: "flying pinky."** After finishing a shape on one string and moving to the next, the pinky drifts away from the fretboard (traveling a real physical distance back in) rather than staying close — directly counterproductive to building speed, since it has to travel further each rep. Self-diagnosis method: film practice from an angle that shows the fretting hand clearly, to catch the drift visually.
+- **Diagnosed problem: "flying pinky."**
+  - After finishing a shape on one string and moving to the next, the pinky drifts away from the fretboard (traveling a real physical distance back in) rather than staying close — directly counterproductive to building speed, since it has to travel further each rep.
+  - Self-diagnosis method: film practice from an angle that shows the fretting hand clearly, to catch the drift visually.
 - **Core practice-design principle, stated directly as a favorite:** keep an exercise as small and minimal as possible at first, then add complexity in layers only once the base version is solid — rather than starting with the full hard version.
 - **Base exercise:** a 4-note A minor pattern (frets 5-7-8 on the low E string, 5-7 on the A string) picked slowly, moved chromatically up through all six strings, focused purely on keeping the pinky close to the fretboard rather than letting it drift after each string change.
 - **Layer 1 — add a hammer-on.** Only 2 picking strokes total per repeated shape (one per string); the rest of each string's notes are hammered — same chromatic movement across strings.

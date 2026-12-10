@@ -20,7 +20,8 @@ briefed: 2026-W31
 
 ## Synopsis
 
-A panning-as-mixing-tool lesson: rather than reaching for volume first, placing elements at different points across the stereo field is framed as one of the most important parts of a good mix — demonstrated by comparing a backing track with panning vs. summed to mono (narrower, more crowded, competes harder for space in the center). Covers a stereo-to-mono utility knob for quick centering/width checks, automating width narrower going into a chorus for a "wide reveal" payoff on the drop, and a personal rule of keeping low bass and kick centered regardless of how much panning is used elsewhere.
+- A panning-as-mixing-tool lesson: rather than reaching for volume first, placing elements at different points across the stereo field is framed as one of the most important parts of a good mix — demonstrated by comparing a backing track with panning vs. summed to mono (narrower, more crowded, competes harder for space in the center).
+  - Covers a stereo-to-mono utility knob for quick centering/width checks, automating width narrower going into a chorus for a "wide reveal" payoff on the drop, and a personal rule of keeping low bass and kick centered regardless of how much panning is used elsewhere.
 
 ## Techniques
 

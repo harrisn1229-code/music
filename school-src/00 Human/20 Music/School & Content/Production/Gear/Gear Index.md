@@ -10,7 +10,9 @@ swept: 2026-07-19
 
 # Gear Index
 
-Hardware companion to [[Plugin Index]] — every physical piece of the studio. Each item is a `type: gear` note that the manual-enrich sweep member upgrades with **Manual** (PDF in `Production/Manuals/`) and **Key Parameters** sections. Values are used-market ballparks (2026), mirrored in [[Assets]] for the finance system.
+- Hardware companion to [[Plugin Index]] — every physical piece of the studio.
+- Each item is a `type: gear` note that the manual-enrich sweep member upgrades with **Manual** (PDF in `Production/Manuals/`) and **Key Parameters** sections.
+- Values are used-market ballparks (2026), mirrored in [[Assets]] for the finance system.
 
 **Total ballpark value: ~$4,100–5,900** (midpoint ≈ $5,000)
 
@@ -58,7 +60,8 @@ Hardware companion to [[Plugin Index]] — every physical piece of the studio. E
 
 ## Open items
 
-- Bass amp — none owned; BassBuzz's beginner-amp group review recommends the **Fender Rumble 40** (~18 lb, 4-band EQ, bright/contour/vintage buttons, built-in drive, ~$150–200) as the clear winner over four other sub-$300 amps — see [[Bass Tone Chain Priority]] Link 8 and [[Best Beginner Bass Amp (Group Review)]]
+- Bass amp — none owned
+  - BassBuzz's beginner-amp group review recommends the **Fender Rumble 40** (~18 lb, 4-band EQ, bright/contour/vintage buttons, built-in drive, ~$150–200) as the clear winner over four other sub-$300 amps — see [[Bass Tone Chain Priority]] Link 8 and [[Best Beginner Bass Amp (Group Review)]]
 - Stratocaster — exact model (US premium ~2014, ~$1,700 new; likely American Deluxe — check headstock/neck plate)
 - Wah pedal — brand/model?
 - Blues Junior — what are the mods?

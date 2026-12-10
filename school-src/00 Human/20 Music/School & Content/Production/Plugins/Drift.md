@@ -35,7 +35,10 @@ Used as an instrument source; pair with Ableton's Saturator for extra harmonics 
 
 ## Techniques
 
-- **LFO Wander mode + Key-modulated rate for natural pitch drift** — set the modulation LFO to **Wander** mode and route it to Pitch so the pitch meanders instead of cycling on a fixed shape; then, in the Mod section, have **Key** (which note is being played) modulate the LFO's **Rate** — every note wanders at a slightly different speed instead of all notes drifting identically, a more natural/human result than one fixed Wander rate across the whole part. → [[Randomized Rack Design]] — dnksaus, [Expressive Chords Trick - Live 12.2](https://www.youtube.com/watch?v=lEUkcbhdDqo)
+- **LFO Wander mode + Key-modulated rate for natural pitch drift**
+  - Set the modulation LFO to **Wander** mode and route it to Pitch so the pitch meanders instead of cycling on a fixed shape
+  - Then, in the Mod section, have **Key** (which note is being played) modulate the LFO's **Rate** — every note wanders at a slightly different speed instead of all notes drifting identically, a more natural/human result than one fixed Wander rate across the whole part.
+  - → [[Randomized Rack Design]] — dnksaus, [Expressive Chords Trick - Live 12.2](https://www.youtube.com/watch?v=lEUkcbhdDqo)
 
 ## Used in my chains
 
@@ -50,7 +53,8 @@ An **instrument source** (not an FX slot) — the warm analog option for synthwa
 - 📄 [Live Instrument Reference — Drift](https://www.ableton.com/en/manual/live-instrument-reference/) (web-only, no per-device PDF — Live 12 manual chapter; Drift ships built into Live 12 Standard/Suite)
 
 **High-level points:**
-- Two-oscillator subtractive architecture, but Osc 1's **Shape** knob is the real sound-design engine — it morphs the waveform's harmonic content in real time (behavior differs per waveform) and is itself a modulation destination (Env1, Env2/Cyc, LFO, Key, Velocity, Modwheel, Pressure, Slide). Most Drift patches live or die on what's modulating Shape.
+- Two-oscillator subtractive architecture, but Osc 1's **Shape** knob is the real sound-design engine — it morphs the waveform's harmonic content in real time (behavior differs per waveform) and is itself a modulation destination (Env1, Env2/Cyc, LFO, Key, Velocity, Modwheel, Pressure, Slide).
+  - Most Drift patches live or die on what's modulating Shape.
 - The **Filter Type** toggle swaps the entire filter model, not just the slope: 12 dB is modeled on the **DFM-1** (softer, more musical self-oscillation), 24 dB is modeled on the **Cytomic MS2** (Moog-ladder-style, more aggressive) — choose for character, not just dB-per-octave.
 - **Env 2 doubles as a Cycling Envelope** (a looping envelope with Tilt/Hold/Rate/Ratio/Time/Sync controls) when toggled — Drift's answer to a second LFO with envelope-shaped, tempo-syncable control, useful for rhythmic filter or pitch movement.
 - The **Drift** slider (the plugin's namesake) desyncs each voice's pitch and filter cutoff slightly, emulating analog voice-to-voice inconsistency — this is what keeps thick unison patches from sounding digitally "perfect" and static, not a detune knob.

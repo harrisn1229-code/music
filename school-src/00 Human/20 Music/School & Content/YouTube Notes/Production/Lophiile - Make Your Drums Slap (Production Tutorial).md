@@ -21,7 +21,9 @@ briefed: backlog
 
 ## Synopsis
 
-Lophiile's first tutorial video: the quick moves he actually uses to make drums knock inside a busy loop. Nothing exotic — sample choice first, shorten hits for punch, a touch of saturation, surgical EQ on whistle frequencies, a limiter on the master *while producing*, transient shaping, group saturation so the drums "stick together," and the one everyone misses: turn everything that isn't drums DOWN. Short, dense, and maps almost 1:1 onto the vault's drum chains.
+- Lophiile's first tutorial video: the quick moves he actually uses to make drums knock inside a busy loop.
+  - Nothing exotic — sample choice first, shorten hits for punch, a touch of saturation, surgical EQ on whistle frequencies, a limiter on the master *while producing*, transient shaping, group saturation so the drums "stick together," and the one everyone misses: turn everything that isn't drums DOWN.
+  - Short, dense, and maps almost 1:1 onto the vault's drum chains.
 
 ## Techniques
 

@@ -18,7 +18,9 @@ tags: [yt-note, music, bass, technique, drill]
 
 ## Synopsis
 
-A play-along companion video (not a standalone lesson — BassBuzz explicitly points to a separate written lesson in the description for the full breakdown) built around three short daily drills: a fretting-hand finger-independence exercise using all four fingers, a plucking-hand exercise covering four plucking patterns plus an optional pinky finger-roll, and a two-hand muting exercise that alternates long/muted-short note lengths. Meant to be practiced along with the video daily rather than read once. Thin on new technique detail on its own — the value is the drill structure and count-along format, and the muting content restates the more detailed version already on [[Bass Note Muting Technique]].
+- A play-along companion video (not a standalone lesson — BassBuzz explicitly points to a separate written lesson in the description for the full breakdown) built around three short daily drills: a fretting-hand finger-independence exercise using all four fingers, a plucking-hand exercise covering four plucking patterns plus an optional pinky finger-roll, and a two-hand muting exercise that alternates long/muted-short note lengths.
+  - Meant to be practiced along with the video daily rather than read once.
+  - Thin on new technique detail on its own — the value is the drill structure and count-along format, and the muting content restates the more detailed version already on [[Bass Note Muting Technique]].
 
 ## Techniques
 

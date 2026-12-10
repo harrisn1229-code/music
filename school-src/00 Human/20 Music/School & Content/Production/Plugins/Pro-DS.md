@@ -36,10 +36,23 @@ Placed after the main vocal compressor and before final EQ, so it reacts to the 
 
 ## Techniques
 
-- **De-essing bookends a chain rather than sitting once mid-chain — a first pass to tame the raw take, a second pass at the very end after saturation/drive has had a chance to reintroduce sibilance.** On a wet/pre-reverbed lead vocal delivery: this plugin first (before drive/EQ/Soothe/dynamics), then again as the final stage after parallel compression — "a lot of taming, de-essing... and a bit of de-essing at the end." Separately, a bus-level safety-net instance on the lead vocal Group targets the 'ch'/'esses' consonant cluster specifically, one named parameter **set to 3.7** *(unit unconfirmed — threshold or range)* — a reminder that sibilance diagnosis should name the actual consonants (esses, ch, ts) rather than a generic "sibilance," since affricates sit in the same harsh-cluster problem zone. → [[De-essing]], [[James Blake Vocal Chain]] — Mix with the Masters, [[MSM Mixing James Blake's Vocals]]
-- **A full-master de-essing pass built on mid-side processing, run FIRST in the chain, before any EQ or dynamics.** Shelf + Bell filters, subtle attenuation only (no more than a few dB) — the M/S angle is the point: since the mid image usually carries more sibilance, mid-side processing means the mid gets attenuated more often than the side, giving both more accurate de-essing on the centered vocal/lead content *and* an incidental, subtle expansion of the side image's highs as a side effect. → [[De-essing]], [[Width and Stereo]], [[Master Chain]] — Sage Audio, [How to Master a Song Start to Finish](https://www.youtube.com/watch?v=aUygMNRx2yE)
-- **Mastering-stage de-essing — narrower and more careful than a mix-stage pass, and not always needed.** Sibilant energy at the mastering stage usually sits **5–8 kHz** (confirm by ear or on the spectrum — it varies by track), narrower than typical vocal-track de-essing ranges. Set the threshold carefully: too loose and the de-esser attenuates unrelated high-frequency content (cymbals, air) whenever it triggers, not just the sibilant. The correctness check is listening specifically for whether attenuation fires *with* the sibilant and nothing else — [[Multiband Compression]] is a valid substitute for a dedicated de-esser stage here (see [[Pro-MB]]). → [[De-essing]], [[Master Chain]] — Sage Audio, [Mastering Compression Settings](https://www.youtube.com/watch?v=YUn31aE9X_8)
-- **In the TRACKING chain, before the compressor** — his 2022 monitor chain runs EQ → Pro-DS (Male Wide Band preset, threshold to taste) → compressor → Pultec-style EQ; wideband + no lookahead = zero latency, safe while recording — Kenny Beats, [New Vocal Chain 2022](https://youtu.be/-SvBNOBWJ_8)
+- **De-essing bookends a chain rather than sitting once mid-chain — a first pass to tame the raw take, a second pass at the very end after saturation/drive has had a chance to reintroduce sibilance.**
+  - On a wet/pre-reverbed lead vocal delivery: this plugin first (before drive/EQ/Soothe/dynamics), then again as the final stage after parallel compression
+  - "a lot of taming, de-essing... and a bit of de-essing at the end." Separately, a bus-level safety-net instance on the lead vocal Group targets the 'ch'/'esses' consonant cluster specifically, one named parameter **set to 3.7** *(unit unconfirmed — threshold or range)*
+  - a reminder that sibilance diagnosis should name the actual consonants (esses, ch, ts) rather than a generic "sibilance," since affricates sit in the same harsh-cluster problem zone.
+  - → [[De-essing]], [[James Blake Vocal Chain]] — Mix with the Masters, [[MSM Mixing James Blake's Vocals]]
+- **A full-master de-essing pass built on mid-side processing, run FIRST in the chain, before any EQ or dynamics.**
+  - Shelf + Bell filters, subtle attenuation only (no more than a few dB)
+  - The M/S angle is the point: since the mid image usually carries more sibilance, mid-side processing means the mid gets attenuated more often than the side, giving both more accurate de-essing on the centered vocal/lead content *and* an incidental, subtle expansion of the side image's highs as a side effect.
+  - → [[De-essing]], [[Width and Stereo]], [[Master Chain]] — Sage Audio, [How to Master a Song Start to Finish](https://www.youtube.com/watch?v=aUygMNRx2yE)
+- **Mastering-stage de-essing — narrower and more careful than a mix-stage pass, and not always needed.**
+  - Sibilant energy at the mastering stage usually sits **5–8 kHz** (confirm by ear or on the spectrum — it varies by track), narrower than typical vocal-track de-essing ranges.
+  - Set the threshold carefully: too loose and the de-esser attenuates unrelated high-frequency content (cymbals, air) whenever it triggers, not just the sibilant.
+  - The correctness check is listening specifically for whether attenuation fires *with* the sibilant and nothing else — [[Multiband Compression]] is a valid substitute for a dedicated de-esser stage here (see [[Pro-MB]]).
+  - → [[De-essing]], [[Master Chain]] — Sage Audio, [Mastering Compression Settings](https://www.youtube.com/watch?v=YUn31aE9X_8)
+- **In the TRACKING chain, before the compressor**
+  - His 2022 monitor chain runs EQ → Pro-DS (Male Wide Band preset, threshold to taste) → compressor → Pultec-style EQ; wideband + no lookahead = zero latency, safe while recording
+  - — Kenny Beats, [New Vocal Chain 2022](https://youtu.be/-SvBNOBWJ_8)
 - **Stereo mode for group vocals** — set the stereo link to 0 so each side of a hard-panned stack de-esses independently — Disclosure, [You've Got To Let Go](https://youtu.be/1iRPvK1gaOI)
 - **Second, subtractive de-ess stage** after a boost-type de-esser (Gem Dopamine); note that manual S-by-S editing beats it once committed to a track — Disclosure, [Higher Than Ever Before](https://youtu.be/9XkHSronZck)
 
@@ -48,7 +61,9 @@ Placed after the main vocal compressor and before final EQ, so it reacts to the 
 - 📄 [[00 Human/20 Music/School & Content/Production/Manuals/Pro-DS.pdf|Local PDF]] · [Official manual](https://www.fabfilter.com/downloads/pdf/help/ffprods-manual.pdf)
 
 **High-level points:**
-- **Single Vocal** mode runs a highly intelligent detection algorithm trained to split sibilance from non-sibilance on one voice — in this mode Threshold can be dropped all the way to −∞ dB so *all* sibilance gets reduced by roughly the same amount (set by Range) rather than only the loudest peaks.
+- **Single Vocal**
+  - Mode runs a highly intelligent detection algorithm trained to split sibilance from non-sibilance on one voice
+  - In this mode Threshold can be dropped all the way to −∞ dB so *all* sibilance gets reduced by roughly the same amount (set by Range) rather than only the loudest peaks.
 - **Allround** mode triggers purely from the HP/LP frequency window + Threshold — built for de-essing full mixes/busses, not a single vocal's sibilance signature.
 - **Wide Band** lowers overall gain across the signal when sibilance is detected; **Split Band** only attenuates the high-frequency range above the trigger band, leaving low end completely untouched (and adds a touch of extra latency).
 - The high-pass/low-pass trigger sliders aren't just detection — in **Split Band + Allround** mode, that same frequency window doubles as a de-essing-based high-frequency limiter/brightener (compress the highs, then bring them back up with a shelf EQ afterward) — a mastering trick, not just vocal cleanup.

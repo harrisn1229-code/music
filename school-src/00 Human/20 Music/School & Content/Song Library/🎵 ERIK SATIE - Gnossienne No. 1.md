@@ -46,7 +46,9 @@ The whole piece lives on just three minor chords — **Fm (i), B♭m (iv), Cm (v
 
 
 ## Production & Arrangement
-Erik Satie's proto-ambient piano — **sparse, modal, and harmonically unresolved**. Satie stripped Romantic drama away: slow tempo, lots of space, gentle dissonances that hang without resolving (he pioneered the idea of music as atmosphere — 'furniture music,' a century before ambient). The **Gnossiennes** famously have **no bar lines or time signatures** and quirky written directions; the **Gymnopédies** are gentle 3/4 melancholies over a rocking left-hand ostinato.
+- Erik Satie's proto-ambient piano — **sparse, modal, and harmonically unresolved**.
+- Satie stripped Romantic drama away: slow tempo, lots of space, gentle dissonances that hang without resolving (he pioneered the idea of music as atmosphere — 'furniture music,' a century before ambient).
+- The **Gnossiennes** famously have **no bar lines or time signatures** and quirky written directions; the **Gymnopédies** are gentle 3/4 melancholies over a rocking left-hand ostinato.
 
 - **Gnossienne No. 1** — free-time (no bar lines), an exotic/modal minor melody over a steady left-hand vamp; hypnotic and unresolved.
 

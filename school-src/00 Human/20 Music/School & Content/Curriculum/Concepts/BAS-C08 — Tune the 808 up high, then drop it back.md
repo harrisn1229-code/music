@@ -12,11 +12,22 @@ lesson: 3
 **Q.** How do you tune an 808, and how do you get slides on an audio 808?
 
 > [!question]- Answer
-> **Pitch it up an octave or more to hear the note centre, tune it there, then return it to the sub register.** Never guess at pitch down at 40 Hz. **Slides on audio 808s:** pitch to the note with warp **off** (a clean stretch), then set warp mode to **Tones** — best for bass — and draw the slides with the clip's transposition envelope. Easier than MIDI slides. Grace notes clicked in just before a target read as bends when no wheel is handy.
+> **Tuning:** pitch it up an octave or more to hear the note centre, tune it there, then return it to the sub register. Never guess at pitch down at 40 Hz.
+>
+> **Slides on an audio 808:**
+>
+> 1. Pitch to the note with warp **off** (a clean stretch).
+>
+> 2. Set warp mode to **Tones** (best for bass).
+>
+> 3. Draw the slides with the clip's transposition envelope — easier than MIDI slides.
+>
+> Grace notes clicked in just before a target read as bends when no wheel is handy.
 
 ## Why it matters
 
-Sub-register pitch is genuinely inaudible as pitch on most systems, so the ear can't do this job in place. It's also the same principle as tuning the kick — a low end on the wrong note fights the song.
+- Sub-register pitch is inaudible as pitch on most systems, so the ear can't tune it in place.
+- Same principle as tuning the kick: a low end on the wrong note fights the song.
 
 ## Drill
 

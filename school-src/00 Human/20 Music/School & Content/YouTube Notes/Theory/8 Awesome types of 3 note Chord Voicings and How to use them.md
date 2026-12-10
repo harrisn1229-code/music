@@ -18,7 +18,8 @@ tags: [yt-note, music, guitar, chords, voicings, jazz]
 
 ## Synopsis
 
-Jens Larsen demonstrates 8 categories of 3-note jazz voicings by playing one full chorus of comping over "Solar," explaining each voicing type as it occurs. Most of the underlying theory (shell voicings, upper-structure triads, quartal harmony, drop-voicing-style extension swaps) is already deeply covered in this vault via other sources — the value here is mainly the worked "Solar" example threading them together and two specific mechanics not previously documented: an incomplete **1-5-7 shell voicing** (no 3rd) used strictly as an upper structure, and **triad inversions as free extra voicings** once one triad-substitution works for a chord.
+- Jens Larsen demonstrates 8 categories of 3-note jazz voicings by playing one full chorus of comping over "Solar," explaining each voicing type as it occurs.
+  - Most of the underlying theory (shell voicings, upper-structure triads, quartal harmony, drop-voicing-style extension swaps) is already deeply covered in this vault via other sources — the value here is mainly the worked "Solar" example threading them together and two specific mechanics not previously documented: an incomplete **1-5-7 shell voicing** (no 3rd) used strictly as an upper structure, and **triad inversions as free extra voicings** once one triad-substitution works for a chord.
 
 ## What's taught
 

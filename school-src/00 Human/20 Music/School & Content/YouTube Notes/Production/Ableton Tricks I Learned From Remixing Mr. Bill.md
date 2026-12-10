@@ -19,7 +19,9 @@ tags: [yt-note, music, production, remix, sound-design, harmony, dubstep, serum,
 
 ## Synopsis
 
-Underbelly walks through a real remix (Mr. Bill & Scope's "2020") end to end, framed around two core remix strategies: amplifying an idea that was only sparingly present in the original, and re-harmonizing the original's melodies with new chords/basslines. Dense with concrete sound design — a Serum "gun bass" percussive-kick trick via Envelope-to-Master-Tuning (credited to producer Eli derp), Operator wobble chords built from a plain sine wave plus LFO and Auto Pan modulation, dub-echo and late hi-hat placement on the drums, a power-chord re-voicing move for a harder dubstep-appropriate sound, and a genuinely clever use of Spectral Resonator's MIDI input to re-harmonize an *existing* melodic part rather than rewriting it. Closes with a bass glitch-fill warp technique and a Chord-MIDI-effect trick for turning a one-note synth patch into a full chord layer.
+- Underbelly walks through a real remix (Mr. Bill & Scope's "2020") end to end, framed around two core remix strategies: amplifying an idea that was only sparingly present in the original, and re-harmonizing the original's melodies with new chords/basslines.
+  - Dense with concrete sound design — a Serum "gun bass" percussive-kick trick via Envelope-to-Master-Tuning (credited to producer Eli derp), Operator wobble chords built from a plain sine wave plus LFO and Auto Pan modulation, dub-echo and late hi-hat placement on the drums, a power-chord re-voicing move for a harder dubstep-appropriate sound, and a genuinely clever use of Spectral Resonator's MIDI input to re-harmonize an *existing* melodic part rather than rewriting it.
+  - Closes with a bass glitch-fill warp technique and a Chord-MIDI-effect trick for turning a one-note synth patch into a full chord layer.
 
 ## Techniques
 

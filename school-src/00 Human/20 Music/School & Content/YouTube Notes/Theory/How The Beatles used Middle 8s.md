@@ -31,7 +31,8 @@ Defines "middle eight" via 10 Beatles songs, tracing the term back to 32-bar AAB
 
 ## Routed to
 
-- [[Musical Form]] — added a `## From videos` entry on AABA/middle-eight form as used and distorted across 10 Beatles songs (irregular A-section lengths, the middle eight as a key/mode-change zone, AABA sections dropped entirely, AABA nested inside a larger form). Note: this is the AABA shape, not the ABAC/16+16 shape [[32-Bar Song Form]] documents (that page is explicitly the *other* 32-bar layout) — [[Rhythm Changes]] is the closer existing AABA-family note but is scoped to that one specific chord-changes vehicle rather than general pop-song AABA form, so this video's content was kept on [[Musical Form]] rather than forced into either.
+- [[Musical Form]] — added a `## From videos` entry on AABA/middle-eight form as used and distorted across 10 Beatles songs (irregular A-section lengths, the middle eight as a key/mode-change zone, AABA sections dropped entirely, AABA nested inside a larger form).
+  - Note: this is the AABA shape, not the ABAC/16+16 shape [[32-Bar Song Form]] documents (that page is explicitly the *other* 32-bar layout) — [[Rhythm Changes]] is the closer existing AABA-family note but is scoped to that one specific chord-changes vehicle rather than general pop-song AABA form, so this video's content was kept on [[Musical Form]] rather than forced into either.
 
 ## Source
 

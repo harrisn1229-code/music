@@ -22,7 +22,10 @@ Part of Bennett's recurring sampling series (distinct from the melodic "rip-off"
 
 ## Techniques
 
-- **Case catalog** (source → sampling song): The Chi-Lites' "Are You My Woman" (1970) horn riff → Beyoncé & Jay-Z's "Crazy in Love" (2003). Andy Williams' "Can't Get Used to Losing You" (1963) → Beyoncé's "Hold Up" (2016). Stevie Nicks' "Edge of Seventeen" (1982) chugging eighth-note guitar part → Destiny's Child's "Bootylicious" (2001). Kool & the Gang's 1974 instrumental → Will Smith's "Summertime" (1991, as the Fresh Prince).
+- **Case catalog** (source → sampling song): The Chi-Lites' "Are You My Woman" (1970) horn riff → Beyoncé & Jay-Z's "Crazy in Love" (2003).
+  - Andy Williams' "Can't Get Used to Losing You" (1963) → Beyoncé's "Hold Up" (2016).
+  - Stevie Nicks' "Edge of Seventeen" (1982) chugging eighth-note guitar part → Destiny's Child's "Bootylicious" (2001).
+  - Kool & the Gang's 1974 instrumental → Will Smith's "Summertime" (1991, as the Fresh Prince).
 - **Pattern across the case studies**: a rhythmic or instrumental hook (horns, guitar ostinato, groove) gets lifted more often than a melody — distinct from the "rip-off" series, where it's usually a vocal melody or chord progression being echoed rather than a literal audio sample.
 
 ## Routed to

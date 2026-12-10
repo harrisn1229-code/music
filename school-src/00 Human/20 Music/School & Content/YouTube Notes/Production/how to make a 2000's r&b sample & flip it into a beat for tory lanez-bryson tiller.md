@@ -19,7 +19,11 @@ briefed: backlog
 
 ## Synopsis
 
-loner builds a from-scratch sample deliberately styled on the **2000s R&B era** — reference tracks named on-screen are Ne-Yo's "So Sick" and T-Pain/Chris Brown's "Best Love Song" — then flips the finished sample into a modern-day R&B trap beat. The sample half stacks four elements around a simple piano bed: the piano itself (Kontakt's "Gentleman" patch, A-minor/all-white-keys chords for instant melodicism), an Analog Lab counter-melody lead, a chopped Splice string loop, and a full lead-plus-harmony vocal. The video's clearest stated principle is genre-appropriate restraint: unlike loner's usual vintage/tape-heavy treatment, this era "isn't too vintage" (2000s, not decades removed), so no tape/wear effects are added anywhere in the sample — the vocal and piano stay comparatively clean. The second half flips the finished sample into a modern beat: run it through a fresh lo-fi EQ/reverb/time-stretch pass to push it further back and distant, then build a drum pattern around it (snap, rim shot, a small hi-hat roll, and a second "short and stabby" bass layered in as a switch-up). Runs a tight, no-filler 9:25 and packs concrete settings for nearly every stage.
+- loner builds a from-scratch sample deliberately styled on the **2000s R&B era** — reference tracks named on-screen are Ne-Yo's "So Sick" and T-Pain/Chris Brown's "Best Love Song" — then flips the finished sample into a modern-day R&B trap beat.
+  - The sample half stacks four elements around a simple piano bed: the piano itself (Kontakt's "Gentleman" patch, A-minor/all-white-keys chords for instant melodicism), an Analog Lab counter-melody lead, a chopped Splice string loop, and a full lead-plus-harmony vocal.
+  - The video's clearest stated principle is genre-appropriate restraint: unlike loner's usual vintage/tape-heavy treatment, this era "isn't too vintage" (2000s, not decades removed), so no tape/wear effects are added anywhere in the sample — the vocal and piano stay comparatively clean.
+  - The second half flips the finished sample into a modern beat: run it through a fresh lo-fi EQ/reverb/time-stretch pass to push it further back and distant, then build a drum pattern around it (snap, rim shot, a small hi-hat roll, and a second "short and stabby" bass layered in as a switch-up).
+  - Runs a tight, no-filler 9:25 and packs concrete settings for nearly every stage.
 
 ## Techniques
 

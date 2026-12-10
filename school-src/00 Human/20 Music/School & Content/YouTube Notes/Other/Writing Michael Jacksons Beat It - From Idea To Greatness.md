@@ -18,7 +18,9 @@ tags: [yt-note, music, history, michael-jackson, songwriting]
 
 ## Synopsis
 
-Matt Forger on the origin of "Beat It": Quincy Jones kept asking for "a My Sharona" — meaning that song's crossover pop-rock energy and intensity, not its content — and Jackson interpreted the brief as a feeling to hit rather than a template to copy, landing on an edgier, angrier vocal quite unlike the reference. The conversation then turns to Jackson's own account of his songwriting process: consciously setting a creative goal, deliberately not over-rehearsing it, and trusting the idea to arrive on its own — the same self-conditioning method he used before writing "Billie Jean" ("I have to write a song with a driving, hooky bassline"). Quincy Jones's parallel rule: capture a spontaneous idea the instant it strikes, because the window is fragile.
+- Matt Forger on the origin of "Beat It": Quincy Jones kept asking for "a My Sharona" — meaning that song's crossover pop-rock energy and intensity, not its content — and Jackson interpreted the brief as a feeling to hit rather than a template to copy, landing on an edgier, angrier vocal quite unlike the reference.
+  - The conversation then turns to Jackson's own account of his songwriting process: consciously setting a creative goal, deliberately not over-rehearsing it, and trusting the idea to arrive on its own — the same self-conditioning method he used before writing "Billie Jean" ("I have to write a song with a driving, hooky bassline").
+  - Quincy Jones's parallel rule: capture a spontaneous idea the instant it strikes, because the window is fragile.
 
 ## What's taught
 

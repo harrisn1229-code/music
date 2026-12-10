@@ -119,5 +119,7 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q9.** **The system has no honest name for it — quartal harmony does not fit the tertian convention**
 > *Rubric (5):* says quartal harmony falls outside the tertian naming system (2) · notes that standard symbols tend to mislabel it, usually as sus4 (1) · concludes that chord names describe harmony built in thirds specifically, so a name is a construct rather than a natural category (2)
-> Every symbol in the system encodes a distance from a stack of thirds — that is what "sus", "add", "♭5" and "13" all measure against. A stack of 4ths has no such reference point, so the nearest available symbol is a lie of convenience: sus4 says "a third was replaced", and nothing was. The useful conclusion is not that the system is broken but that it has a domain. Harmony exists whether or not a stack has an agreed label, and knowing where the labelling stops is what stops you hunting for a symbol that was never going to exist.
+> **Every symbol measures a distance from a stack of thirds:** "sus", "add", "♭5", "13".
+> **A stack of 4ths** has no such reference, so the nearest symbol is a lie of convenience: sus4 says a third was replaced, and nothing was.
+> **Conclusion:** the system has a domain, not a flaw. Harmony exists without an agreed label, and knowing where labelling stops saves you hunting for a symbol that never existed.
 ## ✅ End of test

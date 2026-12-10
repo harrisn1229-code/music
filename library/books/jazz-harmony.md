@@ -8,7 +8,7 @@ class: "10"
 
 Jazz is not a separate kind of harmony. It is an idiom, a shared vocabulary built on top of the grammar you already have: chord function, the sevenths and extensions of the chord-vocabulary course, and the voicing habits of the comping course. This book takes that grammar and shows what jazz does with it. It begins with four ideas the whole subject runs on, the seventh chord as the baseline, the ii–V–I as the basic sentence, the 3rd and 7th as the notes that carry a chord, and substitution as an engine with rules. It then moves on to the things those ideas make possible: turnarounds, standard forms, passing chords, reharmonisation, modal playing and the melodic devices of bebop.
 
-It assumes you can spell a seventh chord and name the tonic, subdominant and dominant functions without hesitating. You cannot substitute a chord you cannot spell, and the phrase "shares the same function" is only a usable rule if you know what the functions are. Nothing else is assumed. Every progression is shown in letter names, usually in C, so you can play it as you read.
+It assumes you can spell a seventh chord and name the tonic, predominant and dominant functions without hesitating. You cannot substitute a chord you cannot spell, and the phrase "shares the same function" is only a usable rule if you know what the functions are. Nothing else is assumed. Every progression is shown in letter names, usually in C, so you can play it as you read.
 
 Jazz is a language, so the method is the same as for any language: meet the pieces in context until you recognise them without translating. Read a chapter at the keyboard or with a guitar to hand, and play every progression as you meet it, because most of what follows is a claim about how something sounds. Many of the devices here are also useful far outside jazz. Loops, vamps, hooks and arrangements run into the same problems jazz solved, and where a device transfers, the chapter says so. Where it does not, the chapter says that too.
 
@@ -38,7 +38,7 @@ The basic unit of jazz is the ii–V–I. In C major it is **Dm7 – G7 – Cmaj
 
 | Chord | Spelling | Function |
 |---|---|---|
-| Dm7 | D F A C | subdominant, the setup |
+| Dm7 | D F A C | predominant (PD), the setup |
 | G7 | G B D F | dominant, the tension |
 | Cmaj7 | C E G B | tonic, the resolution |
 
@@ -191,7 +191,9 @@ It also needs far less chord than it looks. **Any major triad a semitone above t
 
 The same ♭II chord resolving to I can be two different devices, and the tell is how you arrive. Drop into it chromatically, with the roots stepping down a semitone at a time (`Dm7 → D♭7 → Cmaj7`), and it is a tritone substitution, standing in for a dominant that never appears. Come to it from ♭VI by descending fifths on the flat side (♭III → ♭VI → ♭II) and it is a borrowed chord forming a Phrygian cadence. The audible difference is whether the roots move chromatically or by fifths on the way in.
 
-Either way the ♭II–I resolution sounds complete, although no dominant is involved. The reason is that every note of a major triad on ♭II falls a semitone into a note of the tonic triad. In C, D♭ F A♭ becomes C E G: ♭2̂ falls to 1̂, 4̂ to 3̂, and ♭6̂ to 5̂. That is three simultaneous semitone resolutions, with no tritone and no leading tone, a strong cadence built by a completely different mechanism from the V–I tritone resolution. It also sharpens the ear test: a half-step bass drop that is not one of the diatonic landmarks is very often a flat-five substitute arriving at the end of a chromatic run. And ♭II going to V rather than to I is a third thing again, the Neapolitan sixth.
+Either way the ♭II–I resolution sounds complete, although no dominant is involved. The reason is that every note of a major triad on ♭II falls a semitone into a note of the tonic triad. In C, D♭ F A♭ becomes C E G: ♭2̂ falls to 1̂, 4̂ to 3̂, and ♭6̂ to 5̂.
+
+That is three simultaneous semitone resolutions, with no tritone and no leading tone, a strong cadence built by a completely different mechanism from the V–I tritone resolution. It also sharpens the ear test: a half-step bass drop that is not one of the diatonic landmarks is very often a flat-five substitute arriving at the end of a chromatic run. And ♭II going to V rather than to I is a third thing again, the Neapolitan sixth.
 
 > **Try it.** Play ♭II–I twice with identical voicings: once approached chromatically from ii, once from ♭VI. Try to name which is which by the bass motion alone.
 
@@ -259,7 +261,7 @@ Rhythm Changes is the harmony of one of the most-used forms in jazz: 32 bars in 
 | B♭  B♭7 | E♭  E♭m6 | B♭/F G7 | Cm7  F7  |
 ```
 
-Bars 1 to 4 are I–vi–ii–V twice: a turnaround, looped, and nothing else. Bars 5 to 8 answer it by going to the subdominant and back: I → I7 → IV → iv → I → V/ii → ii → V. The E♭ to E♭m6 is a borrowed iv, and it is the moment the section actually goes somewhere.
+Bars 1 to 4 are I–vi–ii–V twice: a turnaround, looped, and nothing else. Bars 5 to 8 answer it by going to the IV side and back: I → I7 → IV → iv → I → V/ii → ii → V. The E♭ to E♭m6 is a borrowed iv, and it is the moment the section actually goes somewhere.
 
 This is a masterclass in loop writing. Four bars of a static loop do not get boring, because four bars of real harmonic movement answer them. That question-and-answer structure inside one eight-bar unit is directly transferable to a verse, and it answers the old puzzle of why a four-bar loop that is fine on its own gets tiring over sixteen bars: it was never given anything to answer it. The form is also a playground for the previous chapter's substitutions: tritone subs on the bridge dominants, an interpolated ii before every dominant, diminished passing chords in the A section.
 
@@ -277,13 +279,17 @@ Four dominants, two bars each, each resolving down a fifth into the next: D7 →
 
 What makes it feel like a new section is not a key change, a tempo change or new instrumentation. It is a switch from diatonic and busy to chromatic and slow. The harmonic rhythm drops from two chords per bar in the A sections to one chord per two bars, a fourfold slowdown, and that alone reads as a different section. Contrast does not require new material. Halve the harmonic rhythm, leave everything else alone, and the section changes; this is the cheapest bridge available in production.
 
-The off-the-shelf cousin is the **Montgomery-Ward bridge**, I7 – IV7 – II7 – V7, in C: `C7 – F7 – D7 – G7`, two bars each. Tin Pan Alley writers reached for it when they had two A sections and needed eight contrasting bars. Every chord is a dominant 7, so none of them functions as a stable tonic; even C7 leans towards F. Three of the four root moves are fifths, and the IV → II is the seam. Only the V7 is diatonic; I7, IV7 and II7 each bring in one note from outside the key (in C: B♭, E♭ and F♯). A common dressing-up inserts ii–V pairs into the last half. The diatonic softening I – IV – ii7 – V7 loses the F♯ and most of the character: smoother and more neo-soul, but a different progression emotionally. Outside jazz the form is rare as a loop and common as a lift, the same move behind much pre-chorus writing that needs to raise the temperature before a chorus without changing key.
+The off-the-shelf cousin is the **Montgomery-Ward bridge**, I7 – IV7 – II7 – V7, in C: `C7 – F7 – D7 – G7`, two bars each. Tin Pan Alley writers reached for it when they had two A sections and needed eight contrasting bars. Every chord is a dominant 7, so none of them functions as a stable tonic; even C7 leans towards F. Three of the four root moves are fifths, and the IV → II is the seam.
+
+Only the V7 is diatonic; I7, IV7 and II7 each bring in one note from outside the key (in C: B♭, E♭ and F♯). A common dressing-up inserts ii–V pairs into the last half. The diatonic softening I – IV – ii7 – V7 loses the F♯ and most of the character: smoother and more neo-soul, but a different progression emotionally. Outside jazz the form is rare as a loop and common as a lift, the same move behind much pre-chorus writing that needs to raise the temperature before a chorus without changing key.
 
 > **Try it.** Take a busy eight-bar section of your own and rewrite it with the harmonic rhythm halved and then halved again, changing nothing else. Decide at which point it stops sounding like the same section.
 
 ### Standard forms put devices in predictable slots
 
-Two containers cover most of the 32-bar repertoire. **AABA** is four 8-bar sections, the same A three times around a contrasting bridge, as in Rhythm Changes. **16+16** is two 16-bar halves, the second repeating most of the first with a different ending. The first chord of each half is usually, though not always, the tonic. The first half must not resolve to I. It has to reach V, or a V-substitute, so the second half has somewhere to launch from; the second half's ending is the tune's real cadence. A looser variant, 8+8, reads more like one 8-bar phrase followed by a contrasting one, and it tends to skip some of the usual devices, usually because the melody in that phrase is itself static. The lesson there is to learn the melody alongside the harmony.
+Two containers cover most of the 32-bar repertoire. **AABA** is four 8-bar sections, the same A three times around a contrasting bridge, as in Rhythm Changes. **16+16** is two 16-bar halves, the second repeating most of the first with a different ending. The first chord of each half is usually, though not always, the tonic. The first half must not resolve to I.
+
+It has to reach V, or a V-substitute, so the second half has somewhere to launch from; the second half's ending is the tune's real cadence. A looser variant, 8+8, reads more like one 8-bar phrase followed by a contrasting one, and it tends to skip some of the usual devices, usually because the melody in that phrase is itself static. The lesson there is to learn the melody alongside the harmony.
 
 The point of knowing the form is not to memorise any one chart. Unrelated standards by different composers keep reusing the same device in the same *position*. In a 16+16 tune:
 
@@ -429,7 +435,9 @@ Land on it and the mode is established; avoid it and the music collapses into pl
 
 A related situation is a short vamp of several different chords that are not functionally connected to each other, each held long enough to feel like its own local centre. Instead of hunting for one key that explains the whole progression, treat each chord as a small **island** with its own scale, chosen independently. It is the same rule as before applied in miniature: commit to each chord's own material and do not chase a global key.
 
-If an island chord does not sit in any obvious key, one private device helps: invent a small fragment of functional harmony between two adjacent chords, hearing the move "as if" it were a ii–V or a IV → iv in some key that does not actually govern the rest, purely to have a reference for scale choice and target notes. This is never claimed as the real analysis, only a usable one, and it works on genuinely non-functional tunes as well as on your own vamps. Two supporting devices help the islands cohere. Place any scale shift on a weak bar if the aim is to obscure the centre rather than clarify it. And a single voicing shape moved in parallel across the different roots can be the real thread holding otherwise unrelated chords together.
+If an island chord does not sit in any obvious key, one private device helps: invent a small fragment of functional harmony between two adjacent chords, hearing the move "as if" it were a ii–V or a IV → iv in some key that does not actually govern the rest, purely to have a reference for scale choice and target notes.
+
+This is never claimed as the real analysis, only a usable one, and it works on genuinely non-functional tunes as well as on your own vamps. Two supporting devices help the islands cohere. Place any scale shift on a weak bar if the aim is to obscure the centre rather than clarify it. And a single voicing shape moved in parallel across the different roots can be the real thread holding otherwise unrelated chords together.
 
 ### Quartal voicings
 
@@ -476,7 +484,9 @@ K:C
 g ^f =f e d c B A | G8 |
 ```
 
-On the four beats of the bar the notes that fall on the beat are G, F, D and B, the four chord tones of G7. Without the F♯, the plain scale run down in the same way would put G, E, C and A on the beats, and only the root is a chord tone. The rule generalises: the extra note goes wherever it makes chord tones fall on strong beats. If your line's chord tones are already landing on the beat, you do not need one. It reframes a scale as a rhythmic object rather than a pitch collection, which is the useful half. Its transfer is to basslines, where the added eighth is what lets a walking-ish line land its chord tones on the beat rather than drifting off it.
+On the four beats of the bar the notes that fall on the beat are G, F, D and B, the four chord tones of G7. Without the F♯, the plain scale run down in the same way would put G, E, C and A on the beats, and only the root is a chord tone. The rule generalises: the extra note goes wherever it makes chord tones fall on strong beats.
+
+If your line's chord tones are already landing on the beat, you do not need one. It reframes a scale as a rhythmic object rather than a pitch collection, which is the useful half. Its transfer is to basslines, where the added eighth is what lets a walking-ish line land its chord tones on the beat rather than drifting off it.
 
 > **Try it.** Write a one-bar eighth-note run on a seven-note scale and mark where the chord tones land. Add the passing tone and mark them again.
 

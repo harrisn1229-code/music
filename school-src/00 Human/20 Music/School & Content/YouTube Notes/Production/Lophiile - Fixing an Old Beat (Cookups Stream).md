@@ -25,7 +25,10 @@ Stream segment where lophiile reopens an old beat that "isn't quite there" and s
 
 ## Techniques
 
-- **Isolate what you hate — name it before you fix it.** "It's good to really isolate the sh* you don't like... let's figure out what the f* it means." He drills from "the intro kills me" to "this picky sound, it sounds so Omnisphere" — then acts on THAT. Diagnosis beats vibes. → [[Referencing and Translation]], /mix-check
+- **Isolate what you hate — name it before you fix it.**
+  - "It's good to really isolate the sh* you don't like... let's figure out what the f* it means."
+  - He drills from "the intro kills me" to "this picky sound, it sounds so Omnisphere" — then acts on THAT.
+  - Diagnosis beats vibes. → [[Referencing and Translation]], /mix-check
 - **Change the SOUND before changing the PART.** "Before we f* with the part, let's just change the sound and see how far we get." Half the time a part you hate is a patch you hate. → [[Sound Selection Guide]]
 - **Don't hate your past self** — the weird bit-reduction he found on a layer annoyed him, but "you get cool sh* by experimenting... you can't hate yourself for that." Salvage the experiments (he kept the weird chord-morph part *for a later section*). → [[Arrangement and Song Form]]
 - **Re-audition old parts in new roles** — the part he hated as an intro worked as a breakdown later in the song; sections aren't fixed to their original slot.

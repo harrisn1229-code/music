@@ -33,7 +33,8 @@ The read-through reference for the whole production system built 2026-07-12: wha
 
 ## 2. The workflow (every source, same discipline)
 
-**Step 1 — Record (UAD Console):** Unison preamp (**UAD Neve 1073** default; **UAD UA 610-B** for rounder tube) → **UAD 1176LN** or **UAD Teletronix LA-2A** (2–4 dB, peaks only) → **UAD Pultec EQP-1A** (rumble atten / touch of air). Printed conservative — like tracking to analog.
+- **Step 1 — Record (UAD Console):** Unison preamp (**UAD Neve 1073** default; **UAD UA 610-B** for rounder tube) → **UAD 1176LN** or **UAD Teletronix LA-2A** (2–4 dB, peaks only) → **UAD Pultec EQP-1A** (rumble atten / touch of air).
+- Printed conservative — like tracking to analog.
 *Software instruments run the same step* with the UAD plugin equivalents in Ableton (Step 1a = instrument choice, Step 1b = UAD front end). Drums-from-packs: selection IS the recording step ([[XO]]).
 
 **Step 2 — Process (Ableton, bounceable):** corrective EQ → compression → saturation/color → tonal EQ → cleanup (de-ess/soothe last — every comp and saturator regenerates harshness).

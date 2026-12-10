@@ -34,8 +34,14 @@ An early-to-mid chain coloration stage.
 
 ## Techniques
 
-- **HI-cut used to tame a glittery Analog Lab texture layer, right after a heavy reverb pass.** A minimal high-end sparkle layer (Analog Lab's Impulse bank, Louis of Loophole's bank — just the last three notes of the progression) gets heavy reverb (low end cut from the return) then this device's HI side ("Good Hertz Low High" as auto-captioned) to cut back the resulting brightness — same corrective-HI-cut-after-reverb role as the entry below. → [[Reverb]], [[Sound Selection Guide]], [[Plugin Wishlist]] — loner, [we made a crazy r&b trapsoul song!? (making a beat from scratch around an acapella)](https://www.youtube.com/watch?v=39aHjEJ5-FU)
-- **HI filter used to tame an overly bright reversed-one-shot ambient synth pad, right after a long reverb and before a ShaperBox mix-reduced filtering stage.** On an underwater-sounding R&B pad build (reversed one-shot + simple 4-chord progression → low-cut EQ → long "infinity"-preset reverb → **Loh1 3 (HI side)** → [[Shaper]] at Mix ~50%), Loh1's high-cut is reached for specifically because the reverb stage left the pad "way too bright" — a quick corrective HI cut before the finishing filter/shaper stage, rather than going back to re-EQ earlier in the chain. Auto-captioned "good hurts low high." → [[Reverb]], [[Shaper]], [[Sampling and Sound Selection]] — loner, [how to make melodic r&b beats for tory lanez & chris brown (underwater synth/vocal sample)](https://www.youtube.com/watch?v=7JCup6FVW5o)
+- **HI-cut used to tame a glittery Analog Lab texture layer, right after a heavy reverb pass.**
+  - A minimal high-end sparkle layer (Analog Lab's Impulse bank, Louis of Loophole's bank — just the last three notes of the progression) gets heavy reverb (low end cut from the return) then this device's HI side ("Good Hertz Low High" as auto-captioned) to cut back the resulting brightness — same corrective-HI-cut-after-reverb role as the entry below.
+  - → [[Reverb]], [[Sound Selection Guide]], [[Plugin Wishlist]] — loner, [we made a crazy r&b trapsoul song!? (making a beat from scratch around an acapella)](https://www.youtube.com/watch?v=39aHjEJ5-FU)
+- **HI filter used to tame an overly bright reversed-one-shot ambient synth pad, right after a long reverb and before a ShaperBox mix-reduced filtering stage.**
+  - On an underwater-sounding R&B pad build (reversed one-shot + simple 4-chord progression → low-cut EQ → long "infinity"-preset reverb → **Loh1 3 (HI side)** → [[Shaper]] at Mix ~50%), Loh1's high-cut is reached for specifically because the reverb stage left the pad "way too bright"
+  - a quick corrective HI cut before the finishing filter/shaper stage, rather than going back to re-EQ earlier in the chain.
+  - Auto-captioned "good hurts low high."
+  - → [[Reverb]], [[Shaper]], [[Sampling and Sound Selection]] — loner, [how to make melodic r&b beats for tory lanez & chris brown (underwater synth/vocal sample)](https://www.youtube.com/watch?v=7JCup6FVW5o)
 
 ## Key Parameters
 

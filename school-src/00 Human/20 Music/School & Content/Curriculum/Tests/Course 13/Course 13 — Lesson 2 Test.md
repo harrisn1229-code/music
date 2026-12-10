@@ -102,7 +102,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q4.** **They read decay as "how loud it settles", so the knob seems broken**
 > *Rubric (5):* says the misread is treating decay as a level rather than a duration (1) · says the consequence is that the knob appears not to do what's expected, because it's setting the speed of a fall rather than its depth (2) · says sustain is a destination rather than a duration, and lasts exactly as long as the key is held (2)
-> Someone holding the wrong model turns the decay knob expecting the note to get quieter and instead hears the same note reach the same place slightly sooner or later. That's confusing enough that people conclude the envelope is behaving oddly, when it's doing exactly what it says. Decay describes a journey — start at the peak the attack reached, travel down to whatever height sustain is set to — and the only thing the knob controls is how long that trip takes. Sustain is the odd one out in a second way too: attack, decay and release all end on their own, but sustain has no duration of its own at all. It lasts precisely as long as the key is held, which is why it's a level and not a time.
+> **Wrong model:** turning decay expecting the note to get quieter, and hearing the same note reach the same place sooner or later.
+> **What decay is:** a journey from the attack's peak down to the sustain level. The knob controls only how long the trip takes.
+> **Sustain is the odd one out:** attack, decay and release all end on their own. Sustain has no duration. It lasts exactly as long as the key is held, so it is a level, not a time.
 >
 > **Q5.** **Attack near zero · short decay · sustain at or near zero · short release**
 > All the energy is front-loaded and then gone, which is what "pluck" means.
@@ -119,6 +121,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q9.** **Pad holds and rings on · organ holds and stops dead · bass holds at a lower level and decays fast**
 > *Rubric (5):* pad — sustain high with a long attack and a long release, so it swells in and rings on after the key is let go (2) · organ — sustain full with near-zero attack and near-zero release, so it's on while held and off the instant it isn't (2) · bass — sustain present but below the peak, with a short release so notes don't overlap into mud (1)
-> All three come from the same four controls and differ almost entirely in sustain and release. The pad's job is to be continuous, so sustain sits high and release is long enough that consecutive chords overlap and blur into each other — the tail is a feature. The organ is the opposite discipline: sustain at full so the note doesn't change at all while held, and both attack and release near zero so the sound is a rectangle, present or absent with nothing in between. That abruptness is what makes it read as an organ rather than as a synth pad with the tail cut off. The bass sits between them, with sustain below the attack peak so there's still a shape to each note, and a short release specifically to keep the low end clean — a long release on a bass is where overlapping fundamentals come from.
+> **Same four controls;** the three differ mostly in sustain and release.
+> **Pad:** continuous. Sustain high, release long enough that chords overlap and blur. The tail is a feature.
+> **Organ:** sustain full, attack and release near zero, so the sound is a rectangle, present or absent. That abruptness makes it an organ, not a pad with the tail cut.
+> **Bass:** sustain below the attack peak so each note has a shape, and a short release to keep the low end clean. A long bass release is where overlapping fundamentals come from.
 
 ## ✅ End of test

@@ -13,7 +13,9 @@ tags: [chain, vocal, group]
 
 # Main Vocal Group
 
-**Role:** Sums the lead + its layers (high, doubles, harmonies) into one balanced element. Group-stage work is about the *relationship between the layers* and carving against the rest of the mix — the heavy lifting already happened on the tracks, and the [[3 Vocal Bus|Vocal Bus]] does the final polish. Keep this lean.
+- **Role:** Sums the lead + its layers (high, doubles, harmonies) into one balanced element.
+- Group-stage work is about the *relationship between the layers* and carving against the rest of the mix — the heavy lifting already happened on the tracks, and the [[3 Vocal Bus|Vocal Bus]] does the final polish.
+- Keep this lean.
 
 ## Chain overview
 Carve EQ → gentle glue. Balance between layers is faders/automation, not more processing.
@@ -34,7 +36,8 @@ Carve EQ → gentle glue. Balance between layers is faders/automation, not more 
 
 One send bank, shared by **every** vocal lane (mains and ad-libs through the *same* returns) — that's what makes the stack sit in one room. Dialed here at group level; full recipes live in the send chain notes. Architecture per [[Kenny Beats Vocal Chain]]:
 
-**Return routing:** the vocal-dedicated returns ([[Delay Send Slap]], [[Delay Send Other]], [[Reverb Send Long]]) output **into [[3 Vocal Bus|Vocal Bus]]**, not master — the bus glue melts wet into dry, and riding the bus fader carries the space with the voice. Mix-wide returns ([[Reverb Send Room]], [[Width Send]], [[Saturation Send]]) stay → master.
+- **Return routing:** the vocal-dedicated returns ([[Delay Send Slap]], [[Delay Send Other]], [[Reverb Send Long]]) output **into [[3 Vocal Bus|Vocal Bus]]**, not master — the bus glue melts wet into dry, and riding the bus fader carries the space with the voice.
+- Mix-wide returns ([[Reverb Send Room]], [[Width Send]], [[Saturation Send]]) stay → master.
 
 - **Delays — all [[EchoBoy]]:** 1/4, 1/8, 1/16, slap, 1/2 returns share one setting varied only by subdivision, band-limited with EchoBoy's internal high/low cut (no EQ after) → [[Delay Send Slap]], [[Delay Send Other]]
 - **Delay returns sidechain-duck to the lead** — tails tuck under words, bloom in the gaps → [[Sidechaining]]
@@ -48,5 +51,11 @@ One send bank, shared by **every** vocal lane (mains and ad-libs through the *sa
 
 ## From videos
 
-- **A gated-distant-mic alternative to a plugin reverb send, driven by the vocal's own dynamics** — David Bowie's "Heroes," Tony Visconti: three mics at increasing distance from the singer, with a [[Gate]] on the two farther mics thresholded so only louder singing opens them — quiet phrases stay dry, loud phrases progressively open the more reverberant, more distant mics. In-the-box equivalent: send the vocal to a room-verb return and gate that return's input off the vocal's own level, rather than automating a send fader by hand. → [[Gate]] — David Bennett Music Theory, [[15 facts you didn't know about classic songs]]
-- **"The group has the chain"** — Kenny's mantra (via Alex Tumay's Young Thug template, ~150 released songs): every comp/verse/hook track stays 100% empty, the one chain lives here on the group, so takes punched in 30 minutes apart sound identical and every settings change happens in exactly one place. Exception: [[Auto-Tune Pro]] goes on individual tracks when parts need different keys/retunes — Kenny Beats, [Vocal Template](https://youtu.be/X_iDENABLmk) + [New Vocal Chain 2022](https://youtu.be/-SvBNOBWJ_8)
+- **A gated-distant-mic alternative to a plugin reverb send, driven by the vocal's own dynamics**
+  - David Bowie's "Heroes," Tony Visconti: three mics at increasing distance from the singer, with a [[Gate]] on the two farther mics thresholded so only louder singing opens them — quiet phrases stay dry, loud phrases progressively open the more reverberant, more distant mics.
+  - In-the-box equivalent: send the vocal to a room-verb return and gate that return's input off the vocal's own level, rather than automating a send fader by hand.
+  - → [[Gate]] — David Bennett Music Theory, [[15 facts you didn't know about classic songs]]
+- **"The group has the chain"**
+  - Kenny's mantra (via Alex Tumay's Young Thug template, ~150 released songs): every comp/verse/hook track stays 100% empty, the one chain lives here on the group, so takes punched in 30 minutes apart sound identical and every settings change happens in exactly one place.
+  - Exception: [[Auto-Tune Pro]] goes on individual tracks when parts need different keys/retunes
+  - — Kenny Beats, [Vocal Template](https://youtu.be/X_iDENABLmk) + [New Vocal Chain 2022](https://youtu.be/-SvBNOBWJ_8)

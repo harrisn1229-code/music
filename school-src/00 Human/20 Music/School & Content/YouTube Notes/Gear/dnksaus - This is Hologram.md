@@ -20,7 +20,9 @@ briefed: 2026-W31
 
 ## Synopsis
 
-A short showcase of dnksaus's own Max for Live device, **Hologram** — a spectral gate whose Amount knob filters out noisy content while preserving harmonic content, with an FFT-size trade-off (bigger = more spaced-out/high-quality, at the cost of latency), an Advanced tab that shapes FFT-bin enveloping for a grainier texture, and a **Dirty mode** that wave-inverts the signal for a widened, bass-friendly result. This is the dedicated video the earlier "Scale-Aware Abuse" note deferred to, and it resolves an identification question from that earlier batch: the device's real name is simply **Hologram** (a paid Patreon Max for Live device by dnksaus), not "Hologram Microcosm" — the placeholder name an earlier note guessed based on a vague "outboard pass" reference, apparently confused with the Hologram Electronics "Microcosm" hardware pedal. It is software, not outboard hardware.
+- A short showcase of dnksaus's own Max for Live device, **Hologram** — a spectral gate whose Amount knob filters out noisy content while preserving harmonic content, with an FFT-size trade-off (bigger = more spaced-out/high-quality, at the cost of latency), an Advanced tab that shapes FFT-bin enveloping for a grainier texture, and a **Dirty mode** that wave-inverts the signal for a widened, bass-friendly result.
+  - This is the dedicated video the earlier "Scale-Aware Abuse" note deferred to, and it resolves an identification question from that earlier batch: the device's real name is simply **Hologram** (a paid Patreon Max for Live device by dnksaus), not "Hologram Microcosm" — the placeholder name an earlier note guessed based on a vague "outboard pass" reference, apparently confused with the Hologram Electronics "Microcosm" hardware pedal.
+  - It is software, not outboard hardware.
 
 ## Techniques
 

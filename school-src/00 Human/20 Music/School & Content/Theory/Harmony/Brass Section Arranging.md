@@ -46,7 +46,9 @@ Despite being made of brass, the saxophone doesn't qualify — the family is def
 
 ## From videos
 
-- **The full framework above** — embouchure/harmonic-series pitch mechanism, valve-combination-vs-embouchure note access, typical orchestral section makeup, range flexibility beyond the "official" ceiling, bore-shape/tone relationship, mutes, transposing-instrument convention and its jazz-transposition cost, flutter-tonguing, and the saxophone/labrophone clarification — second installment of a planned orchestra crash-course series (strings first, woodwinds next), featuring an in-conversation trumpet player demonstrating live. → [[String Section Arranging]] — David Bennett Music Theory, [[How do Brass instruments actually work]]
+- **The full framework above**
+  - Embouchure/harmonic-series pitch mechanism, valve-combination-vs-embouchure note access, typical orchestral section makeup, range flexibility beyond the "official" ceiling, bore-shape/tone relationship, mutes, transposing-instrument convention and its jazz-transposition cost, flutter-tonguing, and the saxophone/labrophone clarification — second installment of a planned orchestra crash-course series (strings first, woodwinds next), featuring an in-conversation trumpet player demonstrating live.
+  - → [[String Section Arranging]] — David Bennett Music Theory, [[How do Brass instruments actually work]]
 
 ## Related
 

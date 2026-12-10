@@ -19,7 +19,9 @@ briefed: backlog
 
 ## Synopsis
 
-A very short, heavily time-lapsed "decade challenge" speedrun (Max Konyi, made in Studio One) where he improvises an early-70s classic-rock/psychedelic-leaning idea in real time: bass, drums, a Wurlitzer ("whirly"), guitar, and an intro, built in roughly the order drums → bass → riff/verse → intro, narrated only in short bursts between playback clips. **Low informational yield relative to duration** — the video is almost entirely music playback with minimal spoken explanation, so there is very little concrete, actionable technique to extract beyond the general workflow order and instrument choice. No settings, plugin names, chord analysis, or processing detail are given anywhere in the captions.
+- A very short, heavily time-lapsed "decade challenge" speedrun (Max Konyi, made in Studio One) where he improvises an early-70s classic-rock/psychedelic-leaning idea in real time: bass, drums, a Wurlitzer ("whirly"), guitar, and an intro, built in roughly the order drums → bass → riff/verse → intro, narrated only in short bursts between playback clips.
+  - **Low informational yield relative to duration** — the video is almost entirely music playback with minimal spoken explanation, so there is very little concrete, actionable technique to extract beyond the general workflow order and instrument choice.
+  - No settings, plugin names, chord analysis, or processing detail are given anywhere in the captions.
 
 ## Techniques
 

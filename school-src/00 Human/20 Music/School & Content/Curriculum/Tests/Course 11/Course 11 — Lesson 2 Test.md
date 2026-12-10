@@ -115,7 +115,11 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q4.** **A question about what else is moving, not about taste**
 > *Rubric (5):* says busyness is decided by how much the harmony and the top line are already doing (2) · says most overwritten basslines were written against harmony that was already carrying the section (2) · notes that reframing it makes the decision checkable rather than a matter of preference (1)
-> Treating it as taste means every bassline is an argument you can't settle. Treating it as a question about the rest of the arrangement makes it answerable in ten seconds: mute the bass, listen to what's left, and count what's moving. If the chords change twice a bar and there's a vocal on top, the answer is roots and the discussion is over. If the harmony is two chords held for eight bars each and nothing is singing, the bass is the only voice in the room and it should behave like one. The reason this matters more than it sounds is that overwritten basslines are almost never overwritten in isolation — they're written against a busy arrangement by someone listening to the bass in solo.
+> **As taste,** every bassline is an argument you can't settle.
+> **As a question about the arrangement,** it takes ten seconds: mute the bass, listen to what is left, count what moves.
+> **Chords change twice a bar plus a vocal:** play roots, done.
+> **Two chords held eight bars each and nothing singing:** the bass is the only voice and should behave like one.
+> **Why it matters:** overwritten basslines are written against a busy arrangement by someone soloing the bass.
 >
 > **Q5.** **What story is the bass telling · what story are the keys telling · do they talk to each other**
 > Three instruments arranged as a call and response rather than as stacked parts.
@@ -137,6 +141,12 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q11.** **Rhythmic, harmonic and melodic — syncopation loosens the rhythmic one**
 > *Rubric (5):* names all three jobs — locking with the kick, playing the root, carrying hooks and fills (2) · says syncopation deliberately loosens the rhythmic lock (1) · says the lock is loosened rather than abandoned, because the line still has to return to the kick's strong beats often enough to hold the groove together (2)
-> The three jobs run at the same time and they pull against each other, which is why bass writing feels harder than it looks. Rhythmically the line is locking with the kick; harmonically it's stating the root so the chord above has a floor; melodically it's carrying whatever hooks and fills the arrangement gave it. Syncopation is a deliberate loosening of the first job — moving notes off the strong beats and onto the 16ths in between — and it works precisely because the other two are still holding. The root is still under the chord, so nothing gets harmonically confusing, and the kick is still marking the strong beats, so there's a grid for the syncopation to be heard against. Loosen it too far and you lose the reference: the notes stop reading as displaced and start reading as unrelated. The check is whether the line still lands with the kick often enough that the offbeats sound like a choice.
+> **Three jobs at once, pulling against each other:**
+> **Rhythm:** lock with the kick.
+> **Harmony:** state the root, so the chord has a floor.
+> **Melody:** carry the hooks and fills.
+> **Syncopation** loosens job one, moving notes onto the 16ths between strong beats. It works because the root and kick still give a reference.
+> **Too loose:** the notes read as unrelated, not displaced.
+> **Check:** does the line still land with the kick often enough that the offbeats sound like a choice?
 
 ## ✅ End of test

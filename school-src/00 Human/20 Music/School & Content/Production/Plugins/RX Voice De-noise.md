@@ -34,7 +34,10 @@ Used early in a vocal cleanup pass, before creative processing.
 
 ## Techniques
 
-- **Owned best-match for a "noise suppressor" run CREATIVELY on a drum loop — not to clean it up, but to deliberately destroy fidelity for a lo-fi/degraded character, as the last stage of a loop's processing chain.** Jaycen Joshua, on a tambora/percussion loop: "why would you use the noise suppressor? ... I'm taking away the fidelity, I'm messing this loop up — it's a totally different sound... sometimes wrong is right, sometimes you got to make something not beautiful to understand how beautiful it is. I do it all the time." A vocal-tuned de-noiser repurposed on a drum element specifically for the degradation artifacts it introduces, run after a compressor, a Lo-Fi/bitcrush stage, and an EQ move that ceded low end to the 808 — see [[UAD UA 1176LN]], [[Decimort 2]], [[Pro-Q 4]]. → [[Decimort 2]], [[Saturation and Distortion]], [[Masking and Carving]] — Mix with the Masters (Jaycen Joshua), [[Jaycen Joshua on creative drum mixing]]
+- **Owned best-match for a "noise suppressor" run CREATIVELY on a drum loop — not to clean it up, but to deliberately destroy fidelity for a lo-fi/degraded character, as the last stage of a loop's processing chain.**
+  - Jaycen Joshua, on a tambora/percussion loop: "why would you use the noise suppressor? ... I'm taking away the fidelity, I'm messing this loop up — it's a totally different sound... sometimes wrong is right, sometimes you got to make something not beautiful to understand how beautiful it is. I do it all the time." A vocal-tuned de-noiser repurposed on a drum element specifically for the degradation artifacts it introduces, run after a compressor, a Lo-Fi/bitcrush stage, and an EQ move that ceded low end to the 808
+  - See [[UAD UA 1176LN]], [[Decimort 2]], [[Pro-Q 4]].
+  - → [[Decimort 2]], [[Saturation and Distortion]], [[Masking and Carving]] — Mix with the Masters (Jaycen Joshua), [[Jaycen Joshua on creative drum mixing]]
 
 ## Used in my chains
 

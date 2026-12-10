@@ -15,21 +15,19 @@ music_enriched: true
 
 # Funk-Inspired Right-Hand Rhythm and Muting Workout
 
-Three chord-strumming rhythm exercises on a single E7♯9 ("Hendrix chord") voicing, aimed at picking-hand wrist looseness and timing rather than fretting-hand technique.
+**What it is** — three strumming rhythm exercises on one E7♯9 ("Hendrix chord") shape. Trains picking-hand looseness and timing, not the fretting hand.
 
 ## The chord
 
-Root E (A string, 7th fret), ♯3 G♯, ♭7 D, ♭3 G — low E string blocked with the fretting thumb.
+Root **E** (A string, 7th fret), ♯9 **G**, ♭7 **D**, 3rd **G♯**. Low E string blocked with the fretting thumb.
 
-## The three exercises
+## How to run it
 
-1. Alternating open chord stabs and fully-muted dead notes (percussive picking-hand mute at the bridge, plus the fretting block) — big tonal contrast between the two, no blur.
-2. Same vocabulary with a syncopated group-of-3 rhythm, 32nd notes (not 16th-note triplets — a deliberately different feel).
-3. Triplet feel with a downstroke placed on every strong-beat accent (two downstrokes in a row where needed), rather than continuous alternation.
+1. **Stabs and dead notes** — alternate open chord stabs with fully muted dead notes (picking-hand palm mute at the bridge plus the fretting-hand block). Keep strong contrast, no blur.
+2. **Syncopated groups of 3** — same vocabulary, in 32nd notes (not 16th-note triplets; a different feel).
+3. **Triplet feel** — a downstroke on every strong-beat accent, two downstrokes in a row where needed, instead of continuous alternation.
 
-## Why `reinforces: []` is correct here
-
-Right-hand rhythm/muting/wrist looseness on one fixed chord shape — no new scale, mode or chord-tone knowledge, just physical timing and mute control.
+**Why no concepts** — timing and mute control on one fixed shape; no new scale, mode or chord-tone knowledge.
 
 ## Related
 

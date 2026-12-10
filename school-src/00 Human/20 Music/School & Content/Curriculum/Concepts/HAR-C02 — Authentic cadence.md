@@ -12,11 +12,13 @@ lesson: 2
 **Q.** Which two chords make an authentic cadence, and what does it do?
 
 > [!question]- Answer
-> **V → I.** Dominant to tonic — a full stop. The strongest closure in tonal harmony.
+> **V → I** — dominant to tonic, a full stop.
+>
+> The strongest closure in tonal harmony.
 
 ## Why it matters
 
-This is the default ending of most phrases in most Western music; not having the name means not having a way to think about *why* a phrase feels finished.
+- The default ending of most phrases in Western music. The name gives you a way to think about *why* a phrase feels finished.
 
 ## Drill
 

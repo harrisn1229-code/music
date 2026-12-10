@@ -39,7 +39,8 @@ Turns scales from shapes you've memorised into things you can **build from a for
 
 **The material**
 - **[[SCL-C01 — Natural minor|Natural minor]]** is the white notes from A — the same notes as C major with a different tonic. From the parallel side: major with **♭3, ♭6, ♭7**.
-- **[[SCL-C02 — Harmonic and melodic minor|Harmonic minor]]** raises the 7th, and it exists for one reason: to give minor keys a real leading tone and therefore a functioning V chord. That's the direct link back to [[Course 02 — Chord Function]] — without the raised 7th, minor has no dominant.
+- **[[SCL-C02 — Harmonic and melodic minor|Harmonic minor]]** raises the 7th, for one reason: a real leading tone, so minor gets a functioning V.
+  - Link back to [[Course 02 — Chord Function]]: without the raised 7th, minor has no dominant.
 - **Melodic minor** raises the 6th *and* 7th ascending, smoothing out the augmented 2nd that harmonic minor leaves between ♭6 and ♮7. That gap is the reason the third scale exists at all.
 - **[[SCL-C03 — Pentatonic scales|Pentatonics]]** are the major scale **minus the 4th and 7th**: C D E G A, no F. Those two are exactly the notes that create half-step tension against a major triad, which is why removing them makes the scale nearly impossible to play wrong.
 - Minor pentatonic is the same five notes taken from the relative minor root — which is why one shape covers both and why guitarists learn it first.
@@ -104,8 +105,12 @@ Turns scales from shapes you've memorised into things you can **build from a for
 
 **The material**
 - Two applications that turn all of the above from trivia into a tool.
-- **[[SCL-C07 — Modal interchange as scales|Modal interchange, seen as scales]].** Borrowing from the parallel minor — Course 02's [[HAR-C08 — Borrowed chords and modal interchange|borrowed chords]] — is the *chord* view of what this course does with *scales*: keep the tonic, change the collection. Fm, A♭, B♭ and E♭ in C major are just the triads you get from C natural minor.
-- **[[SCL-C08 — Matching a scale to a chord|Matching a scale to a chord]].** Over a **Cmaj7♯11** the chord is asking for a ♯11, and Lydian's raised 4th *is* that note. Plain C major gives you a natural F — a half step above the E, and the classic avoid note over a major chord.
+- **[[SCL-C07 — Modal interchange as scales|Modal interchange, seen as scales]].**
+  - Course 02's [[HAR-C08 — Borrowed chords and modal interchange|borrowed chords]] are the *chord* view; this course does the *scale* view: keep the tonic, change the collection.
+  - Fm, A♭, B♭ and E♭ in C major are just triads from **C natural minor**.
+- **[[SCL-C08 — Matching a scale to a chord|Matching a scale to a chord]].**
+  - Over **Cmaj7♯11**, the chord asks for a ♯11 (**F♯**), and Lydian's raised 4th *is* that note.
+  - Plain C major gives a natural **F**, a half step above E: the classic avoid note over a major chord.
 - The general rule underneath: **the chord names the notes that must be there, and the scale supplies the rest.** Pick the scale whose characteristic note matches what the chord is asking for.
 - The blues case is the honourable exception. Minor pentatonic works over dominant chords precisely *because* its ♭3 grinds against the chord's major 3rd — that friction is the blues sound — and because three of its five notes are the chord's own tones (root, 5th and ♭7).
 - It does **not** sidestep the natural 4th: the 4th is in the scale (A minor pentatonic is A C **D** E G), and blues passes through it rather than resting on it.

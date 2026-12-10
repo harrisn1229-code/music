@@ -46,7 +46,10 @@ Most synths default to interpolation. Stepped is worth knowing for hard electron
 
 - **Factory tables** — the fastest way in. [[Wavetable]] ships with a well-organized set; [[Serum 2]]'s library is enormous.
 - **Analogue-style tables** — tables that sweep saw→square→pulse, giving a subtractive-flavoured sound with morphing built in.
-- **Imported audio.** [[Serum 2]] will slice any audio file into a wavetable. Drop in a vocal, a field recording, a drum loop — the result is usually unusable as-is and occasionally extraordinary. This is a genuine sound-design lane and it connects to [[Sampling and Sound Selection]].
+- **Imported audio.**
+  - [[Serum 2]] will slice any audio file into a wavetable.
+  - Drop in a vocal, a field recording, a drum loop — the result is usually unusable as-is and occasionally extraordinary.
+  - This is a genuine sound-design lane and it connects to [[Sampling and Sound Selection]].
 - **Drawn by hand** — for the patient.
 
 ## Practical notes
@@ -67,7 +70,9 @@ Per [[Instrument Preset Map]], the `Pads` folder in [[Wavetable]] with position-
 
 ## Drill
 
-On [[Wavetable]]: hold one note, set the amp envelope to full sustain, and slowly drag the position marker by hand across the whole table. Listen to how much the sound changes with no filter movement at all. Then assign an 8-bar LFO to position and stop touching it.
+- On [[Wavetable]]: hold one note, set the amp envelope to full sustain, and slowly drag the position marker by hand across the whole table.
+- Listen to how much the sound changes with no filter movement at all.
+- Then assign an 8-bar LFO to position and stop touching it.
 
 ## Related
 

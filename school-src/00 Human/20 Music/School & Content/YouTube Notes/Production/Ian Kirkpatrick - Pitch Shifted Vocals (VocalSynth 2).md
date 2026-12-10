@@ -21,7 +21,9 @@ briefed: backlog
 
 ## Synopsis
 
-Splice clip: using **VocalSynth 2 to add a lower octave to a vocal**. Ian drops VocalSynth on a vocal, sets it to **auto mode**, and turns on **Compuvox** to generate an octave-down layer — a fast way to fatten a vocal or reach notes the singer can't hit. He also names **Polyvox / Biovox** for the low or high octave.
+- Splice clip: using **VocalSynth 2 to add a lower octave to a vocal**.
+  - Ian drops VocalSynth on a vocal, sets it to **auto mode**, and turns on **Compuvox** to generate an octave-down layer — a fast way to fatten a vocal or reach notes the singer can't hit.
+  - He also names **Polyvox / Biovox** for the low or high octave.
 
 ## Techniques
 

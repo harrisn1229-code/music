@@ -12,11 +12,16 @@ lesson: 6
 **Q.** In chord melody you play the tune on top and the harmony underneath. What do you read each melody note as, and how should the voicings you reach for be indexed?
 
 > [!question]- Answer
-> Read every melody note as **a scale degree of whichever chord is sounding right now**, not of the parent key — the same pitch is "5 of C" under a C chord and "4 of D" a beat later under Dm. Index your go-to voicings by **which chord tone the melody note is, and which string it lands on** — that is the lookup you actually need mid-arrangement.
+> Read every melody note as **a scale degree of the chord sounding now**, not of the parent key.
+>
+> Same pitch = "5 of C" under C, "4 of D" a beat later under Dm.
+>
+> Index go-to voicings by **which chord tone the melody note is, and which string it lands on**.
 
 ## Why it matters
 
-Thinking in the parent key hides the relationship that tells you which shape fits; renumbering off the current chord reveals it, and the shape then transfers to any chord of that quality by sliding to the new root. The other half is physical: **do not harmonise every note.** Playing single melody notes between chord grabs is easier and sounds better — space reads as phrasing.
+- Renumbering off the current chord reveals which shape fits; it transfers to any chord of that quality by sliding to the new root.
+- **Don't harmonise every note.** Single melody notes between chord grabs are easier and sound better — space reads as phrasing.
 
 ## Drill
 

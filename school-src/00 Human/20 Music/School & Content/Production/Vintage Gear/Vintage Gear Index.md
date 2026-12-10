@@ -10,7 +10,9 @@ briefed: backlog
 
 # Vintage Gear Index
 
-Reference library on the iconic vintage/analog (and early-digital-classic) **sound sources behind the sounds** — what each unit is, *what makes the sound* (method + circuitry + why), the digital versions to grab (cross-linked to owned [[Plugin Index|plugins]]), and what music it defined. Distinct from `Production/Gear/` (owned hardware). Reverse lookup ("what drum machines were on 80s MJ records") lives in [[Gear by Era & Genre]]; the build queue is [[Vintage Gear Worklist]].
+- Reference library on the iconic vintage/analog (and early-digital-classic) **sound sources behind the sounds** — what each unit is, *what makes the sound* (method + circuitry + why), the digital versions to grab (cross-linked to owned [[Plugin Index|plugins]]), and what music it defined.
+- Distinct from `Production/Gear/` (owned hardware).
+- Reverse lookup ("what drum machines were on 80s MJ records") lives in [[Gear by Era & Genre]]; the build queue is [[Vintage Gear Worklist]].
 
 **Progress: 40 / 149 documented** (batch 3, 2026-07-15 — **drum machines complete** (27/27); Roland + Sequential synths done, DX7/CS-80/Oberheim/ARP/Korg/Moog next). Run **`/gear-enrich`** for the next batch (best on Opus/Fable; `status` for progress, a number for batch size, unit names to jump the queue).
 

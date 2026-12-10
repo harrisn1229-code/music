@@ -18,12 +18,17 @@ briefed: backlog
 
 # Disclosure - 'Who Knew' with Mick Jenkins Twitch Breakdown
 
-Guy breaks down "Who Knew" (ENERGY, with Mick Jenkins) — the **two-step garage beat he says is the best he's ever made**, and "the blueprint of ENERGY": *one* synth for the pads (**Poly6**) and *one* for the bass (**Monark**), both brought to life entirely by **live-performed filter/resonance mapped to MIDI knobs**. The standout reusable tricks: the full **vocoder routing recipe** (pre-fader send → muted bus → sidechain input), **converting a 4-on-floor garage loop into two-step by EQ'ing out its kick**, **dynamic EQ keyed separately to snare vs hat**, and **sample-delay widening to fake three vocals out of two**. Whisper transcript (no captions) — high confidence.
+- Guy breaks down "Who Knew" (ENERGY, with Mick Jenkins) — the **two-step garage beat he says is the best he's ever made**, and "the blueprint of ENERGY": *one* synth for the pads (**Poly6**) and *one* for the bass (**Monark**), both brought to life entirely by **live-performed filter/resonance mapped to MIDI knobs**.
+  - The standout reusable tricks: the full **vocoder routing recipe** (pre-fader send → muted bus → sidechain input), **converting a 4-on-floor garage loop into two-step by EQ'ing out its kick**, **dynamic EQ keyed separately to snare vs hat**, and **sample-delay widening to fake three vocals out of two**.
+  - Whisper transcript (no captions) — high confidence.
 
 ## Techniques
 
 ### Synths — one Poly6, one Monark, performed live
-- **Map cutoff + resonance to MIDI-keyboard knobs and *perform* the filter live.** As Howard played the [[Poly6]] one-take, Guy rode the cutoff/resonance by hand (then neatened it) — the whole synth movement is a jam, not LFOs. "If I didn't show you the file you'd believe it was a real analog synth." You can only do this once parameters are mapped to hardware. → [[Automation]], [[Modulation]].
+- **Map cutoff + resonance to MIDI-keyboard knobs and *perform* the filter live.**
+  - As Howard played the [[Poly6]] one-take, Guy rode the cutoff/resonance by hand (then neatened it) — the whole synth movement is a jam, not LFOs.
+  - "If I didn't show you the file you'd believe it was a real analog synth."
+  - You can only do this once parameters are mapped to hardware. → [[Automation]], [[Modulation]].
 - **The jam drives the arrangement** — pull the filter down → pull the drums down; player digs in + bass enters → slam the drums in. Structure figured out by jamming, not by grid. → [[House - EDM]].
 - **Keep a bass part as one glued synth that *glides*, not chopped audio.** The entire bass is one [[Monark]] instance start-to-finish; automate cutoff, resonance, and 2–3 oscillators coming in/out for texture so it rises/falls and glides between mangled moments — deliberately *not* multiple instances or chopped audio. → [[1 Digital Bass Track|Digital Bass Track]].
 - **Poly6 chain:** EQ (cut lows/rumble, tame resonances when notes cluster, lift washy top) → Valhalla Delay (light automated ping-pong) → ValhallaVintageVerb "concert hall" ~3 s → light comp (tame builds) → Logic Chorus + Roto Cab on a bus. Heavy reverb/delay/buildup automation. → [[BED Slot]], [[Reverb]].
@@ -38,10 +43,16 @@ Guy breaks down "Who Knew" (ENERGY, with Mick Jenkins) — the **two-step garage
 - **Drum bus:** glue comp (don't crush — the sample's already crushed) → tape (into the red so the kick "squirts" the hats) → a little [[Oxford Inflator]] → more saturation → EQ (pull painful high-mids) → limiter *barely* touching. A **two-step groove rarely lands kick+snare together, so there's no big transient peak** → it doesn't need hard limiting; leave it open and dynamic. → [[2 Drums Group|Drums]], [[Clipping and Loudness]].
 
 ### The vocoder recipe (reusable)
-- **Full routing:** on the vocal, add a **pre-fader** send to a bus (so the send level is constant regardless of the fader) and **mute that bus** (you don't hear the raw send); then set the **vocoder's sidechain input = that bus**. Play chords on the vocoder synth — the vocal becomes the synth (chords = carrier, voice = modulator). Here the carrier is the Poly6 chords, elongated. Adds a robotic bed under the lead. → [[Modulation]], [[Pitch and Formant]].
+- **Full routing:** on the vocal, add a **pre-fader** send to a bus (so the send level is constant regardless of the fader) and **mute that bus** (you don't hear the raw send); then set the **vocoder's sidechain input = that bus**.
+  - Play chords on the vocoder synth — the vocal becomes the synth (chords = carrier, voice = modulator).
+  - Here the carrier is the Poly6 chords, elongated.
+  - Adds a robotic bed under the lead. → [[Modulation]], [[Pitch and Formant]].
 
 ### Vocals (Mick Jenkins)
-- **Sample-delay widening: fake three vocals from two.** Double-track, keep one center, duplicate it and nudge one channel by a few samples per side (here L 344 / R 1387 samples) → super-wide stereo without re-tracking. Ends up one center + one hard-L + one hard-R. Works on guitar too. (Slightly phasey, "better than nothing.") → [[Width and Stereo]], [[Stereo Field]].
+- **Sample-delay widening: fake three vocals from two.**
+  - Double-track, keep one center, duplicate it and nudge one channel by a few samples per side (here L 344 / R 1387 samples) → super-wide stereo without re-tracking.
+  - Ends up one center + one hard-L + one hard-R. Works on guitar too.
+  - (Slightly phasey, "better than nothing.") → [[Width and Stereo]], [[Stereo Field]].
 - **Give up the vocal's low-mids to a dominant single synth.** Because the Poly6 owns the low-mids and is the only synth, the vocal is cut hard there and lives in the high-mids/highs — deliberate lane split so they don't clash. → [[Masking and Carving]].
 - **Vocal bus (every vocal in the track runs through this one bus):** glue comp (both doubles together) → EQ (big low-mid cut) → de-ess → **[[Saturn 2|Saturn]]** clean-tube warmth ("like an old desk/preamp") → two H-Delays (one ¼-note automated in/out, one ⅛-note-triplet, short) → reverb → Logic Chorus + Roto Cab (width) → **sidechained by kick *and* snare** (aggressive pump purely to *glue* the vocal into the drums, not as an effect). → [[2 Main Vocal Group|Main Vocal Group]], [[Sidechaining]].
 - **Keep a sensitive vocal upfront and dry** over washy pads — the synth does the wet/resonant motion underneath, so the voice stays present. Per-vocal: [Frank Sinatra's Capitol **U-47**] → Neve (treble boost, cut rumble) → Tube-Tech → EQ (boost highs, cut a resonance + lows) → de-ess. Light Melodyne (bends). → [[LEAD Slot]] / [[AIR Slot]].

@@ -118,7 +118,11 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q3.** **Compressing a good turnaround gives a good short one; expanding a bare ii–V gives you nothing**
 > *Rubric (5):* gives the compress-not-expand reasoning (2) · gives two endings from V7, ♭II7, ending on the ii, or changing only the last bar between repeats (2) · says a loop ending on I feels closed and gets boring on repeat (1)
-> The four-chord form carries decisions — which vi, whether the dominants are substituted, where the chromatic motion sits — and compressing keeps whichever of those survive. Starting from `Dm7 G7` there is nothing to keep. For the loop: ending on V7 or on ♭II7 gives the classic pull; ending on the ii is softer and very common in neo-soul, leaving the V implied so the loop never fully closes; and changing only the last bar between repeats buys two loops of material for one bar of writing.
+> **The four-chord form carries decisions** (which vi, whether dominants are substituted, where the chromatic motion sits). Compressing keeps whichever survive. `Dm7 G7` alone has nothing to keep.
+> **For the loop:**
+> **End on V7 or ♭II7:** the classic pull.
+> **End on ii:** softer, very common in neo-soul. V stays implied, so it never fully closes.
+> **Change only the last bar between repeats:** two loops of material for one bar of writing.
 >
 > **Q4.** **I–vi–ii–V twice — a turnaround, looped**
 > *Also accepted:* a looped turnaround · I vi ii V, twice
@@ -146,5 +150,7 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q12.** **Form first, then named functional chunks rather than individual chords**
 > *Rubric (5):* establishes the form and section boundaries before reading any chords (2) · names functional chunks — a 2-5 to six, IV→iv→I, V7/V, a turnaround — as the unit of memory (2) · says repeated sections only have to be learned once (1)
-> Count the bars and find the section boundaries before looking at a single chord symbol, because the shape tells you how much of the chart is genuinely new. Then read the chords in groups: "a 2-5 to six" rather than "half-diminished, then dominant, then minor". Twenty-plus symbols reduce to six or seven things to hold. The payoff compounds — the same chunk turns up in the same structural slot across unrelated standards, so a chunk learned once is recognised everywhere, and a repeated A section costs nothing the second and third time.
+> **First:** count the bars and find the section boundaries, before reading a chord symbol. The shape shows how much is genuinely new.
+> **Then read in groups:** "a 2-5 to six", not "half-diminished, then dominant, then minor". Twenty-plus symbols become six or seven things.
+> **Payoff compounds:** the same chunk appears in the same slot across unrelated standards, and a repeated A section costs nothing the second time.
 ## ✅ End of test

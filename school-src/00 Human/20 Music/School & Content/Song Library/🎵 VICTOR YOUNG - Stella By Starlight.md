@@ -34,7 +34,9 @@ swept: 2026-08-11
 
 ## The opening — reharmonized diminished, not a broken cadence
 
-The tune's famous opening (Em7♭5–A7 resolving into Cm7–F7) *looks* non-functional — there's no real dominant-to-target relationship between A7 and Cm7 on paper. It's actually a **reharmonization of a ♯4° diminished chord** (E° in the key of B♭), the same "♯4°/subdominant diminished, reharmonized as a ii-V" device documented at length on [[Diminished Chords]] — Larsen names this exact tune there as one of the standards sharing the device, alongside "I Remember You" (identical cadence, identical melody-scale-degree: the leading tone of the key sitting in the melody). Practical improvising fix: don't chase the theory while soloing — target the notes A7 naturally resolves to (D or F; F also happens to be the tune's own melody note over the following Cm7).
+- The tune's famous opening (Em7♭5–A7 resolving into Cm7–F7) *looks* non-functional — there's no real dominant-to-target relationship between A7 and Cm7 on paper.
+- It's actually a **reharmonization of a ♯4° diminished chord** (E° in the key of B♭), the same "♯4°/subdominant diminished, reharmonized as a ii-V" device documented at length on [[Diminished Chords]] — Larsen names this exact tune there as one of the standards sharing the device, alongside "I Remember You" (identical cadence, identical melody-scale-degree: the leading tone of the key sitting in the melody).
+- Practical improvising fix: don't chase the theory while soloing — target the notes A7 naturally resolves to (D or F; F also happens to be the tune's own melody note over the following Cm7).
 
 ## Chords
 

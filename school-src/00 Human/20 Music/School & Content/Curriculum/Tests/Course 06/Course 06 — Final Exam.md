@@ -195,7 +195,10 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q4.** **Repetition is the feature; staleness comes from nothing above the chords changing**
 > *Rubric (5):* says predictability is what frees the listener's attention for the topline and groove (2) · says staleness is caused by the layers above the harmony being static, not by the progression (2) · gives a concrete diagnosis, such as listing everything that varies across eight bars other than the chords (1)
-> The two claims only look contradictory if you assume the progression is supposed to be carrying the section. It isn't — its job is to become a bed the ear stops tracking after about two passes, and it does that job better the more predictable it is. What goes stale is everything that was supposed to move once the harmony stopped: the drums that never vary, the pad that never opens, the vocal that sits in one register. So the diagnosis is a list, not a rewrite. Play eight bars, write down every element that differs at the end from the start, and fix the emptiness in that list. Rewriting the chords when the list is empty just buys a loop that goes stale in a different key.
+> **Not a contradiction:** the progression's job is to become a bed the ear stops tracking after about two passes, and predictable does that better.
+> **What goes stale:** whatever was supposed to move once the harmony stopped. Drums that never vary, a pad that never opens, a vocal stuck in one register.
+> **Diagnosis is a list:** play eight bars, write down every element that differs at the end from the start, and fix the emptiness in that list.
+> **Don't rewrite the chords first:** with an empty list you just get a loop that goes stale in a different key.
 >
 > **Q5.** **A sustained bass note held while the chords above it change — the tonic or the dominant**
 >
@@ -219,7 +222,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q12.** **The 9th isn't in the triad, so it colours without redefining anything**
 > *Rubric (5):* says the 9th sits outside the triad, so it can't change the chord's quality or function (2) · says it therefore adds colour rather than redefining the harmony (1) · says the root and 3rd are the notes that state the chord, so landing on them reads as settled while the 9th reads as open (2)
-> Function is carried by the root and the 3rd — one says which chord, the other says what kind. A topline landing on either of those is agreeing with the harmony and the ear hears arrival. The 9th agrees with nothing in particular: it's consonant enough not to fight, and outside the triad enough that the chord underneath is unchanged by it. What you get is a note that sounds like it could still go somewhere, which is exactly why toplines on the 9th read as more emotive and less conclusive.
+> **Root and 3rd carry function:** one says which chord, the other what kind. A topline landing on either agrees with the harmony, so the ear hears arrival.
+> **The 9th:** consonant enough not to fight, outside the triad so the chord is unchanged.
+> **Result:** a note that sounds like it could still go somewhere, so it reads as more emotive and less conclusive.
 >
 > **Q13.** **I–V–vi–IV · vi–IV–I–V · IV–I–V–vi · V–vi–IV–I — only which chord is heard as home**
 > The pitch content is identical across all four. Whichever chord the loop starts on and returns to becomes the tonic.
@@ -250,14 +255,22 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q22.** **The characteristic note is missing or the parent's dominant is dragging the ear home**
 > *Rubric (5):* diagnoses either an absent characteristic note or a functional dominant pulling back to the parent key (2) · says the characteristic note must be emphasized, since without it the mode is inaudible (1) · says the chord that note produces must actually appear, and the parent's V must be avoided (2)
-> A mode isn't a set of notes, it's a set of notes plus a tonal centre the harmony keeps confirming — and the same seven notes will confirm seven different centres depending on what the chords do. If the vamp keeps resolving toward the parent major, the parent major is what you'll hear no matter which scale the melody came from. Fixing it is harmonic, not scalewise: make the ♮6 audible, make sure the major IV it produces is actually in the loop, and take out anything that functions as the parent's dominant. Think of it as D minor with a raised 6th rather than as the white notes starting from D, and the writing tends to fix itself.
+> **A mode** is a set of notes plus a tonal centre the harmony keeps confirming. The same seven notes confirm seven different centres.
+> **If the vamp resolves to the parent major,** you hear the parent major whatever scale the melody used.
+> **Fix harmonically:** make the ♮6 audible, put the major IV it produces in the loop, and remove anything that works as the parent's dominant.
+> **Think parallel:** D minor with a raised 6th, not the white notes from D.
 >
 > **Q23.** **A chromatic mediant — a 3rd away with a quality the key doesn't provide**
-> In C those are E, A, E♭ and A♭ major. They don't sound random because each shares a common tone with the tonic — one note holds while everything else shifts — and because they have no dominant pull, they arrive rather than resolve. That reads as a lift or a scene change, which is exactly what bar 4 was asking for.
+> **In C:** E, A, E♭ and A♭ major.
+> **Why they don't sound random:** each shares a common tone with the tonic (E, E, G, C respectively) while everything else shifts.
+> **No dominant pull,** so they arrive rather than resolve. That reads as a lift or scene change, which is what bar 4 needed.
 >
 > **Q24.** **Truck driver if the lift should be heard · modal shift or its own V if it shouldn't**
 > The truck driver's modulation is the blunt unprepared step up; the subtler pair are shifting the mode instead of the key, and approaching the new tonic through its own dominant.
 > *Rubric (5):* describes the truck driver as an unprepared step up that reliably raises energy and openly announces itself (2) · names two subtler options from modal shift, approaching the new tonic through its own dominant, or pivoting on a shared chord (2) · says the choice is decided by how much the lift should be noticed (1)
-> All three raise the last chorus; they differ in how visible the seam is. The truck driver's modulation shoves everything up a step with no preparation, which is why it works and why it reads as a gimmick — nothing hides it. A modal shift keeps the tonic and changes the collection, so the colour changes dramatically while the ground stays put and no key change is really happening. Approaching the new tonic through its own dominant costs one chord and makes the arrival sound intended rather than sudden. What decides is not which is more sophisticated but whether the song wants the lift to be heard as an event. A stadium-final chorus can afford to announce itself; a track built on subtlety cannot, and there the pivot or the modal shift is the honest answer.
+> **Truck driver (up a step):** no preparation, so it works and reads as a gimmick. Nothing hides the seam.
+> **Modal shift:** keeps the tonic and changes the collection. The colour changes while the ground stays put.
+> **Approach via the new tonic's own dominant:** one chord, and the arrival sounds intended rather than sudden.
+> **What decides:** whether the song wants the lift heard as an event. A stadium-final chorus can announce itself; a subtle track should use the pivot or modal shift.
 
 ## ✅ End of test

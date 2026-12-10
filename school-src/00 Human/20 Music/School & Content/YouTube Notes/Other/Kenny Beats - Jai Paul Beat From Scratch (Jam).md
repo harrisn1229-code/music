@@ -21,7 +21,9 @@ briefed: backlog
 
 ## Synopsis
 
-A 10-minute Jai Paul-style cook-up edited by fliko into "14 steps" — but the steps live in on-screen captions and the music itself, not the audio. The spoken content is stream banter plus a few asides: the drums are sampled (not played), he hunts for "a standard 808 kick," de-noises his guitar takes, and jams pentatonic guitar over the groove. **Watch-mostly** — pairs with [[Kenny Beats - How to Make a Guitar Sample]], which teaches the same Jai Paul guitar tone with full narration.
+- A 10-minute Jai Paul-style cook-up edited by fliko into "14 steps" — but the steps live in on-screen captions and the music itself, not the audio.
+  - The spoken content is stream banter plus a few asides: the drums are sampled (not played), he hunts for "a standard 808 kick," de-noises his guitar takes, and jams pentatonic guitar over the groove.
+  - **Watch-mostly** — pairs with [[Kenny Beats - How to Make a Guitar Sample]], which teaches the same Jai Paul guitar tone with full narration.
 
 ## Techniques
 

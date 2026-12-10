@@ -19,7 +19,8 @@ briefed: 2026-W31
 📺 [Watch on YouTube](https://www.youtube.com/watch?v=Fjz3epEjKOU)
 
 ## Synopsis
-Underbelly frames bass's job as sitting at the intersection of rhythm (locking with the kick), harmony (playing chord roots), and melody (licks between chords) — "the glue that holds the band together" — then builds four distinct, disco-influenced basslines against four increasingly energetic drum sections of the same track, all centered on the same tonal target (A). The core funk vocabulary demonstrated: syncopating off the kick, jumping the same note up/down an octave ("uppers and downers"), and chromatic stepwise walks connecting one phrase to the next, all while deliberately writing a fresh rhythmic idea for each new section rather than reusing the same pattern.
+- Underbelly frames bass's job as sitting at the intersection of rhythm (locking with the kick), harmony (playing chord roots), and melody (licks between chords) — "the glue that holds the band together" — then builds four distinct, disco-influenced basslines against four increasingly energetic drum sections of the same track, all centered on the same tonal target (A).
+  - The core funk vocabulary demonstrated: syncopating off the kick, jumping the same note up/down an octave ("uppers and downers"), and chromatic stepwise walks connecting one phrase to the next, all while deliberately writing a fresh rhythmic idea for each new section rather than reusing the same pattern.
 
 ## Techniques
 - **Bass has three simultaneous jobs: rhythm, harmony, melody** — rhythmic because it locks with the kick to form the groove/low end; harmonic because it plays the root note of whatever chord is currently sounding; melodic because it can carry the main hook or fill the gaps between chords. Bass sits at the intersection of all three, which is what makes it "the glue" holding a band/arrangement together. → [[Bassline Writing]]

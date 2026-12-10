@@ -34,8 +34,15 @@ Used on a dedicated send/return for a shimmer texture layered under the dry sign
 
 ## Techniques
 
-- **Bright Hall algorithm, Center width, on a guitar arpeggio for an ethereal wash** — Valhalla Shimmer's **Bright Hall** mode set to **Center** width turns a plucky/arpeggiated clean guitar part into a beautiful, ethereal shimmer wash — the go-to when a source needs to read as dreamy/emo/ambient rather than just "reverberant." Pair with BLEASS Granulizer's pitched-delay mode (see [[Plugin Wishlist]]) for even more ethereal depth on top. → [[Ambient Texture and Field Recording]] — You Suck at Producing (Underbelly), [How To Make EDM (Emo Dance Music)](https://www.youtube.com/watch?v=skrcNjB4NIc)
-- **First-call reverb for turning a plain/dry source into a lush ambient soundscape, with Supermassive as the free fallback** — for a fast lush-pad/wash effect, ValhallaShimmer is the first reach; if the $50 isn't worth it yet, Valhalla's free Supermassive gets close, especially starting from one of its own reverb presets rather than dialing from scratch. Chain it early in a soundscape-building signal path — before granular/tape/pitch layers stack on top. → [[Grain Delay]] — You Suck at Producing, [The best FX for creating LUSH Soundscapes](https://www.youtube.com/watch?v=wysKsyJf7dg)
+- **Bright Hall algorithm, Center width, on a guitar arpeggio for an ethereal wash**
+  - Valhalla Shimmer's **Bright Hall** mode set to **Center** width turns a plucky/arpeggiated clean guitar part into a beautiful, ethereal shimmer wash
+  - The go-to when a source needs to read as dreamy/emo/ambient rather than just "reverberant." Pair with BLEASS Granulizer's pitched-delay mode (see [[Plugin Wishlist]]) for even more ethereal depth on top.
+  - → [[Ambient Texture and Field Recording]] — You Suck at Producing (Underbelly), [How To Make EDM (Emo Dance Music)](https://www.youtube.com/watch?v=skrcNjB4NIc)
+- **First-call reverb for turning a plain/dry source into a lush ambient soundscape, with Supermassive as the free fallback**
+  - For a fast lush-pad/wash effect, ValhallaShimmer is the first reach
+  - If the $50 isn't worth it yet, Valhalla's free Supermassive gets close, especially starting from one of its own reverb presets rather than dialing from scratch.
+  - Chain it early in a soundscape-building signal path — before granular/tape/pitch layers stack on top.
+  - → [[Grain Delay]] — You Suck at Producing, [The best FX for creating LUSH Soundscapes](https://www.youtube.com/watch?v=wysKsyJf7dg)
 
 ## Used in my chains
 

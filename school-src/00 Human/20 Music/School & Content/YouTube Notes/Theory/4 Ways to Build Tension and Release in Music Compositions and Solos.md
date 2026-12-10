@@ -23,7 +23,9 @@ tags: [yt-note, music, watch-only, harmony, tension-release, composition, soloin
 
 ## Synopsis
 
-Four devices for building and discharging tension, framed in the description around the physical jolt a listener feels when tension resolves. Two of the four are named there — **tension and release chords, and silence** — the remaining two are only in the video. Applies to both writing and soloing, which is why it sits in Theory rather than under Guitar.
+- Four devices for building and discharging tension, framed in the description around the physical jolt a listener feels when tension resolves.
+  - Two of the four are named there — **tension and release chords, and silence** — the remaining two are only in the video.
+  - Applies to both writing and soloing, which is why it sits in Theory rather than under Guitar.
 
 ## What to watch for
 

@@ -30,8 +30,13 @@ Sits in a MIDI chain wherever velocity needs setting or randomizing; when used a
 
 ## Techniques
 
-- **Fixed-mode random range for humanized velocity** — set mode to **Fixed**, **Random** to a modest range (e.g. 20–30), and turn up **Output High** so every note passing through gets a random velocity within that band — an easy way to de-robotify a static or arpeggiated line. → [[Randomized Rack Design]] — dnksaus, [generating music using our BRAINS (+ controlled randomness)](https://www.youtube.com/watch?v=FykE1BOrcOg)
-- **Fully-randomized Velocity as an instrument-selector, instead of a chain-selector macro** — rather than routing a rack's chain-selector bar to a macro/Random Generator to pick which instrument chain fires, distribute the rack's chains by **Velocity** range instead and put a Velocity device (fully randomized) right before it — every incoming note gets a random velocity, which in turn picks a random instrument from the rack, so a single note can trigger any of 6–8 layered sound sources without touching the chain-selector mechanism at all. → [[Randomized Rack Design]] — dnksaus, [generating music using our BRAINS (+ controlled randomness)](https://www.youtube.com/watch?v=FykE1BOrcOg)
+- **Fixed-mode random range for humanized velocity**
+  - Set mode to **Fixed**, **Random** to a modest range (e.g. 20–30), and turn up **Output High** so every note passing through gets a random velocity within that band — an easy way to de-robotify a static or arpeggiated line.
+  - → [[Randomized Rack Design]] — dnksaus, [generating music using our BRAINS (+ controlled randomness)](https://www.youtube.com/watch?v=FykE1BOrcOg)
+- **Fully-randomized Velocity as an instrument-selector, instead of a chain-selector macro**
+  - Rather than routing a rack's chain-selector bar to a macro/Random Generator to pick which instrument chain fires, distribute the rack's chains by **Velocity** range instead and put a Velocity device (fully randomized) right before it
+  - Every incoming note gets a random velocity, which in turn picks a random instrument from the rack, so a single note can trigger any of 6–8 layered sound sources without touching the chain-selector mechanism at all.
+  - → [[Randomized Rack Design]] — dnksaus, [generating music using our BRAINS (+ controlled randomness)](https://www.youtube.com/watch?v=FykE1BOrcOg)
 
 ## See also
 

@@ -12,11 +12,18 @@ lesson: 1
 **Q.** You made a loop, loved it, and an hour later it feels worthless. What's the actual diagnosis?
 
 > [!question]- Answer
-> **The idea was never bad — it was alone.** A loop that bores you isn't asking for a new idea, it's asking for a **B section**. Kenny Beats: "a lot of ideas you're throwing out are really good ideas missing one other little idea to point out what it is you're doing." There is also a hard ceiling here: no amount of subtractive variation on one loop sustains a full song — a genuinely second loop is eventually unavoidable, and most attempts at it will be discardable before one lands.
+> **The idea was never bad — it was alone.**
+>
+> A loop that bores you needs a **B section**, not a new idea.
+>
+> Kenny Beats: "a lot of ideas you're throwing out are really good ideas missing one other little idea to point out what it is you're doing."
+>
+> Hard ceiling: subtractive variation on one loop can't carry a full song. A genuinely second loop is unavoidable, and most attempts at it get discarded before one lands.
 
 ## Why it matters
 
-Loop-itis is the single biggest reason projects die in the folder, and it's a misdiagnosis rather than a skill gap. Expecting the mediocre second-loop attempts is part of the technique, not a sign something's wrong.
+- Loop-itis is the biggest reason projects die in the folder. It's a misdiagnosis, not a skill gap.
+- Expect the mediocre second-loop attempts — they're part of the technique.
 
 ## Drill
 

@@ -12,11 +12,14 @@ lesson: 4
 **Q.** What is granular synthesis, and what's its defining property?
 
 > [!question]- Answer
-> It **chops audio into very short grains (~1–100 ms) and replays them** with independent control over **position, size, density and pitch**. The defining property: **playback position and pitch are decoupled**, so you can freeze a moment indefinitely or stretch enormously without transposing.
+> **Chops audio into very short grains (~1–100 ms) and replays them**, with independent **position, size, density and pitch**.
+>
+> **Defining property: playback position and pitch are decoupled** — freeze a moment or stretch hugely without transposing.
 
 ## Why it matters
 
-'Glitchy stuff' is a real use but undersells it badly. The decoupling is what makes everything else possible — texture, pads, extreme stretching, clouds from a half-second source. Its best use is as a **resampling target**: print something, granulate it, print again.
+- Decoupling enables texture, pads, extreme stretching, clouds from a half-second source — not just "glitchy".
+- Best as a **resampling target:** print, granulate, print again.
 
 ## Drill
 

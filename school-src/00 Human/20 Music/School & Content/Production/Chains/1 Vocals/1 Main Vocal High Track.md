@@ -60,8 +60,13 @@ Same console pass as [[1 Main Vocal Track|Main Vocal Track]] §3, printed conser
 Routing: **Main Vocal High → [[2 Main Vocal Group|Main Vocal Group]] → [[3 Vocal Bus|Vocal Bus]] → [[Master Chain]]** — dry track, chain on the group.
 
 - Share the lead's reverb/delay sends at slightly *higher* send levels — pushes the layer back in depth.
-- **Delay:** cohesion delay via the shared group send (a touch hotter than the lead for depth), sidechain-ducked with the lead so tails sit behind → [[Sidechaining]]. A specific-word throw stays an insert on a dedicated throw track ([[EchoBoy]]), never this track's send. Cohesion → group send · moment → insert.
-- 🎬 *From video:* on a hook/chorus this layer can also be pushed hard and *audible* rather than tucked-back cohesion — a large-room [[ValhallaRoom]] verb, deliberately heavy, as a featured chorus-uplift effect, not glue. This is the exception to "invisibility is the job" above, reserved for a chorus moment — Kevin Davis (Mix with the Masters), [Mixing Vocals from 'Dancing With A Stranger' with Kevin Davis](https://www.youtube.com/watch?v=bQIZONdZvk8)
+- **Delay:**
+  - Cohesion delay via the shared group send (a touch hotter than the lead for depth), sidechain-ducked with the lead so tails sit behind → [[Sidechaining]].
+  - A specific-word throw stays an insert on a dedicated throw track ([[EchoBoy]]), never this track's send.
+  - Cohesion → group send · moment → insert.
+- 🎬 *From video:* on a hook/chorus this layer can also be pushed hard and *audible* rather than tucked-back cohesion — a large-room [[ValhallaRoom]] verb, deliberately heavy, as a featured chorus-uplift effect, not glue.
+  - This is the exception to "invisibility is the job" above, reserved for a chorus moment
+  - — Kevin Davis (Mix with the Masters), [Mixing Vocals from 'Dancing With A Stranger' with Kevin Davis](https://www.youtube.com/watch?v=bQIZONdZvk8)
 
 ## Variations
 
@@ -70,7 +75,10 @@ Routing: **Main Vocal High → [[2 Main Vocal Group|Main Vocal Group]] → [[3 V
 
 ## From videos
 
-- **Octave-up doubled vocal drenched in a large room reverb as a deliberate, audible chorus-uplift effect — the opposite of this track's usual "invisibility is the job" treatment.** On Sam Smith's chorus ("Dancing With A Stranger"): "there was this high octave vocal verbed out, we used the large room — that's just his vocal, octaved up... nothing major, just to uplift the chorus slightly." Paired against a [[Vocoder]] treatment on the song's second lead vocalist for the same job (uplift the chorus) but a deliberately different color — "it's just a different color for the chorus." *(qualitative only — no decay/mix given)* → [[ValhallaRoom]], [[Vocoder]], [[Reverb]] (effect) — Kevin Davis (Mix with the Masters), [Mixing Vocals from 'Dancing With A Stranger' with Kevin Davis](https://www.youtube.com/watch?v=bQIZONdZvk8)
+- **Octave-up doubled vocal drenched in a large room reverb as a deliberate, audible chorus-uplift effect — the opposite of this track's usual "invisibility is the job" treatment.**
+  - On Sam Smith's chorus ("Dancing With A Stranger"): "there was this high octave vocal verbed out, we used the large room — that's just his vocal, octaved up... nothing major, just to uplift the chorus slightly." Paired against a [[Vocoder]] treatment on the song's second lead vocalist for the same job (uplift the chorus) but a deliberately different color
+  - "it's just a different color for the chorus." *(qualitative only — no decay/mix given)*
+  - → [[ValhallaRoom]], [[Vocoder]], [[Reverb]] (effect) — Kevin Davis (Mix with the Masters), [Mixing Vocals from 'Dancing With A Stranger' with Kevin Davis](https://www.youtube.com/watch?v=bQIZONdZvk8)
 
 ## Sources
 

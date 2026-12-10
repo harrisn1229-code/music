@@ -34,7 +34,9 @@ Placed after the main vocal compressor, alongside/instead of a dedicated de-esse
 
 ## Techniques
 
-- **De-ess background vocal doubles noticeably harder than the lead vocal, since the ear can't discern multiple simultaneous S sounds unless they land out of time with each other.** Tony Maserati: "We don't need more than one S — your ear doesn't really discern between how many S's are there unless they're out of time. In this case we want to hear a little bit of that double S but much lower level, that'll keep the lead vocal in the center in front of the listener." A stack of un-de-essed doubles reads as sibilant clutter even when each one individually sounds fine. → [[De-essing]], [[Vocal Stacks and Ad-libs]], [[1 Vocals/2 Backup Vocals Group|Backup Vocals Group]] — Tony Maserati (Mix with the Masters), [[Background Vocals  - Tony Maserati]]
+- **De-ess background vocal doubles noticeably harder than the lead vocal, since the ear can't discern multiple simultaneous S sounds unless they land out of time with each other.**
+  - Tony Maserati: "We don't need more than one S — your ear doesn't really discern between how many S's are there unless they're out of time. In this case we want to hear a little bit of that double S but much lower level, that'll keep the lead vocal in the center in front of the listener." A stack of un-de-essed doubles reads as sibilant clutter even when each one individually sounds fine.
+  - → [[De-essing]], [[Vocal Stacks and Ad-libs]], [[1 Vocals/2 Backup Vocals Group|Backup Vocals Group]] — Tony Maserati (Mix with the Masters), [[Background Vocals  - Tony Maserati]]
 
 ## Key Parameters
 

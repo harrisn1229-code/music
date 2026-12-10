@@ -8,7 +8,10 @@ created: 2026-08-12
 
 # Jazz Fusion
 
-**What makes it the genre:** jazz harmony and improvisation played with the instrumentation and production of a band record. The two things that separate it from straight jazz are **contrast** — sections that genuinely change character rather than one groove with solos over it — and **realism**, since most of it is now written into a DAW with virtual instruments and has to sound like humans in a room.
+- **What makes it the genre:** jazz harmony and improvisation played with the instrumentation and production of a band record.
+- The two things that separate it from straight jazz are **contrast**
+- Sections that genuinely change character rather than one groove with solos over it
+- And **realism**, since most of it is now written into a DAW with virtual instruments and has to sound like humans in a room.
 
 ## The pillars
 

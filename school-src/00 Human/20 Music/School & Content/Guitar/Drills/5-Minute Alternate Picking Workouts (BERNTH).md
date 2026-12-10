@@ -15,19 +15,18 @@ music_enriched: true
 
 # 5-Minute Alternate Picking Workouts (BERNTH)
 
-Two paired 5-minute daily play-alongs covering two distinct alternate-picking sub-skills:
+**What it is** — two paired 5-minute daily play-alongs, one skill each.
 
-- **Hand synchronization** — a scale pattern with open strings woven in, moved to four fretboard positions. The open strings expose sync errors a fretted note would hide.
-- **Endurance** — sustaining fast picking over a longer passage rather than a short burst, with a specifically lighter/relaxed attack (a hard "burst" attack doesn't hold up over a sustained passage).
+- **Hand synchronization** — a scale pattern with open strings woven in, moved to four positions. Open strings expose sync errors that fretted notes hide.
+- **Endurance** — fast picking sustained over a longer passage, with a lighter, relaxed attack. A hard burst attack won't last.
 
 ## How to run it
 
-- Run either (or both) daily; log the tempo/point you got stuck at and try to beat it next session.
-- For the endurance workout specifically, keep picking attack light — resist the urge to attack harder as fatigue sets in.
+1. Run either one or both daily.
+2. Endurance: keep the attack light. Don't dig in harder as you tire.
+3. Log the tempo where you got stuck; try to beat it next session.
 
-## Why `reinforces: []` is correct here
-
-Pure right-hand mechanics (sync and endurance) — no theory content applied.
+**Why no concepts** — right-hand mechanics (sync and endurance) only.
 
 ## Related
 

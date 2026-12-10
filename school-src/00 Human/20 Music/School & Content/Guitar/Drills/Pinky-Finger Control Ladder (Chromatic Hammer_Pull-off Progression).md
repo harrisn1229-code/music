@@ -15,20 +15,24 @@ music_enriched: true
 
 # Pinky-Finger Control Ladder (Chromatic Hammer/Pull-off Progression)
 
-A 4-note A minor pattern (frets 5-7-8 on the low E string, 5-7 on the A string), moved chromatically across all six strings, layered up in three stages to fix pinky "flying" between string changes.
+**What it is** — a 4-note pattern moved chromatically across all six strings, built up in stages. Fixes the pinky "flying" away at string changes.
 
-## The ladder
+## The pattern
 
-1. Picked, slow — focus purely on keeping the pinky close to the fretboard after each string change rather than letting it drift.
-2. Add a hammer-on — only one picking stroke per string, the rest hammered.
-3. Add a pull-off after the hammer-on — start in one position (E/A strings only) before moving across the neck; avoid a large pull-off motion that grazes neighboring strings.
-4. Hardest variation — add one more hammer-on to fill the remaining 8th-note rest, producing a continuous gapless eighth-note stream.
+- **Low E string** — frets 5, 7, 8
+- **A string** — frets 5, 7
+- Shifted up a fret at a time across the strings.
 
-Every note (picked or legato'd) should be equally audible and articulated — the target is that a listener can't tell which notes were picked.
+## How to run it
 
-## Why `reinforces: []` is correct here
+1. **Picked, slow** — only goal: keep the pinky close to the fretboard after each string change.
+2. **Add a hammer-on** — one pick stroke per string, the rest hammered.
+3. **Add a pull-off after the hammer-on** — start on the E and A strings only, then move across the neck. Keep the pull-off small so it doesn't graze neighbouring strings.
+4. **Hardest** — add one more hammer-on to fill the remaining 8th-note rest, so the line is a gapless 8th-note stream.
 
-Pure fretting-hand finger-independence/control drilling on a fixed chromatic shape — no scale, mode or chord-tone knowledge involved.
+**Target** — every note, picked or legato, equally loud and clear. A listener can't tell which were picked.
+
+**Why no concepts** — finger independence on a fixed chromatic shape; no scale, mode or chord-tone knowledge.
 
 ## Related
 

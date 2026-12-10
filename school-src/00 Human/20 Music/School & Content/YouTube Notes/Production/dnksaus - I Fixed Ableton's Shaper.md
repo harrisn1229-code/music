@@ -20,7 +20,10 @@ briefed: 2026-W31
 
 ## Synopsis
 
-A two-part video: first a genuinely useful walkthrough of stock **Shaper**'s Live 12 additions (Mod mode, bipolar/unipolar, Manual mode) that the vault's existing Shaper note hadn't captured, then the pitch for dnksaus's own Max for Live "fix" — **Multi-Shaper** and **Multi-Shaper MIDI** — built because hand-stacking several stock Shapers on Manual mode, one at a time, to sketch one expressive bass automation patch is slow. Multi-Shaper randomizes eight Shaper-style curves at once (with controls for point density, curviness, and a guaranteed max/min per curve), can flip all eight between Mod/Remote or polarity at once, rotates mappings between shapers for instant variation, and can lock all eight to one shared shape. Multi-Shaper MIDI does the same thing per incoming note instead of per macro turn. The back half is a speed-build of two bass/wamp patches (Operator → reverb → OTT → multiband compression → Multi-Shaper/Multi-Shaper MIDI mapped across FM, filter frequency, Shaper drive, oscillator envelope, dry/wet) to show the device in action, plus reassurance that Randomize is fully undo-safe and recallable via presets.
+- A two-part video: first a genuinely useful walkthrough of stock **Shaper**'s Live 12 additions (Mod mode, bipolar/unipolar, Manual mode) that the vault's existing Shaper note hadn't captured, then the pitch for dnksaus's own Max for Live "fix" — **Multi-Shaper** and **Multi-Shaper MIDI** — built because hand-stacking several stock Shapers on Manual mode, one at a time, to sketch one expressive bass automation patch is slow.
+  - Multi-Shaper randomizes eight Shaper-style curves at once (with controls for point density, curviness, and a guaranteed max/min per curve), can flip all eight between Mod/Remote or polarity at once, rotates mappings between shapers for instant variation, and can lock all eight to one shared shape.
+  - Multi-Shaper MIDI does the same thing per incoming note instead of per macro turn.
+  - The back half is a speed-build of two bass/wamp patches (Operator → reverb → OTT → multiband compression → Multi-Shaper/Multi-Shaper MIDI mapped across FM, filter frequency, Shaper drive, oscillator envelope, dry/wet) to show the device in action, plus reassurance that Randomize is fully undo-safe and recallable via presets.
 
 ## Techniques
 

@@ -35,6 +35,11 @@ Rarely alone — but a signature hat pattern or shimmer swell can be the section
 
 ## Drum lanes in this slot (from books)
 
-- **Hat sizzle is a shelf, not a peak, and the "harsh" high cuts up here are mostly headroom hygiene.** Hats: high **shelf 7–10 kHz+** for sizzle. Snare crisp **5–7 kHz** and tom punch **5–10 kHz** reach in from [[LEAD Slot]]. The source's "remove harsh freq" high cuts (snare **15–20 kHz**, hats **18–20 kHz**) are worth treating as headroom moves only — genuine harshness is a 2–5 kHz (snare) / 5–12 kHz (hats) problem, better handled dynamically with [[Soothe2]] as the rules above already say. Vocal air still beats hat sparkle when they collide. → [[EQ]], [[De-essing]], [[1 Drums Hat Track]] — Whipped Cream Sounds, [[Drum Mixing EQ Guide - Enrichment|Drum Mixing EQ Guide]]
+- **Hat sizzle is a shelf, not a peak, and the "harsh" high cuts up here are mostly headroom hygiene.**
+  - Hats: high **shelf 7–10 kHz+** for sizzle.
+  - Snare crisp **5–7 kHz** and tom punch **5–10 kHz** reach in from [[LEAD Slot]].
+  - The source's "remove harsh freq" high cuts (snare **15–20 kHz**, hats **18–20 kHz**) are worth treating as headroom moves only — genuine harshness is a 2–5 kHz (snare) / 5–12 kHz (hats) problem, better handled dynamically with [[Soothe2]] as the rules above already say.
+  - Vocal air still beats hat sparkle when they collide.
+  - → [[EQ]], [[De-essing]], [[1 Drums Hat Track]] — Whipped Cream Sounds, [[Drum Mixing EQ Guide - Enrichment|Drum Mixing EQ Guide]]
 
 *Neighbors: [[LEAD Slot]] below. Index: [[Sound Palette]].*

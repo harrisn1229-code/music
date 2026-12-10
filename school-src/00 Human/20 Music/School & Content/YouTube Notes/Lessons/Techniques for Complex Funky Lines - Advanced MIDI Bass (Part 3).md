@@ -19,7 +19,9 @@ briefed: backlog
 
 ## Synopsis
 
-Part 3 (final) of the series (← [[How to Write Advanced MIDI Basslines (Part 1) - Essential Knowledge]], [[Creating the Perfect Bass Groove - Advanced MIDI Bass (Part 2)]]) — the most advanced example, a funk-fusion line over a fast-changing D minor progression (Dm9–E♭m9–Dm9–G9, G9–B♭maj7–Aalt, etc.) with a slap-capable electric bass tone. Same Tone/Note Choice/Groove lens as parts 1–2, now applied to genuinely complex harmonic motion, walking lines, chord-tone reinterpretation, and a "disintegration" fill concept borrowed from drum-fill logic. Konyi closes the series by naming the full three-part method explicitly: listen first, then tone (shapes the vibe), then note choice (reflects the chords/key), then groove (interfaces with the drums) — and demonstrates a deliberately "wrong" counter-example (root notes only, ignoring the drums) as a contrast case.
+- Part 3 (final) of the series (← [[How to Write Advanced MIDI Basslines (Part 1) - Essential Knowledge]], [[Creating the Perfect Bass Groove - Advanced MIDI Bass (Part 2)]]) — the most advanced example, a funk-fusion line over a fast-changing D minor progression (Dm9–E♭m9–Dm9–G9, G9–B♭maj7–Aalt, etc.) with a slap-capable electric bass tone.
+  - Same Tone/Note Choice/Groove lens as parts 1–2, now applied to genuinely complex harmonic motion, walking lines, chord-tone reinterpretation, and a "disintegration" fill concept borrowed from drum-fill logic.
+  - Konyi closes the series by naming the full three-part method explicitly: listen first, then tone (shapes the vibe), then note choice (reflects the chords/key), then groove (interfaces with the drums) — and demonstrates a deliberately "wrong" counter-example (root notes only, ignoring the drums) as a contrast case.
 
 ## Techniques
 

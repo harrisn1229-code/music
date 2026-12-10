@@ -19,7 +19,9 @@ briefed: backlog
 📺 [Watch on YouTube](https://www.youtube.com/watch?v=Noouom1jrSY)
 
 ## Synopsis
-The definitive parameter-by-parameter walkthrough of Ableton's stock Grain Delay, wrapped in the channel's usual absurdist framing. Explains every control from first principles — Feedback as repeat count, the delay-time grid vs. free milliseconds, Pitch in semitones, Frequency as grain size, Spray as timing randomization, and the XY macro pad — then lands on two genuinely reusable workflow habits: pairing the device with an Auto Filter and building a parallel wet/dry Audio Effect Rack to keep the source's original character present underneath the granular treatment, and confirming the same chain works just as well on percussion as it does on melodic/harmonic material. The most complete single-device breakdown in this batch.
+- The definitive parameter-by-parameter walkthrough of Ableton's stock Grain Delay, wrapped in the channel's usual absurdist framing.
+  - Explains every control from first principles — Feedback as repeat count, the delay-time grid vs. free milliseconds, Pitch in semitones, Frequency as grain size, Spray as timing randomization, and the XY macro pad — then lands on two genuinely reusable workflow habits: pairing the device with an Auto Filter and building a parallel wet/dry Audio Effect Rack to keep the source's original character present underneath the granular treatment, and confirming the same chain works just as well on percussion as it does on melodic/harmonic material.
+  - The most complete single-device breakdown in this batch.
 
 ## Techniques
 - **Feedback sets the number of repetitions, same as any delay** — turning Feedback up increases how many times the signal repeats.

@@ -30,7 +30,9 @@ Insert on a texture or transition layer specifically for the per-ear pitch-delay
 
 ## Techniques
 
-- **Independent per-ear pitch-delay with vibrato-style modulation for a genuinely stereo effect** — sets a different pitched-delay result on the left vs. right ear, with modulation (vibrato-type movement) layered on top of the pitch/delay — called out specifically as "really cool for stereo-effect kind of stuff," distinct from a centered mono delay panned wide. → [[Delay]], [[Shifter]] — dnksaus, [Ableton Delay Sound Design](https://www.youtube.com/watch?v=DCIEayyv1bk)
+- **Independent per-ear pitch-delay with vibrato-style modulation for a genuinely stereo effect**
+  - Sets a different pitched-delay result on the left vs. right ear, with modulation (vibrato-type movement) layered on top of the pitch/delay — called out specifically as "really cool for stereo-effect kind of stuff," distinct from a centered mono delay panned wide.
+  - → [[Delay]], [[Shifter]] — dnksaus, [Ableton Delay Sound Design](https://www.youtube.com/watch?v=DCIEayyv1bk)
 
 ## See also
 

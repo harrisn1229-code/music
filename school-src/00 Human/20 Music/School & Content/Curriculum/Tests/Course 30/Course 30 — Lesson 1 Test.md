@@ -143,9 +143,14 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q11.** **No player played the chord — it is a 12-string, a bass, a piano, a second guitar and room bleed at once**
 > *Rubric (5):* says the sonority is produced by several instruments together, so no single instrument can reproduce it (2) · says register and doubling are therefore part of the chord's identity (2) · draws the conclusion that a chord symbol names pitch content and not a sound (1)
-> The recognisable sound is the sum of instruments in a room, including the acoustic guitar's soundbox picking up everything else. Guitarists have chased it for six decades and every published solution keeps some elements and sacrifices others, because there is no single-instrument answer. Even the guitarist who played on the record named his own four-note shape correctly and said you would have to ask the bassist about the bass note. What that proves is the limit of chord symbols: a name fixes pitch classes, and everything that actually made the sound — register, doubling, decay, the room — lives outside the name.
+> **The sound is the sum of instruments in a room,** including the acoustic guitar's soundbox picking up everything else.
+> **Six decades of attempts** each keep some elements and sacrifice others. No single-instrument answer exists.
+> **Even the guitarist on the record** named his own four-note shape correctly and said to ask the bassist about the bass note.
+> **What that shows:** a chord name fixes pitch classes. Register, doubling, decay and the room live outside the name.
 >
 > **Q12.** **A shell or rootless voicing, up out of the vocal's register**
 > *Rubric (5):* keeps the 3rd and 7th and says why they are non-negotiable (2) · drops the root and the 5th, with the bass named as the reason the root is safe to drop (2) · addresses register — comping higher so the low mids stay clear under the voice (1)
-> The 3rd and 7th are what make the chord that chord, so they stay; the 5th adds nothing to identity and goes first; the root is covered by the bass and its finger is better spent on the extension you actually want to hear. That leaves a shell or a rootless grip, which is also the answer to the arrangement problem: the same chord low on the neck is mud under a vocal and fine as a solo statement, so when something else occupies the low mids you comp higher. On an unfamiliar tune that combination is also the fastest to find, because a shell is unambiguous and transposes without thought.
+> **3rd and 7th** stay. **5th** adds nothing to identity and goes first. **Root** is covered by the bass, so spend that finger on the extension you want.
+> **Result:** a shell or rootless grip, which also solves the arrangement problem. The same chord low on the neck is mud under a vocal, so when something else holds the low mids, comp higher.
+> **On an unfamiliar tune** a shell is the fastest to find: unambiguous, and it transposes without thought.
 ## ✅ End of test

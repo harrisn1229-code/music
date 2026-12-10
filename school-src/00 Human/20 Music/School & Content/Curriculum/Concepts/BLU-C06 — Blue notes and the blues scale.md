@@ -16,7 +16,8 @@ lesson: 3
 
 ## Why it matters
 
-A common confusion: the ♭5 forms a tritone with the root, but blue notes are the three flattened degrees, not an interval. Sitting on the ♭5 sounds wrong; passing through it between the 4th and 5th is the most characteristic sound in the vocabulary.
+- Blue notes are three flattened degrees, not an interval — don't confuse the ♭5's tritone with the definition.
+- Sitting on the ♭5 sounds wrong; passing through it between the 4th and 5th is the most characteristic sound in the vocabulary.
 
 ## Drill
 

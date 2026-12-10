@@ -13,7 +13,9 @@ briefed: backlog
 # Roland Juno-6 / Juno-60
 
 ## What it is
-The original Junos — Roland's first affordable polysynths and the [[Roland Juno-106]]'s slightly wilder parents. Same one-DCO-plus-chorus recipe, but with an **arpeggiator**, punchier envelopes, and a filter many players swear is sweeter than the 106's. The Juno-60 (patch memory, DCB interface) is the studio darling that never went out of style.
+- The original Junos — Roland's first affordable polysynths and the [[Roland Juno-106]]'s slightly wilder parents.
+- Same one-DCO-plus-chorus recipe, but with an **arpeggiator**, punchier envelopes, and a filter many players swear is sweeter than the 106's.
+- The Juno-60 (patch memory, DCB interface) is the studio darling that never went out of style.
 
 ## What makes the sound
 - **Same DNA as the 106**: rock-stable DCO, sub-osc slider, PWM, the BBD chorus that turns one oscillator into an ensemble — see [[Roland Juno-106]] for the full anatomy.

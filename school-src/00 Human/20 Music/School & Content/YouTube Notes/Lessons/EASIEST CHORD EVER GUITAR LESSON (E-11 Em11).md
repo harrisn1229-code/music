@@ -23,7 +23,9 @@ tags: [yt-note, music, watch-only, guitar, chords, extended-chords, voicings, ja
 
 ## Synopsis
 
-A joke-framed but genuinely useful minute on **Em11**. The description carries the actual theory and is worth reading before watching: a full E minor 11 is 1–♭3–5–♭7–9–11, six notes; the guitar has six strings and jazz voicings are typically four notes or fewer, so the 9 gets dropped and the chord is *still* Em11 — not, he argues at length, "Em7(add11)". The point underneath the joke is that extended-chord names describe the highest extension reached, not a requirement to voice every degree below it.
+- A joke-framed but genuinely useful minute on **Em11**.
+  - The description carries the actual theory and is worth reading before watching: a full E minor 11 is 1–♭3–5–♭7–9–11, six notes; the guitar has six strings and jazz voicings are typically four notes or fewer, so the 9 gets dropped and the chord is *still* Em11 — not, he argues at length, "Em7(add11)".
+  - The point underneath the joke is that extended-chord names describe the highest extension reached, not a requirement to voice every degree below it.
 
 ## What to watch for
 

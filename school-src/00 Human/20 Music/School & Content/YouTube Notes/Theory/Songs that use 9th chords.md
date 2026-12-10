@@ -22,7 +22,11 @@ A 9th-chords-only deep dive (a companion/earlier piece to [[Songs that use 9th, 
 
 ## Techniques
 
-- **The 9th degree itself never moves between dominant 9, major 9, minor 9, or add9 — only what's BELOW it changes.** C9 (full name "C dominant 9") = C7 (dominant) + 9th. Cmaj9 = Cmaj7 + the SAME 9th note. Cm9 = Cm7 + the SAME 9th note. In every case, the "major/dominant/minor" label describes the underlying 7th-chord quality, not the 9th itself — genuinely easy to misread given the name foregrounds "9."
+- **The 9th degree itself never moves between dominant 9, major 9, minor 9, or add9 — only what's BELOW it changes.**
+  - C9 (full name "C dominant 9") = C7 (dominant) + 9th.
+  - Cmaj9 = Cmaj7 + the SAME 9th note.
+  - Cm9 = Cm7 + the SAME 9th note.
+  - In every case, the "major/dominant/minor" label describes the underlying 7th-chord quality, not the 9th itself — genuinely easy to misread given the name foregrounds "9."
 - **Dominant 9 as a "blues-tonality upgrade" on the tonic** — using a dominant 9 rather than a plain dominant 7 chord even ON the tonic (not just V), for extra depth in blues-derived music: "Papa's Got a Brand New Bag" (James Brown). "Play That Funky Music" (Wild Cherry) — used throughout.
 - **add9 vs. 9, restated with a clean example pairing**: "Cadd9" adds ONLY the 9th to a plain triad (no 7th) — "Wonderwall" (Oasis). Reinforces the naming-trap material already logged from the companion video on [[Extended Chords]].
 - **Major 9**: "Peg" (Steely Dan, opening).

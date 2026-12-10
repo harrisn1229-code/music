@@ -10,7 +10,7 @@ This book covers the parts of music theory that sit closest to the songs you act
 
 The first part looks at loop-based harmony: four chords that come round again and again, and everything you can do to them without adding a fifth. The second part takes the twelve-bar blues apart, form, chords, turnaround and vocabulary, because it is the shared ancestor of most of the music you play, and because it deliberately breaks the rules of major-key harmony. The third part is about melody: its shape, what it does against the chords underneath it, and how to fix one that is not working.
 
-The book assumes you already know the basics of chord function, meaning tonic, subdominant and dominant, and the idea that chords in a key have jobs. It also helps to be comfortable spelling scales and modes from any root. Nothing else is assumed. The melody part leans on a feel for rhythm and subdivision, and on the loop material in the first part.
+The book assumes you already know the basics of chord function, meaning tonic, predominant and dominant, and the idea that chords in a key have jobs. It also helps to be comfortable spelling scales and modes from any root. Nothing else is assumed. The melody part leans on a feel for rhythm and subdivision, and on the loop material in the first part.
 
 Read it in order if you can; each part feeds the next. Most chapters end with a short "Try it" exercise and a summary. The exercises are small on purpose. Play them at an instrument rather than in your head, because almost every claim here is about how something sounds, and the only real test of such a claim is to hear it.
 
@@ -76,7 +76,9 @@ The inverse move is to hold the chords and move the bass. Take the plain loop C,
 
 The reason is that the ear takes the lowest note as the root. Change the bass and you change the perceived chord, even though the notes above it have not moved. It is the cheapest way to make four chords feel like eight.
 
-The most famous relatives of this move use a chromatic bass. In the descending line cliché, you hold a chord and walk one voice, usually the bass, down by half steps: root, major seventh, flat seventh, sixth. In C that gives C, Cmaj7, C7, C6, with the bass moving C, B, B♭, A. The ear locks onto the smooth half-step descent, each passing note adds a little tension, and the effect is inevitable and slightly melancholic. It works best when you voice the line in the bass and let the top notes stay static, so the movement is felt more than seen, and it is lovely under a held vocal note. The Beatles' "Something" uses the C–B–B♭–A line in its verse.
+The most famous relatives of this move use a chromatic bass. In the descending line cliché, you hold a chord and walk one voice, usually the bass, down by half steps: root, major seventh, flat seventh, sixth. In C that gives C, Cmaj7, C7, C6, with the bass moving C, B, B♭, A.
+
+The ear locks onto the smooth half-step descent, each passing note adds a little tension, and the effect is inevitable and slightly melancholic. It works best when you voice the line in the bass and let the top notes stay static, so the movement is felt more than seen, and it is lovely under a held vocal note. The Beatles' "Something" uses the C–B–B♭–A line in its verse.
 
 ### Reharmonising a loop
 
@@ -122,9 +124,11 @@ Same pitch content, a different perceived tonic, and an opposite emotional resul
 
 ### Why this progression works at all
 
-Three reasons are worth knowing, because they generalise beyond this one loop.
+Three reasons, and they generalise beyond this one loop:
 
-First, all three functions are present. I and vi are both tonic-type chords, IV is subdominant and V is dominant, so the full tonic, subdominant, dominant cycle is there in four chords. Second, it resolves and restarts smoothly: IV to I at the loop point is a plagal cadence, which closes gently enough to repeat without sounding like a full stop every time. Third, the chords share notes. C and Am share C and E; F and Am share A and C. Smooth voice leading means the loop has no seams.
+1. **All three functions are present.** I and vi are tonic (T), IV is predominant (PD) and V is dominant (D), so the full T → PD → D cycle fits in four chords.
+2. **It restarts smoothly.** IV to I at the loop point is a plagal cadence, gentle enough to repeat without sounding like a full stop each time.
+3. **The chords share notes.** C and Am share **C and E**; F and Am share **A and C**. Smooth voice leading means the loop has no seams.
 
 ### Using it without sounding like everything else
 

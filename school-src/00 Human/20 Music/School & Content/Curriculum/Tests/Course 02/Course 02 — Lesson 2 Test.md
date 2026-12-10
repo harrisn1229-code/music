@@ -137,7 +137,10 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q9.** **Because the tritone is maximally unstable and both its notes are a semitone from a tonic chord tone**
 > *Rubric (5):* names the tritone inside V7 (1) · says it's the most unstable interval, so it demands resolution (2) · says each note resolves by half step into a tonic chord tone (2)
-> A tritone is the most unstable interval in the system, so a chord containing one is heard as needing to go somewhere. What makes V–I feel inevitable rather than merely likely is that the resolution is maximally efficient: B is a semitone below C and F is a semitone above E, so both voices move the smallest possible distance and land on chord tones of I. The ear isn't following a convention — it's following the shortest path out of instability. That same fact is what makes tritone substitution work later.
+> **Tritone:** the most unstable interval, so a chord containing one needs to go somewhere.
+> **Why V–I is inevitable:** in C, **B** is a semitone below C and **F** a semitone above E. Both voices move the smallest distance and land on chord tones of I.
+> **So:** the ear follows the shortest path out of instability, not a convention.
+> **Later:** the same fact makes tritone substitution work.
 >
 > **Q10.** **Gospel and rock — the settling character suits an arrival that isn't dramatic**
 > *Also accepted:* the "amen" cadence
@@ -148,5 +151,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q12.** **Authentic lands · plagal settles · deceptive surprises · half asks, and the half demands more**
 > *Rubric (5):* characterises all four endings distinctly (2) · identifies the half cadence as the one requiring a continuation (2) · notes that the deceptive also creates continuation pressure, but by a different route (1)
-> The authentic cadence closes the door: the phrase is complete and could end the song. The plagal arrives without tension, so it's conclusive but soft. The deceptive sets up an authentic ending and lands elsewhere, so the phrase feels both surprising and unfinished. The half cadence is the one that structurally demands an answer — it stops on unresolved tension, so the ear treats the phrase as the first half of something. Deceptive creates pressure too, but through broken expectation rather than through leaving the tension standing.
+> **Authentic (V–I):** closes the phrase; it could end the song.
+> **Plagal (IV–I):** arrives without tension, so conclusive but soft.
+> **Deceptive (V–vi):** sets up an authentic ending and lands elsewhere, so surprising and unfinished.
+> **Half (ends on V):** stops on unresolved tension, so the ear wants an answer.
+> **Half vs deceptive:** both create pressure, but the half cadence leaves the tension standing; the deceptive breaks an expectation.
 ## ✅ End of test

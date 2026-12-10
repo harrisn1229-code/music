@@ -15,9 +15,18 @@ Built largely from [[Joe Pass Guitar Chords - Enrichment]], which is a 24-page d
 
 ## Chord vs. voicing vs. shape
 
-Three genuinely separate things, named explicitly by Jared Borkowski (Sound Guitar Lessons With Jared) but implicit in every section of this page: a **chord** is the abstract pitch content — "C major" means C-E-G, any order, any octave, no fretboard involved yet. A **voicing** is the specific order and interval spacing those notes are arranged in — root-3rd-5th stacked as close together as possible is a different voicing from 3rd-5th-root-with-the-root-an-octave-up, even though both are still "C major." A **shape** is the specific physical fretboard fingering used to realize a given voicing — the same voicing can be fingered as an open-position shape, a shape at the 5th fret, or a shape rooted off a different string, all genuinely different shapes playing the identical voicing; a piano player can play that same voicing with zero relationship to any guitar shape at all. Slide a whole shape up or down the neck by a fret and the voicing stays identical while the chord it's voicing changes. — Jared Borkowski (Sound Guitar Lessons With Jared), [[Chord voicings guitar lesson - Unlimited Chord Options!]]
+**Chord, voicing, shape — three different things** (Jared Borkowski, Sound Guitar Lessons With Jared)
+- **Chord** — the abstract pitch content. "C major" is C – E – G, any order, any octave, no fretboard.
+- **Voicing** — the order and spacing of those notes. Root – 3rd – 5th close together is a different voicing from 3rd – 5th – root with the root an octave up; both are still C major.
+- **Shape** — the physical fingering that realises a voicing (open position, 5th fret, rooted off another string). One voicing can have many shapes. A pianist can play the same voicing with no guitar shape at all.
+- **Slide a shape one fret** and the voicing stays the same while the chord it voices changes.
+- → [[Chord voicings guitar lesson - Unlimited Chord Options!]]
 
-**How to move between them — octave-shift voicing discovery.** Take a known chord shape, move one note up or down an octave (to another instance of the same pitch elsewhere on the neck), and if that lands two notes on the same string, cascade the fix by moving the newly-colliding note to its own nearest octave too. This is the concrete mechanism behind this page's close-position/open-position distinction below — a close voicing becomes an open one exactly by moving an interior note up an octave and leaving a gap. Full method, the collision-resolution mechanic, and four worked chord examples (C major, A major, B7, D minor 7) with three song ties → [[Octave-Shift Voicing Discovery]].
+**Move between voicings — octave-shift discovery**
+1. Take a known shape and move one note up or down an octave (another instance of the same pitch).
+2. If two notes now share a string, move the colliding note to its own nearest octave.
+3. Close → open voicing happens exactly this way: lift an interior note an octave and leave a gap.
+- Method, collision fix, four worked chords (C, A, B7, Dm7) and three song ties → [[Octave-Shift Voicing Discovery]].
 
 ---
 
@@ -47,7 +56,12 @@ For a four-note chord you have six strings and two hands. Something has to go. T
 
 **Shell voicing** = root + 3rd + 7th only. Three notes, unambiguous, works anywhere, and it's the fastest way to comp through a tune you don't know. **Rootless** = 3rd + 7th + extensions. **Guide-tone comping** — playing only 3rds and 7ths through the changes — is the standard first exercise, and it's worth doing on its own before adding anything.
 
-**Concrete way to build a rootless voicing without recalculating from a rule table: replace the root with the diatonic neighbor tone a whole step away — the 9th above, or the 7th below.** Both destinations are notes you probably want to hear anyway (the 9th is a colour extension; the 7th turns a triad into a 7th-chord voicing), so the swap does double duty. Worked examples: an **F major triad** with its root replaced by the major 7th (whole step below) → a rootless **F major 7** — and the resulting shape is physically identical to an A minor triad, the same Fmaj7/Am relationship [[Upper Structure Triads from Seventh Chords]] derives from the rule table; a **G7, first inversion** with its (open-string) root replaced by the 9th (whole step above) → the shape becomes a **half-diminished chord shape in root position**, reread as a rootless **G9**. Stacks with this page's own "the 5th is the first thing to go" rule: take that rootless G9 (3-♭7-9-5) and replace its 5th with the **13th** (another whole step up) for a rootless **G13** (3-♭7-9-13, no root, no 5th) — playable an octave up on the top four strings too. — Jared Borkowski (Sound Guitar Lessons With Jared), [[Rootless Voicings - WOW!]]
+**Build a rootless voicing without a rule table — replace the root with the neighbour a whole step away: the 9th above, or the 7th below.**
+- Both are notes you want anyway (9th = colour, 7th turns a triad into a 7th chord).
+- **F major triad**, root replaced by the major 7th (E) → rootless **Fmaj7**. The shape equals an A minor triad, the same Fmaj7/Am link [[Upper Structure Triads from Seventh Chords]] derives from its rule table.
+- **G7, 1st inversion**, open-string root replaced by the 9th (A) → a **half-diminished shape in root position**, reread as rootless **G9**.
+- **Stack with "the 5th goes first"** — rootless G9 is 3 – ♭7 – 9 – 5. Replace its 5th with the **13th** (a whole step up) for rootless **G13** (3 – ♭7 – 9 – 13). Also playable an octave up on the top four strings.
+- — Jared Borkowski (Sound Guitar Lessons With Jared), [[Rootless Voicings - WOW!]]
 
 Pass's book demonstrates this constantly without naming it: `E B D G` printed under a diagram is a **Cmaj9 with no C in it** — 3rd, 7th, 9th, 5th.
 
@@ -71,7 +85,11 @@ A voicing choice is only good relative to the one before it. Three rules that ca
 1. **Move the least.** Between two chords, hold every common tone and move the rest by step. `Dm7 → G7`: keep the F and C, move A→B and D→D. Two fingers.
 2. **The top note is a melody.** Pass says it flatly in the blues section: *"Try to sustain lead notes from one chord to the next. For example, C9 to F13, sustain the G on top."* Reharmonise **underneath** a held top note. This is the difference between comping that sounds like a progression and comping that sounds like a piece of music.
 3. **Approach chromatically.** Any chord can be entered from a half step above or below — slide the whole shape in. Pass builds a 12-bar blues out of one fingering moved in half steps. Whole steps work too, and diminished/augmented shapes connect dominants because they're symmetric.
-4. **A rigid shape works too — voice-lead a whole voicing as one unit through an entire cadence.** Take one close-interval, incomplete 3-note voicing and move every note the SAME direction by the SAME interval to land on the next chord — e.g. raise a Dm-family voicing a whole step to get a usable G7♭9, then raise it a whole step again for a usable Cmaj7 — covering a full ii-V-I from one mechanically-transposed shape rather than deriving three unrelated voicings. Pairs naturally with incompleteness: the higher the register or the more altered the dominant, the less a voicing needs to spell every chord tone, since the tensions/alterations already signal the chord's identity. — Gilad Hekselman / Lage Lund / Nelson Veras-style voicings, via Jens Larsen, [[Modern 3 note voicings and voice leading - How to find new jazz chords]]
+4. **Rigid shape — voice-lead one voicing as a unit through a cadence.**
+   - Take one close, incomplete 3-note voicing and move every note the same direction by the same interval.
+   - **Example** — raise a Dm-family voicing a whole step for a usable **G7♭9**, a whole step again for **Cmaj7**: a full ii–V–I from one mechanically transposed shape.
+   - Pairs with incompleteness: the higher the register or the more altered the dominant, the less the voicing needs to spell every chord tone.
+   - — Gilad Hekselman / Lage Lund / Nelson Veras-style voicings, via Jens Larsen, [[Modern 3 note voicings and voice leading - How to find new jazz chords]]
 
 ## Comping, practically
 
@@ -83,7 +101,11 @@ A voicing choice is only good relative to the one before it. Three rules that ca
 
 ## When there's no answer: ambiguous chords
 
-Not every incomplete voicing resolves to one clear chord label, and that's a legitimate stopping point, not a failure. Most often it's a **missing 3rd** that causes this — without it, major/minor can't be determined no matter which note is assumed to be the root. Worked example: a shape where the bottom note as root gives ♭9+5 with no 3rd; a different note as root gives major-7+♭5; the unplayed note as root (rootless) gives ♭9, 5, and ♯11 — three readings, none a complete, unambiguous chord. Context (key, direction of resolution) can sometimes narrow an ambiguous shape down, but in a vacuum it's fine to just note the tensions present and call it "ambiguous" rather than force a label onto it. — Jared Borkowski (Sound Guitar Lessons With Jared), [[Rootless Voicings - WOW!]]
+**Ambiguous is a legitimate stopping point, not a failure.**
+- Usual cause: a **missing 3rd**. Without it, major vs. minor can't be decided whichever note is the root.
+- **Example shape, three readings** — bottom note as root: ♭9 + 5, no 3rd; another note as root: major 7 + ♭5; the unplayed note as root (rootless): ♭9, 5, ♯11. None is a complete chord.
+- Key and direction of resolution can sometimes narrow it. Otherwise note the tensions and call it "ambiguous" rather than force a label.
+- — Jared Borkowski (Sound Guitar Lessons With Jared), [[Rootless Voicings - WOW!]]
 
 ## Getting these under the fingers
 

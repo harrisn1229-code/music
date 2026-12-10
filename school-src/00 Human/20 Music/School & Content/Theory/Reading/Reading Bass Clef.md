@@ -7,7 +7,9 @@ source: https://www.readmusicmethod.com/landmarks-on-the-staff · https://www.ho
 
 # Reading Bass Clef
 
-Part of [[Music Theory]] → [[Notation]]. **The clef guitar never made you learn.** Every guitar method in this vault is treble-only by design — [[A Modern Method for Guitar - Enrichment]] included — so bass clef is a real hole rather than a review. It matters for three things Nate actually does: **reading piano music** (the left hand lives here, and 11 of the vault's piano song pages are Satie), **writing and reading bass lines**, and **reading a full score or a string/horn arrangement** without guessing.
+Part of [[Music Theory]] → [[Notation]].
+
+- **The clef guitar never made you learn.** Every guitar method in this vault is treble-only by design — [[A Modern Method for Guitar - Enrichment]] included — so bass clef is a real hole rather than a review. It matters for three things Nate actually does: **reading piano music** (the left hand lives here, and 11 of the vault's piano song pages are Satie), **writing and reading bass lines**, and **reading a full score or a string/horn arrangement** without guessing.
 
 ---
 
@@ -44,7 +46,10 @@ They break the instant you hit a ledger line, which is why they're the fallback.
 
 ## The trap: it is not "treble moved down"
 
-The most common wrong shortcut is *"read it as treble and shift."* The line/space letters differ by a **2nd**, not a clean octave — a note on the bottom line is **E** in treble and **G** in bass. Any rule you build on "shift it" will be right sometimes and wrong the rest of the time, which is worse than counting.
+The most common wrong shortcut is *"read it as treble and shift."*
+
+- **Why it fails** — the line/space letters differ by a **2nd**, not a clean octave: the bottom line is **E** in treble but **G** in bass
+- **Result** — a "shift it" rule is right sometimes and wrong otherwise, which is worse than counting
 
 Learn it as its own alphabet anchored to F. It takes days, not weeks.
 
@@ -68,7 +73,10 @@ The method is the same as any reading skill — see [[Sight Reading]] for the fu
 ## From videos
 
 - **"Can you read some kind of notation" named as its own intermediate-checklist item — sheet music, chord charts, or tab-with-rhythm, or all three, not staff notation specifically.** Four stacked reasons given, stacking beyond this note's own session-pro/gig-access framing above: take better notes at rehearsals, learn songs more easily, read other people's charts so you can play their songs, and write your own music. A broader, more beginner-facing case than the Lee Sklar session-work quote below, which argues from career necessity rather than everyday practical value. → BassBuzz, [[Are You an Intermediate Bassist (17-point Checklist)]]
-- **What "reading" actually buys a working bassist, and the specific reading skills a session pro names as load-bearing.** Reading isn't framed as making you a better player in the abstract — its payoff is **opening gig categories that are otherwise closed**: musicals, cruise ships, and general session work, where you're handed unfamiliar written parts with no rehearsal time. Counter-caveat given directly: famous musicians who never learned to read "usually got famous playing with one band" — reading's value is specifically about flexibility across *many different, unfamiliar* projects, not a floor requirement for skill generally. Quoted directly, session legend **Lee Sklar**, in a *Music Radar* interview: *"You have to be able to read on many levels, Nashville number charts, chord charts, notated music and so on."* — naming Nashville number charts and chord charts alongside full notation as reading skills a working bassist needs, not staff notation alone. → [[The Five-Tier Bass Theory Curriculum]] § *Level 4 — The Working Pro*, [[Sight Reading]] — BassBuzz, [[Music theory you actually need, none of the sh*t you don't]]
+- **What "reading" actually buys a working bassist, and the specific reading skills a session pro names as load-bearing.** Reading isn't framed as making you a better player in the abstract — its payoff is **opening gig categories that are otherwise closed**: musicals, cruise ships, and general session work, where you're handed unfamiliar written parts with no rehearsal time.
+  - Counter-caveat given directly: famous musicians who never learned to read "usually got famous playing with one band" — reading's value is specifically about flexibility across *many different, unfamiliar* projects, not a floor requirement for skill generally.
+  - Quoted directly, session legend **Lee Sklar**, in a *Music Radar* interview: *"You have to be able to read on many levels, Nashville number charts, chord charts, notated music and so on."* — naming Nashville number charts and chord charts alongside full notation as reading skills a working bassist needs, not staff notation alone. → [[The Five-Tier Bass Theory Curriculum]] § *Level 4 — The Working Pro*, [[Sight Reading]]
+  - — BassBuzz, [[Music theory you actually need, none of the sh*t you don't]]
 
 ## Related
 

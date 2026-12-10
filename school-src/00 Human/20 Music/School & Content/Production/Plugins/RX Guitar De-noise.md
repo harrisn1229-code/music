@@ -34,7 +34,13 @@ Used early in an instrument cleanup pass, before amp-sim or EQ processing.
 
 ## Techniques
 
-- **Run a denoiser deliberately for its side-effect low-pass character, not its intended noise-removal job — closing stage of a vintage-sample-flip chain.** Jake One's vintage-Rhodes sample chain (*Percocet and Stripper Joint*, Future) ends with a noise-reduction plugin (captioned "Bruce Free," near-certainly **Brusfri** by Klevgrand) whose noise reduction unintentionally rolls off the top end — treated as a feature, adding to the vintage vibe rather than something to correct for. Best-match owned trick: RX Guitar De-noise's Amp module reliably darkens a source's top end as a byproduct of hiss removal when Reduction is pushed past what's strictly needed for the noise floor — lean into that darkening on purpose instead of dialing it back for transparency. *(general starting point — no exact Sensitivity/Reduction values given on screen)* → [[UAD Tube-Tech CL 1B mkII]], [[EQ Eight]], [[UAD RealVerb-Pro]], [[Sampling and Sound Selection]] — loner, [the secret samplemaker behind Southside's best beats!?](https://www.youtube.com/watch?v=WLOHe9CJChY)
+- **Run a denoiser deliberately for its side-effect low-pass character, not its intended noise-removal job — closing stage of a vintage-sample-flip chain.**
+  - Jake One's vintage-Rhodes sample chain (*Percocet and Stripper Joint*, Future) ends with a noise-reduction plugin (captioned "Bruce Free," near-certainly **Brusfri** by Klevgrand) whose noise reduction unintentionally rolls off the top end
+  - Treated as a feature, adding to the vintage vibe rather than something to correct for.
+  - Best-match owned trick: RX Guitar De-noise's Amp module reliably darkens a source's top end as a byproduct of hiss removal when Reduction is pushed past what's strictly needed for the noise floor
+  - Lean into that darkening on purpose instead of dialing it back for transparency.
+  - *(general starting point — no exact Sensitivity/Reduction values given on screen)*
+  - → [[UAD Tube-Tech CL 1B mkII]], [[EQ Eight]], [[UAD RealVerb-Pro]], [[Sampling and Sound Selection]] — loner, [the secret samplemaker behind Southside's best beats!?](https://www.youtube.com/watch?v=WLOHe9CJChY)
 
 ## Key Parameters
 

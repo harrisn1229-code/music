@@ -20,7 +20,9 @@ briefed: 2026-W31
 
 ## Synopsis
 
-A ghost-notes primer: very short, low-velocity extra notes ("baby notes") added between the main hits of a melody, percussion part, or bassline. Synthet distinguishes two uses — audible-but-tiny grace notes that spice up a line, and notes shortened almost to inaudibility that still function percussively, shaping the groove even though you can barely hear the pitch. Demonstrated on a chord stab (shortened until it barely reads as a chord) and directly on a bassline.
+- A ghost-notes primer: very short, low-velocity extra notes ("baby notes") added between the main hits of a melody, percussion part, or bassline.
+  - Synthet distinguishes two uses — audible-but-tiny grace notes that spice up a line, and notes shortened almost to inaudibility that still function percussively, shaping the groove even though you can barely hear the pitch.
+  - Demonstrated on a chord stab (shortened until it barely reads as a chord) and directly on a bassline.
 
 ## Techniques
 

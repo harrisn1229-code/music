@@ -79,9 +79,20 @@ Hypnotic and minimal — 14 words of lyric over nearly 8 minutes, built entirely
 
 *Extracted from [[AWP — I Want You (She's So Heavy)]] — Alan W. Pollack, "Notes On…" #182.*
 
-**Form.** Not a medley — **two separate songs cross-cut cinematically**. One supplies the verses; the other supplies the intro, the refrains and the enormous outro. The separation is engineered on three independent axes: **meter** (squared-off 4/4 with a jazzy backbeat in the verses, slow cranking 6/8 everywhere else), **texture** (full ensemble behind a lead vocal versus a bass ostinato with slow guitar arpeggios), and **lyric perspective** (the verses address her directly, the refrains talk about her in the third person). The intro is **five bars** and every non-repeated appearance ends with a grand pause, so it plays closer to six; the refrains are AA doublings of it, ten bars; the verse reads as ABA′B′ but parses into deliberately unequal phrases of **8½ + 2 + 8½ + 6**, the limping half-bar a Lennon signature. The outro runs just under fourteen consecutive iterations of the intro phrase.
+**Form**
+- Not a medley — **two separate songs cross-cut cinematically**.
+- One supplies the verses; the other supplies the intro, the refrains and the enormous outro.
+- The separation is engineered on three independent axes: **meter** (squared-off 4/4 with a jazzy backbeat in the verses, slow cranking 6/8 everywhere else), **texture** (full ensemble behind a lead vocal versus a bass ostinato with slow guitar arpeggios), and **lyric perspective** (the verses address her directly, the refrains talk about her in the third person).
+- The intro is **five bars** and every non-repeated appearance ends with a grand pause, so it plays closer to six; the refrains are AA doublings of it, ten bars; the verse reads as ABA′B′ but parses into deliberately unequal phrases of **8½ + 2 + 8½ + 6**, the limping half-bar a Lennon signature.
+- The outro runs just under fourteen consecutive iterations of the intro phrase.
 
-**Harmony.** `Intro (5): i (2) – V/V (E9) – VI (B♭7) – V+ (A augmented)` · `Verse, first half [in A minor]: i (6) · i – III – VII6/4 – IV – V (half bar) · i – I (= V of D)` · `Verse, second half [in D minor]: i (6) · i – III – VII – VI – chromatic climb · V/V (E9, held 6)`. The intro lands on **another augmented V**, echoing "Oh! Darling" two tracks earlier, and its five-bar length plus a **V-of-V whose resolution is deferred** ([[HAR-C07 — Secondary dominants]]) is exactly what lets the phrase loop fourteen times without closing. An **F natural sustained as a common tone** runs straight through the chord changes, and he hears the bass figure as a ground bass in the passacaglia sense rather than a rock riff.
+**Harmony**
+- `Intro (5): i (2) – V/V (E9) – VI (B♭7) – V+ (A augmented)`
+- `Verse, first half [in A minor]: i (6) · i – III – VII6/4 – IV – V (half bar) · i – I (= V of D)`
+- `Verse, second half [in D minor]: i (6) · i – III – VII – VI – chromatic climb · V/V (E9, held 6)`
+- .
+- The intro lands on **another augmented V**, echoing "Oh! Darling" two tracks earlier, and its five-bar length plus a **V-of-V whose resolution is deferred** ([[HAR-C07 — Secondary dominants]]) is exactly what lets the phrase loop fourteen times without closing.
+- An **F natural sustained as a common tone** runs straight through the chord changes, and he hears the bass figure as a ground bass in the passacaglia sense rather than a rock riff.
 
 **Notable.** The tune is **minor pentatonic** ([[SCL-C03 — Pentatonic scales]]) with the alternate phrases leaning on **flatted fifth and seventh** ([[BLU-C06 — Blue notes and the blues scale]]). He sets the track against "Hey Jude": both split in golden-section proportion, but here the coda material is exposed from bar 1 and already heard twice as a refrain, and the weight sits on the *first* half — which is the only thing keeping the riff from overexposure.
 

@@ -23,7 +23,9 @@ A short, focused BERNTH lesson: one lick-multiplication trick (start the same ph
 ## What's taught
 
 - **Rhythmic-displacement lick multiplication:** replay one already-learned lick starting from a different beat/off-beat position each time, shifting every internal accent onto syncopated positions instead of the habitual downbeat-anchored placement most players default to. A generalizable practice system applicable to any existing lick, not tied to this specific one.
-- **Hybrid picking as a fix for legato's per-string accent problem (Tom Quayle-credited):** pure legato tends to accent only the first (picked) note of each new string, with the rest hammered/pulled quietly by comparison. Combining pick and fingerstyle plucking smooths the string-to-string attack, putting focus on individual-note timing and dynamics rather than one loud hit per string. Works with straight alternate picking too if hybrid picking isn't the focus.
+- **Hybrid picking as a fix for legato's per-string accent problem (Tom Quayle-credited):** pure legato tends to accent only the first (picked) note of each new string, with the rest hammered/pulled quietly by comparison.
+  - Combining pick and fingerstyle plucking smooths the string-to-string attack, putting focus on individual-note timing and dynamics rather than one loud hit per string.
+  - Works with straight alternate picking too if hybrid picking isn't the focus.
 
 ## Routed to
 

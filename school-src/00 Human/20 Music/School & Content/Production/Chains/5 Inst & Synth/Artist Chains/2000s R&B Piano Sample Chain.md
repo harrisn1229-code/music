@@ -12,11 +12,18 @@ tags: [chain, keys, vocals, style, sampling, r&b, 2000s, tory-lanez, bryson-till
 
 # 2000s R&B Piano Sample Chain
 
-**Reference/vibe:** a from-scratch sample deliberately styled on the **2000s R&B era** — reference tracks named on-screen are Ne-Yo's "So Sick" and T-Pain/Chris Brown's "Best Love Song" — then flipped into a modern-day R&B trap beat aimed at a Tory Lanez/Bryson Tiller lane. Reverse-engineered from a loner (YouTube) breakdown, [how to make a 2000's r&b sample & flip it into a beat for tory lanez/bryson tiller](https://www.youtube.com/watch?v=sPqBmZLaDM4). Distinct from [[Tory Lanez Underwater Synth Chain]] (a minimal two-melodic-element build) and [[Kendrick Lamar Soul Sample Chain]] (heavily vintage/worn processing) — this chain's defining move is **restraint**: because the 2000s reference material "isn't too vintage," no tape/wear stage is added anywhere, keeping the piano and vocal comparatively clean while still reading as period-appropriate.
+- **Reference/vibe:** a from-scratch sample deliberately styled on the **2000s R&B era** — reference tracks named on-screen are Ne-Yo's "So Sick" and T-Pain/Chris Brown's "Best Love Song" — then flipped into a modern-day R&B trap beat aimed at a Tory Lanez/Bryson Tiller lane.
+- Reverse-engineered from a loner (YouTube) breakdown, [how to make a 2000's r&b sample & flip it into a beat for tory lanez/bryson tiller](https://www.youtube.com/watch?v=sPqBmZLaDM4).
+- Distinct from [[Tory Lanez Underwater Synth Chain]] (a minimal two-melodic-element build) and [[Kendrick Lamar Soul Sample Chain]] (heavily vintage/worn processing)
+- This chain's defining move is **restraint**: because the 2000s reference material "isn't too vintage," no tape/wear stage is added anywhere, keeping the piano and vocal comparatively clean while still reading as period-appropriate.
 
 ## Chain overview
 
-Four melodic sources stack around a piano bed (piano, counter-melody, chopped string loop, second string layer for a vocal-free section), plus a full lead-and-harmony vocal — then the whole finished sample gets a 3-stage lo-fi push (EQ → reverb → stretch/tempo-drop) before a compact drum pattern (snap, rim shot, hi-hat roll, switch-up bass) turns it into a beat. The reusable core idea: **genre-appropriate restraint is itself a production decision** — skip the default aging/vintage stage when the reference material doesn't call for it — paired with a simple, repeatable "flip a finished sample" recipe (EQ → reverb → stretch) that works on the whole sample rather than per-layer.
+- Four melodic sources stack around a piano bed (piano, counter-melody, chopped string loop, second string layer for a vocal-free section), plus a full lead-and-harmony vocal
+- Then the whole finished sample gets a 3-stage lo-fi push (EQ → reverb → stretch/tempo-drop) before a compact drum pattern (snap, rim shot, hi-hat roll, switch-up bass) turns it into a beat.
+- The reusable core idea: **genre-appropriate restraint is itself a production decision**
+- Skip the default aging/vintage stage when the reference material doesn't call for it
+- Paired with a simple, repeatable "flip a finished sample" recipe (EQ → reverb → stretch) that works on the whole sample rather than per-layer.
 
 ## 1. Piano — Kontakt "Gentleman"
 

@@ -37,9 +37,19 @@ progressions: []
 ## Chords
 **Key:** C# major (though the tonic barely shows up) · ~123 BPM
 
-Chorus and verses both ride the same four-chord loop: D#m – F# – B – A#m → **ii – IV – ♭VII – vi**. The tonic C# is nowhere in it — the ♭VII (B major, borrowed off C# Mixolydian) does the "pulling back around" work a dominant would normally do, but it never actually resolves. That's the source of the floaty, unresolved, breezy quality — a loop that circles rather than lands.
+- Chorus and verses both ride the same four-chord loop: D#m – F# – B – A#m → **ii – IV – ♭VII – vi**.
+- The tonic C# is nowhere in it — the ♭VII (B major, borrowed off C# Mixolydian) does the "pulling back around" work a dominant would normally do, but it never actually resolves.
+- That's the source of the floaty, unresolved, breezy quality — a loop that circles rather than lands.
 
-The pre-chorus is where the tonic finally arrives: D#m – F# – B – C# – D#m – F# – B – A#m – D#m – C# – F# – B – A#m – G#m → **ii – IV – ♭VII – I – ii – IV – ♭VII – vi …**, landing on I (C#) for the first time, then sliding into a borrowed minor v (G#m, not the diatonic major V) as a pivot chord into the next chorus — which reharmonizes the same loop, swapping G#m and C# in for the usual D#m (**v – IV – ♭VII – vi … IV – I – ♭VII – vi**), a brighter recoloring of the identical four-chord shape.
+**Pre-chorus** — the tonic finally arrives
+- `D♯m – F♯ – B – C♯ – D♯m – F♯ – B – A♯m – D♯m – C♯ – F♯ – B – A♯m – G♯m`
+- `ii – IV – ♭VII – I – ii – IV – ♭VII – vi …`
+- **Landing** — on **I (C♯)** for the first time.
+- **Pivot** — it slides into a borrowed **minor v (G♯m**, not the diatonic major V), leading into the next chorus.
+
+**Next chorus** — reharmonises the same loop with G♯m and C♯ in place of the usual D♯m
+- `v – IV – ♭VII – vi … IV – I – ♭VII – vi`
+- A brighter recolouring of the identical four-chord shape.
 
 The bridge/outro tighten the same material into B – G#m – D#m – F# → **♭VII – v – ii – IV**, the same color chords reshuffled, still never touching a real V–I cadence.
 

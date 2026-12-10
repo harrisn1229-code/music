@@ -22,9 +22,7 @@ A 10-minute daily beginner sweep-picking play-along (scrolling on-screen tabs, n
 - Apply the two beginner sweep-picking fundamentals while running through this: the chord-strum motor-pattern reframe ([[Best Beginner Sweeping Exercise - Master Sweep Picking TODAY!]]) and the first/last-note metronome anchor ([[SWEEP PICKING for Beginners - The 5 BEST Exercises!]]).
 - Play daily; log the tempo/point you got stuck at and try to beat it next session.
 
-## Why `reinforces: []` is correct here
-
-Pure sweep-picking motion mechanics — no scale/mode/chord-tone decision-making applied.
+**Why no concepts** — Pure sweep-picking motion mechanics — no scale/mode/chord-tone decision-making applied.
 
 ## Related
 

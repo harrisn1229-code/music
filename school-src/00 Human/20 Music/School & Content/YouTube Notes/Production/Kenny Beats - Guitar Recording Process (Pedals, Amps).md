@@ -20,7 +20,9 @@ briefed: backlog
 
 ## Synopsis
 
-Kenny walks his studio answering "explain your guitar chain": the answer is **there is no fixed chain — it's a decision tree run fresh every time** (what guitar, what's working in the room, what the song wants, how fast he needs to move). The valuable part is the tree itself plus his current defaults: real low-watt amp or DI-through-a-preamp over amp sims lately, a small Fender as the most-recorded amp, and a tour of the pedals he actually reaches for (with which ones are sleepers). Directly relevant to [[1 Electric Guitar Amp Track|Electric Guitar Amp Track]] / [[1 Electric Guitar DI Track|Electric Guitar DI Track]] parts 1–3.
+- Kenny walks his studio answering "explain your guitar chain": the answer is **there is no fixed chain — it's a decision tree run fresh every time** (what guitar, what's working in the room, what the song wants, how fast he needs to move).
+  - The valuable part is the tree itself plus his current defaults: real low-watt amp or DI-through-a-preamp over amp sims lately, a small Fender as the most-recorded amp, and a tour of the pedals he actually reaches for (with which ones are sleepers).
+  - Directly relevant to [[1 Electric Guitar Amp Track|Electric Guitar Amp Track]] / [[1 Electric Guitar DI Track|Electric Guitar DI Track]] parts 1–3.
 
 ## Techniques
 

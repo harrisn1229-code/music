@@ -26,7 +26,9 @@ Five common beginner habits: downpicking everything instead of alternate picking
 - **Habit 2 — squeezing the neck too hard.** Already on [[Fretting and Picking Hand Mistakes Checklist]] as the minimum-pressure test.
 - **Habit 3 — double notes from hand-sync issues.** Already on [[Fretting and Picking Hand Mistakes Checklist]].
 - **Habit 4 — watching the picking hand too much (new).** A normal beginner reflex, but one worth deliberately breaking so muscle memory replaces the need for visual confirmation.
-- **Habit 5 — using fingerstyle outliers as an excuse to avoid the pick (new).** Citing Matteo Mancuso or Mark Knopfler (who don't use picks) as justification for skipping pick technique doesn't hold up unless the goal is specifically chasing their fingerstyle sound. A pick slipping out of the hand early on is normal and self-resolves with reps — not a reason to abandon it.
+- **Habit 5 — using fingerstyle outliers as an excuse to avoid the pick (new).**
+  - Citing Matteo Mancuso or Mark Knopfler (who don't use picks) as justification for skipping pick technique doesn't hold up unless the goal is specifically chasing their fingerstyle sound.
+  - A pick slipping out of the hand early on is normal and self-resolves with reps — not a reason to abandon it.
 
 ## Routed to
 

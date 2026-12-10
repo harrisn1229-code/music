@@ -8,7 +8,11 @@ music_enriched: true
 
 # Reading and Interpreting a Jazz Lead Sheet
 
-Part of [[Music Theory]] → [[Jazz Harmony]]. The applied workflow for the specific situation of getting handed a jazz standard's lead sheet cold — at a jam, a gig, or when woodshedding a new tune — and needing to understand it fast enough to comp and solo convincingly. Distinct from [[Sight Reading]] (the *pitch-decoding* skill — turning noteheads into sounds at tempo) and from [[Solo Analysis and Concept Extraction]] (reverse-engineering vocabulary from a *recorded solo*): this page is about **harmonic triage of a written chart** — reducing 32 unfamiliar bars to a small set of recognizable, predictable devices before you ever have to play a note.
+Part of [[Music Theory]] → [[Jazz Harmony]]. The workflow for a lead sheet handed to you cold (jam, gig, new tune) that you must comp and solo over quickly.
+
+- **This page** — **harmonic triage of a written chart**: reduce 32 unfamiliar bars to a few recognizable devices before playing a note
+- **Not** [[Sight Reading]] — that is pitch decoding (noteheads to sound at tempo)
+- **Not** [[Solo Analysis and Concept Extraction]] — that reverse-engineers vocabulary from a *recorded solo*
 
 ## The core method
 
@@ -23,7 +27,11 @@ Part of [[Music Theory]] → [[Jazz Harmony]]. The applied workflow for the spec
 
 ## Why this works
 
-The whole approach is triage under time pressure: a lead sheet handed to you at a gig has to be understood in roughly the ten seconds before the count-off, and the only way that's possible is by **not** treating 32 bars as 32 independent decoding problems. Form-recognition + device-pattern-matching + melody-aware voicing turns an unfamiliar chart into "a known shape with a couple of tune-specific details filled in," which is the same reduction principle [[32-Bar Song Form]] documents from the analysis side and [[Turnarounds]]'s chunking approach documents from the vocabulary side — this page is the *reading-under-pressure* application of both.
+The approach is triage under time pressure: you get roughly ten seconds before the count-off, so **don't** treat 32 bars as 32 separate decoding problems.
+
+- **Recipe** — form recognition + device pattern-matching + melody-aware voicing
+- **Result** — "a known shape with a couple of tune-specific details filled in"
+- **Same principle elsewhere** — [[32-Bar Song Form]] (analysis side), [[Turnarounds]] (vocabulary side); this page applies both under pressure
 
 ## Related
 

@@ -68,13 +68,22 @@ Hard tune → formant play → crush → distort → dry presentation. Brat-era 
 
 Charli, A.G. Cook and Finn Keane frame this album explicitly as "the polar opposite" of *Brat*'s hard-tuned, hyperpop-plastic vocal approach — rawer, more "bendy" and live-feeling. Newest-first:
 
-- **Vocal moving in and out of tune within a song, for a raw-vs-classic contrast — the direct inverse of the Brat-era "always hard-tuned" default above.** "Rock Music" alternates a loosely/barely-tuned, live-feeling delivery against sections of classic hard Auto-Tune, rather than committing to one setting throughout. *(general starting point — no specific Retune/Humanize values given)* → [[Vocal Tuning]] — Tape Notes, [[TN 185 Charli XCX, A. G. Cook, Finn Keane - Full Video Episode]]
-- **AlterBoy's Robot/Quantize mode for flat, static backing textures, not the formant-automation move above.** On "Card Declined," nonsense-syllable backing vocals run through AlterBoy's robot mode read as "static one-note things," not real harmonies — a different AlterBoy use case from this chain's usual per-line formant automation. → [[Little AlterBoy]] — [[TN 185 Charli XCX, A. G. Cook, Finn Keane - Full Video Episode]]
-- **Crunched, hard-panned backing vocals (Waves Butch Vig Vocals) promoted to lead at a song's end, artifacts deliberately left in.** On "Rock Music," heavily distorted BVs sit hard-panned for most of the song, then become the loud lead at the very end — extra digital grit from AlterBoy/Butch Vig is kept rather than cleaned up, with only light compression for range. Explicit philosophy: "we're leaning into all of that sort of extra dirt... doesn't really matter [if it's] digital or analog." → **Waves Butch Vig Vocals**, [[Little AlterBoy]] — [[TN 185 Charli XCX, A. G. Cook, Finn Keane - Full Video Episode]]
+- **Vocal moving in and out of tune within a song, for a raw-vs-classic contrast — the direct inverse of the Brat-era "always hard-tuned" default above.**
+  - "Rock Music" alternates a loosely/barely-tuned, live-feeling delivery against sections of classic hard Auto-Tune, rather than committing to one setting throughout.
+  - *(general starting point — no specific Retune/Humanize values given)*
+  - → [[Vocal Tuning]] — Tape Notes, [[TN 185 Charli XCX, A. G. Cook, Finn Keane - Full Video Episode]]
+- **AlterBoy's Robot/Quantize mode for flat, static backing textures, not the formant-automation move above.**
+  - On "Card Declined," nonsense-syllable backing vocals run through AlterBoy's robot mode read as "static one-note things," not real harmonies — a different AlterBoy use case from this chain's usual per-line formant automation.
+  - → [[Little AlterBoy]] — [[TN 185 Charli XCX, A. G. Cook, Finn Keane - Full Video Episode]]
+- **Crunched, hard-panned backing vocals (Waves Butch Vig Vocals) promoted to lead at a song's end, artifacts deliberately left in.**
+  - On "Rock Music," heavily distorted BVs sit hard-panned for most of the song, then become the loud lead at the very end — extra digital grit from AlterBoy/Butch Vig is kept rather than cleaned up, with only light compression for range.
+  - Explicit philosophy: "we're leaning into all of that sort of extra dirt... doesn't really matter [if it's] digital or analog." → **Waves Butch Vig Vocals**, [[Little AlterBoy]] — [[TN 185 Charli XCX, A. G. Cook, Finn Keane - Full Video Episode]]
 
 ## From videos — Ian Kirkpatrick ("Move Me", Crash era)
 
-The documented lead chain from Ian's Move Me breakdown (tracked on the SM7 in-session; Charli "backs off the mic when loud — a real-life compressor"). Order: **Squasher** (light) → **mostly-dry SSL bus comp** (parallel, dry/wet to dodge phase) → **Soothe 2** (~1k–8k thrash; soft-cranked vs hard-subtle react differently) → **FabFilter Pro-C2** (peak-reduction *automated* as dynamics) → **gem Dopamine** (air back post-de-ess) → **Pultec Pro** (cut ~30 Hz, boost 16k). Newest-first:
+- The documented lead chain from Ian's Move Me breakdown (tracked on the SM7 in-session; Charli "backs off the mic when loud — a real-life compressor").
+- Order: **Squasher** (light) → **mostly-dry SSL bus comp** (parallel, dry/wet to dodge phase) → **Soothe 2** (~1k–8k thrash; soft-cranked vs hard-subtle react differently) → **FabFilter Pro-C2** (peak-reduction *automated* as dynamics) → **gem Dopamine** (air back post-de-ess) → **Pultec Pro** (cut ~30 Hz, boost 16k).
+- Newest-first:
 
 - **Automate the compressor's peak reduction for a "naked" moment** — pull reduction back on a lyric so the vocal jumps out; lower loud words into the comp so they don't over-trigger. → [[Compression]], [[Automation]] — [Move Me Full](https://www.youtube.com/watch?v=22odAiV5I5w)
 - **Mono→stereo-double dynamic** — verse mono/intimate, hook stereo double (spatial contrast, not volume). → [[Width and Stereo]] — [Charli Vocal FX](https://www.youtube.com/watch?v=ByPr9CMVnIg)

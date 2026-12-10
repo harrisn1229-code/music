@@ -17,25 +17,21 @@ than a corner of somebody else's.
 
 ## Why this class exists
 
-[[School Config]] records that **JAZ was expanded from "dip a toe" to comprehensive on 2026-08-09**,
-Nate's own call, and seventeen notes were written to back it — [[The ii-V-I]], [[Guide Tones]],
-[[Rhythm Changes]], [[Tritone Substitution]], [[Bebop Vocabulary]], [[Modal Jazz]] and the rest.
-**The notes landed and the syllabus never followed.** JAZ sat as a named strand with a full library,
-no course and no concepts, until 2026-09-01. This class is that decision finally carried out.
+- [[School Config]]: **JAZ was expanded from "dip a toe" to comprehensive on 2026-08-09**, Nate's own call.
+- Seventeen notes back it: [[The ii-V-I]], [[Guide Tones]], [[Rhythm Changes]], [[Tritone Substitution]], [[Bebop Vocabulary]], [[Modal Jazz]] and the rest.
+- The syllabus never followed until 2026-09-01. This class carries it out.
+- **7 lessons, 26 concepts**: nearly triple the 4/10 estimate, because the sizing rule lets the material decide and `Theory/Jazz/` has seventeen notes.
 
-**It came in at 7 lessons and 26 concepts** — nearly triple the original 4/10 estimate, because the sizing rule lets the material decide and `Theory/Jazz/` carries seventeen notes. That is the measure of how far the strand had outrun its syllabus.
+**Why it's not in another class**
 
-It is deliberately **not** in [[Class 1 — Music Fundamentals]] — Nate's rule is that fundamentals go
-in Class 1, and jazz is an idiom rather than a fundamental. It is also not folded into
-[[Class 3 — Songwriting: Harmony & Melody]], which would have widened [[Theory Final Exam]] to cover
-a subject that class was never about.
+- Not in [[Class 1 — Music Fundamentals]]: jazz is an idiom, not a fundamental.
+- Not in [[Class 3 — Songwriting: Harmony & Melody]]: that would widen [[Theory Final Exam]] to cover a subject the class was never about.
 
 ## What it assumes
 
-- [[Class 1 — Music Fundamentals]] — specifically [[Course 02 — Chord Function]] for function, and
-  **[[Course 29 — Chord Vocabulary]]** and **[[Course 30 — Voicings & Comping]]**, which is why
-  Course 31 carries `depends_on: ["29", "30"]`. Jazz harmony is chord vocabulary moving fast; you
-  cannot substitute a chord you cannot spell or voice.
+- [[Class 1 — Music Fundamentals]], specifically [[Course 02 — Chord Function]] for function.
+- **[[Course 29 — Chord Vocabulary]]** and **[[Course 30 — Voicings & Comping]]**, hence `depends_on: ["29", "30"]` on Course 31.
+- Why: jazz harmony is chord vocabulary moving fast. You can't substitute a chord you can't spell or voice.
 
 ## What closes it
 
@@ -43,11 +39,13 @@ a subject that class was never about.
 
 ## Where it pays off outside jazz
 
-Nate produces hip hop, trap, EDM and pop while studying a jazz-first library. The transfer is real
-and specific: **tritone substitution** and **reharmonisation** are how a four-chord loop stops
-sounding like four chords, **guide tones** are the minimum voicing that still states a change, and
-**modal jazz** is the theory behind a vamp that refuses to resolve. Where a device transfers, the
-course says so.
+Nate produces hip hop, trap, EDM and pop. The transfer is specific:
+
+- **Tritone substitution** and **reharmonisation**: how a four-chord loop stops sounding like four chords.
+- **Guide tones**: the minimum voicing that still states a change.
+- **Modal jazz**: the theory behind a vamp that refuses to resolve.
+
+Where a device transfers, the course says so.
 
 ## Related
 

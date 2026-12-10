@@ -49,7 +49,13 @@ The final, capstone answer in the video, framed as the big question saved for la
 
 ## Related
 
-[[Song Practice]] · [[Technique Is Part of the Path (The Red-Flag Repair Loop)]] (same channel — a direct Q&A follow-up on the same "reconnect practice to a real, felt goal" throughline, applied one level down to mid-session technique breakdowns rather than overall organization) · [[Interleaved Practice, Chunking, and Deliberate-Practice Drills]] (the session-structuring mechanics this note's rotation logic pairs with) · [[The Five Essentials of Guitar Practice]] (a complementary what-to-cover framework, same "practice with real feeling, not rote repetition" spirit) · [[Three-Stage Warm-Up (Physical, Mental, Resonance)]] (a different channel's own detailed warm-up framework, worth comparing against Jared's undetailed-but-fiercely-consistent warm-up habit above) · Practice Goals *(retired 2026-08-12, spec-158)* · [[Goal-Tiered Practice and the Self-Taught Bass Commandments]] (the bass-side companion note — BassBuzz's long/medium/short-term goal ladder, converging on the same "clarify the goal, let the goal pick the material" fix from the opposite direction: name the goal first and derive material, vs. name a material's "if" before adding it)
+- [[Song Practice]]
+- [[Technique Is Part of the Path (The Red-Flag Repair Loop)]] (same channel — a direct Q&A follow-up on the same "reconnect practice to a real, felt goal" throughline, applied one level down to mid-session technique breakdowns rather than overall organization)
+- [[Interleaved Practice, Chunking, and Deliberate-Practice Drills]] (the session-structuring mechanics this note's rotation logic pairs with)
+- [[The Five Essentials of Guitar Practice]] (a complementary what-to-cover framework, same "practice with real feeling, not rote repetition" spirit)
+- [[Three-Stage Warm-Up (Physical, Mental, Resonance)]] (a different channel's own detailed warm-up framework, worth comparing against Jared's undetailed-but-fiercely-consistent warm-up habit above)
+- Practice Goals *(retired 2026-08-12, spec-158)*
+- [[Goal-Tiered Practice and the Self-Taught Bass Commandments]] (the bass-side companion note — BassBuzz's long/medium/short-term goal ladder, converging on the same "clarify the goal, let the goal pick the material" fix from the opposite direction: name the goal first and derive material, vs. name a material's "if" before adding it)
 
 ## From videos
 

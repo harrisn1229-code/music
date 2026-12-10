@@ -9,15 +9,30 @@ music_enriched: true
 
 # Playing Fast on Bass — Efficient Technique, Setup, and Bridge Plucking
 
-BassBuzz's three named levers for raising a bassist's playable speed ceiling, framed directly against the idea that speed is a talent you either have or don't — the video is explicit that no shortcut substitutes for years of deliberate practice (using Thundercat's shredding as the reference point), but names three concrete, trainable/settable things that get a player closer faster than raw reps alone. None of the three is about finger *strength* — they're about removing wasted motion and wasted resistance from the system, three different links in the chain (fretting-hand motion, instrument setup, plucking-hand position).
+BassBuzz's three levers for raising your playable speed ceiling.
+
+- **Framing** — speed is not a talent you either have or don't. No shortcut replaces years of deliberate practice (Thundercat's shredding is the reference).
+- **The three levers** get you closer faster than raw reps alone. None is about finger *strength*. Each removes wasted motion or resistance at a different link:
+  1. **Fretting-hand motion.**
+  2. **Instrument setup** (action).
+  3. **Plucking-hand position** (near the bridge).
 
 ## Lever 1 — relaxed, efficient fretting-hand technique
 
-Minimize how far the fretting hand has to move to reach each note, rather than reaching with big, loose motions. The video doesn't break this down into a specific drill, but the underlying failure mode it's describing is the same one named explicitly in [[Fretting-Hand Strength, Stretch, Stamina, and Finger Control]]'s Exercise 4 (the "flying fingers" fix — the "cup of tea" pinky flail and "flip the bird" middle-finger flail): any finger that lifts higher/wider off the fretboard than the next note requires is wasted travel, and wasted travel is what puts a hard ceiling on how fast a line can be played, not raw finger speed. Treat this lever as "go run Exercise 4" rather than a separate drill — same mechanism, same fix.
+Minimize how far the fretting hand travels to reach each note.
+
+- **No specific drill in the video.** The failure mode is the one in [[Fretting-Hand Strength, Stretch, Stamina, and Finger Control]] Exercise 4 ("flying fingers": the "cup of tea" pinky flail, the "flip the bird" middle-finger flail).
+- **Wasted travel sets the ceiling** — any finger that lifts higher or wider than the next note needs. Raw finger speed doesn't.
+- **So** — run Exercise 4. Same mechanism, same fix.
 
 ## Lever 2 — set the bass up with low-to-medium action
 
-**Action** = the height of the strings above the fingerboard. Lower action means the fretting hand needs less vertical travel to fully seat a note (smaller, more efficient movements) and the string offers less resistance to the plucking hand, so both hands do less physical work per note — which raises how fast the whole system can move before technique breaks down. This is a one-time setup change (or a tech's job), not a practice-session drill, and it's the one lever of the three that touches the instrument rather than technique. Deliberately in tension with [[Jamerson's Root-Fifth-Octave Exercise]]/[[Bassline Writing]]'s Motown tone recipe, which calls for the *opposite* — **high action** — as part of James Jamerson's signature Funk Brothers tone; that's a genre/tone tradeoff (higher action = firmer, more resistant string = part of that thick, dug-in P-bass sound) working against this lever's speed goal, not a contradiction — pick the setup for what the part needs, tone or speed.
+**Action** = height of the strings above the fingerboard.
+
+- **Lower action** means less vertical fretting travel to seat a note, and less string resistance for the plucking hand. Both hands do less work per note, so the system goes faster before technique breaks down.
+- **One-time setup change** (or a tech's job), not a practice drill. The only lever of the three that touches the instrument.
+- **Tension with Jamerson's tone** — [[Jamerson's Root-Fifth-Octave Exercise]] and [[Bassline Writing]]'s Motown recipe call for **high action** (firmer, more resistant string, part of the thick, dug-in P-Bass sound).
+- **Not a contradiction** — it is a tone-vs-speed tradeoff. Set up for what the part needs.
 
 ## Lever 3 — pluck near the bridge
 
@@ -25,7 +40,14 @@ Plucking closer to the bridge (rather than over the neck/pickup) means the strin
 
 ## How the three levers stack
 
-None of these is presented as sufficient alone — they're three independent places to remove friction from the same system: the fretting hand travels less (Lever 1), the string resists less on the way down (Lever 2), and the string resists less on the way up when plucked (Lever 3). Combined, they lower the physical cost of every note in a fast line, which is what actually raises the achievable tempo ceiling — same "remove friction, not just add reps" logic as [[String Crossing and Plucking Patterns]]'s rake-vs-alternate pre-decision fix (that note targets *indecision* as the friction source; this one targets *physical resistance* as the friction source — different bottlenecks, same "friction is the enemy of speed" frame).
+None is sufficient alone. They remove friction from three places:
+1. **Fretting hand** travels less (Lever 1).
+2. **Fretted string** resists less on the way down (Lever 2).
+3. **Plucked string** resists less on the way up (Lever 3).
+
+Together they lower the physical cost of every note, which raises the tempo ceiling.
+
+**Same frame as** [[String Crossing and Plucking Patterns]]: friction is the enemy of speed. That note's friction is *indecision* (rake-vs-alternate). This one's is *physical resistance*.
 
 ## Related
 

@@ -135,7 +135,10 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q9.** **The melody does not change, so nothing has to be re-sung or re-recorded**
 > *Rubric (5):* says the topline is untouched, so the change costs only the chord choice (2) · says the same note takes a different meaning under each chord (1) · names the payoff — a second section, or the sustained-vocal neo-soul sound (2)
-> Every other reharmonization technique asks something of the arrangement — new bass motion, more chords, a different harmonic rhythm. This one asks nothing: one note is already sitting there and you change what is underneath it. The note becomes a root, then a ♭3, then a 5th, then a ♭7, and each reading feels different while the vocal take stays exactly as recorded. That is most of the neo-soul trick, and it is also the cheapest route to a second section, since running the same held note through a different chord set on the repeat reads as development rather than a loop going round again.
+> **Other reharmonizations** ask something of the arrangement: new bass motion, more chords, a different harmonic rhythm.
+> **This one asks nothing:** a note is already there and you change what is under it. It becomes a root, then a ♭3, a 5th, a ♭7. Each feels different and the vocal take stays as recorded.
+> **That is most of the neo-soul trick.**
+> **Cheapest second section:** the same held note through a different chord set on the repeat reads as development, not a loop going round.
 >
 > **Q10.** **When the tune is the point — it competes with the melody for attention and pulls focus**
 > A strong vocal hook or lead line is the case to leave alone.
@@ -144,5 +147,8 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q12.** **The listener has already learned the plain version, so the change is heard against a reference**
 > *Rubric (5):* says the plain first statement teaches the listener the tune (2) · says the changed repeat is then heard as a departure from something known (1) · says it yields a second section out of existing material (2)
-> A reharmonization only reads as a choice if the listener knows what it is a choice against. Play the altered version first and there is nothing to compare it to — it is just a set of chords, and a dense one, competing with a melody nobody has learned yet. Play the plain version first and the second pass registers as the same tune wearing something else, which is what development is. The free part is structural: verse one and verse two are now different sections and only one of them had to be written.
+> **A reharmonization reads as a choice only against something.**
+> **Altered version first:** nothing to compare. It is just dense chords competing with an unlearned melody.
+> **Plain version first:** the second pass registers as the same tune in new clothes. That is development.
+> **Free structure:** verse one and verse two become different sections, and only one had to be written.
 ## ✅ End of test

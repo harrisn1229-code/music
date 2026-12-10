@@ -9,7 +9,9 @@ swept: 2026-07-19
 
 # Bedroom Pop / Indie
 
-**What makes it the genre:** intimacy and *charm over polish* — one person's taste audible in every decision, imperfections kept as identity, small sounds presented close instead of big sounds presented far away. This is the home-studio-native genre: the "limitation aesthetic" (Steve Lacy cut Dark Red vocals through an SM58 into an iPhone) is a *choice* you now make deliberately with better gear. **This is your default lane — the other playbooks are trips; this is home.**
+- **What makes it the genre:** intimacy and *charm over polish* — one person's taste audible in every decision, imperfections kept as identity, small sounds presented close instead of big sounds presented far away.
+- This is the home-studio-native genre: the "limitation aesthetic" (Steve Lacy cut Dark Red vocals through an SM58 into an iPhone) is a *choice* you now make deliberately with better gear.
+- **This is your default lane — the other playbooks are trips; this is home.**
 
 ## The pillars
 
@@ -66,7 +68,9 @@ swept: 2026-07-19
 - The song starts mid-idea — talking, a laugh, amp hum, a count-in — and often ends before you expect. 2:30 is a finished song.
 - TEXTURE is on for the entire runtime. It's the floor, not an effect.
 
-**The contrast move — add one thing.** A harmony vocal, a tambourine, a second guitar. Additive and monotonic: parts arrive and stay. Compare modern pop, which builds the chorus first and then *subtracts* to make a verse — bedroom pop runs the opposite direction, and that's why it feels like it's unfolding rather than being engineered.
+- **The contrast move — add one thing.** A harmony vocal, a tambourine, a second guitar.
+- Additive and monotonic: parts arrive and stay.
+- Compare modern pop, which builds the chorus first and then *subtracts* to make a verse — bedroom pop runs the opposite direction, and that's why it feels like it's unfolding rather than being engineered.
 
 **Density rule: 4–7 slots, all of them small.** The density is mid-range but every occupant is quiet and close. Loudness never carries a section; arrival does.
 

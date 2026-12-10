@@ -33,7 +33,9 @@ swept: 2026-08-11
 ## Chords
 **Key:** F · **Form:** 12-bar bebop blues (the "Parker blues" reharmonization of a plain 12-bar).
 
-**Bars 1–4:** **F7 (I7)** held, sometimes reharmonized in bar 4 with a secondary **Cm7 → F7 (ii–V of B♭)** to set up the move to IV. **Bars 5–6: B♭7 (IV7).** **Bars 7–8:** back to **F7 (I7)**, often with a secondary **Am7 → D7 (iii7–VI7)** landing the turnaround on ii. **Bars 9–12 (the turnaround):** **Gm7 (ii) → C7 (V7) → F7 (I7) → C7** — closing on the dominant rather than resolving home, the Parker trademark that keeps the chorus rolling into the next one.
+- **Bars 1–4:** **F7 (I7)** held, sometimes reharmonized in bar 4 with a secondary **Cm7 → F7 (ii–V of B♭)** to set up the move to IV.
+- **Bars 5–6: B♭7 (IV7).** **Bars 7–8:** back to **F7 (I7)**, often with a secondary **Am7 → D7 (iii7–VI7)** landing the turnaround on ii.
+- **Bars 9–12 (the turnaround):** **Gm7 (ii) → C7 (V7) → F7 (I7) → C7** — closing on the dominant rather than resolving home, the Parker trademark that keeps the chorus rolling into the next one.
 
 Exact substitutions (a diminished passing chord in bar 6, extra ii–V's in bars 4/8) vary chart to chart — this is the commonly cited skeleton. Benson's solo (analyzed below) treats every dominant as a launchpad for the same handful of arpeggio/enclosure devices regardless of which secondary chord is passing underneath. See [[Blues Form and Harmony]], [[The ii-V-I]], [[Turnarounds]].
 

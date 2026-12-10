@@ -26,7 +26,10 @@ tags: [yt-note, music, theory, ear-training, listen-along, drone, scale-degrees,
 
 ## What it is
 
-A continuous drill on all **twelve chromatic degrees**, heard **against a drone**. The loop is always the same three moves: **a tone is played → the correct scale degree is spoken → the same tone is played again**, so you get to feel the degree a second time now knowing what it was. That second hearing is the part that does the work — it is where the *feeling* and the *number* get welded together. **The key changes every few minutes**, which is what stops you memorising pitches instead of learning degrees.
+- A continuous drill on all **twelve chromatic degrees**, heard **against a drone**.
+  - The loop is always the same three moves: **a tone is played → the correct scale degree is spoken → the same tone is played again**, so you get to feel the degree a second time now knowing what it was.
+  - That second hearing is the part that does the work — it is where the *feeling* and the *number* get welded together.
+  - **The key changes every few minutes**, which is what stops you memorising pitches instead of learning degrees.
 
 It is a direct recording of Max's app **Sonofield** running in "Pocket Mode" — built for hands-free training while walking, commuting, or doing nothing in particular.
 

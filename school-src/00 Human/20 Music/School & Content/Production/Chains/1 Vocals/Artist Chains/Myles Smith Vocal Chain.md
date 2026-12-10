@@ -11,7 +11,9 @@ status: reference
 
 # Myles Smith Vocal Chain
 
-**Reference/vibe:** an emotionally raw, deliberately imperfect pop-vocal system built around a fixed stacking rule (lead + doubles + hard-panned doubles as the floor, on every hook, no exceptions) with two swappable extra layers on top depending on how big the song needs to feel — a named, physically-performed ad-lib layer ("Milesauce") for anthems, and nothing extra at all for intimate songs. Mic choice is treated as a raw-vs-clean performance decision, not a fidelity one, and can change mid-album for a single song when it serves the take.
+- **Reference/vibe:** an emotionally raw, deliberately imperfect pop-vocal system built around a fixed stacking rule (lead + doubles + hard-panned doubles as the floor, on every hook, no exceptions) with two swappable extra layers on top depending on how big the song needs to feel
+- a named, physically-performed ad-lib layer ("Milesauce") for anthems, and nothing extra at all for intimate songs.
+- Mic choice is treated as a raw-vs-clean performance decision, not a fidelity one, and can change mid-album for a single song when it serves the take.
 
 **Signal source:** Neumann U87 (not owned) is the default tracking mic on their mobile rig; Shure SM7 (not owned, [[Shure SM7]]) swapped in specifically for texture/relaxation, sometimes for a whole lead vocal.
 
@@ -22,7 +24,10 @@ Track (mic choice by feel) → lead + doubles + hard-panned doubles (fixed floor
 ## Step 1 — Tracking: mic choice as a performance decision
 
 - **Default:** Neumann U87 (not owned) on Miles' lead vocal, through a small Apollo on their mobile rig ([[Universal Audio Apollo Twin MkII]]).
-- **Swap to [[Shure SM7]] when raw texture matters more than clean tone.** Most ad-libs/BVs go through the SM7 "just because it sounds raw"; one full song ("Solo") was tracked on an iPhone for the identical reason. On *Dying Day* the ENTIRE lead vocal moved to the SM7 instead of the usual U87 purely because it let Miles sit back and relax into the take — a performability-over-fidelity call, not a tonal endorsement of the mic itself. → [[Vocal Mic Technique]].
+- **Swap to [[Shure SM7]] when raw texture matters more than clean tone.**
+  - Most ad-libs/BVs go through the SM7 "just because it sounds raw"; one full song ("Solo") was tracked on an iPhone for the identical reason.
+  - On *Dying Day* the ENTIRE lead vocal moved to the SM7 instead of the usual U87 purely because it let Miles sit back and relax into the take — a performability-over-fidelity call, not a tonal endorsement of the mic itself.
+  - → [[Vocal Mic Technique]].
 - No heavy vocal tuning/processing mentioned at the tracking stage — the raw-texture philosophy starts at mic choice, not in post.
 
 ## Step 2 — The fixed stack floor (every hook, every song)
@@ -36,7 +41,9 @@ This three-layer floor is non-negotiable per their own description; everything b
 ## Step 3 — "Milesauce": the named ad-lib layer (big songs only)
 
 - **What it is:** Miles physically steps back from the mic and shouts/moves around it for a fourth, more aggressive texture layer — treated as its own instrument, not a normal double.
-- **Chain (a saved preset, reused across songs):** [[Decapitator]] (driven hard, audibly distorting on purpose) → [[UAD UA 1176LN]] → UAD Capitol Chambers reverb (unowned — see [[Plugin Wishlist]]). Demoed dry vs. wet on *Stargazing*: dry is essentially room tone with no vocal-track plugins, wet pushes the Decapitator drive hard enough to make an already-deep voice sound "thick."
+- **Chain (a saved preset, reused across songs):**
+  - [[Decapitator]] (driven hard, audibly distorting on purpose)
+  - → [[UAD UA 1176LN]] → UAD Capitol Chambers reverb (unowned — see [[Plugin Wishlist]]). Demoed dry vs. wet on *Stargazing*: dry is essentially room tone with no vocal-track plugins, wet pushes the Decapitator drive hard enough to make an already-deep voice sound "thick."
 - **When to skip it:** deliberately left off *My Mess*, their most intimate/vulnerable song — "on an intimate song like this, you just gotta do what it calls for." The fixed stack floor (Step 2) still applies even when Milesauce doesn't.
 
 ## Step 4 — Vocal bus (standing, applies across songs)
@@ -46,7 +53,8 @@ This three-layer floor is non-negotiable per their own description; everything b
 
 ## Step 5 — Master bus (bleeds in continuously, not a separate mastering stage)
 
-A standing master-bus chain (UAD Hitsville EQ "Mix" preset + God Particle with the limiter backed off — see [[Master Chain]]) runs throughout production, so the vocal bus above is always being heard against a near-final master rather than in isolation. See [[Creative Process and Idea Capture]] for the full mixing-as-you-go workflow this depends on.
+- A standing master-bus chain (UAD Hitsville EQ "Mix" preset + God Particle with the limiter backed off — see [[Master Chain]]) runs throughout production, so the vocal bus above is always being heard against a near-final master rather than in isolation.
+- See [[Creative Process and Idea Capture]] for the full mixing-as-you-go workflow this depends on.
 
 ## Notes / variations
 

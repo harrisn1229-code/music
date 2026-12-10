@@ -8,43 +8,65 @@ music_enriched: true
 
 # Pentatonic Mastery Practice Routine
 
-Part of [[Guitar Positions]]. A three-stage practice progression for breaking a pentatonic scale out of "box shape noodling" and into musical, ear-led playing — each stage restricts the scale further (fewer strings, then reordered note groupings, then a single string) so the fretting hand can't lean on memorized box shapes and the ear has to do the navigating instead. Built on the **A minor pentatonic**, worked across all five movable box positions, and explicitly stated to transpose to any key by moving the same five shapes to a new anchor fret. Compare [[String-Group Pentatonic Bursts]] (a related but distinct two-string-fragment drill that stays *inside one box*, layering fragments together) and the "two strings at a time" baby-step variant in [[Continuous Scale Exercise]] — this routine instead sweeps the *same* narrow string set *across all five positions* to connect them, rather than fragmenting a single position.
+**What it is** — three restriction exercises that break pentatonic "box noodling" and make the ear lead. Part of [[Guitar Positions]].
+**Key** — **A minor pentatonic** (A C D E G), all five box positions. Move the same shapes to a new anchor fret for other keys.
+**Idea** — each stage removes something (strings, then straight order, then string-crossing), so you can't lean on memorised boxes.
 
-## Prerequisite — map all five positions
+**Compare**
+- [[String-Group Pentatonic Bursts]] — fragments *one* box into two-string pieces.
+- Exercise 1 here — keeps *one* string pair and walks it through *all five* positions.
+- [[Continuous Scale Exercise]] has a "two strings at a time" baby-step variant.
 
-Before any of the three exercises: be able to play the A minor pentatonic scale through **all five movable box shapes**, position to position up the neck, starting from the familiar first box as the anchor. Same notes throughout, five different shapes/fingerings. Skipping this and jumping straight to the exercises defeats the point — the exercises all depend on knowing where each of the five shapes sits. See [[Guitar Positions]] for the general fretboard-position framework this slots into.
+## Before you start
 
-## Exercise 1 — two strings at a time, swept across all five positions
+Play A minor pentatonic through **all five box shapes**, up the neck, starting from the familiar first box. Same notes, five fingerings. The exercises depend on knowing where each shape sits. See [[Guitar Positions]].
 
-**Restrict each of the five pentatonic box shapes down to just one string pair, and play through all five positions using only that pair, over a chord loop.** Demonstrated over a simple **A7–D7** two-chord vamp:
-- Take just the low E and A strings' notes from box position 1, then the same two strings' notes from position 2, then position 3, and so on through all five positions — moving up the neck two-strings-wide rather than jumping between full box shapes.
-- Repeat the same sweep for the **middle two strings (D and G)** and again for the **top two strings (B and E)** — three passes total, one per string pair, each covering all five positions.
-- **The point is forced ear-reliance:** with only two strings available, there's no room to fall back on a memorized full-box pattern — the player has to hear where the next usable note is and follow the ear up the neck, position to position, rather than running a shape. *(general starting point: loop a static I7–IV7 vamp, e.g. A7–D7 as demonstrated, so the harmonic context stays simple while the physical/aural skill is the focus)*
-- Distinct from [[String-Group Pentatonic Bursts]]'s two-string-group method: that technique fragments *one* box into overlapping two-string pieces and layers them back together; this one keeps a *fixed* two-string pair and walks it through *all five* positions to build a connected, ear-led line up the neck.
+## Exercise 1 — two strings, all five positions
 
-## Exercise 2 — grouped-note sequencing (4s, 6s, 8s)
+**Loop** — a static **A7 – D7** vamp (I7 – IV7), so harmony stays simple.
 
-**Instead of running a box shape straight up or down, break the descent/ascent into repeating note-groupings, offset by one string per repetition** — a sequencing device credited to Eric Johnson, Joe Bonamasa, and Eric Gales among others (widely used beyond them).
-- **Groups of 6, descending:** start the scale on the high E string, play 6 notes (1-2-3-4-5-6), then start the *same* 6-note pattern on the same starting fret one string over (B string), then the G string, then the D string — each repetition shifted one string down, same starting fret, same 6-note shape.
-- **Groups of 4:** identical mechanism, 4 notes per repetition instead of 6 — described as more mileage-per-shape and easy to swap in once groups of 6 are solid; **groups of 8** also named as a valid group size to try.
-- **Ascending direction works the same way in reverse:** start on a low string, play the N-note group, shift the same group up one string, repeat climbing toward the high strings.
-- **Applied across all five box positions**, not just one — run the grouping device through every position for full coverage of the scale.
-- **Why it works:** playing straight up/down a box is metrically and melodically predictable; offsetting a repeating group by one string each time creates a syncopated, non-linear contour over the same notes — "adding flare to the box shapes we know," per the source.
+1. Take only the **low E and A** string notes of box 1.
+2. Then those two strings' notes from box 2, then 3, 4, 5. You move up the neck two strings wide.
+3. Repeat on the **D and G** strings.
+4. Repeat on the **B and high E** strings. Three passes in all.
 
-## Exercise 3 — single-string pentatonic
+**Point** — with two strings there's no full-box pattern to fall back on. You must hear where the next note is.
 
-**Play the entire A minor pentatonic scale — all five positions' worth of notes — on one string only**, moving up the neck fret to fret rather than crossing strings at all.
-- Demonstrated on the **G string**: instead of playing position 1's notes across multiple strings, pull out only the notes position 1 contributes on the G string, then only what position 2 contributes on the G string, and so on — stringing those fragments together climbs the entire scale on that single string.
-- **Framed as the routine's highest-value single takeaway** — "the one that really separates an intermediate guitar player from the next level," and the one exercise to keep even if the other two get skipped.
-- **Purpose:** removes string-crossing entirely, so the only thing left to navigate is pitch distance on one string — forces the same ear-led, non-box-shape approach as Exercise 1, taken to its logical extreme.
+## Exercise 2 — grouped sequences (4s, 6s, 8s)
 
-## Why this progression matters
+**What** — break each run into a repeating group of notes, moved one string over each repetition. A device used by Eric Johnson, Joe Bonamasa and Eric Gales, among others.
 
-The three exercises restrict the fretboard in escalating ways — two strings across five positions, then a reordered note pattern across strings, then one string across the whole scale — so that by the end, box-shape memorization can't carry the player; the ear has to. Stated explicitly as the fix for "noodling through a scale" without musicality: each stage forces a different kind of attention (position-connecting, rhythmic/melodic reordering, then pure pitch-distance-by-ear) on the exact same five pentatonic shapes already mapped in [[Guitar Positions]].
+**Groups of 6, descending**
+1. Start on the high E string. Play 6 notes of the scale (1-2-3-4-5-6).
+2. Play the same 6-note shape from the same fret on the **B** string.
+3. Then the **G** string, then the **D** string.
+
+**Variations**
+- **Groups of 4** — same method, 4 notes. More mileage per shape; easy once 6s are solid.
+- **Groups of 8** — also valid.
+- **Ascending** — start on a low string and move the group up one string each time.
+- **All five boxes** — run the device through every position.
+
+**Why** — a straight run is predictable. Offsetting the group each time makes a syncopated, non-linear line over the same notes ("adding flare to the box shapes we know").
+
+## Exercise 3 — one string only
+
+1. Play the whole A minor pentatonic on a **single string**, climbing fret by fret. No string crossing.
+2. On the **G string**: take only the notes box 1 has on G, then box 2's, then box 3's, and so on up the neck.
+3. Joined, they climb the entire scale on one string.
+
+**Why it matters** — the source's top takeaway ("the one that really separates an intermediate guitar player from the next level"). Keep it even if you skip the other two. Only pitch distance is left to navigate, so the ear must lead.
 
 ## Related
 
-[[Guitar Positions]] · [[String-Group Pentatonic Bursts]] · [[Continuous Scale Exercise]] (its middle-two-strings baby-step variant is the closest existing parallel to Exercise 1) · [[Diagonal Pentatonic Blues Soloing]] · [[Dorian from the Minor Pentatonic Box]] · [[Pentatonic Superimposition and Side-Slipping]] · [[Scale Sequences in Thirds]] (a different grouping device — thirds rather than same-fret string shifts) · [[Song Practice]]
+- [[Guitar Positions]]
+- [[String-Group Pentatonic Bursts]]
+- [[Continuous Scale Exercise]] (its middle-two-strings baby-step variant is the closest existing parallel to Exercise 1)
+- [[Diagonal Pentatonic Blues Soloing]]
+- [[Dorian from the Minor Pentatonic Box]]
+- [[Pentatonic Superimposition and Side-Slipping]]
+- [[Scale Sequences in Thirds]] (a different grouping device — thirds rather than same-fret string shifts)
+- [[Song Practice]]
 
 ## From videos
 

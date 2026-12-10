@@ -11,7 +11,7 @@ self.MUSIC_BOOKS = [
   ],
   "parts": 5,
   "chapters": 21,
-  "words": 20928,
+  "words": 20902,
   "file": "fundamentals.md",
   "class": "1"
  },
@@ -41,7 +41,7 @@ self.MUSIC_BOOKS = [
   ],
   "parts": 3,
   "chapters": 10,
-  "words": 8615,
+  "words": 8610,
   "file": "songwriting.md",
   "class": "3"
  },
@@ -146,7 +146,7 @@ self.MUSIC_BOOKS = [
   ],
   "parts": 1,
   "chapters": 7,
-  "words": 9955,
+  "words": 9957,
   "file": "jazz-harmony.md",
   "class": "10"
  },

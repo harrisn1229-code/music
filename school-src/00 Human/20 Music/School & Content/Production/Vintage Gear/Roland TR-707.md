@@ -13,7 +13,8 @@ briefed: backlog
 # Roland TR-707
 
 ## What it is
-Roland's first fully sample-based TR box — the X0X sequencer everyone loved, now driving PCM snapshots of a real kit instead of analog circuits. Dismissed at launch as a plasticky budget compromise, it got scooped up cheap by the same Chicago crowd that rescued the 909, and its dry little kit ended up all over acid and early house.
+- Roland's first fully sample-based TR box — the X0X sequencer everyone loved, now driving PCM snapshots of a real kit instead of analog circuits.
+- Dismissed at launch as a plasticky budget compromise, it got scooped up cheap by the same Chicago crowd that rescued the 909, and its dry little kit ended up all over acid and early house.
 
 ## What makes the sound
 - **Short, heavily companded low-rate PCM samples in ROM** — a real kit squeezed through mid-80s memory limits: crunchy, boxy, no tails. The cheapness *is* the character.

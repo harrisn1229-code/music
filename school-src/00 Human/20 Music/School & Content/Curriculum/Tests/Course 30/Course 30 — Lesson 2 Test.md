@@ -126,7 +126,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 > Root on the bottom, 3rd on the bottom, 5th on the bottom, at three different octave locations of the root.
 >
 > **Q6.** **The two groups crossing the G–B pair need every note above it shifted up a fret**
-> In D-G-B that is the top note; in G-B-E it is the top two. The guitar is tuned in fourths except between G and B, which is a major 3rd, so anything fretted on the B or high E string sits a semitone low against an all-fourths shape. The shift compensates for it, so the shapes are reused rather than relearned.
+> **D-G-B:** the top note shifts. **G-B-E:** the top two shift.
+> **Why:** the guitar is tuned in fourths except G to B, a major 3rd. Anything fretted on B or high E sits a semitone low against an all-fourths shape.
+> **The shift compensates,** so shapes are reused, not relearned.
 >
 > **Q7.** **You pick each chord's voicing by proximity to the previous chord instead of defaulting to root position**
 > Less hand travel between chords, so a higher clean tempo, and non-root-position voicings of the same notes sound less generic.
@@ -146,5 +148,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q12.** **Fewer shapes memorised, more chords covered — one grip re-pointed instead of a new grip found**
 > *Rubric (5):* states the efficiency argument, that harmonic mileage per shape beats shape count (2) · gives a correct worked example of one shape serving two functions (2) · notes that the shape is unchanged and only the assumed root moves (1)
-> The realistic constraint mid-tune is not knowing enough chords, it is finding one fast enough. A shape you already own, re-pointed at a different chord tone, is available at speed in a way a newly learned grip is not. Worked: a half-diminished shape played from its own root is a half-diminished chord; played from the ♭7 of a dominant it is that dominant, altered, and resolves to I. A dominant 9 grip moved to the root a tritone away voices the altered form of the original dominant, because the two share their guide tones. In every case the fingers are doing something they already knew and the ear is being told a different story about which note is home.
+> **Mid-tune the constraint is speed,** not chord count.
+> **A shape you own, re-pointed at a different chord tone,** is available at speed. A newly learned grip isn't.
+> **Worked:** a half-diminished shape from its own root is a half-diminished chord; from the ♭7 of a dominant it is that dominant, altered, and resolves to I.
+> **A dominant 9 grip** moved to the root a tritone away voices the altered form of the original dominant, because the two share guide tones.
+> **Each time** the fingers do something they already knew and the ear hears a different home note.
 ## ✅ End of test

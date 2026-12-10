@@ -146,5 +146,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q12.** **Play it only where the vocal rests, size it to the space, and build it simple line first, colour second**
 > *Rubric (5):* places the fill in genuine space left by the singer (2) · says the fill has to lead somewhere, ideally into the next chord or section (2) · describes building it bottom-up, a plain line first with colour added as a second pass (1)
-> The cue is silence from the singer, so the fill lands between vocal lines rather than under one. How much room the form leaves decides the length: a few notes at the tail of a bar behave like a passing tone at the phrase level, while a turnaround or a full open bar supports a fill that stands on its own as a melody. Construction goes simple first — a plain blues or diatonic line that already connects to the next chord — and colour is a second pass on top of it, a slid-into major 7th, a passing chord, a run down to a rootless voicing of the destination. Trying to compose something harmonically dense from the first note is what makes fills unplayable in real time.
+> **Cue:** silence from the singer, so the fill lands between vocal lines, not under one.
+> **Length** depends on the room the form leaves. A few notes at a bar's tail act like a passing tone at phrase level. A turnaround or open bar supports a fill that stands as a melody.
+> **Build simple first:** a plain blues or diatonic line that already connects to the next chord.
+> **Colour second:** a slid-into major 7th, a passing chord, a run down to a rootless voicing of the destination.
+> **Composing something dense from note one** is what makes fills unplayable in real time.
 ## ✅ End of test

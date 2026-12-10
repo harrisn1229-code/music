@@ -19,7 +19,10 @@ briefed: backlog
 
 ## Synopsis
 
-Series closer: a structured beginner drill for the diatonic-chord-progression concept from Part 4. Write 5 separate four-chord progressions in C major, each chord filling exactly one bar, chords drawn only from the six diatonic triads (C Dm Em F G Am — no diminished), with doubling/repeats allowed. Walks through building one example progression (C–F–G–Em) in a piano roll from scratch, applying the Ma-mi-mi-Ma-Ma-mi pattern to know each chord's quality before building it. A DAW-agnostic drill format — useful as a five-minute warm-up exercise even though Nate is well past needing the underlying theory.
+- Series closer: a structured beginner drill for the diatonic-chord-progression concept from Part 4.
+  - Write 5 separate four-chord progressions in C major, each chord filling exactly one bar, chords drawn only from the six diatonic triads (C Dm Em F G Am — no diminished), with doubling/repeats allowed.
+  - Walks through building one example progression (C–F–G–Em) in a piano roll from scratch, applying the Ma-mi-mi-Ma-Ma-mi pattern to know each chord's quality before building it.
+  - A DAW-agnostic drill format — useful as a five-minute warm-up exercise even though Nate is well past needing the underlying theory.
 
 ## What's taught
 

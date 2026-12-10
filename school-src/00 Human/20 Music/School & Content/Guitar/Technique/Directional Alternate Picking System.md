@@ -9,39 +9,75 @@ music_enriched: true
 
 # Directional Alternate Picking System
 
-Jared Borkowski's (Sound Guitar Lessons) core picking-hand default: a **backdrop picking rule** you fall back on whenever you're not deliberately doing something else, plus **seven progressive exercises** that drill it into automatic use. Distinct from [[Angular Reach Exercise]] (same channel, a reach/relaxation-under-tension drill on a fixed angular fret pattern, part of the Warm-up & Technique "always item" rotation on [[The Practice Priority Pyramid]]) — this note is a **picking-direction rulebook + exercise ladder**, not a reach drill, and the source video doesn't reference the Practice Priority Pyramid system at all. Genuinely separate material from the same teacher, not a duplicate.
+**What it is** — Jared Borkowski's (Sound Guitar Lessons) default picking rule, plus **seven exercises** that drill it in.
+**Not** — [[Angular Reach Exercise]] (same channel, a reach and relaxation drill). This note is a picking-direction rulebook and exercise ladder; the source video doesn't mention the [[The Practice Priority Pyramid]].
 
-## The core rule: directional alternate picking
+## The rule: directional alternate picking
 
-- **Not the same thing as "strict" alternate picking.** Strict alternate picking = literally alternate every stroke (down after up, up after down), no matter where the beat falls. Directional alternate picking = **pick direction is locked to the beat position**, independent of whether you're actually plucking a note there.
-- **The rule: downbeats (1, 2, 3, 4) get a downstroke; offbeats/upbeats ("and") get an upstroke.**
-- **The picking hand keeps moving through rests and slurred notes even when it isn't plucking** — on a beat you don't pluck, the hand still travels the "right" direction for that beat position (down on a downbeat, up on an upbeat) so the motion stays continuous and the next real pluck is already moving the correct way. Framed with a strumming analogy: constant fluid motion (always moving, only striking the strings when you want sound) beats a jolting stop-start motion where you consciously reposition the hand before every strike.
-- **Why it matters:** it's meant as a **default/backdrop mode** — something intuitive enough that you stop spending cognitive energy on pick direction, which matters most once slurs (hammer-ons/pull-offs/slides) start skipping strokes in real playing (scale runs, licks). You're free to break the rule on purpose (deliberate runs of downstrokes, etc.) — it's a fallback, not an absolute rule.
-- **Positioned against economy picking** — Jared calls economy picking "a whole different ballgame," a deliberate alternative technique to reach for later; directional alternate picking is presented as the default you return to when nothing else is called for.
+**Pick direction is locked to the beat position**, whether or not you pluck a note there.
+- **Downbeats** (1, 2, 3, 4) → **downstroke**.
+- **Offbeats** ("and") → **upstroke**.
+
+**Versus strict alternate picking** — strict alternates every stroke, wherever the beat falls. Directional follows the beat.
+
+**Through rests and slurs**
+- The hand keeps moving on beats you don't pluck: down on a downbeat, up on an upbeat.
+- The next real pluck is then already travelling the right way.
+- Strumming analogy: constant fluid motion, striking only when you want sound, beats stop-start repositioning.
+
+**Why it matters**
+- It is a **default**. Once it's automatic you stop spending attention on pick direction.
+- It pays off most when slurs (hammer-ons, pull-offs, slides) skip strokes in scale runs and licks.
+- You can break it on purpose (e.g. runs of downstrokes). It is a fallback, not a law.
+
+**Versus [[Economy Picking]]** — Jared calls economy "a whole different ballgame", to reach for deliberately. This is what you return to when nothing else is called for.
 
 ## The seven exercises
 
-All demonstrated on a **C major scale, 5th position, one fingering shape** (exercises 1–6), then **A minor blues scale shape** (exercise 7) — same shape works with any scale form. Each demoed at **100 BPM**, then again at **double speed (~200 BPM)**. Pattern notation below: `D` = downstroke (on-beat), `U` = upstroke (off-beat), `–` = rest/ghost-motion (hand moves but doesn't pluck).
+**Material** — exercises 1–6 on a **C major scale, 5th position**, one fingering shape; exercise 7 on an **A minor blues scale** shape. Any scale form works.
+**Tempo** — 100 BPM, then double speed (about 200 BPM).
+**Key** — `D` downstroke (on the beat), `U` upstroke (off the beat), `–` rest (hand moves, no pluck).
 
-1. **Exercise 1 — straight alternate picking (baseline).** Constant eighth notes, every note picked, `D U D U` repeating — this is strict alternate picking, used as the starting reference point before the directional/rest patterns below.
-2. **Exercise 2 — `D U D –`.** Down, up, down, then a rest/sustain on the following upbeat (on-on-off pattern, repeating). Feels "easy" because it's close to natural alternation — the entry point.
-3. **Exercise 3 — `D U – U`.** Down, up, rest (on a downbeat), up — trains **two upstrokes in a row on strategically placed upbeats**, a less familiar feel than exercise 2.
-4. **Exercise 4 — `D – D U`.** Down, rest (ghost-motion upward on the skipped beat), down, up — explicitly calls out watching the picking hand keep moving through the rest so it's already headed the right way for the next real stroke.
-5. **Exercise 5 — `– U D U`.** First beat is a rest (click plays, nothing picked), then upbeat, downbeat, upbeat — training **syncopation and internalizing the strong beat without playing it**. Can be played as rests or let-ring (sheet music shows rests; both are valid, since the point is picking direction/timing, not note length).
-6. **Exercise 6 — full C major scale run with selective slurs.** All notes still eighth notes, but some are slurred (hammer-on/pull-off), which forces skipping a down or an up in the underlying pattern while the notes keep flowing — the first "real world application" exercise, since scale runs in practice usually mix picked and slurred notes rather than picking everything.
-7. **Exercise 7 — A minor blues scale (or any blues-scale shape/position) with selective slurs.** Same slurred-scale-run idea as exercise 6, framed as the "fun"/musical capstone. Worked example: sliding from the 8th fret to the 7th fret on the 3rd string as the slur move (a slide works interchangeably with a pull-off here — any technique that skips the pluck satisfies the pattern).
+| # | Pattern | What it trains |
+|---|---|---|
+| 1 | `D U D U` | Strict alternate picking, constant 8ths. The baseline |
+| 2 | `D U D –` | Close to natural alternation. The entry point |
+| 3 | `D U – U` | Two upstrokes in a row on placed upbeats |
+| 4 | `D – D U` | Keep the hand moving upward through the rest |
+| 5 | `– U D U` | Syncopation: feel the strong beat without playing it |
+| 6 | C major run with slurs | First real-world case: hammer-ons and pull-offs skip strokes |
+| 7 | A minor blues with slurs | The musical capstone |
+
+**Notes**
+- **3** — less familiar than 2.
+- **5** — first beat is a rest (click only). Rest or let ring; both fine, since the point is direction and timing, not note length.
+- **6** — all 8th notes, some slurred, so the pattern skips a down or up while notes keep flowing.
+- **7** — example slur: slide from fret 8 to fret 7 on the 3rd string. A slide and a pull-off are interchangeable here; anything that skips the pluck fits.
 
 ## Milestone
 
-**Play each exercise clean with a metronome three times in a row, no mistakes** — the stated "leveled up" bar for this system. (Contrast with [[Angular Reach Exercise]]'s single-perfect-pass gate — this is a different milestone shape: a clean-streak count rather than a single take, per [[The Practice Priority Pyramid]]'s taxonomy of milestone types.)
+**Each exercise clean with a metronome three times in a row, no mistakes.** That is the "levelled up" bar.
+- A clean-streak count, unlike [[Angular Reach Exercise]]'s single perfect pass.
+- Types of milestone are listed in [[The Practice Priority Pyramid]].
 
 ## Paid resource (not owned)
 
-A companion PDF exists behind Jared's paid channel membership (`soundguitarlessons.com/join`) with tabs, notation, scale diagrams, and explicit down/up markup (a bracket symbol for downstroke, a V symbol for upstroke) for all seven exercises — not free, not pulled into the vault; flagged here rather than the wishlist since it's a lesson resource, not a plugin/tool.
+- A PDF on Jared's paid membership (`soundguitarlessons.com/join`) has tabs, notation, scale diagrams and down/up markings for all seven exercises.
+- Not free, and not in the vault.
 
 ## Related
 
-[[Economy Picking]] (the sweep-graft technique deliberately reached for instead of this system's strict alternation, at string transitions specifically) · [[Modular Picking (Strummed Sweep for Chords)]] (a full-chord/symmetrical-module picking system, a further step away from strict alternation than economy picking) · [[String Skipping Approaches]] (non-adjacent-string picking — the direction-switch-timing problem is analogous, just at a bigger physical distance) · [[Angular Reach Exercise]] (same channel — reach/relaxation drill, different exercise set, not part of this system) · [[Legato and Picking Technique Mixing]] (Jens Larsen — the mechanical/musical case for slurring instead of picking, directly complements this system's slur-driven exercises 6–7) · [[Circle-of-Fourths One-Position Scale Drill]] (same channel — shares the "clean take with a metronome" milestone discipline) · [[The Practice Priority Pyramid]] (Milestones/Rotation/Variation framework — this system's clean-streak milestone is a worked example of that taxonomy, though the source video doesn't reference the Pyramid directly) · [[Sweep Picking Arpeggio Shapes]] · [[Hybrid Picking Exercises]] (same channel — the technique reached for when pure alternate picking hits a wall: chords, wide string crossings, double-stops) · [[String Crossing and Plucking Patterns]] (bass — analogous picking-hand-decision system: rake vs. alternate at a string-crossing direction change, same "pre-decide, don't leave it to chance" logic applied to the plucking hand instead of the pick) · [[Song Practice]]
+- [[Economy Picking]] (the sweep-graft technique deliberately reached for instead of this system's strict alternation, at string transitions specifically)
+- [[Modular Picking (Strummed Sweep for Chords)]] (a full-chord/symmetrical-module picking system, a further step away from strict alternation than economy picking)
+- [[String Skipping Approaches]] (non-adjacent-string picking — the direction-switch-timing problem is analogous, just at a bigger physical distance)
+- [[Angular Reach Exercise]] (same channel — reach/relaxation drill, different exercise set, not part of this system)
+- [[Legato and Picking Technique Mixing]] (Jens Larsen — the mechanical/musical case for slurring instead of picking, directly complements this system's slur-driven exercises 6–7)
+- [[Circle-of-Fourths One-Position Scale Drill]] (same channel — shares the "clean take with a metronome" milestone discipline)
+- [[The Practice Priority Pyramid]] (Milestones/Rotation/Variation framework — this system's clean-streak milestone is a worked example of that taxonomy, though the source video doesn't reference the Pyramid directly)
+- [[Sweep Picking Arpeggio Shapes]]
+- [[Hybrid Picking Exercises]] (same channel — the technique reached for when pure alternate picking hits a wall: chords, wide string crossings, double-stops)
+- [[String Crossing and Plucking Patterns]] (bass — analogous picking-hand-decision system: rake vs. alternate at a string-crossing direction change, same "pre-decide, don't leave it to chance" logic applied to the plucking hand instead of the pick)
+- [[Song Practice]]
 
 ## From videos
 

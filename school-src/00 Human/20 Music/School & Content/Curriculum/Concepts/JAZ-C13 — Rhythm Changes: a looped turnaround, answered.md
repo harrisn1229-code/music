@@ -12,15 +12,20 @@ lesson: 4
 **Q.** What happens in bars 1–4 and bars 5–8 of a Rhythm Changes A section, and what makes the pair worth stealing for a verse?
 
 > [!question]- Answer
-> Bars 1–4 are **I–vi–ii–V twice** — a turnaround, looped, and nothing else. Bars 5–8 answer it by going to the predominant and back: **I → I7 → IV → iv → I → V/ii → ii → V**, with the borrowed **iv** (in B♭, `E♭ → E♭m6`) as the moment the section actually goes somewhere.
+> **Bars 1–4:** I–vi–ii–V twice — a looped turnaround, nothing else.
 >
-> Four bars of a static loop do not get boring because four bars of real harmonic movement answer them. That question-and-answer structure inside one eight-bar unit is the transferable part.
+> **Bars 5–8:** the answer, via the predominant and back: **I → I7 → IV → iv → I → V/ii → ii → V**.
+>
+> The borrowed **iv** (in B♭, `E♭ → E♭m6`) is where the section goes somewhere.
+>
+> Four bars of static loop stop being boring because four bars of real movement answer them.
+>
+> That question-and-answer inside one eight-bar unit is the transferable part.
 
 ## Why it matters
 
-It is a masterclass in loop writing, and the answer to why a four-bar loop that is fine on its own gets tiring over sixteen bars: it was never given anything to answer it.
-
-The form is also a substitution playground — tritone subs on the bridge dominants, an interpolated ii in front of every dominant, diminished passing chords in the A section — so it is where Lesson 3's rules get exercised on real repertoire rather than on an abstract turnaround.
+- Why a four-bar loop is fine alone but tiring over sixteen bars: nothing answers it.
+- A substitution playground: tritone subs on bridge dominants, an interpolated ii before every dominant, diminished passing chords in the A section.
 
 ## Drill
 

@@ -9,7 +9,8 @@ tags: [chain, vocal, style, billie-eilish]
 
 # Billie Eilish Vocal Chain
 
-**Reference/vibe:** ASMR-close whisper singing over enormous negative space — the quietest vocal presented the loudest. The technique is 80% **capture + editing**: sing genuinely soft inches from the mic, comp obsessively, crossfade between every word to kill the noise floor, then stack quiet harmonies until the whisper becomes a choir.
+- **Reference/vibe:** ASMR-close whisper singing over enormous negative space — the quietest vocal presented the loudest.
+- The technique is 80% **capture + editing**: sing genuinely soft inches from the mic, comp obsessively, crossfade between every word to kill the noise floor, then stack quiet harmonies until the whisper becomes a choir.
 **Signal source:** [[Neumann TLM 102]] (her mic is the TLM 103 — same family), often **handheld**, 1–3" away. Bedroom, not booth.
 
 ## Step 1 — Record (UAD Console)
@@ -54,8 +55,14 @@ Comp/edit → de-pop the proximity → gentle level → de-ess soft → intimate
 **Stack count: 1 → 10, all quiet.** The dynamic contrast is entirely arrangement, which is why the capture-and-edit discipline above matters so much — ten whispers only stack cleanly if each one's noise floor was crossfaded out.
 
 ## Notes / variations
-- **Handheld capture confirmed directly by Finneas, from an early writing-session verse take:** Billie tracked a verse vocal on a TLM 103 while physically holding it in her hand, at a house Finneas lived in in Highland Park — not a booth, not on a stand. Corroborates this chain's "handheld, 1–3" away, bedroom not booth" signal-source note above from the writer/producer's own account. → [[Neumann TLM 102]] (owned equivalent), [[Vocal Mic Technique]] — Mix with the Masters (Finneas), [[Vocal production for Billie Eilish by Finneas]]
-- **Gain-automate a naturally quiet ad-lib by a large, specific amount to make it pop, rather than re-recording it louder.** A laugh Billie did on that same verse take was a genuinely quiet, natural laugh they liked — instead of asking for a louder take, they rode the gain up **+27 dB** on that single moment "just so that it would pop out in the mix." A concrete, quantified example of the ad-lib treatment hierarchy: automation rescuing a good quiet performance instead of discarding it. → [[Automation]], [[Vocal Stacks and Ad-libs]], [[Gain Staging]] — Mix with the Masters (Finneas), [[Vocal production for Billie Eilish by Finneas]]
+- **Handheld capture confirmed directly by Finneas, from an early writing-session verse take:**
+  - Billie tracked a verse vocal on a TLM 103 while physically holding it in her hand, at a house Finneas lived in in Highland Park — not a booth, not on a stand.
+  - Corroborates this chain's "handheld, 1–3" away, bedroom not booth" signal-source note above from the writer/producer's own account.
+  - → [[Neumann TLM 102]] (owned equivalent), [[Vocal Mic Technique]] — Mix with the Masters (Finneas), [[Vocal production for Billie Eilish by Finneas]]
+- **Gain-automate a naturally quiet ad-lib by a large, specific amount to make it pop, rather than re-recording it louder.**
+  - A laugh Billie did on that same verse take was a genuinely quiet, natural laugh they liked
+  - Instead of asking for a louder take, they rode the gain up **+27 dB** on that single moment "just so that it would pop out in the mix." A concrete, quantified example of the ad-lib treatment hierarchy: automation rescuing a good quiet performance instead of discarding it.
+  - → [[Automation]], [[Vocal Stacks and Ad-libs]], [[Gain Staging]] — Mix with the Masters (Finneas), [[Vocal production for Billie Eilish by Finneas]]
 - **The loudness trick:** the vocal sits far above the sparse track — intimacy = vocal loud + arrangement quiet, never vocal effects.
 - **Distorted lane ("you should see me in a crown"):** parallel [[Saturation Send]] under the whisper — clean center, dirty edges.
 - Requires a *quiet room* more than any other chain here — the [[Shure SM57]] lane works when the TLM hears too much house.

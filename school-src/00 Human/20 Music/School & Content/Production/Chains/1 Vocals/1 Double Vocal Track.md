@@ -28,11 +28,23 @@ tags: [chain, vocal, track]
 ## 2 — Tracking Best Practice
 
 - **Record a real L+R pair, panned hard (35–50 L/R)** — the doubles are the vocal's width layer; a single mono double sits ~10–15 off-center instead.
-- 🎬 **Pan hard the instant a stack is tracked, and judge the FIRST take in mono before anything else** — Kuk Harrell tracks the first stack, immediately pans it hard, and specifically checks tightness *in mono* first ("I'll start panning left and right away so I can tell if it's tight in mono... it's definitely there, so it's so tight"); the wide image only comes after the mono check confirms the take is genuinely tight, since looseness that reads as "fine" in mono can still be barely-there once split — Kuk Harrell (Mix with the Masters), [[Creating vocal stacks with Kuk Harrell]] → [[Width and Stereo]].
-- 🎬 **Keep every added stack's level EXACTLY the same as the one before it while tracking, specifically to judge whether the vibe is matching** — "I keep the levels exactly the same because if I start pulling down what they did now I can't really tell if the vibe is matching"; level-match during the tracking pass, not after, so blend problems get caught rather than hidden — Kuk Harrell (Mix with the Masters), [[Creating vocal stacks with Kuk Harrell]].
-- **On big hooks, stack in FOURS** — two per side, never two total ("if you stack something you always want to do four, don't do two — because if you do two you've just got three there and it really doesn't create anything special. So always just do an even number of four" — Kuk Harrell (Mix with the Masters), [[Creating vocal stacks with Kuk Harrell]]; two sounds like three voices, four becomes a texture). 🎬 Kenny's stepped-pan version: duplicate the hard pair at ~25L/25R, again at ~15L/15R — one harmony per slot, a big stack with zero wideners — [New Vocal Chain 2022](https://youtu.be/-SvBNOBWJ_8).
-- **Real doubles beat doublers** — Kenny ran a ~20% [[Doubler2]]-style on everything for years ("bigger, not doubled"), then dropped it entirely for real takes — [Vocal Template](https://youtu.be/X_iDENABLmk). When you *do* want a fake double, that's **[[Artificial Double Tracking (ADT)]]** — the Beatles/Lennon trick ([[MicroShift]] or [[Doubler2]] with detune + delay + modulation on).
-- **Editing before processing (the real secret):** align the double's timing and pitch to the lead first — manually or [[VocAlign Ultra AU]] — and keep S's/T's aligned or edited off (the lead carries the consonants). No plugin fixes a loose double; a tight double barely needs processing.
+- 🎬 **Pan hard the instant a stack is tracked, and judge the FIRST take in mono before anything else**
+  - Kuk Harrell tracks the first stack, immediately pans it hard, and specifically checks tightness *in mono* first ("I'll start panning left and right away so I can tell if it's tight in mono... it's definitely there, so it's so tight")
+  - The wide image only comes after the mono check confirms the take is genuinely tight, since looseness that reads as "fine" in mono can still be barely-there once split — Kuk Harrell (Mix with the Masters), [[Creating vocal stacks with Kuk Harrell]]
+  - → [[Width and Stereo]].
+- 🎬 **Keep every added stack's level EXACTLY the same as the one before it while tracking, specifically to judge whether the vibe is matching**
+  - "I keep the levels exactly the same because if I start pulling down what they did now I can't really tell if the vibe is matching"
+  - Level-match during the tracking pass, not after, so blend problems get caught rather than hidden — Kuk Harrell (Mix with the Masters), [[Creating vocal stacks with Kuk Harrell]].
+- **On big hooks, stack in FOURS**
+  - Two per side, never two total ("if you stack something you always want to do four, don't do two — because if you do two you've just got three there and it really doesn't create anything special. So always just do an even number of four" — Kuk Harrell (Mix with the Masters), [[Creating vocal stacks with Kuk Harrell]]; two sounds like three voices, four becomes a texture). 🎬 Kenny's stepped-pan version: duplicate the hard pair at ~25L/25R, again at ~15L/15R
+  - One harmony per slot, a big stack with zero wideners
+  - — [New Vocal Chain 2022](https://youtu.be/-SvBNOBWJ_8).
+- **Real doubles beat doublers**
+  - Kenny ran a ~20% [[Doubler2]]-style on everything for years ("bigger, not doubled"), then dropped it entirely for real takes — [Vocal Template](https://youtu.be/X_iDENABLmk).
+  - When you *do* want a fake double, that's **[[Artificial Double Tracking (ADT)]]** — the Beatles/Lennon trick ([[MicroShift]] or [[Doubler2]] with detune + delay + modulation on).
+- **Editing before processing (the real secret):**
+  - Align the double's timing and pitch to the lead first — manually or [[VocAlign Ultra AU]] — and keep S's/T's aligned or edited off (the lead carries the consonants).
+  - No plugin fixes a loose double; a tight double barely needs processing.
 
 ## 3 — Source → Ableton (UAD Console)
 
@@ -71,7 +83,10 @@ No color, air, or width stages — the double's whole job is invisibility, so th
 Routing: **Double Vocal → [[2 Main Vocal Group|Main Vocal Group]] → [[3 Vocal Bus|Vocal Bus]] → [[Master Chain]]** — the group has the chain; these tracks stay dry.
 
 - Little or no reverb of its own — it rides the lead's space. A touch of [[Width Send]] only if a single mono double needs spread.
-- **Delay:** rides the lead's shared group delay send at a *low* level, sidechain-ducked with the lead → [[Sidechaining]] — a double lives tight to the lead, so much delay of its own pulls it off into a separate voice. **No per-double throws** — a word-throw belongs on the lead track's throw insert, not here. Cohesion → shared group send · moment → the lead's insert.
+- **Delay:**
+  - Rides the lead's shared group delay send at a *low* level, sidechain-ducked with the lead → [[Sidechaining]] — a double lives tight to the lead, so much delay of its own pulls it off into a separate voice.
+  - **No per-double throws** — a word-throw belongs on the lead track's throw insert, not here.
+  - Cohesion → shared group send · moment → the lead's insert.
 
 ## Variations
 

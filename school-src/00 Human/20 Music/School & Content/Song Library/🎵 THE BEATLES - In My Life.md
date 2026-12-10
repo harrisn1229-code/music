@@ -50,14 +50,19 @@ swept: 2026-07-19
 
 
 ## Production & Arrangement
-Restrained, reflective band arrangement whose one famous flourish is **George Martin's baroque piano solo — recorded at half speed**, so on normal-speed playback it sounds double-tempo, bright, and harpsichord-like (and physically un-playable by hand). The rest is understated: clean guitars, gentle rhythm section, double-tracked vocal.
+**Sound** — restrained and reflective: clean guitars, gentle rhythm section, double-tracked vocal. Warm, close, intimate; nothing loud.
+**The one flourish** — **George Martin's baroque piano solo, recorded at half speed**. On normal playback it sounds double-tempo, bright and harpsichord-like, and is physically unplayable by hand.
+**Harmony stays in front** — the **IV → iv (D → Dm)** slide is the heart-tug ([[Borrowed Chords]]); the production stays out of its way.
 
-**Newly discovered during the 2026 archival remix: before landing on the piano solo, George Martin's FIRST attempt at filling the 4th-track "hole" was an organ part** — probably a Hammond or Lowrey (unconfirmed from the recording itself), played in a rock-and-roll style. Giles Martin (his son) says this take had never surfaced before this project; his father would have written/scored the counterpoint mentally first, realized it wasn't playable live at tempo by hand, and only then moved to the half-speed piano solution. The 4th track was routinely left as a deliberate "hole" for a late solo overdub on Beatles 4-tracks, since the record was being made for mono and didn't need the solo isolated from the rest of the band.
+**Discovered in the 2026 archival remix** — Martin's first attempt at the 4th-track "hole" was an **organ part**, probably Hammond or Lowrey (unconfirmed from the recording).
+- Played rock-and-roll style. Giles Martin says it had never surfaced before.
+- George would have scored the counterpoint mentally, found it unplayable live at tempo, then moved to the half-speed piano.
+- The 4th track was routinely left as a deliberate "hole" for a late solo overdub: the record was made for mono and didn't need the solo isolated.
 
-**Tracking detail:** guitar, bass and a "ghosted" guide vocal from an early take share one track; the released lead vocal is a **replacement** — John sang live to the existing backing track and the earlier guide vocal was wiped and re-sung on take 3, standard practice at this session, *before* Ken Townsend's Artificial Double Tracking existed at Abbey Road. The doubled harmony vocals on the bridge are two genuinely separate live takes of the same part, not an ADT double.
-
-- The **IV → iv (D → Dm) borrowed-minor slide** is the harmonic heart-tug ([[Borrowed Chords]]); the production stays out of its way.
-- Warm, close, intimate — a storytelling mix, nothing loud.
+**Tracking**
+- Guitar, bass and a "ghosted" guide vocal from an early take share one track.
+- The released lead vocal is a **replacement**: John sang live to the backing track and the guide vocal was wiped and re-sung on take 3. This was before Ken Townsend's Artificial Double Tracking existed at Abbey Road.
+- The bridge's doubled harmonies are two separate live takes, not an ADT double.
 
 ## Steal this
 - **Half-speed the solo:** record a keyboard/guitar solo with the session slowed, so playback is faster/brighter than you could play — a harpsichord-ish sparkle ([[Melodyne]]/warp or literally track at half tempo).
@@ -78,18 +83,45 @@ Restrained, reflective band arrangement whose one famous flourish is **George Ma
 - Production: [[1 Acoustic Piano Track]] · Beatles/vintage lane
 
 ## From videos
-- **Whole-song mixing principle, applied to this song specifically: identify the single most important carrier of the song's message and build the whole mix around keeping it central.** Giles Martin, remixing this song for the 2026 deluxe edition: "what's the most important thing about this song? The most important thing about the song is actually the vocals... it's the message of the song, and so that's why what you're concentrating on, that's what you've put in the middle and everything else goes around it." Paired with an over-correction caution told in the same breath — remixing *All Things Must Pass* (George Harrison), too much kick drum in isolation made the whole song "immediately sound leaden and lumpy... doesn't float anymore," a reminder to judge a mix decision against the full arrangement, not soloed. A second real example from the same interview: on "With a Little Help from My Friends" (Sgt. Pepper's), moving Ringo's originally hard-panned bass to the center removed the "lonely" quality his vocal had relied on — a panning choice that changed the song's *emotional* read, not just its balance. → [[Masking and Carving]], [[Width and Stereo]] — Tape Notes (Giles Martin), [[TN 190 The Beatles (Giles Martin) - Full Video Episode]]
-- **The same A7/G chord reframed as a general-purpose songwriting device (not just an analysis of this one song), plus a direct A/B against "Let It Be."** A dedicated songwriting-tip video treats the verse's I–V–vi–**I7/♭7(3rd inv.)**–IV move as a reusable substitution for the ubiquitous I–V–vi–IV loop: turn the I chord into its own dominant 7th with the ♭7 in the bass (3rd inversion) between vi and IV — the bass rises a half step out of vi, then falls into IV, functioning as a **secondary dominant V7/IV** ([[Secondary Dominants]]). Walked through **five keys** (E-A-D-G-C, up a 4th each time — the CAGED keys reordered) specifically to internalize the chord as a **function**, not a fixed shape/name — stated as a top-priority general music-study habit. Explicitly compared to **"Let It Be"** (same key, C, same starting I–V–vi) which plays the plain, expected progression straight to IV with no substitution — "it just delays it by giving us this tension chord first, giving it a little spiciness." Closing takeaway, stated directly as a tool to reach for: use this half-step-up-from-vi, tonic-as-dominant-7-third-inversion move "when you are writing progressions, writing songs, getting creative, looking for an interesting twist." Full 5-key walkthrough + guitar voicings on the video's own page. → [[Secondary Dominants]], [[Chord Progressions]] — Sound Guitar Lessons With Jared, [[Songwriting Tip from In My Life by The Beatles (songwriting lesson)]]
-- **The verse's A7/G chord (A7 third inversion, ♭7 in the bass) called out specifically as a secondary dominant to the IV chord ("five of four"), immediately followed by the IV→iv (D→Dm) borrowed-minor slide already documented above.** Jared frames it as a functional inversion example (see [[Chord Inversions]]) — the bass note itself carries the melodic motion, not just a voicing choice. He references a separate, earlier video of his going deeper on this same chord choice and the D→Dm borrow (not yet in this vault). → [[Chord Inversions]], [[Borrowed Chords]], [[Secondary Dominants]] — Sound Guitar Lessons With Jared, [[Inverted Guitar Chords - Guitar chord inversions explained]]
+**Giles Martin (Tape Notes) — build the mix around the message**
+- For the 2026 deluxe remix: "what's the most important thing about this song?" The **vocals**, the message, so they go in the middle and everything else goes around them.
+- **Caution** — on *All Things Must Pass*, too much kick drum soloed made the song "leaden and lumpy". Judge a mix decision against the full arrangement, not soloed.
+- **Second example** — on "With a Little Help from My Friends", moving Ringo's hard-panned bass to centre removed the "lonely" quality his vocal relied on. Panning changed the emotional read, not just the balance.
+- → [[Masking and Carving]], [[Width and Stereo]] — [[TN 190 The Beatles (Giles Martin) - Full Video Episode]]
+
+**Sound Guitar Lessons With Jared — A7/G as a reusable songwriting device**
+- **Move** — in the verse's I – V – vi – **I7/♭7** – IV, turn the I chord into its own dominant 7th with the ♭7 in the bass (3rd inversion) between vi and IV.
+- **Why it works** — the bass rises a half step out of vi, then falls into IV. A7/G acts as a **secondary dominant V7/IV** ("five of four") → [[Secondary Dominants]]
+- **Five-key walkthrough** — E, A, D, G, C (up a 4th each time) to learn it as a **function**, not a fixed shape. Jared names this a top-priority study habit.
+- **Versus "Let It Be"** — same key (C) and same I – V – vi start, but it goes straight to IV. The substitution "delays it by giving us this tension chord first, giving it a little spiciness."
+- **When to reach for it** — writing progressions and wanting "an interesting twist".
+- The bass note carries the melodic motion, not just a voicing choice → [[Chord Inversions]]. Follows straight into the **IV → iv (D → Dm)** borrowed-minor slide above → [[Borrowed Chords]]. Jared has an earlier video going deeper on both (not yet in this vault).
+- → [[Chord Progressions]] — [[Songwriting Tip from In My Life by The Beatles (songwriting lesson)]] · [[Inverted Guitar Chords - Guitar chord inversions explained]]
 
 ## Pollack's analysis
 
 *Extracted from [[AWP — In My Life]] — Alan W. Pollack, "Notes On…" #86.*
 
-**Form.** The warmth is real, but his reading is that it sits on top of a persistent **unease built into the harmony and the melody's relationship to it** — the tune is loaded with free dissonance and rides roughshod over the chords, and the harmony systematically dodges clear V–I closure. Rote alternation of verse and bridge, folk-ballad style, but with **a bridge instead of a refrain** and with the intro motif reused inconsistently as a spacer between sections, which blurs the folk association. Intro 4 bars, a 2-bar cell stated twice; verse 8, an AA couplet on one 4-bar phrase; bridge 8, a **pseudo**-AA′ couplet whose two phrases share a melody but are harmonised very differently; outro is spacer, then a short reprise of the bridge's last phrase, then the spacer again modified into a full ending.
+**Form**
+- **Reading** — the warmth is real, but sits on a persistent **unease built into the harmony and the melody's relationship to it**. The tune carries free dissonance and rides roughshod over the chords, and the harmony dodges clear V–I closure.
+- **Shape** — rote verse/bridge alternation, folk-ballad style, but with **a bridge instead of a refrain**. The intro motif returns inconsistently as a spacer, which blurs the folk association.
+- **Intro** — 4 bars, a 2-bar cell stated twice.
+- **Verse** — 8 bars, an AA couplet on one 4-bar phrase.
+- **Bridge** — 8 bars, a **pseudo**-AA′ couplet: the two phrases share a melody but are harmonised very differently.
+- **Outro** — spacer, a short reprise of the bridge's last phrase, then the spacer modified into a full ending.
 
-**Harmony.** `Intro / spacer: I – V (×2)` · `Verse: I – V – vi – V-of-IV · IV – iv – I (×2)` · `Bridge: vi – IV – ♭VII – I · vi – V-of-V – iv – I`. Simple chords, indirect syntax. **V is scarce and never resolves normally** — it appears once in the verse and is answered deceptively by vi ([[HAR-C04 — Deceptive cadence]]), and in the bridge it does not appear at all. That avoidance is the source of the song's reticence. The verse's **minor iv** is John's signature, driven by a chromatic descent in an implied inner voice ([[HAR-C08 — Borrowed chords and modal interchange]]), and the bridge's second phrase stacks three surprises: **V-of-V that is never followed by V** ([[HAR-C07 — Secondary dominants]]), the F♯/F♮ cross-relation from the minor iv, and the deadpan fact that the melody over all of it is unchanged from the first phrase.
+**Harmony** — simple chords, indirect syntax.
+- `Intro / spacer: I – V (×2)`
+- `Verse: I – V – vi – V-of-IV · IV – iv – I (×2)`
+- `Bridge: vi – IV – ♭VII – I · vi – V-of-V – iv – I`
+- **V is scarce and never resolves normally.** It appears once in the verse and is answered deceptively by vi ([[HAR-C04 — Deceptive cadence]]). In the bridge it never appears. That avoidance is the source of the song's reticence.
+- **Minor iv** — John's signature, driven by a chromatic descent in an implied inner voice ([[HAR-C08 — Borrowed chords and modal interchange]]).
+- **Bridge, second phrase** stacks three surprises: **V-of-V never followed by V** ([[HAR-C07 — Secondary dominants]]); the F♯/F♮ cross-relation from the minor iv; and the melody over all of it unchanged from the first phrase.
 
-**Notable.** A **rising sixth is the song's motto**, opening the intro and closing both verse and bridge. The tune stays rigidly pentatonic until the bridge, where degree 4 enters for the first time on "lovers"; degree 7 never appears in the sung melody at all ([[SCL-C03 — Pentatonic scales]]). Against that, an unusual load of appoggiaturas, escape tones and unprepared sevenths and ninths ([[HAR-C09 — Non-harmonic tones]]) whose cumulative effect reads as weariness. The keyboard solo was **played an octave down at half speed and sped up** — two payoffs, the impossible velocity and the mangled attack that makes an electric piano read as harpsichord.
+**Notable**
+- **Motto** — a **rising sixth** opens the intro and closes both verse and bridge.
+- **Pentatonic** — the tune is rigidly pentatonic until the bridge, where degree 4 enters for the first time on "lovers". Degree 7 never appears in the sung melody ([[SCL-C03 — Pentatonic scales]]).
+- **Non-chord tones** — an unusual load of appoggiaturas, escape tones and unprepared sevenths and ninths ([[HAR-C09 — Non-harmonic tones]]), whose cumulative effect reads as weariness.
+- **Keyboard solo** — played an octave down at half speed, then sped up. Two payoffs: impossible velocity, and a mangled attack that makes an electric piano read as harpsichord.
 
 **Against this page.** Agrees on A major.

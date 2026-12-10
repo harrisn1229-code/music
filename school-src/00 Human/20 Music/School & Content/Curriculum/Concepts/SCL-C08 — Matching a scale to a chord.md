@@ -12,11 +12,21 @@ lesson: 3
 **Q.** Which mode fits a Cmaj7♯11, and why doesn't plain C major work? Why does minor pentatonic work over a dominant?
 
 > [!question]- Answer
-> **C Lydian** — its ♯4 *is* the ♯11 the chord asks for. Ionian's natural F sits a half step above the E, the avoid note over a major chord. Minor pentatonic works over dominants because its **♭3 grinding against the chord's major 3rd is the blues sound**, and because three of its five notes are the chord's own tones (root, 5th and ♭7). It does *not* sidestep the natural 4th — the 4th is in the scale (A minor pentatonic: A C **D** E G) — blues passes through it rather than resting on it.
+> **C Lydian** — its ♯4 (F♯) *is* the ♯11 the chord asks for.
+>
+> Plain C major (Ionian) fails: its natural F sits a half step above the E — the avoid note over a major chord.
+>
+> **Minor pentatonic over a dominant:**
+>
+> Its **♭3 grinding against the chord's major 3rd is the blues sound.**
+>
+> Three of its five notes are chord tones (root, 5th, ♭7).
+>
+> It does *not* sidestep the natural 4th (A minor pentatonic: A C **D** E G). Blues passes through it rather than resting on it.
 
 ## Why it matters
 
-Both blank. This is where the strand stops being trivia — the chord tells you which scale, and the characteristic note is the reason.
+- Where the strand stops being trivia: the chord tells you the scale, and the characteristic note is the reason.
 
 ## Drill
 

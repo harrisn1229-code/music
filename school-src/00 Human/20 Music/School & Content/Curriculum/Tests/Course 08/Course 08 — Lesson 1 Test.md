@@ -112,7 +112,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q5.** **No range constraint and no balance — the line has direction but never returns**
 > *Rubric (5):* identifies the missing range constraint as the cause of the wandering (2) · says the contour isn't balanced, so nothing comes back down and no peak forms (1) · gives two concrete fixes, such as setting an explicit top and bottom note before rewriting, and forcing a return after each ascent so a single peak emerges (2)
-> Wandering isn't a shortage of ideas, it's a shortage of boundaries. With no upper and lower bound the line has nowhere it has to stay, so each phrase starts wherever the last one left off and the shape never resolves into anything the ear can hold. Fix the band first — pick a top note and a bottom note and refuse to leave them — and most of the shape appears by itself. Then check the balance: if the line travels up for four bars, it owes you a descent, and once it has one you'll find the peak has placed itself.
+> **Wandering is a shortage of boundaries.** With no upper and lower bound, each phrase starts wherever the last ended and the shape never settles.
+> **Fix 1:** pick a top note and a bottom note and refuse to leave them.
+> **Fix 2:** check balance. If the line climbs for four bars, it owes a descent, and the peak places itself.
 >
 > **Q6.** **A short fragment used as raw material to generate much more music — two or three bars is plenty**
 > The value isn't in the fragment. It's in what you do with it afterward.
@@ -127,6 +129,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q10.** **Transform the four bars — one technique per variation — rather than writing anything new**
 > *Rubric (5):* says to generate the rest by applying development techniques to the existing four bars (2) · names at least two techniques by name (1) · says the result stays cohesive because no new idea is introduced, where an invented longer line tends to wander (2)
-> Take the four bars and run them through the table one technique at a time: repeat it, sequence it up a step, invert it, contract the intervals, double the note values, change the rhythm without changing the pitches. Each pass gives you material that is audibly related to the original without being the original, and sixteen bars arrive faster than they would from a blank clip. The reason it beats inventing is cohesion. A long line written straight through has no internal reason to hang together, and the usual result is the wandering contour from Q5. Development guarantees the relationship — every bar is the same idea seen from a different angle, which is what makes a listener feel they recognise a melody the second time they hear it.
+> **Method:** run the four bars through the table one technique at a time: repeat, sequence up a step, invert, contract the intervals, double the note values, change the rhythm keeping the pitches.
+> **Result:** material audibly related to the original, and sixteen bars faster than from a blank clip.
+> **Why it beats inventing:** cohesion. A long line written straight through has no reason to hang together (the wandering contour from Q5).
+> **Development guarantees the relationship,** so listeners recognise the melody the second time.
 
 ## ✅ End of test

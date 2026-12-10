@@ -22,7 +22,9 @@ A deliberate change of pace from the Thriller-era breakdowns: recreating a MODER
 
 ## Techniques
 
-- **Polyphonic vs. monophonic instrument choice decided by listening for note-to-note RING/OVERLAP, not by guessing.** Hearing sustained ring between overlapping notes on the reference ruled out a monophonic synth immediately — a poly instrument was required to get that overlap at all. A concrete example of choosing the instrument category from a specific audible cue rather than defaulting to whatever's on the desk.
+- **Polyphonic vs. monophonic instrument choice decided by listening for note-to-note RING/OVERLAP, not by guessing.**
+  - Hearing sustained ring between overlapping notes on the reference ruled out a monophonic synth immediately — a poly instrument was required to get that overlap at all.
+  - A concrete example of choosing the instrument category from a specific audible cue rather than defaulting to whatever's on the desk.
 - **PWM depth must scale DOWN for low-frequency material and can go much heavier on high-frequency material — the same modulation amount reads as "rich/chorusy" up high but "squirrely"/out of tune down low.** Stated as a general rule, not specific to this patch: check register before committing to a PWM depth setting, and back it off specifically on bass-register parts.
 - **Pulse wave (for PWM-driven chorus/richness) + sawtooth (for pitch definition/"point") together, the same combination logic seen elsewhere on this channel** — pulse handles width/warmth, sawtooth supplies the harmonic edge that keeps the pitch legible; wide-open low-pass filter (24 dB/octave) with no resonance, so none of the character comes from filter shaping.
 - **"Modern" analog-plus-chorus/delay/reverb/saturation coloring, named directly as a genre expectation**: even a well-matched analog patch usually needs chorus/delay/reverb/saturation layered on top to read as "modern" rather than "vintage" — demonstrated with a direct chorus on/off A/B.

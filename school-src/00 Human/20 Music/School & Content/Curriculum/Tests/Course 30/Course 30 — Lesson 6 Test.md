@@ -146,5 +146,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q12.** **Two notes are the smallest thing that still states a chord, and everything larger is built on them**
 > *Rubric (5):* says the 3rd and ♭7 are the minimum that fixes a chord's quality, so everything else is optional (2) · connects it to the drop-priority rule from Lesson 1 (1.5) · connects it to a second earlier idea, such as register and staying out of a vocal's way, or one movable shape across a form (1.5)
-> The diad is where the course's central rule bottoms out. Lesson 1 gives the priority order — guide tones, then the extension, then the root, then the 5th — and the diad is simply that order followed all the way down until nothing optional is left. Everything richer is this pair with colour added: a shell voicing is the diad plus the root, a rootless 9th or 13th is the diad plus an extension. It also answers the arrangement problem from the same lesson, because two notes leave room under a vocal where a barre chord does not, and it demonstrates the Lesson 2 economy of one movable shape relocated across a form rather than a grip memorised per chord. And it is the same reduction the chord-melody method depends on: knowing which notes are load-bearing is what makes it safe to leave the rest out.
+> **The diad is where the central rule bottoms out.** Lesson 1's priority order is guide tones, then extension, then root, then 5th. The diad is that order followed until nothing optional is left.
+> **Everything richer is the pair plus colour:** shell = diad + root; rootless 9th or 13th = diad + extension.
+> **Arrangement:** two notes leave room under a vocal where a barre chord doesn't.
+> **Economy (Lesson 2):** one movable shape across a form, not a grip per chord.
+> **Chord-melody:** the same reduction. Knowing which notes are load-bearing makes it safe to leave the rest out.
 ## ✅ End of test

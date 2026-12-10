@@ -196,7 +196,10 @@ The numbered courses, in order — these are teaching sequences, best read start
 - [[From Ear Training Apps to Real Music]] — the app→real-music transfer problem, five exercises (added 2026-08-23)
 - [[Visual Ear Training - The Perfect Melody]] — degree labels on screen over a familiar melody; watch-only (added 2026-08-23)
 
-**Listen-along hours (added 2026-08-23).** Three 68-minute drills that are *played*, not read — a tone against a drone, the degree spoken, the tone replayed. No caption track exists and none is wanted: the answers are spoken aloud, so a transcript would be an hour-long answer key for an exercise that already answers itself. Wired into [[Course 09 — Ear Training Method]] as its listening lane.
+- **Listen-along hours (added 2026-08-23).**
+  - Three 68-minute drills that are *played*, not read — a tone against a drone, the degree spoken, the tone replayed.
+  - No caption track exists and none is wanted: the answers are spoken aloud, so a transcript would be an hour-long answer key for an exercise that already answers itself.
+  - Wired into [[Course 09 — Ear Training Method]] as its listening lane.
 
 - [[Immersive Ear Training - Major Scale (1-Hour)]]
 - [[Immersive Ear Training - Minor Scale (1-Hour)]]
@@ -436,7 +439,9 @@ The numbered courses, in order — these are teaching sequences, best read start
 
 ### Brandon D'Eon (15)
 
-Short-form guitar demos — almost all under 90 seconds, none with a usable transcript. These are **watch-only** pages (`watch_only: true`): the video is the lesson, so each page carries a grounded synopsis and a *What to watch for* list rather than an extraction. Backfilled 2026-08-23 from queue lines that had been checked off as skips.
+- Short-form guitar demos — almost all under 90 seconds, none with a usable transcript.
+  - These are **watch-only** pages (`watch_only: true`): the video is the lesson, so each page carries a grounded synopsis and a *What to watch for* list rather than an extraction.
+  - Backfilled 2026-08-23 from queue lines that had been checked off as skips.
 
 - [[25 pop songs from the 2010s with ACTUAL COOL GUITAR]]
 - [[4 Ways to Build Tension and Release in Music Compositions and Solos]]

@@ -21,7 +21,10 @@ Companion to [[Hip Hop - Trap]] — the quick-identity card for each rap lane: t
 ## Drill (Chicago → UK → NY) — 140–145 BPM
 - **Identity:** the **sliding 808** doing melodic glissandos (the UK signature), sparse dark keys/bells, syncopated hats with triplet ghosts, menace over bounce.
 - **Techniques:** 808 with long glide, written as a *countermelody* with slides between phrase notes ([[1 Digital Bass Track|Digital Bass Track]] glide) · minor 2nds/dark bell loops · percs on the "wrong" 16ths (the UK shuffle) · vocals dry, ad-libs sparse and low.
-- **Dark chord voicing trick: drop the minor 3rd down a half-step to the major 2nd.** In a C minor chord, swap Eb (the 3rd) for D (the 2nd) rather than leaving the "obvious" chord tone in — a small wrong-note substitution that's the actual mechanism behind "minor 2nds/dark bell loops" above. Paired with a hi-hat-led drum build (808 → hi-hat, sound-selection-critical → rim → snare-roll/perc texture → kick last, deliberately spaced) and a manually-auditioned 808-slide workflow (stretch the 808 across the beat, listen back, chop + isolate wherever a slide feels right) — full build order on [[Genre Drum Patterns]]. → [[Genre Drum Patterns]], [[Bassline Writing]], [[Melody Writing]] — loner, [how to make hard drill beats with synths from scratch (headie one, drake etc.)](https://www.youtube.com/watch?v=rcJ-j6X9bAU)
+- **Dark chord voicing trick: drop the minor 3rd down a half-step to the major 2nd.**
+  - In a C minor chord, swap Eb (the 3rd) for D (the 2nd) rather than leaving the "obvious" chord tone in — a small wrong-note substitution that's the actual mechanism behind "minor 2nds/dark bell loops" above.
+  - Paired with a hi-hat-led drum build (808 → hi-hat, sound-selection-critical → rim → snare-roll/perc texture → kick last, deliberately spaced) and a manually-auditioned 808-slide workflow (stretch the 808 across the beat, listen back, chop + isolate wherever a slide feels right) — full build order on [[Genre Drum Patterns]].
+  - → [[Genre Drum Patterns]], [[Bassline Writing]], [[Melody Writing]] — loner, [how to make hard drill beats with synths from scratch (headie one, drake etc.)](https://www.youtube.com/watch?v=rcJ-j6X9bAU)
 - **Examples:** Pop Smoke — *Dior* (NY/UK hybrid) · Chief Keef — *Love Sosa* (Chicago origin) · Headie One — *Know Better* (UK) · Fivio Foreign — *Big Drip*.
 
 ## Rage — 130–150 BPM
@@ -47,7 +50,11 @@ Companion to [[Hip Hop - Trap]] — the quick-identity card for each rap lane: t
 ## West Coast / G-Funk — 90–100 BPM
 - **Identity:** the whiny portamento sine/saw lead (the "G-funk whistle"), live-feel funk bass, laid-back swing, talkbox/vocoder colors — sunshine menace.
 - **Techniques:** mono lead with heavy glide + pitch LFO ([[Drift]]/[[Analog]]) · bass played behind the beat ([[1 Electric Bass DI Track|Electric Bass DI Track]], Hofner thumb works) · claps + live kit layered · [[Bitspeek]]/[[Echobode]] for talkbox-ish hooks.
-- **The modern "Mustard bounce" (the LA-bounce descendant already named above): two bouncy major-scale pianos layered** for the melodic chord identity, drums built in a specific order — snap + cowbell + rim first, a tom added purely as a section-transition device, then hi-hat + clap layered in only when the hook needs more energy, spaced-out kick, deep synth bass or 808 to finish. Full build (plus a darker/uptempo variant that doubles the hat rate at the same ~100 BPM, and a stripped-down pop-hit variant for outside artists) on [[Genre Drum Patterns]]. → [[1 Electric Piano Track|Electric Piano Track]], [[Melody Writing]] — loner, [the secrets behind DJ Mustard's ICONIC beats!?](https://www.youtube.com/watch?v=bID1-whdYB0)
+- **The modern "Mustard bounce" (the LA-bounce descendant already named above): two bouncy major-scale pianos layered**
+  - For the melodic chord identity, drums built in a specific order
+  - Snap + cowbell + rim first, a tom added purely as a section-transition device, then hi-hat + clap layered in only when the hook needs more energy, spaced-out kick, deep synth bass or 808 to finish.
+  - Full build (plus a darker/uptempo variant that doubles the hat rate at the same ~100 BPM, and a stripped-down pop-hit variant for outside artists) on [[Genre Drum Patterns]].
+  - → [[1 Electric Piano Track|Electric Piano Track]], [[Melody Writing]] — loner, [the secrets behind DJ Mustard's ICONIC beats!?](https://www.youtube.com/watch?v=bID1-whdYB0)
 - **Examples:** Dr. Dre — *Nuthin' but a 'G' Thang*, *Still D.R.E.* · Snoop — *Gin and Juice* · Warren G — *Regulate* · Kendrick/Mustard — *Not Like Us* (modern LA bounce descendant).
 
 ## Jazz / Conscious Rap — 85–100 BPM
@@ -94,4 +101,5 @@ The [[Hip Hop - Trap]] arrangement block is the parent: write the hook, subtract
 **Density rule across all lanes: 3–6.** Rap arrangements are subtractive. The count that changes between lanes is the *floor* (rage sits at 3, G-funk at 5), not the ceiling.
 
 ## Picking a lane per track
-Drums + 808 behavior + vocal-tune amount = the subgenre. The [[Hip Hop - Trap]] chains cover all of them — swap the drum sound source, the 808 treatment (clean/slide/distorted), and the vocal chain variation, and keep the [[Master Chain]] trap targets (−7 to −9 LUFS) except the jazz/conscious lane (−10 to −11, dynamics kept).
+- Drums + 808 behavior + vocal-tune amount = the subgenre.
+- The [[Hip Hop - Trap]] chains cover all of them — swap the drum sound source, the 808 treatment (clean/slide/distorted), and the vocal chain variation, and keep the [[Master Chain]] trap targets (−7 to −9 LUFS) except the jazz/conscious lane (−10 to −11, dynamics kept).

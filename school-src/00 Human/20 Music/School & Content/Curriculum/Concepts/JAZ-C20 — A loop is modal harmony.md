@@ -12,15 +12,22 @@ lesson: 6
 **Q.** What does modal jazz put in place of functional harmony, and which similarly-named thing is it not?
 
 > [!question]- Answer
-> Four things carry the music once the chords stop moving: **the mode's own character** as the melodic material, **quartal voicings**, **pedal points and drones**, and **rhythm, dynamics and texture** marking the form.
+> Once chords stop moving, four things carry the music:
 >
-> It is **not modal interchange.** Modal jazz holds one mode for many bars — a static approach to form. Modal interchange borrows a chord from a parallel mode inside functional harmony and returns — a chromatic spice. They share a word and almost nothing else.
+> **The mode's own character** as melodic material.
+>
+> **Quartal voicings.**
+>
+> **Pedal points and drones.**
+>
+> **Rhythm, dynamics and texture** marking the form.
+>
+> **Not modal interchange.** Modal jazz holds one mode for many bars (a static approach to form). Modal interchange borrows a chord from a parallel mode inside functional harmony, then returns (chromatic spice).
 
 ## Why it matters
 
-This is the jazz idiom closest to how modern loop-based music actually works. A four-bar loop on Fmaj7, or a two-chord vamp, is exactly the situation *So What* is in: the harmony is not going anywhere and the interest has to come from somewhere else. Modal jazz is sixty years of worked solutions to that problem.
-
-The practical consequence for arrangement: with no chord changes to signal a section, **one new element — a texture, a countermelody, a register shift — reads as a whole new section.**
+- The jazz idiom closest to loop-based music. A four-bar Fmaj7 loop or two-chord vamp is *So What*'s situation: harmony goes nowhere, interest comes from elsewhere.
+- Arrangement consequence: with no chord changes to signal a section, **one new element (texture, countermelody, register shift) reads as a whole new section.**
 
 ## Drill
 

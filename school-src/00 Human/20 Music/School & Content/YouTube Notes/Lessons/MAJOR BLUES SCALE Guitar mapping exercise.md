@@ -18,7 +18,9 @@ tags: [yt-note, music, guitar, scales, blues, practice, root-to-root]
 
 ## Synopsis
 
-The direct companion to the already-vaulted [[BLUES SCALE Guitar Positions - How to play all 5 shapes]] (the minor blues scale) — same channel, same series, explicitly the "next video" flagged in that earlier note. Confirms directly, with a full worked demonstration this time, the core fact the minor-blues page already stated in advance: **the major blues scale and minor blues scale are the literal same five shapes/notes — only which note is treated as "home" (via the [[Root-to-Root Scale-Form Mapping Method]]) makes one sound major and the other minor.** Because the underlying method (root-to-root, the blue-note placement rule, the practice progression) is already fully documented from the minor-blues sibling video, this page stays short and routes almost nothing new — it exists mainly as the master record confirming the major-treatment demonstration and two small new practice details.
+- The direct companion to the already-vaulted [[BLUES SCALE Guitar Positions - How to play all 5 shapes]] (the minor blues scale) — same channel, same series, explicitly the "next video" flagged in that earlier note.
+  - Confirms directly, with a full worked demonstration this time, the core fact the minor-blues page already stated in advance: **the major blues scale and minor blues scale are the literal same five shapes/notes — only which note is treated as "home" (via the [[Root-to-Root Scale-Form Mapping Method]]) makes one sound major and the other minor.**
+  - Because the underlying method (root-to-root, the blue-note placement rule, the practice progression) is already fully documented from the minor-blues sibling video, this page stays short and routes almost nothing new — it exists mainly as the master record confirming the major-treatment demonstration and two small new practice details.
 
 ## What's taught
 

@@ -19,7 +19,9 @@ briefed: backlog
 📺 [Watch on YouTube](https://www.youtube.com/watch?v=0l7PS7C1JNw)
 
 ## Synopsis
-Under the channel's usual joke framing (Ableton's Hybrid Reverb as an eco-friendly "hybrid" alternative to gas-guzzling reverbs), a genuinely useful sound-design walkthrough of using Hybrid Reverb's Convolution side as a resynthesis tool rather than a space effect — dropping arbitrary samples in as the impulse response to make a rhythmic loop take on an entirely different tonal character. The back half solves a real limitation: Attack, Decay, and Size can't be automated on the device itself, so it shows a rack-based workaround (duplicate the chain with a second impulse response, then LFO the chain selector) that turns two static convolved "instruments" into a continuously, hands-off crossfading pair. Works equally on Live 10 via the equivalent Max for Live convolution reverb, per the video's own note.
+- Under the channel's usual joke framing (Ableton's Hybrid Reverb as an eco-friendly "hybrid" alternative to gas-guzzling reverbs), a genuinely useful sound-design walkthrough of using Hybrid Reverb's Convolution side as a resynthesis tool rather than a space effect — dropping arbitrary samples in as the impulse response to make a rhythmic loop take on an entirely different tonal character.
+  - The back half solves a real limitation: Attack, Decay, and Size can't be automated on the device itself, so it shows a rack-based workaround (duplicate the chain with a second impulse response, then LFO the chain selector) that turns two static convolved "instruments" into a continuously, hands-off crossfading pair.
+  - Works equally on Live 10 via the equivalent Max for Live convolution reverb, per the video's own note.
 
 ## Techniques
 - **Turn Blend fully to the Convolution side to use Hybrid Reverb purely as a convolution engine**, ignoring the Algorithmic side entirely.

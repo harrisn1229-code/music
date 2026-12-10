@@ -17,7 +17,9 @@ briefed: backlog
 
 ## Synopsis
 
-A Patreon-exclusive gear-list image post accompanying Tape Notes' Overmono episode (TN 187) — no video/audio, just a PDF/image spread of Overmono's studio: plugins they favor plus their hardware synths, drum machines, effects, and outboard. This is an inventory, not a technique breakdown — most entries carry only a one-line "what it is" (vendor-style description), not artist-specific settings or workflow, so the page below is a synthesis of what's actually shown rather than a transcript-style extraction. One genuine usage note is given: the **Oberheim OB-6 is run alongside their Sequential Prophet-10 specifically to add layers** — everything else is presence/ownership data, still valuable as "who uses what" signal for gear selection.
+- A Patreon-exclusive gear-list image post accompanying Tape Notes' Overmono episode (TN 187) — no video/audio, just a PDF/image spread of Overmono's studio: plugins they favor plus their hardware synths, drum machines, effects, and outboard.
+  - This is an inventory, not a technique breakdown — most entries carry only a one-line "what it is" (vendor-style description), not artist-specific settings or workflow, so the page below is a synthesis of what's actually shown rather than a transcript-style extraction.
+  - One genuine usage note is given: the **Oberheim OB-6 is run alongside their Sequential Prophet-10 specifically to add layers** — everything else is presence/ownership data, still valuable as "who uses what" signal for gear selection.
 
 ## What's shown
 

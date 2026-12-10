@@ -12,16 +12,26 @@ tags: [chain, keys, vocals, guitar, bass, style, sampling, vintage]
 
 # Future-Style Vintage Sample Chain
 
-**Reference/vibe:** a from-scratch "vintage sample" built to sound like a genuinely old chopped record, then flipped into a hard, dark trap beat for Future. Reverse-engineered from a loner (YouTube) breakdown, [this is how frank dukes & cubeatz make vintage samples in 2022!?](https://www.youtube.com/watch?v=Nak-TAIPQ-c) — despite the title, this is loner's own build, not an actual Frank Dukes/CUBEATZ session. Nine layered elements stack into one sample before the whole thing is bounced and chopped. Unlike [[Kendrick Lamar Soul Sample Chain]] (piano-centric, 3-part vocal harmony stack), this build's centerpiece ideas are **semitone-close chord voicing for tension**, **room-preset reverb on real-instrument samples**, and **giving each vocal layer in a stack its own distinct processing chain** rather than one copied chain. See [[Plugin Wishlist]] for every unresolved instrument/plugin name in this chain.
+- **Reference/vibe:** a from-scratch "vintage sample" built to sound like a genuinely old chopped record, then flipped into a hard, dark trap beat for Future.
+- Reverse-engineered from a loner (YouTube) breakdown, [this is how frank dukes & cubeatz make vintage samples in 2022!?](https://www.youtube.com/watch?v=Nak-TAIPQ-c) — despite the title, this is loner's own build, not an actual Frank Dukes/CUBEATZ session.
+- Nine layered elements stack into one sample before the whole thing is bounced and chopped.
+- Unlike [[Kendrick Lamar Soul Sample Chain]] (piano-centric, 3-part vocal harmony stack), this build's centerpiece ideas are **semitone-close chord voicing for tension**, **room-preset reverb on real-instrument samples**, and **giving each vocal layer in a stack its own distinct processing chain** rather than one copied chain.
+- See [[Plugin Wishlist]] for every unresolved instrument/plugin name in this chain.
 
 ## Chain overview
 
-Nine elements — a Rhodes-style chord bed, a doubled vintage-upright piano, a bass, an accent hit, a violin melody, a texture layer, two perc loops, two differently-processed vocal loops, and a reversed/chopped guitar — are built up individually, then the whole mix is bounced into a beat-slicer, pitched down 9 semitones, and chopped by ear into a beat, finished with a simple programmed drum layer. The two biggest reusable ideas: **voice a repeating chord shape so only the top note moves, always by a semitone**, and **treat "give every vocal/instrument layer its own distinguishing chain" as a rule, not an accident** — no two layers in this build share an identical processing chain.
+- Nine elements — a Rhodes-style chord bed, a doubled vintage-upright piano, a bass, an accent hit, a violin melody, a texture layer, two perc loops, two differently-processed vocal loops, and a reversed/chopped guitar
+- Are built up individually, then the whole mix is bounced into a beat-slicer, pitched down 9 semitones, and chopped by ear into a beat, finished with a simple programmed drum layer.
+- The two biggest reusable ideas: **voice a repeating chord shape so only the top note moves, always by a semitone**, and **treat "give every vocal/instrument layer its own distinguishing chain" as a rule, not an accident**
+- No two layers in this build share an identical processing chain.
 
 ## 1. Chords — Arturia Wurli V2 ("funky cat" preset)
 
 - **Instrument:** Arturia Wurli V2, "funky cat" preset (heard/captioned "Whirly V2" — see [[Plugin Wishlist]]).
-- **Voicing:** all three chords are the same D♯m shape (the last a G♯m), only the top note changes each time — bar 1–4 the top line walks up, bar 5–8 it walks back down. Every top-line move lands a semitone from an adjacent chord tone, which is where the "creepy, eerie, mysterious" tension comes from. → [[Chord Inversions]]
+- **Voicing:**
+  - All three chords are the same D♯m shape (the last a G♯m), only the top note changes each time — bar 1–4 the top line walks up, bar 5–8 it walks back down.
+  - Every top-line move lands a semitone from an adjacent chord tone, which is where the "creepy, eerie, mysterious" tension comes from.
+  - → [[Chord Inversions]]
 - 🎬 *From video:* "these two notes are only a semitone apart... it's just creating real tension and mystery" — a reusable voicing principle independent of the specific chord.
 
 ## 2. Chords FX chain
@@ -34,7 +44,9 @@ Nine elements — a Rhodes-style chord bed, a doubled vintage-upright piano, a b
 ## 3. Doubled piano — "SSS Vintage Upright"
 
 - **Instrument:** "SSS Vintage Upright" (see [[Plugin Wishlist]] — second confirmed use of this exact name), copying the same chords an octave up, chosen for its deliberately imperfect/old character.
-- **Processing:** velocities pulled down significantly → pushed toward mono (not fully) → panned right → [[ValhallaVintageVerb]] (ambient room preset, short, high mix) → AudioThing Speakers (radio/mic/bathroom-style emulation, see [[Plugin Wishlist]]) → AudioThing Reels ("Excited Tape" preset, wow/flutter pushed up for detune) → [[Pro-Q 4]] (high-cut) → delay.
+- **Processing:**
+  - Velocities pulled down significantly → pushed toward mono (not fully) → panned right → [[ValhallaVintageVerb]] (ambient room preset, short, high mix) → AudioThing Speakers (radio/mic/bathroom-style emulation, see [[Plugin Wishlist]]) → AudioThing Reels ("Excited Tape" preset, wow/flutter pushed up for detune)
+  - → [[Pro-Q 4]] (high-cut) → delay.
 - 🎬 *From video:* automate the reverb's wet/dry mix UP under the last four bars, where only one chord is hitting — the space should track arrangement density, not stay static. → [[Automation]], [[Depth and Space]]
 
 ## 4. Bass — Scarbee Rickenbacker
@@ -61,15 +73,22 @@ Nine elements — a Rhodes-style chord bed, a doubled vintage-upright piano, a b
 
 ## 9. Vocals — 2 Splice loops, 2 DIFFERENT chains
 
-Both loops first run through the **double-time stretch trick** (credited to Hicks): stretch a vocal loop to double its length in a beat-slicer for an instant warped/vintage read. Owned-lane mechanism: Ableton clip Warp mode (Complex/Complex Pro), drag the clip's right edge to double its length. → [[Sampling and Sound Selection]]
+- Both loops first run through the **double-time stretch trick** (credited to Hicks): stretch a vocal loop to double its length in a beat-slicer for an instant warped/vintage read.
+- Owned-lane mechanism: Ableton clip Warp mode (Complex/Complex Pro), drag the clip's right edge to double its length.
+- → [[Sampling and Sound Selection]]
 
 - **Loop 1:** short-but-heavy delay → [[ValhallaDelay]] "reverse pitch" 4-bar reverse-loop preset (mix pulled well down, since the repeats land off-time) → EQ (cut a little low, a little high).
 - **Loop 2 (underneath):** a DIFFERENT chain — plate reverb ([[ValhallaPlate]]) → a heavier/longer delay than loop 1's → more filtering, with more high end taken away.
-- 🎬 *From video:* credited to Corbinian's Nami/CUBEATZ sample-style breakdowns — "different vocals have different effects, some have lots of delay, some don't." Give every vocal layer in a stack its own distinguishing chain rather than copying one chain across all of them. → [[Vocal Stacks and Ad-libs]]
+- 🎬 *From video:* credited to Corbinian's Nami/CUBEATZ sample-style breakdowns — "different vocals have different effects, some have lots of delay, some don't." Give every vocal layer in a stack its own distinguishing chain rather than copying one chain across all of them.
+  - → [[Vocal Stacks and Ad-libs]]
 
 ## 10. Guitar — reversed granular chop
 
-- **Trick (credited to Simbo, Split Mind):** reverse the guitar → random-chop it into many small pieces → select all → nudge the whole selection back "maybe two little clicks" → set to Generic mode for a click-free crossfade. A granular-blur effect distinct from a plain reverse. Owned-lane equivalent: Ableton clip Warp mode set to Beats, slice heavily, select-all + nudge, Complex/Complex Pro for the crossfade behavior. → [[Sampling and Sound Selection]]
+- **Trick (credited to Simbo, Split Mind):**
+  - Reverse the guitar → random-chop it into many small pieces → select all → nudge the whole selection back "maybe two little clicks" → set to Generic mode for a click-free crossfade.
+  - A granular-blur effect distinct from a plain reverse.
+  - Owned-lane equivalent: Ableton clip Warp mode set to Beats, slice heavily, select-all + nudge, Complex/Complex Pro for the crossfade behavior.
+  - → [[Sampling and Sound Selection]]
 - **Finishing:** [[Shaper]] (ShaperBox-style pulse) → reverb (full mix, but short) → tremolo panning side to side as the final stage. → [[Reverb]], [[Modulation]], [[Width and Stereo]]
 
 ## 11. Finishing chop + drums
@@ -82,7 +101,8 @@ Both loops first run through the **double-time stretch trick** (credited to Hick
 
 ## Arrangement
 
-**Space tracks density, not the other way round.** The reusable arrangement move from Stage 3: automate the reverb's wet/dry **up** under the last four bars, where only one chord is hitting. A sparse passage needs more space, not the same amount — static reverb across a whole loop is what makes thin sections sound thin.
+- **Space tracks density, not the other way round.** The reusable arrangement move from Stage 3: automate the reverb's wet/dry **up** under the last four bars, where only one chord is hitting.
+- A sparse passage needs more space, not the same amount — static reverb across a whole loop is what makes thin sections sound thin.
 
 | Stage | What happens |
 |---|---|
@@ -97,7 +117,9 @@ Both loops first run through the **double-time stretch trick** (credited to Hick
 ## Variations
 
 - **The semitone-top-line chord-voicing trick generalizes past D♯m/G♯m** — any minor-key vintage chord bed can borrow the "only the top note moves, always by a semitone" shape for the same tension.
-- **Cross-reference: the near-identical D♯m → G♯m(iv) chord shape recurs in a separate loner video** ([how southside makes dark synth trap beats for future from scratch (dark melody music theory)](https://www.youtube.com/watch?v=TVjyuF5-xUo)) — same two chord tones a semitone apart, same iv-chord resolution — almost certainly loner's recurring "Southside dark trap" teaching example rather than a coincidence. That video's build is a straight synth-pad trap instrumental (not a sample-flip-then-chop), documented separately as [[Southside Dark Synth Trap Chain]]; full worked chord example on [[Chord Progressions]].
+- **Cross-reference: the near-identical D♯m → G♯m(iv) chord shape recurs in a separate loner video**
+  - ([how southside makes dark synth trap beats for future from scratch (dark melody music theory)](https://www.youtube.com/watch?v=TVjyuF5-xUo)) — same two chord tones a semitone apart, same iv-chord resolution — almost certainly loner's recurring "Southside dark trap" teaching example rather than a coincidence.
+  - That video's build is a straight synth-pad trap instrumental (not a sample-flip-then-chop), documented separately as [[Southside Dark Synth Trap Chain]]; full worked chord example on [[Chord Progressions]].
 - **The per-layer-distinct-chain rule** (vocals here, but also true of the piano/doubled-piano pair and the two perc loops) is the single most reusable idea in this build — reach for it on any multi-layer stack, not just vocals.
 
 ## Notes

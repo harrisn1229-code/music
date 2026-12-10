@@ -12,11 +12,19 @@ lesson: 6
 **Q.** What is the smallest thing you can play that still states a dominant chord, and how does it move through a blues?
 
 > [!question]- Answer
-> **Two notes — the 3rd and the ♭7.** They alone fix the quality: change the 3rd and the chord flips major to minor, change the ♭7 to a major 7 and it stops being a dominant. With a bass player covering the root, that is all the guitar owes the chord. Through a blues in A the **identical shape moves by half step** — down a half step for the IV, up a half step for the V.
+> **Two notes: the 3rd and the ♭7.**
+>
+> Change the 3rd and major flips to minor; make the ♭7 a major 7 and it's no longer dominant.
+>
+> With a bass player on the root, that's all the guitar owes the chord.
+>
+> Through a blues in A the **identical shape moves by half step:** down for the IV, up for the V.
 
 ## Why it matters
 
-It is the floor of the whole strand, and everything larger is built on it: the rootless 9ths and 13ths are this pair with colour added on top. It is also the arrangement fix for a crowded track — two notes leave room for a vocal where a barre chord does not. The sus4 raise and the low-diad-against-high-stab alternation are embellishments of the same two notes.
+- Floor of the strand: rootless 9ths and 13ths are this pair plus colour.
+- Fix for a crowded track: two notes leave room for a vocal where a barre chord doesn't.
+- Embellishments: sus4 raise; alternating a low diad with a high stab.
 
 ## Drill
 

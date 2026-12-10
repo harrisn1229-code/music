@@ -9,10 +9,13 @@ swept: 2026-08-01
 
 # DJ Mixing (In Ableton)
 
-Blending two full songs together live in Ableton, DJ-style — beatmatching, tempo-riding, and swapping bass between decks so a transition reads as one continuous mix rather than two songs playing over each other. Distinct from [[Live Performance Setup]]'s "two-deck DJ layer" (a live-performance rig for switching between your own songs) — this is the mixing technique itself, applicable there or in a standalone DJ set.
+- Blending two full songs together live in Ableton, DJ-style — beatmatching, tempo-riding, and swapping bass between decks so a transition reads as one continuous mix rather than two songs playing over each other.
+- Distinct from [[Live Performance Setup]]'s "two-deck DJ layer" (a live-performance rig for switching between your own songs) — this is the mixing technique itself, applicable there or in a standalone DJ set.
 
 ## Setup: beatmatching and clip-free routing
-- **BPM detection: "Warp from here (straight)" on the first downbeat.** Move the play marker to the exact first downbeat of a dragged-in song, right-click it, select Warp from here (straight) — Live analyzes and reports its best-guess BPM from that point on; round to the nearest whole number.
+- **BPM detection: "Warp from here (straight)" on the first downbeat.**
+  - Move the play marker to the exact first downbeat of a dragged-in song, right-click it, select Warp from here (straight) — Live analyzes and reports its best-guess BPM from that point on
+  - Round to the nearest whole number.
 - **Match the project's master BPM to the detected tempo before anything else** — a mismatched master BPM makes playback sound sped up or slowed relative to the actual track, and every downstream step (tempo-riding, bar-matching) assumes the master BPM is already correct.
 - **Route each deck to Sends Only, not directly to Master, to build in a clipping ceiling.** In each track's In/Out section, set Audio To → Sends Only — sends cap out at 0 dB, so riding the blend faders can't push a deck past that ceiling the way a direct Volume fader could.
 - **Add a Utility device on each return track as insurance against combined-signal clipping** — two decks playing together during a blend can sum hotter than either alone; the Utility gives headroom to trim before the combined signal pushes the master bus into the red.

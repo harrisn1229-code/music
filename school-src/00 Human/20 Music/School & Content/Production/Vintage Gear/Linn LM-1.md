@@ -13,7 +13,9 @@ briefed: backlog
 # Linn LM-1
 
 ## What it is
-Roger Linn's LM-1 Drum Computer was the **first drum machine built on samples of real drums** — a $4,995 luxury item (~500 made) that instantly made every analog rhythm box sound like a toy to 1980 ears. It's also where **quantization and programmable swing** were invented. Its most famous owner reshaped pop with it: the LM-1 is *the* Prince drum sound.
+- Roger Linn's LM-1 Drum Computer was the **first drum machine built on samples of real drums** — a $4,995 luxury item (~500 made) that instantly made every analog rhythm box sound like a toy to 1980 ears.
+- It's also where **quantization and programmable swing** were invented.
+- Its most famous owner reshaped pop with it: the LM-1 is *the* Prince drum sound.
 
 ## What makes the sound
 - **8-bit samples of real drums** (recorded from session drummer Art Wood's kit) stored on EPROM chips — real snare/kick/perc hits, but with the grainy, slightly crunchy edge of 8-bit companded encoding.

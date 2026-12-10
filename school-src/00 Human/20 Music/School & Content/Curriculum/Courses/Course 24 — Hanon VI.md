@@ -14,6 +14,8 @@ concepts: 0
 
 The last eight exercises of *The Virtuoso Pianist* — octaves and broken octaves in all 24 keys, the fourfold and threefold trills, and the tremolo that closes the book.
 
+**How to play every exercise** — fingers lifted high and precise; both hands carry the same difficulty.
+
 **What it assumes**
 
 - [[Course 23 — Hanon V]] — Hanon is cumulative and these exercises assume the ones before them are still in the warm-up.
@@ -58,7 +60,7 @@ These are Hanon's own instructions, printed in the book, and they are the method
 
 **Homework**
 
-- [ ] **Play** (~10 min) — Exercise 53, pp. 91–94 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=40, then work the metronome up toward ♩=84 — this exercise's own printed mark. Fingers lifted high and precisely, both hands carrying the same difficulty.
+- [ ] **Play** (~10 min) — Exercise 53, pp. 91–94 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=40, then work the metronome up toward ♩=84 — this exercise's own printed mark.
 
 ### Lesson 2 — Exercise 54: The Fourfold Trill in Thirds, All Five Fingers
 
@@ -69,7 +71,7 @@ These are Hanon's own instructions, printed in the book, and they are the method
 
 **Homework**
 
-- [ ] **Play** (~10 min) — Exercise 54, pp. 95–96 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=40, then work the metronome up toward ♩=92 — this exercise's own printed mark. Fingers lifted high and precisely, both hands carrying the same difficulty.
+- [ ] **Play** (~10 min) — Exercise 54, pp. 95–96 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=40, then work the metronome up toward ♩=92 — this exercise's own printed mark.
 
 ### Lesson 3 — Exercise 55: The Threefold Trill
 
@@ -80,7 +82,7 @@ These are Hanon's own instructions, printed in the book, and they are the method
 
 **Homework**
 
-- [ ] **Play** (~10 min) — Exercise 55, pp. 96–97 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=40, then work the metronome up toward ♩=92 — this exercise's own printed mark. Fingers lifted high and precisely, both hands carrying the same difficulty.
+- [ ] **Play** (~10 min) — Exercise 55, pp. 96–97 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=40, then work the metronome up toward ♩=92 — this exercise's own printed mark.
 
 ### Lesson 4 — Exercise 56: Scales in Broken Octaves, All 24 Keys
 
@@ -93,7 +95,7 @@ These are Hanon's own instructions, printed in the book, and they are the method
 
 **Homework**
 
-- [ ] **Play** (~10 min) — Exercise 56, pp. 100–103 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=120 — the mark this exercise is normally given; it is not on any page the vault scan still has. Fingers lifted high and precisely, both hands carrying the same difficulty.
+- [ ] **Play** (~10 min) — Exercise 56, pp. 100–103 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=120 — the mark this exercise is normally given; it is not on any page the vault scan still has.
 
 ### Lesson 5 — Exercise 57: Broken Arpeggios in Octaves, All 24 Keys
 
@@ -105,7 +107,7 @@ These are Hanon's own instructions, printed in the book, and they are the method
 
 **Homework**
 
-- [ ] **Play** (~10 min) — Exercise 57, pp. 104–106 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=40, then work the metronome up toward ♩=72 — this exercise's own printed mark. Fingers lifted high and precisely, both hands carrying the same difficulty.
+- [ ] **Play** (~10 min) — Exercise 57, pp. 104–106 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=40, then work the metronome up toward ♩=72 — this exercise's own printed mark.
 
 ### Lesson 6 — Exercise 58: Sustained Octaves Accompanied by Detached Notes
 
@@ -117,7 +119,7 @@ These are Hanon's own instructions, printed in the book, and they are the method
 
 **Homework**
 
-- [ ] **Play** (~10 min) — Exercise 58, pp. 107–108 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=92 — this exercise's own printed mark. Fingers lifted high and precisely, both hands carrying the same difficulty.
+- [ ] **Play** (~10 min) — Exercise 58, pp. 107–108 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=92 — this exercise's own printed mark.
 
 ### Lesson 7 — Exercise 59: The Fourfold Trill in Sixths, First With Fourth and Second With Fifth
 
@@ -129,7 +131,7 @@ These are Hanon's own instructions, printed in the book, and they are the method
 
 **Homework**
 
-- [ ] **Play** (~10 min) — Exercise 59, pp. 109–110 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=40, then work the metronome up toward ♩=84 — this exercise's own printed mark. Fingers lifted high and precisely, both hands carrying the same difficulty.
+- [ ] **Play** (~10 min) — Exercise 59, pp. 109–110 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=40, then work the metronome up toward ♩=84 — this exercise's own printed mark.
 
 ### Lesson 8 — Exercise 60: The Tremolo
 
@@ -140,13 +142,15 @@ These are Hanon's own instructions, printed in the book, and they are the method
 
 **Homework**
 
-- [ ] **Play** (~10 min) — Exercise 60, pp. 111–116 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=48, then work the metronome up toward ♩=72 — this exercise's own printed mark. Fingers lifted high and precisely, both hands carrying the same difficulty.
+- [ ] **Play** (~10 min) — Exercise 60, pp. 111–116 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=48, then work the metronome up toward ♩=72 — this exercise's own printed mark.
 
 ## Course final
 
 A **performance check**, not a test page. There are no `type: school-test` pages in this course and nothing here enters the spaced-repetition drip — finger facility is a motor skill, and the drip is for facts.
 
-The check is a rep: play exercises 53 through 60 back to back, in order, at the tempo each one is marked for, fingers high and precise, both hands equal. Pass is your own honest read of whether it was clean and even. Nothing in the system can hear the piano, so nothing here pretends to grade it.
+**The check is a rep.** Play exercises 53 through 60 back to back, in order, each at its marked tempo, fingers high and precise, both hands equal.
+
+**Pass** = your own honest read that it was clean and even. Nothing here can hear the piano, so nothing pretends to grade it.
 
 ## Related
 

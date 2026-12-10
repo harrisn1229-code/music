@@ -19,7 +19,8 @@ briefed: 2026-W31
 
 ## Synopsis
 
-A gear-demo video built around Zach Scholz's new 1982 TASCAM M-30 analog mixer (the same unit covered in [[Zach Scholz - Why I Added a 1980s Analog Mixer to My Modern Studio]]) — he runs a 1970s German Höfner bass through it to explore channel-strip EQ curves and the mixer's drive/fuzz character, framing the M-30 as a "fundamental base mix" stage that gets refined further in the computer afterward, since there's no specific song/mix target here. Moderate narration (623 words for 7 minutes — a fair amount is demo/listening, not talking), but the core points are concrete: EQ curves are mix-dependent (there's no universal bass EQ, only what a given mix calls for), light compression via the mixer's drive behavior, and his enthusiastic verdict that the M-30's overdriven fuzz on bass beats every fuzz pedal he's tried.
+- A gear-demo video built around Zach Scholz's new 1982 TASCAM M-30 analog mixer (the same unit covered in [[Zach Scholz - Why I Added a 1980s Analog Mixer to My Modern Studio]]) — he runs a 1970s German Höfner bass through it to explore channel-strip EQ curves and the mixer's drive/fuzz character, framing the M-30 as a "fundamental base mix" stage that gets refined further in the computer afterward, since there's no specific song/mix target here.
+  - Moderate narration (623 words for 7 minutes — a fair amount is demo/listening, not talking), but the core points are concrete: EQ curves are mix-dependent (there's no universal bass EQ, only what a given mix calls for), light compression via the mixer's drive behavior, and his enthusiastic verdict that the M-30's overdriven fuzz on bass beats every fuzz pedal he's tried.
 
 ## Techniques
 

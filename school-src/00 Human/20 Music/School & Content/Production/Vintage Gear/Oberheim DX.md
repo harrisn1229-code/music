@@ -13,7 +13,8 @@ briefed: backlog
 # Oberheim DX
 
 ## What it is
-The [[Oberheim DMX]]'s cheaper little sibling — same sampled-drum architecture, fewer voices, no individual tuning knobs out of the box, about half the price. That price cut mattered: the DX put the Oberheim slam within reach of the small studios feeding early Chicago house and mid-80s hip hop, and EPROM-swapping made it a hackable favorite.
+- The [[Oberheim DMX]]'s cheaper little sibling — same sampled-drum architecture, fewer voices, no individual tuning knobs out of the box, about half the price.
+- That price cut mattered: the DX put the Oberheim slam within reach of the small studios feeding early Chicago house and mid-80s hip hop, and EPROM-swapping made it a hackable favorite.
 
 ## What makes the sound
 - **Same 8-bit companded EPROM samples through analog VCA output stages as the DMX** — the hard, boxy, concrete-slab kit character, marginally simplified in the voice architecture.

@@ -29,7 +29,11 @@ Four and a half minutes of extremely little material, proportioned to feel unhur
 
 **Form.** Intro 4 bars, verse 8, refrain just **2 bars**, outro just under 24. The craft is editorial: **two of the later intro reprises are cut in half** to stop the second half sagging, and the full-length intro returns right before the closing section specifically to telegraph the ending.
 
-**Harmony.** Only i, IV and V, plus one vi in the refrain. The verse is open on **IV rather than V** — Pollack reads it as a twelve-bar frame with its middle four bars deleted. The two-bar refrain is the **only place in the song where the harmonic rhythm speeds up at all** ([[POP-C01 — Harmonic rhythm]]), which is enough to make it the hook by contrast alone. The best analytical catch: the track sounds full of minor/major collision and almost never actually is — the friction is a side effect of using **major IV under a minor tonic** where the diatonic iv would be expected ([[POP-C10 — Dorian IV vs Aeolian iv]]), with the major third kept out of the tonic chord entirely.
+**Harmony**
+- Only i, IV and V, plus one vi in the refrain.
+- The verse is open on **IV rather than V** — Pollack reads it as a twelve-bar frame with its middle four bars deleted.
+- The two-bar refrain is the **only place in the song where the harmonic rhythm speeds up at all** ([[POP-C01 — Harmonic rhythm]]), which is enough to make it the hook by contrast alone.
+- The best analytical catch: the track sounds full of minor/major collision and almost never actually is — the friction is a side effect of using **major IV under a minor tonic** where the diatonic iv would be expected ([[POP-C10 — Dorian IV vs Aeolian iv]]), with the major third kept out of the tonic chord entirely.
 
 **Melody.** Verse tune is pentatonic Dorian: minor third, minor seventh, sixth degree avoided outright.
 

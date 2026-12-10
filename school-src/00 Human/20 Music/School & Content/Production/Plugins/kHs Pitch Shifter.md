@@ -34,7 +34,10 @@ Stacked in a Snap Heap chain, often combined with a delay for pitch-shifted echo
 
 ## Techniques
 
-- **Owned equivalent for an octave-up pitch shift on a fully-wet textural chain (captioned "Waves... Sound Shifter" — read as Waves SoundShifter, unowned, see [[Plugin Wishlist]]).** Stage 2 of a 6-stage "Sparkle" macro chain built to replicate hardware guitar-pedal texture without owning the pedal: tape-echo → **pitch shift +1 octave** → Portal (granular texture) → chorus → half-time → low-pass EQ. Pitch = +12 semitones covers the octave move; on this plugin, Mix stays full-wet (no dry blend) to match the source chain, which drops the dry signal entirely for this pass. → [[Portal]], [[Pitch and Formant]], [[Sparkle Texture Rack]] — loner, [this secret plugin will change the way you process your melodies!?](https://www.youtube.com/watch?v=xwuodd40bug)
+- **Owned equivalent for an octave-up pitch shift on a fully-wet textural chain (captioned "Waves... Sound Shifter" — read as Waves SoundShifter, unowned, see [[Plugin Wishlist]]).**
+  - Stage 2 of a 6-stage "Sparkle" macro chain built to replicate hardware guitar-pedal texture without owning the pedal: tape-echo → **pitch shift +1 octave** → Portal (granular texture) → chorus → half-time → low-pass EQ.
+  - Pitch = +12 semitones covers the octave move; on this plugin, Mix stays full-wet (no dry blend) to match the source chain, which drops the dry signal entirely for this pass.
+  - → [[Portal]], [[Pitch and Formant]], [[Sparkle Texture Rack]] — loner, [this secret plugin will change the way you process your melodies!?](https://www.youtube.com/watch?v=xwuodd40bug)
 
 ## Key Parameters
 

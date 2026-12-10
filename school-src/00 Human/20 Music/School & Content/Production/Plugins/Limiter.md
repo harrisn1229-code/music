@@ -33,7 +33,10 @@ Always the last device in a chain — placed after all EQ, compression, and satu
 
 ## Techniques
 
-- **A dry kick+808 print with only a stock Limiter on top can beat sidechain, EQ, or phase-alignment for resolving their clash** — compared head-to-head against five other kick/808-clash fixes, the plain-limiter-only version was the preferred result: no ducking or carving at all, the limiter alone absorbs the collision. Worth trying before reaching for a dedicated sidechain chain. → [[Sidechaining]], [[Kick Design]] — Oliver (Sol State), [Oliver ENDS The "Sidechain Your 808" Debate](https://www.youtube.com/watch?v=ORENdwJV15Y)
+- **A dry kick+808 print with only a stock Limiter on top can beat sidechain, EQ, or phase-alignment for resolving their clash**
+  - Compared head-to-head against five other kick/808-clash fixes, the plain-limiter-only version was the preferred result: no ducking or carving at all, the limiter alone absorbs the collision.
+  - Worth trying before reaching for a dedicated sidechain chain.
+  - → [[Sidechaining]], [[Kick Design]] — Oliver (Sol State), [Oliver ENDS The "Sidechain Your 808" Debate](https://www.youtube.com/watch?v=ORENdwJV15Y)
 
 ## Used in my chains
 

@@ -19,11 +19,15 @@ briefed: 2026-W34
 
 ## Synopsis
 
-Sylvia Massy tracks The Melvins on a vintage Neve 8048 split console, walking through both the console's signal path (mic pre → EQ → fader → bus → recorder → monitor-section return) and her full drum-mic setup for the session. Her stated philosophy up front is the through-line of the video: get the sound right at the source so you never have to chase it later — get-the-right-sound-up-front over fix-it-in-the-mix. The mic list is a genuinely deep multi-mic drum-kit reference (kick, snare ×3, toms ×2 with phase-reversal, hats/ride, MS overheads on a rare AKG C24, room pair, plus two "special" character mics run through compression), with a strong emphasis on phase discipline whenever two mics point at each other.
+- Sylvia Massy tracks The Melvins on a vintage Neve 8048 split console, walking through both the console's signal path (mic pre → EQ → fader → bus → recorder → monitor-section return) and her full drum-mic setup for the session.
+  - Her stated philosophy up front is the through-line of the video: get the sound right at the source so you never have to chase it later — get-the-right-sound-up-front over fix-it-in-the-mix.
+  - The mic list is a genuinely deep multi-mic drum-kit reference (kick, snare ×3, toms ×2 with phase-reversal, hats/ride, MS overheads on a rare AKG C24, room pair, plus two "special" character mics run through compression), with a strong emphasis on phase discipline whenever two mics point at each other.
 
 ## Techniques
 
-- **Get-the-sound-up-front philosophy, stated as the session's governing rule.** "If I like the sound I don't want to have to try to chase that sound later — I get the right sound up front and then I come into that sound." Committing to mic choice/placement/preamp+EQ character before tracking rather than relying on later correction. → [[Drum Mic Technique]], [[Gain Staging]]
+- **Get-the-sound-up-front philosophy, stated as the session's governing rule.**
+  - "If I like the sound I don't want to have to try to chase that sound later — I get the right sound up front and then I come into that sound."
+  - Committing to mic choice/placement/preamp+EQ character before tracking rather than relying on later correction. → [[Drum Mic Technique]], [[Gain Staging]]
 - **Split-console signal path (Neve 8048): mic pre → 1081 EQ → fader → bus-select → recorder, then a separate monitor section returns each recorder track back into the desk.** Understanding this two-section layout (input section vs. monitor section) explains why vintage split consoles route returns through EQ/fader again on playback — relevant when Nate references vintage-console signal flow in a chain note. → [[UAD Neve 1073]] (owned emulation of the same-era EQ circuit), [[Vintage Gear Worklist]] (Neve 8048 split console, unlogged)
 - **Three-mic snare technique: SM57 on top (primary), SM81 as a secondary top mic run through a dedicated fast compressor (dbx 160) purely for snap, and a bottom mic with phase reversed.** The SM81/dbx signal is blended under the SM57 specifically to add attack/snap rather than to replace the main mic. → [[Drum Mic Technique]]
 - **Phase-reversal discipline whenever two mics point at each other (opposing top/bottom pairs).** Applied to the snare bottom mic (Sennheiser 441 vs. top SM57/SM81) and both tom pairs (AKG C12A on top, Sennheiser 421 on bottom) — "when two mics are pointing at each other they'll cancel each other out unless you flip that phase." → [[Phase Alignment]]

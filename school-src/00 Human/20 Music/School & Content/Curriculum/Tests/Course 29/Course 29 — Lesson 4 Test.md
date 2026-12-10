@@ -128,5 +128,10 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q10.** **Em6 · C♯m7♭5 · a rootless A9 — and each name predicts a different next chord**
 > *Rubric (5):* names the Em6 reading (1) · names the half-diminished a minor 3rd below, C♯m7♭5 (1) · names the rootless dominant 9th a fourth above, A9 (1) · says each name implies a different resolution (1) · concludes the writer picks whichever name gets them where they are going (1)
-> E, G, B and C♯ are one collection of pitches and three claims about it. Called Em6 it is a coloured minor chord and behaves like one. Called C♯m7♭5 it is a half-diminished chord and wants an F♯ dominant after it, on the way to a minor tonic. Called A9 with the root left to the bass it is a dominant, and it wants to fall a fifth to D. Nothing in the notes decides between them, which is exactly why the choice is worth something: the name is where you record your intention about the next bar. That is the same licence a diminished 7th's four names and an augmented triad's three give you, and it is why "what is this chord really" is usually the wrong question.
+> **E, G, B, C♯:** one set of pitches, three claims.
+> **Em6:** a coloured minor, behaves like one.
+> **C♯m7♭5:** half-diminished. Wants an F♯ dominant, on the way to a minor tonic.
+> **A9 with the root in the bass:** a dominant. Wants to fall a fifth to D.
+> **Nothing in the notes decides.** That is why the choice has value: the name records your intention for the next bar.
+> **Same licence** as a diminished 7th's four names and an augmented triad's three. "What is this chord really" is usually the wrong question.
 ## ✅ End of test

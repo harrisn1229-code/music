@@ -38,11 +38,15 @@ music_enriched: true
 ## Chords
 **Key:** F major · **Form:** 32-bar AABA.
 
-**A section:** opens on **Fmaj7 (I)**, then drops straight into a minor ii–V starting a half step below the tonic — **Em7♭5 → A7♭9** (ii–V of D minor, the tune's signature "Bird changes" move) resolving toward **Dm7**. The line keeps cascading down in secondary ii–V pairs — **Cm7 → F7** (ii–V of B♭) landing on **B♭7 (IV7)** — continuing the cycle back toward **G7 → C7** (ii–V home). Each A section closes on a turnaround built from secondary dominants — **Am7 → D7 → Gm7 → C7** — back to **Fmaj7**.
+- **A section:** opens on **Fmaj7 (I)**, then drops straight into a minor ii–V starting a half step below the tonic — **Em7♭5 → A7♭9** (ii–V of D minor, the tune's signature "Bird changes" move) resolving toward **Dm7**.
+- The line keeps cascading down in secondary ii–V pairs — **Cm7 → F7** (ii–V of B♭) landing on **B♭7 (IV7)** — continuing the cycle back toward **G7 → C7** (ii–V home).
+- Each A section closes on a turnaround built from secondary dominants — **Am7 → D7 → Gm7 → C7** — back to **Fmaj7**.
 
 **Bridge:** breaks from the A material — the A sections are a partial contrafact of "Twilight Time," but Parker wrote the bridge's harmony himself — modulating briefly to **♭VI (D♭maj7)** via its own ii–V (E♭m7–A♭7) before the CESH device (chromatic root motion under held harmony, see the melody breakdown below) walks it back to a plain **ii7–V7–I** cadence home to F.
 
-Real book editions vary slightly bar to bar (Confirmation is notorious for that); this is the commonly cited skeleton. Note the source transcript itself isn't spelled out chord-by-chord — Borton narrates by function (`our ii chord`, `our dominant 7 chord`, `the B♭7`, `our A7`) rather than a full lead sheet, so the skeleton above reconstructs concrete chords from his functional labels rather than inventing bar numbers he didn't give. See [[The ii-V-I]], [[Turnarounds]], [[Bebop Vocabulary]].
+- Real book editions vary slightly bar to bar (Confirmation is notorious for that); this is the commonly cited skeleton.
+- Note the source transcript itself isn't spelled out chord-by-chord — Borton narrates by function (`our ii chord`, `our dominant 7 chord`, `the B♭7`, `our A7`) rather than a full lead sheet, so the skeleton above reconstructs concrete chords from his functional labels rather than inventing bar numbers he didn't give.
+- See [[The ii-V-I]], [[Turnarounds]], [[Bebop Vocabulary]].
 
 ## Melody breakdown (Nathan Borton's phrase-by-phrase breakdown)
 

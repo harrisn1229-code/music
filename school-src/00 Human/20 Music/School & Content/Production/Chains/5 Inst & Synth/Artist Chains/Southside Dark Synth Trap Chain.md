@@ -12,16 +12,26 @@ tags: [chain, keys, synths, trap, style, dark, southside]
 
 # Southside Dark Synth Trap Chain
 
-**Reference/vibe:** a from-scratch dark synth trap instrumental in the style of Southside's work for Future/Roddy Ricch. Reverse-engineered from a loner (YouTube) breakdown, [how southside makes dark synth trap beats for future from scratch (dark melody music theory)](https://www.youtube.com/watch?v=TVjyuF5-xUo). Unlike [[Future-Style Vintage Sample Chain]] (a 9-element vintage sample built, bounced, and chopped into a beat), this is a straight synth-pad trap instrumental — two layered synth pads carry the harmony, a Kontakt counter melody and a copied-chord stab round out the melodic content, and drums come from a personal one-shot kit rather than a sample flip. The centerpiece idea is the **dark chord voicing**: 2–3 note shapes built around an internal semitone clash, the same underlying trick already logged on [[Chord Progressions]] and [[Future-Style Vintage Sample Chain]] — the near-identical D♯m/G♯m shape recurring across two different loner videos strongly suggests it's his go-to teaching example for this style, not a coincidence.
+- **Reference/vibe:** a from-scratch dark synth trap instrumental in the style of Southside's work for Future/Roddy Ricch.
+- Reverse-engineered from a loner (YouTube) breakdown, [how southside makes dark synth trap beats for future from scratch (dark melody music theory)](https://www.youtube.com/watch?v=TVjyuF5-xUo).
+- Unlike [[Future-Style Vintage Sample Chain]] (a 9-element vintage sample built, bounced, and chopped into a beat), this is a straight synth-pad trap instrumental
+- Two layered synth pads carry the harmony, a Kontakt counter melody and a copied-chord stab round out the melodic content, and drums come from a personal one-shot kit rather than a sample flip.
+- The centerpiece idea is the **dark chord voicing**: 2–3 note shapes built around an internal semitone clash, the same underlying trick already logged on [[Chord Progressions]] and [[Future-Style Vintage Sample Chain]]
+- The near-identical D♯m/G♯m shape recurring across two different loner videos strongly suggests it's his go-to teaching example for this style, not a coincidence.
 
 ## Chain overview
 
-Two Analog Lab pads (a dark unusual-texture main pad + a low-end-filling second pad) carry the 3-chord dark voicing; a Kontakt counter melody and a copied-chord hook stab add melodic interest without adding new harmonic material; drums are simple and built in a fixed order. Arrangement does most of the remaining work — no kick for 8 bars, a half-time toggle for energy contrast, and an octave-pitched-down bounce to signal the verse.
+- Two Analog Lab pads (a dark unusual-texture main pad + a low-end-filling second pad) carry the 3-chord dark voicing
+- a Kontakt counter melody and a copied-chord hook stab add melodic interest without adding new harmonic material
+- Drums are simple and built in a fixed order.
+- Arrangement does most of the remaining work — no kick for 8 bars, a half-time toggle for energy contrast, and an octave-pitched-down bounce to signal the verse.
 
 ## 1. Main pad — Analog Lab "Providence" bank, "Selena" preset
 
 - **Instrument:** Arturia Analog Lab, "Providence" bank, "Selena" preset — a dark, unusual texture, "sounds a bit mad" completely dry. → [[Sound Selection Guide]], [[Plugin Wishlist]]
-- **FX chain:** heavy-but-short reverb → half-time delay set to 1/8 (not a straight subdivision) → EQ (heavy low-end cut — the raw preset's low end was "just a textural element") → a **triple-role Shaper stack**: volume shaper (base pulse) → filter shaper (gradually brings the high end in) → width shaper (stereo → mono → stereo cycle). → [[Reverb]], [[Delay]] (effect), [[EQ]], [[Shaper]], [[Width and Stereo]]
+- **FX chain:**
+  - Heavy-but-short reverb → half-time delay set to 1/8 (not a straight subdivision) → EQ (heavy low-end cut — the raw preset's low end was "just a textural element") → a **triple-role Shaper stack**: volume shaper (base pulse) → filter shaper (gradually brings the high end in) → width shaper (stereo → mono → stereo cycle).
+  - → [[Reverb]], [[Delay]] (effect), [[EQ]], [[Shaper]], [[Width and Stereo]]
 - 🎬 *From video:* "I love the texture of it and I knew that I could flip it into something more usable" — the raw, slightly-broken-sounding preset IS the source material; the FX chain is what makes it usable, not a cleaner starting patch.
 
 ## 2. Chord voicing — the dark theory

@@ -12,11 +12,14 @@ lesson: 1
 **Q.** What single note changes between natural and harmonic minor? What does melodic minor do ascending?
 
 > [!question]- Answer
-> Harmonic minor **raises the 7th**. Melodic minor ascending raises **both the 6th and the 7th** — A melodic minor asc = **A B C D E F♯ G♯**.
+> **Harmonic minor raises the 7th.**
+>
+> **Melodic minor ascending raises both the 6th and 7th:** A B C D E **F♯ G♯**.
 
 ## Why it matters
 
-Both blank. Harmonic minor exists for a reason worth knowing: raising the 7th creates a real leading tone, which gives a minor key a functioning **V** chord. Melodic minor raises the 6th too, to smooth out the augmented 2nd that harmonic minor leaves between ♭6 and ♮7. Direct link to [[Course 02 — Chord Function]].
+- Raising the 7th gives a real leading tone, so a minor key gets a functioning **V** chord.
+- Melodic minor also raises the 6th to smooth the augmented 2nd harmonic minor leaves between ♭6 and ♮7. Link: [[Course 02 — Chord Function]].
 
 ## Drill
 

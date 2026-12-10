@@ -19,7 +19,12 @@ briefed: backlog
 
 ## Synopsis
 
-Jared (Sound Guitar Lessons With Jared) runs down five named strumming patterns he considers essential across skill levels, ordered from foundational to advanced/specialized: the basic down-up strum, the "double down-up" (the most common strum in popular music), a gallop pattern (metal/hard rock), a Carter-family-style flatpicked bass-strum pattern (folk/country), and a 16th-note funk strum built on a 3-against-4 polyrhythm. For each he demonstrates the stroke pattern, names the genre(s) it suits, and layers in a specific piece of technique advice (accenting, palm muting, "orchestrating" which strings get hit, alternating bass notes) that turns a mechanical stroke sequence into something musical. He closes with two general-purpose tips that apply across all five patterns: strumming with the fingers instead of a pick (nails-down/thumbnail-up), and using dynamics/orchestration (which strings ring, which get accented) rather than hitting every string evenly every time. Manual captions on this video transcribed cleanly with no garbling — high confidence throughout. **Caution:** `Machine/Scripts/yt-transcript.cjs` returned an empty transcript for this video (`words: 1`) despite reporting `captionType: "captions"` — the same drop-out documented on other Jared/Sound Guitar Lessons videos in this vault. The transcript here was re-pulled directly via the pinned `Machine/Scripts/bin/yt-dlp --write-sub --write-auto-sub` and parsed from the raw `.vtt`.
+- Jared (Sound Guitar Lessons With Jared) runs down five named strumming patterns he considers essential across skill levels, ordered from foundational to advanced/specialized: the basic down-up strum, the "double down-up" (the most common strum in popular music), a gallop pattern (metal/hard rock), a Carter-family-style flatpicked bass-strum pattern (folk/country), and a 16th-note funk strum built on a 3-against-4 polyrhythm.
+  - For each he demonstrates the stroke pattern, names the genre(s) it suits, and layers in a specific piece of technique advice (accenting, palm muting, "orchestrating" which strings get hit, alternating bass notes) that turns a mechanical stroke sequence into something musical.
+  - He closes with two general-purpose tips that apply across all five patterns: strumming with the fingers instead of a pick (nails-down/thumbnail-up), and using dynamics/orchestration (which strings ring, which get accented) rather than hitting every string evenly every time.
+  - Manual captions on this video transcribed cleanly with no garbling — high confidence throughout.
+  - **Caution:** `Machine/Scripts/yt-transcript.cjs` returned an empty transcript for this video (`words: 1`) despite reporting `captionType: "captions"` — the same drop-out documented on other Jared/Sound Guitar Lessons videos in this vault.
+  - The transcript here was re-pulled directly via the pinned `Machine/Scripts/bin/yt-dlp --write-sub --write-auto-sub` and parsed from the raw `.vtt`.
 
 ## What's taught — the 5 strumming patterns
 
@@ -30,7 +35,10 @@ Jared (Sound Guitar Lessons With Jared) runs down five named strumming patterns 
 - As a further embellishment once comfortable, he drops in an extra 16th-note strum mid-pattern to spice it up — a taste of how simple patterns get dressed up once the base motion is solid.
 
 ### 2. Double down-up strum ("the most common strumming pattern of all time")
-**D D U U D U** — Jared calls this the single most ubiquitous strum in popular music, usable fast or slow across styles. The mechanical secret: the strumming hand never stops moving in a **continuous, steady alternating down-up motion** (the same physical motion as pattern 1) — the "double" strokes aren't the hand changing direction twice in a row, they're the hand passing over the strings **without striking them** on certain passes ("ghost strokes"), then striking again on the next same-direction pass. So the felt D-D and U-U pairs are really down/(ghost up)/down and up/(ghost down)/up, riding on top of one continuous motor pattern rather than being mechanically distinct strokes. This is the core technique insight of the whole video — every "compound" pattern below is really the same continuous hand motion with strategic silent passes.
+- **D D U U D U** — Jared calls this the single most ubiquitous strum in popular music, usable fast or slow across styles.
+  - The mechanical secret: the strumming hand never stops moving in a **continuous, steady alternating down-up motion** (the same physical motion as pattern 1) — the "double" strokes aren't the hand changing direction twice in a row, they're the hand passing over the strings **without striking them** on certain passes ("ghost strokes"), then striking again on the next same-direction pass.
+  - So the felt D-D and U-U pairs are really down/(ghost up)/down and up/(ghost down)/up, riding on top of one continuous motor pattern rather than being mechanically distinct strokes.
+  - This is the core technique insight of the whole video — every "compound" pattern below is really the same continuous hand motion with strategic silent passes.
 
 ### 3. Gallop strumming pattern (metal/hard rock)
 **D D U** repeated, rhythmically a **quarter note followed by two sixteenth notes** — named for its horse-galloping feel; very common in metal, but usable in other genres too.
@@ -54,12 +62,20 @@ A continuous 16th-note down-up motion (count: "1 e & a 2 e & a 3 e & a 4 e & a")
 
 ## General technique layered across all 5 patterns
 
-- **Strum with the fingers, not just the pick.** Strum down with the **backs of the fingernails** (even without real nails), and up with the **back of the thumbnail**. Any single finger or combination works — Jared uses just the middle finger, the middle two fingers, or the first finger interchangeably depending on feel; no single "correct" finger. All five patterns above transfer directly to finger-strumming. *(This duplicates/reinforces the strumming-hand-finger technique already captured on [[Grip Tension Release and Strumming-Hand Basics]] from a separate Q&A video — see that note for the fuller writeup; this video adds no new mechanical detail on it beyond confirming it applies across all 5 named patterns here.)*
-- **Dynamics and orchestration make or break a strumming pattern.** Pluck specific notes on purpose (as in the Carter-family pattern), play low-then-high to let high strings ring while continuing to strum the bottom, and vary which strings get hit and how hard — deliberately, not as a byproduct of imprecision. Don't strum every string evenly all the time unless that's a deliberate choice for the sound wanted.
+- **Strum with the fingers, not just the pick.**
+  - Strum down with the **backs of the fingernails** (even without real nails), and up with the **back of the thumbnail**.
+  - Any single finger or combination works — Jared uses just the middle finger, the middle two fingers, or the first finger interchangeably depending on feel; no single "correct" finger.
+  - All five patterns above transfer directly to finger-strumming.
+  - *(This duplicates/reinforces the strumming-hand-finger technique already captured on [[Grip Tension Release and Strumming-Hand Basics]] from a separate Q&A video — see that note for the fuller writeup; this video adds no new mechanical detail on it beyond confirming it applies across all 5 named patterns here.)*
+- **Dynamics and orchestration make or break a strumming pattern.**
+  - Pluck specific notes on purpose (as in the Carter-family pattern), play low-then-high to let high strings ring while continuing to strum the bottom, and vary which strings get hit and how hard — deliberately, not as a byproduct of imprecision.
+  - Don't strum every string evenly all the time unless that's a deliberate choice for the sound wanted.
 
 ## Resources mentioned (not yet in vault)
 
-- **"Chords with Color"** — Jared's free downloadable chord chart (colorful/extended voicings with the underlying theory shown), offered as practice material for these same strumming patterns. Free via link in the video description or at soundguitarlessons.com. Not a plugin/tool, so not routed to the wishlist — flagged here in case it's worth pulling into the vault as reference material later.
+- **"Chords with Color"** — Jared's free downloadable chord chart (colorful/extended voicings with the underlying theory shown), offered as practice material for these same strumming patterns.
+  - Free via link in the video description or at soundguitarlessons.com.
+  - Not a plugin/tool, so not routed to the wishlist — flagged here in case it's worth pulling into the vault as reference material later.
 - References to two of his own other videos not yet captured in this vault: one on **walking between chords** (relevant to patterns 1–3 especially, and to pattern 4's bass-note alternation) and one on **octaves** (pattern 5 used there as a worked example). Left unlinked per the "never invent a file path" rule — worth queuing if Nate wants the fuller picture.
 
 ## Routed to

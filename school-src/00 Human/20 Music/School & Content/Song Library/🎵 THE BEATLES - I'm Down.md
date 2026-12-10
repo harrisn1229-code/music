@@ -26,11 +26,17 @@ A deliberately regressive fifties R&B rave-up on a B-side, where the tone of the
 
 **Form.** Verse, verse, guitar-solo break, verse, organ-solo break, then three refrains fading out. No bridge and no relief section — the entire song is blues frames in alternation.
 
-**Harmony.** Strictly I, IV and V. The **14-bar verse** is a standard twelve-bar frame with its middle phrase stretched by one extra statement of the title phrase; cut two bars out of the middle and the textbook form is sitting right there ([[BLU-C01 — The 12-bar form]]). Extending one phrase and leaving everything else alone is what makes the lopsidedness read as energy rather than error. The first break holds V through bar 10 where the later ones move to IV.
+**Harmony**
+- Strictly I, IV and V. The **14-bar verse** is a standard twelve-bar frame with its middle phrase stretched by one extra statement of the title phrase; cut two bars out of the middle and the textbook form is sitting right there ([[BLU-C01 — The 12-bar form]]).
+- Extending one phrase and leaving everything else alone is what makes the lopsidedness read as energy rather than error.
+- The first break holds V through bar 10 where the later ones move to IV.
 
 **Melody.** Saturated with ♭3s and ♭7s throughout. Verse 1 opens with Paul **completely unaccompanied** — no bass note, no drum, nothing to locate either key or downbeat — and it retains the power to startle no matter how familiar the record is.
 
-**Arrangement.** The first and last phrases of every verse carry sudden syncopated accents followed by an abrupt rest in the backbeat ([[RHY-C02 — Syncopation]]). That gives the verse bookend symmetry, sets it against the bouncy texture used everywhere else, and imposes a slow periodic rhythm across the whole composition. The two breaks are staged to escalate over identical harmony by varying only the stops: the first **keeps** the verse's dramatic pauses, the second **drops** them, which loosens the section and sets up the jam-session feel for the rest of the record without anyone actually playing looser.
+**Arrangement**
+- The first and last phrases of every verse carry sudden syncopated accents followed by an abrupt rest in the backbeat ([[RHY-C02 — Syncopation]]).
+- That gives the verse bookend symmetry, sets it against the bouncy texture used everywhere else, and imposes a slow periodic rhythm across the whole composition.
+- The two breaks are staged to escalate over identical harmony by varying only the stops: the first **keeps** the verse's dramatic pauses, the second **drops** them, which loosens the section and sets up the jam-session feel for the rest of the record without anyone actually playing looser.
 
 ## Why I like it
 - 

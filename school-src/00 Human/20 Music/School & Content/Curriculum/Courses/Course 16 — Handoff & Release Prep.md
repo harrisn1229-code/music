@@ -31,7 +31,7 @@ What has to be settled before a track leaves your computer: which decisions get 
 - Practically: it's the difference between handing a mixing engineer a session they can work with and one they have to undo first.
 
 > [!warning] The one mistake that can't be taken back
-> Every other gap in the school is a knowledge gap you can close at leisure. These nine concepts govern **what leaves your computer**, and several of them can't be reversed after the fact — a limiter printed onto the 2-bus, or an uncleared sample on a released track.
+> Every other gap in the school can be closed at leisure. These nine concepts govern **what leaves your computer**, and several can't be reversed: a limiter printed onto the 2-bus, an uncleared sample on a released track.
 
 ## The lessons
 
@@ -62,7 +62,9 @@ What has to be settled before a track leaves your computer: which decisions get 
 - [ ] [[Mix Handoff]] → *Delivery spec*, *Session organization*, *What to send alongside*, *Using a reference track properly*, *Mastering prep*
 
 **The material**
-- The limiter rule first, because it's the expensive one. **[[MIX-C01 — No limiter on the 2-bus|Nothing on the 2-bus.]]** Peaks at **−6 to −3 dBFS**, reached with a gain move rather than a processor. A limiter that pulled 8 dB off the peaks is 8 dB the engineer never gets to see.
+- The limiter rule first, because it's the expensive one: **[[MIX-C01 — No limiter on the 2-bus|nothing on the 2-bus.]]**
+  - Peaks at **−6 to −3 dBFS**, reached with a gain move, not a processor.
+  - A limiter that pulled 8 dB off the peaks is 8 dB the engineer never gets to see.
 - **[[MIX-C04 — Delivery spec|The spec]]:** native sample rate, 24-bit, WAV, no dither, consolidated from a common start, every track named for what it is. Format and headroom are the easy part; knowing *why* each line is what it is, is the lesson.
 - **[[MIX-C05 — LUFS and streaming normalization|LUFS is integrated loudness over time]]**, and streaming platforms normalize to roughly **−14**. Mastering louder than that just gets turned down again — you lose dynamics and gain nothing.
 - **[[MIX-C06 — Level-matching a reference|Level-match your reference track.]]** Anything louder sounds better, so an unmatched reference only tells you that it's louder. Use it for specific questions — low end, vocal position, brightness — not as a target to clone wholesale.

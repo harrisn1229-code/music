@@ -7,7 +7,8 @@ swept: 2026-07-19
 
 # Patch Index
 
-Settings-complete patch pages for every Step 1a instrument-example bullet in the chain notes — grouped by [[Sound Palette]] slot. Each page gives concrete settings for one instrument+patch combination; where a matching Patch Recipe already exists on the instrument's `Production/Plugins/` note, the patch page links it as the source of truth instead of re-deriving settings.
+- Settings-complete patch pages for every Step 1a instrument-example bullet in the chain notes — grouped by [[Sound Palette]] slot.
+- Each page gives concrete settings for one instrument+patch combination; where a matching Patch Recipe already exists on the instrument's `Production/Plugins/` note, the patch page links it as the source of truth instead of re-deriving settings.
 
 ## [[SUB Slot]]
 - [[Ramzoid 808 Cooker — Trap 808]] — driven/designed trap 808, 99-preset browser + drive/glide — used by [[1 Digital Bass Track|Digital Bass Track]]

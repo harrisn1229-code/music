@@ -23,7 +23,9 @@ tags: [yt-note, music, watch-only, guitar, harmony, modes, diatonic-harmony]
 
 ## Synopsis
 
-A minute of the **modes of the G major scale** played and then stacked. The description is specific: he plays each mode and combines them so you hear the diatonic harmonization of each in turn. It is an ear-first presentation of the same content [[Diatonic Modes]] covers in prose — the modes as *sounds against a harmony*, not as scale spellings.
+- A minute of the **modes of the G major scale** played and then stacked.
+  - The description is specific: he plays each mode and combines them so you hear the diatonic harmonization of each in turn.
+  - It is an ear-first presentation of the same content [[Diatonic Modes]] covers in prose — the modes as *sounds against a harmony*, not as scale spellings.
 
 ## What to watch for
 

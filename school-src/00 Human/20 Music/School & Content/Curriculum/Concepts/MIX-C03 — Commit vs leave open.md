@@ -12,11 +12,14 @@ lesson: 1
 **Q.** Before handing off, what should you commit and what should you leave open?
 
 > [!question]- Answer
-> **Commit what defines what a part *is*** — character distortion, synthesis, creative effects, sample choice, tuning and timing edits. **Leave open everything relational** — track-to-track balance, corrective EQ, bus compression, reverb amounts, and the 2-bus entirely.
+> **Commit what defines what a part *is*:** character distortion, synthesis, creative effects, sample choice, tuning and timing edits.
+>
+> **Leave open everything relational:** track-to-track balance, corrective EQ, bus compression, reverb amounts, the 2-bus entirely.
 
 ## Why it matters
 
-The governing rule of the whole handoff. You couldn't answer this at MIX-07, then answered it backwards at MIX-11 by putting track-by-track EQ and compression on the commit side — those are relational, so they're the engineer's. Over-commit and they work around you; under-commit and they mix somebody else's record.
+- The governing rule of the handoff. Track-by-track EQ and compression are relational, so they're the engineer's.
+- Over-commit and they work around you; under-commit and they mix somebody else's record.
 
 ## Drill
 

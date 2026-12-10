@@ -12,11 +12,14 @@ lesson: 2
 **Q.** What chord movement makes a plagal cadence, and how does it differ from an authentic one?
 
 > [!question]- Answer
-> **IV → I** — the "amen" cadence. Softer than V–I because **there's no leading tone**, so there's no semitone pull into the tonic.
+> **IV → I** — the "amen" cadence.
+>
+> Softer than V–I: **no leading tone**, so no semitone pull into the tonic.
 
 ## Why it matters
 
-The missing-leading-tone point is the whole reason it sounds gentler and more modal — and it's why IV–I is everywhere in rock and gospel where V–I would sound too formal.
+- No leading tone is why it sounds gentler and more modal.
+- That's why IV–I is everywhere in rock and gospel, where V–I would sound too formal.
 
 ## Drill
 

@@ -8,11 +8,20 @@ music_enriched: true
 
 # Harmonic Ear Training
 
-Part of [[Music Theory]] → [[Intervals]]. The harmonic counterpart to [[Scale Degree Ear Training]] — where that note trains hearing *sequential*, tonally-contextualized notes (scale degrees relative to a tonic), this one trains hearing *simultaneous* notes: pulling one note out of a chord, or separating two-or-more notes sounding at once. Jared (Sound Guitar Lessons) draws the line explicitly: **harmonic ear training** = identifying a specific sound among many happening at once; **melodic ear training** = hearing the structure/distance of single notes happening one after another. Both matter and are trained differently.
+Part of [[Music Theory]] → [[Intervals]]. The harmonic counterpart to [[Scale Degree Ear Training]]. Jared (Sound Guitar Lessons) draws the line:
+
+- **Harmonic ear training** — pick one sound out of several sounding at once (one note of a chord, or two-plus notes together). This note.
+- **Melodic ear training** — hear the structure and distance of single notes one after another, scale degrees against a tonic. [[Scale Degree Ear Training]].
+
+Both matter; they are trained differently.
 
 ## Why guitar specifically underdevelops this
 
-Guitar's frets let you find/verify any note by looking at your hand instead of listening for it — you tune once, then navigate by sight for the rest of the session. Fretless/bowed string players (violin, cello, upright bass) have no such shortcut: from the first lesson, every note has to be intonated by ear, so the skill is forced rather than optional. This is a structural fact about the instrument, not a talent gap — a guitarist who also plays a fretless instrument (or switches to one) typically reports a sudden, forced jump in harmonic-ear ability, because for the first time listening isn't optional. — Jared, [[Important Ear Training Exercise for Guitarists (we need this!)]]
+Guitar's frets let you find/verify any note by looking at your hand instead of listening for it — you tune once, then navigate by sight for the rest of the session.
+
+- Fretless/bowed string players (violin, cello, upright bass) have no such shortcut: from the first lesson, every note has to be intonated by ear, so the skill is forced rather than optional.
+- This is a structural fact about the instrument, not a talent gap — a guitarist who also plays a fretless instrument (or switches to one) typically reports a sudden, forced jump in harmonic-ear ability, because for the first time listening isn't optional.
+- — Jared, [[Important Ear Training Exercise for Guitarists (we need this!)]]
 
 ## Exercise 1 — Chord-tone isolation test
 
@@ -48,11 +57,18 @@ A scheduled ~5 min/session drill, methodical by design (contrast Exercise 1's ca
 
 ## From videos
 
-- **[[From Ear Training Apps to Real Music]]** — the transfer problem stated plainly: app skill is worth nothing on its own, and real music belongs in the routine from day one rather than at the end of it. Three exercises for melody (listen with the degrees already known · improvise while naming them · hold ONE degree under moving harmony) and two for chords (call the quality before you verify it · narrate key/number/quality while you play). **Melody and chords want opposite listening** — block the arrangement out for a melody, let it fuse into one quality for a chord — Max Konyi, [From Ear Training Apps to Real Music](https://www.youtube.com/watch?v=QejyY6SBICU)
+- **[[From Ear Training Apps to Real Music]]** — the transfer problem stated plainly: app skill is worth nothing on its own, and real music belongs in the routine from day one rather than at the end of it. Three exercises for melody (listen with the degrees already known · improvise while naming them · hold ONE degree under moving harmony) and two for chords (call the quality before you verify it · narrate key/number/quality while you play).
+  - **Melody and chords want opposite listening** — block the arrangement out for a melody, let it fuse into one quality for a chord
+  - — Max Konyi, [From Ear Training Apps to Real Music](https://www.youtube.com/watch?v=QejyY6SBICU)
 
   ![](https://www.youtube.com/watch?v=QejyY6SBICU)
-- **A genre-specific interval-priority order for rock/metal ear training, plus the real-world payoff.** Rather than drilling every interval equally from the start, prioritize by how often each shows up in rock/metal riffs: **perfect 5ths (power chords) first** — the single most common riff-building interval — then **octaves** (used to make a melody/lead line stand out by doubling it an octave up, rather than as a harmony device), then **major/minor 3rds** (used *instead of* full major/minor chord voicings under heavy distortion, since a full triad can turn to mud with gain — the 3rd alone still carries the chord's major/minor identity cleanly), then **perfect 4ths**. Practical payoff stated directly: a trained ear on these intervals lets you transcribe a riff/song by listening alone, without looking up tabs — cited as directly useful for session work where many songs need to be learned fast. Practice method: an interval ear-training app for both harmonic (simultaneous) and melodic (sequential) presentation, usable during commute downtime; sing the two notes for a deeper check, same as this page's Exercise 2. → BERNTH, [[EAR TRAINING - How To Play The Riffs You Hear In Your Head!]]
-- **[[From Ear Training Apps to Real Music]]** — the transfer problem stated plainly: app skill is worth nothing on its own, and real music belongs in the routine from day one rather than at the end of it. Three exercises for melody (listen with the degrees already known · improvise while naming them · hold ONE degree under moving harmony) and two for chords (call the quality before you verify it · narrate key/number/quality while you play). **Melody and chords want opposite listening** — block the arrangement out for a melody, let it fuse into one quality for a chord — Max Konyi, [From Ear Training Apps to Real Music](https://www.youtube.com/watch?v=QejyY6SBICU)
+- **A genre-specific interval-priority order for rock/metal ear training, plus the real-world payoff.** Rather than drilling every interval equally from the start, prioritize by how often each shows up in rock/metal riffs: **perfect 5ths (power chords) first** — the single most common riff-building interval — then **octaves** (used to make a melody/lead line stand out by doubling it an octave up, rather than as a harmony device), then **major/minor 3rds** (used *instead of* full major/minor chord voicings under heavy distortion, since a full triad can turn to mud with gain — the 3rd alone still carries the chord's major/minor identity cleanly), then **perfect 4ths**.
+  - Practical payoff stated directly: a trained ear on these intervals lets you transcribe a riff/song by listening alone, without looking up tabs — cited as directly useful for session work where many songs need to be learned fast.
+  - Practice method: an interval ear-training app for both harmonic (simultaneous) and melodic (sequential) presentation, usable during commute downtime; sing the two notes for a deeper check, same as this page's Exercise 2.
+  - → BERNTH, [[EAR TRAINING - How To Play The Riffs You Hear In Your Head!]]
+- **[[From Ear Training Apps to Real Music]]** — the transfer problem stated plainly: app skill is worth nothing on its own, and real music belongs in the routine from day one rather than at the end of it. Three exercises for melody (listen with the degrees already known · improvise while naming them · hold ONE degree under moving harmony) and two for chords (call the quality before you verify it · narrate key/number/quality while you play).
+  - **Melody and chords want opposite listening** — block the arrangement out for a melody, let it fuse into one quality for a chord
+  - — Max Konyi, [From Ear Training Apps to Real Music](https://www.youtube.com/watch?v=QejyY6SBICU)
 
   ![](https://www.youtube.com/watch?v=QejyY6SBICU)
 - **Why harmonic intervals rank harder than melodic/sequential intervals on a difficulty scale: with two notes sounding at once, there's no earlier "landing" note to anchor against** — melodic intervals let you hold the first note as a reference while judging the second; harmonic intervals give you both at once with no such scaffold. Specific intervals named as the hardest to hear even within harmonic-interval training: **major 6ths and minor 7ths**. Full difficulty context across 18 ear-training skills → [[Ear Training Difficulty Tier List]]. — Brandon D'Eon, [Every Form of Ear Training Ranked](https://www.youtube.com/watch?v=w_pXQU5q1Vo)

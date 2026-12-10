@@ -9,14 +9,18 @@ swept: 2026-07-19
 
 # Bossa Nova (João Gilberto)
 
-**What makes it the genre:** samba's percussion section compressed onto **one nylon-string guitar**, under cool-jazz harmony, played *quietly*. Born late-1950s Rio — João Gilberto invented the guitar style (classical fingerstyle technique + tamborim rhythm), Jobim supplied the songbook, Getz/Gilberto (1964) took it worldwide. The identity is intimacy: soft dynamics, close mics, straight 8ths, and a two-bar sway built on **anticipation** — nothing is loud, nothing is swung, everything breathes.
+- **What makes it the genre:** samba's percussion section compressed onto **one nylon-string guitar**, under cool-jazz harmony, played *quietly*.
+- Born late-1950s Rio — João Gilberto invented the guitar style (classical fingerstyle technique + tamborim rhythm), Jobim supplied the songbook, Getz/Gilberto (1964) took it worldwide.
+- The identity is intimacy: soft dynamics, close mics, straight 8ths, and a two-bar sway built on **anticipation** — nothing is loud, nothing is swung, everything breathes.
 
 ## The pillars
 
 ### 1. Guitar — the whole engine (rhythm + cadence)
 - **Two jobs, one hand:** thumb = bass root/5th as ringing half notes on beats **1 and 3** (the surdo drum); index/middle/ring = short syncopated chord stabs on the top 3–4 strings (the tamborim).
 - **Level 1, one-bar starter** (count straight 8ths, "1 & 2 & 3 & 4 &"): bass on 1 and 3 · chords on **2** and the **& of 3** — "boom **cha**, boom-boom **cha**."
-- **Level 2, the real two-bar cadence:** bar 1 chords on 2 and & of 3; bar 2's chord arrives an **8th note early** (& of 4, tied over the barline), then again on the & of 3. That anticipation is *the* bossa sway — if a take feels close-but-stiff, this push is what's missing.
+- **Level 2, the real two-bar cadence:**
+  - Bar 1 chords on 2 and & of 3; bar 2's chord arrives an **8th note early** (& of 4, tied over the barline), then again on the & of 3.
+  - That anticipation is *the* bossa sway — if a take feels close-but-stiff, this push is what's missing.
 - Feel rules: **even 8ths, never swung** · bass legato while chords stay short/damped (slight fret-hand lift for the muted "chick") · ~110–140 BPM · João never looped one pattern rigidly — small bar-to-bar variations are the style, not errors.
 - Chain: [[1 Acoustic Guitar Track|Acoustic Guitar Track]] (nylon ideally) — keep it dry and up front; [[Reverb Send Room]] only. Steel + fingers instead of nylon = the "indie bossa" hybrid, a legit lane variation.
 - **Full standalone reference for this exact pattern** (hand setup, two-bar hit list beat-by-beat, incremental practice method, root/5th upgrade, live-comping adaptation) → [[Bossa Nova Comping Pattern]], extracted from [[How to Play a Bossa Nova Guitar Rhythm]].
@@ -30,7 +34,12 @@ swept: 2026-07-19
 
 ### 3. Bass — root–fifth, invisible
 - Half notes mirroring the kick (1 and 3, occasional pickup 8th). Never busy — in João-style solo arrangements the guitar thumb *is* the bass. → [[1 Electric Bass DI Track|Electric Bass DI Track]], clean, dark top.
-- **Two distinct root-fifth treatments depending which bossa lineage the track is aiming at.** A **traditional Brazilian** feel (Getz/Gilberto's "The Girl from Ipanema") matches this section's half-note description almost exactly — mostly root-fifth per chord, but with the option to **double the root** instead of playing the fifth on some repeats, varying octave placement bar to bar rather than looping one shape. A **jazz-bossa** feel (Horace Silver's "Song for My Father") instead uses a syncopated **dotted-quarter, eighth, dotted-quarter, eighth** rhythm with a **root, fifth-fifth, root-root, fifth-fifth** note pattern — busier and more syncopated than the traditional half-note version, worth reaching for when the arrangement leans more jazz-combo than Brazilian-guitar. Full root-fifth theory and a 3-step formula for adapting the same two notes to other styles → [[Root-Fifth Bass Lines and the 3-Step Style Rhythm Formula]]. — BassBuzz, [[Bass Lines *Any Style* with Just 2 Notes (for Beginners)]]
+- **Two distinct root-fifth treatments depending which bossa lineage the track is aiming at.**
+  - A **traditional Brazilian** feel (Getz/Gilberto's "The Girl from Ipanema") matches this section's half-note description almost exactly
+  - Mostly root-fifth per chord, but with the option to **double the root** instead of playing the fifth on some repeats, varying octave placement bar to bar rather than looping one shape.
+  - A **jazz-bossa** feel (Horace Silver's "Song for My Father") instead uses a syncopated **dotted-quarter, eighth, dotted-quarter, eighth** rhythm with a **root, fifth-fifth, root-root, fifth-fifth** note pattern
+  - Busier and more syncopated than the traditional half-note version, worth reaching for when the arrangement leans more jazz-combo than Brazilian-guitar.
+  - Full root-fifth theory and a 3-step formula for adapting the same two notes to other styles → [[Root-Fifth Bass Lines and the 3-Step Style Rhythm Formula]]. — BassBuzz, [[Bass Lines *Any Style* with Just 2 Notes (for Beginners)]]
 
 ### 4. Keys — Jobim's answers
 - Sparse piano comping in the same syncopation as the guitar stabs, **answering** the guitar rather than doubling it; small two/three-note voicings high on the keys → [[1 Acoustic Piano Track|Acoustic Piano Track]].
@@ -65,7 +74,9 @@ swept: 2026-07-19
 - **B section adds:** A6 · a movable dominant-7th shape (three occurrences) · a 5th-string-root m7 · a 7♭5.
 - **Right hand:** pluck only fretted notes, never strum. Thumb = one unit, three fingers = another. Pattern is `chord · chord · thumb · chord · chord · chord · thumb · chord`, opening with thumb-and-chord together.
 - **The actual skill is pattern variation**, not the chords — the record gets progressively more complex and the goal is improvising across two or three patterns. Matches the *anticipation sway* pillar above.
-- **Bridge as motion, not a chord list:** A6 → down a step to G7 → up a fifth to Dm7 → down to B♭7 → E♭m7 → B7 → F♯m7 → down a fifth to B♭7♭5 → E♭m7 → A♭7♭5. Mostly fifths and steps — the same machinery as [[The ii-V-I]].
+- **Bridge as motion, not a chord list:**
+  - A6 → down a step to G7 → up a fifth to Dm7 → down to B♭7 → E♭m7 → B7 → F♯m7 → down a fifth to B♭7♭5 → E♭m7 → A♭7♭5.
+  - Mostly fifths and steps — the same machinery as [[The ii-V-I]].
 
 Worth noting that shapes 2→3 being one finger apart is the same derivative-fingering pedagogy [[A Modern Method for Guitar - Enrichment|Leavitt]] uses from p. 67, arrived at independently.
 
@@ -73,15 +84,23 @@ Worth noting that shapes 2→3 being one finger apart is the same derivative-fin
 
 [[How to Play a Bossa Nova Guitar Rhythm]] *(enriched 2026-08-11)* — where the Beato video above teaches Ipanema's *chords*, this one teaches **the pattern itself as its own subject**, built from zero with an incremental practice method. Full standalone reference → [[Bossa Nova Comping Pattern]].
 
-- **Bass-controlled voicing:** fret the bass note (e.g. D major 7 rooted at the 5th fret/A string) instead of using an open string, so the thumb has full independent control over the bass line — the same "bass player vs. chordal player, two separate voices" idea as Pillar 1 above.
-- **The two-bar hit list:** bass = half notes on 1 & 3 throughout; chord attacks land *with* the bass only once (bar 1 beat 1), then on beat 2, and everywhere else on offbeats — only 2 of ~6 chord attacks in the whole cycle land on the beat, with a final on-beat hit closing bar 2 on beat 4.
+- **Bass-controlled voicing:**
+  - Fret the bass note (e.g. D major 7 rooted at the 5th fret/A string) instead of using an open string, so the thumb has full independent control over the bass line
+  - The same "bass player vs. chordal player, two separate voices" idea as Pillar 1 above.
+- **The two-bar hit list:**
+  - Bass = half notes on 1 & 3 throughout
+  - Chord attacks land *with* the bass only once (bar 1 beat 1), then on beat 2, and everywhere else on offbeats
+  - Only 2 of ~6 chord attacks in the whole cycle land on the beat, with a final on-beat hit closing bar 2 on beat 4.
 - **Incremental build method:** add one chord attack at a time over a rock-steady bass rather than reading the finished pattern off a chart; isolate offbeats (skip every downbeat, compare to a ska/reggae feel) if the syncopation is the sticking point.
 - **Next level:** alternate root/5th in the bass instead of a static root, mainly worth it when sustaining one chord for a longer stretch.
 - Applied directly to **"Wave"** — see below, this closes out the "Wanted" item.
 
 ### ✅ Enriched — "Wave" (Jobim)
 
-Nate flagged [Bossa Nova Chords - Wave](https://youtube.com/shorts/BzM3G1OsGw4) (Dylan Torrance) as *"progression I want to learn"* on 2026-08-09; that 20-second short has no speech track, so no chords were ever captured from it directly. [[How to Play a Bossa Nova Guitar Rhythm]] fills the gap: it plays the comping pattern through **Wave's A section**, opening on the same fretted-bass D major 7 voicing taught in the lesson (stated to be the tune's actual opening chord, "the exact voicings" used on well-known recordings — a popular Frank Sinatra version and multiple Jobim versions are name-checked), moving through **Dm7 → G7**. Full detail → [[Bossa Nova Comping Pattern]] § *Applied — "Wave" (Jobim)*. It's a natural follow-on from Girl from Ipanema, which shares most of its shape vocabulary.
+- Nate flagged [Bossa Nova Chords - Wave](https://youtube.com/shorts/BzM3G1OsGw4) (Dylan Torrance) as *"progression I want to learn"* on 2026-08-09; that 20-second short has no speech track, so no chords were ever captured from it directly.
+- [[How to Play a Bossa Nova Guitar Rhythm]] fills the gap: it plays the comping pattern through **Wave's A section**, opening on the same fretted-bass D major 7 voicing taught in the lesson (stated to be the tune's actual opening chord, "the exact voicings" used on well-known recordings — a popular Frank Sinatra version and multiple Jobim versions are name-checked), moving through **Dm7 → G7**.
+- Full detail → [[Bossa Nova Comping Pattern]] § *Applied — "Wave" (Jobim)*.
+- It's a natural follow-on from Girl from Ipanema, which shares most of its shape vocabulary.
 
 ## Arrangement
 

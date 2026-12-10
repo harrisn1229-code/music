@@ -25,7 +25,9 @@ A genuine beginner-to-advanced shred curriculum ladder, each level explicitly bu
 - **Level 1 — alternate picking basics to a metronome**, hands synchronized, groups of 4 notes.
 - **Level 2 — same idea, explicitly contrasted against the anti-pattern of just picking as fast as possible and hoping the fretting hand keeps up** (unsynchronized "pushing" is called out directly as not a shortcut to clean speed).
 - **Level 3 — transition every 2 notes instead of 4**, less thinking time per group but "easier than it looks"; picking hand stays relaxed, minimal motion.
-- **Level 4 — sync every single picking stroke to a different note.** Named as the actual key unlock for shredding and the first real technique wall — up to this point the fretting hand could mostly "chill" while the picking hand did the work; from here everything must lock together. Worth spending real time here rather than rushing past it.
+- **Level 4 — sync every single picking stroke to a different note.**
+  - Named as the actual key unlock for shredding and the first real technique wall — up to this point the fretting hand could mostly "chill" while the picking hand did the work; from here everything must lock together.
+  - Worth spending real time here rather than rushing past it.
 - **Level 5 — clean string transitions (2-string, e.g. B→E) with the goal of the transition being inaudible** to a listener — no stuck pick, no unwanted noise at the string change.
 - **Level 6 — full 6-string ascending scale**, same clean-transition goal scaled up; minimize both picking- and fretting-hand movement, keep the fretting wrist still for consistency.
 - **Level 7 — combine mixed note values, odd time signatures, string skipping, and 4-notes-per-string phrases** — framed as recombining the existing foundation, not new material.

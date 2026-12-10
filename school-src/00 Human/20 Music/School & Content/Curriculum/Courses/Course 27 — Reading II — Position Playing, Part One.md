@@ -13,7 +13,12 @@ concepts: 0
 
 # Course 27 — Reading II — Position Playing, Part One
 
-The first half of Section Two of Leavitt's *A Modern Method for Guitar, Volume 1* — pages 60 to 99, where the open strings drop out and the hand moves up the neck: the position system itself, four of the five movable major-scale fingerings, four of the five Reading Studies, and the derivative chord sequence of Rhythm Accompaniment Part Two.
+The first half of Section Two of Leavitt's *A Modern Method for Guitar, Volume 1*: pages 60–99, where the open strings drop out and the hand moves up the neck.
+
+- The position system itself.
+- Four of the five movable major-scale fingerings.
+- Four of the five Reading Studies.
+- The derivative chord sequence of Rhythm Accompaniment Part Two.
 
 **What it assumes**
 
@@ -35,20 +40,31 @@ The first half of Section Two of Leavitt's *A Modern Method for Guitar, Volume 1
 
 ## The one rule that matters most
 
-Leavitt's own instruction for the **Reading Studies**, printed at the top of p. 64. It is a method rather than a suggestion, and it governs pp. 64–65, 74–75, 84–85 and 94–95 here — and pp. 102–103 in [[Course 28 — Reading II — Position Playing, Part Two]], which is the fifth and last of them.
+Leavitt's own instruction for the **Reading Studies**, printed at the top of p. 64. It's a method, not a suggestion.
+
+It governs pp. 64–65, 74–75, 84–85 and 94–95 here, and pp. 102–103 in [[Course 28 — Reading II — Position Playing, Part Two]] (the fifth and last).
 
 > **DO NOT PRACTICE these two pages** — just READ them, but not more than twice through in any single practice session. Do not play them on two consecutive days. Do not go back over any particular section because of a wrong note. **DO KEEP AN EVEN TEMPO** and play the proper time values.
 
-A Reading Study you have memorised is no longer a reading study. This is the one thing in the book destroyed by ordinary practice, and it is exactly the material this course exists to serve. Page 95 extends it: play the tonic chord first to set your ear, then try to *sing* the music to yourself as you play it.
+A Reading Study you have memorised is no longer a reading study. It's the one thing in the book destroyed by ordinary practice.
+
+- Page 95 extends it: play the tonic chord first to set your ear, then try to *sing* the music to yourself as you play.
 
 Everything else in the course is practice material and should be practised. The Reading Studies are not.
 
 ## How to run it
 
-- **Position is defined on p. 60**, and it is the most load-bearing page in the book. Position is the fret the **first finger** plays, written as a Roman numeral, and a position occupies four adjacent frets. Notes outside that span are reached by **finger stretch (F.S.)** — stretching the 1st or 4th finger *without shifting the hand*.
-- **F.S. has a rule, not a preference.** For a scale tone the stretch follows the fingering type — type I stretches the 1st finger, type IV the 4th. For a non-scale tone, moving upward use F.S. 1 and moving downward F.S. 4, regardless of type. Page 61 adds the exception: always move *back into* a position from a stretch, never away from it.
+- **Position is defined on p. 60**, the most load-bearing page in the book.
+  - Position = the fret the **first finger** plays, written as a Roman numeral. It occupies four adjacent frets.
+  - Notes outside that span are reached by **finger stretch (F.S.)**: stretch the 1st or 4th finger *without shifting the hand*.
+- **F.S. has a rule, not a preference.**
+  - Scale tone: the stretch follows the fingering type (type I stretches the 1st finger, type IV the 4th).
+  - Non-scale tone: moving up use F.S. 1, moving down F.S. 4, regardless of type.
+  - Page 61 exception: always move *back into* a position from a stretch, never away from it.
 - **No open strings from here on**, which is what makes every scale fingering movable — the same principle p. 45 applied to chords.
-- **The chord track is half the book.** Rhythm Accompaniment Part Two starts on p. 67 and its forms are deliberately ordered so each new shape is a preparation for the next: *"Memorize the fingering for all chord structures in the order of their appearance… Do not skip around."*
+- **The chord track is half the book.**
+  - Rhythm Accompaniment Part Two starts on p. 67; its forms are ordered so each new shape prepares the next.
+  - *"Memorize the fingering for all chord structures in the order of their appearance… Do not skip around."*
 - **The duets need a second part** — a recording, a teacher, or DAW playback of the other line. Both guitar parts are written to be studied.
 - **Section One stays in rotation.** The first position does not maintain itself while the hand is at the second, and the triplet picking types from p. 37 are used again on p. 77.
 
@@ -124,9 +140,11 @@ Everything else in the course is practice material and should be practised. The 
 
 A **performance check**, not a test page. There are no `type: school-test` pages in this course and nothing here enters the spaced-repetition drip — sight reading is a motor skill, and the drip is for facts.
 
-The check is a rep. Open the book at an unseen page at or below p. 99, play it **once, at tempo, with no practice run**, and keep an even tempo through the wrong notes rather than stopping to fix them. Pass is your own honest read of whether it held together. Nothing in the system can hear the guitar, so nothing here pretends to grade it.
+**The check is a rep.** Open the book at an unseen page at or below p. 99. Play it **once, at tempo, no practice run**, keeping an even tempo through wrong notes instead of stopping to fix them.
 
-Reading decays the way ear training does. The course closing is not a reason to stop reading — it is the point at which [[Course 28 — Reading II — Position Playing, Part Two]] takes over, finishes the volume and hands the habit over to outside material.
+**Pass** = your own honest read that it held together. Nothing here can hear the guitar, so nothing pretends to grade it.
+
+Reading decays the way ear training does. Closing the course is not a reason to stop: [[Course 28 — Reading II — Position Playing, Part Two]] takes over, finishes the volume and hands the habit to outside material.
 
 ## Related
 

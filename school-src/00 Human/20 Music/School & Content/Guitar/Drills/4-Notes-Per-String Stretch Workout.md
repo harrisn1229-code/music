@@ -15,18 +15,18 @@ music_enriched: true
 
 # 4-Notes-Per-String Stretch Workout
 
-A daily 5-minute alternate-picking lick built on a deliberately wide 4-notes-per-string fretting-hand stretch — the stretch is the point: you can't fake correct fretting-hand form and still reach the notes.
+**What it is** — a daily 5-minute alternate-picking lick on a wide 4-notes-per-string stretch.
+**Why** — you cannot fake the fretting-hand form and still reach the notes.
+**Tempo** — up to 200 BPM.
 
 ## How to run it
 
-- Support the thumb from **behind** the neck, never draped over the top — that's what makes the stretch reachable.
-- Keep the picking wrist relaxed and moving even above 200 BPM; avoid locking into a stiff full-arm motion.
-- Log the tempo you got stuck at and try to beat it next session (daily morning routine, per the source).
-- Getting stuck at a plateau here is a signal to check underlying picking technique, not just to push harder.
+1. Support the thumb from **behind** the neck, never draped over the top. That makes the stretch reachable.
+2. Keep the picking wrist relaxed and moving, even above 200 BPM. No stiff full-arm motion.
+3. Log the tempo where you got stuck; try to beat it next session (a daily morning routine in the source).
+4. A plateau means check your picking technique, not push harder.
 
-## Why `reinforces: []` is correct here
-
-Pure alternate-picking speed + fretting-hand stretch mechanics — no scale/mode/chord-tone knowledge applied.
+**Why no concepts** — alternate-picking speed plus fretting-hand stretch mechanics only.
 
 ## Related
 

@@ -19,7 +19,8 @@ tags: [yt-note, music, arrangement, energy, composition]
 
 ## Synopsis
 
-A whole-song energy-curve planning lesson, walked through against a real track: start deliberately low so there's genuine room to build, add or remove several elements simultaneously at each major boundary (rather than gradually) so transitions read as a felt jump, punctuate those moments with a crash, build toward one clear apex rather than several equal peaks, and pull the energy back down a notch after the peak before ending. Most of the underlying mechanics (tiered energy-building, crash+fill transitions, 3-changes-per-section) are already well documented elsewhere in the vault from more detailed videos — this one's distinct contribution is the whole-song-level planning frame: graphing the entire arc before/while arranging, not just building one section-to-section tier at a time.
+- A whole-song energy-curve planning lesson, walked through against a real track: start deliberately low so there's genuine room to build, add or remove several elements simultaneously at each major boundary (rather than gradually) so transitions read as a felt jump, punctuate those moments with a crash, build toward one clear apex rather than several equal peaks, and pull the energy back down a notch after the peak before ending.
+  - Most of the underlying mechanics (tiered energy-building, crash+fill transitions, 3-changes-per-section) are already well documented elsewhere in the vault from more detailed videos — this one's distinct contribution is the whole-song-level planning frame: graphing the entire arc before/while arranging, not just building one section-to-section tier at a time.
 
 ## Techniques
 

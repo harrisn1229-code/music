@@ -12,11 +12,16 @@ lesson: 1
 **Q.** Why tune a kick at all, and what's the move in a very low key?
 
 > [!question]- Answer
-> A kick on the wrong note fights the song; tuned to the root it *reinforces* the key (Latch's kick hits F every bar and establishes an F minor the track otherwise avoids). In a very low key the root is unusable — a C sub-kick flaps speakers and vanishes outside a club — so **tune it to the fifth above and let it bend**. Related: a knock kick that lives around 100 Hz with nothing at 50 leaves the low end entirely to the sub or 808.
+> A kick on the wrong note fights the song. Tuned to the root it *reinforces* the key (Latch's kick hits F every bar and establishes an F minor the track otherwise avoids).
+>
+> **Very low key:** the root is unusable (a C sub-kick flaps speakers and vanishes outside a club). **Tune it to the fifth above and let it bend.**
+>
+> Related: a knock kick around 100 Hz with nothing at 50 leaves the low end entirely to the sub or 808.
 
 ## Why it matters
 
-This is the decision that connects drum design to harmony, and it's the one most people never make. It also determines whether you *need* a separate sub layer at all.
+- This connects drum design to harmony, and most people never make the decision.
+- It also decides whether you need a separate sub layer at all.
 
 ## Drill
 

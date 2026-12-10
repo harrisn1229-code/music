@@ -18,7 +18,9 @@ tags: [yt-note, music, theory, ear-training, chord-progressions]
 
 ## Synopsis
 
-A deeper, "how it feels" companion to the presenter's song-anchor videos — rather than just pairing each scale-degree function with a memorable song, this one describes the qualitative FEELING of each function (how resolved, how tense, where it pulls) so a listener can identify a chord's function even without a matching anchor song in memory. Closes with a graded 5-progression ear-training quiz. Major key only — a minor-key follow-up is announced (companion: [[Songs to help you recognise Minor Key chord progressions]] covers the minor-key song-anchor version; this presenter also separately references a planned minor-key "how it feels" follow-up).
+- A deeper, "how it feels" companion to the presenter's song-anchor videos — rather than just pairing each scale-degree function with a memorable song, this one describes the qualitative FEELING of each function (how resolved, how tense, where it pulls) so a listener can identify a chord's function even without a matching anchor song in memory.
+  - Closes with a graded 5-progression ear-training quiz.
+  - Major key only — a minor-key follow-up is announced (companion: [[Songs to help you recognise Minor Key chord progressions]] covers the minor-key song-anchor version; this presenter also separately references a planned minor-key "how it feels" follow-up).
 
 ## Techniques
 

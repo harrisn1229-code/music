@@ -20,7 +20,8 @@ briefed: 2026-W31
 
 ## Synopsis
 
-A sample-envelope/tail-control lesson framed around hi-hats: an open hi-hat sample that's allowed to ring past the next hat hit creates an impossible sound (a real drum kit's open hat physically cuts off when the closed hat strikes), so the sampler needs to be told to choke/cut itself off, or a zero-velocity note can be inserted to silence a ringing sample early. The broader point is that tail length — milliseconds of release — is a genuine feel decision, not just a technical cleanup, and applies to bass samples too where an overhanging low-end tail is especially ugly.
+- A sample-envelope/tail-control lesson framed around hi-hats: an open hi-hat sample that's allowed to ring past the next hat hit creates an impossible sound (a real drum kit's open hat physically cuts off when the closed hat strikes), so the sampler needs to be told to choke/cut itself off, or a zero-velocity note can be inserted to silence a ringing sample early.
+  - The broader point is that tail length — milliseconds of release — is a genuine feel decision, not just a technical cleanup, and applies to bass samples too where an overhanging low-end tail is especially ugly.
 
 ## Techniques
 

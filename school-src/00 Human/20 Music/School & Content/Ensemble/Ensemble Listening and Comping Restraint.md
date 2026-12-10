@@ -8,27 +8,51 @@ music_enriched: true
 
 # Ensemble Listening and Comping Restraint
 
-Part of [[Music Theory]] — the **sideman/accompanist skillset**: what to do (and, more often, what *not* to do) while someone else is soloing. Distinct from [[Jazz Comping — Rhythmic Motif and Walking Bassline]] (a specific rhythmic comping pattern to play) and [[Solo Dynamics and Arc]] (shaping your own solo) — this note is about listening, balance, and restraint as a comper, the largely-untaught skill of *supporting* rather than *playing*.
+Part of [[Music Theory]] — the **sideman/accompanist skillset**: what to do (more often, what *not* to do) while someone else solos. The largely untaught skill of *supporting* rather than *playing*.
+
+- **Not** a comping pattern to play — see [[Jazz Comping — Rhythmic Motif and Walking Bassline]].
+- **Not** shaping your own solo — see [[Solo Dynamics and Arc]].
+- **This note** — listening, balance and restraint as a comper.
 
 ## Connect to the rhythm section, not just the changes
 
-- **A comping instrument's rhythmic connection point in a jazz context is the drummer's snare** — a piece of secondhand-but-repeated advice: "your chords have to connect with the snare drum," meaning the rhythmic placement of a comped chord should lock to what the drummer's snare is doing, not just land wherever feels natural against the harmony. *(general starting point: listen to snare comping/kicks for a chorus before you start comping, and place your first few hits directly on ones you hear.)*
-- **The bass player's equivalent connection point in a jazz feel is the hi-hat** (vs. the kick drum in a more pop/rock feel) — the same "lock to a specific drum voice" logic applied to the bass chair. Relevant when comping alongside a bassist, or when a guitarist is covering the bass role: know which drum voice the genre's groove actually organizes around before trying to "connect with the drums" in the abstract.
-- **Listen for what the soloist's intention actually is before reacting to it** — and know you don't have to follow it; you can also deliberately pull the music in another direction and see what happens. Both are valid responses; the failure mode is neither following nor contrasting, just comping on autopilot without reference to what's happening around you.
+- **Comping instrument → the drummer's snare (jazz).** "Your chords have to connect with the snare drum": place a comped chord to lock with the snare, not wherever feels natural against the harmony.
+  - *(General starting point: listen to the snare and kicks for a chorus before comping, then put your first hits on ones you hear.)*
+- **Bass → the hi-hat (jazz feel)**, versus the kick in a pop/rock feel. Same "lock to one drum voice" logic.
+  - **When it matters** — comping alongside a bassist, or a guitarist covering the bass role.
+  - **Know which drum voice the genre's groove organizes around** before trying to "connect with the drums" in the abstract.
+- **Hear the soloist's intention before reacting.** You don't have to follow it. You can also pull the music another way and see what happens.
+  - **Failure mode** — neither following nor contrasting: comping on autopilot.
 
 ## Balance and blend
 
-- **The comping-vs-soloing volume trap: guitarists who raise volume to solo often drop back to comping *louder* than their pre-solo level**, because "back to normal" doesn't recalibrate correctly by ear once you've been playing loud. Concrete fix: don't trust your ear to reset — actually check your comping volume against a reference (a recording, or asking the band) after a solo, not just by feel.
-- **Test your amp/instrument's volume taper before a gig, not during one.** An amp with a non-linear volume response (quiet through most of the dial, then a sudden jump to painfully loud within a fraction of a turn) is a real practical hazard, not just a mixing habit to fix in the moment — soundcheck specifically for where that jump happens if you don't already know your gear.
-- **Room acoustics change what "blended" means — soundcheck for it, and know how to fix it fast.** A guitar amp's low end is disproportionately easy to let bury a double bass in a room with poor bass response; a mid-focused tone with aggressively cut low end is one concrete fix. The instruction isn't "always cut lows," it's "actually listen for whether you're covering the bass player in this specific room, and adjust."
-- **Know your structural role before adjusting your sound to it.** "Make your sound blend" is generic-sounding advice on its own — the concrete version is knowing where you sit in the song's structure and the band's hierarchy at any given moment (comping under a solo vs. being the lead voice vs. trading), and adjusting tone/volume/density to that role rather than to a single fixed "good" sound.
+- **The comping-vs-soloing volume trap.** Guitarists who raise volume to solo often come back to comping *louder* than before. "Back to normal" doesn't recalibrate by ear.
+  - **Fix** — check comping volume against a reference after a solo (a recording, or ask the band).
+- **Test your volume taper before the gig, not during it.** Some amps are quiet through most of the dial, then jump to painfully loud within a fraction of a turn.
+  - **Fix** — soundcheck for where that jump happens.
+- **Room acoustics change what "blended" means. Soundcheck for it.**
+  - A guitar amp's low end easily buries a double bass in a room with poor bass response.
+  - **One fix** — a mid-focused tone with the low end cut hard.
+  - **Not "always cut lows".** Listen for whether you are covering the bass player in this room, then adjust.
+- **Know your structural role, then adjust to it.** "Make your sound blend" is vague on its own.
+  - **Concrete version** — know where you sit in the song and the band's hierarchy right now: comping under a solo, lead voice, or trading.
+  - **Adjust** tone, volume and density to that role, not to one fixed "good" sound.
 
 ## Restraint as comping, not absence of playing
 
-- **"If you don't know what to play, just don't play" is a real, underused option — not a cop-out.** It takes real discipline to reach for, because most improvisers' instinct pulls the opposite way (fill uncertainty with *something*) — but an uncertain phrase almost always reads worse than a rest. Monk and Dave Brubeck (comping behind Paul Desmond specifically, described as "barely comping") are reference points for how sparse effective comping can be while still supporting a soloist fully.
-- **Use mimicry sparsely — mostly create phrases that contrast with and develop what the other players are doing.** Continuously "parroting" a soloist's rhythm or line reads as insecure rather than supportive, and denies the soloist the contrasting space that actually helps them think. Occasional mimicry (picking up and running with a soloist's rhythmic figure, e.g. a 2-against-3) can work as a one-off device — the failure mode is doing it as a default habit, not doing it at all.
-- **Closely tracking a soloist's harmonic movement can actively work against a soloist who's deliberately playing "outside."** If a soloist is creating tension by deviating from the changes, a comper who follows that deviation note-for-note removes the tension the soloist was building — sometimes the more supportive move is to hold your own harmonic ground rather than chase theirs.
-- **Play to make the other musicians — and the overall music — sound good; leave your ego at the door.** The most bluntly-stated version of the sideman mindset: if a rhythmic or harmonic idea you're pushing isn't landing with the rest of the band, the instruction is to stop forcing it and adapt to where the band actually is, rather than continuing to impose an idea nobody else picked up.
+- **"If you don't know what to play, just don't play."** A real, underused option, not a cop-out.
+  - **Why it's hard** — most improvisers' instinct is to fill uncertainty with *something*. An uncertain phrase almost always reads worse than a rest.
+  - **References** — Monk, and Dave Brubeck comping behind Paul Desmond ("barely comping"). Sparse comping can still support a soloist fully.
+- **Use mimicry sparingly. Mostly contrast with and develop what others play.**
+  - Constant "parroting" of a soloist reads as insecure and denies them contrasting space to think.
+  - **One-off is fine** — e.g. picking up a soloist's 2-against-3 figure.
+  - **Failure mode** — mimicry as a default habit.
+- **Tracking a soloist's harmony too closely can work against them when they are playing "outside" on purpose.**
+  - Following the deviation note for note removes the tension they are building.
+  - Sometimes the supportive move is to hold your own harmonic ground.
+- **Make the other musicians, and the music, sound good. Leave your ego at the door.**
+  - **If your idea isn't landing** with the band, stop forcing it and adapt to where the band is.
+  - Don't keep imposing an idea nobody picked up.
 
 ## Related
 

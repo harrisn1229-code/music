@@ -8,7 +8,14 @@ music_enriched: true
 
 # Combining Major and Minor Pentatonic Scales
 
-**Three escalating ways to use the major and minor pentatonic scales of the same root together, as a deliberate practice ladder: free alternation with no harmonic rule, whole-scale switching tied to the chord, and blending the two scales into one hybrid scale via a single note swap per chord.** Both scales share the same tonic throughout (E major pentatonic and E minor pentatonic, not a relative-major/relative-minor pair) — a **parallel**, not relative, pentatonic relationship. Sits alongside [[Minor 6 Pentatonic Scale]] and [[Diagonal Pentatonic Blues Soloing]] in the vault's "one-note-edit unlocks the chord tones" family of pentatonic hacks, but this page's contribution is the **practice progression that gets you there** — a concrete three-stage drill order, not just the final trick.
+**What it is** — three escalating ways to use the major and minor pentatonic of the **same root** together.
+1. **Free alternation** over a static vamp, no harmonic rule.
+2. **Whole-scale switching** tied to the chord.
+3. **A hybrid scale** from one note swap per chord.
+
+**Parallel, not relative** — E major pentatonic and E minor pentatonic share the tonic E. They are not a relative pair.
+
+**Place in the vault** — with [[Minor 6 Pentatonic Scale]] and [[Diagonal Pentatonic Blues Soloing]] in the "one-note edit unlocks the chord tones" family. This note adds the **practice order** that gets you to the trick.
 
 ## Level 1 — Free alternation over a static vamp (no harmonic commitment)
 
@@ -44,7 +51,13 @@ Reuse the *same* backing track across stages so only the vocabulary changes, not
 
 ## Related
 
-[[Minor 6 Pentatonic Scale]] — the identical ♭7-to-major-6 swap this page's Level 3 uses over the IV7 chord, documented there in much greater fingering/lick depth (five paired worked licks in D minor, Albert Collins/B.B. King sourcing); the two pages describe the same mechanic from opposite entry points (a dedicated deep-dive there vs. one stage of a three-stage ladder here). · [[Diagonal Pentatonic Blues Soloing]] — a sibling one-note-edit pentatonic hack (major pentatonic's 3rd dropped a half step to unlock the ♭7 over IV7/V7, then transposed by sliding), same "edit one note, cover the chord tones" philosophy applied to a different scale degree. · [[Single-Note Pentatonic Substitutions Over Changes]] — the same one-note-per-chord-change philosophy worked over a full minor-blues progression rather than a static I7/IV7 pair. · [[Pentatonic Superimposition and Side-Slipping]] — a coarser-grained sibling family (whole unedited pentatonic scales reinterpreted or stacked against chords) rather than this page's single-note edits. · [[Blues Lead Phrasing and Touch]] — the minor-3rd-as-blue-note-against-a-major-3rd reasoning behind the Level 3 IV7 scale. · [[Blues Form and Harmony]] — the 12-bar blues progression Levels 2 and 3 are drilled over. · [[Guitar Positions]] — the five-position major/minor pentatonic mapping this page's fundamentals and 3-fret relocation trick depend on.
+- [[Minor 6 Pentatonic Scale]] — the identical ♭7-to-major-6 swap this page's Level 3 uses over the IV7 chord, documented there in much greater fingering/lick depth (five paired worked licks in D minor, Albert Collins/B.B. King sourcing); the two pages describe the same mechanic from opposite entry points (a dedicated deep-dive there vs. one stage of a three-stage ladder here).
+- [[Diagonal Pentatonic Blues Soloing]] — a sibling one-note-edit pentatonic hack (major pentatonic's 3rd dropped a half step to unlock the ♭7 over IV7/V7, then transposed by sliding), same "edit one note, cover the chord tones" philosophy applied to a different scale degree.
+- [[Single-Note Pentatonic Substitutions Over Changes]] — the same one-note-per-chord-change philosophy worked over a full minor-blues progression rather than a static I7/IV7 pair.
+- [[Pentatonic Superimposition and Side-Slipping]] — a coarser-grained sibling family (whole unedited pentatonic scales reinterpreted or stacked against chords) rather than this page's single-note edits.
+- [[Blues Lead Phrasing and Touch]] — the minor-3rd-as-blue-note-against-a-major-3rd reasoning behind the Level 3 IV7 scale.
+- [[Blues Form and Harmony]] — the 12-bar blues progression Levels 2 and 3 are drilled over.
+- [[Guitar Positions]] — the five-position major/minor pentatonic mapping this page's fundamentals and 3-fret relocation trick depend on.
 
 ## From videos
 

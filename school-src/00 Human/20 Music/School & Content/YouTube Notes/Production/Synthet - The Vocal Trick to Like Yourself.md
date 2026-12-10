@@ -20,7 +20,8 @@ briefed: 2026-W31
 
 ## Synopsis
 
-A personal, practical take on vocal self-consciousness aimed at non-professional-singer producers: stacking multiple takes of your own voice makes it easier to accept than a single exposed take, syllable/consonant sync across the stack is what separates "professional" from "sloppy" sounding doubles, harmonies help further by making it feel less like "just you" singing, and pitch/formant shifting (demoed via an AI voice-conversion sponsor tool, but the underlying idea is general) can transform a take into a different vocal character entirely. Ends on a grounded note: the goal isn't to sound like a "fantastic vocalist," it's finding a register and treatment you're comfortable with.
+- A personal, practical take on vocal self-consciousness aimed at non-professional-singer producers: stacking multiple takes of your own voice makes it easier to accept than a single exposed take, syllable/consonant sync across the stack is what separates "professional" from "sloppy" sounding doubles, harmonies help further by making it feel less like "just you" singing, and pitch/formant shifting (demoed via an AI voice-conversion sponsor tool, but the underlying idea is general) can transform a take into a different vocal character entirely.
+  - Ends on a grounded note: the goal isn't to sound like a "fantastic vocalist," it's finding a register and treatment you're comfortable with.
 
 ## Techniques
 

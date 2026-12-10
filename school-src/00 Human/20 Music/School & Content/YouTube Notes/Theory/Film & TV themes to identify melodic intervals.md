@@ -18,7 +18,9 @@ tags: [yt-note, music, theory, ear-training, intervals]
 
 ## Synopsis
 
-A third interval song-anchor set (see also [[Songs that will help you identify ascending intervals]] and [[Songs that will help you identify descending intervals]]), this time drawn entirely from film and TV themes — chosen because they tend to be widely recognized even by non-fans, and because instrumental themes isolate the interval more cleanly than song lyrics/vocal melody often do. Multiple examples given per interval throughout. Closes with a live 5-interval quiz using the Auralia app.
+- A third interval song-anchor set (see also [[Songs that will help you identify ascending intervals]] and [[Songs that will help you identify descending intervals]]), this time drawn entirely from film and TV themes — chosen because they tend to be widely recognized even by non-fans, and because instrumental themes isolate the interval more cleanly than song lyrics/vocal melody often do.
+  - Multiple examples given per interval throughout.
+  - Closes with a live 5-interval quiz using the Auralia app.
 
 ## Techniques
 

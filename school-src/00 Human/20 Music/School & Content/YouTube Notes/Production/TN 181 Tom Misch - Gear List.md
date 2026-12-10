@@ -17,7 +17,9 @@ briefed: backlog
 
 ## Synopsis
 
-A Patreon-exclusive gear-list image post accompanying Tape Notes' Tom Misch episode (TN 181) — no video/audio, just a 5-page PDF spread of studio plugins, pedals, guitars, mic and interface. Same shape as the other TN gear-list posts: one-line vendor-style "what it is" blurbs, no artist-specific settings or workflow given for any item — an inventory, not a technique breakdown. No corresponding full-episode post for TN 181 is in this queue.
+- A Patreon-exclusive gear-list image post accompanying Tape Notes' Tom Misch episode (TN 181) — no video/audio, just a 5-page PDF spread of studio plugins, pedals, guitars, mic and interface.
+  - Same shape as the other TN gear-list posts: one-line vendor-style "what it is" blurbs, no artist-specific settings or workflow given for any item — an inventory, not a technique breakdown.
+  - No corresponding full-episode post for TN 181 is in this queue.
 
 ## What's shown
 

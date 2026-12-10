@@ -15,47 +15,58 @@ music_enriched: true
 
 # Ten Daily Fretboard-Gliding Exercises
 
-Ten short daily exercises for fretting-hand strength/coordination, picking-hand speed, chord-shape stretching, sweep picking, and away-from-the-guitar rhythm counting. Progress criterion for the sequential ones: once a run can be played 3 times through without stopping, increase the tempo.
+**What it is** — ten short daily exercises: fretting strength, picking speed, chord stretches, sweep picking, and rhythm counting away from the guitar.
+**When to raise tempo** — once a run goes **3 times through without stopping**.
 
-## 1. 1-2-3-4 finger combinations (baseline)
+## How to run it
 
-The classic four-fret, one-finger-per-fret ascending/descending exercise. Trains finger strength and hand synchronization. Common mistakes: lifting fingers too high while ascending, letting open strings ring, not staying smooth/connected. Once the basic 1-2-3-4 order gets easy, vary the finger order (2-4-1-3, 3-2-4-1, 4-3-1-2, etc.) to keep it challenging.
+### 1. 1-2-3-4 combinations (baseline)
+- One finger per fret over four frets, ascending and descending. Trains strength and sync.
+- **Mistakes** — lifting fingers too high going up, letting open strings ring, not staying smooth.
+- **Next** — change the finger order: 2-4-1-3, 3-2-4-1, 4-3-1-2.
 
-## 2. Anchored-finger version of exercise 1
+### 2. Anchored 1-2-3-4
+- Same four frets, with one finger held down throughout (the ring finger is hardest) while the others move.
+- Same benefit as 1, more stretch.
 
-Same four-fret span, but anchor one finger down for the whole pattern (the ring finger is named as the hardest choice) while the others move. A harder variant of exercise 1 — same benefit, more hand stretch.
+### 3. Right-hand-only 16ths, string crossing
+- Left hand not used. One bar of 16ths on the high E string.
+- Then two groups of 16ths alternating E and B, then two alternating E and G.
+- **Catch** — it starts on an **upstroke on the downbeat**, the reverse of the usual default.
 
-## 3. Right-hand-only 16th-note string-crossing speed drill
+### 4. The "Macroclin" two-string interval pattern
+- Named after Thomas Macroclin, who is where the source met it, not necessarily the originator.
+- **High E string** — repeats the same four notes throughout.
+- **String below** — cycles a 3-2-1-4 finger order, using only fingers 1 + 3 or 2 + 4 (never both pairs).
+- **Shape** — a minor 3rd or a perfect 5th. Exact only on the B/E pair; treated loosely elsewhere.
+- A real hand-stretch exercise.
 
-Left hand not used at all. Play a full bar of 16th notes on the high E string, then two groups of 16ths alternating E and B strings, then two more groups alternating E and G strings. The catch: the pattern starts on an **upstroke on the downbeat**, the reverse of the usual downstroke-on-downbeat default — deliberately trains picking-hand speed and string-crossing independent of fretting-hand demands.
+### 5. Satriani's staircase chord drill
+- Build a "staircase" chord voicing, invert it, repeat. Works across string sets.
+- A voicing exercise, not a scale run, for musical material rather than pure shred. Credited to Joe Satriani.
 
-## 4. The "Macroclin" two-string interval pattern
+### 6. Paul Davids' maj7 arpeggio and fixed-finger reach
+- **Part 1** — form the staircase shape from 5 (a maj7 chord). Pick the notes one at a time with all fingers planted. They should sound separate, not strummed.
+- **Part 2 (much harder)** — keep the fingers planted in the chord shape, and move only the middle and ring fingers to reach the other notes. The middle finger drifts most.
 
-Named after Thomas Macroclin (source of exposure, not necessarily the exercise's originator). Two interleaved patterns at once: the high E string repeats the same four notes throughout, while the string underneath it cycles a 3-2-1-4 finger order using only fingers 1+3 or 2+4 (never both pairs together) — forming either a minor 3rd or a perfect 5th interval shape (exact interval only strictly true on the B/E string pair; treated loosely elsewhere for organizational purposes). A genuine hand-stretch exercise.
+### 7. Rhythm counting, no guitar
+- Metronome app only. Count "1-2-3-4" aloud in time.
+- Easy near 75 BPM, much harder at 50, then 30 (the metronome's floor).
+- At slow tempos count the 16ths aloud: "1-e-and-uh, 2-e-and-uh".
 
-## 5. Satriani's staircase chord-shape drill
+### 8. Sweep-picked staircase chord
+- Credited to John Petrucci's *Rock Discipline*. Sweep the staircase shapes from 5 instead of picking them one by one. See [[Sweep Picking Arpeggio Shapes]].
+- **Caution** — power the sweep from the wrist and forearm, not the shoulder.
 
-Build a "staircase"-shaped chord voicing, invert it, and repeat — a chord-shape/voicing exercise (not a scale run) credited to Joe Satriani, aimed at players who want musical/melodic material rather than pure shred technique. Works across different string sets too.
+### 9. Two-finger version of 1, as trills
+- Use two fingers at a time instead of four. Play picked, or as trills (fast hammer-on and pull-off between the two notes), like a flute trill.
 
-## 6. Paul Davids' major-7 arpeggiated chord + fixed-finger reach drill
-
-Two parts, credited to Paul Davids. Part 1: form the same "staircase" chord shape as exercise 5 (a major 7th chord), then pick the notes individually while keeping all fingers planted on their frets — notes should sound picked one at a time, not rung together like a strum (a lighter-touch analogue of sweep picking). Part 2 (much harder): keep all fingers anchored in their original chord-shape position while only the middle and ring fingers are allowed to move to reach the exercise's other notes — genuinely difficult to keep the anchored fingers, especially the middle finger, from drifting.
-
-## 7. Away-from-the-guitar rhythm counting
-
-No guitar needed — just a metronome app. Practice counting "1-2-3-4" out loud in time. Easy at faster tempos (demoed ~75 BPM); much harder as the tempo drops (demoed down to 50 BPM, then 30 BPM — the metronome's floor). At very slow tempos, count the 16th-note subdivisions between beats out loud ("1-e-and-uh, 2-e-and-uh...") to stay anchored — removes "I don't have my guitar" as an excuse to skip rhythm practice.
-
-## 8. Sweep-picked version of the Satriani staircase chord
-
-Credited to John Petrucci's *Rock Discipline*. Take the same staircase chord shapes from exercise 5, but sweep-pick through them instead of arpeggiating with individual picking — see [[Sweep Picking Arpeggio Shapes]] for the general sweep mechanic. Caution: don't tense the shoulder to power the sweep motion — it should come from the wrist/forearm, not the shoulder.
-
-## 9. Two-finger micro version of exercise 1, playable as trills
-
-A reduced version of exercise 1 using only two fingers at a time instead of all four, playable either as picked notes or as trills (rapid hammer-on/pull-off alternation between the two fretted notes) — likened to a flute player's trilling technique.
-
-## 10. Pre-playing warm-up routine
-
-Run hands under hot water to increase blood flow before playing. Massage and squeeze the fingers. Stretch fingers backward, then make a grabbing/fist motion, repeated in both directions, for all fingers — recommended 10–15 minutes total (not rushed) to properly condition the hands and reduce injury risk. Optional callus maintenance: trim excess finger-tip skin (not the nail itself) with nail clippers on all fingers that contact the strings.
+### 10. Pre-play warm-up
+1. Run hands under hot water.
+2. Massage and squeeze the fingers.
+3. Stretch fingers backwards, then make a fist; repeat both ways for every finger.
+4. Take 10–15 minutes, unhurried.
+5. Optional callus care: trim excess skin (not the nail) at the fingertips that touch strings.
 
 ## Related
 

@@ -23,7 +23,9 @@ A deep picking-technique episode: pick size/grip choices, a knuckle-scratching f
 ## What's taught
 
 - **Gear/grip note:** switched to small Jazz III-size picks over larger picks specifically to reduce getting stuck between strings; settled on a loose, natural "let the thumb fall" grip after experimenting with a tighter O-shape grip that gave inconsistent results session to session.
-- **Knuckle-scratching fix.** A real physical problem when switching to smaller picks: knuckles rubbing against upper strings during fast picking caused string noise and literal skin abrasion. Diagnosed as a **picking-hand** technique issue, not a fretting-hand one — fix is keeping the picking-hand knuckles/fingers clear of the higher strings, which also eliminated his reliance on a fretwrap for muting.
+- **Knuckle-scratching fix.**
+  - A real physical problem when switching to smaller picks: knuckles rubbing against upper strings during fast picking caused string noise and literal skin abrasion.
+  - Diagnosed as a **picking-hand** technique issue, not a fretting-hand one — fix is keeping the picking-hand knuckles/fingers clear of the higher strings, which also eliminated his reliance on a fretwrap for muting.
 - **5-step wrist-unlocking exercise progression, explicitly sequenced:**
   1. Dead-note pattern that's physically impossible to play with full-arm/elbow motion — forces wrist isolation by design.
   2. Same dead-note approach with a harder rhythmic grouping (1-2-3 repeating) layered on top.

@@ -20,7 +20,9 @@ tags: [yt-note, music, guitar, arpeggio, chord-extensions, watch-only]
 
 ## Synopsis
 
-A one-minute demo of an E minor 9th arpeggio shape — no captions, and no transcript was pulled (no Whisper in this drain pass). Per the description: the arpeggio contains root (R), minor 3rd (♭3), perfect 5th (5), minor 7th (♭7), and major 9th (9). BERNTH frames the 9th as a mildly dissonant color tone he reaches for often, especially as the top note of major/minor voicings.
+- A one-minute demo of an E minor 9th arpeggio shape — no captions, and no transcript was pulled (no Whisper in this drain pass).
+  - Per the description: the arpeggio contains root (R), minor 3rd (♭3), perfect 5th (5), minor 7th (♭7), and major 9th (9).
+  - BERNTH frames the 9th as a mildly dissonant color tone he reaches for often, especially as the top note of major/minor voicings.
 
 ## What to watch for
 

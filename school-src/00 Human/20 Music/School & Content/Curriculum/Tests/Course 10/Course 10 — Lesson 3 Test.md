@@ -105,7 +105,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 > Whatever the kick is doing, the hats do the opposite. That way something is always anchoring and something is always playing around, and the two keep swapping which is which.
 >
 > **Q3.** **Because the cycle doesn't resolve until all four bars have passed.**
-> If bar 2 varied the kick *and* the hats in the same direction, both elements would be busy at once and then both plain at once — one change the ear reads in a single bar. Inverting them means each bar has an anchor and a decoration, but a *different* one each time. The listener has to hold all four bars to hear the cycle, which is the difference between a four-bar loop and a one-bar loop played four times.
+> **Varying kick and hats the same way:** both busy at once, then both plain at once. The ear reads one change in a single bar.
+> **Inverting them:** each bar has an anchor and a decoration, a different one each time.
+> **Result:** the listener must hold all four bars to hear the cycle. That is a four-bar loop, not a one-bar loop played four times.
 > *Rubric (5):* says the inversion keeps an anchor present in every bar (2) · says the roles swap rather than both changing together (2) · says the cycle only resolves across the full four bars (1)
 >
 > **Q4.** **Sparsest Intro that works, duplicate for A, make exactly three changes. Three more for B.**
@@ -118,7 +120,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 > A swap — jingle bell to ride, toms pitched up into a new voice — is a real change to what's present. Crashes and tom fills are transitional and don't count toward the three.
 >
 > **Q7.** **Four jumping-off points instead of one clip you keep overfilling.**
-> Building one loop and thinning it later means every decision is a subtraction from something you've already fallen in love with, and the natural pull is to keep adding rather than to strip. Starting from the sparsest version and adding in fixed increments means the quiet tiers actually exist as finished material, so an arrangement has somewhere to go early on rather than starting at full density and having nowhere to build to.
+> **Build then thin:** every decision is a subtraction from something you love, and the pull is to keep adding.
+> **Start sparse and add in fixed increments:** the quiet tiers exist as finished material.
+> **Result:** the arrangement has somewhere to build to, instead of starting at full density.
 > *Rubric (5):* says you get multiple finished density levels up front (2) · says the alternative overfills a single clip (2) · notes it leaves room to build, or that subtraction later is harder than addition (1)
 >
 > **Q8.** **A group where one sample cuts another off — enable *cut itself* on the group.**

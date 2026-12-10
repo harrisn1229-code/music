@@ -19,7 +19,8 @@ briefed: backlog
 
 ## Synopsis
 
-Kenny Beats traces his breakout back to "The Cave" — a cheap ($a few hundred a month), always-available room that doubled as a hangout spot and a studio, which is what actually built his catalog and his network, not beat quality or pricing strategy. He walks through the real mechanics of that era (free, unlimited time, open door to anyone regardless of status), then moves into mindset advice: fighting through session anxiety because the reward outweighs it, what watching Lauryn Hill work in the studio taught him about simplicity and emotional content over technical complexity, how to cook up in front of an artist without stumbling and killing the room's confidence, and a hard rule for splitting credit 50/50 with collaborators to build trust and reputation over time.
+- Kenny Beats traces his breakout back to "The Cave" — a cheap ($a few hundred a month), always-available room that doubled as a hangout spot and a studio, which is what actually built his catalog and his network, not beat quality or pricing strategy.
+  - He walks through the real mechanics of that era (free, unlimited time, open door to anyone regardless of status), then moves into mindset advice: fighting through session anxiety because the reward outweighs it, what watching Lauryn Hill work in the studio taught him about simplicity and emotional content over technical complexity, how to cook up in front of an artist without stumbling and killing the room's confidence, and a hard rule for splitting credit 50/50 with collaborators to build trust and reputation over time.
 
 ## Techniques
 

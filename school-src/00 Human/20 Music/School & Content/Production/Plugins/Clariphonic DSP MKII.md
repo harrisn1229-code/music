@@ -34,7 +34,11 @@ Used in parallel (blended in) after the main EQ pass, for final polish on vocals
 
 ## Techniques
 
-- **Run LAST in a vocal chain, explicitly as a restoration move rather than a first-pass brightening decision.** "After that I'm doing a bit of Clariphonic to then make up for overall Shimmer where I might have lost it along the way" — placed after a de-ess → drive → EQ → Soothe → proximity-fix → parallel-comp → de-ess → cross-vocalist sidechain-duck stack, specifically to top up whatever top-end got dulled by everything upstream. A useful placement rule generally: treat this plugin as the corrective final stage of a busy chain, not the tone-shaping starting point. → [[EQ]], [[AIR Slot]], [[James Blake Vocal Chain]] — Mix with the Masters, [[MSM Mixing James Blake's Vocals]]
+- **Run LAST in a vocal chain, explicitly as a restoration move rather than a first-pass brightening decision.**
+  - "After that I'm doing a bit of Clariphonic to then make up for overall Shimmer where I might have lost it along the way"
+  - Placed after a de-ess → drive → EQ → Soothe → proximity-fix → parallel-comp → de-ess → cross-vocalist sidechain-duck stack, specifically to top up whatever top-end got dulled by everything upstream.
+  - A useful placement rule generally: treat this plugin as the corrective final stage of a busy chain, not the tone-shaping starting point.
+  - → [[EQ]], [[AIR Slot]], [[James Blake Vocal Chain]] — Mix with the Masters, [[MSM Mixing James Blake's Vocals]]
 
 ## Key Parameters
 

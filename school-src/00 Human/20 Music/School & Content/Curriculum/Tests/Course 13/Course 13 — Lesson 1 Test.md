@@ -115,10 +115,16 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q8.** **No attack is the amp envelope · dull is the wrong waveform · no evolution is nothing modulating**
 > *Rubric (5):* traces a missing attack to the amp envelope, and fixes it by shortening the attack time (1) · traces persistent dullness to the oscillator's waveform rather than the filter, and fixes it by choosing a richer waveform (2) · traces a static patch to having nothing modulating, and fixes it with an LFO or envelope on cutoff or wavetable position (2)
-> All three are the same diagnostic move: decide which block owns the symptom before touching a knob. A patch with no attack has an amp envelope with too long an attack time, and no amount of filter work will find the transient. A patch that stays dull however far you open the filter is telling you the oscillator never generated the harmonics you're hunting for — swap the waveform, because subtraction can't uncover what isn't there. A patch that sounds fine but lifeless has nothing modulating: the sound is identical in bar eight to bar one, so route a slow LFO or a long envelope at the timbre and it comes alive. Naming the block first is what stops you spending twenty minutes in the wrong section of the panel.
+> **Same diagnostic move:** decide which block owns the symptom before touching a knob.
+> **No attack:** the amp envelope's attack is too long. No filter work will find the transient.
+> **Dull however far the filter opens:** the oscillator never generated the harmonics. Swap the waveform; subtraction can't uncover what isn't there.
+> **Fine but lifeless:** nothing modulates, so bar eight sounds like bar one. Route a slow LFO or long envelope at the timbre.
+> **Naming the block first** saves twenty minutes in the wrong section of the panel.
 >
 > **Q9.** **Every synth becomes the same instrument with a different layout to learn**
 > *Rubric (5):* says the three-block chain is common to every subtractive synth regardless of interface (2) · says learning it once transfers to any new synth, which reduces to finding where each block is drawn (2) · notes that it also gives you a diagnostic map, so a problem points at a block rather than at the whole panel (1)
-> The practical payoff is that a new synth stops being a new subject. Open it and the only question is where the three blocks are on this particular panel and what the manufacturer chose to call them, which is a five-minute problem rather than a weekend. It's also why patch recipes stop being necessary. A recipe tells you which knobs to turn on one specific instrument; the chain tells you what you're trying to accomplish, so you can do it anywhere, including on a synth the recipe's author never used. And it converts troubleshooting from guesswork into a lookup — the symptom names the block, and the block names the handful of controls worth touching.
+> **A new synth stops being a new subject.** The only question is where the three blocks are and what the maker calls them, a five-minute problem.
+> **Recipes become unnecessary:** a recipe says which knobs to turn on one instrument; the chain says what you are trying to do, anywhere.
+> **Troubleshooting becomes a lookup:** the symptom names the block, and the block names the few controls worth touching.
 
 ## ✅ End of test

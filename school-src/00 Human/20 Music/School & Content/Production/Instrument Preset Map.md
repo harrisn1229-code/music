@@ -6,7 +6,9 @@ tags: [plugins, instruments, presets, reference]
 
 # Instrument Preset Map
 
-Where to go *inside* each instrument plugin — the go-to patches/categories per musical job, so sound selection takes 2 minutes instead of 40. Companion to the Step 1a sections in the chain notes. Rule: **browse by job, audition ≤5, commit** — preset surfing is the great time thief.
+- Where to go *inside* each instrument plugin — the go-to patches/categories per musical job, so sound selection takes 2 minutes instead of 40.
+- Companion to the Step 1a sections in the chain notes.
+- Rule: **browse by job, audition ≤5, commit** — preset surfing is the great time thief.
 
 ## [[Keyscape]] (pianos + EPs — the crown jewel)
 | Job | Patch |

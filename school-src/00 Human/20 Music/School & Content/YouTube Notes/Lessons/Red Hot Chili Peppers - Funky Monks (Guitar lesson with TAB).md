@@ -37,4 +37,7 @@ Printable tab linked in the video description: https://mymusic.st/nikolagugoski/
 - Duration: 5:17
 
 ## Note on transcript quality
-⚠️ Auto-captions on this video are effectively unusable (13 garbled words for a 5+ minute video — typical of a music-heavy/singing-and-playing lesson). The Whisper fallback couldn't run in this environment (no `ffmpeg` installed). This note is built from the video's title, description, and creator-provided chapter markers instead of a real transcript. For the actual playing technique/fingering, watch the video directly at the timestamps above.
+- ⚠️ Auto-captions on this video are effectively unusable (13 garbled words for a 5+ minute video — typical of a music-heavy/singing-and-playing lesson).
+  - The Whisper fallback couldn't run in this environment (no `ffmpeg` installed).
+  - This note is built from the video's title, description, and creator-provided chapter markers instead of a real transcript.
+  - For the actual playing technique/fingering, watch the video directly at the timestamps above.

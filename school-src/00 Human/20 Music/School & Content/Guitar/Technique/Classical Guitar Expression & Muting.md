@@ -51,4 +51,13 @@ Unwanted ringing is one of the hardest things to fully ingrain — a genuinely s
 
 ## Related
 
-[[Dynamics & Articulations]] · [[Notation]] · [[Musical Form]] · [[Backward Chaining Practice]] · [[Guitar Nail Care]] · [[Chord Melody Arranging]] · [[Fingerstyle Thumb Independence]] · [[🎵 HOAGY CARMICHAEL - Georgia on My Mind (Guitar)]] · [[Right-Hand Pinky Fingerstyle Technique]] (same channel, adjacent right-hand execution technique) · [[Guitar Strumming Patterns]] (adjacent muting technique — palm/bridge muting for pick-strummed rhythm parts, vs. fretting-hand/thumb-hop muting for fingerstyle here)
+- [[Dynamics & Articulations]]
+- [[Notation]]
+- [[Musical Form]]
+- [[Backward Chaining Practice]]
+- [[Guitar Nail Care]]
+- [[Chord Melody Arranging]]
+- [[Fingerstyle Thumb Independence]]
+- [[🎵 HOAGY CARMICHAEL - Georgia on My Mind (Guitar)]]
+- [[Right-Hand Pinky Fingerstyle Technique]] (same channel, adjacent right-hand execution technique)
+- [[Guitar Strumming Patterns]] (adjacent muting technique — palm/bridge muting for pick-strummed rhythm parts, vs. fretting-hand/thumb-hop muting for fingerstyle here)

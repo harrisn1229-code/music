@@ -12,11 +12,24 @@ lesson: 4
 **Q.** You spelled both of these correctly on paper and answered "idk" when they played. What's the training move that closes that specific gap?
 
 > [!question]- Answer
-> Drill them as **single fused gestures**, not as chains of chords to identify one at a time. A ii–V is eventually heard as one chunk. Run the progression drill sequence: play the bass notes alone and sing the degree numbers → add the chords back and name each quality out loud → **quality-swap** (change one chord's quality, hold everything else) → **position-swap** (hold the quality, move the degree) → transpose the whole thing and repeat.
+> Drill them as **single fused gestures**, not chains of chords. A ii–V is eventually heard as one chunk.
+>
+> **Sequence:**
+>
+> 1. Bass notes alone — sing the degree numbers.
+>
+> 2. Add the chords back — name each quality aloud.
+>
+> 3. **Quality-swap** — change one chord's quality, hold the rest.
+>
+> 4. **Position-swap** — hold the quality, move the degree.
+>
+> 5. Transpose the whole thing and repeat.
 
 ## Why it matters
 
-Written, heard and named are three separate skills, and right now only the first is connected. These two progressions are the highest-value pair to connect first because you already own the written half of both.
+- Written, heard and named are three separate skills; only the written one is connected so far.
+- These two progressions are the best pair to connect first, since the written half is already yours.
 
 ## Drill
 

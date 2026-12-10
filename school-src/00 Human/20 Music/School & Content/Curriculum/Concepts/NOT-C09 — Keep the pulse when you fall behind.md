@@ -12,11 +12,18 @@ lesson: 3
 **Q.** You fall behind mid-piece. What do you do, and what are the two things you never do?
 
 > [!question]- Answer
-> **Keep the pulse — thin it out and rejoin at the next downbeat.** Drop notes, thin the chord, or play only the downbeats until you catch up. **Never stop and never go back.** A wrong note is a wrong note; a stop is a failure of the skill itself, because the continuity *is* what the exercise trains. "Slow down until I can play it" is the third trap — it turns the rep into a different exercise and rehearses hesitation.
+> **Keep the pulse — thin it out and rejoin at the next downbeat.**
+>
+> Drop notes, thin the chord, or play only downbeats until you catch up.
+>
+> **Never stop. Never go back.** A wrong note is a wrong note; a stop fails the skill, because continuity is what's trained.
+>
+> Third trap: "slow down until I can play it" — it changes the exercise and rehearses hesitation.
 
 ## Why it matters
 
-It's the rule that saves a performance, and the hardest habit to build. Sight reading exists for the situation where you can't fully play what's in front of you, so dropping the tempo until everything is playable removes the exact condition being trained — and builds the stop-and-fix reflex that ends a live read when there's a band who won't wait.
+- Sight reading exists for when you can't fully play the page. Dropping tempo until it's playable removes the condition being trained.
+- It also builds the stop-and-fix reflex that ends a live read when a band won't wait.
 
 ## Drill
 

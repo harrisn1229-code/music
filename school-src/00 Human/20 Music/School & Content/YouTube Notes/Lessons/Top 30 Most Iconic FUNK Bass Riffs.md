@@ -19,7 +19,10 @@ briefed: backlog
 
 ## Synopsis
 
-A pure performance montage, not a lesson: BassBuzz's Josh plays through 30 iconic funk basslines back-to-back in just 6:24 (~13 seconds each), from Stevie Wonder and James Brown through RHCP and Vulfpeck, with essentially no spoken narration — this is an inspiration reel/repertoire showcase, the funk-specific sibling of the channel's [[First 50 Songs You Should Play on Bass]] and [[5 Beginner Bass Riffs (You Can’t F*** Up)]]. The video itself never names a song on-screen or states which riff is which; the actual song list comes from a companion Spotify playlist linked in the description ("Top 30 Funkiest Bass Riffs Playlist"), reproduced in order below, cross-checked against the two lyric fragments clean enough to identify in the captions. A second companion resource — a Noteflight score with tab/sheet music for all 30, "in order" per the description — is linked but wasn't loadable from this environment (see Source). The description also plugs a paid course (`bassbuzz.com/go/funkriffs`) and a separate no-zoom/no-cut bonus edit video (a different, unprocessed video ID) for anyone wanting to follow the hand positions directly.
+- A pure performance montage, not a lesson: BassBuzz's Josh plays through 30 iconic funk basslines back-to-back in just 6:24 (~13 seconds each), from Stevie Wonder and James Brown through RHCP and Vulfpeck, with essentially no spoken narration — this is an inspiration reel/repertoire showcase, the funk-specific sibling of the channel's [[First 50 Songs You Should Play on Bass]] and [[5 Beginner Bass Riffs (You Can’t F*** Up)]].
+  - The video itself never names a song on-screen or states which riff is which; the actual song list comes from a companion Spotify playlist linked in the description ("Top 30 Funkiest Bass Riffs Playlist"), reproduced in order below, cross-checked against the two lyric fragments clean enough to identify in the captions.
+  - A second companion resource — a Noteflight score with tab/sheet music for all 30, "in order" per the description — is linked but wasn't loadable from this environment (see Source).
+  - The description also plugs a paid course (`bassbuzz.com/go/funkriffs`) and a separate no-zoom/no-cut bonus edit video (a different, unprocessed video ID) for anyone wanting to follow the hand positions directly.
 
 ## Content — the 30 riffs
 

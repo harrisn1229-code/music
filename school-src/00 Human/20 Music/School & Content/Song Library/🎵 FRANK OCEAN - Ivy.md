@@ -36,7 +36,9 @@ swept: 2026-07-19
 > From Blonde (2016). Built around a detuned guitar riff, produced with Rostam Batmanglij and Om'Mas Keith.
 
 ## Chords
-_Chart on file: `![[Frank Ocean - Ivy - Chords.pdf]]`._ **Unverified (AI analysis) — to confirm against the chart:** an A-minor-centered loop where the bright, slightly-detuned guitar arpeggiates the changes rather than strumming block chords; the wistful pull comes from major-chord color over the minor tonic (a IV/♭VI brightness against the Am). Fill the verified Roman-numeral read here. See [[Chord Progressions]] · [[Keys]].
+- _Chart on file: `![[Frank Ocean - Ivy - Chords.pdf]]`._ **Unverified (AI analysis) — to confirm against the chart:** an A-minor-centered loop where the bright, slightly-detuned guitar arpeggiates the changes rather than strumming block chords; the wistful pull comes from major-chord color over the minor tonic (a IV/♭VI brightness against the Am).
+- Fill the verified Roman-numeral read here.
+- See [[Chord Progressions]] · [[Keys]].
 
 ## Production & Arrangement
 The blueprint of *Blonde*'s **anti-drums** aesthetic: **no drum kit at all** — the entire groove is carried by one bright, doubled, slightly **detuned/chorused electric guitar** + Frank's layered vocals. That "wrong on purpose" detune is the whole mood.

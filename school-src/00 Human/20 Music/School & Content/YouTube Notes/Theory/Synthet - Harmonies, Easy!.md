@@ -20,7 +20,8 @@ briefed: 2026-W31
 
 ## Synopsis
 
-A vocal-harmony starter lesson: thirds are the default interval for a harmony line (with sixths as the same relationship an octave apart), built by ear against a C major scale ("three white keys up"). The video's real value is the four-way taxonomy of how two melody lines can move relative to each other — parallel, similar, oblique, and contrary motion — demonstrated over the same melody so the difference is audible, plus a practical caution that parallel-thirds harmonies can clash with the underlying chord and need nudging to a 4th/5th at those points.
+- A vocal-harmony starter lesson: thirds are the default interval for a harmony line (with sixths as the same relationship an octave apart), built by ear against a C major scale ("three white keys up").
+  - The video's real value is the four-way taxonomy of how two melody lines can move relative to each other — parallel, similar, oblique, and contrary motion — demonstrated over the same melody so the difference is audible, plus a practical caution that parallel-thirds harmonies can clash with the underlying chord and need nudging to a 4th/5th at those points.
 
 ## What's taught
 

@@ -19,7 +19,9 @@ tags: [yt-note, music, production, eq, fundamentals]
 📺 [Watch on YouTube](https://www.youtube.com/watch?v=gBE9pVGVPgk)
 
 ## Synopsis
-An early (2016), beginner-level introduction to subtractive EQ using Ableton's stock EQ Three on a single sample — the oldest and most basic video in this batch. Walks through killing a problem low-end band, discovering the problem isn't fully gone, widening the band's crossover to capture the rest of it, then partially reintroducing what was cut for a musical balance. The underlying habit (widen the crossover to fully capture a problem zone before deciding how much to restore) is the one thing worth carrying forward from an otherwise very basic tutorial.
+- An early (2016), beginner-level introduction to subtractive EQ using Ableton's stock EQ Three on a single sample — the oldest and most basic video in this batch.
+  - Walks through killing a problem low-end band, discovering the problem isn't fully gone, widening the band's crossover to capture the rest of it, then partially reintroducing what was cut for a musical balance.
+  - The underlying habit (widen the crossover to fully capture a problem zone before deciding how much to restore) is the one thing worth carrying forward from an otherwise very basic tutorial.
 
 ## Techniques
 - **Kill a band completely first, then decide how much to bring back** — with EQ Three's 3-band split (low/mid/high), start by pulling a problem band's volume all the way down rather than nudging it — a full subtractive pass first makes it obvious how much of the problem that band was actually responsible for.

@@ -33,7 +33,7 @@ Harmony as it actually behaves in loop-based music: four chords that repeat, and
 - Practically: the ability to fix a stale loop on purpose, with a named move, instead of replacing the chords and hoping.
 
 > [!warning] Do Course 02 first
-> This is the largest theory strand in the school and the one that looks most immediately useful, which makes it tempting to jump to. Taking it before [[Course 02 — Chord Function]] means learning the applications of a grammar you don't have yet — every move here is described in terms of function.
+> The largest theory strand and the most tempting to jump to, but every move here is described in terms of function. Take [[Course 02 — Chord Function]] first, or you're learning applications of a grammar you don't have yet.
 
 ## The lessons
 
@@ -66,10 +66,16 @@ Harmony as it actually behaves in loop-based music: four chords that repeat, and
 
 **The material**
 - Four ways to make a loop move while the progression stays where it is.
-- **[[POP-C03 — Pedal point|A pedal point is a sustained bass note held while the chords above it change]]** — usually the tonic or the dominant. An EDM build *is* a **dominant pedal**: sitting on V, refusing to resolve, so the drop supplies the release. The technique is older than the genre by about four centuries.
-- **[[POP-C04 — Four chords with a moving bass|A moving bass does the inverse]]** — hold the chords, walk the bass through inversions. `C – G/B – Am – F` reads as far more movement than plain I–V–vi–IV contains, because **the ear takes the lowest note as the root**.
+- **[[POP-C03 — Pedal point|A pedal point is a sustained bass note held while the chords above it change]]**, usually tonic or dominant.
+  - An EDM build *is* a **dominant pedal**: sitting on V, refusing to resolve, so the drop supplies the release.
+  - The technique is about four centuries older than the genre.
+- **[[POP-C04 — Four chords with a moving bass|A moving bass does the inverse]]**: hold the chords, walk the bass through inversions.
+  - `C – G/B – Am – F` reads as far more movement than plain I–V–vi–IV contains.
+  - Why: **the ear takes the lowest note as the root**.
 - **[[POP-C05 — Reharmonizing a loop|Three harmonic fixes for a stale loop]]**: reharmonize the last bar so each pass resolves differently, insert a secondary dominant to pull harder into a chord (`Am` becomes `E7 Am`), or move the bass under static harmony.
-- **[[POP-C06 — Sus and add9 under a vocal|Sus2, sus4 and add9 voicings remove or blur the 3rd]]** — the note that decides major or minor — so a pad stops colliding with the topline and lets the vocal define the harmony. A topline landing on the **9th** adds colour without changing function: it isn't in the triad, so it floats.
+- **[[POP-C06 — Sus and add9 under a vocal|Sus2, sus4 and add9 voicings remove or blur the 3rd]]**, the note that decides major or minor.
+  - The pad stops colliding with the topline, so the vocal defines the harmony.
+  - A topline on the **9th** adds colour without changing function: it isn't in the triad, so it floats.
 
 **Concepts**
 - [[POP-C03 — Pedal point]]
@@ -88,7 +94,9 @@ Harmony as it actually behaves in loop-based music: four chords that repeat, and
 - [ ] [[The Axis Progression]] in full
 
 **The material**
-- **[[POP-C07 — The Axis family and its rotations|Four chords, four rotations, and whichever one the loop starts and returns to is heard as home.]]** I–V–vi–IV is bright and lifting — "Let It Be", "Don't Stop Believin'". vi–IV–I–V is the identical pitch content reading as darker and more yearning.
+- **[[POP-C07 — The Axis family and its rotations|Four chords, four rotations; whichever the loop starts and returns to is heard as home.]]**
+  - `I – V – vi – IV`: bright and lifting ("Let It Be", "Don't Stop Believin'").
+  - `vi – IV – I – V`: identical pitch content, darker and more yearning.
 - That's a real tool, not a curiosity: a section's mood can be flipped without changing a single chord, only the point at which the bar line falls.
 - Underneath it sits [[POP-C08 — Relative-key switching|the relative major/minor relationship]] — same key signature, same seven notes, different tonal centre.
 - Which is why a chorus that moves from C to Am darkens **without any modulation machinery**. Nothing is borrowed and no note is new; only the centre of gravity moved.
@@ -109,10 +117,15 @@ Harmony as it actually behaves in loop-based music: four chords that repeat, and
 
 **The material**
 - Three modes carry most of the modal colour in pop, and each one is defined by a single note that produces a single chord.
-- **[[POP-C09 — Mixolydian ♭VII|Mixolydian gives you ♭VII]].** In C that's B♭, as in `C–B♭–F`. There's no leading tone, so it lifts and drifts rather than pulling home — it reads equally as borrowing from the parallel minor. It's a Beatles signature, alongside descending chromatic bass under a held chord.
+- **[[POP-C09 — Mixolydian ♭VII|Mixolydian gives you ♭VII]]**: in C, **B♭**, as in `C – B♭ – F`.
+  - No leading tone, so it lifts and drifts instead of pulling home.
+  - It reads equally as borrowing from the parallel minor.
+  - A Beatles signature, alongside descending chromatic bass under a held chord.
 - **[[POP-C10 — Dorian IV vs Aeolian iv|Dorian gives you a major IV]].** `Dm–G` is Dorian, because G major needs a B natural — Dorian's raised 6th. `Dm–Gm` is natural minor, with a B♭. **One note is the entire colour difference:** Dorian lifts, Aeolian stays dark.
 - **Aeolian gives you ♭VI–♭VII–i** — F–G–Am in A minor, all diatonic to natural minor. It's the cadence under a great deal of trap and film scoring.
-- Then two ways pop leaves the key. **[[POP-C11 — Chromatic mediants and pop modulation|A chromatic mediant is a chord a 3rd away with a quality the key doesn't provide]]** — in C those are **E, A, E♭ and A♭ major**. It shares a common tone and has no dominant pull, so it reads as a scene change rather than a modulation.
+- Then two ways pop leaves the key.
+  - **[[POP-C11 — Chromatic mediants and pop modulation|Chromatic mediant]]**: a chord a 3rd away with a quality the key doesn't provide. In C: **E, A, E♭, A♭ major**.
+  - It shares a common tone and has no dominant pull, so it reads as a scene change, not a modulation.
 - The **truck driver's modulation** shoves everything up a step for the last chorus, unprepared. It's a cliché because it announces itself. Subtler alternatives: shift mode instead of key, approach the new tonic through its own V, or pivot on a shared chord.
 
 **Concepts**

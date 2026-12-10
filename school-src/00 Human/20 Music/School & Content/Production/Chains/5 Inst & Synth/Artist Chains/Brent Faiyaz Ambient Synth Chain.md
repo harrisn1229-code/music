@@ -12,11 +12,14 @@ tags: [chain, keys, synth, bass, style, sampling, r&b, ambient, brent-faiyaz]
 
 # Brent Faiyaz Ambient Synth Chain
 
-**Reference/vibe:** a dark, moody, deliberately minimal ambient R&B beat built to sound like Brent Faiyaz's *Mercedes* — reverse-engineered from loner's breakdown, [how to make ambient synth beats for brent faiyaz (r&b music theory trick!?)](https://www.youtube.com/watch?v=ugup5iVzGYY). Same restraint-first ethos as [[Frank Ocean Chill Ambient Chain]] — most individual FX chains here are 2–3 stages, and the density comes from stacking many small layers rather than heavily processing any single one. The headline move is compositional, not processing: a bare two-chord loop (see [[Chord Progressions]]) carries almost the whole harmonic weight of the beat.
+- **Reference/vibe:** a dark, moody, deliberately minimal ambient R&B beat built to sound like Brent Faiyaz's *Mercedes* — reverse-engineered from loner's breakdown, [how to make ambient synth beats for brent faiyaz (r&b music theory trick!?)](https://www.youtube.com/watch?v=ugup5iVzGYY).
+- Same restraint-first ethos as [[Frank Ocean Chill Ambient Chain]] — most individual FX chains here are 2–3 stages, and the density comes from stacking many small layers rather than heavily processing any single one.
+- The headline move is compositional, not processing: a bare two-chord loop (see [[Chord Progressions]]) carries almost the whole harmonic weight of the beat.
 
 ## Chain overview
 
-A two-chord harmonic bed, doubled and textured with progressively more layers, over a drum kit built around velocity-varied hi-hats and a deliberately sparse, layered snare. The reusable core idea: **keep the harmony as simple as possible (two chords, close voice-leading for tension), then build density entirely through arrangement — doubling the chords with a different-character preset, adding texture layers one at a time, and reserving processing complexity for compositional/performance details (slides, velocity, panning) rather than deep FX chains.**
+- A two-chord harmonic bed, doubled and textured with progressively more layers, over a drum kit built around velocity-varied hi-hats and a deliberately sparse, layered snare.
+- The reusable core idea: **keep the harmony as simple as possible (two chords, close voice-leading for tension), then build density entirely through arrangement — doubling the chords with a different-character preset, adding texture layers one at a time, and reserving processing complexity for compositional/performance details (slides, velocity, panning) rather than deep FX chains.**
 
 ## 1. Chords — vi→v natural-minor loop
 

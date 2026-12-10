@@ -19,7 +19,8 @@ briefed: backlog
 
 ## Synopsis
 
-A deep session walkthrough of a Howard-featuring vocal (built on a "robot singing in a toilet" pitch-correction concept, Todd Edwards-style choppy sampling, layered tremolo, and deliberately violent effects use) followed by a genuinely reusable back half on getting vocal level right against the music — the most practical, broadly-applicable content in the video. Core message on levels: your ears lie at working volume; check on multiple real-world speakers (laptop, iPhone, headphones, car) at LOW volume, because if you have to lean in to hear the vocal, it's already too quiet for a hook-driven track.
+- A deep session walkthrough of a Howard-featuring vocal (built on a "robot singing in a toilet" pitch-correction concept, Todd Edwards-style choppy sampling, layered tremolo, and deliberately violent effects use) followed by a genuinely reusable back half on getting vocal level right against the music — the most practical, broadly-applicable content in the video.
+  - Core message on levels: your ears lie at working volume; check on multiple real-world speakers (laptop, iPhone, headphones, car) at LOW volume, because if you have to lean in to hear the vocal, it's already too quiet for a hook-driven track.
 
 ## Techniques
 
@@ -34,8 +35,12 @@ A deep session walkthrough of a Howard-featuring vocal (built on a "robot singin
 - **Route every vocal element through one shared vocal bus specifically so the entire stack can be pushed/pulled with a single fader** — the practical reason for a dedicated vocal bus beyond glue processing: one fader move rebalances the whole vocal group against the music at once, which matters a lot for the level-checking workflow below.
 - **Vocal bus processing: EQ first (bringing up presence/"airs"), then Soothe 2** — Soothe here is framed less as "resonance suppression" and more as a net gain in perceived loudness plus width plus brightness, with its frequency-focus control biased toward the bright side. → [[EQ]], [[Width and Stereo]]
 - **Automate vocal volume inversely against a filter cutoff automation — turn the vocal UP (~3 dB) as the cutoff closes down, and back off slightly as it opens** — compensates for the perceived loudness/energy loss that happens when a filter closes, keeping the vocal's presence roughly constant through a filter sweep rather than letting it seem to recede. → [[Automation]]
-- **Check vocal-to-music balance on multiple real speaker types, at LOW volume, not your main studio monitors turned up.** Explicit rotation: laptop speakers, iPhone speakers, headphones, car, all at a quiet listening level — if you find yourself leaning in or turning the whole mix up to hear the vocal clearly, the vocal itself is too low relative to the music. Turning speakers DOWN while mixing specifically helps get vocal balance right (loud monitoring flatters a buried vocal). → [[Referencing and Translation]]
-- **A quiet vocal can be a deliberate hook — but know which genre convention you're using.** Some classic hip-hop deliberately mixed the rapper quiet, either from mixing too loud or intentionally forcing the listener to turn up — a legitimate, specific choice. For hook-driven house/pop where the goal is a recognizable, singable line, the opposite applies: the vocal needs to be clearly up front so the hook lands even in bad listening conditions (a restaurant, a car) — reference points cited: "Lola's Theme," "Gypsy Woman."
+- **Check vocal-to-music balance on multiple real speaker types, at LOW volume, not your main studio monitors turned up.**
+  - Explicit rotation: laptop speakers, iPhone speakers, headphones, car, all at a quiet listening level — if you find yourself leaning in or turning the whole mix up to hear the vocal clearly, the vocal itself is too low relative to the music.
+  - Turning speakers DOWN while mixing specifically helps get vocal balance right (loud monitoring flatters a buried vocal). → [[Referencing and Translation]]
+- **A quiet vocal can be a deliberate hook — but know which genre convention you're using.**
+  - Some classic hip-hop deliberately mixed the rapper quiet, either from mixing too loud or intentionally forcing the listener to turn up — a legitimate, specific choice.
+  - For hook-driven house/pop where the goal is a recognizable, singable line, the opposite applies: the vocal needs to be clearly up front so the hook lands even in bad listening conditions (a restaurant, a car) — reference points cited: "Lola's Theme," "Gypsy Woman."
 
 ## Routed to
 

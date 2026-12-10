@@ -39,7 +39,11 @@ music_enriched: true
 
 ## Chords
 
-**Key:** B♭ minor · **Form:** minor blues (i–iv–V family, per [[Blues Form and Harmony]] § *Minor blues*: `i7 – iv7 – … – V7 – i7`, V typically staying a dominant rather than resolving to minor). The source breakdown names only the two chords it solos over directly — **B♭m7 (i)** and **E♭m7 (iv)** — matching that skeleton; a full bar-by-bar chart isn't given in the lesson, and independent listings for this tune (recorded as "Tracin' Tracy," from the *Sunday Morning* session) only confirm the same i–iv minor-blues relationship, not the complete 12-bar sequence. → [[Tonic Minor Soloing]]
+**Key** — B♭ minor
+**Form** — minor blues (i–iv–V family): `i7 – iv7 – … – V7 – i7`, with V usually staying a dominant rather than resolving to minor → [[Blues Form and Harmony]] § *Minor blues*
+**Chords soloed over** — **B♭m7 (i)** and **E♭m7 (iv)**, the only two the source breakdown names.
+**Not given** — a full bar-by-bar chart. Independent listings (recorded as "Tracin' Tracy", *Sunday Morning* session) confirm only the same i–iv relationship.
+→ [[Tonic Minor Soloing]]
 
 ## Solo breakdown (Nathan Borton's transcription)
 

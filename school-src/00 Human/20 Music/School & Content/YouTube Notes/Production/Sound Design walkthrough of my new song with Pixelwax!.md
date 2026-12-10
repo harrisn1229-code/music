@@ -19,7 +19,9 @@ tags: [yt-note, music, production, sound-design, bass, wavetable, operator, seru
 
 ## Synopsis
 
-A full-song sound-design breakdown ("Monkey Drum," with Pixelwax) covering leads, creature-voice textures, two contrasting bass layers, guitar, and stab chords. Highlights include a genuinely universal fix — faking an ADSR on any plugin lacking one via Envelope MIDI mapped to a following Utility's Gain — a parallel dry/pitched-wet Grain Delay rack, a subtle-but-real Operator 808 trick (offsetting Oscillator B's Phase for extra weight), Serum's Hyper/Dimension used Dimension-only (with a free Xfer alternative), Vocoder used as a pure character effect on a bass (not vocal morphing), and a reverb-send automation trick to keep a shimmer's tail from smearing across the whole song. Also several credited sample-pack/preset uses (Blake Scallon, Cymatics' San Holo lead) treated honestly as valid sound-design shortcuts.
+- A full-song sound-design breakdown ("Monkey Drum," with Pixelwax) covering leads, creature-voice textures, two contrasting bass layers, guitar, and stab chords.
+  - Highlights include a genuinely universal fix — faking an ADSR on any plugin lacking one via Envelope MIDI mapped to a following Utility's Gain — a parallel dry/pitched-wet Grain Delay rack, a subtle-but-real Operator 808 trick (offsetting Oscillator B's Phase for extra weight), Serum's Hyper/Dimension used Dimension-only (with a free Xfer alternative), Vocoder used as a pure character effect on a bass (not vocal morphing), and a reverb-send automation trick to keep a shimmer's tail from smearing across the whole song.
+  - Also several credited sample-pack/preset uses (Blake Scallon, Cymatics' San Holo lead) treated honestly as valid sound-design shortcuts.
 
 ## Techniques
 

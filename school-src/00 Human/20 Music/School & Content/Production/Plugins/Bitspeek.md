@@ -33,7 +33,9 @@ Used as a creative vocal effect insert, often blended in parallel with the dry v
 
 ## Techniques
 
-- **A second, more-processed layer stacked behind an AlterBoy robot-mode static backing vocal, for an "even weirder" texture.** On nonsense-syllable backing vocals already run through [[Little AlterBoy]]'s robot mode (static, one-note, "not really harmonies"), a second layer runs through Bitspeek instead, pushing the texture further into robotic/vocoder territory as a contrast layer. → [[Little AlterBoy]], [[Pitch and Formant]] — Charli XCX / A.G. Cook / Finn Keane (Tape Notes), [[TN 185 Charli XCX, A. G. Cook, Finn Keane - Full Video Episode]]
+- **A second, more-processed layer stacked behind an AlterBoy robot-mode static backing vocal, for an "even weirder" texture.**
+  - On nonsense-syllable backing vocals already run through [[Little AlterBoy]]'s robot mode (static, one-note, "not really harmonies"), a second layer runs through Bitspeek instead, pushing the texture further into robotic/vocoder territory as a contrast layer.
+  - → [[Little AlterBoy]], [[Pitch and Formant]] — Charli XCX / A.G. Cook / Finn Keane (Tape Notes), [[TN 185 Charli XCX, A. G. Cook, Finn Keane - Full Video Episode]]
 
 ## Key Parameters
 

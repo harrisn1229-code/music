@@ -34,7 +34,10 @@ Used as a corrective cleanup stage before adding intentional reverb back in.
 
 ## Techniques
 
-- **Run it on every percussion one-shot before adding character** — de-reverb a shaker/tambourine/percussion sample (own recording or a sample-pack grab) to strip room noise and space out first, then layer in whatever processing/character is actually wanted — cleaning the source first gives more control than EQ-ing around baked-in room tone; a similarly-priced Native Instruments de-reverb tool does the same job if reaching for a cheaper option — Disclosure, [First Twitch Stream Ever (Production Tutorial)](https://youtu.be/IObzp3OugtY)
+- **Run it on every percussion one-shot before adding character**
+  - De-reverb a shaker/tambourine/percussion sample (own recording or a sample-pack grab) to strip room noise and space out first, then layer in whatever processing/character is actually wanted — cleaning the source first gives more control than EQ-ing around baked-in room tone
+  - a similarly-priced Native Instruments de-reverb tool does the same job if reaching for a cheaper option
+  - — Disclosure, [First Twitch Stream Ever (Production Tutorial)](https://youtu.be/IObzp3OugtY)
 
 ## Key Parameters
 

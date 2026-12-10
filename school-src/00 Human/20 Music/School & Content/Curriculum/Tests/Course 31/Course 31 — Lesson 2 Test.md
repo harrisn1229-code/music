@@ -123,9 +123,14 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q9.** **It leaves the register above free and loses no harmony — the 5th and doubled root were the crowding**
 > *Rubric (5):* says the shell leaves the register above free for the melody or another player (2) · says the notes dropped were the ones crowding, so no harmony is lost (2) · names a second case — a second chordal instrument, or thinning a crowded mix (1)
-> The 3rd and 7th state the chord; the 5th and a doubled root state nothing and occupy the same mids the vocal needs. Playing fewer notes there is not a compromise, it is a more accurate voicing of the same chord. The same reasoning covers a second chordal instrument in the arrangement — two players both voicing five notes fight — and it covers a mix that is crowded in the mids, where cutting the keys to shells frees space without touching the harmony.
+> **3rd and 7th** state the chord. **5th and a doubled root** state nothing and take the mids the vocal needs.
+> **Fewer notes** is a more accurate voicing of the same chord, not a compromise.
+> **Same reasoning:** a second chordal instrument (two players voicing five notes fight), and a mix crowded in the mids (cut the keys to shells, harmony intact).
 >
 > **Q10.** **A substitute that keeps the guide-tone lines stepwise is a good one**
 > *Rubric (5):* states the stepwise guide-tone test (2) · says the tritone sub swaps the guide tones rather than disturbing them (2) · notes that this solves the horizontal problem before the vertical one (1)
-> Write the 3rds and 7ths of the progression as two horizontal lines and see what the candidate chord does to them. A substitute that keeps both lines moving by step or holding is doing the same voice-leading job as the chord it replaced. The tritone sub is the clean case: D♭7's 3rd is G7's 7th and its 7th is G7's 3rd, so the same two pitches are still there and the lines are untouched — the roles have swapped, not the notes. Deciding this first is faster than voicing chord by chord and it produces smoother results.
+> **Method:** write the 3rds and 7ths as two horizontal lines and see what the candidate chord does to them.
+> **Good substitute:** both lines keep moving by step or holding.
+> **Tritone sub:** D♭7's 3rd (**F**) is G7's 7th, and its 7th (**C♭ = B**) is G7's 3rd. Same two pitches, roles swapped, lines untouched.
+> **Why first:** faster than voicing chord by chord, and smoother.
 ## ✅ End of test

@@ -12,11 +12,15 @@ lesson: 1
 **Q.** In 4/4, how many beats does a dotted half get? A double-dotted half?
 
 > [!question]- Answer
-> **3 and 3½.** A dot adds half the note's own value (2 + 1 = 3). **The second dot adds half of what the first dot added** (+ ½), not half the original again.
+> **3 and 3½.**
+>
+> A dot adds half the note's own value (2 + 1 = 3).
+>
+> **The second dot adds half of what the first dot added** (+ ½), not half the original again.
 
 ## Why it matters
 
-The single dot is straightforward; the double dot is where it breaks down. Answering '3 and 4' is the classic error — it assumes the second dot repeats the first.
+- Classic error: "3 and 4", assuming the second dot repeats the first.
 
 ## Drill
 

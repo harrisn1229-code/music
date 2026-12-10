@@ -12,11 +12,13 @@ lesson: 1
 **Q.** What's the practical difference between a limiter and a compressor?
 
 > [!question]- Answer
-> **A limiter is a compressor with a very high ratio, acting as a ceiling.** Same device, extreme setting — not a different category of tool.
+> **A limiter is a compressor with a very high ratio, acting as a ceiling.**
+>
+> Same device, extreme setting — not a different category.
 
 ## Why it matters
 
-Reframing it this way makes the master-chain conversation obvious, and it connects directly to [[MIX-C01 — No limiter on the 2-bus]] — a limiter isn't a special mastering object, it's a compressor squashing so hard there's nothing left for the engineer.
+- Connects to [[MIX-C01 — No limiter on the 2-bus]]: a limiter is a compressor squashing so hard there's nothing left for the engineer.
 
 ## Drill
 

@@ -8,7 +8,11 @@ source: video-derived (see From videos)
 
 # Memorizing Jazz Standards by Harmonic Chunking
 
-Part of [[Music Theory]] → [[Jazz Harmony]]. An **analysis-first** method for internalizing a jazz standard's chord changes — memorize by grouping raw chord symbols into functional units (a form section, a cadence, a secondary ii–V) rather than memorizing a flat row of individual chord names. Complements, rather than replaces, [[Internalizing a Tune Through Repetition]]'s **repetition-first** process — that note front-loads raw play-through-and-listen repetition before any harmonic analysis; this note is the analytical scaffold that makes each repetition land faster once the chart itself is legible as a small number of chunks instead of 20+ separate chords.
+Part of [[Music Theory]] → [[Jazz Harmony]]. An **analysis-first** method for memorizing a standard's changes.
+
+- **Method** — group chord symbols into functional units (a form section, a cadence, a secondary ii–V) instead of a flat row of chord names
+- **Payoff** — 20+ separate chords become a handful of chunks, so each repetition lands faster
+- **Pairs with** — [[Internalizing a Tune Through Repetition]] (**repetition-first**: play-through-and-listen before any analysis); this note is the analytical scaffold
 
 ## Why memorize at all
 Reading a chart costs attention that would otherwise go toward playing well, and — just as importantly in a jazz context — reading means you can't watch the other musicians on the stand. Internalizing the tune frees that attention for actually interacting/reacting with the band in real time, not just executing your own part.

@@ -37,7 +37,9 @@ music_enriched: true
 > A 12-bar jazz blues in D from Wes Montgomery's 1960 album *The Incredible Jazz Guitar of Wes Montgomery*. Jack Ruch uses a short stretch of Wes's solo — all falling over the I chord (D7) or IV chord (G7) — as a worked example of transcribing → naming the harmonic device → building an original line from the same "recipe," the same method documented in full on [[Solo Analysis and Concept Extraction]]. For the tune's full jazz-blues chord progression (not just the I/IV passages analyzed here), see [[The Key To Understanding A Jazz Blues]], which cites this same recording as its jazz-blues example.
 
 ## Chords
-**Key:** D — a **12-bar jazz blues**, cited directly on [[The Key To Understanding A Jazz Blues]] as the jazz-blues example (alongside Grant Green) contrasted with a plain 1-4-5 blues. A jazz blues keeps the same 12-bar skeleton (I in bars 1-4, IV in bar 5) but plays the tonic bars as **major 7, not dominant**, and closes with a **1-6-2-5 turnaround** rather than a static or dominant-cycled tonic. Transposed to D, that standard jazz-blues form reads:
+- **Key:** D — a **12-bar jazz blues**, cited directly on [[The Key To Understanding A Jazz Blues]] as the jazz-blues example (alongside Grant Green) contrasted with a plain 1-4-5 blues.
+- A jazz blues keeps the same 12-bar skeleton (I in bars 1-4, IV in bar 5) but plays the tonic bars as **major 7, not dominant**, and closes with a **1-6-2-5 turnaround** rather than a static or dominant-cycled tonic.
+- Transposed to D, that standard jazz-blues form reads:
 
 **Dmaj7 (I)** – G7 (IV) – Dmaj7 (I) – **B7 (VI7)** – **Em7 (ii)** – **A7 (V7)** – (back to Dmaj7)
 

@@ -18,7 +18,8 @@ tags: [yt-note, music, production, gear, synthesizer, vintage]
 
 ## Synopsis
 
-A synth tech's internal tour of a Rev 1 Sequential Prophet-5 (serial #14, signed by Dave Smith) — genuine engineering history rather than a playing/programming tutorial, but the most technically detailed source in the vault on why the Prophet-5 mattered: the first microcontroller-based synth, replacing the CS-80's room of discrete analog logic with a single digital brain, plus the specific chip architecture and a Rev 1/2-vs-Rev 3 sound distinction with named examples. Closes with a genuinely useful production-philosophy point about analog imperfection as character, echoing content already captured from the same interview's longer cut ([[Rob Rosen Reveals His Ultimate Synth Collection]]).
+- A synth tech's internal tour of a Rev 1 Sequential Prophet-5 (serial #14, signed by Dave Smith) — genuine engineering history rather than a playing/programming tutorial, but the most technically detailed source in the vault on why the Prophet-5 mattered: the first microcontroller-based synth, replacing the CS-80's room of discrete analog logic with a single digital brain, plus the specific chip architecture and a Rev 1/2-vs-Rev 3 sound distinction with named examples.
+  - Closes with a genuinely useful production-philosophy point about analog imperfection as character, echoing content already captured from the same interview's longer cut ([[Rob Rosen Reveals His Ultimate Synth Collection]]).
 
 ## Techniques
 

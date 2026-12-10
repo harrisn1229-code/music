@@ -13,7 +13,9 @@ https://youtube.com/shorts/ZWL-9Wmb9sU?si=XNMKJwvw0uXGTgkz
 
 👤 [Musiah AI Piano Lessons](https://www.youtube.com/channel/UCzPtiZwz-EsraRPeHA6Pugg)  🔗 [Watch video](https://youtube.com/shorts/ZWL-9Wmb9sU?si=RHp7BM_aP-zx5Rco)
 ## Summary
-The video explains the evolution of musical notation from an 11-line staff to the modern grand staff, highlighting how these changes made sheet music easier to read. It discusses the purpose and function of ledger lines and clefs (treble and bass), clarifies common misconceptions about reading piano music, and offers tips for efficient music reading. The video also promotes AI-based piano lessons for further skill development.
+- The video explains the evolution of musical notation from an 11-line staff to the modern grand staff, highlighting how these changes made sheet music easier to read.
+  - It discusses the purpose and function of ledger lines and clefs (treble and bass), clarifies common misconceptions about reading piano music, and offers tips for efficient music reading.
+  - The video also promotes AI-based piano lessons for further skill development.
 
 ## Key points
 - Early sheet music used a single 11-line staff, with the middle C marked specially, which made reading difficult.

@@ -65,9 +65,19 @@ Famous for its **four-minute coda** — the "na-na-na" outro is longer than the 
 
 *Extracted from [[AWP — Hey Jude]] — Alan W. Pollack, "Notes On…" #14.*
 
-**Form.** His subject is not the length but the means of sustaining it: an **unusual binary form** — a fully composed, hymn-like song followed by a mantra-like jam on a four-bar loop, the two halves built from very plain material and complementing each other by contrasting in *kind*. Charted out, the section durations divide the running time into roughly **golden-mean proportions**, with the jam the longer half. The song half is the standard two-bridge model with one verse between and no intro at all; every section has different words, rare for this band. Verse 8 bars, four **through-composed** phrases with no internal repeat, plus one bar added rhetorically when a verse leads into a bridge. Bridge **11½ bars** despite surface AA phrasing — the first phrase stretched to five so its handoff mimics the verse-to-bridge lead-in, the second halving the F7 bar and tacking on a two-bar "na-na" tag that both returns to the verse and foreshadows the jam ([[ARR-C06 — Section-length conventions, and breaking them on purpose]]). Jam: 18½ repeats of a closed four-bar phrase, fading mid-repeat.
+**Form**
+- His subject is not the length but the means of sustaining it: an **unusual binary form** — a fully composed, hymn-like song followed by a mantra-like jam on a four-bar loop, the two halves built from very plain material and complementing each other by contrasting in *kind*.
+- Charted out, the section durations divide the running time into roughly **golden-mean proportions**, with the jam the longer half.
+- The song half is the standard two-bridge model with one verse between and no intro at all; every section has different words, rare for this band.
+- Verse 8 bars, four **through-composed** phrases with no internal repeat, plus one bar added rhetorically when a verse leads into a bridge.
+- Bridge **11½ bars** despite surface AA phrasing — the first phrase stretched to five so its handoff mimics the verse-to-bridge lead-in, the second halving the F7 bar and tacking on a two-bar "na-na" tag that both returns to the verse and foreshadows the jam ([[ARR-C06 — Section-length conventions, and breaking them on purpose]]).
+- Jam: 18½ repeats of a closed four-bar phrase, fading mid-repeat.
 
-**Harmony.** Purely diatonic F major in the song half — I, ii, IV, V, all root position, one chord per bar. `Verse: I – V (2 bars) – I · IV – I – V – I → I7`; the shape is closed, but the final tonic mutates into F7, **V-of-IV**, which is the entire mechanism for getting into the bridge ([[HAR-C07 — Secondary dominants]]). `Bridge: IV – ii – V – I → I7 (×2) · V7`, open at both ends over a Bach-ish walking bass. The jam is `I – ♭VII – IV – I`, a **double plagal cadence** ([[HAR-C03 — Plagal cadence]]) whose ♭VII throws the whole second half into Mixolydian ([[POP-C09 — Mixolydian ♭VII]]) — and that modal colour, more than the repetition, is the real contrast.
+**Harmony**
+- Purely diatonic F major in the song half — I, ii, IV, V, all root position, one chord per bar.
+- `Verse: I – V (2 bars) – I · IV – I – V – I → I7`; the shape is closed, but the final tonic mutates into F7, **V-of-IV**, which is the entire mechanism for getting into the bridge ([[HAR-C07 — Secondary dominants]]).
+- `Bridge: IV – ii – V – I → I7 (×2) · V7`, open at both ends over a Bach-ish walking bass.
+- The jam is `I – ♭VII – IV – I`, a **double plagal cadence** ([[HAR-C03 — Plagal cadence]]) whose ♭VII throws the whole second half into Mixolydian ([[POP-C09 — Mixolydian ♭VII]]) — and that modal colour, more than the repetition, is the real contrast.
 
 **Notable.** Every appoggiatura and escape note in the first half resolves; in the jam the na-na melody's peak F sits as an **unresolved 9th** against the E♭ chord. The orchestral doubling is layered across repeats, and **the fade begins at repeat 10 with two full minutes still to run**.
 

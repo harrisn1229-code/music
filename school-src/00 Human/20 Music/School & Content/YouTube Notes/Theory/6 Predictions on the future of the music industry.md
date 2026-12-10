@@ -22,7 +22,14 @@ An opinion/futurism piece, not a technique or theory video — six personal pred
 
 ## Techniques
 
-Not applicable — this is industry commentary, not instructional content. The six predictions, for reference: (1) record labels will become less important as artists route around them; (2) AI will replace TV/library-music composers specifically (the most commoditized, brief-driven end of composition work); (3) AI won't replace artists making personal/expressive music, because audiences value the human story behind a song, not just the audio; (4) bands will come back into cultural fashion after a long stretch of solo-artist dominance; (5) music gear will go increasingly wireless; (6) rock will become a "closed" genre — its stylistic vocabulary is now historically fixed rather than still evolving, the way jazz's did decades ago.
+- Not applicable — this is industry commentary, not instructional content.
+  - The six predictions, for reference:
+    - (1) record labels will become less important as artists route around them
+    - (2) AI will replace TV/library-music composers specifically (the most commoditized, brief-driven end of composition work)
+    - (3) AI won't replace artists making personal/expressive music, because audiences value the human story behind a song, not just the audio
+    - (4) bands will come back into cultural fashion after a long stretch of solo-artist dominance
+    - (5) music gear will go increasingly wireless
+    - (6) rock will become a "closed" genre — its stylistic vocabulary is now historically fixed rather than still evolving, the way jazz's did decades ago.
 
 ## Routed to
 

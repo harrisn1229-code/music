@@ -19,7 +19,12 @@ briefed: backlog
 
 ## Synopsis
 
-Jens Larsen takes one fixed ii–V–I in C major (Dm7 → G7 → Cmaj7) and works through an exceptionally long, systematic catalog of ways to substitute the V chord (and, further out, the whole cadence) — explicitly framed as a reference list for composing/reharmonizing a standard or for finding new soloing color, not a single "here's the trick" lesson. The video moves in three concentric rings, each further from home: (1) recolor G7 itself without changing the root — sus, harmonic-minor dominant, altered, diminished-scale dominant, whole-tone dominant; (2) replace G7 with a different chord entirely — tritone sub and its own sub-variants, the large "four minor" (borrowed-from-parallel-minor) predominant family (Fm, backdoor B♭7, ♭VI major 7, the Neapolitan D♭maj7, phrygian-dominant G7sus4♭9), and the folk-flavored "five minor" chords (Gm, B♭); and (3) a generative meta-trick — once you've already substituted G7 with an altered-scale or diminished-scale color, reharmonize it AGAIN by pulling a different chord out of that same substitute scale (e.g. from G7 altered's own scale, sub in A♭m(maj7) or Bmaj7♯5 or B♭7sus4♭9 instead of a literal G7 chord), plus combining two "four minor" chords into new hybrids (D♭maj7 + B♭7 → B♭m; D♭maj7 turned major-quality → D♭maj7♯5). Confidence: high — clean single-speaker spoken lesson over played guitar examples, captions transcribe the words cleanly even though several chord-symbol homophones are garbled (documented literally in the transcript: "trone substitution" = tritone, "for minor" = four minor / IVm, "SS chord" / "source chord" = sus chord, "Maj 7 Shar five" = maj7♯5, "dimin scale" = diminished scale, "frian" = Phrygian) — read via context, not guessed content.
+- Jens Larsen takes one fixed ii–V–I in C major (Dm7 → G7 → Cmaj7) and works through an exceptionally long, systematic catalog of ways to substitute the V chord (and, further out, the whole cadence) — explicitly framed as a reference list for composing/reharmonizing a standard or for finding new soloing color, not a single "here's the trick" lesson.
+  - The video moves in three concentric rings, each further from home:
+    - (1) recolor G7 itself without changing the root — sus, harmonic-minor dominant, altered, diminished-scale dominant, whole-tone dominant
+    - (2) replace G7 with a different chord entirely — tritone sub and its own sub-variants, the large "four minor" (borrowed-from-parallel-minor) predominant family (Fm, backdoor B♭7, ♭VI major 7, the Neapolitan D♭maj7, phrygian-dominant G7sus4♭9), and the folk-flavored "five minor" chords (Gm, B♭)
+    - (3) a generative meta-trick — once you've already substituted G7 with an altered-scale or diminished-scale color, reharmonize it AGAIN by pulling a different chord out of that same substitute scale (e.g. from G7 altered's own scale, sub in A♭m(maj7) or Bmaj7♯5 or B♭7sus4♭9 instead of a literal G7 chord), plus combining two "four minor" chords into new hybrids (D♭maj7 + B♭7 → B♭m; D♭maj7 turned major-quality → D♭maj7♯5).
+  - Confidence: high — clean single-speaker spoken lesson over played guitar examples, captions transcribe the words cleanly even though several chord-symbol homophones are garbled (documented literally in the transcript: "trone substitution" = tritone, "for minor" = four minor / IVm, "SS chord" / "source chord" = sus chord, "Maj 7 Shar five" = maj7♯5, "dimin scale" = diminished scale, "frian" = Phrygian) — read via context, not guessed content.
 
 ## What's taught
 
@@ -40,8 +45,10 @@ Jens Larsen takes one fixed ii–V–I in C major (Dm7 → G7 → Cmaj7) and wor
   - **Fm7 from C natural minor/Aeolian** — a third source scale for the same chord symbol, different color.
   - **B♭7 (backdoor dominant)** — the second-most-common four-minor chord; usually voiced with a natural 13, sourced from F melodic minor as a Lydian dominant (non-resolving dominant, so it can carry ♯11/♭5). Variant: **B♭7sus4** in place of the plain reading.
   - **A♭maj7 (♭VI)** — bossa-nova-flavored, common in pop too. Variants: **A♭maj7♭5** (spicier); **A♭maj7♯5** (from F melodic minor's minor-major color — heard as a C major triad suspended over an A♭ bass); **A♭maj7♯9♯11 chords out of C harmonic minor** (an A♭ major triad with a G major triad stacked on top — ambiguous predominant/dominant function).
-  - **D♭maj7 — the Neapolitan subdominant** — F minor (the four-minor chord) voiced with its ♭6 (D♭) in the bass; jazz treats this bass-position chord directly as D♭maj7 in the key of C. Variant: **D♭maj7♭5**. → [[Neapolitan Sixth]]
-  - **G7sus4♭9 ("Phrygian" dominant)** — from harmonic minor, played as a sus rather than a plain dominant; scale = G Phrygian, same notes as E♭ major/C natural minor. Called out as safe in most melodic contexts (only clashes if the melody carries a 9 or 3rd) and specifically good as **a pedal point for intros** for its "mysterious" quality. Variant with a natural 13, from F melodic minor. → [[Suspended Chords]]
+  - **D♭maj7 — the Neapolitan predominant** (Larsen's term: "Neapolitan subdominant") — F minor (the four-minor chord) voiced with its ♭6 (D♭) in the bass; jazz treats this bass-position chord directly as D♭maj7 in the key of C. Variant: **D♭maj7♭5**. → [[Neapolitan Sixth]]
+  - **G7sus4♭9 ("Phrygian" dominant)** — from harmonic minor, played as a sus rather than a plain dominant; scale = G Phrygian, same notes as E♭ major/C natural minor.
+    - Called out as safe in most melodic contexts (only clashes if the melody carries a 9 or 3rd) and specifically good as **a pedal point for intros** for its "mysterious" quality.
+    - Variant with a natural 13, from F melodic minor. → [[Suspended Chords]]
 - **"Five minor" chords (folk-flavored)** — the dominant played as a straight minor triad instead: **Gm**, then its relative-adjacent **B♭ major** (Gm's ♭III) — a pairing Larsen associates strongly with bossa nova. → [[Borrowed Chords]]
 
 **Ring 3 — the generative meta-trick: reharmonize an already-substituted chord again**
@@ -65,7 +72,7 @@ Jens Larsen takes one fixed ii–V–I in C major (Dm7 → G7 → Cmaj7) and wor
 - [[Altered Chords]] — G7 altered + its upper-structure-triad reading, plus the ear-training rule for telling altered/harmonic-minor/diminished dominant colors apart, added to `## From videos`.
 - [[Diminished Chords]] — the G7-from-diminished-scale color plus the shared-diminished-scale-family cross-reference (G7/B♭7/D♭7/E7), added to `## From videos`.
 - [[Suspended Chords]] — G7sus4, D♭7sus4, B♭7sus4♭9, and the Phrygian-dominant G7sus4♭9, added to `## From videos`.
-- [[Neapolitan Sixth]] — the D♭maj7 "Neapolitan subdominant" reading of borrowed F minor (plus its ♭5 and ♯5 variants), added to `## From videos`.
+- [[Neapolitan Sixth]] — the D♭maj7 Neapolitan predominant reading (Larsen: "Neapolitan subdominant") of borrowed F minor (plus its ♭5 and ♯5 variants), added to `## From videos`.
 - [[Borrowed Chords]] — the full "four minor" predominant family (Fm/Fm(maj7)/Fm6/B♭7/A♭maj7 and its variants/D♭maj7) plus the "five minor" folk chords (Gm, B♭) and the chord-combination hybrids, added to `## From videos`.
 
 ## Source

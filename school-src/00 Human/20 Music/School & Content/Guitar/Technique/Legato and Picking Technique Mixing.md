@@ -8,7 +8,16 @@ music_enriched: true
 
 # Legato and Picking Technique Mixing
 
-Part of [[Music Theory]]. Covers **why and how to combine** legato (hammer-on/pull-off), slides, alternate picking, and small economy-picking sweeps within a single line, as distinct from [[Sweep Picking Arpeggio Shapes]] (full-shape sweep-picking mechanics) and [[Blues Lead Phrasing and Touch]] (blues-specific touch vocabulary). The core idea: real playing mixes several techniques inside a two-bar line, so technique choice is really **two decisions at once** — a mechanical one (what's easiest/fastest to execute here) and a musical one (which notes should pop and which should recede). Complements [[Solo Dynamics and Arc]]'s "hammer-on/pull-off drilling → controlled dismount" point — that page covers arc-level dynamics; this page is the same legato-is-softer mechanism applied note-by-note.
+**What it is** — why and how to combine legato (hammer-on, pull-off), slides, alternate picking and small economy sweeps in one line. Part of [[Music Theory]].
+
+**The core idea** — real playing mixes techniques within a two-bar line, so technique choice is **two decisions at once**:
+- **Mechanical** — what is easiest and fastest here.
+- **Musical** — which notes pop and which recede.
+
+**Related notes**
+- [[Sweep Picking Arpeggio Shapes]] — full-shape sweep mechanics.
+- [[Blues Lead Phrasing and Touch]] — blues touch vocabulary.
+- [[Solo Dynamics and Arc]] — arc-level dynamics. This note applies the same legato-is-softer idea note by note.
 
 ## Why mix techniques
 
@@ -51,7 +60,14 @@ All three examples: ii–V–I in F, over an altered dominant (see [[The ii-V-I]
 
 ## Related
 
-[[Sweep Picking Arpeggio Shapes]] (full-shape sweep mechanics vs. this page's small connective sweeps) · [[Solo Dynamics and Arc]] (arc-level dynamics; same legato-is-softer mechanism at line level) · [[Blues Lead Phrasing and Touch]] (genre-adjacent touch/phrasing vocabulary) · [[Directional Alternate Picking System]] (Sound Guitar Lessons — a beat-locked default down/up picking rule whose slur-driven capstone exercises rely on the same "a slur skips a pluck without breaking the picking pattern" logic this page argues for musically) · [[The ii-V-I]] · [[Altered Chords]] · [[Music Theory]] · [[Song Practice]]
+- [[Sweep Picking Arpeggio Shapes]] (full-shape sweep mechanics vs. this page's small connective sweeps)
+- [[Solo Dynamics and Arc]] (arc-level dynamics; same legato-is-softer mechanism at line level)
+- [[Blues Lead Phrasing and Touch]] (genre-adjacent touch/phrasing vocabulary)
+- [[Directional Alternate Picking System]] (Sound Guitar Lessons — a beat-locked default down/up picking rule whose slur-driven capstone exercises rely on the same "a slur skips a pluck without breaking the picking pattern" logic this page argues for musically)
+- [[The ii-V-I]]
+- [[Altered Chords]]
+- [[Music Theory]]
+- [[Song Practice]]
 
 ## From videos
 

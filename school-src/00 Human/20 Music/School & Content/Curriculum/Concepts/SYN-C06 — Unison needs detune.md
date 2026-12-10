@@ -12,11 +12,16 @@ lesson: 3
 **Q.** What do unison and detune do to a sound — and what happens with unison but no detune?
 
 > [!question]- Answer
-> **Unison** stacks multiple copies of the same oscillator; **detune** spreads them slightly apart in pitch. **Unison without detune does almost nothing** — identical copies just sum louder. The thickening comes entirely from the copies beating against each other.
+> **Unison** stacks copies of the same oscillator. **Detune** spreads them slightly apart in pitch.
+>
+> **Unison without detune does almost nothing** — identical copies just sum louder.
+>
+> The thickening comes from the copies beating against each other.
 
 ## Why it matters
 
-Detune gets the credit; unison is the one doing the work. Two costs worth remembering: wide detuned voices can partially cancel in **mono**, and detune below ~150 Hz makes low end wobbly — **keep subs and 808s mono with no detune**, and layer if you want width.
+- Costs: wide detuned voices can partly cancel in **mono**; detune below ~150 Hz makes low end wobbly.
+- **Keep subs and 808s mono, no detune**; layer if you want width.
 
 ## Drill
 

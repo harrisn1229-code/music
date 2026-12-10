@@ -19,7 +19,9 @@ briefed: backlog
 
 ## Synopsis
 
-Part 2 teaches the major-triad build formula two ways: as a half-step recipe (root, +4 half steps, +3 half steps) and as a scale-degree shortcut (the 1st, 3rd, and 5th notes of the root's major scale). Defines half step / whole step first, then walks the +4+3 formula on C, G, B♭, and A to show it's root-invariant. Entirely foundational — matches what's already documented with full tables in [[Chords]].
+- Part 2 teaches the major-triad build formula two ways: as a half-step recipe (root, +4 half steps, +3 half steps) and as a scale-degree shortcut (the 1st, 3rd, and 5th notes of the root's major scale).
+  - Defines half step / whole step first, then walks the +4+3 formula on C, G, B♭, and A to show it's root-invariant.
+  - Entirely foundational — matches what's already documented with full tables in [[Chords]].
 
 ## What's taught
 

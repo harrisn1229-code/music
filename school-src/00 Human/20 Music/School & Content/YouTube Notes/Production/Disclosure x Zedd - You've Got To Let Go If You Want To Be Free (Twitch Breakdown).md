@@ -17,7 +17,9 @@ briefed: backlog
 
 # Disclosure x Zedd - You've Got To Let Go If You Want To Be Free (Twitch Breakdown)
 
-Guy breaks down the Disclosure × Zedd collab, made entirely in his template on his laptop. The most useful parts are the **enormous group-vocal chain** (Oxford Inflator for up-front richness, tune the lead but not the harmonies, Pro-DS in stereo for a group, Gem Dopamine air + a second de-esser), the **Decapitator-Punish-at-9** synth-riding trick, and a **reverse-reverb "dream keys"** sound-design move. Also good detail on suspended-harmony writing that resolves on the hook. High caption confidence.
+- Guy breaks down the Disclosure × Zedd collab, made entirely in his template on his laptop.
+  - The most useful parts are the **enormous group-vocal chain** (Oxford Inflator for up-front richness, tune the lead but not the harmonies, Pro-DS in stereo for a group, Gem Dopamine air + a second de-esser), the **Decapitator-Punish-at-9** synth-riding trick, and a **reverse-reverb "dream keys"** sound-design move.
+  - Also good detail on suspended-harmony writing that resolves on the hook. High caption confidence.
 
 ## Techniques
 - **Keyscape chords, never bounced** (Vintage Vibe EP, tremolo off, raw) filling the [[BED Slot]] with a stack of movement FX: EQ filtering up/down, **[[EchoBoy]]** delay, **[[ValhallaVintageVerb]]** reverb — constant motion in the keys. → [[1 Synth Bed Track|Synth Bed Track]] / [[1 Electric Piano Track|Electric Piano Track]].

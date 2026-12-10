@@ -158,7 +158,12 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q4.** **That B isn't finished — different isn't the target, making A better is**
 > *Rubric (5):* says a B section that's merely different has only done half the job (2) · says the target is a return that lifts, which means B has to recontextualize A (2) · gives something concrete to change, such as pushing the density, mood or harmony further in the complementary direction, or trying the other harmonic route (1)
-> The trap is that "different" is easy to verify and "makes the return land" isn't, so it's tempting to accept the first and assume the second follows. It doesn't. A B section can differ in every measurable way and still leave A sounding exactly as it did before, which means the listener has been given a detour rather than a structure. What to change depends on which direction it's under-committed in. If B is different but comparable in energy, take the density much further down so A comes back as an arrival rather than as a continuation. If the mood is close, push it properly — a loose, sparse, sadder B under a full A. If the harmony is doing nothing, switch routes: try the relative key if you used the withheld chord, or the reverse.
+> **The trap:** "different" is easy to verify and "makes the return land" isn't, so people assume the second follows. It doesn't.
+> **A B section** can differ in every measurable way and leave A sounding unchanged, a detour rather than a structure.
+> **What to change** depends on where B under-commits:
+> **Energy:** take the density much further down, so A returns as an arrival.
+> **Mood:** push it properly, e.g. a loose, sparse, sadder B under a full A.
+> **Harmony:** switch routes (relative key if you used the withheld chord, or the reverse).
 >
 > **Q5.** **Relative key guarantees the notes still fit · withheld chord guarantees the arrival is unfamiliar**
 > Both solve the same problem of new but not random, from opposite ends.
@@ -195,13 +200,21 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q16.** **Automate across the boundary, carry one element through, and strip the layers just before it**
 > *Rubric (5):* automates existing devices across both sections rather than inserting anything — filters, sends, detune, wet/dry (2) · carries one recognisable element unchanged through the boundary (2) · strips the added layers in the last bars so the payoff arrives against space (1)
-> With the riser gone the join is exposed, which is the useful state to be in — you can now hear what was actually missing. Start by making the two sections reach toward each other: automate a filter opening across the last bars of the outgoing section and closing into the new one, ride a send so the tail of one washes into the head of the other, and let a small detune or timbre move run through the boundary rather than at it. Then pick one thing — the motif, the lead sound, whatever the section is identifiable by — and let it play through untouched, so there's a thread the listener can hold. Finally, clear the added layers in the last bar or two so the new section lands against space rather than against a wall. If a riser still adds something after all three are in place, it's now icing on a join that already works.
+> **With the riser gone** the join is exposed, so you can hear what was missing. Then:
+> **1.** Make the sections reach toward each other: a filter opening across the last bars out and closing in, a send riding so the tail washes into the next head, a small detune or timbre move across the boundary.
+> **2.** Pick one element (motif or lead sound) and let it play through untouched, as a thread.
+> **3.** Clear the added layers in the last bar or two, so the new section lands against space.
+> **After all three,** a riser is only icing on a join that works.
 >
 > **Q17.** **Cut every added layer — the emptiness gives the payoff something to land against**
 > Only the most essential element carries through into the boundary. The last gesture before maximum is minimum, and the sudden reduction reads as tension release rather than as a dropout.
 >
 > **Q18.** **Muting inside a section · stripping before a drop · staggered entrances across the song**
 > *Rubric (5):* names subtraction inside a section — muting or attenuating an element, or the five-to-seven-sound referee (1) · names stripping the layers immediately before a payoff (2) · names staggered entrances and scheduled absence across the whole arrangement (1) · says all three work because contrast, not level, is what the listener perceives (1)
-> At the smallest scale it's the simplicity referee and the attenuated top end — deciding that a part is competing and removing it or getting it out of the way. In the middle it's the bars before a drop, where everything you spent the build stacking comes out at once so the payoff has somewhere to arrive. At the largest it's the shape of the whole track: entrances staggered so one idea can hold attention for minutes, and an energy curve that starts deliberately low and comes back down after its apex. What they share is that none of them is about how much is playing. Each is about the size of the difference between one moment and the next, because that difference is the only thing a listener actually perceives — which is why the reflex to add is wrong at all three scales, and why deciding what leaves is the arranging skill.
+> **Smallest scale:** the simplicity referee and attenuated top end. A part that competes is removed or moved aside.
+> **Middle:** the bars before a drop, where everything stacked in the build comes out at once so the payoff has space.
+> **Largest:** the shape of the whole track. Staggered entrances let one idea hold attention for minutes; the energy curve starts low and comes down after its apex.
+> **Shared point:** none is about how much is playing. Each is about the size of the difference between one moment and the next, the only thing a listener perceives.
+> **So:** the reflex to add is wrong at all three scales. Deciding what leaves is the arranging skill.
 
 ## ✅ End of test

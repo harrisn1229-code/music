@@ -18,7 +18,10 @@ briefed: backlog
 
 # Disclosure - How I Wrote 'Blue World' with Mac Miller Breakdown
 
-Guy tells the story of "Blue World" (Mac Miller, *Circles*) — an experimental, off-grid boom-bap beat built from a **Four Freshmen** jazz-acapella sample, written in a day with Mac at Capitol in 2016. One of his proudest, simplest beats ("five things in harmony"). Best material: **sampling what has meaning to you** (chopping a vintage vocal into a new chord pattern), the **Neve-EQ high-boost** as the go-to air move, the **gramophone intro mixed deliberately low to trick listeners into turning it up**, the **ride cymbal built from a flanger**, **~40% parallel drum compression to keep it open**, and the recurring **double-sidechain / "pick one sub" bass philosophy**. Whisper transcript (no captions) — high confidence.
+- Guy tells the story of "Blue World" (Mac Miller, *Circles*) — an experimental, off-grid boom-bap beat built from a **Four Freshmen** jazz-acapella sample, written in a day with Mac at Capitol in 2016.
+  - One of his proudest, simplest beats ("five things in harmony").
+  - Best material: **sampling what has meaning to you** (chopping a vintage vocal into a new chord pattern), the **Neve-EQ high-boost** as the go-to air move, the **gramophone intro mixed deliberately low to trick listeners into turning it up**, the **ride cymbal built from a flanger**, **~40% parallel drum compression to keep it open**, and the recurring **double-sidechain / "pick one sub" bass philosophy**.
+  - Whisper transcript (no captions) — high confidence.
 
 ## Techniques
 
@@ -28,7 +31,9 @@ Guy tells the story of "Blue World" (Mac Miller, *Circles*) — an experimental,
 - **Keep it to ~5 elements in harmony** — drums, bass, a couple of synths, and the sample; the simplicity *is* the beat. Day-one demo ≈ the final ("I really didn't touch it, just gave it a mix + a few drum fills"). → arrangement.
 
 ### Arrangement / loudness psychology
-- **Gramophone intro mixed *deliberately low* to trick listeners into cranking the volume.** A lo-fi tape/film-projector sample, all lows cut, placed very quiet ("oh it's quiet / not enough bass" → they turn it up) so the drop *slams*. Wanted the intro to feel like an old gramophone in the corner of a room. → [[Clipping and Loudness]], [[Depth and Space]].
+- **Gramophone intro mixed *deliberately low* to trick listeners into cranking the volume.**
+  - A lo-fi tape/film-projector sample, all lows cut, placed very quiet ("oh it's quiet / not enough bass" → they turn it up) so the drop *slams*.
+  - Wanted the intro to feel like an old gramophone in the corner of a room. → [[Clipping and Loudness]], [[Depth and Space]].
 - **Return to that lo-fi feeling in the post-chorus** — push the vocal's high-pass up to strip the lows and bring the tape noise back, so it feels like snapping "back to the 40s, then back to now." → [[Automation]].
 
 ### Sample-chord processing (the air chain)
@@ -41,7 +46,10 @@ Guy tells the story of "Blue World" (Mac Miller, *Circles*) — an experimental,
 
 ### Bass (subtle, 2 layers) — kept low so Mac + sample lead
 - **Ample J-bass with all sub rolled off (mid/low-mid harmonics only) + a Logic ESP square-wave sub** (octaves, plucky), overdriven, ~20 Hz roll-off. The played bass gives "feel," the ESP gives weight; Saturn tape glues them so they interact. → [[1 Digital Bass Track|Digital Bass Track]].
-- **Double-sidechain the bass + "pick one sub."** One comp on the whole signal (light, ~5 dB) + a **multiband ducking *only the sub* with kick+clap (~70 dB)**, letting the rest through. Philosophy: don't let the kick's sub and the bass's sub clash — "wasted energy you can't perceive; pick one — punchy kick *or* subby bass, sidechain the other's sub out." The sidechain also **glues** (drums pull the bass, squash the pads — "everything holding hands"). → [[Sidechaining]], [[Multiband Compression]], [[SUB Slot]].
+- **Double-sidechain the bass + "pick one sub."**
+  - One comp on the whole signal (light, ~5 dB) + a **multiband ducking *only the sub* with kick+clap (~70 dB)**, letting the rest through.
+  - Philosophy: don't let the kick's sub and the bass's sub clash — "wasted energy you can't perceive; pick one — punchy kick *or* subby bass, sidechain the other's sub out."
+  - The sidechain also **glues** (drums pull the bass, squash the pads — "everything holding hands"). → [[Sidechaining]], [[Multiband Compression]], [[SUB Slot]].
 
 ### Drums (his favorite — off-grid boom-bap)
 - **Heavily off-grid/random placement** ("looks like the Matrix — no one's on the grid"), flams, classic boom-bap. Custom kit; hats ~⅓ off the beat and claps *ahead* for swing. → [[Sampling and Sound Selection]].

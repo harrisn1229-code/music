@@ -19,7 +19,9 @@ briefed: backlog
 
 ## Synopsis
 
-Guy walks through the drum bus on a Jesse Glick remix. This reinforces, more than it expands, the drum-bus chain already extensively documented in [[3 Drums Bus|Drums Bus]] from several other Disclosure sources (API-2500 → tape/saturation → Soothe → limiter) — most of what's here confirms the same order and philosophy already captured there. The genuinely new specifics (a lighter 2:1-ratio glue variant, an explicit -8 dB peak target he calls "my go-to drum bus level," and a concrete Soothe-on-tambourine-resonance move) have been folded directly into the chain note rather than duplicated on a separate page.
+- Guy walks through the drum bus on a Jesse Glick remix.
+  - This reinforces, more than it expands, the drum-bus chain already extensively documented in [[3 Drums Bus|Drums Bus]] from several other Disclosure sources (API-2500 → tape/saturation → Soothe → limiter) — most of what's here confirms the same order and philosophy already captured there.
+  - The genuinely new specifics (a lighter 2:1-ratio glue variant, an explicit -8 dB peak target he calls "my go-to drum bus level," and a concrete Soothe-on-tambourine-resonance move) have been folded directly into the chain note rather than duplicated on a separate page.
 
 ## Techniques
 

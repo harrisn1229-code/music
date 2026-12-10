@@ -116,9 +116,14 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q8.** **The hats run at the written tempo while the backbeat runs at half of it**
 > *Rubric (5):* says the hi-hat subdivision follows the fast written tempo (2) · says the backbeat on 3 makes the groove feel half as fast (2) · says the rapper phrases against the slow backbeat while the track keeps detail and energy (1)
-> Two clocks run at once. The hi-hats subdivide the actual 140, so the track stays busy and detailed at the surface. The snare on beat 3 sets the groove's felt pulse at around 70, and that's the layer a vocalist phrases against — long enough between backbeats to fit words without rushing. A rapper gets a comfortable slow frame to sit in, and the beat still has enough activity to hold attention. Neither tempo alone would give you both.
+> **Hi-hats** subdivide the actual 140, so the surface stays busy.
+> **Snare on beat 3** sets the felt pulse at about 70, which a vocalist phrases against with room for words.
+> **Result:** a slow frame to sit in and enough activity to hold attention. Neither tempo alone gives both.
 >
 > **Q9.** **It's the kick and the bass at once — so it has to be tuned to the key**
 > *Rubric (5):* names both roles, kick and bass (2) · says it therefore carries pitch as well as impact (1) · says it must be tuned to the key, and that its note choices become part of the harmony (2)
-> A separate kick and bass split the work: the kick supplies impact and the bass supplies pitch, and the kick can be tuned loosely or not at all because nothing depends on its note. An 808 collapses both into one element, so every drum hit is also a bass note. That forces tuning to the key, because an out-of-key 808 clashes with the harmony every time the pattern plays, and it means the drum programming and the bassline are the same decision — you can't change the rhythm without changing what the low end is playing harmonically.
+> **Separate kick and bass:** the kick gives impact, the bass gives pitch, and the kick can be tuned loosely or not at all.
+> **An 808 does both:** every drum hit is also a bass note.
+> **Consequence 1:** it must be tuned to the key, or it clashes every time the pattern plays.
+> **Consequence 2:** drum programming and bassline become one decision, so changing the rhythm changes the low-end harmony.
 ## ✅ End of test

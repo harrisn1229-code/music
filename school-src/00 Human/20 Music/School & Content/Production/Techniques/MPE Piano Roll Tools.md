@@ -6,10 +6,15 @@ tags: [technique, ableton, midi, mpe, workflow]
 
 # MPE Piano Roll Tools
 
-Live's piano roll has an **MPE tab** (per-note expression lanes — Pitch Bend, Slide, Pressure) that lets you shape an individual note's pitch/timbre independently even while other notes are sounding at the same time — true polyphonic per-note control, not one shared pitch-bend lane for the whole clip. Live 12.1 added two "mini tools" inside that tab that *generate* per-note MPE data automatically instead of hand-drawing every note's curve: **Glissando** (auto pitch-glide between chord voicings) and the **MPE LFO** (an auto-generating per-note modulator). Companion to [[Expression Control]] (the Max for Live device that does per-note *randomization* on mapped Ableton parameters more generally) and [[Ableton Extensions and MIDI Tools]] (the broader productivity-shortcut family).
+- Live's piano roll has an **MPE tab** (per-note expression lanes — Pitch Bend, Slide, Pressure) that lets you shape an individual note's pitch/timbre independently even while other notes are sounding at the same time
+- True polyphonic per-note control, not one shared pitch-bend lane for the whole clip.
+- Live 12.1 added two "mini tools" inside that tab that *generate* per-note MPE data automatically instead of hand-drawing every note's curve: **Glissando** (auto pitch-glide between chord voicings) and the **MPE LFO** (an auto-generating per-note modulator).
+- Companion to [[Expression Control]] (the Max for Live device that does per-note *randomization* on mapped Ableton parameters more generally) and [[Ableton Extensions and MIDI Tools]] (the broader productivity-shortcut family).
 
 ## Glissando — auto pitch-glide between chord voicings
-- **Connects matching notes across a chord progression** — e.g. the top note of each chord automatically pitch-glides into the top note of the next chord. If the chord voicings have different note counts from one chord to the next, Glissando shows which note in the next chord each current note connects to.
+- **Connects matching notes across a chord progression**
+  - e.g. the top note of each chord automatically pitch-glides into the top note of the next chord.
+  - If the chord voicings have different note counts from one chord to the next, Glissando shows which note in the next chord each current note connects to.
 - **Timing and slope are both adjustable** — control when the glide starts relative to the chord change and how curved (vs. linear) the glide is.
 - **Use for voice-leading tension between chords** — a fast way to add glide/tension into a chord progression's top line without manually drawing pitch-bend on every note. → [[Chord]]
 
@@ -30,6 +35,15 @@ Live's piano roll has an **MPE tab** (per-note expression lanes — Pitch Bend, 
 
 ## From videos
 
-- **"Pressure glide" — portamento triggered by relative finger pressure between two notes, not a wheel or a switch — plus dual sustenuto pedals for layered textures.** Set a minimum interval threshold; any two notes played at or below that interval automatically glide between each other based on the relative pressure difference the player applies, reading as natural phrasing rather than a triggered effect. Separately: instead of one continuous (0–127) sustain pedal, running TWO independent sustenuto pedals lets each capture whatever notes are held when it engages while the keyboard stays free for new, unpedaled notes on top — a held pad plus fresh runs at once, which a single sustain pedal can't produce. → Anthony Marinelli Music (feat. Josh Mattoff), [[Osmose - Ultimate Synth Expression]]
-- **MPE controlling real analog hardware, not a software instrument** — a Haken Continuum and an Osmose driving four ARP 2600s and a Moog Modular 3C directly via a CV converter, one per-note MIDI channel per voice. Full patch template (the W/X/Y/Z signal scheme, the voltage-threshold soft-attack trick, CV-gate declicking via a lag processor, and the "different physical unit per chord note" ensemble effect) documented on its own page. → [[Expressive Controllers and CV Conversion]] — Anthony Marinelli Music (feat. Josh Mattoff), [[The future of EXPRESSIVE analog synths is HERE]]
-- **Glissando (chord-to-chord pitch glide) and the MPE LFO (auto-generating per-note modulation) — Live 12.1's new piano-roll MPE mini-tools** — full mechanics documented above: connecting matching notes across a progression, the fade envelope + Random shape, retargeting to Slide/Pressure, Wavetable's MP-tab timbre mapping, per-note random-seed auto-generation, and the extreme-range glitch trick. → [[Wavetable]] — dnksaus, [This Device Automates Each Note Separately - Live 12.1](https://www.youtube.com/watch?v=bf8Ia7ALpu8)
+- **"Pressure glide" — portamento triggered by relative finger pressure between two notes, not a wheel or a switch — plus dual sustenuto pedals for layered textures.**
+  - Set a minimum interval threshold
+  - Any two notes played at or below that interval automatically glide between each other based on the relative pressure difference the player applies, reading as natural phrasing rather than a triggered effect.
+  - Separately: instead of one continuous (0–127) sustain pedal, running TWO independent sustenuto pedals lets each capture whatever notes are held when it engages while the keyboard stays free for new, unpedaled notes on top
+  - a held pad plus fresh runs at once, which a single sustain pedal can't produce. → Anthony Marinelli Music (feat. Josh Mattoff), [[Osmose - Ultimate Synth Expression]]
+- **MPE controlling real analog hardware, not a software instrument**
+  - a Haken Continuum and an Osmose driving four ARP 2600s and a Moog Modular 3C directly via a CV converter, one per-note MIDI channel per voice.
+  - Full patch template (the W/X/Y/Z signal scheme, the voltage-threshold soft-attack trick, CV-gate declicking via a lag processor, and the "different physical unit per chord note" ensemble effect) documented on its own page.
+  - → [[Expressive Controllers and CV Conversion]] — Anthony Marinelli Music (feat. Josh Mattoff), [[The future of EXPRESSIVE analog synths is HERE]]
+- **Glissando (chord-to-chord pitch glide) and the MPE LFO (auto-generating per-note modulation) — Live 12.1's new piano-roll MPE mini-tools**
+  - Full mechanics documented above: connecting matching notes across a progression, the fade envelope + Random shape, retargeting to Slide/Pressure, Wavetable's MP-tab timbre mapping, per-note random-seed auto-generation, and the extreme-range glitch trick.
+  - → [[Wavetable]] — dnksaus, [This Device Automates Each Note Separately - Live 12.1](https://www.youtube.com/watch?v=bf8Ia7ALpu8)

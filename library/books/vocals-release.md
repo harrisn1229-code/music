@@ -6,7 +6,9 @@ shelf: classes
 class: "7"
 ---
 
-A record is judged first by its voice and last by whether it can actually be released. This book covers both ends of that road. The first part is about everything that happens to a vocal before any processing chain touches it: where the singer stands, how takes become a performance, when to tune and when to leave well alone, how to build a stack of doubles, harmonies and ad-libs, and what changes when the vocal is rapped rather than sung. The second part is about the last mile: which decisions you bake into a session before it leaves your computer, what files to send and in what state, and what has to be cleared before anyone else can hear the result.
+A record is judged first by its voice and last by whether it can actually be released. This book covers both ends of that road. The first part is about everything that happens to a vocal before any processing chain touches it: where the singer stands, how takes become a performance, when to tune and when to leave well alone, how to build a stack of doubles, harmonies and ad-libs, and what changes when the vocal is rapped rather than sung.
+
+The second part is about the last mile: which decisions you bake into a session before it leaves your computer, what files to send and in what state, and what has to be cleared before anyone else can hear the result.
 
 The two halves are connected. Comping and tuning are exactly the sort of decisions that go out permanently, so the first part feeds directly into the commit boundary in the second. Neither part assumes anything beyond a working knowledge of a DAW. You do not need the theory courses, and you do not need to have read the processing chapters on compression or EQ, though they are mentioned in passing.
 
@@ -38,11 +40,15 @@ Angling the mic slightly off-axis, rather than pointing it straight at the mouth
 
 Consistency is the real skill. A singer who moves six inches during a take produces level and tone swings that no compressor fully repairs. For a mover, back them off slightly, or accept the movement and ride the fader.
 
-Two microphones are in play in this school: the Neumann TLM 102, a large-diaphragm condenser, and the Shure SM57, a dynamic. The condenser captures more detail, air and nuance, but it is also sensitive to the room and can get harsh on loud material. The dynamic is rounder, with a more limited top end, rejects the room and handles loud delivery extremely well. The condenser suits sung leads, quiet or intimate takes and anything that wants air. The dynamic suits aggressive delivery, untreated rooms and a deliberately grittier sound. The room often decides more than the mic does: a detailed condenser in a bad room gives you a detailed bad room, which is a genuine and underrated reason to reach for the dynamic, especially on rap vocals.
+Two microphones are in play in this school: the Neumann TLM 102, a large-diaphragm condenser, and the Shure SM57, a dynamic. The condenser captures more detail, air and nuance, but it is also sensitive to the room and can get harsh on loud material. The dynamic is rounder, with a more limited top end, rejects the room and handles loud delivery extremely well.
+
+The condenser suits sung leads, quiet or intimate takes and anything that wants air. The dynamic suits aggressive delivery, untreated rooms and a deliberately grittier sound. The room often decides more than the mic does: a detailed condenser in a bad room gives you a detailed bad room, which is a genuine and underrated reason to reach for the dynamic, especially on rap vocals.
 
 ### The headphone mix
 
-Singers pitch and phrase against what they hear, so the monitor mix is part of the performance rather than a convenience. Give them enough vocal to hear their pitch, but not so much that they under-sing: too loud in the headphones and singers pull back, too quiet and they push and go sharp. A little reverb in the monitor mix helps almost everyone, since it makes singing feel easier and encourages a more confident take. Print the vocal dry and monitor it wet. Keep the low end controlled, because a bass-heavy mix makes pitch hard to hear. And ask. "More or less of yourself?" takes ten seconds and improves every take that follows. Singing with one headphone off is common, gives a pitch reference, and is fine, though you should expect a little bleed.
+Singers pitch and phrase against what they hear, so the monitor mix is part of the performance rather than a convenience. Give them enough vocal to hear their pitch, but not so much that they under-sing: too loud in the headphones and singers pull back, too quiet and they push and go sharp. A little reverb in the monitor mix helps almost everyone, since it makes singing feel easier and encourages a more confident take.
+
+Print the vocal dry and monitor it wet. Keep the low end controlled, because a bass-heavy mix makes pitch hard to hear. And ask. "More or less of yourself?" takes ten seconds and improves every take that follows. Singing with one headphone off is common, gives a pitch reference, and is fine, though you should expect a little bleed.
 
 ### Comping: phrase, not syllable
 
@@ -102,7 +108,9 @@ The rule works because the lead needs every word parseable and an ad-lib does no
 
 A real double is a second performance of the same line. Timing, pitch and tone differ naturally between the two, and that variation is the thickening. A copy is identical, so summing it with the original just makes one louder signal. Delay or pitch the copy and you get comb filtering or slapback instead of width. The deliberate exception is artificial double tracking, the Abbey Road technique of a delayed, modulated copy. It is a sound, very much a Lennon-era sound, not a substitute for a real double.
 
-So track doubles rather than faking them, asking for the same delivery rather than a new interpretation. Tighten timing on the consonants, because doubles that disagree about where a word ends sound sloppy, not wide. Tune doubles harder than the lead, since pitch disagreement between layers is far more audible than one voice being slightly off. That said, a looser, more audibly doubled character is also possible: Kevin Parker has argued that his imprecise take-to-take pitch is why the double on one Tame Impala track is heard as two voices. Both views describe the same mechanism, that pitch variation is what the ear hears as doubled; the difference is intent. Pan hard and drop the level, because a double you can consciously hear as a separate voice is too loud.
+So track doubles rather than faking them, asking for the same delivery rather than a new interpretation. Tighten timing on the consonants, because doubles that disagree about where a word ends sound sloppy, not wide. Tune doubles harder than the lead, since pitch disagreement between layers is far more audible than one voice being slightly off.
+
+That said, a looser, more audibly doubled character is also possible: Kevin Parker has argued that his imprecise take-to-take pitch is why the double on one Tame Impala track is heard as two voices. Both views describe the same mechanism, that pitch variation is what the ear hears as doubled; the difference is intent. Pan hard and drop the level, because a double you can consciously hear as a separate voice is too loud.
 
 ### Harmonies and ad-libs
 
@@ -141,7 +149,9 @@ Breath and space need care. Rap fills more of the bar than singing does, so the 
 
 ### Processing emphasis
 
-The tools are the same as for a sung vocal; the weighting differs. Rapid-fire delivery has wide level swings between syllables, so compress harder and faster: fast attack and release, threshold under the loudest outlier words, then makeup gain. The result reads as tighter and more powerful, not just quieter. Favour presence and intelligibility over beauty, since the lyric has to stay parseable over a loud beat, which usually means more upper-mid than you would give a sung vocal. De-essing matters more, because the compression that buys intelligibility also raises sibilance. A high-pass filter around 100 Hz, surgical rather than a broad sweep, removes plosives and mic pops. And pitch correction is either absent or an obvious effect; most rap has no transparent middle ground.
+The tools are the same as for a sung vocal; the weighting differs. Rapid-fire delivery has wide level swings between syllables, so compress harder and faster: fast attack and release, threshold under the loudest outlier words, then makeup gain. The result reads as tighter and more powerful, not just quieter.
+
+Favour presence and intelligibility over beauty, since the lyric has to stay parseable over a loud beat, which usually means more upper-mid than you would give a sung vocal. De-essing matters more, because the compression that buys intelligibility also raises sibilance. A high-pass filter around 100 Hz, surgical rather than a broad sweep, removes plosives and mic pops. And pitch correction is either absent or an obvious effect; most rap has no transparent middle ground.
 
 > **Try it.** Take a recorded rap verse and duplicate the track twice. Nudge one copy 15 ms late and the other 15 ms early, then play all three against the beat. Commit to one and say what the pocket you chose is doing for the verse.
 
@@ -150,7 +160,9 @@ The tools are the same as for a sung vocal; the weighting differs. Rapid-fire de
 # Handoff & Release Prep
 <!-- course: 16 -->
 
-A track leaving your computer raises three questions: which decisions get baked in, what files go out and in what state, and what has to be cleared before anyone can hear it. The stakes here differ from the rest of production. Most gaps in knowledge can be closed at leisure, but several mistakes in this part cannot be reversed afterwards: a limiter printed onto the stereo bus, or an uncleared sample on a released track. Comping and tuning from the previous part sit on the commit side of the first chapter's boundary, so this part decides how permanent they are. It is also practical in a plain way. It is the difference between handing a mixing engineer a session they can work with and one they have to undo first.
+A track leaving your computer raises three questions: which decisions get baked in, what files go out and in what state, and what has to be cleared before anyone can hear it. The stakes here differ from the rest of production. Most gaps in knowledge can be closed at leisure, but several mistakes in this part cannot be reversed afterwards: a limiter printed onto the stereo bus, or an uncleared sample on a released track.
+
+Comping and tuning from the previous part sit on the commit side of the first chapter's boundary, so this part decides how permanent they are. It is also practical in a plain way. It is the difference between handing a mixing engineer a session they can work with and one they have to undo first.
 
 ## The Commit Boundary
 <!-- lesson: 16.1 -->
@@ -188,7 +200,9 @@ With the commit decisions made, the session has to be exported in a state someon
 
 ### Nothing on the stereo bus
 
-The first rule is the expensive one: put nothing on the stereo bus (the 2-bus). No limiter, no clipper, no little bit of glue compression you would miss. Deliver peaks at roughly −6 to −3 dBFS, reached with a plain gain move rather than a processor. A brick-wall limiter that took 8 dB off your peaks has not saved you headroom. It has deleted 8 dB of information before the engineer ever sees the file, and there is no undoing it. This is the most consequential mistake in the whole handoff. A limiter is a compressor, which is why the rule reads the way it does. If you want the engineer to hear your loudness intent, send both versions, clearly labelled.
+The first rule is the expensive one: put nothing on the stereo bus (the 2-bus). No limiter, no clipper, no little bit of glue compression you would miss. Deliver peaks at roughly −6 to −3 dBFS, reached with a plain gain move rather than a processor. A brick-wall limiter that took 8 dB off your peaks has not saved you headroom.
+
+It has deleted 8 dB of information before the engineer ever sees the file, and there is no undoing it. This is the most consequential mistake in the whole handoff. A limiter is a compressor, which is why the rule reads the way it does. If you want the engineer to hear your loudness intent, send both versions, clearly labelled.
 
 ### The delivery specification
 

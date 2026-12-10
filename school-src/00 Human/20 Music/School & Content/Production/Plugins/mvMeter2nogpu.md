@@ -47,7 +47,8 @@ Used as an analysis-only tool, typically on the master bus.
 
 ## Used in my chains
 
-A **metering/reference tool** (no audio processing, no settings to dial into a chain) — the 0 VU calibration reference for the meter-sandwich/gain-staging convention used across the [[FX Chain System]]. Drop it to check that each stage sits around 0 VU / −18 dBFS average before and after coloration devices; it doesn't change the sound.
+- A **metering/reference tool** (no audio processing, no settings to dial into a chain) — the 0 VU calibration reference for the meter-sandwich/gain-staging convention used across the [[FX Chain System]].
+- Drop it to check that each stage sits around 0 VU / −18 dBFS average before and after coloration devices; it doesn't change the sound.
 
 ## Key Parameters
 

@@ -22,8 +22,12 @@ A short Sage Audio explainer on how streaming-service loudness normalization (mo
 
 ## Techniques
 
-- **Genre-split loudness target: −14 to −8 LUFS integrated is the practical range for most material, with the specific point chosen by genre.** More dynamic genres (folk, classical, jazz) sit fine around −14 LUFS; louder, denser genres (rap, pop, rock) target closer to −8 LUFS. The quieter the master, the more dynamic range survives normalization. → [[Clipping and Loudness]] (cross-references Sage Audio's tighter [[Master Chain]] pop-trap target of −9 to −7 LUFS-I, consistent with this video's "louder genres run closer to −8" guidance)
-- **Reduce true peak by up to 2 dB below 0 dBTP to protect against lossy-encoding gain changes.** Converting a WAV master to a lossy delivery format (MP3/AAC) can shift amplitude by up to 2 dB — a master peaking near 0 dBTP can clip after conversion. *(Sage Audio's number here, ~2 dB, is close to but not identical to the ~1 dB safety margin already logged on [[Clipping and Loudness]] from a different source — both point at the same lossy-conversion risk, treat 1–2 dB true-peak headroom as the practical range rather than picking one exact figure.)* → [[Clipping and Loudness]], [[Limiting]] (effect)
+- **Genre-split loudness target: −14 to −8 LUFS integrated is the practical range for most material, with the specific point chosen by genre.**
+  - More dynamic genres (folk, classical, jazz) sit fine around −14 LUFS; louder, denser genres (rap, pop, rock) target closer to −8 LUFS.
+  - The quieter the master, the more dynamic range survives normalization. → [[Clipping and Loudness]] (cross-references Sage Audio's tighter [[Master Chain]] pop-trap target of −9 to −7 LUFS-I, consistent with this video's "louder genres run closer to −8" guidance)
+- **Reduce true peak by up to 2 dB below 0 dBTP to protect against lossy-encoding gain changes.**
+  - Converting a WAV master to a lossy delivery format (MP3/AAC) can shift amplitude by up to 2 dB — a master peaking near 0 dBTP can clip after conversion.
+  - *(Sage Audio's number here, ~2 dB, is close to but not identical to the ~1 dB safety margin already logged on [[Clipping and Loudness]] from a different source — both point at the same lossy-conversion risk, treat 1–2 dB true-peak headroom as the practical range rather than picking one exact figure.)* → [[Clipping and Loudness]], [[Limiting]] (effect)
 - **A compact suggested mastering chain order:** subtractive EQ first (low-latency linear-phase mode specifically for low-frequency cuts) → light saturation for harmonic fullness → a low-level compressor or maximizer (kept subtle, more so on quieter genres) → a second EQ pass to bring up favored details, optionally with mid-side widening on the side image → limiter + LUFS meter to finish. → [[Master Chain]], [[EQ]] (effect), [[Saturation and Distortion]], [[Multiband Compression]], [[Width and Stereo]]
 
 ## Routed to

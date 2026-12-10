@@ -58,6 +58,8 @@ Front-to-back = dry/wet + predelay + darkness: hook dry with 20–40 ms predelay
 
 ## From videos
 
-- **Force a stereo-by-default sampled instrument almost fully into mono, then pan it hard to one side, specifically to carve it its own pocket in a busy mix.** A free Pianobook violin counter-melody: "I found when it was stereo it was filling too much space, and I wanted to have its own little pocket." A clean, reusable mono+hard-pan move for any wide-by-default instrument (Kontakt/sample-library strings, pads) competing for room with other melodic layers, rather than fighting the collision with EQ carving alone. → [[Sound Palette]], [[Masking and Carving]], [[Kontakt 7]], [[Frank Ocean Chill Ambient Chain]] — loner, [how to make chill ambient beats for frank ocean (sad/melodic chord technique)](https://www.youtube.com/watch?v=whI75NJcom8)
+- **Force a stereo-by-default sampled instrument almost fully into mono, then pan it hard to one side, specifically to carve it its own pocket in a busy mix.**
+  - A free Pianobook violin counter-melody: "I found when it was stereo it was filling too much space, and I wanted to have its own little pocket." A clean, reusable mono+hard-pan move for any wide-by-default instrument (Kontakt/sample-library strings, pads) competing for room with other melodic layers, rather than fighting the collision with EQ carving alone.
+  - → [[Sound Palette]], [[Masking and Carving]], [[Kontakt 7]], [[Frank Ocean Chill Ambient Chain]] — loner, [how to make chill ambient beats for frank ocean (sad/melodic chord technique)](https://www.youtube.com/watch?v=whI75NJcom8)
 
 *Companions: [[Sound Palette]] (frequency slots) · [[Masking and Carving]] (collisions) · slot pages' Mix rules (per-slot width specifics).*

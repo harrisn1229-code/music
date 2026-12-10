@@ -21,7 +21,9 @@ briefed: backlog
 
 ## Synopsis
 
-A full teardown of Selena Gomez's "Bad Liar" (opened for the first time since 2018) plus a long, unusually candid Q&A. The song is Ian's **lesson in restraint** — built on the Talking Heads "Psycho Killer" bassline (recreated in Trilian), a drone/noise bed that "sets the scene," all-Melodyne harmonies (Selena was unavailable), and a brick-wall-EQ harmonic kick. The Q&A is career gold: don't be precious, advice changes with career stage, the Mike Caren acapella-reproduction training, and "starts are the shit you flush to reach the diamonds."
+- A full teardown of Selena Gomez's "Bad Liar" (opened for the first time since 2018) plus a long, unusually candid Q&A.
+  - The song is Ian's **lesson in restraint** — built on the Talking Heads "Psycho Killer" bassline (recreated in Trilian), a drone/noise bed that "sets the scene," all-Melodyne harmonies (Selena was unavailable), and a brick-wall-EQ harmonic kick.
+  - The Q&A is career gold: don't be precious, advice changes with career stage, the Mike Caren acapella-reproduction training, and "starts are the shit you flush to reach the diamonds."
 
 ## Techniques — production
 
@@ -38,7 +40,9 @@ A full teardown of Selena Gomez's "Bad Liar" (opened for the first time since 20
 
 ## Philosophy — "the producer sets the scene"
 
-- **Establish the listener's reference, then exceed it** — inspired by the Neptunes (No Doubt): they hid **white noise** in a track and only revealed it by filtering it. "The producer establishes what's loud, what's bright, what's wide — the listener has no reference, you do — so show them 'bright,' then go brighter; 'wide,' then go wider." The root of his set-the-scene / responsible-panning thinking. → [[Width and Stereo]], [[Depth and Space]], [[Ian Kirkpatrick - SLDMML pt 1 (Tuning and Timing a Vocal)|responsible panning]]
+- **Establish the listener's reference, then exceed it** — inspired by the Neptunes (No Doubt): they hid **white noise** in a track and only revealed it by filtering it.
+  - "The producer establishes what's loud, what's bright, what's wide — the listener has no reference, you do — so show them 'bright,' then go brighter; 'wide,' then go wider."
+  - The root of his set-the-scene / responsible-panning thinking. → [[Width and Stereo]], [[Depth and Space]], [[Ian Kirkpatrick - SLDMML pt 1 (Tuning and Timing a Vocal)|responsible panning]]
 - **Restraint is the production** — "Bad Liar is a lesson in restraint"; the bass is "one bit," the drums fit on one screen. Aaron Bayshuck (Interscope) helped him **not add more** — the song had legs. → [[Arrangement and Song Form]], [[Ian Kirkpatrick - The Production Secret Behind Huge Pop Hits]]
 
 ## Philosophy — career (Q&A)

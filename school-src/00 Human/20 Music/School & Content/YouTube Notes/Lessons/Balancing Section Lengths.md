@@ -20,7 +20,10 @@ briefed: 2026-W31
 
 ## Synopsis
 
-A genre-comparison lesson on arrangement section lengths, cross-checking real tracks rather than asserting rules abstractly. House music (Valentino Khan, AC Slater, Shiba San) is shown sticking rigidly to 16-bar sections driven by DJ-mixing needs, with fills landing at the same relative points across otherwise-unrelated tracks. Pop music (Charlie Puth, Dua Lipa, Cardi B) instead holds consistent PROPORTIONS between sections (intro ~4 bars, verse/pre-chorus/chorus ~8) while the chorus itself grows longer on each repeat within a song — a "bigger dose each time" hook-delivery principle. Closes with a Billie Eilish example that deliberately breaks both conventions, framed as only reading as intentional because the listener/producer already knows the rules being violated.
+- A genre-comparison lesson on arrangement section lengths, cross-checking real tracks rather than asserting rules abstractly.
+  - House music (Valentino Khan, AC Slater, Shiba San) is shown sticking rigidly to 16-bar sections driven by DJ-mixing needs, with fills landing at the same relative points across otherwise-unrelated tracks.
+  - Pop music (Charlie Puth, Dua Lipa, Cardi B) instead holds consistent PROPORTIONS between sections (intro ~4 bars, verse/pre-chorus/chorus ~8) while the chorus itself grows longer on each repeat within a song — a "bigger dose each time" hook-delivery principle.
+  - Closes with a Billie Eilish example that deliberately breaks both conventions, framed as only reading as intentional because the listener/producer already knows the rules being violated.
 
 ## Techniques
 

@@ -11,7 +11,12 @@ status: reference
 
 # Tony Maserati Vocal Chain
 
-**Reference/vibe:** not a single-voice "sound" template like the artist-tone chains elsewhere in this folder — this is an **engineer's role-based restraint discipline**, caught mid-session on a track with a lead, background vocals, a lead-in-the-choruses (background role), and an "answer" vocal. The governing idea across every stage: decide what a vocal's *job* is in a given section before deciding how much to process it. A background part gets almost nothing on purpose; the intelligibility device (parallel) gets boosted specifically where effects density threatens to bury it; a compressor gets auditioned and dropped when it isn't earning its slot; and a subtle edit problem gets solved by literally naming the missing consonant rather than re-editing blind.
+- **Reference/vibe:** not a single-voice "sound" template like the artist-tone chains elsewhere in this folder — this is an **engineer's role-based restraint discipline**, caught mid-session on a track with a lead, background vocals, a lead-in-the-choruses (background role), and an "answer" vocal.
+- The governing idea across every stage: decide what a vocal's *job* is in a given section before deciding how much to process it.
+- A background part gets almost nothing on purpose
+- The intelligibility device (parallel) gets boosted specifically where effects density threatens to bury it
+- a compressor gets auditioned and dropped when it isn't earning its slot
+- And a subtle edit problem gets solved by literally naming the missing consonant rather than re-editing blind.
 
 **Signal source:** none documented — this is a mix-only breakdown of a session already tracked; no recording chain shown.
 
@@ -28,14 +33,20 @@ Parallel vocal (intelligibility, automated up in dense sections) → BV chain (c
 ## Step 2 — Background vocals
 
 - **Tube-Tech-style channel strip** chosen "for a little bit more flexibility" over a plain compressor insert.
-- **Compressor audition:** [[UAD Tube-Tech CL 1B mkII|CL 1B]] vs. an "R Compressor" (Waves Renaissance Compressor — owned best-match [[Pro-C 2]] / [[LALA]]). The CL 1B alone did nearly the whole job — "I'm not doing anything really, it ends up all I'm doing is using the CL 1B." → [[Compression]], [[Compression Staging]]
+- **Compressor audition:**
+  - [[UAD Tube-Tech CL 1B mkII|CL 1B]] vs. an "R Compressor" (Waves Renaissance Compressor — owned best-match [[Pro-C 2]] / [[LALA]]).
+  - The CL 1B alone did nearly the whole job — "I'm not doing anything really, it ends up all I'm doing is using the CL 1B."
+  - → [[Compression]], [[Compression Staging]]
 - Flagged issue (unresolved on camera): the BVs' *entrance* pops out a bit too much in the ear — leads directly into Step 5's edit fix.
 
 ## Step 3 — Lead vocal, background-role sections (choruses)
 
 Deliberately minimal — "he's meant to be part of the overall background sound, so I am doing very little":
 
-1. **Tape-based de-ess/thinning** — Studer A800 tape machine (unowned — see [[Plugin Wishlist]]), **"Pop" preset/formula**, chosen specifically to make the voice thinner while adding analog character; the de-essing is a side effect of the tape stage, not a dedicated de-esser. Owned best-match: [[Kramer Tape]], dialed toward thin/bright rather than warm/full.
+1. **Tape-based de-ess/thinning**
+   - Studer A800 tape machine (unowned — see [[Plugin Wishlist]]), **"Pop" preset/formula**, chosen specifically to make the voice thinner while adding analog character
+   - The de-essing is a side effect of the tape stage, not a dedicated de-esser.
+   - Owned best-match: [[Kramer Tape]], dialed toward thin/bright rather than warm/full.
 2. **Dynamic EQ dipping the ATTACKS** — [[Pro-Q 4|Pro-Q 3]], a dynamic band tuned to the transient/attack energy of the voice rather than a static frequency or sibilance. Owned equivalent: [[Pro-Q 4]].
 3. **Light compression** ("R Compressor" again) — framed here as a keep-him-high-in-the-mix move. Owned best-match: [[Pro-C 2]].
 4. **Parallel** — routed but **not confirmed as earning its place**: "I'm not sure that's quite working at the moment, maybe we'll get rid of that." A live audit, not a settled recipe.
@@ -65,7 +76,8 @@ Deliberately minimal — "he's meant to be part of the overall background sound,
 | **Lead-as-background** (in choruses) | supports its own lead | treated as a background part, not a lead |
 | **Answer** | responds in the gaps | boosted for intelligibility where effects density would bury it |
 
-**The move — decide the job before the processing.** The same singer's take gets a different chain depending on what it's *doing* in that section. A lead vocal demoted to a background role in the chorus gets background treatment, even though it's the same voice and the same performance.
+- **The move — decide the job before the processing.** The same singer's take gets a different chain depending on what it's *doing* in that section.
+- A lead vocal demoted to a background role in the chorus gets background treatment, even though it's the same voice and the same performance.
 
 **This is a role map, not a stack count.** It's the discipline that makes dense vocal arrangements survive: every layer knows whether it's speaking or listening. Pairs directly with the masking hierarchy in [[Masking and Carving]].
 

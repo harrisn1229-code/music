@@ -13,7 +13,8 @@ briefed: backlog
 # Akai MPC2000
 
 ## What it is
-The MPC democratized — Akai's post-Linn, mass-market MPC (especially the 2000XL revision) that put the pads-and-swing workflow in every bedroom and project studio of the late 90s and 2000s. If the [[Akai MPC60]] built hip hop's grammar and the [[Akai MPC3000]] perfected it, the 2000/2000XL is the machine a whole generation actually *learned* on.
+- The MPC democratized — Akai's post-Linn, mass-market MPC (especially the 2000XL revision) that put the pads-and-swing workflow in every bedroom and project studio of the late 90s and 2000s.
+- If the [[Akai MPC60]] built hip hop's grammar and the [[Akai MPC3000]] perfected it, the 2000/2000XL is the machine a whole generation actually *learned* on.
 
 ## What makes the sound
 - **16-bit / 44.1 kHz sampling** with Akai's house converter character — slightly rounded, punchy, forgiving; cleaner than the 12-bit ancestors but still recognizably "MPC" rather than DAW-flat.

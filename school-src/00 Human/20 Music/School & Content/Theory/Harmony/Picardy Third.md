@@ -28,7 +28,15 @@ Raising the tonic's 3rd on the final chord turns an otherwise dark/unresolved mi
 
 ## From videos
 
-- **A genre-spanning survey, plus one clever functional use.** Whole-piece endings: "Time of the Season" (The Zombies, E minor→E major, the textbook case), "Roundabout" (Yes). **The Beatles used it repeatedly in 1964** — "And I Love Her," "Things We Said Today," and "I'll Be Back" (per-line variant: every line in the verse resolves minor→major before repeating). **Most famous use**: "A Day in the Life" — the E minor climax resolves onto a massive E major chord (three pianos) as the final chord of *Sgt. Pepper's*. **Sus4-heightened resolution**: "Exit Music (For a Film)" (Radiohead). More examples: "Hello" (Lionel Richie), "Summertime" (Janis Joplin's version), "Under the Bridge" (Red Hot Chili Peppers, outro), "Kiss From a Rose" (Seal, already alternates major/minor throughout). **Functional/cadential use**: "Killing Me Softly with His Song" (Roberta Flack) — the F-minor chorus resolves to F MAJOR specifically because F major is the V of the next verse's B♭ minor, creating a real perfect cadence into the verse that a plain F minor resolution wouldn't provide. → [[Cadences]] — David Bennett Music Theory, [[Songs that use the Picardy Third]]
+- **A genre-spanning survey, plus one clever functional use**
+  - Whole-piece endings: "Time of the Season" (The Zombies, E minor→E major, the textbook case), "Roundabout" (Yes).
+  - **The Beatles used it repeatedly in 1964** — "And I Love Her," "Things We Said Today," and "I'll Be Back" (per-line variant: every line in the verse resolves minor→major before repeating).
+  - **Most famous use**: "A Day in the Life" — the E minor climax resolves onto a massive E major chord (three pianos) as the final chord of *Sgt.
+  - Pepper's*.
+  - **Sus4-heightened resolution**: "Exit Music (For a Film)" (Radiohead).
+  - More examples: "Hello" (Lionel Richie), "Summertime" (Janis Joplin's version), "Under the Bridge" (Red Hot Chili Peppers, outro), "Kiss From a Rose" (Seal, already alternates major/minor throughout).
+  - **Functional/cadential use**: "Killing Me Softly with His Song" (Roberta Flack) — the F-minor chorus resolves to F MAJOR specifically because F major is the V of the next verse's B♭ minor, creating a real perfect cadence into the verse that a plain F minor resolution wouldn't provide.
+  - → [[Cadences]] — David Bennett Music Theory, [[Songs that use the Picardy Third]]
 
 ## Related
 

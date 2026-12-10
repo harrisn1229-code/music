@@ -8,7 +8,8 @@ tags: [chain, system, index, reference]
 
 # FX Chain System
 
-The master reference for every FX chain in the template — the routing model, the theory behind chain order, the conventions every chain note follows, and the index of all chains. Built around the actual rig: Apollo MkII + UAD Console (Unison), Ableton Live Suite, the [[Plugin Index]] collection, [[Neumann TLM 102]] + [[Shure SM57]], Strat / Yamaha acoustic / Hofner bass.
+- The master reference for every FX chain in the template — the routing model, the theory behind chain order, the conventions every chain note follows, and the index of all chains.
+- Built around the actual rig: Apollo MkII + UAD Console (Unison), Ableton Live Suite, the [[Plugin Index]] collection, [[Neumann TLM 102]] + [[Shure SM57]], Strat / Yamaha acoustic / Hofner bass.
 
 ## The routing model
 
@@ -24,12 +25,18 @@ TRACK ──→ GROUP ──→ BUS ──→ MASTER
 - **Group** — "how do these tracks relate *to each other* and to the other groups?" Carving, internal balance, section glue. (Steps 4–5 of the process.)
 - **Bus** — "what's the *finish* on this section?" Broad, gentle, analog-flavored: glue comp, tape, density. If you reach for surgery at bus level, the fix belongs upstream.
 - **Returns/sends** — shared spaces and parallel treatments (reverbs, delays, crush, dirt, width). Shared = coherent: everyone in the same room, one dirt flavor, blendable per-track via send levels.
-  - **Return routing rule:** a return that serves ONE family routes into that family's bus ([[Delay Send Slap]], [[Delay Send Other]], [[Reverb Send Long]] → [[3 Vocal Bus|Vocal Bus]]) — the bus glue melts wet into dry, and a bus fader ride carries the space with the voice. A return shared mix-wide ([[Reverb Send Room]], [[Saturation Send]], [[Width Send]], [[Parallel Comp Send]]) stays → master — folding it into any one bus would drag every other sender through that bus's chain. Handle shared returns *at the return* (band-limit, duck); the [[Master Chain]] is the only processing they pass through, and that's correct.
+  - **Return routing rule:**
+    - a return that serves ONE family routes into that family's bus ([[Delay Send Slap]], [[Delay Send Other]], [[Reverb Send Long]] → [[3 Vocal Bus|Vocal Bus]]) — the bus glue melts wet into dry, and a bus fader ride carries the space with the voice.
+    - A return shared mix-wide ([[Reverb Send Room]], [[Saturation Send]], [[Width Send]], [[Parallel Comp Send]]) stays → master — folding it into any one bus would drag every other sender through that bus's chain.
+    - Handle shared returns *at the return* (band-limit, duck); the [[Master Chain]] is the only processing they pass through, and that's correct.
 - **Master** — the final 10%. ±1–2 dB moves only; two modes (mix-into-it vs export loudness) — see [[Master Chain]].
 
 ## The recording process (6 steps)
 
-1. **Input** — external sources through the Apollo: Unison preamp + UAD comp + UAD EQ printed on the way in, like tracking to analog. *Conservative*: 2–4 dB GR peaks-only, HPF + a dB of air max — you can always add later, never remove. Internal/digital sources get the UAD plugin equivalents in Ableton (no Unison impedance magic, same gain-staging discipline) — digital instruments are still instruments.
+1. **Input**
+   - External sources through the Apollo: Unison preamp + UAD comp + UAD EQ printed on the way in, like tracking to analog.
+   - *Conservative*: 2–4 dB GR peaks-only, HPF + a dB of air max — you can always add later, never remove.
+   - Internal/digital sources get the UAD plugin equivalents in Ableton (no Unison impedance magic, same gain-staging discipline) — digital instruments are still instruments.
 2. **Initial processing** (bounce-in-place) — corrective EQ, de-noise, first saturation. Commit when dialed.
 3. **Track effects** — character, delays/reverb sends, per-track color. Bounceable once stable.
 4. **Group processing** — EQ *against the other tracks/groups*: decide what stands out, cut the interference **from the other group**, not by boosting yourself.
@@ -61,7 +68,8 @@ TRACK ──→ GROUP ──→ BUS ──→ MASTER
 - Big tails duck under the dry vocal (sidechain) = size without smear.
 - Low end never gets reverb, never gets width, and lives in mono below ~100–120 Hz.
 
-**The masking hierarchy.** Every carve decision flows from one ranking: **lead vocal → drums backbeat/kick → bass → hooks/leads → everything else.** When two elements collide, the lower-ranked one moves (dip, duck, pan, or drop an octave). Dynamic EQ keyed from the winner beats static carves — full sound when alone, automatic space when it matters.
+- **The masking hierarchy.** Every carve decision flows from one ranking: **lead vocal → drums backbeat/kick → bass → hooks/leads → everything else.** When two elements collide, the lower-ranked one moves (dip, duck, pan, or drop an octave).
+- Dynamic EQ keyed from the winner beats static carves — full sound when alone, automatic space when it matters.
 
 ## Genre playbooks
 
@@ -114,7 +122,13 @@ Part of the drum family routing-wise, but its own lane: sweeps, risers, impacts,
 
 Every chain note is machine-parseable for future Producer Pal automation:
 - **Frontmatter:** `type: chain` · `chain_type: track|group|bus|send|master|style|foundation` (`foundation` = a reusable neutral front-end block prepended to a family's track chains before role/character decisions — currently [[0 Vocal Foundation|Vocal Foundation]]) · `family` · `source` · `routing` · `uad_console` (the Step 1 recording chain — Unison preamp, UAD compressor, UAD EQ; UAD-plugin-equivalent front end on digital sources) · `signal_chain` (ordered Ableton device list, musical devices only — the meter sandwich is implied by this doc)
-- **Section structure (track chains — the 6-part standard, 2026-07-16):** `## 1 — Recording Setup` (mics/DI, placement, room, monitoring, gear links) → `## 2 — Tracking Best Practice` (double-track or not, mono/stereo, take-stacking variations — the decisions that shape the mix later) → `## 3 — Source → Ableton (UAD Console)` (Unison preamp + UAD comp + UAD EQ printed on the way in; software instruments swap this for instrument choice + UAD-equivalent front end) → `## 4 — Ableton Initial Processing` (corrective/bounceable) → `## 5 — Track FX (optional)` → `## 6 — Bus / Send FX (optional)` (routing + send levels). Every UAD plugin name starts with **UAD** and links to its plugin note ([[UAD UA 610-B]], [[UAD Teletronix LA-2A]], [[UAD Pultec EQP-1A]], [[UAD UA 1176LN]], [[UAD Neve 1073]]) so console-side vs Ableton-side is unambiguous. Every named plugin/gear/technique is a `[[wikilink]]`, and every adjusted parameter gets a concrete starting value. **ALL track chains converted (2026-07-16).** Software-instrument chains use the adapted parts — `## 1 — Sound Selection` (instrument/sample choice IS the recording step) and `## 2 — Programming Best Practice` — and their §3 is `Source → Ableton (UAD front end)`: no mics, but the UAD plugins still act as the console input (preamp → comp → EQ, printed at ~0 VU), so digital sources get the same tracking discipline as recorded ones.
+- **Section structure (track chains — the 6-part standard, 2026-07-16):**
+  - `## 1 — Recording Setup` (mics/DI, placement, room, monitoring, gear links) → `## 2 — Tracking Best Practice` (double-track or not, mono/stereo, take-stacking variations — the decisions that shape the mix later) → `## 3 — Source → Ableton (UAD Console)` (Unison preamp + UAD comp + UAD EQ printed on the way in; software instruments swap this for instrument choice + UAD-equivalent front end) → `## 4 — Ableton Initial Processing` (corrective/bounceable) → `## 5 — Track FX (optional)` → `## 6 — Bus / Send FX (optional)` (routing + send levels).
+  - Every UAD plugin name starts with **UAD** and links to its plugin note ([[UAD UA 610-B]], [[UAD Teletronix LA-2A]], [[UAD Pultec EQP-1A]], [[UAD UA 1176LN]], [[UAD Neve 1073]]) so console-side vs Ableton-side is unambiguous.
+  - Every named plugin/gear/technique is a `[[wikilink]]`, and every adjusted parameter gets a concrete starting value.
+  - **ALL track chains converted (2026-07-16).** Software-instrument chains use the adapted parts
+  - `## 1 — Sound Selection` (instrument/sample choice IS the recording step) and `## 2 — Programming Best Practice`
+  - And their §3 is `Source → Ableton (UAD front end)`: no mics, but the UAD plugins still act as the console input (preamp → comp → EQ, printed at ~0 VU), so digital sources get the same tracking discipline as recorded ones.
 - **Body grammar:** stages are `### N. [[Device Name]] — role`, settings as bullets beneath, rationale on a `**Why:**` line. Device names match Live's Device Lister names where possible (`UAD UA 1176LN Rev E`, etc.).
 - Phase 2: Producer Pal reads `signal_chain` + stage headings → instantiates devices in order on the right track/group/return → applies starting-point settings → human fine-tunes (`uad_console` is console-side, listed for the human).
 

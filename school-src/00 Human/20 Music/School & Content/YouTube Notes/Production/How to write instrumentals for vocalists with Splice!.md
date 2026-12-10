@@ -19,7 +19,9 @@ tags: [yt-note, music, production, arrangement, workflow, ableton, bassline, rem
 
 ## Synopsis
 
-A remix-contest tutorial that's really a masterclass in Ableton's audio-to-MIDI and stem-arrangement workflow. Underbelly imports a full stem pack, uses a Splice acapella as an arrangement placeholder (warping it to tempo and — genuinely useful — re-keying it via the relative major/minor relationship rather than guessing an interval), builds a verse/pre-chorus/chorus structure by ear from the placeholder vocal's own phrasing, then constructs an 808 bassline almost entirely from Ableton's **Convert Drums to New MIDI Track** and **Convert Harmony to New MIDI Track** features — extracting the kick's rhythm and the chords' root notes as starting MIDI rather than hand-programming from scratch. Closes with a filter "pump" keyed from the kick instead of the chords it's filtering, and a reversed-chord pickup for a smoother section transition.
+- A remix-contest tutorial that's really a masterclass in Ableton's audio-to-MIDI and stem-arrangement workflow.
+  - Underbelly imports a full stem pack, uses a Splice acapella as an arrangement placeholder (warping it to tempo and — genuinely useful — re-keying it via the relative major/minor relationship rather than guessing an interval), builds a verse/pre-chorus/chorus structure by ear from the placeholder vocal's own phrasing, then constructs an 808 bassline almost entirely from Ableton's **Convert Drums to New MIDI Track** and **Convert Harmony to New MIDI Track** features — extracting the kick's rhythm and the chords' root notes as starting MIDI rather than hand-programming from scratch.
+  - Closes with a filter "pump" keyed from the kick instead of the chords it's filtering, and a reversed-chord pickup for a smoother section transition.
 
 ## Techniques
 

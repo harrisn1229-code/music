@@ -12,11 +12,20 @@ lesson: 5
 **Q.** List the five steps for playing a melody back by ear.
 
 > [!question]- Answer
-> **1. Memorise** — sing or hum it back until it's internalised. **2. Map the contour** — up/down and roughly how far (step, leap, big leap); no degree numbers yet, just the shape. **3. Sing it slowly** and pencil in whichever degrees you can genuinely feel. **4. Deduce the rest** from the contour plus theory, then sing it back and check the felt states actually match. **5. Verify on the instrument** — and when you're wrong, work out *which* degree got confused for which. That last part is where the learning is.
+> **1. Memorise** — sing or hum it back until internalised.
+>
+> **2. Map the contour** — up/down and roughly how far (step, leap, big leap). No degree numbers yet.
+>
+> **3. Sing it slowly** and pencil in the degrees you can genuinely feel.
+>
+> **4. Deduce the rest** from contour plus theory; sing back and check the felt states match.
+>
+> **5. Verify on the instrument.** When wrong, work out *which* degree you confused for which — that's where the learning is.
 
 ## Why it matters
 
-Contour before degrees is the step people skip. Getting the shape down first means the degrees you can't hear are constrained by the ones you can, instead of being twelve-way guesses.
+- Contour before degrees is the step people skip.
+- The shape constrains the degrees you can't hear, so they aren't twelve-way guesses.
 
 ## Drill
 

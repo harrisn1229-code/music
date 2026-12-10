@@ -36,9 +36,20 @@ Used as an insert effect for rhythmic stereo/amplitude movement.
 
 ## Techniques
 
-- **Run a continuously-active, always-moving "hard bounce MIDI" auto-pan pattern on a picked drum layer purely for imaging, not a one-off swipe.** After auditioning a Battery sound he liked, Finneas ran it through PanMan next specifically "for imaging, just takes things out of just like sort of mono mania" — the modulation source is set to trigger constantly (not a single swept move) and is credited directly with adding "a real sort of depth" and excitement to the layer. *(qualitative only — no Offset/Width/Rate given)* → [[Width and Stereo]], [[Finneas Drum Sampling Chain]] — Finneas (Mix with the Masters), [[Creative drum sampling with Finneas]]
-- **Pan LAST in a reamped ambient guitar-texture chain, to place the wash distinctly from the dry guitar layer.** In a two-layer R&B guitar recipe (a dry EQ→comp→reverb→delay→flanger→shaper chain, plus the same performance reamped through a Montreal Assembly Count to 5 pedal → shaper → EQ → reverb), PanMan is the final device on the reamped/texture layer, placing the finished wash in the stereo field so it sits apart from — not on top of — the dry guitar's position. *(general starting point — no exact Offset/Width given)* → [[SZA R&B Guitar Chain]], [[Width and Stereo]] — loner, [the secrets behind sza's 'sos' production!?](https://www.youtube.com/watch?v=qbkFwpExtVQ)
-- **A pan move on an ambient, two-reverb vocal loop, as the last stage after compression.** For a huge-soundscape ambient vocal treatment: two reverbs → a compressor placed after them (so compression reveals the reverb tail's texture, see [[Compression]]) → a pan effect last, to spread the finished wet loop across the stereo field. *(general starting point — no rate/depth/pattern given)* → [[Reverb]], [[Stereo Field]] — loner, [how Frank Dukes changed sample-making forever!?](https://www.youtube.com/watch?v=mKA2Ldh-19U)
+- **Run a continuously-active, always-moving "hard bounce MIDI" auto-pan pattern on a picked drum layer purely for imaging, not a one-off swipe.**
+  - After auditioning a Battery sound he liked, Finneas ran it through PanMan next specifically "for imaging, just takes things out of just like sort of mono mania"
+  - The modulation source is set to trigger constantly (not a single swept move) and is credited directly with adding "a real sort of depth" and excitement to the layer.
+  - *(qualitative only — no Offset/Width/Rate given)*
+  - → [[Width and Stereo]], [[Finneas Drum Sampling Chain]] — Finneas (Mix with the Masters), [[Creative drum sampling with Finneas]]
+- **Pan LAST in a reamped ambient guitar-texture chain, to place the wash distinctly from the dry guitar layer.**
+  - In a two-layer R&B guitar recipe (a dry EQ→comp→reverb→delay→flanger→shaper chain, plus the same performance reamped through a Montreal Assembly Count to 5 pedal → shaper → EQ → reverb), PanMan is the final device on the reamped/texture layer, placing the finished wash in the stereo field so it sits apart from
+  - Not on top of — the dry guitar's position.
+  - *(general starting point — no exact Offset/Width given)*
+  - → [[SZA R&B Guitar Chain]], [[Width and Stereo]] — loner, [the secrets behind sza's 'sos' production!?](https://www.youtube.com/watch?v=qbkFwpExtVQ)
+- **A pan move on an ambient, two-reverb vocal loop, as the last stage after compression.**
+  - For a huge-soundscape ambient vocal treatment: two reverbs → a compressor placed after them (so compression reveals the reverb tail's texture, see [[Compression]]) → a pan effect last, to spread the finished wet loop across the stereo field.
+  - *(general starting point — no rate/depth/pattern given)*
+  - → [[Reverb]], [[Stereo Field]] — loner, [how Frank Dukes changed sample-making forever!?](https://www.youtube.com/watch?v=mKA2Ldh-19U)
 
 ## See also
 
@@ -54,8 +65,11 @@ Used as an insert effect for rhythmic stereo/amplitude movement.
 - 📄 [[00 Human/20 Music/School & Content/Production/Manuals/PanMan.pdf|Local PDF]] · [Official manual](https://www.soundtoys.com/wp-content/uploads/PanMan-Manual.pdf)
 
 **High-level points** (the mental model, not a feature list):
-- PanMan isn't one auto-panner — it's **six independent modulation-source modes** (LFO, Rhythm Step, Rhythm Shape, PingPong, Random, Random Step) sharing the same Offset/Width/Smoothing core. Switching modes swaps the entire control layout, not just a waveform choice — pick the mode by *how* you want the movement triggered, then dial the shared controls.
-- **Offset + Width together define the whole pan range**, not two separate settings: Offset is the center point (-105° to +105°, where ±90° = hard L/R and beyond that is "past the speakers"), Width is how far the modulation swings *around* that center (up to 210°). Setting Offset to +90° with Width at 180° physically can't exceed 105° — the two clamp each other, so "beyond the speakers" only happens with the right combination, not from cranking either knob alone.
+- PanMan isn't one auto-panner — it's **six independent modulation-source modes** (LFO, Rhythm Step, Rhythm Shape, PingPong, Random, Random Step) sharing the same Offset/Width/Smoothing core.
+  - Switching modes swaps the entire control layout, not just a waveform choice — pick the mode by *how* you want the movement triggered, then dial the shared controls.
+- **Offset + Width together define the whole pan range**
+  - , not two separate settings: Offset is the center point (-105° to +105°, where ±90° = hard L/R and beyond that is "past the speakers"), Width is how far the modulation swings *around* that center (up to 210°).
+  - Setting Offset to +90° with Width at 180° physically can't exceed 105° — the two clamp each other, so "beyond the speakers" only happens with the right combination, not from cranking either knob alone.
 - **Smoothing controls the character of the transition, not the speed** — Hard = instant jump cuts between pan positions (classic choppy stutter-pan), Soft = eased glides. On directional modes (left-to-right etc.) it specifically governs how hard the "snap-back" to the start position hits.
 - **Rhythm Step mode is a step sequencer for pan position**, not an LFO — each step in the Rhythm Step Editor is a discrete L/C/R target with its own timing, so you can program asymmetric rhythmic pan patterns (not just alternating L/R) synced to Rhythm/Steps/Tap Tempo.
 - **Analog Style is a saturation/character layer bolted onto every mode** (Clean/Fat/Crunch/Squash/Shred/Dirt/Pump) — it's modeling the coloration of the vintage hardware (PanScan, Cyclosonic FS-1, Electrospace Spanner) PanMan is built from, independent of which modulation mode is driving the pan.

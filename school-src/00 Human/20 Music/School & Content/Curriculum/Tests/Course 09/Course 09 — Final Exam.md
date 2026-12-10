@@ -211,7 +211,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q10.** **That you're hearing a seventh is present without hearing which one**
 > *Rubric (5):* recognises the swap as a size-not-quality read (2) · says the presence of a seventh was detected correctly (1) · connects it to the same gap as 3 versus ♭3, one level up (2)
-> Swapping two answers isn't the same as guessing. It means the category was right — you heard that these were seventh chords rather than triads — and the discriminating feature inside the category wasn't. That's the signature of hearing size rather than quality, exactly the gap Lesson 2 named at the level of single degrees. The fix is the same too: train each quality as its own flavour rather than trying to work it out from the interval stack.
+> **Not guessing:** the category was right (seventh chords, not triads) and the discriminating feature inside it wasn't.
+> **That is hearing size rather than quality,** the gap Lesson 2 named for single degrees.
+> **Fix:** train each quality as its own flavour, not by working it out from the interval stack.
 >
 > **Q11.** Grade against `--list` for `ear-15`
 > Roman numerals are the required answer; letter names are a bonus.
@@ -241,9 +243,13 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q19.** **Sing the tonic, play any note, judge its degree, back-calculate — an E that feels like 5 makes the key A**
 > *Rubric (5):* gives the method in the right order (2) · says no absolute pitch is needed because only the relationship is judged (1) · works the example to A correctly (2)
-> Sing the note that feels like home, then play any note at all and ask what degree *that* feels like against what you sang. The instrument supplies the one pitch whose name is certain, and the felt relationship converts it into a key. Here: if E is degree 5, the tonic sits a perfect 5th below E, which is A. The key is A.
+> **Method:** sing the note that feels like home, play any note, and ask what degree it feels like against what you sang.
+> **Why it works:** the instrument supplies one pitch whose name is certain, and the felt relationship converts it into a key.
+> **Here:** if E is degree 5, the tonic is a perfect 5th below E, so **A**. The key is A.
 >
 > **Q20.** **Memorise · contour · pencil in felt degrees · deduce · verify. Contour is skipped**
 > *Rubric (5):* gives the five steps in order (2) · names contour-before-degrees as the skipped one and says why it matters (1) · names all four routine skills — melodic scale-degree, bass-note, chord-quality, chord-number/position (2)
-> The five steps run memorise, map the contour, sing slowly and pencil in the degrees you can genuinely feel, deduce the rest, then verify on the instrument. Step 2 is the one people skip, and skipping it means guessing each note independently with nothing to constrain the options — the shape is what narrows the degrees you can't hear. The four skills a complete routine touches are melodic scale-degree, bass-note, chord-quality and chord-number/position.
+> **Five steps:** memorise, map the contour, sing slowly and pencil in the degrees you can genuinely feel, deduce the rest, verify on the instrument.
+> **Step 2 is the one people skip:** without it you guess each note independently. The shape narrows the degrees you can't hear.
+> **Four skills in a complete routine:** melodic scale-degree, bass-note, chord-quality, chord-number/position.
 ## ✅ End of test

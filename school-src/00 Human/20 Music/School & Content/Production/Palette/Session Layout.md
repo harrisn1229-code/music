@@ -50,7 +50,9 @@ Scanning down the Arrangement should always go low → high.
 
 **1. Slot in the track name** — `SUB · 808`, `BED · Rhodes`, `LEAD · Vox`. Shows up in every view, mixer included.
 
-**2. Clip color = slot.** Clip color is independent of track color in Live, so track color stays **family** (guitars stay yellow) while clip color carries **slot**. Low → high reads violet → blue → teal → olive → red → pale ice; the two overlays sit outside the ladder as grey and orange. Pick the nearest swatch in Live's palette:
+- **2. Clip color = slot.** Clip color is independent of track color in Live, so track color stays **family** (guitars stay yellow) while clip color carries **slot**.
+- Low → high reads violet → blue → teal → olive → red → pale ice; the two overlays sit outside the ladder as grey and orange.
+- Pick the nearest swatch in Live's palette:
 
 | Slot | Hex | Reads as |
 |---|---|---|
@@ -78,7 +80,9 @@ Visual reference card (swatches + track order): https://claude.ai/code/artifact/
 
 ## What automates per section
 
-Not EQ. **Send levels and group faders.** Section contrast = which slots are filled + how wet they are. If you're redrawing an EQ carve at a section boundary, two things are sharing a slot across it — fix the arrangement, or use dynamic EQ keyed from the winner ([[Masking and Carving]]) so it follows the arrangement by itself.
+- Not EQ.
+- **Send levels and group faders.** Section contrast = which slots are filled + how wet they are.
+- If you're redrawing an EQ carve at a section boundary, two things are sharing a slot across it — fix the arrangement, or use dynamic EQ keyed from the winner ([[Masking and Carving]]) so it follows the arrangement by itself.
 
 ## See also
 [[Sound Palette]] · [[Stereo Field]] · [[FX Chain System]] · [[Session Templates]] · [[Masking and Carving]] · [[Arrangement and Song Form]]

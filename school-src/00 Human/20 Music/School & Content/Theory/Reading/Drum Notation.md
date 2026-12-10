@@ -81,7 +81,7 @@ Shared with [[Notation]] and [[Dynamics & Articulations]], but these are the one
 
 ## 4. Reading a written bar as a DAW grid
 
-The most transferable idea on the cheat-sheet poster: it prints the **same bar twice** — once notated, once as a **step grid** with kit voices down the left and 16 columns across (`1/16 · 1/8 · 3/16 · 1/4 · 5/16 · 3/8 · 7/16 · 2/4 · 9/16 · 5/8 · 11/16 · 3/4 · 13/16 · 7/8 · 15/16 · 4/4`, quarters in heavy rule). That grid is a piano roll, with the columns labelled as fractions of the bar instead of `1 e & a`.
+The most transferable idea on the cheat-sheet poster is that it prints the **same bar twice**, once notated and once as a **step grid** (kit voices down the left, 16 columns across: `1/16 · 1/8 · 3/16 · 1/4 · 5/16 · 3/8 · 7/16 · 2/4 · 9/16 · 5/8 · 11/16 · 3/4 · 13/16 · 7/8 · 15/16 · 4/4`, quarters in heavy rule). The grid is a piano roll with columns labelled as fractions of the bar instead of `1 e & a`.
 
 Both directions are worth practising:
 

@@ -33,7 +33,12 @@ Stacked in a Snap Heap chain, often combined with reverb for reverse-reverb swel
 
 ## Techniques
 
-- **Reverse EVERY duplicated layer of a texture stack differently, not identically, so the copies read as distinct elements rather than one reversed sound repeated.** Building a multi-layer metallic texture ("metal two"), five-plus duplicates of the same source each get reversed with a different point/length per layer ("different reverse puppies... just mess them up") — alongside one layer left phase-inverted and another patched with a pasted-in section — so no two duplicates sound alike going into the pitch-shifting pass. *(qualitative — no Time/Crossfade values given, thin demonstrative transcript)* → [[Layering and Stacking]] — Shawn Everett (Mix with the Masters), [[Digital Audio Manipulation with Shawn Everett]]
+- **Reverse EVERY duplicated layer of a texture stack differently, not identically, so the copies read as distinct elements rather than one reversed sound repeated.**
+  - Building a multi-layer metallic texture ("metal two"), five-plus duplicates of the same source each get reversed with a different point/length per layer ("different reverse puppies... just mess them up")
+  - Alongside one layer left phase-inverted and another patched with a pasted-in section
+  - So no two duplicates sound alike going into the pitch-shifting pass.
+  - *(qualitative — no Time/Crossfade values given, thin demonstrative transcript)*
+  - → [[Layering and Stacking]] — Shawn Everett (Mix with the Masters), [[Digital Audio Manipulation with Shawn Everett]]
 
 ## Key Parameters
 

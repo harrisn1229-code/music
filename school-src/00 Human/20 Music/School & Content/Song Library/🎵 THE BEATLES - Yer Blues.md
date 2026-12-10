@@ -29,7 +29,9 @@ The device is **splitting the same twelve bars two different ways**: Verse-A as 
 
 Harmonically it is the blues trio plus **♭III**, sitting where the approach to V would normally be ([[HAR-C08 — Borrowed chords and modal interchange]]); the tune is genuinely blues, ♭3 and ♭7 throughout, with no stylisation there.
 
-Pollack parses the meter as **6/8**, which contradicts the numbers Ringo counts in but is what makes the form come out right ([[RHY-C01 — Compound meter is felt in dotted beats]]). Two metric games run on top: most sections carry **one deliberately spastic extra beat in bar 10**, and the last Verse-B drops it, which is what lets the backbeat shift while the bar lengths stay put; and the instrumental sections run their eighth-note triplets at **double speed**, flipping the feel from ternary to four-square with no tempo change. The counterweight comes late, in a deliberately rough splice.
+- Pollack parses the meter as **6/8**, which contradicts the numbers Ringo counts in but is what makes the form come out right ([[RHY-C01 — Compound meter is felt in dotted beats]]).
+- Two metric games run on top: most sections carry **one deliberately spastic extra beat in bar 10**, and the last Verse-B drops it, which is what lets the backbeat shift while the bar lengths stay put; and the instrumental sections run their eighth-note triplets at **double speed**, flipping the feel from ternary to four-square with no tempo change.
+- The counterweight comes late, in a deliberately rough splice.
 
 ## Why I like it
 - 

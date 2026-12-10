@@ -7,7 +7,15 @@ source: Jens Larsen (music_enrich 2026-08-11)
 
 # One-Position Fretboard Overview Drill
 
-A four-step practice method for building real fretboard command by *restricting* yourself, not by memorizing more shapes: take one song you already know cold and force the entire solo — every chorus, every chord — to stay inside one general area of the neck. The restriction is what does the work: instead of reaching for a habitual lick, you're forced to inventory what's actually playable right there and build music out of it. Complements [[Guitar Positions]]'s note-by-note position maps (this drill is what makes those maps useful for playing, not just lookup) and sits alongside [[Pentatonic Mastery Practice Routine]] and [[CAGE System Scale Shapes]] as another "confine the hand, force new vocabulary" system — this one is organized around a whole tune's changes rather than one scale shape. Worked example throughout: [[🎵 TADD DAMERON - Lady Bird]], around the C-position.
+**What it is** — a four-step method for fretboard command by *restricting* yourself: take one song you know cold and keep the whole solo, every chorus and chord, inside **one general area** of the neck.
+
+**Why it works** — you can't reach for a habitual lick, so you inventory what is playable right there and build music from it.
+
+**Fits with**
+- [[Guitar Positions]] — this drill makes those note maps useful for playing, not just lookup.
+- [[Pentatonic Mastery Practice Routine]] and [[CAGE System Scale Shapes]] — other "confine the hand" systems. This one is organised around a whole tune's changes.
+
+**Worked example throughout** — [[🎵 TADD DAMERON - Lady Bird]], around the C position.
 
 ## Why restrict at all
 Ironically, one of the most reliable ways to become free across the *whole* neck is to first limit yourself to *one* area and find genuinely practical, musical solutions inside it — not to keep drilling more scale/arpeggio boxes in isolation. The reframe that makes this work: when something doesn't come out right, don't default to "I need to practice my arpeggios more" — ask **"what's actually available to me right here that I can already play,"** and build the line from that instead. *(general framing, stated as the core idea of the whole method)*

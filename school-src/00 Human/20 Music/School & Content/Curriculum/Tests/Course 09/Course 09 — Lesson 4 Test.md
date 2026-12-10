@@ -129,5 +129,8 @@ The full key is in the collapsed block below, but grading writes the answers inl
 > **Q10.** **Immediate recognition → deduction → brute force. Then label it and drill it.**
 > Drilling is what moves it permanently into the first category.
 > *Rubric (5):* gives all three modes in the right order (2) · describes what deduction and brute force each involve (1) · says you label and drill whatever you worked out (1) · says the point is to move it permanently into immediate recognition (1)
-> Immediate recognition is the goal state: you know it on hearing it. Deduction narrows with clues — bass motion, key, what came before — then tests candidates. Brute force takes the outer notes first and works inward, and it's the fallback for a voicing you've never met. The step people skip is the one after: whatever you worked out the slow way gets named and added to the drill, so the next encounter is recognition instead of deduction. Without that, the same chord costs full price every time.
+> **Immediate recognition:** the goal state. You know it on hearing it.
+> **Deduction:** narrow with clues (bass motion, key, what came before), then test candidates.
+> **Brute force:** outer notes first, then inward. The fallback for a voicing you've never met.
+> **The step people skip:** name what you worked out the slow way and add it to the drill, so next time it is recognition. Otherwise the same chord costs full price every time.
 ## ✅ End of test

@@ -18,7 +18,9 @@ tags: [yt-note, music, history, michael-jackson, interview]
 
 ## Synopsis
 
-Studio-culture reminiscence about the Westlake sessions — working alongside major artists and producers, and how downtime between takes (equipment adjustments, waiting on someone) often produced the most interesting conversations. Credits Quincy Jones's ability to build a nurturing creative environment as what drew exceptional performances out of musicians. No specific production technique — atmosphere and studio-leadership observations only.
+- Studio-culture reminiscence about the Westlake sessions — working alongside major artists and producers, and how downtime between takes (equipment adjustments, waiting on someone) often produced the most interesting conversations.
+  - Credits Quincy Jones's ability to build a nurturing creative environment as what drew exceptional performances out of musicians.
+  - No specific production technique — atmosphere and studio-leadership observations only.
 
 ## What's taught
 

@@ -18,7 +18,9 @@ tags: [yt-note, music, career]
 
 ## Synopsis
 
-Bennett's practical tips from a decade of full-time gigging (weddings, bars, restaurants, hotels) before YouTube became his main income. Almost entirely working-gig-musician logistics rather than production or theory — most of it assumes a live-performance career (bands, venues, being hired for events), which is a different lane from home/studio production. A handful of tips generalize beyond gigging.
+- Bennett's practical tips from a decade of full-time gigging (weddings, bars, restaurants, hotels) before YouTube became his main income.
+  - Almost entirely working-gig-musician logistics rather than production or theory — most of it assumes a live-performance career (bands, venues, being hired for events), which is a different lane from home/studio production.
+  - A handful of tips generalize beyond gigging.
 
 ## What's taught
 

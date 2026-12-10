@@ -20,15 +20,27 @@ swept: 2026-07-19
 ### 2. Rhodes / keys — the center
 - [[1 Electric Piano Track|Electric Piano Track]] fully: Keyscape Rhodes, tube bark, chorus, tremolo. Voicings: rootless extensions (let the bass own the root), lots of 9ths.
 - Alt centers: Wurli for grit, [[Keyscape]] Pianet for the dreamier lane. [[Keyscape]]'s **"Creative" preset category** (beyond the standard piano/EP patches) is a deep source worth auditioning for jazzy chord textures. → Max Konyi, [[Jazzy LoFi Hip-Hop - Beat Breakdown]]
-- **Writing the actual chords: melody-first harmonization** — write drums, then a simple diatonic top-line melody in the upper-mid register (leaves room to stack dense voicings underneath), THEN build the chords under it note by note (chord-tone or extension choice per melody note, inversions for smooth bass motion, mostly diatonic with one non-diatonic "special" chord like a tritone-sub cadence into the tonic). Full method + worked A minor example: [[Chord Progressions]] → [[How to Write Neo-Soul and R&B Chords - A Simple Method|Max Konyi]].
-- **A half-diminished-centered jazzy vamp is a strong, easy default loop**: F♯ø7 → Fm6 → C9/E (over E), ambiguous between major/minor — the iiø7 half-diminished pre-dominant color (see [[Borrowed Chords|Borrowed Chords]]'s workhorse table) doing the genre's harmonic heavy lifting on its own, looped with a secondary low-octave arpeggio layer under the main voicing for movement without changing the harmony. → Max Konyi, [[Jazzy LoFi Hip-Hop - Beat Breakdown]]
+- **Writing the actual chords: melody-first harmonization**
+  - Write drums, then a simple diatonic top-line melody in the upper-mid register (leaves room to stack dense voicings underneath), THEN build the chords under it note by note (chord-tone or extension choice per melody note, inversions for smooth bass motion, mostly diatonic with one non-diatonic "special" chord like a tritone-sub cadence into the tonic).
+  - Full method + worked A minor example: [[Chord Progressions]]
+  - → [[How to Write Neo-Soul and R&B Chords - A Simple Method|Max Konyi]].
+- **A half-diminished-centered jazzy vamp is a strong, easy default loop**
+  - F♯ø7 → Fm6 → C9/E (over E), ambiguous between major/minor
+  - The iiø7 half-diminished pre-dominant color (see [[Borrowed Chords|Borrowed Chords]]'s workhorse table) doing the genre's harmonic heavy lifting on its own, looped with a secondary low-octave arpeggio layer under the main voicing for movement without changing the harmony. → Max Konyi, [[Jazzy LoFi Hip-Hop - Beat Breakdown]]
 
 ### 3. Bass — round, felt, behind
 - Hofner thumb-style ([[1 Electric Bass DI Track|Electric Bass DI Track]] technique section — this is exactly the modern hip hop Hofner use) or muted P-bass samples: dark (LPF ~3–5 kHz), compressed smooth ([[LALA]]), *slightly behind* the kick.
 
 ### 4. Texture — the lo-fi layer
 - [[RC-20 Retro Color]] is the genre plugin: wobble + noise + crush on keys, loops, even the whole [[2 Drums Group|Drums Group]]. [[Kramer Tape]] 7.5 ips for the rounder version.
-- **A concrete from-scratch RC-20 lofi preset, module by module**: **Noise** — pink over white (skip vinyl this time), quiet; **Wobble/Flux** — full flux to audition, then pulled back to a subtler amount, following the notes slightly, switched to MONO (not RC-20's stereo default); **Distort** — subtle tube for grit, skip Digital/bitcrush this pass; **Space** — big; **Magnetic** — a volume-fluctuation + flutter/tremolo layer, dialed to taste. Sidechain everything against the kick as a baseline habit — "especially in lofi" — for the genre's spacious, meaningful-kick-hit feel. → [[RC-20 Retro Color]], [[Sidechaining]] — Max Konyi, [[Jazzy LoFi Hip-Hop - Beat Breakdown]]
+- **A concrete from-scratch RC-20 lofi preset, module by module**
+  - **Noise** — pink over white (skip vinyl this time), quiet
+  - **Wobble/Flux** — full flux to audition, then pulled back to a subtler amount, following the notes slightly, switched to MONO (not RC-20's stereo default)
+  - **Distort** — subtle tube for grit, skip Digital/bitcrush this pass
+  - **Space** — big
+  - **Magnetic** — a volume-fluctuation + flutter/tremolo layer, dialed to taste.
+  - Sidechain everything against the kick as a baseline habit — "especially in lofi" — for the genre's spacious, meaningful-kick-hit feel.
+  - → [[RC-20 Retro Color]], [[Sidechaining]] — Max Konyi, [[Jazzy LoFi Hip-Hop - Beat Breakdown]]
 - Vinyl/tape noise beds *under* the mix (quiet, constant) glue sparse arrangements.
 - Dark mixes on purpose: gentle global LPF tilt ([[Ghz Tiltshift 3]] darker), nothing sizzles.
 
@@ -68,14 +80,25 @@ swept: 2026-07-19
 
 ## From videos
 
-- **A genuinely jazzier, 6/8 sibling lane — recognized by counting the drums in THREE, not the usual four.** PARTYNEXTDOOR's "Joy" (*P3*) sits in 6/8; the tell is the drums grouping one-two-three, one-two-three instead of one-two-three-four. Built on a Bm9–C♯m7–Amaj9 vamp (minor 9ths/7ths resolving on a major 9th with an inverted color tone — see [[Chord Inversions]]), a rolled bass-note-first chord voicing for natural bounce, and swing pushed to ~50% specifically because it's "unique" 6/8 material — the same swing-for-odd-meters habit this channel also applies to afrobeats. Arrangement built entirely by subtraction across four 8-bar sections rather than new material per section. Full recipe: [[PARTYNEXTDOOR Jazz Sample Chain]]. → [[Chord Progressions]], [[Rhythm and Groove]], [[Arrangement and Song Form]] — loner, [how to make moody vintage r&b samples for partynextdoor (sounds like a real jazz sample)](https://www.youtube.com/watch?v=wD4RzEKo7vU)
+- **A genuinely jazzier, 6/8 sibling lane — recognized by counting the drums in THREE, not the usual four.**
+  - PARTYNEXTDOOR's "Joy" (*P3*) sits in 6/8; the tell is the drums grouping one-two-three, one-two-three instead of one-two-three-four.
+  - Built on a Bm9–C♯m7–Amaj9 vamp (minor 9ths/7ths resolving on a major 9th with an inverted color tone — see [[Chord Inversions]]), a rolled bass-note-first chord voicing for natural bounce, and swing pushed to ~50% specifically because it's "unique" 6/8 material
+  - The same swing-for-odd-meters habit this channel also applies to afrobeats.
+  - Arrangement built entirely by subtraction across four 8-bar sections rather than new material per section.
+  - Full recipe: [[PARTYNEXTDOOR Jazz Sample Chain]].
+  - → [[Chord Progressions]], [[Rhythm and Groove]], [[Arrangement and Song Form]] — loner, [how to make moody vintage r&b samples for partynextdoor (sounds like a real jazz sample)](https://www.youtube.com/watch?v=wD4RzEKo7vU)
 
 ## Chill-Hop / Lo-fi-Hop (instrumental beat variant)
 
-A closely related, instrumental-first lane — the "lo-fi beats to study/chill to" beat-tape sound — sharing this genre's jazzy extended harmony and warm, imperfect texture but built more like a drum-led beat than a vocal-centric neo-soul arrangement. Slightly brighter/tighter than the Dilla-time pillar above; less about the drag, more about a tight, high-pitched kick and a jazzy chord bed under a simple lead.
+- A closely related, instrumental-first lane — the "lo-fi beats to study/chill to" beat-tape sound — sharing this genre's jazzy extended harmony and warm, imperfect texture but built more like a drum-led beat than a vocal-centric neo-soul arrangement.
+- Slightly brighter/tighter than the Dilla-time pillar above; less about the drag, more about a tight, high-pitched kick and a jazzy chord bed under a simple lead.
 
-- **Beatbox the groove before programming drums** — vocalize the target beat into the track first (voice/body find a groove faster and more expressively than fingers on a MIDI grid), then program the actual drum hits to match what got beatboxed — reveals swing/feel before committing to a grid. → [[Rhythm and Groove]]
-- **86 BPM chill-hop kit: tight high-pitched kick, a second kick-sample pitched way up and repurposed as the snare, 3 panned clap layers at low volume, jazz hats, filtered "weird sample" toms, shaker + cymbals** — a full worked drum-kit build for the genre, several elements repurposed/found rather than purpose-sourced. → [[Sound Selection Guide]]
+- **Beatbox the groove before programming drums**
+  - Vocalize the target beat into the track first (voice/body find a groove faster and more expressively than fingers on a MIDI grid), then program the actual drum hits to match what got beatboxed — reveals swing/feel before committing to a grid.
+  - → [[Rhythm and Groove]]
+- **86 BPM chill-hop kit: tight high-pitched kick, a second kick-sample pitched way up and repurposed as the snare, 3 panned clap layers at low volume, jazz hats, filtered "weird sample" toms, shaker + cymbals**
+  - a full worked drum-kit build for the genre, several elements repurposed/found rather than purpose-sourced.
+  - → [[Sound Selection Guide]]
 - **Jazzy extended-chord progression example:** Dm9 → Am7(11) → F♯m7♭5 → Fmaj7 → E♭9(♯11) → Dm → Am, repeat with F♯m7♭5 → Am9 → Am6 → an altered chord — a dense ii-based extended/altered vocabulary that still sits comfortably under a laid-back beat.
 - **Lock harmony with a rough real-guitar take before finalizing the arrangement** — a quick, deliberately unpolished guitar pass just to confirm the chord voicings read well over the groove; refine or re-record after.
 - **Muted saw lead with a mod-wheel-gated LFO pitch wobble** — LFO1 → both oscillators' pitch, but only audible once the mod wheel is raised — an expressive, performable wobble rather than a static modulation. → [[Modulation]], [[Wavetable]]

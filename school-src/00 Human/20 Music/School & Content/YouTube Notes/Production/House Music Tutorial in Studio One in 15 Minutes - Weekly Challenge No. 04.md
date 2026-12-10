@@ -19,7 +19,8 @@ briefed: backlog
 
 ## Synopsis
 
-Weekly Challenge #4: minimal house at 128 BPM, "mix as I go," speed-built in **Studio One** (a different DAW than Nate's Ableton Live — techniques below are DAW-agnostic). This is the most mix-craft-dense of the four videos in this batch — Max narrates concrete engineering decisions in real time: a velocity-discipline habit (always start maxed, only ever reduce), stereo-informed clap/snare layering, attack-vs-body kick compression for punch, 16th-note vs 8th-note swing, drum-bus glue compression rationale, a bass philosophy split between "childish simple" and "syncopated funky" house baselines, heavy sidechaining, a chord-extensions-vs-triads aggression tradeoff, a 4-bar "state then tail" phrase structure, percussion routed through a serial small→large reverb chain (echoing the tiered-reverb-for-realism logic already documented from the jazz-fusion breakdown), and an organ-derived synth-pad tone built by stripping harmonics from an organ patch.
+- Weekly Challenge #4: minimal house at 128 BPM, "mix as I go," speed-built in **Studio One** (a different DAW than Nate's Ableton Live — techniques below are DAW-agnostic).
+  - This is the most mix-craft-dense of the four videos in this batch — Max narrates concrete engineering decisions in real time: a velocity-discipline habit (always start maxed, only ever reduce), stereo-informed clap/snare layering, attack-vs-body kick compression for punch, 16th-note vs 8th-note swing, drum-bus glue compression rationale, a bass philosophy split between "childish simple" and "syncopated funky" house baselines, heavy sidechaining, a chord-extensions-vs-triads aggression tradeoff, a 4-bar "state then tail" phrase structure, percussion routed through a serial small→large reverb chain (echoing the tiered-reverb-for-realism logic already documented from the jazz-fusion breakdown), and an organ-derived synth-pad tone built by stripping harmonics from an organ patch.
 
 ## Techniques
 

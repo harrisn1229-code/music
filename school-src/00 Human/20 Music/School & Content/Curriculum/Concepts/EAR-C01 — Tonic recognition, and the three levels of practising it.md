@@ -12,11 +12,22 @@ lesson: 1
 **Q.** What is the tonic *as a feeling*, and what are the three escalating ways to practise finding it?
 
 > [!question]- Answer
-> Home — rest, completion, stability, **independent of the absolute pitch**. The same physical C feels nothing like itself as tonic of C major vs as scale degree 5 of F major. Practise it: **(1) scale-based** — play a scale and stop one note short, then *sing* the resolution before playing it. **(2) progression-based** — play a progression that stays in one key, stop on a non-tonic chord, sing the resolution. **(3) real-music-based** — flag the tonic chord every time it recurs in a song you know, then stop an *unheard* song at a random moment and sing the resolution before checking.
+> **Tonic = home** — rest, completion, stability, **independent of absolute pitch.**
+>
+> The same C feels nothing alike as tonic of C major vs scale degree 5 of F major.
+>
+> **Three levels:**
+>
+> **1. Scale-based** — play a scale, stop one note short, *sing* the resolution before playing it.
+>
+> **2. Progression-based** — play a progression in one key, stop on a non-tonic chord, sing the resolution.
+>
+> **3. Real music** — flag the tonic chord each time it recurs in a song you know. Then stop an *unheard* song at a random moment, sing the resolution, check.
 
 ## Why it matters
 
-Every one of your six progression questions came back blank, and all six of them start here. The ear already infers a tonic automatically — the training is becoming *consciously aware* of what it already does. Singing the resolution trains it harder than only listening for it, because producing the feeling locks it in.
+- Every progression skill starts here. The ear already infers a tonic; the training is becoming *consciously aware* of it.
+- Singing the resolution trains harder than listening, because producing the feeling locks it in.
 
 ## Drill
 

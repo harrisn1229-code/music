@@ -12,15 +12,20 @@ lesson: 2
 **Q.** Run the guide tones through Dm7 – G7 – Cmaj7 and say what the two lines do.
 
 > [!question]- Answer
-> Dm7 is F and C · G7 is B and F · Cmaj7 is E and B. One line runs **C → B → B**, the other **F → F → E**.
+> Guide tones: Dm7 = F, C · G7 = B, F · Cmaj7 = E, B.
 >
-> Nothing leaps. One voice holds while the other moves a half step, then they swap. **Each chord's 3rd is held over as the next chord's 7th, and each chord's 7th falls a half step onto the next chord's 3rd** — that is not a coincidence, it is what root motion by fifths does, and it is the mechanical reason the cell sounds inevitable rather than merely conventional.
+> Line 1 (7ths): **C → B → B**. Line 2 (3rds): **F → F → E**.
+>
+> Nothing leaps: one voice holds while the other moves a half step, then they swap.
+>
+> **Each 3rd is held as the next chord's 7th; each 7th falls a half step onto the next chord's 3rd.**
+>
+> Not a coincidence — it's what root motion by fifths does, and why the cell sounds inevitable.
 
 ## Why it matters
 
-It turns voice leading into a procedure instead of a judgement call: solve the horizontal problem first, fix any leap bigger than a step by inverting the chord or choosing a different extension, and only then decide the full voicings.
-
-It also gives the concrete test for a substitution. A substitute that keeps the guide-tone lines stepwise is a good one — which is exactly why the tritone sub works, since it *swaps* the guide tones rather than disturbing them.
+- Voice leading becomes a procedure: solve the horizontal problem first, fix leaps bigger than a step (invert or change extension), then decide voicings.
+- Test for a substitution: a good one keeps guide-tone lines stepwise. The tritone sub works because it *swaps* the guide tones.
 
 ## Drill
 

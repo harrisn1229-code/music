@@ -19,7 +19,9 @@ briefed: backlog
 
 ## Synopsis
 
-A tight, practical drum-bus gain-staging lesson: get loudness from compression + saturation working together subtly, not from hard limiting. Disclosure's target is a drum bus that sounds almost the same bypassed vs. engaged — just "a soft squelch in the hi-hats" — while quietly gaining several dB of perceived loudness. The exception that proves the rule: for this specific raw, minimal track (drums/bass/beeps only) he pushes it much harder than he says he ever would on a pop song with a soft lead vocal up front.
+- A tight, practical drum-bus gain-staging lesson: get loudness from compression + saturation working together subtly, not from hard limiting.
+  - Disclosure's target is a drum bus that sounds almost the same bypassed vs. engaged — just "a soft squelch in the hi-hats" — while quietly gaining several dB of perceived loudness.
+  - The exception that proves the rule: for this specific raw, minimal track (drums/bass/beeps only) he pushes it much harder than he says he ever would on a pop song with a soft lead vocal up front.
 
 ## Techniques
 

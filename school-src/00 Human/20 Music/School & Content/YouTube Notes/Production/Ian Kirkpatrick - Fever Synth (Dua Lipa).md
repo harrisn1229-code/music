@@ -21,7 +21,9 @@ briefed: backlog
 
 ## Synopsis
 
-Ian opens the main synth from Dua Lipa & Angèle's "Fever" and walks the whole insert chain. The synth itself is a **Nexus preset ("Pikes One")** from an older Nexus version — but the *character* is all in the stacked processing, aimed at a **crackly, digital-clipped, "messed-up" tone**. Includes his half-joking "secret tip": a multiband doing nothing.
+- Ian opens the main synth from Dua Lipa & Angèle's "Fever" and walks the whole insert chain.
+  - The synth itself is a **Nexus preset ("Pikes One")** from an older Nexus version — but the *character* is all in the stacked processing, aimed at a **crackly, digital-clipped, "messed-up" tone**.
+  - Includes his half-joking "secret tip": a multiband doing nothing.
 
 ## Techniques
 

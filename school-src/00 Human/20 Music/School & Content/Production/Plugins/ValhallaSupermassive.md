@@ -33,7 +33,9 @@ Used on a dedicated send/return for large-scale ambient texture design.
 
 ## Techniques
 
-- **Automate Delay and Warp together over a buildup for a growing lead-vocal reverb effect** — rather than a static send level, ride the pre-delay ("Delay") and pitch/modulation ("Warp") controls together across a buildup section so the reverb itself grows and shifts character as the section develops. → [[Automation]] — Sol State, [I found the 15 BEST FREE PLUGINS on the internet (and they are soooo good)](https://www.youtube.com/watch?v=0BTcW2PNrnA)
+- **Automate Delay and Warp together over a buildup for a growing lead-vocal reverb effect**
+  - Rather than a static send level, ride the pre-delay ("Delay") and pitch/modulation ("Warp") controls together across a buildup section so the reverb itself grows and shifts character as the section develops.
+  - → [[Automation]] — Sol State, [I found the 15 BEST FREE PLUGINS on the internet (and they are soooo good)](https://www.youtube.com/watch?v=0BTcW2PNrnA)
 
 ## Key Parameters
 

@@ -36,8 +36,12 @@ Runs inline in the signal/MIDI chain at the point it's inserted; combines with w
 
 ## Techniques
 
-- **The unowned "Wave LFO" alternative — bipolar, sample-derived, no live audio needed** — dnksaus's own Max for Live device drops any audio file straight in and generates its modulation curve from that file's waveform (Scale/Zoom/Offset/Smooth/Phase shape it), which differs from Envelope Follower in two ways worth knowing even without owning it: it's **bipolar** (real peaks and troughs around center) where Envelope Follower is unipolar (rises from a floor only), and it can be scrubbed/auditioned by reading the file directly, without routing a live audio track through it first. → [[LFO]], [[Plugin Wishlist]] — dnksaus, [I Dropped a Max for Live Device...](https://www.youtube.com/watch?v=ySEqr3VW8wc)
-- **Make a texture layer follow the melody's dynamics** — map an Envelope Follower reading a drum loop or lead line to a volume-raising [[Utility]] on a separate texture track, so the texture swells and recedes with the source's own dynamics instead of sitting at a static level. → [[Ambient Texture and Field Recording]] — dnksaus, [Texturing Your Tracks in Ableton](https://www.youtube.com/watch?v=9Bab-gq4E00)
+- **The unowned "Wave LFO" alternative — bipolar, sample-derived, no live audio needed**
+  - Dnksaus's own Max for Live device drops any audio file straight in and generates its modulation curve from that file's waveform (Scale/Zoom/Offset/Smooth/Phase shape it), which differs from Envelope Follower in two ways worth knowing even without owning it: it's **bipolar** (real peaks and troughs around center) where Envelope Follower is unipolar (rises from a floor only), and it can be scrubbed/auditioned by reading the file directly, without routing a live audio track through it first.
+  - → [[LFO]], [[Plugin Wishlist]] — dnksaus, [I Dropped a Max for Live Device...](https://www.youtube.com/watch?v=ySEqr3VW8wc)
+- **Make a texture layer follow the melody's dynamics**
+  - Map an Envelope Follower reading a drum loop or lead line to a volume-raising [[Utility]] on a separate texture track, so the texture swells and recedes with the source's own dynamics instead of sitting at a static level.
+  - → [[Ambient Texture and Field Recording]] — dnksaus, [Texturing Your Tracks in Ableton](https://www.youtube.com/watch?v=9Bab-gq4E00)
 
 ## See also
 
@@ -50,10 +54,13 @@ Runs inline in the signal/MIDI chain at the point it's inserted; combines with w
 
 **High-level points:**
 - The device tracks incoming amplitude and turns it into a continuous control curve — it's a signal-to-modulation converter, not an audio effect itself; nothing changes unless a parameter is Mapped to it.
-- Two operating modes change how it behaves entirely: **Modulation** (default) modulates *around* whatever value the target parameter is already set to — the base value stays live and automatable, and Polarity (Bipolar/Unipolar) decides whether the modulation swings both directions or only up from the base. **Remote Control** hands full ownership of the parameter to the device — manual tweaking is locked out, and Min/Max sliders define the whole swing range.
-- Rise and Fall are the envelope's attack/release — Rise smooths how fast the curve chases a rising signal, Fall smooths how fast it relaxes back down. Slow Fall = classic pumping/ducking sustain; fast Fall = tight, percussive tracking (good for gating a filter to a kick).
+- Two operating modes change how it behaves entirely: **Modulation** (default) modulates *around* whatever value the target parameter is already set to — the base value stays live and automatable, and Polarity (Bipolar/Unipolar) decides whether the modulation swings both directions or only up from the base.
+  - **Remote Control** hands full ownership of the parameter to the device — manual tweaking is locked out, and Min/Max sliders define the whole swing range.
+- Rise and Fall are the envelope's attack/release — Rise smooths how fast the curve chases a rising signal, Fall smooths how fast it relaxes back down.
+  - Slow Fall = classic pumping/ducking sustain; fast Fall = tight, percussive tracking (good for gating a filter to a kick).
 - Delay can offset the modulation in absolute time or tempo-synced beat divisions — useful for anticipation effects (modulation arrives slightly before the transient it's tracking, e.g. via negative delay) or deliberately lagging the response.
-- Sidechain routing lets the follower track a *different* signal than the one it's inserted on (e.g. a kick track driving a bass filter) — choose Pre FX / Post FX / Post Mixer for the tap point, and Sidechain Mix blends track input vs. the external source rather than being a hard either/or switch.
+- Sidechain routing lets the follower track a *different* signal than the one it's inserted on (e.g. a kick track driving a bass filter)
+  - Choose Pre FX / Post FX / Post Mixer for the tap point, and Sidechain Mix blends track input vs. the external source rather than being a hard either/or switch.
 - Up to 8 parameters can be Mapped simultaneously (Show/Hide Multimap reveals slots beyond the first) — one envelope can drive a whole chain of things at once (filter cutoff + reverb send + saturation drive, for instance) with independent Min/Max ranges per mapped target.
 
 ## Used in my chains

@@ -38,7 +38,8 @@ Sits at the top of an instrument chain; commonly routed through a short reverb/d
 - 📄 [Live Instrument Reference — Collision](https://www.ableton.com/en/manual/live-instrument-reference/) (web-only, no per-device PDF — Live 12 manual chapter; Collision was co-developed with Applied Acoustics Systems)
 
 **High-level points:**
-- Signal flow is a literal physical cause-and-effect chain: an exciter (Mallet or Noise) strikes/excites up to two Resonators, routed in series or parallel — the manual's own example: "a beater strikes a tuned bar (Resonator 1); the tuned bar's resonance is amplified by a resonating tube (Resonator 2)."
+- Signal flow is a literal physical cause-and-effect chain: an exciter (Mallet or Noise) strikes/excites up to two Resonators, routed in series or parallel
+  - The manual's own example: "a beater strikes a tuned bar (Resonator 1); the tuned bar's resonance is amplified by a resonating tube (Resonator 2)."
 - Two independent exciters exist and can run together: **Mallet** (an impact model — Stiffness/Noise/Color) and **Noise** (a filtered white-noise burst with its own ADSR) — combine them for hybrid struck-plus-breathy percussion, or use Noise alone as a pure texture generator.
 - Each Resonator's physical **model** (Beam, Marimba, String, Membrane, Plate, Pipe, Tube) matters more than any knob tweak — a Membrane will never sound like a String no matter how Decay/Brightness are set. Pick the model first.
 - **Decay** and **Material/Radius** are the two axes of an X-Y pad — Decay (vertical) is how long the resonator rings, Material/Radius (horizontal) is how that damping varies across frequencies, i.e. the *timbre* of the ring, not just its length.

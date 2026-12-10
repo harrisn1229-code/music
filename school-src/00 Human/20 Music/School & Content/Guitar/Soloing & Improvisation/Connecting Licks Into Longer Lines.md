@@ -8,29 +8,44 @@ music_enriched: true
 
 # Connecting Licks Into Longer Lines
 
-Part of [[Bebop Vocabulary]]'s vocabulary-acquisition material and a cousin of [[Arpeggio Shapes for Playing Over Changes]]'s "lick-splicing across shapes" section — but where that page splices fragments of **arpeggio shapes**, this note is about splicing whole **memorized licks/vocabulary phrases** (transcribed from a real solo) into new combinations. Distinct from [[Solo Analysis and Concept Extraction]], which reduces a transcribed solo to a named reusable *concept*; this method keeps the actual licks intact as raw material and focuses on the mechanics of gluing two or more of them together into one flowing line.
+**What it is** — gluing whole memorised licks (transcribed from a real solo) into one flowing line.
+- Part of [[Bebop Vocabulary]]'s vocabulary-acquisition material.
+- **Versus** the lick-splicing in [[Arpeggio Shapes for Playing Over Changes]] — that splices fragments of arpeggio shapes; this splices whole licks.
+- **Versus** [[Solo Analysis and Concept Extraction]] — that reduces a solo to a named concept; this keeps the licks intact as raw material.
 
 ## The setup: map each lick to a 2-5-1 role first
-Before connecting anything, sort memorized licks by which chord function they work over: **minor language → the ii chord**, **dominant language → the V chord**, **resolving/tag phrases → the I chord**. This sorting step is a prerequisite, not optional — you can't usefully connect two licks until you know which chord each one belongs on. → [[The ii-V-I]]
+**Step 0 — sort licks by chord function** (required before connecting)
+- **minor language** → the ii
+- **dominant language** → the V
+- **resolving / tag phrases** → the I
+- → [[The ii-V-I]]
 
 ## Four connecting devices, in escalating order of difficulty
 
-1. **Proximity linking (the free move).** Before reaching for any of the tools below, check whether the lick you're ending on and the lick you're starting simply already sit close together — one ending on a note a half step (or otherwise close) from where the next one starts. If so, just play them back to back; no scale or rhythm change is needed. *(general starting point: always check this first — it costs nothing and sometimes the connection is already there)*
-2. **Scale walk-up/walk-down as connective tissue.** When the two licks *don't* already sit close together, don't jump straight from one to the other — leave the first lick early (skip its original ending) and walk up or down the diatonic scale that fits the chord you're currently on (e.g. D Dorian over a Dm7) until you land on the exact note the next lick starts on, then play straight into it. The scale isn't decoration here, it's literally the bridge between two otherwise-disconnected phrases. → [[Modal Jazz]], [[Scale Modes Reference]]
-3. **Rhythm editing to enable a connection.** Sometimes a lick's own rhythm (e.g. a run of triplets) makes it awkward to interrupt at a useful point. Simplify the rhythm (triplets → straight eighths is the worked example) specifically so you can break out of the lick earlier and walk toward the next lick's starting note using device 2. This is a deliberate edit made *in service of* the connection, not a general "simplify everything" rule — apply it only where the original rhythm is blocking a clean link.
-4. **Arpeggio as an on-ramp.** Instead of walking a scale, walk a chord arpeggio (any shape that fits the current chord — e.g. a major 7 or minor 7 arpeggio built off a related root over a ii chord) up or down until you land near the target note the next lick starts on, then pivot straight into it. This works because a well-chosen arpeggio shares most of its notes with the underlying chord while still offering a distinct color (a major 7 arpeggio a third above a minor chord's root highlights its 9th; a minor 7 arpeggio off the 5th highlights the 9th and 11th) — see [[Arpeggio Shapes for Playing Over Changes]] for the fretboard-position side of choosing these shapes.
+1. **Proximity linking (the free move).** Check first: does the lick you end on already finish near where the next starts (e.g. a half step away)? If so, play them back to back. No scale or rhythm change needed.
+2. **Scale walk as connective tissue.** If the licks don't sit close, leave the first lick early and walk up or down the diatonic scale of the current chord (e.g. D Dorian over Dm7) until you reach the next lick's first note, then play into it. → [[Modal Jazz]], [[Scale Modes Reference]]
+3. **Rhythm editing.** If a lick's rhythm blocks an early exit, simplify it (triplets → straight eighths), break out sooner and walk to the next lick as in device 2. Edit only where the rhythm blocks a clean link.
+4. **Arpeggio as an on-ramp.** Walk a chord arpeggio instead of a scale until you land near the next lick's start, then pivot in.
+   - A well-chosen arpeggio shares most notes with the chord and adds colour: a major 7 arpeggio a 3rd above a minor chord's root highlights the 9th; a minor 7 arpeggio off the 5th highlights the 9th and 11th.
+   - Shape choice → [[Arpeggio Shapes for Playing Over Changes]].
 
 ## A fifth move, one level deeper: fragment extraction and shared-note reharmonization
-Once individual licks are comfortable, break them into smaller fragments and ask whether a fragment built from one chord's tones will also work over a *different* chord in the same progression — it will, whenever the two chords share enough notes. A fragment built from a major 7 arpeggio (e.g. C major 7) often reharmonizes cleanly over the V and ii chords of the same key (G7, Dm7) because those chords share most of the same notes; a fragment that's mostly a minor 7 arpeggio built a step above the V's root (E minor 7 over a G7-based 2-5-1 in D minor/F major) can work over any of the three 2-5-1 chords for the same reason. Practically: pull the fragment out of its original lick, replay it over the new chord to confirm it still sounds right, then use devices 2-4 above to connect it to the rest of the line. This is the same underlying logic as [[Chord Substitution]] and the shared-upper-structure-triad ii-V-to-iii retargeting already documented on [[The ii-V-I]] — chords that share enough notes are functionally interchangeable for melodic material, not just for comping substitutions.
+**Chords sharing notes share fragments.**
+1. Break a lick into smaller fragments.
+2. Test whether a fragment from one chord also works over another chord in the progression. It does when the chords share enough notes.
+   - A Cmaj7-arpeggio fragment fits G7 and Dm7 in the same key.
+   - A mostly-Em7-arpeggio fragment (a step above the V's root) fits all three chords of a G7-based ii–V–i in D minor / F major.
+3. Replay the fragment over the new chord to confirm it, then connect it with devices 2–4.
+- Same logic as [[Chord Substitution]] and the shared-upper-structure-triad retargeting on [[The ii-V-I]]: chords sharing enough notes are interchangeable for melody, not just comping.
 
 ## A sixth move: transpose a fragment by a fixed interval to a related chord
-Distinct from devices 1–4 above (which connect *two different* licks) and from device 5 above (which finds a *different chord* the same fragment already fits) — this device takes one fragment and **moves it by a fixed interval, then simply replays it**, generating a second phrase for free rather than reaching for new material. Two worked forms, both from Grant Green's own playing as transcribed by Jack Ruch:
-- **Half-step transposition to reinterpret the same shape over the next chord.** Playing a lick from the B♭ altered scale over a B♭7 chord, then sliding the *identical* shape down a half step the instant the harmony moves to E♭7 — the same fingering now reads as an E♭ Lydian-dominant (♯11) color. Works because a half step is exactly the interval relationship between the two chords' roots.
-- **Minor-third transposition as a repeat-and-vary device within one phrase.** A short phrase played over one chord, then immediately transposed up a minor third and replayed — Ruch calls this "a really common theme in a lot of Grant's phrasing," i.e. a genuine recurring habit in Green's improvising, not just a teaching device. Demonstrated three times across one lesson: once inside a 6-2-5-1 turnaround, once reworking a IV-chord lick, and once on a "Blues for Willarine" turnaround line.
-Practically: when a lick sits over one chord and a nearby chord is a half step or minor third away (a very common relationship inside a 6-2-5-1 turnaround's internal half-step and minor-third relationships between adjacent altered/target notes), try the identical shape transposed by that interval before composing anything new. → [[🎵 GRANT GREEN - Number One Green Street]], [[🎵 GRANT GREEN - Miss Ann's Tempo]], [[🎵 GRANT GREEN - Blues for Willarine]] — Jack Ruch, [[Transcribing Licks And Making Them Your Own]]
+**Device 6 — transpose a fragment by a fixed interval, then replay it.** Generates a second phrase for free. Two forms, both from Grant Green as transcribed by Jack Ruch:
+- **Half-step transposition** — a B♭ altered lick over B♭7, slid the **identical shape** down a half step as the harmony moves to E♭7. It now reads as E♭ Lydian dominant (♯11). Works because a half step is the interval between the two roots.
+- **Minor-third transposition** — play a short phrase, then replay it a minor 3rd up. Ruch: "a really common theme in a lot of Grant's phrasing." Shown three times: in a 6–2–5–1 turnaround, in a reworked IV-chord lick, and in a "Blues for Willarine" turnaround line.
+**When to try it** — a lick sits over one chord and a nearby chord is a half step or minor 3rd away (common inside a 6–2–5–1). Transpose the identical shape by that interval before composing anything new. → [[🎵 GRANT GREEN - Number One Green Street]], [[🎵 GRANT GREEN - Miss Ann's Tempo]], [[🎵 GRANT GREEN - Blues for Willarine]] — Jack Ruch, [[Transcribing Licks And Making Them Your Own]]
 
 ## Why this matters
-The headline idea across all six devices: **a memorized lick isn't a fixed object to play start-to-finish, it's raw material.** The actual transferable skill is the connective mechanism — proximity, scale walk-up, rhythm edit, arpeggio on-ramp, shared-note reharmonization, or interval transposition — not any one specific lick. "Steal the licks, mix them like Legos, then bend the rules to make them your own."
+**Headline** — a memorised lick is raw material, not a fixed object. The skill is the connecting mechanism (proximity, scale walk, rhythm edit, arpeggio on-ramp, shared-note reharmonisation, interval transposition), not any one lick. "Steal the licks, mix them like Legos, then bend the rules to make them your own."
 
 ## Related
 [[Bebop Vocabulary]] · [[Arpeggio Shapes for Playing Over Changes]] · [[Solo Analysis and Concept Extraction]] · [[The ii-V-I]] · [[Chord Substitution]] · [[Guide Tones]] · [[Modal Jazz]] · [[Scale Modes Reference]] · [[Transcribing Licks And Making Them Your Own]] · [[🎵 GRANT GREEN - Number One Green Street]] · [[🎵 GRANT GREEN - Miss Ann's Tempo]] · [[🎵 GRANT GREEN - Blues for Willarine]]

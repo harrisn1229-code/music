@@ -125,9 +125,14 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q9.** **It has the gesture of a modulation but not the confirmation, and duration is doing the arguing**
 > *Rubric (5):* says V/V–V supplies a dominant aimed at the new tonic, which is the tonicizing gesture (2) · says there's no cadence *in* the new key, only arrival on its dominant (2) · says the deciding test is whether what follows confirms the new tonic or returns home (1)
-> V/V–V puts a real dominant in front of V and arrives there, which is exactly what tonicization sounds like. What's missing is the confirming cadence: you land on the dominant, not on a new tonic that's been established as home. Four bars is long enough for the ear to start treating V as a centre, which is why it's borderline rather than clear-cut. The decider is what happens next — if the passage cadences in the new key and stays, it modulated; if it slides back to the original tonic, the whole thing was an extended tonicization.
+> **V/V – V:** a real dominant in front of V, which is tonicization.
+> **What's missing:** a confirming cadence in a new tonic. You land on the dominant, not on an established home.
+> **Why borderline:** four bars is long enough for V to start sounding like a centre.
+> **Decider:** if the passage cadences in the new key and stays, it modulated; if it slides back to the original tonic, it was an extended tonicization.
 >
 > **Q10.** **They create moments where the melody disagrees with the harmony and then resolves**
 > *Rubric (5):* says chord tones alone agree with the harmony at every point (2) · says non-harmonic tones introduce momentary dissonance (2) · says the resolution of that dissonance is what produces melodic motion or interest (1)
-> A melody built only from chord tones is consonant on every note, so nothing is ever unsettled and there's nothing to resolve — that's precisely what makes it read as an arpeggio rather than a tune. Non-harmonic tones put the line briefly at odds with what's underneath it, and the step out of that friction into a chord tone is the smallest unit of melodic motion. The interest isn't in the dissonance itself; it's in the pattern of leaving and returning.
+> **Chord tones only:** consonant on every note, nothing to resolve, so it reads as an arpeggio rather than a tune.
+> **Non-harmonic tones:** put the line briefly at odds with the chord; the step into a chord tone is the smallest unit of melodic motion.
+> **The interest:** in the leaving and returning, not the dissonance itself.
 ## ✅ End of test

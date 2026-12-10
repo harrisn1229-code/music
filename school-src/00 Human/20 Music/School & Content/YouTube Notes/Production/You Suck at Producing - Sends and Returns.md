@@ -19,7 +19,9 @@ tags: [yt-note, music, production, routing, reverb, delay]
 📺 [Watch on YouTube](https://www.youtube.com/watch?v=SzTGuvAqqfU)
 
 ## Synopsis
-A basic-mechanics walkthrough of Ableton's send/return system, wrapped in the channel's usual joke framing (sends as "love," returns as "people" — a good one and a horrible one). Under the bit, it covers the actual UI: the R button to open the returns panel, the S button to reveal each track's per-return send knobs, deleting and inserting return tracks, and — the one genuinely useful piece of routing knowledge in the video — that a return track can itself send into *another* return track, but that behavior is off by default and has to be manually switched on per return via right-click → Enable Send. Short and basic, but that last point is a real, easy-to-miss Ableton routing capability worth knowing.
+- A basic-mechanics walkthrough of Ableton's send/return system, wrapped in the channel's usual joke framing (sends as "love," returns as "people" — a good one and a horrible one).
+  - Under the bit, it covers the actual UI: the R button to open the returns panel, the S button to reveal each track's per-return send knobs, deleting and inserting return tracks, and — the one genuinely useful piece of routing knowledge in the video — that a return track can itself send into *another* return track, but that behavior is off by default and has to be manually switched on per return via right-click → Enable Send.
+  - Short and basic, but that last point is a real, easy-to-miss Ableton routing capability worth knowing.
 
 ## Techniques
 - **R and S are the two panel toggles that make sends/returns usable** — **R** (bottom-right of the screen) opens the Return Tracks panel where each return's own device chain and Dry/Wet live; **S** reveals, on every track, one small send knob per existing return (labeled A, B, C…) — turning a track's send knob up is how much of that track's signal reaches that return's effect. → [[Reverb]] (Ableton), [[Delay]] (Ableton)

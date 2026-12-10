@@ -36,7 +36,9 @@ A simple tonal pass on a track or bus.
 The **broad "seat it" tone stage** — a hi-fi tilt/shelf EQ used late to sit a source against the vocal, not to carve surgically (that's [[Pro-Q 4]]'s job):
 
 - **[[1 Electric Bass DI Track|Electric Bass DI Track]]** — *slot 4, broad seat*: darker (Bass +1.5, Treble −1) for Motown support, brighter (Treble +1.5) for melodic/McCartney lines.
-- **[[1 Electric Guitar Amp Track|Electric Guitar Amp Track]]** — *slot 5, broad tone*: Treble −1.5 dB with a low Treble Slope so the darkening is broad rather than shelf-y, and **Master Air −20 to −30%** to push the guitar back behind the vocal — guitars give up 2–5 kHz where the vocal lives ([[Masking and Carving]]).
+- **[[1 Electric Guitar Amp Track|Electric Guitar Amp Track]]**
+  - *slot 5, broad tone*: Treble −1.5 dB with a low Treble Slope so the darkening is broad rather than shelf-y, and **Master Air −20 to −30%** to push the guitar back behind the vocal
+  - Guitars give up 2–5 kHz where the vocal lives ([[Masking and Carving]]).
 - **[[1 Electric Guitar DI Track|Electric Guitar DI Track]]** — *slot 4, broad seat*: darker/brighter to carve the DI lane apart from the mic'd guitar when both are in the song.
 
 ## Key Parameters

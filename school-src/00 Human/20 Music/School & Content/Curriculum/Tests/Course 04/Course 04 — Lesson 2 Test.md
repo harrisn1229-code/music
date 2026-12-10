@@ -118,5 +118,7 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q9.** **The symbol fixes a pitch but not a fingering — and a wrong belief is at least correctable**
 > *Rubric (5):* explains that notation encodes pitch and duration but not physical location (2) · says guitar has multiple locations per pitch, so the reader supplies what the page omits (1) · says a wrong belief is a target you can argue with, while a blank offers nothing to correct (2)
-> Notation encodes what to sound and for how long. On an instrument where each pitch has one home, that's a complete instruction. On guitar it's underspecified: the same written E might be five places, so the reader has to supply a decision the composer never made, in real time, while also reading. That's the load. As for the belief — someone who thinks it's ledger lines has a specific, checkable claim, and showing them a first-position passage that's still hard immediately dislodges it. Someone with no theory of the difficulty has nothing to test and tends to conclude they're simply bad at reading, which points at no fix.
+> **The load:** notation says what to sound and for how long. On guitar that is underspecified, since the same written E can be played in five places. The reader makes a decision the composer never made, in real time, while reading.
+> **The belief:** "it's ledger lines" is a specific, checkable claim. A first-position passage that is still hard dislodges it.
+> **No theory of the difficulty:** nothing to test, so people conclude they are bad at reading, which points at no fix.
 ## ✅ End of test

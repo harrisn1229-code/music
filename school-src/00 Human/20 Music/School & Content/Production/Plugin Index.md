@@ -8,7 +8,10 @@ tags: [plugin, index]
 
 Full reference wiki of every Ableton Live plugin/device in the collection, grouped by role. Source screenshots archived in `_Source Screenshots/`.
 
-Notes are being progressively upgraded with a **Manual** section (instruction-manual PDF in `Manuals/` + high-level points; hardware-original manuals for emulations; community sources when no manual exists) and a **Key Parameters** table (what each control does + technique + artist examples) — done by the manual-enrich sweep member (`Machine/Workflows/manual-enrich.md`), tracked via `manual_enriched: true` frontmatter. Hardware lives in [[Gear Index]]. Patch pages (per-sound settings) live in [[Patch Index]].
+- Notes are being progressively upgraded with a **Manual** section (instruction-manual PDF in `Manuals/` + high-level points; hardware-original manuals for emulations; community sources when no manual exists) and a **Key Parameters** table (what each control does + technique + artist examples)
+- Done by the manual-enrich sweep member (`Machine/Workflows/manual-enrich.md`), tracked via `manual_enriched: true` frontmatter.
+- Hardware lives in [[Gear Index]].
+- Patch pages (per-sound settings) live in [[Patch Index]].
 
 ## EQ (21)
 

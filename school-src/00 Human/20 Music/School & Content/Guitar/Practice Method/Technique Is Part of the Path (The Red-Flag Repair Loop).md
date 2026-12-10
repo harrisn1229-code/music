@@ -59,7 +59,13 @@ Technique (strength, flexibility, dexterity) is physically slow to build: **"wat
 
 ## Related
 
-[[The Practice Priority Pyramid]] (the goal/path framework this note's viewer question was asked about — same channel/author, this video is a direct Q&A follow-up) · [[Vision-Driven Practice and the Overwhelm Reflex]] (sibling goal/vision-level companion — same channel, same "reconnect practice material to a real, specific goal" throughline) · [[Interleaved Practice, Chunking, and Deliberate-Practice Drills]] (Daniel Seriff's "target the trouble spot directly, don't restart from the top" principle — the same isolate-the-exact-spot logic from a different channel) · [[Repetition with Manipulation (Getting Past a Plateau)]] (same channel — the Anders Ericsson/*Peak* research grounding for this note's "go to the exact spot" step) · [[Recording Yourself for Self-Diagnosis]] (Jens Larsen's parallel method for turning a vague "that was bad" reaction into a specific, exercise-able gap — same underlying discipline as red-flag naming, applied via recording instead of live self-monitoring) · [[Angular Reach Exercise]] (a worked milestone-gated technique exercise this note's speed-burst/cross-string-transfer techniques could feed into) · [[Song Practice]]
+- [[The Practice Priority Pyramid]] (the goal/path framework this note's viewer question was asked about — same channel/author, this video is a direct Q&A follow-up)
+- [[Vision-Driven Practice and the Overwhelm Reflex]] (sibling goal/vision-level companion — same channel, same "reconnect practice material to a real, specific goal" throughline)
+- [[Interleaved Practice, Chunking, and Deliberate-Practice Drills]] (Daniel Seriff's "target the trouble spot directly, don't restart from the top" principle — the same isolate-the-exact-spot logic from a different channel)
+- [[Repetition with Manipulation (Getting Past a Plateau)]] (same channel — the Anders Ericsson/*Peak* research grounding for this note's "go to the exact spot" step)
+- [[Recording Yourself for Self-Diagnosis]] (Jens Larsen's parallel method for turning a vague "that was bad" reaction into a specific, exercise-able gap — same underlying discipline as red-flag naming, applied via recording instead of live self-monitoring)
+- [[Angular Reach Exercise]] (a worked milestone-gated technique exercise this note's speed-burst/cross-string-transfer techniques could feed into)
+- [[Song Practice]]
 
 ## From videos
 

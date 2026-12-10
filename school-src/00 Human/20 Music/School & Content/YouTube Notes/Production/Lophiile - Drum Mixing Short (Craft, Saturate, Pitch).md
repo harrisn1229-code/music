@@ -25,7 +25,9 @@ briefed: backlog
 
 ## Techniques
 
-- **Craft drums instead of endless sample-searching:** "You can literally craft the drums — you don't have to search for samples forever. If it kind of sounds like [what you want]: **saturate and pitch** drums to make them really fit." Close-enough sample + [[Saturator]]/[[Decapitator]] + pitch = the sound in your head. Pairs with his full playbook in [[Lophiile - Make Your Drums Slap (Production Tutorial)]] and the [[XO]]/Simpler pitch tools. → [[Sampling and Sound Selection]], [[Kick Design]], [[Saturation and Distortion]]
+- **Craft drums instead of endless sample-searching:** "You can literally craft the drums — you don't have to search for samples forever. If it kind of sounds like [what you want]: **saturate and pitch** drums to make them really fit."
+  - Close-enough sample + [[Saturator]]/[[Decapitator]] + pitch = the sound in your head.
+  - Pairs with his full playbook in [[Lophiile - Make Your Drums Slap (Production Tutorial)]] and the [[XO]]/Simpler pitch tools. → [[Sampling and Sound Selection]], [[Kick Design]], [[Saturation and Distortion]]
 
 ## Routed to
 

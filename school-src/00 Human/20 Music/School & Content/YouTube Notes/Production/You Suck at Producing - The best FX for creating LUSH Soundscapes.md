@@ -19,7 +19,9 @@ briefed: backlog
 📺 [Watch on YouTube](https://www.youtube.com/watch?v=wysKsyJf7dg)
 
 ## Synopsis
-A fast-paced tour of the effects chain Underbelly uses to turn a boring, dry source (demoed on his own voice) into a lush ambient soundscape, pulled from his and Hawk's song "Vitreous." Covers four stages in sequence — reverb (ValhallaShimmer or its free sibling Supermassive), granular texture (Grain Delay plus two dedicated granulizer plugins), tape-style movement (a paid tape emulation plugin's dropout/wobble features, with a stock Chorus-Ensemble + Auto Pan combo as the free alternative), and finally Pitch Map, a note-level re-pitching plugin used three different ways (manual note-dragging, feeding it a vocoder's noise output for instant harmonies, and MIDI-routing it directly for full melodic control). Genuinely useful as a stackable signal-chain recipe rather than one single trick.
+- A fast-paced tour of the effects chain Underbelly uses to turn a boring, dry source (demoed on his own voice) into a lush ambient soundscape, pulled from his and Hawk's song "Vitreous."
+  - Covers four stages in sequence — reverb (ValhallaShimmer or its free sibling Supermassive), granular texture (Grain Delay plus two dedicated granulizer plugins), tape-style movement (a paid tape emulation plugin's dropout/wobble features, with a stock Chorus-Ensemble + Auto Pan combo as the free alternative), and finally Pitch Map, a note-level re-pitching plugin used three different ways (manual note-dragging, feeding it a vocoder's noise output for instant harmonies, and MIDI-routing it directly for full melodic control).
+  - Genuinely useful as a stackable signal-chain recipe rather than one single trick.
 
 ## Techniques
 - **ValhallaShimmer (or free Supermassive) as the reverb foundation for a lush soundscape** — for turning a dry source into an ambient wash, ValhallaShimmer is the first reach; Valhalla's free Supermassive gets close as a zero-cost alternative, especially starting from one of its own reverb presets. → [[ValhallaShimmer]]

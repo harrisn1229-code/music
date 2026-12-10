@@ -19,7 +19,8 @@ tags: [yt-note, music, production, eq, referencing, masking, frequency-analysis]
 📺 [Watch on YouTube](https://www.youtube.com/watch?v=N_KIHqHb_jA)
 
 ## Synopsis
-A track-analysis exercise (credited to Will Marshall) rather than a mixing move on your own track: using a narrow, soloed EQ band swept slowly up a reference track's whole frequency spectrum to hear exactly which element lives where, and why. Deconstructs a Skrillex & AB (credited as "Scarlets and Abstract" in captions) track this way — kick, bass, their overtones, percussion, vocal, and top-end "air" — and draws out the reasoning behind why the kick and bass were tuned to different notes, why club music leans on a handful of keys, and why the very top of the spectrum still matters even though it's nearly inaudible in isolation.
+- A track-analysis exercise (credited to Will Marshall) rather than a mixing move on your own track: using a narrow, soloed EQ band swept slowly up a reference track's whole frequency spectrum to hear exactly which element lives where, and why.
+  - Deconstructs a Skrillex & AB (credited as "Scarlets and Abstract" in captions) track this way — kick, bass, their overtones, percussion, vocal, and top-end "air" — and draws out the reasoning behind why the kick and bass were tuned to different notes, why club music leans on a handful of keys, and why the very top of the spectrum still matters even though it's nearly inaudible in isolation.
 
 ## Techniques
 - **Sweep a narrow, soloed EQ band up a reference track's whole spectrum to map where every element sits** — put EQ Eight on the track, expand the display, narrow one band's Q (hold Option while dragging), and click the headphone solo icon so only that narrow slice of the spectrum plays back. Slowly sweep it up from the bottom (EQ Eight goes down to 10 Hz) while the frequency/note readout in the corner tells you the pitch at each stop, and note what you're hearing at each point. → [[Referencing and Translation]]

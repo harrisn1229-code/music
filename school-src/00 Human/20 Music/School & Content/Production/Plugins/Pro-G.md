@@ -34,7 +34,12 @@ Placed early in a track's chain, before compression and EQ, to control unwanted 
 
 ## Techniques
 
-- **Used as a Gate (not just noise cleanup) specifically to create audible contrast between a hyper-compressed vocal and the space between phrases.** Illangelo (The Weeknd's lead vocal chain): "I use this primarily to create contrast between what's about to be a super, hyper-compressed, focused vocal and we also want to hear that space in between." Setting: opens above Threshold, tucks by only about **12 dB** below it — a partial duck via the Range control, not a hard gate to silence. Positioned right after unowned Vocal Rider and before de-essing/limiting in his chain. Explicitly compared to Waves RVox's built-in Gate feature ([[RVox]]) — he prefers this dedicated plugin over RVox's all-in-one approach for more control, even though it's "a little bit more work." → [[RVox]], [[The Weeknd Vocal Chain]], [[1 Main Vocal Track]] — Illangelo (Mix with the Masters), [[Producing The Weeknd's vocals with Illangelo]]
+- **Used as a Gate (not just noise cleanup) specifically to create audible contrast between a hyper-compressed vocal and the space between phrases.**
+  - Illangelo (The Weeknd's lead vocal chain): "I use this primarily to create contrast between what's about to be a super, hyper-compressed, focused vocal and we also want to hear that space in between." Setting: opens above Threshold, tucks by only about **12 dB** below it
+  - a partial duck via the Range control, not a hard gate to silence.
+  - Positioned right after unowned Vocal Rider and before de-essing/limiting in his chain.
+  - Explicitly compared to Waves RVox's built-in Gate feature ([[RVox]]) — he prefers this dedicated plugin over RVox's all-in-one approach for more control, even though it's "a little bit more work."
+  - → [[RVox]], [[The Weeknd Vocal Chain]], [[1 Main Vocal Track]] — Illangelo (Mix with the Masters), [[Producing The Weeknd's vocals with Illangelo]]
 
 ## Key Parameters
 

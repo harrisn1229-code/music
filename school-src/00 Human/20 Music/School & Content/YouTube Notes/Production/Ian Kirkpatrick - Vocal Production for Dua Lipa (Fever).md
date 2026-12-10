@@ -21,12 +21,16 @@ briefed: backlog
 
 ## Synopsis
 
-A full teardown of Dua Lipa & Angèle's "Fever" lead + background vocals — mostly **her demo vocal on an SM7 in the exact chain**, kept because Corona stopped a re-track. The centerpiece is his **reverb-width automation** (30% wide → 100% to take the song "small to finale"), reverb-cutting for drama, resonance-specific de-essing at the ear's harshest frequency, breath-separation, the send-only transient sidechain trigger, and half-speed/double-time vocal tricks. A masterclass in treating the vocal as the whole arrangement.
+- A full teardown of Dua Lipa & Angèle's "Fever" lead + background vocals — mostly **her demo vocal on an SM7 in the exact chain**, kept because Corona stopped a re-track.
+  - The centerpiece is his **reverb-width automation** (30% wide → 100% to take the song "small to finale"), reverb-cutting for drama, resonance-specific de-essing at the ear's harshest frequency, breath-separation, the send-only transient sidechain trigger, and half-speed/double-time vocal tricks.
+  - A masterclass in treating the vocal as the whole arrangement.
 
 ## Techniques
 
 - **The kept demo take** — Dua did 1–2 takes ("we'll redo later"), then Corona hit; the record is her **demo on the SM7 in this exact vocal chain**. Honest first takes win. → [[Dua Lipa Vocal Chain]], [[Shure SM57]], [[Ian Kirkpatrick - Using AutoTune to Craft Hit Songs]]
-- **Reverb-WIDTH automation: 30% → 100% across the song** — the vocal reverb's *image/width* opens from 30% wide (intro) to full 100% left-right by the finale. "The listener defines the room they're in; then you blow their mind — that was 30, now it's 100." Imaging as an arrangement tool, small→big. → [[Reverb]], [[Width and Stereo]], [[Stereo Field]], [[Depth and Space]]
+- **Reverb-WIDTH automation: 30% → 100% across the song** — the vocal reverb's *image/width* opens from 30% wide (intro) to full 100% left-right by the finale.
+  - "The listener defines the room they're in; then you blow their mind — that was 30, now it's 100."
+  - Imaging as an arrangement tool, small→big. → [[Reverb]], [[Width and Stereo]], [[Stereo Field]], [[Depth and Space]]
 - **Cut the reverb with fades for drama** — he *cuts* reverbs (easier + more control than tails) with little fades, so "the whole song feels like it stops for a second" on a lyric ("suddenly…"). → [[Reverb]], [[Automation]], [[Ear Candy and Hiding Synths]]
 - **De-ess the specific problem resonance, not "sibilance" generally** — knocked out the "**e" of "fever**" ring at ~**2.1–2.6 kHz** (near the ear's harshest resonant band) with a dynamic EQ (C3/C2) rather than a broad de-ess. → [[De-essing]], [[EQ]], [[Soothe2]]
 - **De-ess backgrounds *individually and harshly* for center definition** — heavy per-track de-essing on BGs removes their sibilance so the **stereo image stays wide but the definition lives in the mono center** (the lead's "s" defines the middle). → [[De-essing]], [[2 Backup Vocals Group]], [[Stereo Field]]

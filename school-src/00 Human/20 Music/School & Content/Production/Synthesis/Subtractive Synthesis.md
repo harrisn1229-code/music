@@ -23,7 +23,8 @@ Generate a harmonically rich waveform — a saw or a square — then use a [[Fil
 
 That's not a criticism, it's the definition, and it's the answer to SYN-07 — what actually separates subtractive from FM. Start on a sine, which has no harmonics above the fundamental, and no filter on earth will brighten it. There's nothing there to let through.
 
-It also means **inharmonic content is essentially unreachable.** Saw and square waves have harmonics at whole-number multiples of the fundamental, and filtering can only attenuate those — never move them to non-integer positions. Bells, metal and glass are inharmonic, which is precisely why subtractive synths are bad at them and [[FM Synthesis]] is good at them.
+- It also means **inharmonic content is essentially unreachable.** Saw and square waves have harmonics at whole-number multiples of the fundamental, and filtering can only attenuate those — never move them to non-integer positions.
+- Bells, metal and glass are inharmonic, which is precisely why subtractive synths are bad at them and [[FM Synthesis]] is good at them.
 
 ## The standard patch recipe
 
@@ -58,7 +59,8 @@ The purest ones are [[Analog]], [[Model 84 Polyphonic Synthesizer|Model 84]] and
 
 ## The habit worth building
 
-**Initialize the patch and build it yourself.** Preset-browsing teaches sound *selection*; building teaches sound *design*, and only the second one generalizes. This is exactly the gap the placement found — [[Instrument Preset Map]] shows fluent preset navigation, and SYN-11 showed the signal path underneath was blank.
+- **Initialize the patch and build it yourself.** Preset-browsing teaches sound *selection*; building teaches sound *design*, and only the second one generalizes.
+- This is exactly the gap the placement found — [[Instrument Preset Map]] shows fluent preset navigation, and SYN-11 showed the signal path underneath was blank.
 
 The [[Instrument Preset Map]] advice still holds for working fast under deadline. This is the other mode, for when you're learning.
 

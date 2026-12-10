@@ -20,7 +20,14 @@ briefed: 2026-W31
 
 ## Synopsis
 
-A short, dense deep-dive dedicated entirely to Ableton's stock Vocoder — the payoff video for several earlier deferrals in this vault (Scale-Aware Abuse, Reverb Can Be POWERFUL, and this same batch's Instrument Racks/Color Bass videos all name-dropped Vocoder and explicitly punted full coverage here). Five distinct creative uses in four minutes: (1) Modulator-mode cleanup/de-washing on an already-decent sound via Depth/Release/Range; (2) the pitch-tracking Carrier oscillator as a hidden coloring layer under any source; (3) noise/cymbal-into-texture design (Formant/Release/Depth/Brightness/XY grain control), paired with a high/low splitter for per-band snare use; (4) External-carrier, chord-driven "watery rhythm" texture where band count controls harmonic smoothness; and (5) narrow-Bandwidth Modulator-mode "bloopy swoop" sound design, best found through open-ended 5-minute play sessions rather than dialed in analytically. This is the vault's first dedicated **Vocoder.md** plugin note — created here and immediately backfilled with every previously-deferred Vocoder mention from earlier batches (the Scale-Aware Abuse watery-texture pass, the Color Bass reduced-Range pad, the Dank Sauces "messed up" rack) plus the pre-existing Disclosure/Effects-page routing recipe and artist examples that already lived in [[Modulation]] and [[Pitch and Formant]].
+- A short, dense deep-dive dedicated entirely to Ableton's stock Vocoder — the payoff video for several earlier deferrals in this vault (Scale-Aware Abuse, Reverb Can Be POWERFUL, and this same batch's Instrument Racks/Color Bass videos all name-dropped Vocoder and explicitly punted full coverage here).
+  - Five distinct creative uses in four minutes:
+    - (1) Modulator-mode cleanup/de-washing on an already-decent sound via Depth/Release/Range
+    - (2) the pitch-tracking Carrier oscillator as a hidden coloring layer under any source
+    - (3) noise/cymbal-into-texture design (Formant/Release/Depth/Brightness/XY grain control), paired with a high/low splitter for per-band snare use
+    - (4) External-carrier, chord-driven "watery rhythm" texture where band count controls harmonic smoothness
+    - (5) narrow-Bandwidth Modulator-mode "bloopy swoop" sound design, best found through open-ended 5-minute play sessions rather than dialed in analytically.
+  - This is the vault's first dedicated **Vocoder.md** plugin note — created here and immediately backfilled with every previously-deferred Vocoder mention from earlier batches (the Scale-Aware Abuse watery-texture pass, the Color Bass reduced-Range pad, the Dank Sauces "messed up" rack) plus the pre-existing Disclosure/Effects-page routing recipe and artist examples that already lived in [[Modulation]] and [[Pitch and Formant]].
 
 ## Techniques
 

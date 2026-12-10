@@ -20,7 +20,11 @@ briefed: backlog
 
 ## Synopsis
 
-Jack Ruch isolates one specific blues-guitar skill — playing lead guitar fills that **answer** a vocal/melody line rather than **soloing over** it — and demonstrates it twice against the same backing track (a slow 12-bar blues in C, three chords, with an organ standing in for the vocal melody the guitar has to leave room for). First pass is in the style of B.B. King, built around the "B.B. box" (a major/minor pentatonic blend around the root on the B string) with a signature lean on the major 6th and chord-tone targeting into the V chord, drawn partly from B.B.'s live "Three O'Clock Blues." Second pass is in the style of Albert King — a lower, more purely minor-pentatonic approach across the upper and lower boxes, built on pull-off/slide phrase tails and a practical workaround for Albert's famous multi-pitch bends (which depend on his upside-down, tuned-down, open-tuning setup and can't be exactly replicated on a standard guitar). The most valuable part isn't either style's specific licks so much as the discipline underneath both: **fit the phrase to the space in the form, and use note choice to mark the chord changes, especially the move to the V.**
+- Jack Ruch isolates one specific blues-guitar skill — playing lead guitar fills that **answer** a vocal/melody line rather than **soloing over** it — and demonstrates it twice against the same backing track (a slow 12-bar blues in C, three chords, with an organ standing in for the vocal melody the guitar has to leave room for).
+  - First pass is in the style of B.B.
+  - King, built around the "B.B. box" (a major/minor pentatonic blend around the root on the B string) with a signature lean on the major 6th and chord-tone targeting into the V chord, drawn partly from B.B.'s live "Three O'Clock Blues."
+  - Second pass is in the style of Albert King — a lower, more purely minor-pentatonic approach across the upper and lower boxes, built on pull-off/slide phrase tails and a practical workaround for Albert's famous multi-pitch bends (which depend on his upside-down, tuned-down, open-tuning setup and can't be exactly replicated on a standard guitar).
+  - The most valuable part isn't either style's specific licks so much as the discipline underneath both: **fit the phrase to the space in the form, and use note choice to mark the chord changes, especially the move to the V.**
 
 ## What's taught
 

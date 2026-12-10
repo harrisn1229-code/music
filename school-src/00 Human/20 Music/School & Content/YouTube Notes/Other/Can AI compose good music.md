@@ -18,7 +18,9 @@ tags: [yt-note, music, ai-music, opinion, copyright]
 
 ## Synopsis
 
-An opinion piece (era: AIVA, a mid-2010s AI composer trained to predict the next note from a corpus of classical music) rather than a technique video. Argues AI-generated music is genuinely good at reproducing an existing style's conventions but structurally can't innovate beyond its training data, so it's most useful for "underscore" music — the intentionally-unobtrusive background bed under dialogue/gameplay, where the goal is competent and cheap rather than original. Also covers a real copyright ambiguity: AIVA's license assigns copyright to the paying user (free tier: AIVA keeps it), a company unilaterally deciding a question the video argues should be a legislative one, drawing a parallel to the "monkey selfie" copyright case (two court rulings: non-human authorship isn't copyrightable).
+- An opinion piece (era: AIVA, a mid-2010s AI composer trained to predict the next note from a corpus of classical music) rather than a technique video.
+  - Argues AI-generated music is genuinely good at reproducing an existing style's conventions but structurally can't innovate beyond its training data, so it's most useful for "underscore" music — the intentionally-unobtrusive background bed under dialogue/gameplay, where the goal is competent and cheap rather than original.
+  - Also covers a real copyright ambiguity: AIVA's license assigns copyright to the paying user (free tier: AIVA keeps it), a company unilaterally deciding a question the video argues should be a legislative one, drawing a parallel to the "monkey selfie" copyright case (two court rulings: non-human authorship isn't copyrightable).
 
 ## Techniques
 

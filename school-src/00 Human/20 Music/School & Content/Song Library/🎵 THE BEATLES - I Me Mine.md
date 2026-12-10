@@ -76,10 +76,25 @@ Harrison's **waltz-verse-into-rock-chorus** — notable as the **last thing the 
 
 *Extracted from [[AWP — I Me Mine]] — Alan W. Pollack, "Notes On…" #170.*
 
-**Form.** A folk/blues hybrid over a hard waltz, and the technically remarkable thing is the **metric modulation between the 3/4 verse and the 4/4 refrain, which is arithmetically exact rather than approximate**. In numbers: the verse runs one 3/4 bar per second (180 bpm); divide each bar into two dotted quarters and you get 120, which becomes the refrain's quarter note; coming back, split the 4/4 bar into two halves of two beats and you are back at the original bar rate. Against that precision everything else is left unresolved — both sections open out from i, there is no outro, and the track simply stops. Intro is the verse opening **foreshortened to 6 bars by eliding into verse 1**; verse an unusually long **32 bars, AA′BA″**; refrain **10 bars** — it wants to be a 12-bar blues frame and is cut short by the transition back ([[BLU-C01 — The 12-bar form]]).
+**Form**
+- A folk/blues hybrid over a hard waltz, and the technically remarkable thing is the **metric modulation between the 3/4 verse and the 4/4 refrain, which is arithmetically exact rather than approximate**.
+- In numbers: the verse runs one 3/4 bar per second (180 bpm); divide each bar into two dotted quarters and you get 120, which becomes the refrain's quarter note; coming back, split the 4/4 bar into two halves of two beats and you are back at the original bar rate.
+- Against that precision everything else is left unresolved — both sections open out from i, there is no outro, and the track simply stops.
+- Intro is the verse opening **foreshortened to 6 bars by eliding into verse 1**; verse an unusually long **32 bars, AA′BA″**; refrain **10 bars** — it wants to be a 12-bar blues frame and is cut short by the transition back ([[BLU-C01 — The 12-bar form]]).
 
-**Harmony.** `Verse (32): i – IV – ♭VII – V7 – i (×2, 8 bars each) · iv (4) – V9 (4) · i over a chromatic bass A–G♯–G♮–F♯ – F7 = VI (4+4)` · `Refrain (10): i (4) · iv (2) – i (2) · V (2)`. The verse plays the three minor scales against each other — **a major IV in a minor key**, and ♭VII moving to V, which puts the natural minor's G♮ against the harmonic minor's G♯ ([[SCL-C02 — Harmonic and melodic minor]], [[HAR-C08 — Borrowed chords and modal interchange]]). Steering the verse to **VI7** as its open target is genuinely unusual next to a refrain that ends conventionally on V.
+**Harmony**
+- `Verse (32): i – IV – ♭VII – V7 – i (×2, 8 bars each) · iv (4) – V9 (4) · i over a chromatic bass A–G♯–G♮–F♯ – F7 = VI (4+4)`
+- `Refrain (10): i (4) · iv (2) – i (2) · V (2)`
+- .
+- The verse plays the three minor scales against each other — **a major IV in a minor key**, and ♭VII moving to V, which puts the natural minor's G♮ against the harmonic minor's G♯ ([[SCL-C02 — Harmonic and melodic minor]], [[HAR-C08 — Borrowed chords and modal interchange]]).
+- Steering the verse to **VI7** as its open target is genuinely unusual next to a refrain that ends conventionally on V.
 
-**Notable.** The tune does little more than alternate scale degrees 5 and 6 at the structural level, which reinforces the unfinished quality. Paul's bass is the most composed element ([[POP-C04 — Four chords with a moving bass]]): on any chord lasting two or more bars he **jumps a third from the root to the chord's middle note**, and the final phrase carries a fully exposed chromatic descent. The piano is withheld until the refrain.
+**Notable**
+- The tune does little more than alternate scale degrees 5 and 6 at the structural level, which reinforces the unfinished quality.
+- Paul's bass is the most composed element ([[POP-C04 — Four chords with a moving bass]]): on any chord lasting two or more bars he **jumps a third from the root to the chord's middle note**, and the final phrase carries a fully exposed chromatic descent.
+- The piano is withheld until the refrain.
 
-**Against this page.** The `key:` field here says A major. **Pollack reads the song in A minor** — the same sounding pitch as this page's "G minor verse, capo 2," but he treats the minor as the home key rather than the major refrain. Nothing above has been changed.
+**Against this page**
+- The `key:` field here says A major.
+- **Pollack reads the song in A minor** — the same sounding pitch as this page's "G minor verse, capo 2," but he treats the minor as the home key rather than the major refrain.
+- Nothing above has been changed.

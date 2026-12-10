@@ -12,11 +12,16 @@ lesson: 2
 **Q.** What does an algorithmic humanize actually do, and why does it read as worse than a quantized part?
 
 > [!question]- Answer
-> It scatters timing **randomly** within a threshold. A few hits land well by luck, but the whole reads as *badly played*, because a real drummer's deviations are **informed** — by feel, by groove, by experience — not statistically random. Work instead by playing the part by hand and adjusting after, or quantizing first and nudging manually.
+> Humanize scatters timing **randomly** within a threshold.
+>
+> A few hits land well by luck, but the whole reads as *badly played*. A real drummer's deviations are **informed** (feel, groove, experience), not random.
+>
+> Instead: play the part by hand and adjust after, or quantize first and nudge manually.
 
 ## Why it matters
 
-Random ≠ human is the core insight of the whole realism topic. It also explains why velocity randomisation *within a narrow band* works while timing randomisation doesn't: velocity variance really is close to random, timing variance is structural.
+- Random ≠ human is the core insight of the realism topic.
+- Narrow-band velocity randomisation works because velocity variance really is near random; timing variance is structural.
 
 ## Drill
 

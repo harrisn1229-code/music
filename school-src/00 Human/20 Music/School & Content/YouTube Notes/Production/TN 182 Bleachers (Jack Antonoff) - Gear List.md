@@ -17,7 +17,9 @@ briefed: backlog
 
 ## Synopsis
 
-A Patreon-exclusive gear-list image post accompanying Tape Notes' Bleachers/Jack Antonoff episode (TN 182) — no video/audio, just a 5-page PDF spread of studio plugins and vintage keyboards/samplers/effects. Same shape as the other TN gear-list posts: one-line vendor-style "what it is" blurbs, no artist-specific settings or workflow given for any item — an inventory, not a technique breakdown. The corresponding full-episode post for TN 182 (queued as item 2 of this same batch) is processed separately and, where it gives real technique on any of these items, upgrades the mention there.
+- A Patreon-exclusive gear-list image post accompanying Tape Notes' Bleachers/Jack Antonoff episode (TN 182) — no video/audio, just a 5-page PDF spread of studio plugins and vintage keyboards/samplers/effects.
+  - Same shape as the other TN gear-list posts: one-line vendor-style "what it is" blurbs, no artist-specific settings or workflow given for any item — an inventory, not a technique breakdown.
+  - The corresponding full-episode post for TN 182 (queued as item 2 of this same batch) is processed separately and, where it gives real technique on any of these items, upgrades the mention there.
 
 ## What's shown
 

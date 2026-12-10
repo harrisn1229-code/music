@@ -9,11 +9,20 @@ music_enriched: true
 
 # Drum Kit Basics for Bassists
 
-BassBuzz's "crash course on drum kit basics" — not drum notation (that's [[Drum Notation]]'s job), just the plain-English vocabulary a bassist needs to (1) talk to a drummer without embarrassing themselves and (2) know *which piece of the kit to listen for* when locking in. This was flagged as a genuine gap on [[Locking In With the Drummer]] (via [[Are You an Intermediate Bassist (17-point Checklist)]]'s checklist item "know the names of the pieces of a drum kit") but didn't clear the ≥3-tips bar for a standalone note from that video's brief mention — this video is dedicated to the topic and clears it.
+BassBuzz's "crash course on drum kit basics": plain-English kit vocabulary, not notation (that is [[Drum Notation]]).
+
+**Why a bassist needs it**
+1. Talk to a drummer without embarrassing yourself.
+2. Know *which piece of the kit to listen for* when locking in.
+
+**Why this note exists** — [[Locking In With the Drummer]] flagged the gap via [[Are You an Intermediate Bassist (17-point Checklist)]] ("know the names of the pieces of a drum kit"). That video's brief mention was too thin for its own note. This dedicated video clears the bar.
 
 ## Why this matters for a bassist specifically
 
-Most pro musicians know the basic parts of the drum kit even if they don't play drums — it's baseline ensemble literacy, not drummer-only knowledge. For a bassist it's more than small talk: **knowing which piece is which is the prerequisite to knowing what to listen for**, since the whole "stick with the kick" method (see [[Locking In With the Drummer]]) depends on being able to isolate the kick drum's rhythm out of the full kit by ear.
+Most pro musicians know the parts of the kit even if they don't play drums. It is baseline ensemble literacy.
+
+- **For a bassist it is more than small talk.** Knowing which piece is which is the prerequisite to knowing what to listen for.
+- **Why** — the "stick with the kick" method ([[Locking In With the Drummer]]) needs you to isolate the kick's rhythm from the whole kit by ear.
 
 ## The five pieces, by role
 

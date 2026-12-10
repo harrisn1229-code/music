@@ -34,7 +34,11 @@ Typically an early-chain coloration stage, before EQ and compression finalize th
 
 ## Techniques
 
-- **Named directly as a favorite reverb for extending a heavily-processed bridge vocal, layered alongside other reverbs and delays.** Building a dense bridge vocal stack ("I really love this plugin called Lair, it's like a Reverb"), Lair is added on top of an already-distorted, delayed vocal (see [[Saturn 2]]) specifically "so now you have like an extended feeling" — everything except the vocal is then cut away so the processed result still reads as vocal, not wash. *(qualitative only — no Sparsity/Pre-Delay/Mix values given)* → [[1 Main Vocal Track]], [[Reverb]] — Mix with the Masters (Benny Blanco & Selena Gomez), [Behind the Track｜'Younger And Hotter Than Me' by Selena Gomez & benny blanco](https://www.youtube.com/watch?v=rkJ-LaoArUY)
+- **Named directly as a favorite reverb for extending a heavily-processed bridge vocal, layered alongside other reverbs and delays.**
+  - Building a dense bridge vocal stack ("I really love this plugin called Lair, it's like a Reverb"), Lair is added on top of an already-distorted, delayed vocal (see [[Saturn 2]]) specifically "so now you have like an extended feeling"
+  - Everything except the vocal is then cut away so the processed result still reads as vocal, not wash.
+  - *(qualitative only — no Sparsity/Pre-Delay/Mix values given)*
+  - → [[1 Main Vocal Track]], [[Reverb]] — Mix with the Masters (Benny Blanco & Selena Gomez), [Behind the Track｜'Younger And Hotter Than Me' by Selena Gomez & benny blanco](https://www.youtube.com/watch?v=rkJ-LaoArUY)
 
 ## Key Parameters
 

@@ -17,7 +17,9 @@ briefed: backlog
 
 ## Synopsis
 
-A condensed, step-by-step **build order** for turning a bare melody into a solo jazz-guitar chord-melody arrangement, using the standard "All of Me" as the worked example throughout. Rather than presenting isolated tricks, Nathan Borton lays out the process as an explicit sequence — pick the melody, learn it correctly (by ear, from a period vocal/film recording, not off a lead sheet by eye), lock it to a metronome with a groove, layer in chord roots at the phrase pauses, upgrade roots to full chords, add chromatic passing chords, harmonize the melody itself by matching voicings to their top note, then stitch connective lines between phrases — and finishes by playing the fully-assembled arrangement of "All of Me" straight through. The value here isn't any single device (each one — chromatic passing chords, top-note voicing lookup, enclosure-to-third connective lines — is already documented in more depth elsewhere in the vault, principally [[Chord Melody Arranging]]) but the **ordering**: this is the practice-room sequence for building an arrangement from scratch, one layer at a time, each layer played in time before the next is added, rather than trying to assemble a full arrangement in one pass.
+- A condensed, step-by-step **build order** for turning a bare melody into a solo jazz-guitar chord-melody arrangement, using the standard "All of Me" as the worked example throughout.
+  - Rather than presenting isolated tricks, Nathan Borton lays out the process as an explicit sequence — pick the melody, learn it correctly (by ear, from a period vocal/film recording, not off a lead sheet by eye), lock it to a metronome with a groove, layer in chord roots at the phrase pauses, upgrade roots to full chords, add chromatic passing chords, harmonize the melody itself by matching voicings to their top note, then stitch connective lines between phrases — and finishes by playing the fully-assembled arrangement of "All of Me" straight through.
+  - The value here isn't any single device (each one — chromatic passing chords, top-note voicing lookup, enclosure-to-third connective lines — is already documented in more depth elsewhere in the vault, principally [[Chord Melody Arranging]]) but the **ordering**: this is the practice-room sequence for building an arrangement from scratch, one layer at a time, each layer played in time before the next is added, rather than trying to assemble a full arrangement in one pass.
 
 ## What's taught
 
@@ -28,7 +30,10 @@ A condensed, step-by-step **build order** for turning a bare melody into a solo 
 
 **2. Lock the melody to a metronome with an accented downbeat, not 2-and-4.**
 - Play the bare melody in time, with swing feel and a real groove, before adding anything to it.
-- **Metronome setting: accent beat 1 only, not 2 and 4.** Practical reasoning: accenting 2-and-4 is the more "final" sound most players default to, but if your internal sense of where beat 1 falls isn't already solid, 2-and-4 accents let you fake it — you can groove along without ever really locking to the downbeat, whereas accenting only 1 forces you to feel/track the downbeat directly, since there's nothing else marking the bar. **Only switch to accenting 2-and-4 once your beat-1 feel is already solid** — otherwise it's guessing dressed up as groove. Tool named: the **Pro Metronome** app, set (in its settings) to make the beat-1 click the loudest/biggest bar in the pattern.
+- **Metronome setting: accent beat 1 only, not 2 and 4.**
+  - Practical reasoning: accenting 2-and-4 is the more "final" sound most players default to, but if your internal sense of where beat 1 falls isn't already solid, 2-and-4 accents let you fake it — you can groove along without ever really locking to the downbeat, whereas accenting only 1 forces you to feel/track the downbeat directly, since there's nothing else marking the bar.
+  - **Only switch to accenting 2-and-4 once your beat-1 feel is already solid** — otherwise it's guessing dressed up as groove.
+  - Tool named: the **Pro Metronome** app, set (in its settings) to make the beat-1 click the loudest/biggest bar in the pattern.
 
 **3. Add chord roots into the melody's rests, in time.**
 - Wherever the melody pauses/holds, fill the gap with the **root note** of whatever chord is currently sounding — don't leave dead space between phrases.

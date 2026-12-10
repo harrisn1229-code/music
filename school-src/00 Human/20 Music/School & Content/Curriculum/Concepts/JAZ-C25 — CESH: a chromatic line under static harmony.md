@@ -12,15 +12,16 @@ lesson: 7
 **Q.** What is CESH, and how does it differ from an approach note or an enclosure?
 
 > [!question]- Answer
-> **Chromatic embellishment of static harmony** — take one note that matters (a chord root, a guide tone) and walk it by half step across several beats or bars, while the harmony underneath stays still or moves more slowly.
+> **Chromatic embellishment of static harmony:** take one note that matters (chord root, guide tone) and walk it by half step across several beats or bars while the harmony stays still or moves slowly.
 >
-> The difference is scale. An approach note or an enclosure targets **a single arrival on a single chord tone**. CESH is a **sustained chromatic line**, closer to a bass-line device borrowed into the melody than to a one-note ornament. The term names the chromatic line, not the chord.
+> Scale is the difference: approach notes and enclosures target **one arrival on one chord tone**. CESH is a **sustained chromatic line** — a bass-line device borrowed into the melody.
+>
+> The term names the chromatic line, not the chord.
 
 ## Why it matters
 
-It is the direct answer to a vamp or a held chord going static — forward motion generated without changing the chord itself, which is exactly the standing problem in loop-based writing.
-
-It pairs with the modal material from Lesson 6: when the harmony is deliberately refusing to move, this is one of the few devices that supplies motion without breaking that decision.
+- The answer to a vamp or held chord going static: motion without changing the chord — the standing problem in loop writing.
+- Pairs with Lesson 6's modal material: it adds motion without breaking the decision not to move.
 
 ## Drill
 

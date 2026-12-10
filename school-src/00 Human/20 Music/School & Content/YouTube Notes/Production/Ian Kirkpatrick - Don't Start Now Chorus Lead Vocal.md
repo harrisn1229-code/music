@@ -21,7 +21,10 @@ briefed: backlog
 
 ## Synopsis
 
-The stream-source version of the chopped-lead-vocal walkthrough (same session as the [[Ian Kirkpatrick - HIT Vocal Chain|HIT Vocal Chain]] re-cut). The vocal ("don't come out…") gets its personality from **aggressive chopping** and getting **"smashed to bits" by the compressor**. Ian details the chop craft (no fade but cut at a zero-crossing so it won't click; ends before the snare), the automated LFO Tool duck at the drop, and the full insert chain. This page captures the extra detail the short re-cut trims.
+- The stream-source version of the chopped-lead-vocal walkthrough (same session as the [[Ian Kirkpatrick - HIT Vocal Chain|HIT Vocal Chain]] re-cut).
+  - The vocal ("don't come out…") gets its personality from **aggressive chopping** and getting **"smashed to bits" by the compressor**.
+  - Ian details the chop craft (no fade but cut at a zero-crossing so it won't click; ends before the snare), the automated LFO Tool duck at the drop, and the full insert chain.
+  - This page captures the extra detail the short re-cut trims.
 
 ## Techniques
 

@@ -31,7 +31,12 @@ Two-string groups turn "practice the box" into a modular drill — small enough 
 
 ## Related
 
-[[Guitar Positions]] · [[Dorian from the Minor Pentatonic Box]] · [[Diagonal Pentatonic Blues Soloing]] · [[Blues Lead Phrasing and Touch]] · [[Backward Chaining Practice]] · [[Pentatonic Mastery Practice Routine]] (a related but distinct two-string drill — sweeps a fixed string pair across all five positions to connect them, rather than fragmenting one box into overlapping string groups)
+- [[Guitar Positions]]
+- [[Dorian from the Minor Pentatonic Box]]
+- [[Diagonal Pentatonic Blues Soloing]]
+- [[Blues Lead Phrasing and Touch]]
+- [[Backward Chaining Practice]]
+- [[Pentatonic Mastery Practice Routine]] (a related but distinct two-string drill — sweeps a fixed string pair across all five positions to connect them, rather than fragmenting one box into overlapping string groups)
 
 ## From videos
 

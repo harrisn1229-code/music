@@ -29,7 +29,9 @@ The mindset clip: overwork is the biggest killer of good ideas, sleep is the fir
 - **Burnout cycles stretch with practice** — his pattern: work-burnout-recover on repeat since 25, with the burnout periods spacing further apart as he learned scheduling, therapy, health attention. Still overbooks. The skill is the schedule, not the willpower.
 - **"All your time into music" is a negotiation anchor** — everyone's week divides across work/school/family/relationship/friends/going out/music; the extreme sentence exists so you land in the middle: cut a few slots for 6–12 focused months and "you'll have done three years' worth." Deliberate season, not a permanent lifestyle.
 - **Days off are load-bearing** — take time to live a life "so you have something to make music about."
-- **Reputation = credit score** — no placements, no portfolio: you build credit by working with whoever you can (small artists, Discords, beat battles), posting relentlessly, letting comment sections and collaborators compound. "You don't get a credit score out of the womb — you build it." Bigger people notice you through the people you already work with.
+- **Reputation = credit score** — no placements, no portfolio: you build credit by working with whoever you can (small artists, Discords, beat battles), posting relentlessly, letting comment sections and collaborators compound.
+  - "You don't get a credit score out of the womb — you build it."
+  - Bigger people notice you through the people you already work with.
 
 ## Routed to
 

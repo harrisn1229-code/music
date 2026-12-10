@@ -38,7 +38,12 @@ Used as the amp-sim stage on a DI guitar track, typically followed by light EQ a
 
 The **intended amp-sim** for the electric guitar DI once installed — Mayer's blues/pop rig, built for touch-sensitive cleans through to a singing, sustaining Dumble lead:
 
-- **[[1 Electric Guitar DI Track|Electric Guitar DI Track]]** — *slot 1 (target, replacing the [[Morgan Amps Suite]] stopgap)*: Clean channel for sparkle/edge-of-breakup; Lead channel + a transparent OD in front for the sustaining lead; always-on comp (very Mayer); cab with dual movable mics; master ~0 VU.
+- **[[1 Electric Guitar DI Track|Electric Guitar DI Track]]**
+  - *slot 1 (target, replacing the [[Morgan Amps Suite]] stopgap)*: Clean channel for sparkle/edge-of-breakup
+  - Lead channel + a transparent OD in front for the sustaining lead
+  - Always-on comp (very Mayer)
+  - Cab with dual movable mics
+  - Master ~0 VU.
 
 ## Key Parameters
 

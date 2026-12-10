@@ -128,5 +128,7 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q10.** **One triad over six different bass notes reads as six different chords**
 > *Rubric (5):* defines the upper structure as a chord over a bass note that need not be one of its own tones (1) · gives the ♭6 of a major key, or the natural 7 of a minor key, as the home placement (2) · names at least two of the chords it can read as (1) · says the real skill is the bass motion and voice leading between two readings, not the names (1)
-> Put an E minor triad on the ♭6 of E major and the bass note alone decides what you have: a ♭6 major 7♯11 with the root underneath, a ♭7 dominant 13 a fourth below, a iv minor 6/9 a major third below, an altered dominant, and two rarer suspended-dominant colours. Nothing in the hand changes. That is why one memorised shape becomes a vocabulary rather than one chord. The difficulty is not the arithmetic — it is chaining two or more readings inside a real progression so the bass walks rather than jumps, because an upper structure that arrives with no line into it just sounds like a wrong bass note.
+> **The bass note alone decides what you have:** a ♭6 major 7♯11 with the root underneath, a ♭7 dominant 13 a fourth below, a iv minor 6/9 a major third below, an altered dominant, and two rarer suspended-dominant colours.
+> **Nothing in the hand changes,** so one memorised shape becomes a vocabulary.
+> **The difficulty** is chaining two or more readings in a real progression so the bass walks rather than jumps. An upper structure with no line into it sounds like a wrong bass note.
 ## ✅ End of test

@@ -30,7 +30,10 @@ Used as an insert on a vocal or lead layer specifically to generate a frozen atm
 
 ## Techniques
 
-- **Freeze a vocal anywhere for an instant, clear atmosphere layer** — similar in principle to [[Spectral Time]]'s Freeze, but reads noticeably clearer; freeze at any point in a vocal take and it becomes a standalone atmospheric bed under the mix, still sustaining after the freeze is triggered. → [[Ambient Texture and Field Recording]] — dnksaus, [The Underrated Spectral Stock Plugins in Ableton](https://www.youtube.com/watch?v=AoYHYsrnjYo)
+- **Freeze a vocal anywhere for an instant, clear atmosphere layer**
+  - Similar in principle to [[Spectral Time]]'s Freeze, but reads noticeably clearer
+  - Freeze at any point in a vocal take and it becomes a standalone atmospheric bed under the mix, still sustaining after the freeze is triggered.
+  - → [[Ambient Texture and Field Recording]] — dnksaus, [The Underrated Spectral Stock Plugins in Ableton](https://www.youtube.com/watch?v=AoYHYsrnjYo)
 
 ## See also
 

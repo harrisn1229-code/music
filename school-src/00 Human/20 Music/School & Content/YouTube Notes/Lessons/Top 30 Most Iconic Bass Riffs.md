@@ -19,7 +19,11 @@ briefed: backlog
 
 ## Synopsis
 
-A pure performance montage, not a lesson: BassBuzz's Josh plays through 30 iconic basslines back-to-back in 6:37 (~13 seconds each), "played chronologically from Cream to Led Zeppelin to Gorillaz" per the description — this is the classic-rock/general sibling of [[Top 30 Most Iconic FUNK Bass Riffs]], sharing that video's exact format (same channel, same runtime ballpark, same companion-resource pattern) and its beginner-repertoire siblings [[First 50 Songs You Should Play on Bass]] and [[5 Beginner Bass Riffs (You Can’t F*** Up)]]. There is essentially no spoken narration; the video never names a song on-screen. The actual song list comes from a companion Spotify playlist linked in the description, reproduced in order below, cross-checked against four lyric fragments clean enough to identify in the captions. A second companion resource — a Noteflight score with tab/sheet music for all 30, "in order" — is linked in the description but wasn't loadable from this environment (see Source). The description also plugs Josh's paid beginner course (`yeah.bassbuzz.com/iconic-riffs`).
+- A pure performance montage, not a lesson: BassBuzz's Josh plays through 30 iconic basslines back-to-back in 6:37 (~13 seconds each), "played chronologically from Cream to Led Zeppelin to Gorillaz" per the description — this is the classic-rock/general sibling of [[Top 30 Most Iconic FUNK Bass Riffs]], sharing that video's exact format (same channel, same runtime ballpark, same companion-resource pattern) and its beginner-repertoire siblings [[First 50 Songs You Should Play on Bass]] and [[5 Beginner Bass Riffs (You Can’t F*** Up)]].
+  - There is essentially no spoken narration; the video never names a song on-screen.
+  - The actual song list comes from a companion Spotify playlist linked in the description, reproduced in order below, cross-checked against four lyric fragments clean enough to identify in the captions.
+  - A second companion resource — a Noteflight score with tab/sheet music for all 30, "in order" — is linked in the description but wasn't loadable from this environment (see Source).
+  - The description also plugs Josh's paid beginner course (`yeah.bassbuzz.com/iconic-riffs`).
 
 ## Content — the 30 riffs
 

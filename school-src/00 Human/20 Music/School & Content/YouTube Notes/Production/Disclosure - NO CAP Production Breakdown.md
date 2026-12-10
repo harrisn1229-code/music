@@ -17,7 +17,9 @@ briefed: backlog
 
 # Disclosure - NO CAP Production Breakdown
 
-Guy and Howard break down "No Cap" (feat. Anderson .Paak) in Ableton on a Twitch stream — a two-hour, wall-to-wall technical teardown of a club tune written at the tail end of a burnt-out two-week London session. The most valuable stretches are the drum programming (turning a bare Splice loop into a groove with rhythmic EQ automation and off-grid transient nudges), the two-synth lead (smooth Diva morphing into a filter-distorted MS-20), the Anderson .Paak vocal chain (Gem Dopamine → de-ess → subtle OTT-as-glue → Decapitator), and a long closing Q&A that lays out Guy's current mastering philosophy (a clipper + Oxford Inflator, limiter off for the mastering engineer) and his go-to plugins. Captions are clean (spoken breakdown, high confidence).
+- Guy and Howard break down "No Cap" (feat. Anderson .Paak) in Ableton on a Twitch stream — a two-hour, wall-to-wall technical teardown of a club tune written at the tail end of a burnt-out two-week London session.
+  - The most valuable stretches are the drum programming (turning a bare Splice loop into a groove with rhythmic EQ automation and off-grid transient nudges), the two-synth lead (smooth Diva morphing into a filter-distorted MS-20), the Anderson .Paak vocal chain (Gem Dopamine → de-ess → subtle OTT-as-glue → Decapitator), and a long closing Q&A that lays out Guy's current mastering philosophy (a clipper + Oxford Inflator, limiter off for the mastering engineer) and his go-to plugins.
+  - Captions are clean (spoken breakdown, high confidence).
 
 ## Techniques
 - **Get a groove up fast to write to.** At the end of a tired session, throw up a Splice loop, tweak it, and start writing — "no one cares about a techie tech-house loop, they care about the hook." You can always swap it later (he never did).
@@ -26,7 +28,9 @@ Guy and Howard break down "No Cap" (feat. Anderson .Paak) in Ableton on a Twitch
 - **Auto-filter on a half-rate LFO to mask an unwanted hit** — a shaker landing on beat 1 was fixed by an LFO auto-filter that ducks just that beat.
 - **Multiband compression on the lows so the kick pumps the bassy loop** — duck only the low band of the loop ([[SUB Slot]] / low [[BASS Slot]], below ~120 Hz) keyed off the kick with [[Pro-MB]], leaving the mids untouched. *(Starting point: one band < ~120 Hz, 3–4:1, fast attack ~5 ms, release to the groove ~80–120 ms, 2–3 dB GR, sidechain = kick.)* → [[Multiband Compression]], [[Sidechaining]].
 - **Invent the clap in Battery** (jack-kick preset → 707 clap + snare + R&B rim) and **nudge it ~10–13 ms early** with Ableton's track delay so the transient hits before the kick — fakes hard compression; in-grid it sounds soft. "Nudge stuff slightly off grid if you want transients to poke through."
-- **Two-synth lead that morphs:** melody written on **Diva** (u-he, the White Noise synth) with lots of glide; MIDI copied onto the **Korg MS-20 plugin** and driven so the filter/resonance self-distorts (raspy, Daft-Punk analog) + **Decapitator on Punish**. Layer the smooth and raspy versions and fade the filter up so one becomes the other. Dynamic EQ tames the raspy bits, [[Soothe2]] smooths.
+- **Two-synth lead that morphs:** melody written on **Diva** (u-he, the White Noise synth) with lots of glide; MIDI copied onto the **Korg MS-20 plugin** and driven so the filter/resonance self-distorts (raspy, Daft-Punk analog) + **Decapitator on Punish**.
+  - Layer the smooth and raspy versions and fade the filter up so one becomes the other.
+  - Dynamic EQ tames the raspy bits, [[Soothe2]] smooths.
 - **Reverse-reverb lead-up:** MS-20 note through heavy reverb, reversed → swelling run-up.
 - **Breaths instead of cymbal risers** for an airy, human transition (stolen from Joy Orbison ~2010).
 - **Two-oscillator detune texture:** two osc on a Juno/System-8 detuned against each other + auto-pan — take the root note and tune it in/out against the track (classic "What's In Your Head" move).
@@ -38,7 +42,10 @@ Guy and Howard break down "No Cap" (feat. Anderson .Paak) in Ableton on a Twitch
 - **Loop the best lyric for the breakdown** ("turn up the vibe") and build tension by automating reverb, distortion, delay, and stereo width all increasing together; mute the reverb tail into the drop.
 - **Mix for the club/CDJ, not Spotify** — mono, upfront, very dry; check on phone + laptop speakers.
 - **Sends/buses:** reverb send = Valhalla + high-pass (no rumble) + sidechain; delay send = H-Delay, plus a second quick out-of-time stereo delay for throws; a chorus bus.
-- **Current master chain = clipper + [[Oxford Inflator]] only** — no EQ, no compression. Clip peaks, Inflator does upward loudness; a heavily-oversampled clipper beats the old Oxford Limiter (which aliases) across a full mix. **Bypass the clipper/limiter when sending to mastering** (aim −10 to −6 dBFS). The **Oxford Limiter stays on the drum bus** for its forward-push distortion.
+- **Current master chain = clipper + [[Oxford Inflator]] only** — no EQ, no compression.
+  - Clip peaks, Inflator does upward loudness; a heavily-oversampled clipper beats the old Oxford Limiter (which aliases) across a full mix.
+  - **Bypass the clipper/limiter when sending to mastering** (aim −10 to −6 dBFS).
+  - The **Oxford Limiter stays on the drum bus** for its forward-push distortion.
 - **Drum-bus chain:** compressor → saturation → EQ → dynamic EQ on highs → Oxford Limiter.
 - **Saturation is a whole-mix loudness plan** — enough saturation everywhere, then clip (the clip *is* saturation); tape on drums/bass, not the master.
 - **Compress before or after saturation, by goal** — saturation shaves transients, so after a hard comp it buys headroom; before a smooth-vocal harmonic pass is fine too.

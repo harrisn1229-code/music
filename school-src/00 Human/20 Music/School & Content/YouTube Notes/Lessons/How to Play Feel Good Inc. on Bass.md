@@ -19,7 +19,16 @@ briefed: backlog
 
 ## Synopsis
 
-BassBuzz's Josh teaches the "Feel Good Inc." (Gorillaz) bassline as a five-challenge progression, each challenge adding one new layer of difficulty on top of the same short riff rather than teaching it all at once: (1) right notes with a fretting/plucking fingering system explicitly *not* synced to each other, (2) the same notes with correct syncopated rhythm, (3) the same notes with correct note length/muting, (4) the riff's signature slide, and (5) the short bass solo that recombines everything. The video is genuinely well-built pedagogically — each challenge is playable and gradeable on its own before the next difficulty layer is added — and it's unusually well-sourced for a BassBuzz video: it pulls in an actual voice-note quote from Shay Adelican, Gorillaz's current touring/session bassist, on both the feel of the syncopation and the real-world E♭ tuning, plus a reference to Murdoc's (the band's fictional bassist/frontman) DVD commentary on why the riff itself was written the way it was. The most broadly reusable teaching device in the video is the "finger syncing" myth-bust in challenge one — treating fretting-hand and plucking-hand fingerings as two fully independent systems rather than mirroring one to the other — plus the "beat ruler + hum the drum part" method for internalizing syncopated rhythm in challenge two. Confidence note: manual (non-auto) captions, high confidence for content, but the caption track carries no timestamps and the riff's exact rhythmic subdivisions (challenge two's "on, off, on, off, off, off, 3-and-4-and-1-2-and-3-and-4-and-1-and-2-3-4" count) come through the transcript somewhat garbled — treat that specific count as approximate, not a verified rhythm chart.
+- BassBuzz's Josh teaches the "Feel Good Inc."
+  - (Gorillaz) bassline as a five-challenge progression, each challenge adding one new layer of difficulty on top of the same short riff rather than teaching it all at once:
+    - (1) right notes with a fretting/plucking fingering system explicitly *not* synced to each other
+    - (2) the same notes with correct syncopated rhythm
+    - (3) the same notes with correct note length/muting
+    - (4) the riff's signature slide
+    - (5) the short bass solo that recombines everything.
+  - The video is genuinely well-built pedagogically — each challenge is playable and gradeable on its own before the next difficulty layer is added — and it's unusually well-sourced for a BassBuzz video: it pulls in an actual voice-note quote from Shay Adelican, Gorillaz's current touring/session bassist, on both the feel of the syncopation and the real-world E♭ tuning, plus a reference to Murdoc's (the band's fictional bassist/frontman) DVD commentary on why the riff itself was written the way it was.
+  - The most broadly reusable teaching device in the video is the "finger syncing" myth-bust in challenge one — treating fretting-hand and plucking-hand fingerings as two fully independent systems rather than mirroring one to the other — plus the "beat ruler + hum the drum part" method for internalizing syncopated rhythm in challenge two.
+  - Confidence note: manual (non-auto) captions, high confidence for content, but the caption track carries no timestamps and the riff's exact rhythmic subdivisions (challenge two's "on, off, on, off, off, off, 3-and-4-and-1-2-and-3-and-4-and-1-and-2-3-4" count) come through the transcript somewhat garbled — treat that specific count as approximate, not a verified rhythm chart.
 
 ## What's taught
 

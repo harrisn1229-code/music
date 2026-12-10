@@ -22,7 +22,10 @@ tags:
 
 ## Pollack's analysis
 
-**Form:** a **perfect arch** — Intro · Verse · Bridge · Verse · Bridge · Verse · Outro, symmetrical end to end. No section doubles up, there is no separate refrain, and the outro is the intro again. The verse is a four-square 16 phrased ABA′C; the bridge is an unusual **17**, a square 16 with one extra measure tacked on. The intro's four measures plus a **two-measure vamp** — the band waiting on the singer — is a convention of the style, not an accident.
+- **Form:** a **perfect arch** — Intro · Verse · Bridge · Verse · Bridge · Verse · Outro, symmetrical end to end.
+- No section doubles up, there is no separate refrain, and the outro is the intro again.
+- The verse is a four-square 16 phrased ABA′C; the bridge is an unusual **17**, a square 16 with one extra measure tacked on.
+- The intro's four measures plus a **two-measure vamp** — the band waiting on the singer — is a convention of the style, not an accident.
 
 The harmony sounds clunky on purpose while actually running secondary dominants, added-note chords and harmonised chromatic basslines underneath. The reason a busy progression still sits still is that **every phrase opens on the chord the previous phrase closed on**, with the harmonic rhythm accelerating toward the end of the verse ([[POP-C01 — Harmonic rhythm]]).
 

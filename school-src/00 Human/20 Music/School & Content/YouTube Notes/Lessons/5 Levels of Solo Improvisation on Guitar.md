@@ -23,7 +23,9 @@ tags: [yt-note, music, watch-only, guitar, improvisation, soloing, levels, chord
 
 ## Synopsis
 
-A five-level ladder of improvisation approaches, demonstrated rather than explained. The description names all five outright — **pentatonic, blues, modal, bi-modal, and jazz** — and states the underlying thesis: soloing rests on chord/scale relationships, and there are many scale options over any one chord type. He notes it was cut for Instagram and so deliberately skips the detail.
+- A five-level ladder of improvisation approaches, demonstrated rather than explained.
+  - The description names all five outright — **pentatonic, blues, modal, bi-modal, and jazz** — and states the underlying thesis: soloing rests on chord/scale relationships, and there are many scale options over any one chord type.
+  - He notes it was cut for Instagram and so deliberately skips the detail.
 
 ## What to watch for
 

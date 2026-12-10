@@ -22,7 +22,9 @@ BERNTH's introduction to economy picking, framed as a direct answer to "is it a 
 
 ## What's taught
 
-- **The core mechanic: the last downstroke on one string doubles as the first downstroke of the next string, in a single connected sweeping motion — no separate second stroke.** For a 2-notes-per-string descending pattern this reads as down-up-down (down = shared/doubled) repeating, rather than alternate picking's down-up-down-up-down-up. The doubled downstroke IS a small sweep-picking motion grafted onto an alternate-picking line — economy picking is explicitly framed as "combining alternate picking with sweep picking," not a third independent system.
+- **The core mechanic: the last downstroke on one string doubles as the first downstroke of the next string, in a single connected sweeping motion — no separate second stroke.**
+  - For a 2-notes-per-string descending pattern this reads as down-up-down (down = shared/doubled) repeating, rather than alternate picking's down-up-down-up-down-up.
+  - The doubled downstroke IS a small sweep-picking motion grafted onto an alternate-picking line — economy picking is explicitly framed as "combining alternate picking with sweep picking," not a third independent system.
 - **Picking angle matters even more here than for pure alternate picking** — pick tip pointed away from the guitar so it doesn't get physically trapped between strings during the string change; get the angle wrong and you're forced to jump the pick over the string instead of gliding through it.
 - **Head-to-head trade-off vs. alternate picking, demonstrated on the same lick:**
   - *Economy picking wins on:* right-hand relaxation (no separate stroke per string-transition note) and raw ceiling speed on 2-notes-per-string material specifically — pure alternate picking has to work much harder on 2-note-per-string patterns than on his more comfortable 3-notes-per-string material.

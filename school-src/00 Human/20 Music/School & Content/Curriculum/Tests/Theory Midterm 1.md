@@ -423,13 +423,22 @@ Course 01 says letter distance fixes an interval's number and the accidentals fi
 
 #### Q66
 <!-- concept: VOI-C07 · type: free-text -->
-Course 02 says a chord's function is tonic, predominant or dominant. Course 30 says hold the common tone and move the least. Voice-lead C – Am – F – G that way with the bass on each root, and say why moving the least doesn't blur the functions.
+Course 02: a chord's function is tonic, predominant or dominant.
+Course 30: hold the common tone and move the least.
+
+- Voice-lead `C – Am – F – G` that way, with the bass on each root.
+- Say why moving the least doesn't blur the functions.
 
 **A:** 
 
 #### Q67
 <!-- concept: VOI-C02 · type: free-text -->
-A loop is C – Am7 – Dm7 – G7 and there is no bass player. You comp the Am7 as C E G and the Dm7 as F A C. Name what each of those now reads as, give the loop's new Roman numerals, and say which of the two kept its function and which didn't.
+Loop: `C – Am7 – Dm7 – G7`, no bass player.
+You comp the Am7 as C E G and the Dm7 as F A C.
+
+- Name what each of those now reads as.
+- Give the loop's new Roman numerals.
+- Say which of the two kept its function and which didn't.
 
 **A:** 
 
@@ -652,15 +661,22 @@ The full key is in the collapsed block below, but grading writes the answers inl
 > Those two notes alone fix the quality, and with a bass player on the root that is all the guitar owes the chord. Everything larger is this pair with colour added on top.
 >
 > **Q58.** The letters are fixed first — one per degree — and accidentals applied after
-> A heptatonic scale uses each letter exactly once, in order, so E♭ Lydian's letters are E F G A B C D before any accidental is decided. Then the formula (major with ♯4) says which get one: E♭ F G A B♭ C D. Without the letter rule you might write G𝄪 (G double-sharp) for the ♯4 — the same pitch as A, but it repeats the letter G and skips A altogether, and the scale stops being spellable as a scale.
+> **Letters first:** a heptatonic scale uses each letter once, so E♭ Lydian is E F G A B C D before accidentals.
+> **Then the formula (major with ♯4):** E♭ F G A B♭ C D.
+> **Without the letter rule** you might write G𝄪 (G double-sharp) for the ♯4. It sounds like A but repeats G and skips A, and the scale stops being spellable as a scale.
 > *Rubric (5):* letters fixed first, one per degree (2) · accidentals applied after (1) · concrete right/wrong spelling (2)
 >
 > **Q59.** V–I resolves because the tritone inside V resolves
-> The tritone (augmented 4th / diminished 5th) splits the octave evenly and is maximally unstable. In a dominant 7th it sits between the 3rd and the 7th — B and F in G7. Each is a semitone from a tonic chord tone, and they resolve by step: B up to C, F down to E. The interval's instability *is* the cadence's engine.
+> **Tritone** (aug 4th / dim 5th): splits the octave evenly, maximally unstable.
+> **In a dominant 7th** it sits between the 3rd and 7th: **B and F** in G7.
+> **Each is a semitone from a tonic chord tone,** and they resolve by step: B up to C, F down to E.
+> **Its instability is the cadence's engine.**
 > *Rubric (5):* names the interval and its instability (2) · locates it as 3rd-and-7th of the dominant (2) · describes the stepwise resolution (1)
 >
 > **Q60.** **Because natural minor has no functioning dominant.**
-> In A natural minor the chord on the 5th degree is Em — minor, with G natural and no leading tone — so V–i has no tritone and doesn't resolve. Raising the 7th to G♯ turns Em into E7, restores the tritone (G♯ and D), and gives the key a real authentic cadence. Harmonic minor is a *harmonic* fix that happens to be described as a scale.
+> **A natural minor:** the chord on 5 is **Em**, with G natural and no leading tone. V – i has no tritone and doesn't resolve.
+> **Raise the 7th to G♯:** Em becomes **E7**, restoring the tritone (G♯ and D) and giving a real authentic cadence.
+> **Harmonic minor** is a harmonic fix that happens to be described as a scale.
 > *Rubric (5):* identifies the v-is-minor problem (2) · names the leading tone / tritone restoration (2) · concludes it's a harmonic requirement (1)
 >
 > **Q61.** **A♭ is ♭VI and Fm is iv**, both borrowed from **C minor**, the parallel minor.
@@ -668,26 +684,48 @@ The full key is in the collapsed block below, but grading writes the answers inl
 > *Rubric (5):* identifies both chords with numerals (2) · names the parallel minor as the source (2) · names modal interchange (1)
 >
 > **Q62.** C up to A = major 6th · A up to the next C = minor 3rd
-> 6 + 3 = 9 and the quality flips major↔minor, so they're inversions of each other. Note that *direction* is not what inverts an interval — A played *down* to the C below it is still a major 6th, because the bottom note is whichever pitch is lower, not whichever is played first (see [[FND-C06 — Interval quality names]]). The inversion needs the lower note moved up an octave, which is what makes the second leap a 3rd.
+> **6 + 3 = 9** and quality flips major ↔ minor, so they are inversions.
+> **Direction doesn't invert an interval:** A played *down* to the C below is still a major 6th, since the bottom note is whichever pitch is lower (see [[FND-C06 — Interval quality names]]).
+> **Inversion** needs the lower note moved up an octave, which makes the second leap a 3rd.
 >
 > **Q63.** **D Dorian**
-> — the natural 6th (B) is the bright, hopeful colour, the standard modal-jazz and neo-soul choice. **D natural minor (Aeolian)** — the ♭6 (B♭) is darker and more conventional. **D minor pentatonic** is a third option: removes the 2nd and ♭6 so nothing can clash, at the cost of colour. The choice is really about whether you sound the 6th, because that's the only degree that differs.
+> **D Dorian:** the natural 6th (**B**) is the bright, hopeful colour. The standard modal-jazz and neo-soul choice.
+> **D natural minor (Aeolian):** the ♭6 (**B♭**) is darker and more conventional.
+> **D minor pentatonic:** a third option. It removes the 2nd and ♭6 so nothing can clash, at the cost of colour.
+> **The real choice:** whether you sound the 6th, the only degree that differs.
 > *Rubric (5):* two valid scales named (2) · the distinguishing degree identified (2) · a characterisation of each colour (1)
 >
 > **Q64.** **Tonicization.**
-> D7 is V/V pointing at G, and there's a V–I into G — but it lasts four bars and then leaves without a confirming cadence *in* G or any sustained establishment of G as home. Four bars is borderline, which is the honest answer: the distinction is a spectrum set by duration and confirmation, not a binary. If the section stayed in G and cadenced there again, it would be a modulation.
+> **D7 is V/V pointing at G,** with a V – I into G. But it lasts four bars and leaves without a confirming cadence in G or a sustained establishment of G as home.
+> **Four bars is borderline.** That is the honest answer: the distinction is a spectrum of duration and confirmation, not a binary.
+> **If the section stayed in G and cadenced there again,** it would be a modulation.
 > *Rubric (5):* answers tonicization (1) · identifies D7 as V/V (2) · argues from duration/confirmation and acknowledges the spectrum (2)
 >
 > **Q65.** **The stacking rule fixes the letters — C E G every time — and the accidentals then set the quality**
-> Stacking thirds from C skips a letter each time, so all four triads are spelled on C, E and G whatever they sound like. Course 01's arithmetic then supplies the quality: M3 then m3 gives C E G, m3 then M3 gives C E♭ G, m3 then m3 gives C E♭ G♭, M3 then M3 gives C E G♯. Nothing is memorised — the letters come from the chord rule and the accidentals from the interval rule, which is also why an augmented triad is C E G♯ and never C E A♭.
+> **Letters:** stacking thirds from C skips a letter each time, so all four triads are spelled C, E, G.
+> **Quality** comes from Course 01's arithmetic:
+> **M3 + m3:** C E G
+> **m3 + M3:** C E♭ G
+> **m3 + m3:** C E♭ G♭
+> **M3 + M3:** C E G♯
+> **Nothing is memorised:** letters from the chord rule, accidentals from the interval rule. That is why an augmented triad is C E G♯, never C E A♭.
 > *Rubric (5):* the stacking rule fixes the letters and they don't change across the four qualities (2) · the accidentals supply M3/m3 and therefore the quality (2) · at least three of the four spelled correctly (1)
 >
 > **Q66.** **The bass keeps the roots, so the function is never in doubt; only the upper voices move minimally**
-> C as E-G-C, then Am holds C and E and moves G to A (E-A-C), then F holds A and C and moves E to F (F-A-C), then G has no common tone so each voice steps to the nearest: F-A-C becomes G-B-D. Function is a property of the chord and its root, not of which inversion the upper voices happen to land in — and the bass, the one voice the common-tone rule exempts, is exactly the voice that carries the root. So T–T–PD–D is unchanged while the top three voices barely move.
+> **C:** E-G-C.
+> **Am:** holds C and E, G moves to A (E-A-C).
+> **F:** holds A and C, E moves to F (F-A-C).
+> **G:** no common tone, so each voice steps to the nearest. F-A-C becomes G-B-D.
+> **Function belongs to the chord and its root,** not the inversion of the upper voices. The bass, exempt from the common-tone rule, carries the root.
+> **So** T – T – PD – D is unchanged while the top three voices barely move.
 > *Rubric (5):* a worked voice leading with common tones actually held (2) · the bass exempted and left on the roots (1) · argues function comes from the chord and its root rather than the inversion (2)
 >
 > **Q67.** **Rootless Am7 is a C triad and rootless Dm7 is an F triad — the loop is now I–I–IV–V, not I–vi–ii–V**
-> Am7 is A C E G, so dropping the root leaves C E G, a plain C major triad. Dm7 is D F A C, so dropping the root leaves F A C, a plain F. The ii survives the treatment because IV and ii are both predominant — the function is intact and only the colour changed. The vi does not: with no bass player to supply the A, the tonic substitute collapses into the literal tonic and the loop loses a chord change. That is the condition hiding inside the drop-the-root rule — the root goes *because the bass has it*, and here nobody does.
+> **Am7** = A C E G; drop the root and C E G is a plain **C major** triad.
+> **Dm7** = D F A C; drop the root and F A C is a plain **F**.
+> **The ii survives:** IV and ii are both predominant. Function intact, only the colour changed.
+> **The vi doesn't:** with no bass player to supply A, the tonic substitute collapses into the literal tonic and the loop loses a chord change.
+> **The hidden condition:** the root goes *because the bass has it*, and here nobody does.
 > *Rubric (5):* identifies both rootless chords as C and F triads (2) · gives the new numerals (1) · distinguishes the ii→IV swap keeping predominant function from the vi→I collapse (2)
 >
 > **Q68.** Grade against `school-eartrain-render.py --list` for `ear-03`

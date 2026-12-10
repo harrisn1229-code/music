@@ -26,9 +26,17 @@ tags:
 
 The most **folk-leaning** thing they'd recorded to that point, and Pollack builds the case structurally rather than by pointing at the acoustic guitars: strict verse/refrain alternation, different lyrics each verse telling a narrative in second person, a proverb for an ending, a tiny chord vocabulary and zero modulation. He also flags it as the real turning point in John's writing usually credited to "You've Got To Hide Your Love Away".
 
-**Form.** Verse/refrain alternation throughout, no bridge. The unusual move is the **instrumental break: a hybrid of the verse's first eight bars plus a complete refrain**. Neither piece works alone — the verse is too static to carry a solo, and a refrain-only break would have to either follow a sung refrain or replace one. The 4-bar intro is ad-lib and **out of tempo**, with the full band holding off until its last beats rather than entering at the a-tempo downbeat.
+**Form**
+- Verse/refrain alternation throughout, no bridge.
+- The unusual move is the **instrumental break: a hybrid of the verse's first eight bars plus a complete refrain**.
+- Neither piece works alone — the verse is too static to carry a solo, and a refrain-only break would have to either follow a sung refrain or replace one.
+- The 4-bar intro is ad-lib and **out of tempo**, with the full band holding off until its last beats rather than entering at the a-tempo downbeat.
 
-**Harmony.** Everything stays in one key. Heavy **♭VII** makes the harmony modal rather than bluesy ([[POP-C09 — Mixolydian ♭VII]]), and the repeated juxtaposition of ♭VII against V produces a cross relation that is the song's harmonic signature. The verse is static and closed — the same four-bar progression four times — while the refrain contrasts by starting off the tonic and ending on V, which is what motivates the section that follows. The refrain's last bar is the only place in the whole song where the harmonic rhythm goes faster than one chord per bar.
+**Harmony**
+- Everything stays in one key.
+- Heavy **♭VII** makes the harmony modal rather than bluesy ([[POP-C09 — Mixolydian ♭VII]]), and the repeated juxtaposition of ♭VII against V produces a cross relation that is the song's harmonic signature.
+- The verse is static and closed — the same four-bar progression four times — while the refrain contrasts by starting off the tonic and ending on V, which is what motivates the section that follows.
+- The refrain's last bar is the only place in the whole song where the harmonic rhythm goes faster than one chord per bar.
 
 **Melody.** Mixolydian rather than blues: major 3rd and ♭7 run consistently through the verses, while the natural 7th and the 6th degree are **withheld entirely from the verses and appear only in the refrain** ([[SCL-C05 — Characteristic notes]]) — the refrain sounds like a different place with no chord change required. The tune repeatedly puts notes against chords they don't belong to ([[HAR-C09 — Non-harmonic tones]]), which reads as deliberate primitivism.
 

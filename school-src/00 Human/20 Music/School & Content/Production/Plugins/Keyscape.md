@@ -35,9 +35,13 @@ Used as the instrument source, typically followed by light compression and EQ to
 
 ## Techniques
 
-- **The "Creative" preset category as a chord-instrument source beyond the standard piano/EP patches** — a deep sub-library ("so much good stuff") used for a jazzy half-diminished chord vamp (F♯ø7 → Fm6 → C9/E) in a lofi hip-hop context, distinct from reaching for a plain Rhodes/Wurli patch. → [[Neo-Soul - Lo-fi]] — Max Konyi, [[Jazzy LoFi Hip-Hop - Beat Breakdown]]
+- **The "Creative" preset category as a chord-instrument source beyond the standard piano/EP patches**
+  - a deep sub-library ("so much good stuff") used for a jazzy half-diminished chord vamp (F♯ø7 → Fm6 → C9/E) in a lofi hip-hop context, distinct from reaching for a plain Rhodes/Wurli patch.
+  - → [[Neo-Soul - Lo-fi]] — Max Konyi, [[Jazzy LoFi Hip-Hop - Beat Breakdown]]
 - **Sustain-layer under a pluck** — same chords as the lead pluck but sustained, tucked underneath so the pluck carries attack and Keyscape carries body; two patches reading as one instrument — Lophiile, [Paradise breakdown](https://www.youtube.com/watch?v=L968H6x2sBY)
-- **"Greg Phillinganes" electric-piano hits for a UK-garage flip** — the go-to Keyscape EP patch for chopped-soul garage chords; pairs with deliberately-loud lo-fi hats + a bedroom MPC saturation over the loop. → [[Saturation and Distortion]], [[House - EDM]], [[BED Slot]] — Disclosure, [Writing U.K. Garage in the Studio!](https://youtu.be/OJ9d8AR8bBg)
+- **"Greg Phillinganes" electric-piano hits for a UK-garage flip**
+  - The go-to Keyscape EP patch for chopped-soul garage chords; pairs with deliberately-loud lo-fi hats + a bedroom MPC saturation over the loop.
+  - → [[Saturation and Distortion]], [[House - EDM]], [[BED Slot]] — Disclosure, [Writing U.K. Garage in the Studio!](https://youtu.be/OJ9d8AR8bBg)
 
 ## Manual
 

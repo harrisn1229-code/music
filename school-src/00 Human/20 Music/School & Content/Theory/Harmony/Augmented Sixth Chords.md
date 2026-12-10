@@ -33,10 +33,15 @@ Start from a doubled root of a V chord; approach the upper note of that octave w
 - A Romantic-era-specific variant resolves the Ger.6 to a **dominant seventh** instead of a plain triad, which makes the augmented-6th interval resolve *obliquely* rather than outward to the octave.
 
 ## Enharmonic pivot trick
-A **German 6th is enharmonically identical to a dominant 7th chord** (respell the augmented 6th as a minor 7th). This makes it a ready-made pivot chord for [[Modulation (Key Change)|enharmonic modulation]] — approach it like a Ger.6 in the old key, resolve it like a V7 (or a secondary dominant) in the new key, or vice versa. Beethoven used this move.
+- A **German 6th is enharmonically identical to a dominant 7th chord** (respell the augmented 6th as a minor 7th).
+- This makes it a ready-made pivot chord for [[Modulation (Key Change)|enharmonic modulation]] — approach it like a Ger.6 in the old key, resolve it like a V7 (or a secondary dominant) in the new key, or vice versa.
+- Beethoven used this move.
 
 ## Real-tune example: "double diminished" in Out of Nowhere
-Jazz guitarist Jens Larsen analyzes the recurring **E♭7** in the jazz standard **Out of Nowhere** (key of G major) as a **"sharp-4 double-diminished chord"** — his own working term for the same sound this page catalogs as a **German augmented sixth chord**. Derivation as he explains it: the sound is closely related to **C♯ diminished** (the sharp-4 diminished triad of the key); "double-diminish" that triad's 3rd (E → E♭) and the resulting voicing, played an octave up, reads as an **E♭7**. In the tune, the same E♭7 chord/sound appears **twice for two different structural reasons** — once as this sharp-4 double-diminished predominant resolving straight back to the tonic (bars 3-4), and once, later in the form, as a **tritone substitute for A7** (the dominant of the dominant, bars 9-10) — the same four notes doing two different jobs depending on context, a real-world instance of this page's "It's just the sharp-4, differently named/used" point. Full song analysis → [[🎵 JOHNNY GREEN - Out of Nowhere]].
+- Jazz guitarist Jens Larsen analyzes the recurring **E♭7** in the jazz standard **Out of Nowhere** (key of G major) as a **"sharp-4 double-diminished chord"** — his own working term for the same sound this page catalogs as a **German augmented sixth chord**.
+- Derivation as he explains it: the sound is closely related to **C♯ diminished** (the sharp-4 diminished triad of the key); "double-diminish" that triad's 3rd (E → E♭) and the resulting voicing, played an octave up, reads as an **E♭7**.
+- In the tune, the same E♭7 chord/sound appears **twice for two different structural reasons** — once as this sharp-4 double-diminished predominant resolving straight back to the tonic (bars 3-4), and once, later in the form, as a **tritone substitute for A7** (the dominant of the dominant, bars 9-10) — the same four notes doing two different jobs depending on context, a real-world instance of this page's "It's just the sharp-4, differently named/used" point.
+- Full song analysis → [[🎵 JOHNNY GREEN - Out of Nowhere]].
 
 ## Related
 - [[Neapolitan Sixth]] — the other named altered pre-dominant chord.

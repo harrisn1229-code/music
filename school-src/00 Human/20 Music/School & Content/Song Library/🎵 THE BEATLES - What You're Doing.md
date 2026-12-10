@@ -29,7 +29,9 @@ tags:
 
 Standard form, five chords, and yet what the essay keeps returning to is **the sheer volume of melodic dissonance** — appoggiaturas, suspensions and free non-resolving sevenths and ninths, enough to turn most of those plain triads into added-sixth and extended sonorities ([[HAR-C09 — Non-harmonic tones]]). That is what makes the song read jazzy rather than hymn-like.
 
-The home key is established **entirely by I and IV**. Apart from vi, no other chord appears at all until the bridge, and **V is withheld right to the end of it** — which then stops wide open on that dominant, set up by V-of-V, so the section's whole job is to motivate the verse's return ([[HAR-C05 — Half cadence]]). Both sections lean on alternating vi and IV, the device Paul would push further in "Drive My Car".
+- The home key is established **entirely by I and IV**.
+- Apart from vi, no other chord appears at all until the bridge, and **V is withheld right to the end of it** — which then stops wide open on that dominant, set up by V-of-V, so the section's whole job is to motivate the verse's return ([[HAR-C05 — Half cadence]]).
+- Both sections lean on alternating vi and IV, the device Paul would push further in "Drive My Car".
 
 The tune leans hard on the bluesy ♭3, which cross-relates with the major third inside the tonic chords every time the hook lands ([[BLU-C07 — Why the ♭3 isn't wrong]]). One subtle distinction worth having: **the ostinato enters syncopated from the previous bar's "four-and" while the tune starts squarely on the downbeat** — same material, two identities.
 

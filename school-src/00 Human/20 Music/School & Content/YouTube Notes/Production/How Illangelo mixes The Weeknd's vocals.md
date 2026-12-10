@@ -20,7 +20,10 @@ briefed: backlog
 
 ## Synopsis
 
-A short Mix with the Masters clip of Illangelo (Weeknd producer/mixer) soloing the lead vocal on an *After Hours*-era song and demonstrating a single plugin move: **iZotope Vocal Doubler** inserted directly on the lead. He calls it "one of the most pleasant vocal doublers I've ever come across" and credits it as a big part of the "very 3D sound" across the whole *After Hours* album. He solos the lead with the doubler bypassed so the dry take is audible, then shows the automation: the plugin sits at 50% through the first half of the song, and on the second half he rides it up to 90%, then for the demo pushes it all the way to 100% so the effect is unmistakable. The whole clip is one plugin, one control (wet %), automated to build over the course of a song rather than left static.
+- A short Mix with the Masters clip of Illangelo (Weeknd producer/mixer) soloing the lead vocal on an *After Hours*-era song and demonstrating a single plugin move: **iZotope Vocal Doubler** inserted directly on the lead.
+  - He calls it "one of the most pleasant vocal doublers I've ever come across" and credits it as a big part of the "very 3D sound" across the whole *After Hours* album.
+  - He solos the lead with the doubler bypassed so the dry take is audible, then shows the automation: the plugin sits at 50% through the first half of the song, and on the second half he rides it up to 90%, then for the demo pushes it all the way to 100% so the effect is unmistakable.
+  - The whole clip is one plugin, one control (wet %), automated to build over the course of a song rather than left static.
 
 ## Techniques
 

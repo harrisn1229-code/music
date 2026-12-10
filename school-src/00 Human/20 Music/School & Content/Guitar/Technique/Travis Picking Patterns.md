@@ -8,7 +8,14 @@ music_enriched: true
 
 # Travis Picking Patterns
 
-Four named, foundational fingerpicking patterns in the **Travis-picking** style (named after guitarist Merle Travis) — the signature trait is a picking-hand **thumb that keeps a constant alternating bass** (root then fifth of the current chord, 1–5, back and forth, unchanging in rhythm) while the **fingers fill in chord tones on top**, with melody optionally layered on top of *that* for the more advanced solo-guitar arrangements players like Chet Atkins built from this base. All four patterns share the identical bass line and string-grouping convention — they differ only in what the fingers do above the bass.
+**What it is** — four named fingerpicking patterns in the **Travis-picking** style (after Merle Travis).
+
+**Signature**
+- **Thumb** — a constant alternating bass: root, then fifth of the chord (1–5), steady rhythm.
+- **Fingers** — chord tones on top.
+- **Advanced** — melody layered over that, as in Chet Atkins' solo-guitar arrangements.
+
+**All four share** the same bass line and string groupings. They differ only in what the fingers do.
 
 ## String groupings (applies to all four patterns)
 Which strings are used depends only on where the chord's root sits, not on which pattern is being played:
@@ -43,8 +50,12 @@ Three-note repeating figure that arpeggiates the chord top-down: **Pinch (thumb 
 ## Practice routine
 For each pattern: play it slowly through a full chord progression → double the speed → apply it directly to a real song's verse/chorus/solo. Recommended order: patterns 1 and 2 first (mirror images, build the core alternating-bass/finger-independence coordination), then 3 (explicitly built from two cycles of pattern 2 plus the pinch), then 4 (adds genuine melodic/arpeggiated shape on top of the same mechanics).
 
-## Why this is a separate page
-Distinct enough as a **named, closed set of 4 patterns** to warrant its own reference rather than folding into [[Fingerstyle Thumb Independence]], which documents *open-ended* thumb/finger independence exercises (drones, alternating-bass drills, root-tracking through changes) rather than these specific fixed patterns. The two are directly complementary and share the same underlying engine (thumb alternates bass, fingers fill chords): drill Travis picking's fixed vocabulary first, then graduate to Thumb Independence's freer coordination work. [[Fingerstyle Thumb Independence]]'s "Georgia on My Mind" example (an opening "Travis-picking/Chet-Atkins-style alternating bass") is a direct instance of this same pattern family.
+## Why a separate note
+
+- **Here** — a closed set of four fixed patterns.
+- **[[Fingerstyle Thumb Independence]]** — open-ended independence work (drones, alternating bass, root-tracking through changes).
+- **Order** — drill Travis picking's fixed vocabulary first, then move to the freer work. Same engine: thumb alternates bass, fingers fill chords.
+- **Example** — that note's "Georgia on My Mind" opening is this pattern family (alternating bass, Chet Atkins style).
 
 ## Related
 [[Fingerstyle Thumb Independence]] (the open-ended/freeform version of the same thumb-alternates-bass engine) · [[Right-Hand Pinky Fingerstyle Technique]] (adjacent picking-hand technique, same channel) · [[Guitar Strumming Patterns]] (the pick/strum-hand equivalent — named, reusable pattern vocabulary, same channel) · [[Bossa Nova Comping Pattern]] (another named thumb-bass/finger-chord pattern, syncopated rather than steady-alternating — same channel, same underlying p+i/m/a split) · [[Chord Melody Arranging]] (the advanced solo-guitar destination this feeds) · [[Song Practice]]

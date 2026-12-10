@@ -81,8 +81,21 @@ The Victorian-circus swirl is a **chance-based tape collage**: Martin and engine
 
 *Extracted from [[AWP — Being For The Benefit Of Mr. Kite]] — Alan W. Pollack, "Notes On…" #112.*
 
-**Form.** **Every section sits on the same fourteen-bar chord plan.** The two instrumental interludes read as contrast but run the identical progression transposed up a whole step, disguised by having no vocal, a pile of tape loops and (the first time) a waltz meter. He reads that as deliberate economy: if one department goes berserk, the backbone underneath has to stay simple. Intro 3 bars; verse an unusual **14 bars phrased AA′BB′ as 4+3+4+3**, the uneven phrases giving the whole thing a limp; the second interlude returns to 4/4 and simply ends the song, so there is no outro at all.
+**Form**
+- **Every section sits on the same fourteen-bar chord plan.** The two instrumental interludes read as contrast but run the identical progression transposed up a whole step, disguised by having no vocal, a pile of tape loops and (the first time) a waltz meter.
+- He reads that as deliberate economy: if one department goes berserk, the backbone underneath has to stay simple.
+- Intro 3 bars; verse an unusual **14 bars phrased AA′BB′ as 4+3+4+3**, the uneven phrases giving the whole thing a limp; the second interlude returns to 4/4 and simply ends the song, so there is no outro at all.
 
-**Harmony.** `Intro: (d) ♭VI – V – i, that i re-read as (c) ii – V` · `Verse A: (c) i – V♯5 · vi-of-ii – ii · V · V♯5` · `Verse B: (d) i – iv – V, ×3, final G re-read as (c) V`. Two things do the work: the **augmented dominant (V♯5) as a recurring colour**, and a modulation engine where each section starts a step below where the last one ended, so verse runs C minor → D minor and the interlude D minor → E minor ([[HAR-C10 — Tonicization vs modulation]]). These are real modulations, not tonicisations, and the ladder would ratchet upward forever — which is why the first interlude ends with an abrupt call to attention that kills the waltz and yanks the music back to C minor.
+**Harmony**
+- `Intro: (d) ♭VI – V – i, that i re-read as (c) ii – V`
+- `Verse A: (c) i – V♯5 · vi-of-ii – ii · V · V♯5`
+- `Verse B: (d) i – iv – V, ×3, final G re-read as (c) V`
+- .
+- Two things do the work: the **augmented dominant (V♯5) as a recurring colour**, and a modulation engine where each section starts a step below where the last one ended, so verse runs C minor → D minor and the interlude D minor → E minor ([[HAR-C10 — Tonicization vs modulation]]).
+- These are real modulations, not tonicisations, and the ladder would ratchet upward forever — which is why the first interlude ends with an abrupt call to attention that kills the waltz and yanks the music back to C minor.
 
-**Against this page.** A real disagreement on key. **Pollack reads the song as arriving in E minor** — "three keys" is a dodge, in his view, and the D-minor opening and C-minor verse starts are a ruse designed to leave you off balance, because the ear awards "home" to where you land. This page's frontmatter says C minor and the Chords section says D minor. Both are readings; nothing above has been changed.
+**Against this page**
+- A real disagreement on key.
+- **Pollack reads the song as arriving in E minor** — "three keys" is a dodge, in his view, and the D-minor opening and C-minor verse starts are a ruse designed to leave you off balance, because the ear awards "home" to where you land.
+- This page's frontmatter says C minor and the Chords section says D minor.
+- Both are readings; nothing above has been changed.

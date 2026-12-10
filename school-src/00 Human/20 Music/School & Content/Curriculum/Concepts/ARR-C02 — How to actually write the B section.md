@@ -12,11 +12,18 @@ lesson: 1
 **Q.** Give the three-step method, and the test that tells you it worked.
 
 > [!question]- Answer
-> **1.** Duplicate the drums, strip everything else — bass, keys, melody out. **2.** Write a **complementary** part over them: different chords, opposite density, different mood (a sad/loose/simple B under a full/happy/soulful A). **3.** Test **the return** — playing out of B back into A should feel like *oh my god, we're home*. That coming-home lift is the whole point: **the right B section makes the A section better.**
+> **1. Strip** — duplicate the drums; remove bass, keys and melody.
+>
+> **2. Complement** — write a part over the drums with different chords, opposite density, different mood (sad/loose/simple B under a full/happy/soulful A).
+>
+> **3. Test the return** — play out of B back into A. It should feel like *oh my god, we're home*.
+>
+> **The right B section makes the A section better.**
 
 ## Why it matters
 
-The test is the part people skip. A B section that's merely different isn't working; it has to make the return land. Extend the same move and you get A-B-C form — verse chords, different pre-hook chords, different hook chords.
+- People skip the test. A B that's merely different isn't working — it has to make the return land.
+- Extend the same move for A-B-C form: verse chords, different pre-hook chords, different hook chords.
 
 ## Drill
 

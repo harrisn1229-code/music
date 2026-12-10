@@ -34,7 +34,11 @@ Used as the instrument source; often followed by reverb/delay sends to extend th
 
 ## Techniques
 
-- **Granulate two different resampled sources separately, then layer them, for a denser "atmosphere" texture** — rather than granulating one already-combined mix, resample each source individually (a string part, a piano part) to its own audio track, run each through its own Granulator II instance (Grain size + Spray for randomized grain variation), and layer the two granulated results together — the layered pair reads as richer/more atmospheric than granulating either alone. Raise the device's own amp envelope **Attack** for a slow ease-in rather than an abrupt grain onset, and follow with a convolution reverb to further space the result out. → [[Ambient Texture and Field Recording]] — You Suck at Producing, [Part 2 of my video with Ableton!](https://www.youtube.com/watch?v=OKa4Pu5SftI)
+- **Granulate two different resampled sources separately, then layer them, for a denser "atmosphere" texture**
+  - Rather than granulating one already-combined mix, resample each source individually (a string part, a piano part) to its own audio track, run each through its own Granulator II instance (Grain size + Spray for randomized grain variation), and layer the two granulated results together
+  - The layered pair reads as richer/more atmospheric than granulating either alone.
+  - Raise the device's own amp envelope **Attack** for a slow ease-in rather than an abrupt grain onset, and follow with a convolution reverb to further space the result out.
+  - → [[Ambient Texture and Field Recording]] — You Suck at Producing, [Part 2 of my video with Ableton!](https://www.youtube.com/watch?v=OKa4Pu5SftI)
 
 ## Key Parameters
 

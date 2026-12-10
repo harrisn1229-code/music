@@ -60,7 +60,18 @@ The insight that took Seriff years to land on: technically-correct, in-key playi
 
 ## Related
 
-[[The Five Pillars of Jazz Guitar Practice]] · [[The Practice Priority Pyramid]] (Jared's sibling framework — the stage-order philosophy underneath *when* to push into edge-of-ability practice, complementary to this note's five execution-focused essentials) · [[The Five-Category Practice Method]] (Brandon D'Eon's independent five-category framework — his Routine 3, backing-track position/subdivision improv, is structurally identical to this note's Consistent Rhythms drill) · [[Song Practice]] · [[Pentatonic Mastery Practice Routine]] · [[String-Group Pentatonic Bursts]] · [[Continuous Scale Exercise]] · [[Never-Ending Scale Exercise]] · [[Etude-Based Vocabulary Practice]] · [[Transcribing and Playing by Ear]] · [[Blues Lead Phrasing and Touch]] · [[Legato and Picking Technique Mixing]]
+- [[The Five Pillars of Jazz Guitar Practice]]
+- [[The Practice Priority Pyramid]] (Jared's sibling framework — the stage-order philosophy underneath *when* to push into edge-of-ability practice, complementary to this note's five execution-focused essentials)
+- [[The Five-Category Practice Method]] (Brandon D'Eon's independent five-category framework — his Routine 3, backing-track position/subdivision improv, is structurally identical to this note's Consistent Rhythms drill)
+- [[Song Practice]]
+- [[Pentatonic Mastery Practice Routine]]
+- [[String-Group Pentatonic Bursts]]
+- [[Continuous Scale Exercise]]
+- [[Never-Ending Scale Exercise]]
+- [[Etude-Based Vocabulary Practice]]
+- [[Transcribing and Playing by Ear]]
+- [[Blues Lead Phrasing and Touch]]
+- [[Legato and Picking Technique Mixing]]
 
 ## From videos
 

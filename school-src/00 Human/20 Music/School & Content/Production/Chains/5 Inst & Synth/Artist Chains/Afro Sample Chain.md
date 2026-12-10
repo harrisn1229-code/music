@@ -12,11 +12,18 @@ tags: [chain, keys, guitar, style, sampling, afro, restraint]
 
 # Afro Sample Chain
 
-**Reference/vibe:** the exact 3-element sample loner built and sent out that ended up placed on an unnamed song with over a million streams — reverse-engineered from his own breakdown, [how i made the sample that got a 1 million stream placement (it's easier than you think!?)](https://www.youtube.com/watch?v=atjGOpxBzag). Unlike most other chains on this page (a specific artist's record being copied), this one is loner's own confirmed working sample, built specifically as an "afro sample" for another producer to develop. The processing across all three elements is deliberately plain (EQ, reverb, chorus, delay — nothing exotic); the real lesson of this chain is what got LEFT OUT (a perc loop and a horn layer, both built then cut) so the sample stayed open for a collaborator to build on. See [[Sampling and Sound Selection]] and [[Arrangement and Song Form]] for the restraint argument in full.
+- **Reference/vibe:** the exact 3-element sample loner built and sent out that ended up placed on an unnamed song with over a million streams
+- Reverse-engineered from his own breakdown, [how i made the sample that got a 1 million stream placement (it's easier than you think!?)](https://www.youtube.com/watch?v=atjGOpxBzag).
+- Unlike most other chains on this page (a specific artist's record being copied), this one is loner's own confirmed working sample, built specifically as an "afro sample" for another producer to develop.
+- The processing across all three elements is deliberately plain (EQ, reverb, chorus, delay — nothing exotic)
+- The real lesson of this chain is what got LEFT OUT (a perc loop and a horn layer, both built then cut) so the sample stayed open for a collaborator to build on.
+- See [[Sampling and Sound Selection]] and [[Arrangement and Song Form]] for the restraint argument in full.
 
 ## Chain overview
 
-Two AAS Lounge Lizard EP-3 layers (a dry chord bed and a heavily-processed pad built from the same chord progression) plus one Kontakt "Evolution Strawberry" guitar counter-melody. A perc loop and a horn layer were built and then deliberately removed before the sample was sent out. The whole finished mix gets pitched down 2 semitones on the master as the last step.
+- Two AAS Lounge Lizard EP-3 layers (a dry chord bed and a heavily-processed pad built from the same chord progression) plus one Kontakt "Evolution Strawberry" guitar counter-melody.
+- A perc loop and a horn layer were built and then deliberately removed before the sample was sent out.
+- The whole finished mix gets pitched down 2 semitones on the master as the last step.
 
 ## 1. Chord bed — Lounge Lizard "blues comp" preset
 
@@ -36,13 +43,16 @@ Two AAS Lounge Lizard EP-3 layers (a dry chord bed and a heavily-processed pad b
 ## 3. Guitar counter-melody — Kontakt "Evolution Strawberry," wire preset
 
 - **Instrument:** Kontakt 7, "Evolution Strawberry" bank, "wire" preset. Played dry first to establish tone. → [[Kontakt 7]]
-- **FX chain:** Bias FX guitar-amp plugin ("between us" preset, unowned — see [[Plugin Wishlist]]) → [[EQ Eight]] cutting low + mid-range → [[Chorus-Ensemble]] with BOTH factory chorus presets stacked ("to make it super wide") → light ping-pong-mode delay (width tool, not an audible echo) → room reverb closing the chain. → [[Saturation and Distortion]], [[Delay]], [[Width and Stereo]]
+- **FX chain:**
+  - Bias FX guitar-amp plugin ("between us" preset, unowned — see [[Plugin Wishlist]])
+  - → [[EQ Eight]] cutting low + mid-range → [[Chorus-Ensemble]] with BOTH factory chorus presets stacked ("to make it super wide") → light ping-pong-mode delay (width tool, not an audible echo) → room reverb closing the chain. → [[Saturation and Distortion]], [[Delay]], [[Width and Stereo]]
 
 ## 4. What got cut (the headline lesson)
 
 - **A percussion loop** — built, then removed specifically because keeping it would pre-commit the eventual collaborator's own drum programming; loner wanted the other producer to have full creative control over the drums.
 - **A horn layer** — built, then muted/cut after loner caught himself adding it "just to flex my muscles as a producer" rather than because the sample needed it — a named trap of getting caught up in what other producers' samples sound like.
-- Both cuts are framed as directly responsible for the placement: keeping either would have left no room for the eventual producer ("a producer tempo," per the captions) to add the melodic elements and transitions that filled out the finished song. → [[Sampling and Sound Selection]], [[Arrangement and Song Form]], [[Ear Candy and Hiding Synths]]
+- Both cuts are framed as directly responsible for the placement: keeping either would have left no room for the eventual producer ("a producer tempo," per the captions) to add the melodic elements and transitions that filled out the finished song.
+  - → [[Sampling and Sound Selection]], [[Arrangement and Song Form]], [[Ear Candy and Hiding Synths]]
 
 ## 5. Finishing move
 
@@ -50,7 +60,10 @@ Two AAS Lounge Lizard EP-3 layers (a dry chord bed and a heavily-processed pad b
 
 ## Arrangement
 
-**This sample is arranged by what got cut** — Stage 4 is the arrangement lesson, and it's the inverse of every other chain here. Two finished layers were deleted specifically so the eventual producer had room to add melodic elements and transitions. Keeping either would have pre-committed a collaborator's choices and, per the source, cost the placement.
+- **This sample is arranged by what got cut**
+  - Stage 4 is the arrangement lesson, and it's the inverse of every other chain here.
+  - Two finished layers were deleted specifically so the eventual producer had room to add melodic elements and transitions.
+  - Keeping either would have pre-committed a collaborator's choices and, per the source, cost the placement.
 
 **The move — leave slots empty on purpose.** A sample built for someone else to develop should fill BED and MIDS and stop. Filling LEAD and AIR too means there's nothing left to write.
 

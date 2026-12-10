@@ -36,11 +36,22 @@ Riff-driven songs (funk clav line, the indie guitar riff): push it toward center
 
 ## Drum lanes in this slot (from books)
 
-- **Kick snap begins here.** Kick boost **2–4 kHz** for beater snap runs from the top of this slot into [[LEAD Slot]] — worth knowing because it collides directly with comping keys/guitar riffs living in this slot; if the kick's snap and the comp fight, move the comp rather than the kick (the kick's snap is what makes it read on small speakers). Hats also get a **2–4 kHz cut if clanky** ([[1 Drums Hat Track]]) — the same band, opposite direction. → [[EQ]], [[Kick Design]], [[Masking and Carving]] — Whipped Cream Sounds, [[Drum Mixing EQ Guide - Enrichment|Drum Mixing EQ Guide]]
+- **Kick snap begins here.**
+  - Kick boost **2–4 kHz** for beater snap runs from the top of this slot into [[LEAD Slot]] — worth knowing because it collides directly with comping keys/guitar riffs living in this slot
+  - If the kick's snap and the comp fight, move the comp rather than the kick (the kick's snap is what makes it read on small speakers).
+  - Hats also get a **2–4 kHz cut if clanky** ([[1 Drums Hat Track]]) — the same band, opposite direction.
+  - → [[EQ]], [[Kick Design]], [[Masking and Carving]] — Whipped Cream Sounds, [[Drum Mixing EQ Guide - Enrichment|Drum Mixing EQ Guide]]
 
 ## Bass tone lanes in this slot (from videos)
 
-- **Plucking-hand position as a zero-gear bass/mids control — the bridge end of the spread.** Moving the plucking hand toward the bridge bumps this slot up and pulls [[BASS Slot]] down (visible directly on a spectrum analyzer); bridge position specifically reads clear/defined/punchy/bright (also thin/quacky) — good for a part that needs to stand out, e.g. a disco bass brief ("bass poppin', sexy octaves"). No EQ, no gear — full three-position framework: [[Plucking Position — Fingerboard, Neck, and Bridge Tone Shaping]]. → BassBuzz, [[Better Bass Tone with “The Producer Switch” (costs $0)]]
-- **"Bitey the dwarf" — ~1.5 kHz harsh edge.** Cut it (a high-mids knob near 1.2–1.5 kHz, or the passive tone knob rolled ~20% as a fallback) when an overly aggressive bass tone bites through a mellow song — but judge in context, not soloed, since bite that reads bad alone can sit fine in the full mix. Boost it (plus fresh strings and clacky plucking technique — EQ alone isn't enough) to chase Geddy Lee's cutting bite on Rush's "Closer to the Heart." Full breakdown: [[Bass EQ Frequency Zones — The Five Dwarves]]. → [[EQ]], [[BED Slot]] — BassBuzz, [[How to Get the PERFECT Bass Tone]]
+- **Plucking-hand position as a zero-gear bass/mids control — the bridge end of the spread.**
+  - Moving the plucking hand toward the bridge bumps this slot up and pulls [[BASS Slot]] down (visible directly on a spectrum analyzer)
+  - Bridge position specifically reads clear/defined/punchy/bright (also thin/quacky) — good for a part that needs to stand out, e.g. a disco bass brief ("bass poppin', sexy octaves").
+  - No EQ, no gear — full three-position framework: [[Plucking Position — Fingerboard, Neck, and Bridge Tone Shaping]]. → BassBuzz, [[Better Bass Tone with “The Producer Switch” (costs $0)]]
+- **"Bitey the dwarf" — ~1.5 kHz harsh edge.**
+  - Cut it (a high-mids knob near 1.2–1.5 kHz, or the passive tone knob rolled ~20% as a fallback) when an overly aggressive bass tone bites through a mellow song
+  - But judge in context, not soloed, since bite that reads bad alone can sit fine in the full mix.
+  - Boost it (plus fresh strings and clacky plucking technique — EQ alone isn't enough) to chase Geddy Lee's cutting bite on Rush's "Closer to the Heart." Full breakdown: [[Bass EQ Frequency Zones — The Five Dwarves]].
+  - → [[EQ]], [[BED Slot]] — BassBuzz, [[How to Get the PERFECT Bass Tone]]
 
 *Neighbors: [[BED Slot]] below · [[LEAD Slot]] above. Index: [[Sound Palette]].*

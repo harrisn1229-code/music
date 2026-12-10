@@ -21,7 +21,9 @@ briefed: backlog
 
 ## Synopsis
 
-A 2.5-hour ear-candy stream: he builds fills/knickknacks on a loop, tours the "ear candy city" of Look At Her Now, and reveals the **PadShop "explosion" cymbal** (his favorite effect he's ever made). Threaded through it are two of his deepest lessons — **"use all your tools to create contrast/dynamic"** and the **vision-vs-habit rabbit hole** ("am I doing this because the song needs it, or because I always do it?"). Plus concrete craft on snare-vs-kick timing, compression-as-depth, and printing effects.
+- A 2.5-hour ear-candy stream: he builds fills/knickknacks on a loop, tours the "ear candy city" of Look At Her Now, and reveals the **PadShop "explosion" cymbal** (his favorite effect he's ever made).
+  - Threaded through it are two of his deepest lessons — **"use all your tools to create contrast/dynamic"** and the **vision-vs-habit rabbit hole** ("am I doing this because the song needs it, or because I always do it?").
+  - Plus concrete craft on snare-vs-kick timing, compression-as-depth, and printing effects.
 
 ## Techniques
 
@@ -42,7 +44,10 @@ A 2.5-hour ear-candy stream: he builds fills/knickknacks on a loop, tours the "e
 ## Philosophy
 
 - **Your job is to create contrast/dynamic with *every* tool** — volume, note pitch (verse lower than chorus), stereo width, effects — always contrasting a section against what came before. → [[Arrangement and Song Form]], [[Depth and Space]], [[Width and Stereo]]
-- **Vision beats habit** — producing is easier with a vision/theme; without one you fall back on autopilot habits. The rabbit hole: "am I doubling the vocal because the song needs it, or because I *always* double the hook?" Question every habit against the song. Don't be a one-trick pony (a generic reverb on every song) — but don't dogmatically refuse a habit either. → [[Ian Kirkpatrick - New Rules (25 Big Tips in 13 Min)|serve the song]], [[Arrangement and Song Form]]
+- **Vision beats habit** — producing is easier with a vision/theme; without one you fall back on autopilot habits.
+  - The rabbit hole: "am I doubling the vocal because the song needs it, or because I *always* double the hook?"
+  - Question every habit against the song.
+  - Don't be a one-trick pony (a generic reverb on every song) — but don't dogmatically refuse a habit either. → [[Ian Kirkpatrick - New Rules (25 Big Tips in 13 Min)|serve the song]], [[Arrangement and Song Form]]
 - **Watch other producers for *how they think*, not their presets** — "when I watch Disclosure stream I pay attention to the reasons they do things, so I learn to think like them." Understanding a compressor deeply gives you "another weapon for dynamic." → [[Ian Kirkpatrick - The Production Secret Behind Huge Pop Hits]]
 - **Get in the zone on demand** — after years it's a learnable skill, but it still needs a **vision/theme** first; he now "pretends people are around" to get going (opposite of where he started). 
 - **Business: "don't fight over crumbs"** — take the deal, get your foot in the door, even splits in the room, trust your team, think long-term. → [[Ian Kirkpatrick - On Loops, Artist Ego and Originality]]

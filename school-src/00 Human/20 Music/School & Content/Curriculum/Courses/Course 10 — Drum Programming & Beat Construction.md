@@ -12,7 +12,9 @@ concepts: 10
 
 # Course 10 — Drum Programming & Beat Construction
 
-Drum **sound** and drum **programming**: building the sounds instead of repairing them, making a quantized grid read as something a person played, and giving a loop internal form. [[Course 05 — Subdivision, Feel & Genre]] covers the theory of time and stops where the DAW starts. This is the other side of that line.
+Drum **sound** and drum **programming**: build the sounds instead of repairing them, make a quantized grid read as played, give a loop internal form.
+
+[[Course 05 — Subdivision, Feel & Genre]] covers the theory of time and stops where the DAW starts. This course starts there.
 
 **What it assumes**
 
@@ -31,7 +33,8 @@ Drum **sound** and drum **programming**: building the sounds instead of repairin
 - Practically: drums stop being something you fix in the mix and start being right where they're made.
 
 > [!info] Taught from zero
-> This course assumes **no prior knowledge and skips nothing.** Lesson 1 begins at "what are the parts of a kick", not one rung above it. Some of it will be revision, and revision is the cheap error — skipping the thing you didn't actually know is the expensive one.
+> Assumes **no prior knowledge and skips nothing**: Lesson 1 starts at "what are the parts of a kick".
+> Some of it will be revision. That's the cheap error; skipping what you didn't know is the expensive one.
 >
 > If a lesson turns out to be entirely known, run `/school test 10` early rather than sitting through it. **The test is the gate; the lessons are the route.**
 
@@ -47,9 +50,15 @@ Drum **sound** and drum **programming**: building the sounds instead of repairin
 **The material**
 - The habit to unlearn first: **[[DRM-C01 — Selection is the fix; processing is not|stacking processing on a kick that doesn't hit]].** Compressor after compressor, EQ after EQ, chasing something the sample was never going to do.
 - The fix is almost always upstream — pull the sample, audition another, drop the chain back to nothing. **A chain fixes a close-but-not-quite sample; it doesn't rescue a wrong one.**
-- Synthesising instead gives you [[DRM-C02 — Anatomy of a synth kick|four parts to control]]: **body** (a pitched sine or triangle, tuned to the root, 200–450 ms decay), **pitch envelope** (+12 to +36 semitones falling to zero over 15–40 ms — the "pew" that reads as punch), **click** (a sub-10 ms noise or HF layer), and light **saturation** so it survives a phone speaker.
+- Synthesising instead gives you [[DRM-C02 — Anatomy of a synth kick|four parts to control]]:
+  - **Body**: pitched sine or triangle, tuned to the root, 200–450 ms decay.
+  - **Pitch envelope**: +12 to +36 semitones falling to zero over 15–40 ms. The "pew" that reads as punch.
+  - **Click**: sub-10 ms noise or HF layer.
+  - **Saturation**: light, so it survives a phone speaker.
 - Add a **Hold stage of 30–50 ms** before Decay, so the decay only ever shapes the tail rather than eating the body.
-- Then the decision that ties drums to harmony: **[[DRM-C03 — Tune the kick to the key — and what to do when the key is too low|tune the kick to the song's root]].** Latch's kick hits F every bar and establishes a key the track otherwise avoids. When the root is too low to be usable, tune to the fifth above and let it bend.
+- Then the decision that ties drums to harmony: **[[DRM-C03 — Tune the kick to the key — and what to do when the key is too low|tune the kick to the song's root]].**
+  - Latch's kick hits F every bar and sets a key the track otherwise avoids.
+  - Root too low to use? Tune to the **fifth above** and let it bend.
 
 **Concepts**
 - [[DRM-C01 — Selection is the fix; processing is not]]
@@ -68,10 +77,17 @@ Drum **sound** and drum **programming**: building the sounds instead of repairin
 - [ ] [[Pocket and Microtiming]] in full
 
 **The material**
-- **[[DRM-C04 — Why one-click humanize fails on drums|One-click humanize does not work on drums]]**, and the reason generalises: it scatters timing *randomly* within a threshold, while a real drummer's deviations are **informed** — by feel, by groove, by experience. A few hits land well by luck and the whole thing reads as badly played.
+- **[[DRM-C04 — Why one-click humanize fails on drums|One-click humanize does not work on drums]]**
+  - It scatters timing *randomly* within a threshold.
+  - A real drummer's deviations are **informed** (feel, groove, experience).
+  - A few hits land well by luck and the whole thing reads as badly played.
 - What works instead is a rule about **metric role**. **[[DRM-C05 — Anchors stay on-grid; secondaries go late|Anchor hits stay exactly on-grid]]** at static velocity — primary kick, primary snare — because the groove needs something dependable underneath it.
-- **Secondary hits take the variation** — ghost snares, offbeat claps — shifted **late, never early**, by a *different* amount each time, since uniform lateness reads as a setting rather than a player. The rule follows the role, not the instrument: a hi-hat marking a strong beat alone stays on-grid, because it has inherited the anchoring job.
-- **[[DRM-C06 — Ghost notes are a second pass — and they are the push-pull|Ghost notes are a second pass]].** Finish kick, snare and hat completely, then go back and hunt the gaps. They aren't decoration — the ear leans toward an expected strong beat, gets a syncopated ghost instead, and that displaced anticipation *is* the pleasurable tension in a groove.
+- **Secondary hits take the variation**: ghost snares, offbeat claps.
+  - Shift them **late, never early**, by a *different* amount each time. Uniform lateness reads as a setting, not a player.
+  - The rule follows the role, not the instrument: a hi-hat marking a strong beat alone stays on-grid, because it has inherited the anchoring job.
+- **[[DRM-C06 — Ghost notes are a second pass — and they are the push-pull|Ghost notes are a second pass]].**
+  - Finish kick, snare and hat completely, then hunt the gaps.
+  - Not decoration: the ear leans toward an expected strong beat, gets a syncopated ghost instead, and that displaced anticipation *is* the groove's tension.
 - **[[DRM-C07 — Velocity range, not velocity value|Velocity is the one place randomisation genuinely models a player]]**: drag a **range**, not a value, so every pass differs. Keep the band narrow — too wide reads as inconsistent rather than natural.
 
 **Concepts**
@@ -93,12 +109,21 @@ Drum **sound** and drum **programming**: building the sounds instead of repairin
 - [ ] [[Layering and Stacking]]
 
 **The material**
-- A 4-bar loop that reads as one bar is the commonest failure at this scale. The fix is **[[DRM-C08 — A-B-A-C inside a single loop|A-B-A-C inside the loop]]**: a simple kick pattern on the A bars and a syncopated one on B, each paired with the **inverse** hat treatment — strong-beat hats under the busy kick, syncopated hats under the simple one.
+- A 4-bar loop that reads as one bar is the commonest failure at this scale.
+  - Fix: **[[DRM-C08 — A-B-A-C inside a single loop|A-B-A-C inside the loop]]**.
+  - Simple kick on the A bars, syncopated kick on B.
+  - Pair each with the **inverse** hats: strong-beat hats under the busy kick, syncopated hats under the simple one.
 - The two elements keep trading who anchors and who plays around, so the pattern doesn't read as repetition until the full cycle completes.
-- Then **[[DRM-C09 — The three-changes energy tier method|the three-changes tier method]]**, the concrete cure for loop-itis at clip level. Write the sparsest **Intro** that still works, duplicate it for **A**, and make exactly **three changes** — each either an existing element made more active or a new element added, each immediately obvious and present throughout. Three more for **B**.
+- Then **[[DRM-C09 — The three-changes energy tier method|the three-changes tier method]]**, the cure for loop-itis at clip level.
+  - Write the sparsest **Intro** that still works.
+  - Duplicate it for **A**; make exactly **three changes**: an existing element more active, or a new element. Each immediately obvious and present throughout.
+  - Three more for **B**.
 - A *swap* counts as a change: jingle bell to ride, toms pitched up into a new voice. Past a point, thin out rather than stack. Crashes and tom fills are transitional and don't count toward the three.
 - Starting a song with four energy-tiered clips already built means four jumping-off points instead of one basket to overfill.
-- Last, physical plausibility. **[[DRM-C10 — Choke groups — a real kit can't do that|A real kit can't ring an open hat through a closed one]]**, so enable *cut itself* on the group. The same goes for overlapping bass tails, which are worse. The four-limb ceiling is that constraint applied to writing rather than to tails.
+- Last, physical plausibility: **[[DRM-C10 — Choke groups — a real kit can't do that|a real kit can't ring an open hat through a closed one]]**.
+  - Enable *cut itself* on the group.
+  - Same for overlapping bass tails, which are worse.
+  - The four-limb ceiling is that constraint applied to writing, not tails.
 
 **Concepts**
 - [[DRM-C08 — A-B-A-C inside a single loop]]

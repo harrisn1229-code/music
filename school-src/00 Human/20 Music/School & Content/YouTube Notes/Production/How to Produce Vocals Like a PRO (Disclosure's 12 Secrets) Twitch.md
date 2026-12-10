@@ -19,7 +19,9 @@ briefed: backlog
 
 ## Synopsis
 
-A Sol State highlight-reel compilation pulling vocal-chain clips from at least two different Disclosure Twitch sessions: a screen-share walkthrough of the full lead-vocal chain on "Lavender" (feat. Channel Tres) — compression into deliberate clipping into Decapitator into EQ into de-essing into a harshness-taming plugin into bit-crushing, then a bus chain of saturation, EQ, and heavy sidechain — plus a shorter pass over Khalid's "Talk" vocal (gem dopamine brightness, 4ths/5ths harmonies). Two segments overlap with fuller existing breakdowns already in the vault (the whisper-track technique and the Khalid "Talk" chain), but the Lavender/Channel Tres chain and the room-distance recording technique are new, previously undocumented material. Note: this video's title claims "12 Secrets" but the transcript doesn't number them — treat the count as marketing, not a literal list length.
+- A Sol State highlight-reel compilation pulling vocal-chain clips from at least two different Disclosure Twitch sessions: a screen-share walkthrough of the full lead-vocal chain on "Lavender" (feat. Channel Tres) — compression into deliberate clipping into Decapitator into EQ into de-essing into a harshness-taming plugin into bit-crushing, then a bus chain of saturation, EQ, and heavy sidechain — plus a shorter pass over Khalid's "Talk" vocal (gem dopamine brightness, 4ths/5ths harmonies).
+  - Two segments overlap with fuller existing breakdowns already in the vault (the whisper-track technique and the Khalid "Talk" chain), but the Lavender/Channel Tres chain and the room-distance recording technique are new, previously undocumented material.
+  - Note: this video's title claims "12 Secrets" but the transcript doesn't number them — treat the count as marketing, not a literal list length.
 
 ## Techniques
 

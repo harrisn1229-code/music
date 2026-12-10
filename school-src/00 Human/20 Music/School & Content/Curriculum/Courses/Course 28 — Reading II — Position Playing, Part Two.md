@@ -13,7 +13,12 @@ concepts: 0
 
 # Course 28 — Reading II — Position Playing, Part Two
 
-The second half of Section Two of Leavitt's *A Modern Method for Guitar, Volume 1* — pages 100 to 123, which closes the volume: the last of the five second-position fingerings, the last Reading Study, the review that plays all five fingerings back to back, and the same shapes moved to positions III, I and IV.
+The second half of Section Two of Leavitt's *A Modern Method for Guitar, Volume 1*: pages 100–123, closing the volume.
+
+- The last of the five second-position fingerings.
+- The last Reading Study.
+- The review that plays all five fingerings back to back.
+- The same shapes moved to positions III, I and IV.
 
 **What it assumes**
 
@@ -39,12 +44,21 @@ The fifth and last of the Reading Studies is pp. 102–103, in Lesson 1. Leavitt
 
 > **DO NOT PRACTICE these two pages** — just READ them, but not more than twice through in any single practice session. Do not play them on two consecutive days. Do not go back over any particular section because of a wrong note. **DO KEEP AN EVEN TEMPO** and play the proper time values.
 
-A Reading Study you have memorised is no longer a reading study. Everything else in this course is practice material and should be practised. That one page pair is not — and the way it is read is the way p. 123 asks you to read everything after the book runs out.
+A Reading Study you have memorised is no longer a reading study.
+
+- Everything else in this course is practice material. That one page pair is not.
+- How it's read is how p. 123 asks you to read everything after the book runs out.
 
 ## How to run it
 
-- **Position and finger stretch, from pp. 60–61, still govern every page.** Position is the fret the **first finger** plays, written as a Roman numeral, and a position occupies four adjacent frets; anything outside that span is a **finger stretch (F.S.)** made without shifting the hand, and you always move *back into* the position from a stretch. Lesson 2 moves that four-fret span to three new places.
-- **Nothing new is taught after p. 111.** The box at the foot of that page is the hinge: the same five fingerings transpose to any position, so position III gives C♯/D♭, F♯/G♭, A♭, E♭ and B♭ with no new shapes to learn. Lesson 2 is reading, not learning.
+- **Position and finger stretch (pp. 60–61) still govern every page.**
+  - Position = the fret the **first finger** plays (Roman numeral); it occupies four adjacent frets.
+  - Anything outside is a **finger stretch (F.S.)** made without shifting the hand; always move *back into* the position from a stretch.
+  - Lesson 2 moves that four-fret span to three new places.
+- **Nothing new is taught after p. 111.** The box at the foot of that page is the hinge.
+  - The same five fingerings transpose to any position.
+  - Position III gives C♯/D♭, F♯/G♭, A♭, E♭ and B♭ with no new shapes.
+  - Lesson 2 is reading, not learning.
 - **The chord track finishes here.** Rhythm Accompaniment Part Two's forms stay ordered so each new shape prepares the next: *"Memorize the fingering for all chord structures in the order of their appearance… Do not skip around."*
 - **The duets need a second part** — a recording, a teacher, or DAW playback of the other line. Both guitar parts are written to be studied, and all three position reviews are optional duets.
 - **Pages 124–127 are the author's closing notes and the index.** Read once; not a lesson.
@@ -56,9 +70,10 @@ A Reading Study you have memorised is no longer a reading study. Everything else
 **The material**
 
 - **Pages 100–111.** The last of the five second-position keys, the last Reading Study of the volume, and the review that plays all five fingering types back to back.
-- **The 2nd Position Review, pp. 108–109**, runs types 1, 1A, 2, 3 and 4 in sequence over chord symbols, and can be taken as a duet — melody as written against a Latin beat, or melody in a dotted-eighth feel against straight four.
+- **The 2nd Position Review, pp. 108–109** runs types 1, 1A, 2, 3 and 4 in sequence over chord symbols.
+  - Can be taken as a duet: melody as written against a Latin beat, or melody in a dotted-eighth feel against straight four.
 - **Quarter-note triplets, p. 111**, taught as a physical trick rather than a count: play two sets of eighth-note triplets with alternate picking, then two more sets missing the string on the up strokes.
-- **The box at the foot of p. 111** is the hinge into Lesson 2: the same five fingerings transpose to any position, so position III gives C♯/D♭, F♯/G♭, A♭, E♭ and B♭ with no new shapes to learn — only new notes to read.
+- **The box at the foot of p. 111** is the hinge into Lesson 2: the same five fingerings transpose to any position. Only new notes to read.
 
 **Homework**
 
@@ -81,7 +96,9 @@ A Reading Study you have memorised is no longer a reading study. Everything else
 **The material**
 
 - **Pages 112–123.** The same five fingering types moved to three new positions, each block closed by its own review. Nothing new is taught here — it is reading the fingerboard with patterns the hand already knows.
-- **Position III, pp. 112–113** — B♭ as type 4, E♭ as type 3, A♭ as type 2, D♭ as type 1. **Position I, p. 117** — A♭ as type 4, D♭ as type 3, with no open strings. **Position IV, pp. 119–120** — G as type 1A, D as type 1, A as type 2, E as type 3.
+- **Position III, pp. 112–113**: B♭ as type 4, E♭ as type 3, A♭ as type 2, D♭ as type 1.
+- **Position I, p. 117**: A♭ as type 4, D♭ as type 3, no open strings.
+- **Position IV, pp. 119–120**: G as type 1A, D as type 1, A as type 2, E as type 3.
 - **The three position reviews** (pp. 114–115, 118, 122–123) are all optional duets with rhythm guitar, and 118 and 122 are in waltz time.
 - **Leavitt's closing note, p. 125:** *"I cannot over-emphasize the importance of learning the four major scale fingering types well as they are the foundation for other kinds of scales."* Volume 2 learns the whole fingerboard by running every type **in the same key**.
 
@@ -106,7 +123,9 @@ A **performance check**, not a test page. There are no `type: school-test` pages
 
 The check is the one the book itself prescribes on p. 123, and it outlives the course: *"Find additional reading material — be sure it is easy to execute — then read five or more pages every day. Play each page not more than twice through. Do not practice. Do not memorize. Do not use the same pages on consecutive days. Vary the material, and READ, READ, READ."*
 
-So: an unseen page of outside material, played once at tempo with no practice run, keeping an even tempo through the wrong notes. Pass is your own honest read of whether it held together. Nothing in the system can hear the guitar, so nothing here pretends to grade it.
+So: an unseen page of outside material, played **once at tempo, no practice run**, keeping an even tempo through wrong notes.
+
+**Pass** = your own honest read that it held together. Nothing here can hear the guitar, so nothing pretends to grade it.
 
 This is also the end of [[Class 8 — Guitar Sight Reading]]. The class has a finish line; the reading does not.
 

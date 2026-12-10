@@ -21,7 +21,9 @@ briefed: backlog
 
 ## Synopsis
 
-Full track-by-track breakdown of BTS's "Paradise": started on a plane using the Suggester iOS app to build a chord progression (inspired by Ariana Grande's "True Love") and export MIDI, sped up + half-step up on MNEK's advice, topline written by MNEK, picked up by BTS a year later. The production lesson is layering: a custom Serum pluck ("Dusty" — character comes from the noise osc) doubled by sustained Keyscape chords, a two-layer bass (clicky "How About Now" tone + sub), Omnisphere organ with an opening filter, and a chorus built from deliberately weird Massive noise patches. Also a candid "old habits" segment on how his process changed.
+- Full track-by-track breakdown of BTS's "Paradise": started on a plane using the Suggester iOS app to build a chord progression (inspired by Ariana Grande's "True Love") and export MIDI, sped up + half-step up on MNEK's advice, topline written by MNEK, picked up by BTS a year later.
+  - The production lesson is layering: a custom Serum pluck ("Dusty" — character comes from the noise osc) doubled by sustained Keyscape chords, a two-layer bass (clicky "How About Now" tone + sub), Omnisphere organ with an opening filter, and a chorus built from deliberately weird Massive noise patches.
+  - Also a candid "old habits" segment on how his process changed.
 
 ## Techniques
 

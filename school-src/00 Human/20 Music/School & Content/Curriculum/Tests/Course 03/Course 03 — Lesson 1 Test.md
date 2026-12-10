@@ -124,9 +124,13 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q9.** **The raised 7th becomes a leading tone, which turns v into V — without it minor has no dominant**
 > *Rubric (5):* says the raised 7th sits a semitone below the tonic (1) · says this converts the minor v into a major V or V7 (2) · says a natural-minor key therefore has no chord that pulls home (2)
-> In natural minor the seventh degree sits a whole tone below the tonic, so the chord built on the fifth degree comes out minor and there's no semitone pulling into home. Raising the 7th puts a leading tone in place, and that single alteration turns the v chord into a major V — or a V7 once you add the seventh. The whole dominant function that Course 02 builds on is unavailable in minor until you make that change, which is why the scale exists at all.
+> **Natural minor:** the 7th degree is a whole tone below the tonic, so the chord on the 5th is minor (v) and nothing pulls into home.
+> **Raise the 7th:** that gives a leading tone and turns v into major V (or V7).
+> **Why the scale exists:** the dominant function Course 02 builds on isn't available in minor until you make that change.
 >
 > **Q10.** **Because they're the same five notes from different roots — and the shape hides which note is home**
 > *Rubric (5):* says major and minor pentatonic share a collection, related as relative keys (2) · says the shape is identical because only the tonic differs (1) · says a shape-only player can't tell which note is functioning as tonic, so phrases land in the wrong place (2)
-> C major pentatonic and A minor pentatonic contain the same five pitches; only the tonal centre differs, exactly like the relative major/minor relationship between full scales. So one fingering serves both, which is why guitarists learn it first and get a lot of mileage from it. What the shape hides is which of the five notes is home. A player working from the shape alone can play all the right notes and still resolve phrases onto the wrong one, which sounds unfinished without being obviously wrong.
+> **Same five pitches:** C major pentatonic and A minor pentatonic differ only in tonal centre, like relative major and minor.
+> **So:** one fingering serves both, which is why guitarists learn it first.
+> **What the shape hides:** which note is home. You can play all the right notes and still resolve phrases onto the wrong one, which sounds unfinished.
 ## ✅ End of test

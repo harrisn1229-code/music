@@ -24,7 +24,10 @@ Part of [[Music Theory]] → [[20th-Century Harmony]]. **Aleatoric** (from Greek
 - Other forms: performers directed to play whatever they want; specific passages played at unspecified times; sections determined by chance elements like coin flips or audience participation.
 
 ## The famous example
-**John Cage's *4′33″*** (1952) — one or more performers on stage doing nothing for four minutes, thirty-three seconds. Often ridiculed as nonsensical, but Cage's own point was different: the piece isn't a performance of silence, it's a deliberate frame that forces the audience to actively listen to *ambient* sound (traffic, rain, whispered conversation) as the actual musical content. The ultimate aleatoric-performance piece — the performer has no control over the actual sound, only over the framework that makes the audience listen.
+**John Cage's *4′33″*** (1952) — one or more performers on stage doing nothing for four minutes, thirty-three seconds.
+
+- Often ridiculed as nonsensical, but Cage's own point was different: the piece isn't a performance of silence, it's a deliberate frame that forces the audience to actively listen to *ambient* sound (traffic, rain, whispered conversation) as the actual musical content.
+- The ultimate aleatoric-performance piece — the performer has no control over the actual sound, only over the framework that makes the audience listen.
 
 ## Related
 - [[20th-Century Harmony]] · [[Twelve-Tone & Serialism]] · [[Music Theory]]

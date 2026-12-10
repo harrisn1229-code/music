@@ -23,7 +23,11 @@ Eight practice-relevant observations from Brandon D'Eon's "25 Hard Truths About 
 
 ## Related
 
-[[Recording Yourself for Self-Diagnosis]] · [[The Five-Category Practice Method]] · [[Resolving Seven Common Guitar-Practice Debates]] · [[Interleaved Practice, Chunking, and Deliberate-Practice Drills]] (the "consistency before quality" / don't-break-the-chain method — a specific mechanism for building the habit this page's mindset shifts assume) · [[Learning Theory on the Fretboard, Not on Paper]]
+- [[Recording Yourself for Self-Diagnosis]]
+- [[The Five-Category Practice Method]]
+- [[Resolving Seven Common Guitar-Practice Debates]]
+- [[Interleaved Practice, Chunking, and Deliberate-Practice Drills]] (the "consistency before quality" / don't-break-the-chain method — a specific mechanism for building the habit this page's mindset shifts assume)
+- [[Learning Theory on the Fretboard, Not on Paper]]
 
 ## From videos
 

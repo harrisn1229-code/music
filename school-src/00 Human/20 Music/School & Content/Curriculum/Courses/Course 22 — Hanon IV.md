@@ -14,6 +14,8 @@ concepts: 0
 
 The rest of Hanon's Part II — turning the thumb under, then the scales, chromatic scales and arpeggios in every key. From exercise 32 on, every exercise prints its own metronome mark.
 
+**How to play every exercise** — fingers lifted high and precise; both hands carry the same difficulty.
+
 **What it assumes**
 
 - [[Course 21 — Hanon III]] — Hanon is cumulative and these exercises assume the ones before them are still in the warm-up.
@@ -62,7 +64,7 @@ These are Hanon's own instructions, printed in the book, and they are the method
 
 **Homework**
 
-- [ ] **Play** (~10 min) — Exercise 32, p. 42 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=40, then work the metronome up toward ♩=72 — this exercise's own printed mark. Fingers lifted high and precisely, both hands carrying the same difficulty.
+- [ ] **Play** (~10 min) — Exercise 32, p. 42 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=40, then work the metronome up toward ♩=72 — this exercise's own printed mark.
 
 ### Lesson 2 — Exercise 33: Turning the Thumb Under the Third Finger
 
@@ -73,7 +75,7 @@ These are Hanon's own instructions, printed in the book, and they are the method
 
 **Homework**
 
-- [ ] **Play** (~10 min) — Exercise 33, p. 43 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=40, then work the metronome up toward ♩=72 — this exercise's own printed mark. Fingers lifted high and precisely, both hands carrying the same difficulty.
+- [ ] **Play** (~10 min) — Exercise 33, p. 43 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=40, then work the metronome up toward ♩=72 — this exercise's own printed mark.
 
 ### Lesson 3 — Exercise 34: Turning the Thumb Under the Fourth Finger
 
@@ -84,7 +86,7 @@ These are Hanon's own instructions, printed in the book, and they are the method
 
 **Homework**
 
-- [ ] **Play** (~10 min) — Exercise 34, p. 44 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — this exercise's own printed mark. Fingers lifted high and precisely, both hands carrying the same difficulty.
+- [ ] **Play** (~10 min) — Exercise 34, p. 44 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — this exercise's own printed mark.
 
 ### Lesson 4 — Exercise 35: Turning the Thumb Under the Fifth Finger, of the Highest Importance
 
@@ -95,7 +97,7 @@ These are Hanon's own instructions, printed in the book, and they are the method
 
 **Homework**
 
-- [ ] **Play** (~10 min) — Exercise 35, p. 45 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=40, then work the metronome up toward ♩=72 — this exercise's own printed mark. Fingers lifted high and precisely, both hands carrying the same difficulty.
+- [ ] **Play** (~10 min) — Exercise 35, p. 45 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=40, then work the metronome up toward ♩=72 — this exercise's own printed mark.
 
 ### Lesson 5 — Exercise 36: Another Example of Turning the Thumb Under
 
@@ -139,7 +141,7 @@ These are Hanon's own instructions, printed in the book, and they are the method
 
 **Homework**
 
-- [ ] **Play** (~10 min) — Exercise 39, pp. 49–60 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=120 — this exercise's own printed mark. Fingers lifted high and precisely, both hands carrying the same difficulty.
+- [ ] **Play** (~10 min) — Exercise 39, pp. 49–60 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=120 — this exercise's own printed mark.
 
 ### Lesson 9 — Exercise 40: Chromatic Scales at the Octave, in Thirds and Sixths, and in Contrary Motion
 
@@ -150,7 +152,7 @@ These are Hanon's own instructions, printed in the book, and they are the method
 
 **Homework**
 
-- [ ] **Play** (~10 min) — Exercise 40, pp. 61–63 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=120 — this exercise's own printed mark. Fingers lifted high and precisely, both hands carrying the same difficulty.
+- [ ] **Play** (~10 min) — Exercise 40, pp. 61–63 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=120 — this exercise's own printed mark.
 
 ### Lesson 10 — Exercise 41: Arpeggios on the Triads, All 24 Keys
 
@@ -161,7 +163,7 @@ These are Hanon's own instructions, printed in the book, and they are the method
 
 **Homework**
 
-- [ ] **Play** (~10 min) — Exercise 41, pp. 64–67 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — this exercise's own printed mark. Fingers lifted high and precisely, both hands carrying the same difficulty.
+- [ ] **Play** (~10 min) — Exercise 41, pp. 64–67 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=108 — this exercise's own printed mark.
 
 ### Lesson 11 — Exercise 42: Finger-Stretch Extension, Diminished-Seventh Arpeggios
 
@@ -172,7 +174,7 @@ These are Hanon's own instructions, printed in the book, and they are the method
 
 **Homework**
 
-- [ ] **Play** (~10 min) — Exercise 42, p. 68 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=120 — this exercise's own printed mark. Fingers lifted high and precisely, both hands carrying the same difficulty.
+- [ ] **Play** (~10 min) — Exercise 42, p. 68 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=120 — this exercise's own printed mark.
 
 ### Lesson 12 — Exercise 43: Finger-Stretch Extension, Dominant-Seventh Arpeggios, Closing Part II
 
@@ -183,13 +185,15 @@ These are Hanon's own instructions, printed in the book, and they are the method
 
 **Homework**
 
-- [ ] **Play** (~10 min) — Exercise 43, pp. 69–70 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=120 — this exercise's own printed mark. Fingers lifted high and precisely, both hands carrying the same difficulty.
+- [ ] **Play** (~10 min) — Exercise 43, pp. 69–70 of [[The Virtuoso Pianist - Hanon.pdf]]. Clean and even at ♩=60, then work the metronome up toward ♩=120 — this exercise's own printed mark.
 
 ## Course final
 
 A **performance check**, not a test page. There are no `type: school-test` pages in this course and nothing here enters the spaced-repetition drip — finger facility is a motor skill, and the drip is for facts.
 
-The check is a rep: play exercises 32 through 43 back to back, in order, at the tempo each one is marked for, fingers high and precise, both hands equal. Pass is your own honest read of whether it was clean and even. Nothing in the system can hear the piano, so nothing here pretends to grade it.
+**The check is a rep.** Play exercises 32 through 43 back to back, in order, each at its marked tempo, fingers high and precise, both hands equal.
+
+**Pass** = your own honest read that it was clean and even. Nothing here can hear the piano, so nothing pretends to grade it.
 
 ## Related
 

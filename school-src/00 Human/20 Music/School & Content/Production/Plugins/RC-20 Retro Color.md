@@ -36,14 +36,31 @@ Used as a single coloration stage late in a chain, often the final creative-char
 
 ## Techniques
 
-- **Bitcrush's "Flux" mode applies a different crush amount to every note automatically, instead of one static setting for the whole part** — functionally like ten different bitcrushers each dialed differently, but happening per-note with no manual automation required; a built-in source of note-to-note variation for anti-repetition/"analog" character. Similar move on **Wobble**: dial its own internal Mix knob back against the untouched dry signal for a subtle pitch-wobble variation that's mostly only noticeable on headphones, rather than running it full-wet as an obvious effect. → [[Automation]] — Disclosure, [Faking "That Analog Sound" (15 Tricks)](https://www.youtube.com/watch?v=HEcJ8vHWk88)
-- **A full from-scratch lofi-hip-hop preset, module by module**: **Noise** — pink over white (skip vinyl this pass), kept quiet; **Wobble/Flux** — turned to full flux to audition, then pulled back to a subtler amount, set to follow the notes slightly, and switched from the stereo default to **mono**; **Distort** — subtle tube saturation for grit, deliberately skipping the Digital/bitcrush module this pass; **Space** — wants "big space" from this module; **Magnetic** — demoed cranked for the volume-fluctuation ("magnitude") + flutter (tremolo-like) effect, then dialed back to a musical amount. Paired with sidechaining everything against the kick as a baseline lofi habit. → [[Neo-Soul - Lo-fi]], [[Sidechaining]] — Max Konyi, [[Jazzy LoFi Hip-Hop - Beat Breakdown]]
-- **EP tape + vibrato pairing** — Scarbee A-200 electric piano through RC-20, then a vibrato plugin (Melda MVibrato) after it: "the RC-20 and the vibrato working together create a crazy little wave, super beautiful." His caveat elsewhere: the stock fake-tape-on-piano sound is becoming a cliche ("lo-fi beats to study to") — the vibrato stage is what keeps it human — Lophiile, [Sound Design With a Musical Mindset](https://www.youtube.com/watch?v=spPaJzYPgzk)
+- **Bitcrush's "Flux" mode applies a different crush amount to every note automatically, instead of one static setting for the whole part**
+  - Functionally like ten different bitcrushers each dialed differently, but happening per-note with no manual automation required; a built-in source of note-to-note variation for anti-repetition/"analog" character.
+  - Similar move on **Wobble**: dial its own internal Mix knob back against the untouched dry signal for a subtle pitch-wobble variation that's mostly only noticeable on headphones, rather than running it full-wet as an obvious effect.
+  - → [[Automation]] — Disclosure, [Faking "That Analog Sound" (15 Tricks)](https://www.youtube.com/watch?v=HEcJ8vHWk88)
+- **A full from-scratch lofi-hip-hop preset, module by module**
+  - **Noise** — pink over white (skip vinyl this pass), kept quiet
+  - **Wobble/Flux** — turned to full flux to audition, then pulled back to a subtler amount, set to follow the notes slightly, and switched from the stereo default to **mono**
+  - **Distort** — subtle tube saturation for grit, deliberately skipping the Digital/bitcrush module this pass
+  - **Space** — wants "big space" from this module
+  - **Magnetic** — demoed cranked for the volume-fluctuation ("magnitude") + flutter (tremolo-like) effect, then dialed back to a musical amount.
+  - Paired with sidechaining everything against the kick as a baseline lofi habit.
+  - → [[Neo-Soul - Lo-fi]], [[Sidechaining]] — Max Konyi, [[Jazzy LoFi Hip-Hop - Beat Breakdown]]
+- **EP tape + vibrato pairing**
+  - Scarbee A-200 electric piano through RC-20, then a vibrato plugin (Melda MVibrato) after it: "the RC-20 and the vibrato working together create a crazy little wave, super beautiful." His caveat elsewhere: the stock fake-tape-on-piano sound is becoming a cliche ("lo-fi beats to study to")
+  - The vibrato stage is what keeps it human
+  - — Lophiile, [Sound Design With a Musical Mindset](https://www.youtube.com/watch?v=spPaJzYPgzk)
 
 - **On top of an amp-sim for the instant guitar-sample tone** — the "Jai Paul" chain: Guitar Rig funky patch → RC-20 (variant: Flux-chorus preset, wobble pulled down) — the lo-fi funk guitar-loop starting point — Kenny Beats, [How to Make a Guitar Sample](https://youtu.be/i86bG2OsOSQ)
-- **"Flux" mode = a *different* bit-crush per note** — on a Juno bass, flux makes the Digital/bit-crush section shift note-to-note (vs a static crusher applying the same crush to every note); "like 10 bit-crushers each on a different setting." → [[Saturation and Distortion]] — Disclosure, [Never Enough](https://youtu.be/lGopQwQo9Ag)
+- **"Flux" mode = a *different* bit-crush per note**
+  - On a Juno bass, flux makes the Digital/bit-crush section shift note-to-note (vs a static crusher applying the same crush to every note); "like 10 bit-crushers each on a different setting."
+  - → [[Saturation and Distortion]] — Disclosure, [Never Enough](https://youtu.be/lGopQwQo9Ag)
 - **"Wobble" blended via the Mix knob** on sawtooth stab chords — parallel phase/flange character instead of full-wet. Guy uses RC-20 as an *effects box* (sprinkles/flanger/character), not the usual lo-fi sample-crusher. → [[Modulation]] — Disclosure, [Never Enough](https://youtu.be/lGopQwQo9Ag)
-- **"Whip" knob for a one-move mono→wide drop** — use the Space/Whip control to open a mono verse into a wide chorus at the drop, so the section reads "bigger" without a volume jump. → [[Stereo Field]], [[Width and Stereo]], [[Modulation]] — Disclosure, [Talk (with Khalid)](https://youtu.be/PBbnvElf9ac)
+- **"Whip" knob for a one-move mono→wide drop**
+  - Use the Space/Whip control to open a mono verse into a wide chorus at the drop, so the section reads "bigger" without a volume jump.
+  - → [[Stereo Field]], [[Width and Stereo]], [[Modulation]] — Disclosure, [Talk (with Khalid)](https://youtu.be/PBbnvElf9ac)
 - **Noise layer for the [[TEXTURE Slot]]** — its vinyl/hiss noise gives a track an era and kills dead silence (low level, high-passed so it doesn't muddy [[SUB Slot]]/[[BASS Slot]]). → [[Ambient Texture and Field Recording]] — Disclosure, general Disclosure/Burial texture habit
 
 ## Manual

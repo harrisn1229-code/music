@@ -12,11 +12,18 @@ lesson: 3
 **Q.** You heard a dominant 7th and answered "major 7", then heard a half-diminished 7th and answered "dominant 7". What is the actual gap, and how do the three qualities differ?
 
 > [!question]- Answer
-> The gap is that you're hearing **that there's a seventh** but not which one — the two answers were swapped relative to what played, which is the signature of a size-not-quality read. **Major 7** — the 7 feeling on top: melancholy/bittersweet, sharpened by the half-step rub against the root. **Dominant 7** — ♭7 on top: light, powerful, playful, wants to move. **Half-diminished** — a diminished triad carrying that same ♭7; unstable underneath *and* unresolved on top.
+> The gap: you hear **that** there's a seventh, not **which**. Swapped answers are the signature of a size-not-quality read.
+>
+> **Major 7** — the 7 on top: melancholy/bittersweet, sharpened by the half-step rub against the root.
+>
+> **Dominant 7** — ♭7 on top: light, powerful, playful, wants to move.
+>
+> **Half-diminished** — a diminished triad with the same ♭7: unstable underneath *and* unresolved on top.
 
 ## Why it matters
 
-Every seventh-chord question is one distinction, asked three ways. Train each quality as its own whole flavour rather than assembling it from a triad plus an interval.
+- Every seventh-chord question is one distinction asked three ways.
+- Train each quality as its own flavour, not as a triad plus an interval.
 
 ## Drill
 

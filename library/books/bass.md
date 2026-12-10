@@ -39,7 +39,9 @@ Practise through an amplifier or headphones most of the time. You need to hear y
 
 Tune every time you play, and, until your ear is reliable, check once a day as well, because strings drift between sessions. The open strings from thickest to thinnest are E, A, D and G, easily remembered as "eat and drink grapes". For a beginner a tuner is far better than tuning by ear; ear tuning is a skill worth building later.
 
-The notes rank tuners in order of reliability. A plug-in tuner, with a cable from the bass, is the most accurate, especially on the low strings; remember the bass's volume must be up for it to register. A clip-on tuner reads vibration through the headstock and is convenient, but it can misjudge which string or octave you are on and is often fussy on the low E. A phone app listening through a microphone is the least accurate and best treated as a stand-in. If a clip-on gives a nonsense reading, pluck the harmonic at the twelfth fret instead of the open string; it gives the tuner a cleaner signal. As a benchmark, aim to be in tune in about fifteen seconds. A slow tune-up is tiresome for an audience and tells other musicians something about your readiness.
+The notes rank tuners in order of reliability. A plug-in tuner, with a cable from the bass, is the most accurate, especially on the low strings; remember the bass's volume must be up for it to register. A clip-on tuner reads vibration through the headstock and is convenient, but it can misjudge which string or octave you are on and is often fussy on the low E.
+
+A phone app listening through a microphone is the least accurate and best treated as a stand-in. If a clip-on gives a nonsense reading, pluck the harmonic at the twelfth fret instead of the open string; it gives the tuner a cleaner signal. As a benchmark, aim to be in tune in about fifteen seconds. A slow tune-up is tiresome for an audience and tells other musicians something about your readiness.
 
 > **Try it.** Sit with the bass strapped on, then stand without touching the strap. If your hands have to move to find the neck, adjust the strap until the bass lands in nearly the same spot in both positions.
 
@@ -69,11 +71,15 @@ The opposite fault appears once your fingers are stronger: pressing harder than 
 
 ### Stretch, stamina and control
 
-A hand that cannot yet cover wide fret spans is learning to move differently, and exercise simply speeds up what time would do anyway. The standard stretch exercise plays four consecutive frets with four fingers, holding every note down, starting at the ninth to twelfth frets and then moving the block down one fret at a time: eight to eleven, seven to ten and so on towards four to seven. Because frets are wider lower on the neck, each step is harder. Somewhere you will reach your limit; from there, allow yourself to creep the hand along rather than forcing a stretch you cannot hold. A solid stretch from the fourth to the seventh fret without creeping is a good ceiling, and it is enough for almost all bass playing. Lower than that, among frets two to five, just shift a little; even big-handed professionals do.
+A hand that cannot yet cover wide fret spans is learning to move differently, and exercise simply speeds up what time would do anyway. The standard stretch exercise plays four consecutive frets with four fingers, holding every note down, starting at the ninth to twelfth frets and then moving the block down one fret at a time: eight to eleven, seven to ten and so on towards four to seven.
+
+Because frets are wider lower on the neck, each step is harder. Somewhere you will reach your limit; from there, allow yourself to creep the hand along rather than forcing a stretch you cannot hold. A solid stretch from the fourth to the seventh fret without creeping is a good ceiling, and it is enough for almost all bass playing. Lower than that, among frets two to five, just shift a little; even big-handed professionals do.
 
 Stamina comes from repeating that same stretch pattern for longer, with the plucking hand chugging steadily, until the rhythm survives to the end. If the evenness falls apart late in the pattern, stamina and not technique is your limit.
 
-Finally there are "flying fingers", the exaggerated flicks of fingers that are not in use. They waste time, and at speed there is no time to recover from them. The fix is to let unused fingers stay close to the strings and to train pairs of fingers to separate: close the whole hand onto a fret with the index anchored, lift only the little finger and ring finger to expose the middle, and lift only the little finger to expose the ring finger, the hardest pair to part. Work in slow motion, one transition at a time, before adding tempo. A lighter alternative is a game of one finger on, one off: press the fingers down one at a time in varying order, then press all four and lift exactly one.
+Finally there are "flying fingers", the exaggerated flicks of fingers that are not in use. They waste time, and at speed there is no time to recover from them. The fix is to let unused fingers stay close to the strings and to train pairs of fingers to separate: close the whole hand onto a fret with the index anchored, lift only the little finger and ring finger to expose the middle, and lift only the little finger to expose the ring finger, the hardest pair to part.
+
+Work in slow motion, one transition at a time, before adding tempo. A lighter alternative is a game of one finger on, one off: press the fingers down one at a time in varying order, then press all four and lift exactly one.
 
 > **Try it.** Play the sequence of frets nine, ten, eleven and twelve on one string, one finger per fret, at a slow tempo. Check four things in turn: perpendicular fingers, palm off the neck, thumb touching but not pressing, and fingertips near the fret wire. Then do it again with your eyes closed to check for tension.
 
@@ -173,7 +179,9 @@ Fingers bring their own virtues: warmth, punch and inherited vocabulary. A punk 
 
 ### Choosing and holding a pick
 
-Three variables matter. Size: a standard pick is the default, a tiny jazz pick is more of a guitarist's tool, and a large triangular pick gives more to hold on to, which helps if you keep dropping it. Thickness: a thin pick flexes, slides off the string easily and adds a clicky sound as it bends, which suits a beginner; a thick pick is darker and bassier, transmits the stroke directly and is the biggest tone lever of the three. Material, whether Tortex, nylon, felt, wood, metal or even a credit card, changes the sound again; a variety pack and your own ears will settle it. The troubleshooting is simple: if you drop it, try a bigger shape; if it sticks on the string, try a thinner one; if you dislike the tone, try a different material.
+Three variables matter. Size: a standard pick is the default, a tiny jazz pick is more of a guitarist's tool, and a large triangular pick gives more to hold on to, which helps if you keep dropping it. Thickness: a thin pick flexes, slides off the string easily and adds a clicky sound as it bends, which suits a beginner; a thick pick is darker and bassier, transmits the stroke directly and is the biggest tone lever of the three.
+
+Material, whether Tortex, nylon, felt, wood, metal or even a credit card, changes the sound again; a variety pack and your own ears will settle it. The troubleshooting is simple: if you drop it, try a bigger shape; if it sticks on the string, try a thinner one; if you dislike the tone, try a different material.
 
 Hold the pick between thumb and the side of the index finger. A five-point check helps: the thumb sits below the centre of the pick with only a little showing past it; the tip of the thumb goes past the pick; the side of the index finger, not the pad, presses on it; the wrist is straight or slightly bent forward; and the grip is firm enough not to drop it but loose enough not to over-grip.
 
@@ -261,11 +269,15 @@ The strongest argument for ghost notes is rhythmic. It is easier to stay locked 
 
 ### Beyond the disco octave
 
-Octave-jumping lines, the "disco octaves" of slap, are exciting at first but wear thin once the mechanics are in hand, because the ear stops hearing them as melody. The explanation offered is that people talk and sing in a relatively small pitch range, so big frequent leaps sound less like a tune and small, close movement sounds more singable. The fix is not to abandon the jumps but to mix a little close-together, stepwise movement alongside them. A few tight notes tell the listener that melody is happening. Hammer-ons are ideal because they are close by their nature: every one you add is a small-movement moment next to the bigger jumps. A good test is whether you could imagine the phrase sung. Compare a line of straight octave patterns with a version that has close-interval notes mixed in.
+Octave-jumping lines, the "disco octaves" of slap, are exciting at first but wear thin once the mechanics are in hand, because the ear stops hearing them as melody. The explanation offered is that people talk and sing in a relatively small pitch range, so big frequent leaps sound less like a tune and small, close movement sounds more singable. The fix is not to abandon the jumps but to mix a little close-together, stepwise movement alongside them.
+
+A few tight notes tell the listener that melody is happening. Hammer-ons are ideal because they are close by their nature: every one you add is a small-movement moment next to the bigger jumps. A good test is whether you could imagine the phrase sung. Compare a line of straight octave patterns with a version that has close-interval notes mixed in.
 
 ### Dynamics across a song
 
-A slap part that lasts four minutes needs more than a good riff. Three ideas recur in the notes. Contrast, in space, volume or tone, is what keeps a slap line interesting: hold something back early, with rests and fewer notes, so that when the intensity rises the payoff lands as a build. Hitting force changes tone, not just volume, and a harder strike is edgier and more aggressive, so a medium slap and a very hard slap are really different tools. And switching technique, fingers for the first half of a phrase and slap for the second, gives contrast in texture. To drill the switch, practise the hand-shape change alone with no notes, then add simple content, then alternate, then speed up until the transition time shrinks to nothing. Finally, remember there are times not to slap at all.
+A slap part that lasts four minutes needs more than a good riff. Three ideas recur in the notes. Contrast, in space, volume or tone, is what keeps a slap line interesting: hold something back early, with rests and fewer notes, so that when the intensity rises the payoff lands as a build. Hitting force changes tone, not just volume, and a harder strike is edgier and more aggressive, so a medium slap and a very hard slap are really different tools.
+
+And switching technique, fingers for the first half of a phrase and slap for the second, gives contrast in texture. To drill the switch, practise the hand-shape change alone with no notes, then add simple content, then alternate, then speed up until the transition time shrinks to nothing. Finally, remember there are times not to slap at all.
 
 > **Try it.** Take a slap groove you already know and add ghost notes so the thumb moves on every eighth note. Then take a line of octave jumps and replace two of the notes with a hammer-on between close frets. Listen for which version sounds more like a tune.
 
@@ -298,7 +310,9 @@ To get from a known note to an unknown one, walk the chromatic alphabet. On one 
 
 ### Step three: octave and unison shapes
 
-Because every pair of adjacent strings on the bass is tuned a fourth apart, with no odd interval anywhere, two shapes work across the whole instrument. The octave shape finds the same note name an octave away by going up two strings and up two frets, or down two strings and down two frets. The eighth fret of the E string is C, and the tenth fret of the D string is C an octave higher. The unison shape finds the identical pitch on a neighbouring string by going up one string and down five frets, or down one string and up five. The sixth fret of the E string is B flat, and so is the first fret of the A string. These shapes turn a few memorised notes into many derivable ones. A guitar has an exception where a major third interrupts the pattern, so its shapes do not move cleanly, but the bass has none.
+Because every pair of adjacent strings on the bass is tuned a fourth apart, with no odd interval anywhere, two shapes work across the whole instrument. The octave shape finds the same note name an octave away by going up two strings and up two frets, or down two strings and down two frets. The eighth fret of the E string is C, and the tenth fret of the D string is C an octave higher.
+
+The unison shape finds the identical pitch on a neighbouring string by going up one string and down five frets, or down one string and up five. The sixth fret of the E string is B flat, and so is the first fret of the A string. These shapes turn a few memorised notes into many derivable ones. A guitar has an exception where a major third interrupts the pattern, so its shapes do not move cleanly, but the bass has none.
 
 ### Step four: the dots
 
@@ -421,7 +435,9 @@ It has two uses. As a technical workout, it forces different string-crossing and
 
 ### A recipe for pentatonic riffs
 
-Four steps turn five notes into a riff that sounds intentional. First, start on the root note, because it tells the ear the key; skipping this is the commonest reason a fine set of notes sounds directionless. Second, favour stepwise motion, moving to the next note up or down in the shape and not leaping about; this is a foolproofing default, not a law. Third, build a longer phrase by variation, not repetition. A riff played identically four bars running gets boring, so keep it mostly the same but change it slightly every other repeat; this is called the trick beginners miss most, as it doubles the effective length of a riff for very little extra effort. Fourth, extend the shape's range with a copy-paste octave: replay one or two notes an octave higher, two strings up and two frets over, so that some notes sit above the drawn shape, which opens up melodic movement without leaving the key.
+Four steps turn five notes into a riff that sounds intentional. First, start on the root note, because it tells the ear the key; skipping this is the commonest reason a fine set of notes sounds directionless. Second, favour stepwise motion, moving to the next note up or down in the shape and not leaping about; this is a foolproofing default, not a law. Third, build a longer phrase by variation, not repetition.
+
+A riff played identically four bars running gets boring, so keep it mostly the same but change it slightly every other repeat; this is called the trick beginners miss most, as it doubles the effective length of a riff for very little extra effort. Fourth, extend the shape's range with a copy-paste octave: replay one or two notes an octave higher, two strings up and two frets over, so that some notes sit above the drawn shape, which opens up melodic movement without leaving the key.
 
 Choose the hand shape to suit the riff, whether static or shifting. If a riff sounds poor, try the recipe on it: anchor on the root, reorganise towards stepwise motion, then vary every second repeat, without changing a single note of the underlying scale.
 
@@ -471,7 +487,9 @@ Root and fifth, with no octave and no chromatic notes, are described as the two 
 
 ### Why the fifth
 
-Pitch is vibration speed. Two notes sound stable or unstable depending on the ratio between their frequencies, not on which notes they are. The simplest ratios, one to one for a unison and two to one for an octave, sound the most consonant, and as the ratio gets more complicated the interval gets more dissonant. The perfect fifth is three to two, one note vibrating exactly half as fast again as the other. That sits at a sweet spot: enough instability to make a line interesting, not so much that it competes with the song. A line made of root-fifth pairs reads as stable even when the notes come one at a time, which is how bassists mostly use the interval. A stable pair is the root and fifth that open a classic Motown hit and a Wilson Pickett track; an unstable one is the tritone that opens a Rush instrumental or the minor second of the shark-movie theme.
+Pitch is vibration speed. Two notes sound stable or unstable depending on the ratio between their frequencies, not on which notes they are. The simplest ratios, one to one for a unison and two to one for an octave, sound the most consonant, and as the ratio gets more complicated the interval gets more dissonant. The perfect fifth is three to two, one note vibrating exactly half as fast again as the other.
+
+That sits at a sweet spot: enough instability to make a line interesting, not so much that it competes with the song. A line made of root-fifth pairs reads as stable even when the notes come one at a time, which is how bassists mostly use the interval. A stable pair is the root and fifth that open a classic Motown hit and a Wilson Pickett track; an unstable one is the tritone that opens a Rush instrumental or the minor second of the shark-movie theme.
 
 An easy proof is subtraction. Take the famous root-fifth intro of an Otis Redding ballad, and put the sixth, the third or the fourth into the same rhythmic slot. Each one stands out too much and pulls attention away from the song. Put the fifth back and the bass sits into the track immediately.
 
@@ -479,7 +497,9 @@ An easy proof is subtraction. Take the famous root-fifth intro of an Otis Reddin
 
 The fifth is the fifth scale degree of both the major and the minor scale from a root. From C, C D E F G and C D E flat F G both arrive at the same G. That shared note is why root-fifth works without knowing whether a chord is major or minor. A track by the Strokes uses fifth-root, fifth-root over a G minor chord moving to E flat major with the same fretboard shape on both chords. For a player who can find roots by ear but cannot yet hear major from minor, this is a very handy default.
 
-There are two equally good shapes. The high shape goes up a string and up two frets. The low shape goes down a string on the same fret, which gives the fifth below the root, an octave apart from the high shape's note. Mix them from chord to chord, trying the high one first and reaching for the low one when the high would force an awkward jump. A famous Queen and Bowie line starts on the root and uses the low shape. Played with the root held throughout, the line is dull by comparison; the single fifth at the end creates a pull back to the root on the next repeat. That pull is momentum, a different payoff from colour.
+There are two equally good shapes. The high shape goes up a string and up two frets. The low shape goes down a string on the same fret, which gives the fifth below the root, an octave apart from the high shape's note. Mix them from chord to chord, trying the high one first and reaching for the low one when the high would force an awkward jump.
+
+A famous Queen and Bowie line starts on the root and uses the low shape. Played with the root held throughout, the line is dull by comparison; the single fifth at the end creates a pull back to the root on the next repeat. That pull is momentum, a different payoff from colour.
 
 ### Three steps to any style
 
@@ -560,7 +580,9 @@ The blues is the vocabulary that most bass players need sooner or later, and the
 
 The twelve-bar form uses three chords, one, four and five, laid out as four bars of the one, two of the four, two of the one, then five, four, one, five, and what is in those twelve bars repeats for the whole song. To find the four and five from the one without any theory, there are two movable "survival shapes".
 
-In the high shape, the four is the same fret as the root, one string up towards the G string, and the five is two frets further along, on the same string as the four. From A flat on the fourth fret of the E string, the four is D flat on the fourth fret of the A string and the five is E flat on the sixth fret of the A string. The low shape is its mirror: the four is two frets back and one string down, and the five is two frets further up on that same lower string, which lands back on the fret where the root sat. In C, with the root on the third fret of the A string, the four is F on the first fret of the E string and the five is G on the third fret of the E string. The shapes work because the next string up at the same fret is a perfect fourth, exactly the interval from one to four. Learn the shape, not the frets.
+In the high shape, the four is the same fret as the root, one string up towards the G string, and the five is two frets further along, on the same string as the four. From A flat on the fourth fret of the E string, the four is D flat on the fourth fret of the A string and the five is E flat on the sixth fret of the A string.
+
+The low shape is its mirror: the four is two frets back and one string down, and the five is two frets further up on that same lower string, which lands back on the fret where the root sat. In C, with the root on the third fret of the A string, the four is F on the first fret of the E string and the five is G on the third fret of the E string. The shapes work because the next string up at the same fret is a perfect fourth, exactly the interval from one to four. Learn the shape, not the frets.
 
 Then there is the shuffle, an uneven long-short feel, a triplet with the middle note removed. The notes describe it as lumpy, like marching with a broken foot. To hear it, listen for the limp in the guitar, the hi-hat or the ride cymbal, and match it. Most but not all blues is a shuffle.
 
@@ -642,7 +664,9 @@ Push the string down with the pad of the finger, not the area near the nail. Dig
 
 Plucking hard is also a legitimate choice. The usual advice is not to pluck too hard, because it tires the hand, makes a harsh tone and, if the fingers tense, can wreck the timing; but a harder attack is exactly right for aggressive music, and one famous player makes a trademark of it. Match force to the part, and watch the timing risk either way. Fingernails are a separate problem: a nail that catches the string on some plucks and not others makes the tone uneven, so keep them short.
 
-Where along the string you pluck is a third free control. Moving towards the bridge lifts the mids and pulls the bass down a little; moving towards the fingerboard does the reverse. Three positions are worth naming. Over the fingerboard the sound is warm, round and loose: felt more than heard, good for sitting back in a mix, bad for standing out. The neck position is the default, a balance between the bassiness of the fingerboard and the definition of the bridge, and the natural resting place on a Precision-style bass; start every tone decision there. The bridge position is clear, punchy and bright, but relatively thin and quacky, so not always good as support, though it is the best for standing out and, as the earlier chapter on speed explained, for playing fast. A player may move through all three inside a single phrase, using the shift as part of the expression, and another may drop back to the fingerboard for high fills so that they tuck into the mix.
+Where along the string you pluck is a third free control. Moving towards the bridge lifts the mids and pulls the bass down a little; moving towards the fingerboard does the reverse. Three positions are worth naming. Over the fingerboard the sound is warm, round and loose: felt more than heard, good for sitting back in a mix, bad for standing out. The neck position is the default, a balance between the bassiness of the fingerboard and the definition of the bridge, and the natural resting place on a Precision-style bass; start every tone decision there.
+
+The bridge position is clear, punchy and bright, but relatively thin and quacky, so not always good as support, though it is the best for standing out and, as the earlier chapter on speed explained, for playing fast. A player may move through all three inside a single phrase, using the shift as part of the expression, and another may drop back to the fingerboard for high fills so that they tuck into the mix.
 
 To decide, start at the neck, test the two extremes by ear, and choose whichever serves the part. The differences only read clearly in a band context, through real speakers or headphones, not in a bedroom or through a phone speaker. Without a producer to ask, an isolated bass track from the genre on a video site is a legitimate reference.
 
@@ -654,7 +678,9 @@ Tone wood was a clear thumbs down for audible tone. Two luthiers agreed that woo
 
 ### Electronics, amps and the rest
 
-The tone knob is a real and massively audible control, so use it deliberately, but swapping the whole wiring kit for an aftermarket one made no meaningful difference to either listener. Cables matter less for bass than guitar, since the high frequencies they lose are not central to bass tone, and in any case you do not control the rest of the cable chain in a studio or on a stage. Pedals are obviously huge when engaged, but situational: they are for a specific wanted effect and not a fix for a bad baseline tone. Amp and speaker cabinet both matter. Three cabinets driven by the same amp sounded incredibly different, and four amp heads, dialled as close as possible, could still be identified by a trained ear.
+The tone knob is a real and massively audible control, so use it deliberately, but swapping the whole wiring kit for an aftermarket one made no meaningful difference to either listener. Cables matter less for bass than guitar, since the high frequencies they lose are not central to bass tone, and in any case you do not control the rest of the cable chain in a studio or on a stage.
+
+Pedals are obviously huge when engaged, but situational: they are for a specific wanted effect and not a fix for a bad baseline tone. Amp and speaker cabinet both matter. Three cabinets driven by the same amp sounded incredibly different, and four amp heads, dialled as close as possible, could still be identified by a trained ear.
 
 > **Try it.** Play one open string and one line at three plucking positions: over the fingerboard, at the neck and at the bridge. Then play along with a recording and decide which position fits the part, not which you like in isolation.
 
@@ -666,7 +692,9 @@ EQ is the last link in the chain, and that is exactly why it is so powerful. A s
 
 ### A beginner's method
 
-If you only have a basic bass, middle and treble amp, set every knob to noon, then work on bass and treble one at a time, deliberately leaving the middle alone until you have the others in hand. For the bass knob, play an open E, turn the knob fully anticlockwise and hear thin, "where did the bass go" sound, turn it fully clockwise and hear boom, then back off to the middle and nudge by ear. For the treble, use an open D, whose treble is easier to hear: fully anticlockwise is muffled as if under a blanket, fully clockwise is nasty and zingy, then settle near the middle. Going to the extremes first calibrates the ear. Mids are skipped at first because there are too many right answers and different amps behave differently.
+If you only have a basic bass, middle and treble amp, set every knob to noon, then work on bass and treble one at a time, deliberately leaving the middle alone until you have the others in hand. For the bass knob, play an open E, turn the knob fully anticlockwise and hear thin, "where did the bass go" sound, turn it fully clockwise and hear boom, then back off to the middle and nudge by ear.
+
+For the treble, use an open D, whose treble is easier to hear: fully anticlockwise is muffled as if under a blanket, fully clockwise is nasty and zingy, then settle near the middle. Going to the extremes first calibrates the ear. Mids are skipped at first because there are too many right answers and different amps behave differently.
 
 ### Five zones
 
@@ -680,7 +708,9 @@ A sound engineer's joke about "bad system dwarves" gives five named zones, each 
 | Bitey | about 1.5 kHz | Harsh bite through a mellow song | Cut the high-mids, or roll the tone down about a fifth |
 | Edgy | 3 kHz and above | Clank around 3 kHz and hiss above 5 kHz | Cut each separately with a graphic EQ |
 
-The centre numbers are only middles; the control affects the whole zone, so any nearby control helps. The same knob works in the opposite direction to chase a tone. For the Motown low end of a famous Marvin Gaye record, the energy is in the 80 to 120 Hz area, and you get close by rolling the bass's own tone knob right down and boosting the amp's bass, taming the rest. It is genre-dependent: the same super-tubby setting on an aggressive rock track is far too much. Another artist recipe, for a bright clicky sound, requires fresh strings as well as the EQ boost. On treble, a stock amp knob may sit very high, around ten kilohertz, which tames hiss but not clank, so a graphic EQ is needed for both. A virtuoso solo player does the reverse of the usual advice: he rolls the bass off and the treble and high-mids up, so fast lead lines stay audible even to a listener without a trained bass ear.
+The centre numbers are only middles; the control affects the whole zone, so any nearby control helps. The same knob works in the opposite direction to chase a tone. For the Motown low end of a famous Marvin Gaye record, the energy is in the 80 to 120 Hz area, and you get close by rolling the bass's own tone knob right down and boosting the amp's bass, taming the rest. It is genre-dependent: the same super-tubby setting on an aggressive rock track is far too much.
+
+Another artist recipe, for a bright clicky sound, requires fresh strings as well as the EQ boost. On treble, a stock amp knob may sit very high, around ten kilohertz, which tames hiss but not clank, so a graphic EQ is needed for both. A virtuoso solo player does the reverse of the usual advice: he rolls the bass off and the treble and high-mids up, so fast lead lines stay audible even to a listener without a trained bass ear.
 
 > **Try it.** With every knob at noon, play an open E and an open D. Take the bass knob to each extreme and back, then the treble, and settle by ear. Then play along with a record and ask which of the five dwarves is bothering you.
 
@@ -706,7 +736,9 @@ Order matters, since each step changes the measurements of the next. You need a 
 
 ### Four strings or five
 
-For a first bass the advice is four strings. The low B string of a five-string looks attractive, but it makes every beginner skill harder. It is fatter and rumbles, a problem that is hard to hear on a small amp and turns to mess through a big one. The standard cure, the floating thumb, rests the plucking thumb across the strings below the one being played, but it is another coordinated skill on top of muting. Hitting the right string is harder, partly because five-strings usually have tighter spacing. Slap is harder, since the thumb cannot mute while it is slapping and the fretting hand must cover one more string. There are twenty-five more notes to learn. And anyone with four-string habits finds the B string where the E should be. None of these problems is fatal, but each adds load to a curve that is already steep. Get a four-string you enjoy playing, and get it professionally set up.
+For a first bass the advice is four strings. The low B string of a five-string looks attractive, but it makes every beginner skill harder. It is fatter and rumbles, a problem that is hard to hear on a small amp and turns to mess through a big one. The standard cure, the floating thumb, rests the plucking thumb across the strings below the one being played, but it is another coordinated skill on top of muting.
+
+Hitting the right string is harder, partly because five-strings usually have tighter spacing. Slap is harder, since the thumb cannot mute while it is slapping and the fretting hand must cover one more string. There are twenty-five more notes to learn. And anyone with four-string habits finds the B string where the E should be. None of these problems is fatal, but each adds load to a curve that is already steep. Get a four-string you enjoy playing, and get it professionally set up.
 
 ### Choosing a first amp
 
@@ -722,7 +754,9 @@ The most common failure among self-taught players is not lack of material but th
 
 ### The goal ladder
 
-Without goals you cannot judge whether an exercise is useful for you; a routine of walking-bass drills is great for a jazz player and a waste for a beginner who wants a rock bassline. Three linked tiers help. The long-term goal is the destination, months away: play in a friend's bar band, or learn one particular hard song. Alone it makes you feel like a failure for the whole stretch before you are close. The medium-term goal is a process commitment, what you do and not where you end up: twenty minutes a day, four days a week, for three months, for a moderate goal; an hour a day, five days a week, for six months, for an ambitious one. You control it completely, so every session is a ticked box. The short-term goal is the material itself, derived by breaking the long-term goal into its component skills: for a bar band, rhythm with a drummer and building lines over a chord chart; for a hard song, plucking speed and fretting-hand coordination.
+Without goals you cannot judge whether an exercise is useful for you; a routine of walking-bass drills is great for a jazz player and a waste for a beginner who wants a rock bassline. Three linked tiers help. The long-term goal is the destination, months away: play in a friend's bar band, or learn one particular hard song. Alone it makes you feel like a failure for the whole stretch before you are close.
+
+The medium-term goal is a process commitment, what you do and not where you end up: twenty minutes a day, four days a week, for three months, for a moderate goal; an hour a day, five days a week, for six months, for an ambitious one. You control it completely, so every session is a ticked box. The short-term goal is the material itself, derived by breaking the long-term goal into its component skills: for a bar band, rhythm with a drummer and building lines over a chord chart; for a hard song, plucking speed and fretting-hand coordination.
 
 The breakdown is the hard bit for a self-teacher, so use four categories as a coverage map: songs, technique, fretboard knowledge and theory.
 
@@ -736,7 +770,9 @@ Fretboard knowledge turns a tab from random numbers into familiar information, a
 
 ### Pitfalls
 
-A short list of chronic problems, each with a fix. Buying the wrong bass: get a four-string you like and have it set up. Pressing too hard: use the minimum-viable-pressure exercise from the fretting chapter and re-check it as sessions lengthen. Sticking labels on the frets: never. Learning only through rhythm video games: treat them as dessert, not dinner. Practising unplugged: use an amp or headphones. Leaving the bass in its case: keep it on a stand, or on the couch, so you can pick it up on impulse. Learning alone: jam with friends or join a bass forum. And the biggest cause of failure is impatience. Progress is gradual, and the winners are those who keep showing up past the point where the first excitement has gone.
+A short list of chronic problems, each with a fix. Buying the wrong bass: get a four-string you like and have it set up. Pressing too hard: use the minimum-viable-pressure exercise from the fretting chapter and re-check it as sessions lengthen. Sticking labels on the frets: never. Learning only through rhythm video games: treat them as dessert, not dinner. Practising unplugged: use an amp or headphones.
+
+Leaving the bass in its case: keep it on a stand, or on the couch, so you can pick it up on impulse. Learning alone: jam with friends or join a bass forum. And the biggest cause of failure is impatience. Progress is gradual, and the winners are those who keep showing up past the point where the first excitement has gone.
 
 ### How much theory do you need?
 
@@ -752,7 +788,9 @@ An honest answer is that it depends on what you want to do, and the notes lay it
 
 Each level is a legitimate destination. The caveat for the third level is worth keeping: many gigging bassists know less theory than the level lists, or do not know that they know it, in the same way that you can speak English without naming its grammar. The theory's real job is speed, not permission. Even the circle of fifths is downgraded to a useful map of how keys relate, not a master key.
 
-The longer roadmap, in about fifty-five steps, goes in a similar order. Level zero is getting ready: buy a bass, learn to tune, plug in. Level one is the technique foundation, open string names, alternating fingers, four-finger fretting, basic rhythms and reading tab. Level two adds muting, string crossing, listening to the drums, the twelve-note system and noticing your progress, which the author names as a step because it is the self-taught player's main blind spot. Level three is core theory: the major and minor scales, making music with them, chords, triads, and diatonic chord progressions, which is called the biggest point of failure for the self-taught. Level four is jam-ready basslines, with time signatures, triplets, shuffle, roots, fifths and octaves, walk-ups and the utility scales. Level five is advanced technique and style, among them the whole fretboard, sixteenth notes, advanced muting, seventh chords, the pick, slap, ghost notes and hammer-ons. Notably, slap is placed late and called fun but not core.
+The longer roadmap, in about fifty-five steps, goes in a similar order. Level zero is getting ready: buy a bass, learn to tune, plug in. Level one is the technique foundation, open string names, alternating fingers, four-finger fretting, basic rhythms and reading tab. Level two adds muting, string crossing, listening to the drums, the twelve-note system and noticing your progress, which the author names as a step because it is the self-taught player's main blind spot.
+
+Level three is core theory: the major and minor scales, making music with them, chords, triads, and diatonic chord progressions, which is called the biggest point of failure for the self-taught. Level four is jam-ready basslines, with time signatures, triplets, shuffle, roots, fifths and octaves, walk-ups and the utility scales. Level five is advanced technique and style, among them the whole fretboard, sixteenth notes, advanced muting, seventh chords, the pick, slap, ghost notes and hammer-ons. Notably, slap is placed late and called fun but not core.
 
 > **Try it.** Write one sentence for each tier: a long-term goal, a medium-term process commitment with numbers, and the two or three skills you will drill this week. If you cannot name the skills, break the long-term goal down once more.
 

@@ -107,7 +107,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q3.** **Because the method only ever asks for relationships, and one known pitch supplies the anchor**
 > *Rubric (5):* says perfect pitch would mean naming a pitch in isolation (1) · says this method instead judges a *relationship* between the sung tonic and a played note (2) · says the instrument supplies the one absolute reference needed, so the ear never has to (2)
-> Perfect pitch names a note with no reference. Everything here is relative: you can hear that a note is degree 4 without knowing what either note is called. The trick is that the instrument already knows — playing a random note gives you one pitch whose name is certain, and a single known pitch plus a felt relationship is enough to fix the key. The ear does the part it's good at and the instrument does the part it's good at.
+> **Perfect pitch** names a note with no reference. This is all relative: you hear degree 4 without knowing either note's name.
+> **The trick:** play a random note. It is one pitch whose name is certain, and one known pitch plus a felt relationship fixes the key.
+> **Division of labour:** the ear does what it is good at; the instrument does the rest.
 >
 > **Q4.** **Memorise · contour · sing slowly and pencil in felt degrees · deduce the rest · verify**
 > Verification is on the instrument, and it's where the error analysis happens.
@@ -129,5 +131,8 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q10.** **Because the skill decays, so the maintenance is the real deliverable rather than the syllabus**
 > *Rubric (5):* says ear training is a perceptual skill that decays without use (2) · says the lessons exist to install the routine rather than to deliver a body of knowledge (2) · notes that passing the final doesn't stop the routine — the course is standing for exactly this reason (1)
-> Every other course hands over facts, and facts sit still once learned — the spaced-repetition drip is enough to hold them. A perceptual skill isn't like that: stop using it and it fades, regardless of how well you once knew the material. So the lessons aren't really delivering content; each one installs a daily habit and the content is the instruction manual for that habit. Passing the final marks the course complete and changes nothing about the practice, which is why this class is standing rather than scheduled.
+> **Facts** sit still once learned, and a spaced-repetition drip holds them.
+> **A perceptual skill** fades when you stop using it.
+> **So** each lesson installs a daily habit, and the content is the manual for it.
+> **Passing the final** marks the course complete and changes nothing about the practice, which is why this class is standing rather than scheduled.
 ## ✅ End of test

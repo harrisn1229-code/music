@@ -647,7 +647,7 @@ button{font:inherit;color:inherit;-webkit-user-select:none;user-select:none;touc
   <div class="sheet-in">
     <span class="grab" aria-hidden="true"></span>
     <div class="sheet-head"><h2 class="sheet-title" id="timer-title">Auto-next</h2><button class="icon-btn" type="button" data-close aria-label="Close"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 5.5l9 9m0-9-9 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
-    <p class="sheet-text">Deal the next card on a timer. The bar along the top of the card counts down, and pauses while the notes are showing.</p>
+    <p class="sheet-text">Auto-deals the next card. The top bar counts down and pauses while the notes show.</p>
     <div class="list" role="radiogroup" aria-labelledby="timer-title" id="timer-seg"></div>
   </div>
 </dialog>
@@ -703,14 +703,14 @@ const STATUS_GROUP = { key:'status', label:'Include cards marked',
 
 const DECKS = [
   { id:'modes', label:'Modes', tag:'Modes',
-    blurb:'Every mode in all 12 keys. Flip a card for the notes, the step pattern and the parent major scale. The color tone that gives the mode its sound is marked with a diamond.',
+    blurb:'All 12 keys. Flip for notes, steps and parent major. Colour tone marked ◆.',
     groups:[
       { key:'modeKeys', label:'Key',  items: KEY_ITEMS },
       { key:'modes',    label:'Mode', items: MODES.map(m => ({ id:m.id, label:m.name })) },
     ],
     match:(c, s) => s.modeKeys.includes(c.tags.key) && s.modes.includes(c.tags.mode) },
   { id:'arps', label:'Arpeggios', tag:'Arpeggios',
-    blurb:'Triad and 7th-chord arpeggios in all 12 keys. Starting on the root is on by default; turn on the 3rd, 5th or 7th to start somewhere else. Flip a card to see every chord tone on the neck.',
+    blurb:'Triad and 7th arpeggios, all 12 keys. Flip to see every chord tone on the neck.',
     groups:[
       { key:'arpKeys',  label:'Key',      items: KEY_ITEMS },
       { key:'arpQ',     label:'Quality',  items: ARP_QUALITIES.map(q => ({ id:q.id, label:q.label })) },
@@ -718,7 +718,7 @@ const DECKS = [
     ],
     match:(c, s) => s.arpKeys.includes(c.tags.key) && s.arpQ.includes(c.tags.q) && s.arpStart.includes(c.tags.start) },
   { id:'triads', label:'Triads', tag:'Triads',
-    blurb:'Inversions are named by the bass note, so root position always has the root on the bottom. Drop 2 & 4 needs a fourth voice, so triads skip it. Sus chords stay off until you turn them on.',
+    blurb:'Inversion = the bass note. Drop 2 & 4 needs four voices, so triads skip it. Sus chords start off.',
     groups:[
       { key:'triadKeys', label:'Key',       items: KEY_ITEMS },
       { key:'triadQ',    label:'Quality',   items: TRIADS.map(q => ({ id:q.id, label:q.label })) },
@@ -727,7 +727,7 @@ const DECKS = [
     ],
     match:(c, s) => s.triadKeys.includes(c.tags.key) && s.triadQ.includes(c.tags.q) && s.triadInv.includes(c.tags.inv) && s.triadV.includes(c.tags.v) },
   { id:'sevenths', label:'7th chords', tag:'7th chords',
-    blurb:'Root position is on by default: the root stays on the bottom and each voicing reorders the 3rd, 5th and 7th above it. Turn on inversions to put the 3rd, 5th or 7th in the bass.',
+    blurb:'Root position is on by default; turn on inversions to put the 3rd, 5th or 7th in the bass.',
     groups:[
       { key:'sevKeys', label:'Key',       items: KEY_ITEMS },
       { key:'sevQ',    label:'Quality',   items: SEVENTHS.map(q => ({ id:q.id, label:q.label })) },
@@ -1255,7 +1255,7 @@ function renderSyncUI() {
   }
   if (cloudReady() && !ghToken()) {
     $('sync-ui').innerHTML = `
-    <p class="sheet-text">Keep ratings the same on your phone and computer. Sign in to your Music account and they are saved to it, along with everything else you make in Music.</p>
+    <p class="sheet-text">Ratings sync across your devices. Sign in to your Music account.</p>
     <a class="btn btn-primary" href="../#account" style="display:inline-flex;align-items:center;text-decoration:none">Sign in on the home screen</a>`;
     return;
   }
@@ -1265,7 +1265,7 @@ function renderSyncUI() {
       <button class="row" type="button" data-sync="now"><span class="row-ic">${ICON_SYNC}</span><span class="row-t"><b>Sync now</b><small>It also syncs on its own as you practice</small></span></button>
       <button class="row warn" type="button" data-sync="off"><span class="row-ic muted">${ICON_OFF}</span><span class="row-t"><b>Turn off sync on this device</b><small>Your ratings stay here and in the gist</small></span></button>
     </div>` : `
-    <p class="sheet-text">Keep ratings the same on your phone and computer. Like Barline, they're kept in one secret gist on your GitHub account, and each device connects with a GitHub token. One connection covers every tool in Music.</p>
+    <p class="sheet-text">Ratings sync across your devices through a secret gist on your GitHub account. Each device connects once with a token; it covers every tool in Music.</p>
     <form class="code-form" id="token-form" novalidate>
       <label class="field-label" for="token-in">Paste a GitHub token with gist access. The one you use for Barline works.</label>
       <div class="code-row"><input class="field" id="token-in" type="password" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="ghp_…"><button class="btn btn-primary btn-sm" type="submit" id="token-go">Connect</button></div>
@@ -1339,7 +1339,7 @@ const INSTALL = {
   'mac-safari': { title: 'Add to Dock', sub: 'Open Note Cards from your Dock', steps: [
       '<b>In the menu bar, choose File → Add to Dock…</b> Or click the Share button in Safari’s toolbar and choose Add to Dock.',
       '<b>Click Add.</b> Note Cards opens in its own window from the Dock, Launchpad and Spotlight.'],
-    note: 'Needs macOS Sonoma or later. The Dock app keeps its ratings separate from Safari, so turn on sync to bring them along.' },
+    note: 'Needs macOS Sonoma or later. The Dock app keeps its own ratings: turn on sync to bring them across.' },
   ios: { title: 'Add to Home Screen', sub: 'Open Note Cards from your Home Screen', steps: [
       '<b>Tap the Share button</b> (the square with an arrow).',
       '<b>Scroll down and tap Add to Home Screen.</b>',

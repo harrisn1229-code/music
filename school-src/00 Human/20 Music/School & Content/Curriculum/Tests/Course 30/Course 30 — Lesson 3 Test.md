@@ -127,5 +127,7 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q10.** **Hold each shared tone, move everything else by step, and leave the bass on the plain roots**
 > *Rubric (5):* applies the hold-the-common-tone rule correctly across the changes (2) · describes at least one change concretely, naming the held note and where the others went (2) · states that the bass stays on the roots and is not voice-led (1)
-> A correct answer walks the loop change by change: name the note the two chords share, say it does not move, and account for where each remaining note went and by how far. The chords should end up in mixed inversions rather than all root position, and most voices should be holding or moving a step. Underneath, the left hand or the bass plays each chord's plain root throughout, which is what keeps the progression legible while the upper voices are inverted — the arrangement is still heard as root position because of the bass, however the top is voiced.
+> **A correct answer walks the loop change by change:** name the note the two chords share, say it doesn't move, and account for where each remaining note went and by how far.
+> **Expected:** mixed inversions, not all root position, with most voices holding or moving a step.
+> **Underneath:** the left hand or bass plays each chord's plain root throughout. That keeps it heard as root position however the top is voiced.
 ## ✅ End of test

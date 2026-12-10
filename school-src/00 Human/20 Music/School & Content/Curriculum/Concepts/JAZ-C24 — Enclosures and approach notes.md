@@ -12,17 +12,24 @@ lesson: 7
 **Q.** What is an enclosure, where does it belong, and how does an approach note differ?
 
 > [!question]- Answer
-> An enclosure **surrounds a target note before playing it.** For a target of C: **D♭ – B – C** (chromatic both sides, classic bebop), **D – B – C** (diatonic above, chromatic below, smoother), **B – D♭ – C** (more angular), **D – D♭ – B – C** (longest and most obviously jazz).
+> An enclosure **surrounds a target before playing it.** Target C:
 >
-> An **approach note** is the one-note cousin: precede the chord tone with the note a half step below (the default and the strongest, because it borrows the leading-tone pull), a half step above (softer), or a scale step away (most neutral, most usable outside jazz).
+> **D♭ – B – C** — chromatic both sides (classic bebop)
 >
-> Both belong on the note you actually want heard — usually a chord tone on a downbeat. **Not on every note.** Enclosures are punctuation; wall to wall, a line stops having a shape.
+> **D – B – C** — diatonic above, chromatic below (smoother)
+>
+> **B – D♭ – C** — more angular
+>
+> **D – D♭ – B – C** — longest, most obviously jazz
+>
+> **Approach note** — the one-note cousin: a half step below (strongest, leading-tone pull), a half step above (softer), or a scale step away (most neutral, usable outside jazz).
+>
+> Place them on the note you want heard, usually a chord tone on a downbeat. **Not on every note** — wall to wall, a line loses its shape.
 
 ## Why it matters
 
-The most transferable device in the whole vocabulary, and it works in any genre. Take a two-note synth hook and enclose the second note: it costs two 16ths and stops the line sounding quantised from scratch.
-
-A single chromatic approach into the downbeat of a chorus is the cheapest lift available anywhere in an arrangement.
+- The most transferable device in the vocabulary. Enclose the second note of a two-note synth hook: it costs two 16ths and un-quantises the line.
+- One chromatic approach into a chorus downbeat is the cheapest lift in an arrangement.
 
 ## Drill
 

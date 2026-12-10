@@ -24,7 +24,11 @@ Framed specifically as an alternative to always defaulting to symmetrical dimini
 
 ## Related
 
-[[Minor 6 Pentatonic Scale]] (the closest sibling — same one-note-edit-to-minor-pentatonic mechanic, swapping the 5th instead of the ♭7) · [[Diminished Chords]] (the underlying triad theory and diatonic placement) · [[Harmonic Minor Improvisation Devices]] (diminished-arpeggio minor-3rd symmetry — the shape-sweeping alternative this scale is offered against) · [[Combining Major and Minor Pentatonic Scales]] · [[Guitar Positions]]
+- [[Minor 6 Pentatonic Scale]] (the closest sibling — same one-note-edit-to-minor-pentatonic mechanic, swapping the 5th instead of the ♭7)
+- [[Diminished Chords]] (the underlying triad theory and diatonic placement)
+- [[Harmonic Minor Improvisation Devices]] (diminished-arpeggio minor-3rd symmetry — the shape-sweeping alternative this scale is offered against)
+- [[Combining Major and Minor Pentatonic Scales]]
+- [[Guitar Positions]]
 
 ## From videos
 

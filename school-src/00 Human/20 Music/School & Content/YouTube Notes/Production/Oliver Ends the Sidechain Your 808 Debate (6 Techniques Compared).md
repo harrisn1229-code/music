@@ -19,7 +19,10 @@ briefed: backlog
 
 ## Synopsis
 
-Oliver A/B-tests six different ways of getting a kick and an 808 to coexist without clipping, on the exact same kick + 808 pair each time, then prints and compares all six. The verdict isn't "sidechain always" or "never sidechain" (the video's title is a bit of a bait — his real point is closer to Kenny Beats' [[Kenny Beats - 808 & Kick Together + Subtractive EQ|"sidechain isn't a band-aid"]] stance, arrived at from the opposite direction: he tries every fix, hears that most of them sound equally clean, and lands on "there's no right or wrong way, it depends on the sound and the genre"). His own go-to when it works: nothing at all except a limiter on the print, which "sounds sick" because the limiter itself handles the transient clash. Multiband sidechain is his pick specifically when the bass patch has mid/high content worth protecting (acoustic-kick samples, hip-hop 808s with real character above the sub).
+- Oliver A/B-tests six different ways of getting a kick and an 808 to coexist without clipping, on the exact same kick + 808 pair each time, then prints and compares all six.
+  - The verdict isn't "sidechain always" or "never sidechain" (the video's title is a bit of a bait — his real point is closer to Kenny Beats' [[Kenny Beats - 808 & Kick Together + Subtractive EQ|"sidechain isn't a band-aid"]] stance, arrived at from the opposite direction: he tries every fix, hears that most of them sound equally clean, and lands on "there's no right or wrong way, it depends on the sound and the genre").
+  - His own go-to when it works: nothing at all except a limiter on the print, which "sounds sick" because the limiter itself handles the transient clash.
+  - Multiband sidechain is his pick specifically when the bass patch has mid/high content worth protecting (acoustic-kick samples, hip-hop 808s with real character above the sub).
 
 ## Techniques
 

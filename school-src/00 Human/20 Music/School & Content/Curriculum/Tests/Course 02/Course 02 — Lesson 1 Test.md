@@ -106,9 +106,14 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q7.** **Because a function describes a role, and the role survives a change of key**
 > *Rubric (5):* says "vi" names a role while "Am" only names a chord in one key (2) · says the role behaves the same way in every key (1) · names a practical payoff — transposing, analysing by ear, or reusing a progression (2)
-> "Am" tells you which key you happen to be in and nothing about what the chord is doing. "vi" tells you it's a tonic substitute, which is true in every key at once. Practically that means a progression you learn in C is a progression you know in all twelve, an analysis you make by ear doesn't depend on identifying absolute pitches, and a shape you like becomes reusable rather than tied to the session it came from.
+> **Am** only says which key you happen to be in.
+> **vi** says "tonic substitute", true in every key at once.
+> **Payoff:** a progression learnt in C is known in all twelve keys; analysis by ear doesn't need absolute pitch; a shape you like becomes reusable.
 >
 > **Q8.** **No. The cycle is the default, not a rule — analyse the outlier by what it does instead**
 > *Rubric (5):* says T→PD→D→T is a norm rather than a law (2) · says the useful question is what function the outlier serves (2) · gives a concrete example of a legitimate departure (1)
-> The cycle describes what most progressions do, which is exactly what makes departures audible. A progression that breaks it isn't wrong; it's doing something the ear notices. The move is to label what each chord is actually doing and see which expectation got skipped — a I going straight to V drops the departure and sounds abrupt or urgent, while a loop that never leaves tonic function feels static on purpose. The cycle is a reference to measure against, not a target to hit.
+> **The cycle** is what most progressions do, which is why departures are audible.
+> **Breaking it** isn't wrong. Label what each chord does and see which expectation got skipped.
+> **Examples:** I straight to V drops the departure and sounds abrupt or urgent; a loop that never leaves tonic is static on purpose.
+> **Use:** a reference to measure against, not a target.
 ## ✅ End of test

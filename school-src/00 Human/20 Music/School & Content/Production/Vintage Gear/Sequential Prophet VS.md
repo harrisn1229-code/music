@@ -13,7 +13,8 @@ briefed: backlog
 # Sequential Prophet VS
 
 ## What it is
-Sequential's last synth before the company folded — and its most original: **vector synthesis**, four digital wavetable oscillators per voice mixed live with a joystick, through real Curtis analog filters. A commercial failure with an outsized afterlife: its DNA became the Korg Wavestation and Yamaha SY22 after Sequential's team dispersed.
+- Sequential's last synth before the company folded — and its most original: **vector synthesis**, four digital wavetable oscillators per voice mixed live with a joystick, through real Curtis analog filters.
+- A commercial failure with an outsized afterlife: its DNA became the Korg Wavestation and Yamaha SY22 after Sequential's team dispersed.
 
 ## What makes the sound
 - **Vector mixing**: four oscillators (A/B/C/D) sit at joystick corners; the patch *is* the movement between them, recordable as an envelope — evolving, morphing pads that breathe over 10+ seconds, unheard of in 1986.

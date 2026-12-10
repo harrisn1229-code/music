@@ -209,7 +209,10 @@ The full key is in the collapsed block below, but grading writes the answers inl
 > With only one flat there is no second-to-last flat to point at, so it has to be memorised.
 >
 > **Q7.** **Sharps:**
-> take the last sharp and go up a semitone. **Flats:** the second-to-last flat names the key. Both rules are indexed off the **end** of the accidental list, so a truncated list gives you the wrong "last" or "second-to-last" item and therefore the wrong key. The rules also run in reverse — key to accidentals — which needs the full order too.
+> take the last sharp and go up a semitone.
+> **Flats:** the second-to-last flat names the key.
+> **Why the full list matters:** both rules index off the **end** of the list, so a truncated list gives the wrong "last" or "second-to-last" item.
+> **Reverse direction:** key to accidentals also needs the full order.
 > *Rubric (5):* sharps rule (1.5) · flats rule (1.5) · says the rules index off the end of the list (1) · notes both directions need the full order (1)
 >
 > **Q8.** M3 → m6 · m6 → M3 · P5 → P4 · M2 → m7 · m7 → M2
@@ -234,7 +237,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 > **Q15.** 9th = **D** · 11th = **F** · 13th = **A**
 >
 > **Q16.** **Because register changes what the note does even though it doesn't change the name.**
-> As an extension at the top of a voicing a 13th is colour; dropped into the middle next to the 5th and 7th it's a clash. Calling it a 13th also signals it belongs above the seventh in the stack, which is how the chord gets voiced. The *name* is the same interval class; the *number* carries the voicing instruction.
+> **At the top of a voicing** a 13th is colour. **In the middle,** next to the 5th and 7th, it is a clash.
+> **Calling it a 13th** also says it sits above the seventh in the stack, which is how the chord is voiced.
+> **Same interval class;** the *number* carries the voicing instruction.
 > *Rubric (5):* says the pitch class is identical (1) · says register changes the effect — colour vs clash (2) · notes the naming implies voicing position (2)
 >
 > **Q17.** **Letters first:**
@@ -242,7 +247,9 @@ The full key is in the collapsed block below, but grading writes the answers inl
 > *Rubric (5):* counts letters to get the number (2) · adjusts quality against the major/perfect reference (2) · sanity-checks or states the answer m6 (1)
 >
 > **Q18.** **It breaks the moment they hit something they haven't memorised**
-> — an unusual key, a modal signature, a transposition, or spelling a chord in a key they don't play. Memorised facts don't compose; rules do. This course replaces the lookup table with three derivations — the accidental order, the two reading rules, and letter-distance interval spelling — so any key can be worked out from first principles in a few seconds.
+> Unusual key, modal signature, transposition, or spelling a chord in a key they don't play.
+> **Why:** memorised facts don't compose; rules do.
+> **What the course gives instead:** three derivations (the accidental order, the two reading rules, letter-distance interval spelling) so any key can be worked out in seconds.
 > *Rubric (5):* identifies the failure as anything outside the memorised set (2) · articulates rules-compose-facts-don't (2) · names what the course substitutes (1)
 
 ## ✅ End of test

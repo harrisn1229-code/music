@@ -12,7 +12,10 @@ tags: [chain, fx, style, sound-design, ableton, texture, reverb, chorus, pitch, 
 
 # Sparkle Texture Rack
 
-**Reference/vibe:** a fully-wet, 6-stage "one or two knob pedal" built from stock/owned plugins to replicate the character of chased-after hardware guitar pedals (Chase Bliss Thermae, Hologram Microcosm, Chase Bliss Blooper, Cooper FX Arcades — pure name-drops in the source, no settings given) without the rarity/cost/learning-curve tax of hunting real hardware down. Built in FL Studio's **Patcher** (a routing/container plugin hosting a chain of other plugins with a custom macro-knob surface); the direct Ableton equivalent is an **Audio Effect Rack** with Macro knobs — see [[EffectRack]] for the same "save FX-rack chains as reusable sounds" lesson from a different video, and [[Randomized Rack Design]] for the general macro-mapping mechanics. Saved and named "Sparkle" in the source, then dragged onto a fresh 130 BPM perc loop on a new mixer track to prove instant recall.
+- **Reference/vibe:** a fully-wet, 6-stage "one or two knob pedal" built from stock/owned plugins to replicate the character of chased-after hardware guitar pedals (Chase Bliss Thermae, Hologram Microcosm, Chase Bliss Blooper, Cooper FX Arcades — pure name-drops in the source, no settings given) without the rarity/cost/learning-curve tax of hunting real hardware down.
+- Built in FL Studio's **Patcher** (a routing/container plugin hosting a chain of other plugins with a custom macro-knob surface)
+- The direct Ableton equivalent is an **Audio Effect Rack** with Macro knobs — see [[EffectRack]] for the same "save FX-rack chains as reusable sounds" lesson from a different video, and [[Randomized Rack Design]] for the general macro-mapping mechanics.
+- Saved and named "Sparkle" in the source, then dragged onto a fresh 130 BPM perc loop on a new mixer track to prove instant recall.
 
 **Signal source:** built from a mix of stock and owned tools plus two unowned Waves plugins swapped for owned equivalents below — nothing here blocks an owned-tools build.
 
@@ -26,7 +29,11 @@ tags: [chain, fx, style, sound-design, ableton, texture, reverb, chorus, pitch, 
 ## Chain (build order)
 
 ### 1. Warm-up build — chorus-modulated reverb (2-3 macros, dry path kept)
-Reverb ([[ValhallaVintageVerb]]-style) chained output-to-input into a chorus ([[TAL-Chorus-LX]]) set to a **flanging preset**. Macros: reverb **Mix**, reverb **Decay**, chorus **Mix** — three knobs. Recreates one feature of the KMA Cirrus hardware pedal ("a chorus modulated reverb setting"). Closing EQ cut on the low end (no exact frequency given). Dry signal stays in parallel with the wet chain throughout.
+- Reverb ([[ValhallaVintageVerb]]-style) chained output-to-input into a chorus ([[TAL-Chorus-LX]]) set to a **flanging preset**.
+- Macros: reverb **Mix**, reverb **Decay**, chorus **Mix** — three knobs.
+- Recreates one feature of the KMA Cirrus hardware pedal ("a chorus modulated reverb setting").
+- Closing EQ cut on the low end (no exact frequency given).
+- Dry signal stays in parallel with the wet chain throughout.
 - **Why the extra chorus instead of the reverb's own internal modulation:** "you can modulate the reverb inside Valhalla but that's not giving you a unique sound, everyone can do that" — an arbitrary second device is what makes the combination personal rather than a factory setting anyone could reach for.
 
 ### 2. The full build — fully wet, no dry pass-through
@@ -41,10 +48,13 @@ Unlike step 1, this chain drops the dry signal entirely — everything downstrea
 
 ### 3. Expose only 2 macros on the whole 6-stage chain
 - **Half Time** (mix of the half-time stage) and **low-pass cutoff frequency** — those are the ONLY two performable controls; every preset choice and internal setting on stages 1-4 stays baked in and unmapped.
-- **Why:** "I want to make this kind of like a one or two knob pedal... this is the effect it's going to give you, but I want to let the person decide" — the design goal is a simple front panel, not a fully-tweakable rack. This is the same "which parameters actually need a macro" discipline already documented generally on [[Randomized Rack Design]] and [[EffectRack]].
+- **Why:**
+  - "I want to make this kind of like a one or two knob pedal... this is the effect it's going to give you, but I want to let the person decide" — the design goal is a simple front panel, not a fully-tweakable rack.
+  - This is the same "which parameters actually need a macro" discipline already documented generally on [[Randomized Rack Design]] and [[EffectRack]].
 
 ### 4. Save as a named preset, recall instantly
-Save the whole chain (routing + macro mapping) as a single preset ("Sparkle" in the source). Demoed by dragging a fresh perc loop onto a new mixer track in a different project, loading the preset, and immediately having both macros available with zero rebuild — the same "recallable instrument in your palette" payoff already documented on [[EffectRack]].
+- Save the whole chain (routing + macro mapping) as a single preset ("Sparkle" in the source).
+- Demoed by dragging a fresh perc loop onto a new mixer track in a different project, loading the preset, and immediately having both macros available with zero rebuild — the same "recallable instrument in your palette" payoff already documented on [[EffectRack]].
 
 ## Usage
 
@@ -54,7 +64,9 @@ Save the whole chain (routing + macro mapping) as a single preset ("Sparkle" in 
 ## Variations
 
 - **Warm-up build only (step 1)** — the simpler chorus-modulated-reverb chain is a complete, useful "pedal" on its own; the fully-wet 6-stage build in step 2 is the fuller expression, not a prerequisite.
-- **Swap the half-time stage's automated engagement** — elsewhere on this vault, the equivalent half-time stage in a Dez Wright wash-out chain (spring reverb → [[Portal]] → half-time → EQ, see [[Portal]]) has its engagement automated to switch on only in the second half of a loop rather than running constantly; the same automation move applies here if a static Half Time macro reads as too committed.
+- **Swap the half-time stage's automated engagement**
+  - Elsewhere on this vault, the equivalent half-time stage in a Dez Wright wash-out chain (spring reverb → [[Portal]] → half-time → EQ, see [[Portal]]) has its engagement automated to switch on only in the second half of a loop rather than running constantly
+  - The same automation move applies here if a static Half Time macro reads as too committed.
 - **As a send instead of an insert** — the video builds this as a track insert (Patcher on a one-shot's channel); nothing about the macro/chain structure prevents running it on a return if the goal is a shared texture across multiple tracks.
 
 ## Notes

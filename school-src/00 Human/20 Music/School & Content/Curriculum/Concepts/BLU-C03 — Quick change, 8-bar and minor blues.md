@@ -16,7 +16,7 @@ lesson: 1
 
 ## Why it matters
 
-Quick change and 8-bar both blank; minor blues got half credit for 'minor 3rd instead of major 3rd', which is the right core idea. The V-stays-dominant detail is the part that's easy to get wrong.
+- The easy mistake is the minor blues V: it often stays dominant (V7), not v7.
 
 ## Drill
 

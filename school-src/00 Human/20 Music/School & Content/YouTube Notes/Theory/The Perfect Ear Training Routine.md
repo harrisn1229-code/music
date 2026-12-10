@@ -18,7 +18,9 @@ tags: [yt-note, music, theory, eartraining, practice-routine]
 📺 [Watch on YouTube](https://www.youtube.com/watch?v=r2u_M-U-Jb0)
 
 ## Synopsis
-Max Konyi lays out a complete, structured daily ear-training routine that touches all four core recognition skills in a single session, rather than drilling them in isolation. Where [[Scale Degree Ear Training]] and [[A Guided Tour of Musical Feeling]] teach *what* the feeling states are, this video is the practical *how-to-practice* companion — a repeatable sequence any session can follow, built around a chosen chord progression (own or borrowed) run through five escalating drills. This is the routine [[Transcribing and Playing by Ear]]'s "daily practice routine" section is built directly from.
+- Max Konyi lays out a complete, structured daily ear-training routine that touches all four core recognition skills in a single session, rather than drilling them in isolation.
+  - Where [[Scale Degree Ear Training]] and [[A Guided Tour of Musical Feeling]] teach *what* the feeling states are, this video is the practical *how-to-practice* companion — a repeatable sequence any session can follow, built around a chosen chord progression (own or borrowed) run through five escalating drills.
+  - This is the routine [[Transcribing and Playing by Ear]]'s "daily practice routine" section is built directly from.
 
 ## Techniques
 - **Four core skills every complete routine needs to touch:** melodic scale-degree recognition, bass-note recognition, chord-quality recognition, and chord-number/position recognition. A routine that only drills one (e.g. only melodic intervals) leaves real gaps in transcription-ready hearing.
