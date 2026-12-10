@@ -44,7 +44,8 @@ Carve → light glue. The most important guitar-group move is a *cut for the voc
 ## From videos
 
 - **Session-organization convention: a dedicated "extra guitar" always lives on channel 16, always panned dead center, and is always more distorted than the main guitars — a named favorite habit, functioning as the song's "anchor."**
-  - Tom Lord-Alge: "this track has one of my favorite things, which is what I call the extra guitar... it always lives on channel 16 of mine and is always panned at the center — is the extra distorted guitar. It's usually a little bit more distorted than the main guitars, and it's kind of what I call the anchor." A/B'd in/out against the two main guitars: without it the intro reads thin, with it the three read as one wall of sound.
+  - Tom Lord-Alge: "this track has one of my favorite things, which is what I call the extra guitar... it always lives on channel 16 of mine and is always panned at the center — is the extra distorted guitar. It's usually a little bit more distorted than the main guitars, and it's kind of what I call the anchor."
+  - A/B'd in and out against the two main guitars: without it the intro reads thin; with it the three read as one wall of sound.
   - Also carried a small whistle-noise texture at the song's opening on this session.
   - → [[Layering and Stacking]], [[1 Electric Guitar Amp Track]], [[Bass and Guitar sound with Tom Lord-Alge]] — Mix with the Masters (Tom Lord-Alge), [[Bass and Guitar sound with Tom Lord-Alge]]
 - **Main guitars: a tight, narrow +6 dB bump around 700 Hz specifically to make the tone "bark," plus a high-pass filter and a touch of top end — nothing more.**
@@ -53,7 +54,7 @@ Carve → light glue. The most important guitar-group move is a *cut for the voc
   - → [[EQ]], [[1 Electric Guitar Amp Track]] — Mix with the Masters (Tom Lord-Alge), [[Bass and Guitar sound with Tom Lord-Alge]]
 - **Octave guitars entering at the chorus (doubling the main guitar an octave up): hard/"brick wall" compression plus deliberate bottom-end removal, because the layer read "a little too chubby" and needed "its own sound" distinct from the main guitars.**
   - Bypassed A/B confirmed the move was doing real, audible work.
-  - The same compressor was framed as doing double duty
+  - The same compressor was framed as doing double duty.
   - Glue/character AND overall level placement: "the compression just leaves it at the one, and it also acts to reduce the level, put it where I want it." Judged in-context, not soloed: "we're not going to be listening to this in solo... we're going to balance it in the track so when I play it in the track it sounds exactly like it should."
   - → [[Compression]], [[1 Electric Guitar Amp Track]] — Mix with the Masters (Tom Lord-Alge), [[Bass and Guitar sound with Tom Lord-Alge]]
 - **An outro-guitar bus deliberately hit harder than the vocal-chain setting for the same plugins, with wetness dropped, because it isn't a vocal.**

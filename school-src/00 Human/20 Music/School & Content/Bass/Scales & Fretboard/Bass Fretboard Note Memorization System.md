@@ -24,7 +24,8 @@ BassBuzz's five-step system for learning every note on the neck without brute-fo
 
 ## Step 1 — Money notes (the anchor set)
 
-The **money notes** are the plain letter-name (no sharp/flat) notes within the **first four frets of each string** — the low, most-played register that "supports the band down low," as opposed to the higher, more solo-oriented reaches of the neck. On standard 4-string bass (E A D G):
+- The **money notes** are the plain letter-name (no sharp/flat) notes within the **first four frets of each string** — the low, most-played register that "supports the band down low," as opposed to the higher, more solo-oriented reaches of the neck.
+- On standard 4-string bass (E A D G):
 
 | String | Open | Fret 1 | Fret 2 | Fret 3 | Fret 4 |
 |---|---|---|---|---|---|
@@ -52,7 +53,8 @@ Money notes are where you *anchor*, not a ceiling.
 
 ## Step 2 — Say and Play (the musical-alphabet walk)
 
-The bridge between "a few memorized money notes" and "any note on the neck." **Not a memorization drill itself** — it's a *navigation* drill that teaches you to move along the chromatic alphabet on the neck so you can step off a memorized anchor and find a nearby unknown note.
+- The bridge between "a few memorized money notes" and "any note on the neck." **Not a memorization drill itself**
+- It's a *navigation* drill that teaches you to move along the chromatic alphabet on the neck so you can step off a memorized anchor and find a nearby unknown note.
 
 **How to do it**
 1. On one string, play each fret from open to the 12th, saying the note name aloud.
@@ -74,17 +76,23 @@ Two movable shapes that find the *same* note elsewhere on the neck without re-de
 
 - **Bass vs. guitar** — unlike [[Octave and Unison Shapes for Fretboard Navigation]] (the guitar version), bass tuning (E A D G, all perfect 4ths, no major 3rd) makes both shapes **uniform across every adjacent string pair**. There is no G→B-style exception.
 
-**Octave shape** — same note name, one octave higher/lower: **up two strings, up two frets** (or the mirror: down two strings, down two frets). Worked examples: 8th fret of the E string (C) → up 2 strings, up 2 frets → 10th fret of the D string (also C). 7th fret of the D string (A) → down 2 strings, down 2 frets → 5th fret of the E string (also A).
+- **Octave shape**
+  - Same note name, one octave higher/lower: **up two strings, up two frets** (or the mirror: down two strings, down two frets).
+  - Worked examples: 8th fret of the E string (C) → up 2 strings, up 2 frets → 10th fret of the D string (also C). 7th fret of the D string (A) → down 2 strings, down 2 frets → 5th fret of the E string (also A).
 
 **Unison shape** — the *identical* pitch, same octave, on a neighboring string: **up one string, down five frets** (or down one string, up five).
 - **E string fret 6 (B♭)** → A string, down 5 (6 − 5 = 1) → **A string fret 1** (B♭).
 - **D string fret 3 (F)** → A string, up 5 (3 + 5 = 8) → **A string fret 8** (F).
 
-**Why it matters** — a few memorized notes become a much larger set of derivable ones, instead of an undifferentiated "data dump graphic". Same logic as guitar's Closest Octave Exercise and cross-string unison finding in [[Octave and Unison Shapes for Fretboard Navigation]]. Simpler on bass: no irregular string pair.
+- **Why it matters**
+  - A few memorized notes become a much larger set of derivable ones, instead of an undifferentiated "data dump graphic".
+  - Same logic as guitar's Closest Octave Exercise and cross-string unison finding in [[Octave and Unison Shapes for Fretboard Navigation]].
+  - Simpler on bass: no irregular string pair.
 
 ## Step 4 — The dot markers as a skeleton map
 
-The fretboard's inlay dots aren't decorative — BassBuzz frames them as a "skeleton" of known landmarks so that, once memorized, **you're never more than one fret away from a note you already know**. Learn one dot fret at a time, using a mnemonic per fret (first letters = the four open strings' note names read in string order E-A-D-G):
+- The fretboard's inlay dots aren't decorative — BassBuzz frames them as a "skeleton" of known landmarks so that, once memorized, **you're never more than one fret away from a note you already know**.
+- Learn one dot fret at a time, using a mnemonic per fret (first letters = the four open strings' note names read in string order E-A-D-G):
 
 | Fret | Notes (E-A-D-G order) | Mnemonic |
 |---|---|---|
@@ -127,7 +135,15 @@ Same edge-of-ability logic as [[Interleaved Practice, Chunking, and Deliberate-P
 
 ## Related
 
-[[Octave and Unison Shapes for Fretboard Navigation]] — the guitar-side sibling system for Step 3's two shapes; conceptually identical (relocate a known pitch via octave or unison) but bass's uniform all-4ths tuning removes the guitar's G→B string-pair exception, making the bass version simpler to apply everywhere. · [[Notes & Pitches]] — the underlying half-step/whole-step and sharp/flat theory Step 2's Say and Play exercise is a fretted application of. · [[Interleaved Practice, Chunking, and Deliberate-Practice Drills]] — the edge-of-ability tempo-pushing principle Step 5's metronome progression matches. · [[String Crossing and Plucking Patterns]] — a companion BassBuzz technique note (right-hand plucking-pattern drilling) rather than this note's left-hand/note-naming focus. · [[Fretting-Hand Strength, Stretch, Stamina, and Finger Control]] — a companion BassBuzz technique note (left-hand strength/stretch/stamina/flying-fingers drilling on the same frets this note names). · [[Hofner B-Bass H-Series]] — the owned bass this system applies to directly. · [[Goal-Tiered Practice and the Self-Taught Bass Commandments]] — Commandment 4 names fretboard-note knowledge as one of two "make thy life easier" force multipliers, pointing directly at this system. · [[5-String vs 4-String Bass — Why Beginners Should Start on Four]] — a fifth string adds 25 more notes to this system's memorization task before the four-string map is solid. · [[The 10 Rules of Bass Playing (That Pros Break)]] — the Peter Hook counterpoint to Step 1's low-register default.
+- [[Octave and Unison Shapes for Fretboard Navigation]] — the guitar-side sibling system for Step 3's two shapes; conceptually identical (relocate a known pitch via octave or unison) but bass's uniform all-4ths tuning removes the guitar's G→B string-pair exception, making the bass version simpler to apply everywhere.
+- [[Notes & Pitches]] — the underlying half-step/whole-step and sharp/flat theory Step 2's Say and Play exercise is a fretted application of.
+- [[Interleaved Practice, Chunking, and Deliberate-Practice Drills]] — the edge-of-ability tempo-pushing principle Step 5's metronome progression matches.
+- [[String Crossing and Plucking Patterns]] — a companion BassBuzz technique note (right-hand plucking-pattern drilling) rather than this note's left-hand/note-naming focus.
+- [[Fretting-Hand Strength, Stretch, Stamina, and Finger Control]] — a companion BassBuzz technique note (left-hand strength/stretch/stamina/flying-fingers drilling on the same frets this note names).
+- [[Hofner B-Bass H-Series]] — the owned bass this system applies to directly.
+- [[Goal-Tiered Practice and the Self-Taught Bass Commandments]] — Commandment 4 names fretboard-note knowledge as one of two "make thy life easier" force multipliers, pointing directly at this system.
+- [[5-String vs 4-String Bass — Why Beginners Should Start on Four]] — a fifth string adds 25 more notes to this system's memorization task before the four-string map is solid.
+- [[The 10 Rules of Bass Playing (That Pros Break)]] — the Peter Hook counterpoint to Step 1's low-register default.
 
 ## From videos
 
@@ -138,9 +154,24 @@ Same edge-of-ability logic as [[Interleaved Practice, Chunking, and Deliberate-P
   - **C** — 3rd fret, A string (the only option).
   - **F** — 1st fret E string, or 3rd fret D string.
   - **G** — 3rd fret E string, or open G string.
-  - **When more than one fret has the note, default to the lower-pitched one.** "That's always the safest choice" for a beginner following by ear. → BassBuzz, [[Learn Your Bass Fretboard Notes (Easy Starter Method)]]
-- **A concrete pass/fail recall test for Step 1 (money notes), framed as an intermediate-checklist benchmark rather than a drill in its own right.** Play the money notes low to high, on a metronome at **50 BPM**, saying each note name out loud as you play it — the same "review the anchor set" habit this note's Step 1 already teaches, now with a specific tempo and a say-it-aloud recall check attached. Paired with a fluency check on Step 2's territory: find a neighboring note using sharps/flats on demand (F → F♯, B → B♭), not just walk the full chromatic ladder. Stated reason for both: get lost at a jam when someone calls out a chord by name, or can't follow a chart, if the money notes and their neighbors aren't fast/automatic. → BassBuzz, [[Are You an Intermediate Bassist (17-point Checklist)]]
-- **Why bother learning note names at all, even without theory: musicians communicate in note names, not fret numbers.** Framed as a "beginner tip I wish I knew" rather than a technical necessity — without a shared vocabulary, you can't take a simple direction like "play me a B" from another musician, regardless of whether you care about theory otherwise. Paired with a reassurance for anyone who finds this system daunting: the neck genuinely gets easier to navigate with time, and eventually becomes fully memorized without conscious effort, which compounds into faster learning of everything built on top of it (songs, theory, improvisation). → BassBuzz, [[20 Tips I Wish I Knew as a Beginner Bassist (Avoid My Dumb Mistakes)]]
-- **When to leave the money-note register — the Peter Hook counterpoint, full detail above.** → BassBuzz, [[The 10 Rules of Bass Playing (That Pros Break)]]
-- **Full five-step system above** — money notes, Say and Play, octave/unison shapes, dot-marker mnemonics, and the Bass GPS recall drill, including every worked fret example and mnemonic phrase given. → BassBuzz, [[Memorize the Bass Fretboard in 9 Minutes]]
-- **Named as the Level 5 target in BassBuzz's full curriculum roadmap (Step 42):** "you need to memorize every note on the fretboard... you should have a map just like this inside your brain" — placed near the top of the advanced level, i.e. treated as foundational to everything else in Level 5 rather than one skill among many. → [[The BassBuzz 55-Step Bass Learning Roadmap]] — BassBuzz, [[What to Learn on Bass (in Order)]]
+  - **When more than one fret has the note, default to the lower-pitched one.** "That's always the safest choice" for a beginner following by ear.
+  - → BassBuzz, [[Learn Your Bass Fretboard Notes (Easy Starter Method)]]
+- **A concrete pass/fail recall test for Step 1 (money notes)**
+  - Framed as an intermediate-checklist benchmark rather than a drill in its own right.
+  - Play the money notes low to high, on a metronome at **50 BPM**, saying each note name out loud as you play it
+  - The same "review the anchor set" habit this note's Step 1 already teaches, now with a specific tempo and a say-it-aloud recall check attached.
+  - Paired with a fluency check on Step 2's territory: find a neighboring note using sharps/flats on demand (F → F♯, B → B♭), not just walk the full chromatic ladder.
+  - Stated reason for both: get lost at a jam when someone calls out a chord by name, or can't follow a chart, if the money notes and their neighbors aren't fast/automatic.
+  - → BassBuzz, [[Are You an Intermediate Bassist (17-point Checklist)]]
+- **Why bother learning note names at all, even without theory**
+  - Musicians communicate in note names, not fret numbers.
+  - Framed as a "beginner tip I wish I knew" rather than a technical necessity — without a shared vocabulary, you can't take a simple direction like "play me a B" from another musician, regardless of whether you care about theory otherwise.
+  - Paired with a reassurance for anyone who finds this system daunting: the neck genuinely gets easier to navigate with time, and eventually becomes fully memorized without conscious effort, which compounds into faster learning of everything built on top of it (songs, theory, improvisation).
+  - → BassBuzz, [[20 Tips I Wish I Knew as a Beginner Bassist (Avoid My Dumb Mistakes)]]
+- **When to leave the money-note register — the Peter Hook counterpoint, full detail above.**
+  - → BassBuzz, [[The 10 Rules of Bass Playing (That Pros Break)]]
+- **Full five-step system above** — money notes, Say and Play, octave/unison shapes, dot-marker mnemonics, and the Bass GPS recall drill, including every worked fret example and mnemonic phrase given.
+  - → BassBuzz, [[Memorize the Bass Fretboard in 9 Minutes]]
+- **Named as the Level 5 target in BassBuzz's full curriculum roadmap (Step 42):**
+  - "you need to memorize every note on the fretboard... you should have a map just like this inside your brain" — placed near the top of the advanced level, i.e. treated as foundational to everything else in Level 5 rather than one skill among many.
+  - → [[The BassBuzz 55-Step Bass Learning Roadmap]] — BassBuzz, [[What to Learn on Bass (in Order)]]

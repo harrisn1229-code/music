@@ -32,7 +32,8 @@ briefed: backlog
   - That's the entire rule — "just count two frets and walk this way," no scale/key awareness required to execute it, even though there's a real theory reason it works (deliberately withheld from this video, framed as content for BassBuzz's paid Beginner to Badass course instead).
 
 - **Rhythm placement — when the walk starts, not just which notes.**
-  - Two named default lead-in placements, both landing the walk's last note right before the target's downbeat: (1) **walkup rhythm** = two eighth notes before the target, counted "...and 4 and 1," demonstrated on the Pixies example; (2) **walkdown rhythm** = two sixteenth notes before the target (a tighter, more syncopated lead-in), counted "3 4 e and a 1," demonstrated on both the Fleetwood Mac and Earth, Wind & Fire examples.
+  - Two named default lead-in placements, both landing the walk's last note right before the target's downbeat: (1) **walkup rhythm** = two eighth notes before the target, counted "...and 4 and 1," demonstrated on the Pixies example
+    - (2) **walkdown rhythm** = two sixteenth notes before the target (a tighter, more syncopated lead-in), counted "3 4 e and a 1," demonstrated on both the Fleetwood Mac and Earth, Wind & Fire examples.
   - The placement detail matters as much as the fret choice — a walk placed too early in the bar doesn't read as a lead-in.
 
 **Not every chord change gets a walk.** Confirmed directly in the "Gold Dust Woman" breakdown: the bassline goes straight from D to G with no walk at all on that particular change, then uses walkdowns on the other changes — the device is a deliberate placement choice per chord change, not a rule applied uniformly every time the harmony moves.

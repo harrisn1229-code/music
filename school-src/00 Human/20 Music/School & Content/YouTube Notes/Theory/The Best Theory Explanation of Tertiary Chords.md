@@ -44,11 +44,15 @@ briefed: backlog
   - **ii chord (2-4-6-1):** 2→3→4 has a half-step (3–4) = minor 3rd; 4→6 no half-step = major 3rd; 6→7→1 has a half-step (7–1) = minor 3rd. Stack = minor-major-minor → **m7**, why ii is always minor 7. [~9:10]–[~9:35]
   - **iii chord (3-5-7-2):** same minor-major-minor stack as ii → **m7**, why iii is also always minor 7. [~9:35]–[~9:45]
   - **IV chord (4-6-1-3):** 4→6 major 3rd; 6→7→1 minor 3rd; 1→3 major 3rd. Stack = major-minor-major → **maj7**, why IV is always maj7. [~9:45]–[~10:00]
-  - **V chord (5-7-2-4) — "worth the whole explanation on its own":** 5→7 major 3rd; 7→1→2 minor 3rd; 2→3→4 minor 3rd. Stack = major-minor-minor → **dominant 7**, and this exact stack (major 3rd with two minor 3rds on top) can ONLY occur starting from scale degree 5 in a major scale — the structural reason dominant 7 exists nowhere else in the diatonic seventh-chord set. [~10:00]–[~10:35]
+  - **V chord (5-7-2-4) — "worth the whole explanation on its own":**5→7 major 3rd; 7→1→2 minor 3rd; 2→3→4 minor 3rd. Stack = major-minor-minor → **dominant 7**, and this exact stack (major 3rd with two minor 3rds on top) can ONLY occur starting from scale degree 5 in a major scale
+    - The structural reason dominant 7 exists nowhere else in the diatonic seventh-chord set. [~10:00]–[~10:35]
   - **vi chord (6-1-3-5):** minor-major-minor stack (same shape as ii/iii) → **m7**, why vi is also minor 7 (the third of three places minor 7 occurs diatonically). [~10:35]–[~10:45]
   - **vii chord (7-2-4-6):** 7→1→2 minor 3rd; 2→3→4 minor 3rd (two minor thirds in a row = a diminished triad on its own); 4→6 major 3rd. Stack = minor-minor-major → **half-diminished/m7♭5**, and this two-minor-thirds-in-a-row stack can ONLY occur starting from scale degree 7 — the structural reason half-diminished exists nowhere else in the key. [~10:45]–[~11:20]
-- **Practice pointers stated for the follow-up videos in the series (not covered in this one):** two dedicated exercises for playing all four seventh-chord qualities all over the fretboard are coming in the next two videos; his free "Chords with Color" chart gives open-string voicings for the diatonic 7ths (and further extensions — 9ths, 11ths — "in future lessons in this series") across 5 keys. [~11:20]–end
-- **Series context:** this is episode 8 of an ongoing guitar-theory series; episodes 2 ("scale theory"), 3 ("chord tone theory"), and 4 ("understanding chord numbers within the context of a key") are named as the most relevant prerequisites if anything here is unclear — none of those episodes are yet in the vault, so no sibling-video links are made; flag for a future enrich pass if/when they're queued.
+- **Practice pointers stated for the follow-up videos in the series (not covered in this one):** two dedicated exercises for playing all four seventh-chord qualities all over the fretboard are coming in the next two videos
+  - His free "Chords with Color" chart gives open-string voicings for the diatonic 7ths (and further extensions — 9ths, 11ths — "in future lessons in this series") across 5 keys. [~11:20]–end
+- **Series context:** this is episode 8 of an ongoing guitar-theory series
+  - Episodes 2 ("scale theory"), 3 ("chord tone theory"), and 4 ("understanding chord numbers within the context of a key") are named as the most relevant prerequisites if anything here is unclear
+  - None of those episodes are yet in the vault, so no sibling-video links are made; flag for a future enrich pass if/when they're queued.
 
 ## Routed to
 - [[Seventh Chords]] — new "From videos" bullet: the full half-step-straddle derivation method explaining *why* each diatonic 7th chord quality lands where it does, plus the dominant-7/half-diminished-as-key-fingerprint song-analysis tip

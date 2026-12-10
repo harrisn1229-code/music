@@ -30,7 +30,7 @@ The square-vs-saw difference is worth hearing rather than reading: square omits 
 A square wave is a pulse at exactly 50% width. Move that width away from 50% and the harmonic content changes — thinner, more nasal as it narrows.
 
 - **Pulse width modulation (PWM)**
-  - a slow [[LFOs and Modulation|LFO]] on pulse width — is one of the oldest and best thickening tricks in synthesis.
+  - A slow [[LFOs and Modulation|LFO]] on pulse width — is one of the oldest and best thickening tricks in synthesis.
   - It makes a single oscillator sound like several slightly detuned ones without the CPU cost or the phase issues.
   - The classic string-machine and Juno pad sound is PWM.
 
@@ -89,7 +89,7 @@ On [[Analog]], listen to all four waveforms through a wide-open filter, then clo
   - If a square still isn't fat enough, add PWM (below) before reaching for a second oscillator.
   - → [[Bass Design]] — Anthony Marinelli, [[10 Tips For Synth Bass]]
 - **Pulse-width modulation from the note's own envelope, not just an LFO, thickens a mono bass oscillator without phasing.**
-  - The standard PWM entry uses a slow LFO (documented above)
+  - The standard PWM entry uses a slow LFO (documented above).
   - An alternative worth having in the toolkit — route the amp/filter envelope itself (a decay-shaped ramp) into pulse-width instead, so the width changes as the note evolves rather than cycling independently.
   - Reads like "almost two oscillators" (a moving, chorus-like texture) while staying a single, perfectly in-tune source — no detune/phase-cancellation risk since there's only one oscillator.
   - A slow sine LFO into PW gets the same chorusing effect and can be tempo-synced for a rhythmic width-pump.

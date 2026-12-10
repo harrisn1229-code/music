@@ -51,9 +51,13 @@ Key: E♭ minor (natural/Aeolian) — the same handful of chords do double duty 
 
 ## Rhythm: syncopated, felt via the drum part
 
-The riff's notes mix on-beat and off-beat hits — genuine syncopation, not a straight pulse. *(The exact beat-by-beat count is only approximately captured from the source transcript — treat the specific subdivision below as a general sketch, not a verified chart.)* Rough shape: on, off, on, off, off, off, continuing through the bar. The riff has a rest on beat 2 and beat 4 before landing on the next beat 1.
+- The riff's notes mix on-beat and off-beat hits — genuine syncopation, not a straight pulse.
+- *(The exact beat-by-beat count is only approximately captured from the source transcript — treat the specific subdivision below as a general sketch, not a verified chart.)* Rough shape: on, off, on, off, off, off, continuing through the bar.
+- The riff has a rest on beat 2 and beat 4 before landing on the next beat 1.
 
-**Internalizing it — hum the drum part instead of counting numbers:** the drum track has a snare on beat 2, snare on beat 4, kick on beat 1 — hum **"bum-snare, bum-bum-bum-snare, bum-kick, bum"** in place of the bassline's own silences, locking your feel to what the drums are actually doing rather than trying to count blank space. See [[Syncopation and Metric Displacement]] for the general beat-ruler method this is a worked example of.
+- **Internalizing it — hum the drum part instead of counting numbers:** the drum track has a snare on beat 2, snare on beat 4, kick on beat 1
+- Hum **"bum-snare, bum-bum-bum-snare, bum-kick, bum"** in place of the bassline's own silences, locking your feel to what the drums are actually doing rather than trying to count blank space.
+- See [[Syncopation and Metric Displacement]] for the general beat-ruler method this is a worked example of.
 
 **Shay Adelican on the feel:** "it can be quite wobbly cuz it's a funky one — so have some fun" — the wobble is expected, not a sign you're playing it wrong.
 
@@ -84,11 +88,15 @@ Short, and explicitly a synthesis of everything above rather than new material:
 - Retune only the **E string** down a half step to E♭ — this riff stays entirely on the E and A strings, so the D and G strings can be left standard.
 - Confirmed by Gorillaz's own bassist Shay Adelican: *"the riff is E flat, so I detune my E string to E flat... yeah, the song is in E flat."*
 
-**Advanced variant (Shay's actual live approach):** rather than crossing from the low string to the A string the way BassBuzz teaches it to beginners, Shay plays the **entire** main riff on the single detuned low string — notes read fatter on the thicker string, and it means less retuning to manage on stage. BassBuzz teaches the cross-string version first because it's easier to learn, but flags the single-string version as the "cooler" thing to graduate to once the basic riff is solid.
+- **Advanced variant (Shay's actual live approach):** rather than crossing from the low string to the A string the way BassBuzz teaches it to beginners, Shay plays the **entire** main riff on the single detuned low string
+- Notes read fatter on the thicker string, and it means less retuning to manage on stage.
+- BassBuzz teaches the cross-string version first because it's easier to learn, but flags the single-string version as the "cooler" thing to graduate to once the basic riff is solid.
 
 ## Steal this
 
-- **Never sync a fretting-hand fingering choice to a plucking-hand fingering choice** — work out each hand's pattern independently; a plucking pattern that mirrors the fretting pattern will force inefficient same-finger repeats the moment the two hands' shapes diverge (they almost always do). → [[String Crossing and Plucking Patterns]]
+- **Never sync a fretting-hand fingering choice to a plucking-hand fingering choice**
+  - Work out each hand's pattern independently; a plucking pattern that mirrors the fretting pattern will force inefficient same-finger repeats the moment the two hands' shapes diverge (they almost always do).
+  - → [[String Crossing and Plucking Patterns]]
 - **Borrow the actual drum hits as your rhythm-counting syllables** when a line is syncopated enough that blank counting breaks down — hum the kick/snare pattern that's really driving the groove instead of numbers. → [[Syncopation and Metric Displacement]]
 - **A slide with no note leading into it is about the landing fret, not the starting fret** — pick a starting distance that reads as a real gesture (not one fret, not the whole neck) and let the ear register the destination.
 - **When a real player's live version differs from the record you're emulating, default to matching the record** unless you're deliberately reinterpreting the part — that's the version a listener will actually recognize.

@@ -49,7 +49,9 @@ briefed: backlog
 - **Baked-in distortion/grit/off-center panning.** Can be desirable (era-correct hip-hop character) or a problem depending on the goal; off-center panning specifically means downmixing to mono or accepting the imbalance — decide on purpose rather than by accident.
 
 **Kicks**
-- **Think of a kick in two (or three) frequency components:** a low/punchy/subby/fat component and a high/click/top component (some producers add a third mid layer). The best single samples nail both; if not, some producers layer a preferred bottom sample with a preferred top sample on two Drum Rack cells assigned to the same key — Max notes this is trickier than it sounds and has had more misfires than wins doing it this way; he generally prefers finding one sample that already works over stitching two together.
+- **Think of a kick in two (or three) frequency components:** a low/punchy/subby/fat component and a high/click/top component (some producers add a third mid layer). The best single samples nail both; if not, some producers layer a preferred bottom sample with a preferred top sample on two Drum Rack cells assigned to the same key
+  - Max notes this is trickier than it sounds and has had more misfires than wins doing it this way
+  - He generally prefers finding one sample that already works over stitching two together.
 - **Watch for unwanted pitch in the kick** — a strong pitched fundamental in the kick can clash/interfere with the bassline; shortening the kick (cutting its tail) tightens it and reduces the audible pitch, at the cost of low-end weight — decide the tradeoff based on how much low end the song's bass is already carrying.
 - **Keep multiple kick variants** — e.g. one heavier kick for the downbeat and a tighter secondary kick for other hits — rather than one kick used everywhere.
 - **The "duplicate and modify" soft/hard kick pair (his central kick technique):** duplicate the main kick, pitch the copy up ~1 semitone, and pull a low-pass filter down to remove its highs — this softer, darker copy sits at a lower velocity right before the main (unmodified) hit, e.g. "d'Doom."

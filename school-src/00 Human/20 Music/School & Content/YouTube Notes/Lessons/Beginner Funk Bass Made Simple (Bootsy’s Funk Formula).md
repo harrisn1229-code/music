@@ -21,7 +21,8 @@ briefed: backlog
 
 - A beginner-targeted BassBuzz lesson that distills a formula Josh credits directly to **Bootsy Collins** (James Brown's JBs, Parliament-Funkadelic, Bootsy's Rubber Band) into two teachable pieces: **"everything is on the one"** — lock a big root note to beat one and almost anything played in between will resolve and feel good — and a movable four-note **"funk box" shape** (root, 5th, ♭7, octave) for filling that in-between space with notes that are guaranteed to work over a major or minor chord alike.
   - The video is upfront that this isn't the only way to sound funky, just a reliable, theory-free formula for the specific James Brown/Parliament sound.
-  - Structurally it's a felt-demonstration-first lesson (Josh has the viewer feel the difference between hitting and not hitting the one before explaining why), then a graduated play-along build of a real funk groove in D — rhythm and plucking pattern first, then notes, then slow/medium/full-speed play-alongs, then a live "funk boxing" improvisation exercise where the viewer plays their own fills over Josh laying down the one.
+  - Structurally it's a felt-demonstration-first lesson (Josh has the viewer feel the difference between hitting and not hitting the one before explaining why), then a graduated play-along build of a real funk groove in D
+    - Rhythm and plucking pattern first, then notes, then slow/medium/full-speed play-alongs, then a live "funk boxing" improvisation exercise where the viewer plays their own fills over Josh laying down the one.
   - This is the vault's first dedicated "on the one" note and its first documented movable shape beyond the existing root-fifth/octave/triad vocabulary — closing a gap two other BassBuzz notes already in the vault ([[Locking In With the Drummer]], [[The 10 Rules of Bass Playing (That Pros Break)]]) had flagged by name without being able to link.
 
 ## What's taught
@@ -47,7 +48,8 @@ briefed: backlog
 
 - **Fretting:** index finger on the root and ♭7 (same fret), pinky on the 5th and octave (two frets up) — an index-pinky-index-pinky pattern that mirrors the shape's own geometry.
 - **Plucking:** the same index-pinky-index-pinky pattern on the plucking hand, rather than the usual index-middle default — a shape-specific variant worth treating as its own tool alongside the vault's existing index-middle plucking vocabulary.
-- **Underlying groove rhythm** (root note only, before the funk box notes are added): a syncopated, "and"-count-heavy pattern plucked with standard alternating index-middle, resetting back to index at the top of each phrase. The spoken counting-and-fingering callouts here are dense and partially hard to parse from captions (a fast-spoken, music-under-talk passage) — captured qualitatively rather than as an exact hit-by-hit sequence; see the note below for the confidence flag.
+- **Underlying groove rhythm** (root note only, before the funk box notes are added): a syncopated, "and"-count-heavy pattern plucked with standard alternating index-middle, resetting back to index at the top of each phrase. The spoken counting-and-fingering callouts here are dense and partially hard to parse from captions (a fast-spoken, music-under-talk passage) — captured qualitatively rather than as an exact hit-by-hit sequence
+  - See the note below for the confidence flag.
 - Full detail: [[Bootsy's Funk Formula — On the One and the Funk Box Shape]] § *Fingering and plucking pattern*, and the plucking-hand cross-reference on [[String Crossing and Plucking Patterns]].
 
 ### 4. Building your own funk groove — the practical recipe
@@ -74,4 +76,5 @@ No production/mixing/plugin content — pure instrument-performance lesson, so S
 ## Source
 
 - [Beginner Funk Bass Made Simple (Bootsy’s Funk Formula)](https://www.youtube.com/watch?v=0gDK98JVAnQ) — BassBuzz, 15:21.
-- Transcript: captions, high confidence for the spoken lesson dialogue (the "everything is on the one" explanation, the funk box shape description, the practical-application walkthrough); lower confidence on the specific counted-out rhythm/fingering callouts during the plucking-pattern build (fast-spoken, music-under-talk passage — captured qualitatively above rather than as an exact sequence). Full transcript: [[Beginner Funk Bass Made Simple (Bootsy’s Funk Formula) (transcript)]].
+- Transcript: captions, high confidence for the spoken lesson dialogue (the "everything is on the one" explanation, the funk box shape description, the practical-application walkthrough)
+  - Lower confidence on the specific counted-out rhythm/fingering callouts during the plucking-pattern build (fast-spoken, music-under-talk passage — captured qualitatively above rather than as an exact sequence). Full transcript: [[Beginner Funk Bass Made Simple (Bootsy’s Funk Formula) (transcript)]].

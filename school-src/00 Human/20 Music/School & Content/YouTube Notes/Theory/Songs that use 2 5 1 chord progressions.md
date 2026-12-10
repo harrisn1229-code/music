@@ -31,7 +31,8 @@ A deep survey of the ii–V–I progression's specific use as a **modulation too
   - "Sunshine of My Life" (Stevie Wonder) — opens in B major, shifts to A♭ major for the middle eight via ii–V–I, then back to B major the same way.
 - **Jazz usage**: standards routinely tour through several keys via chained ii–V–I's — "Satin Doll" moves from its C major A-section to F major for the B-section via a ii–V–I, giving the bridge "its own distinct character." "Giant Steps" (John Coltrane) uses a rapid chain of ii–V–I's across widely separated keys as its core structural device.
 - **Turnarounds**: a ii–V–I placed at the end of a jazz chart's form, in brackets, as an *optional* device to loop back to the top — "optional" is why it's bracketed; skip it if the tune is actually ending there.
-- **Why it works for modulating, mechanically**: the strongest way to establish a new tonic is a **perfect cadence** (V→I) into it — that's the "I" landing. The "ii" beforehand exists because the ii chord IS the V's own predominant-function setup (a ii–V is itself a mini cadential run into the V), so stacking ii before V just extends and strengthens the same approach.
+- **Why it works for modulating, mechanically**: the strongest way to establish a new tonic is a **perfect cadence** (V→I) into it
+  - That's the "I" landing. The "ii" beforehand exists because the ii chord IS the V's own predominant-function setup (a ii–V is itself a mini cadential run into the V), so stacking ii before V just extends and strengthens the same approach.
 
 ## Routed to
 

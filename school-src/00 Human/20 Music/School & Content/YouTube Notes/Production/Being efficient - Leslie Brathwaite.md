@@ -43,7 +43,8 @@ briefed: backlog
     - (6) once found, invert the move — pull that same band DOWN instead of up, and only partially, not all the way to a deep cut.
   - Explicit warning against over-cutting: taking one frequency out too aggressively can make the source sound hollow, so the goal is a moderate dip that "meets it halfway," not a surgical kill.
 - **Leaving an existing, non-ideal processing choice untouched specifically to protect efficiency and client trust, rather than replacing it with a preferred tool.**
-  - A co-producer/engineer (referred to as "Evan") had already placed a compressor on the money/hook sample that Brathwaite says isn't his own tool of choice — he explicitly left it in place: "if it's not broke, you don't have to fix it... this is not my compressor of choice, but that doesn't mean I can't honor the fact that this is what he chose, it's doing the job."
+  - A co-producer/engineer (referred to as "Evan") had already placed a compressor on the money/hook sample that Brathwaite says isn't his own tool of choice
+    - He explicitly left it in place: "if it's not broke, you don't have to fix it... this is not my compressor of choice, but that doesn't mean I can't honor the fact that this is what he chose, it's doing the job."
   - Stated reasoning for why swapping it would be counterproductive: matching a replacement plugin's settings back to an existing sound costs real time, and if the artist later notices something sounds subtly different, "we just wasted a whole lot of back-and-forth for no reason" — an unforced error against the actual goal of the session.
 - **Stated efficiency philosophy as a professional-longevity argument, generalizable beyond any one plugin choice.**
   - "Knowing what to spend time on, what not to spend time on... is what I think also adds to being a good mix engineer."

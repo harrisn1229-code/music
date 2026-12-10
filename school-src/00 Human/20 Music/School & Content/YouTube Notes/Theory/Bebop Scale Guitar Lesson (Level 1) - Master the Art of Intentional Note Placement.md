@@ -38,7 +38,9 @@ briefed: backlog
 - **Minor 7 chord — bebop dorian, per this video: passing tone between ♭7 and root, NOT between ♭3 and 4.**
   - He outlines the minor 7 arpeggio (1-♭3-5-♭7), lays a dorian scale (1-2-♭3-4-5-6-♭7) over it, and adds the passing tone **between ♭7 and 1** — same insertion point as the dominant scale, just applied to the dorian mode.
   - This **conflicts with** the "Bebop dorian" row already on [[Bebop Vocabulary]] (sourced from Levine's Jazz Theory Book / Baker's How to Play Bebop), which places the dorian passing tone between ♭3 and 4 instead.
-  - Captured here as a genuine, sourced disagreement between two legitimate teaching sources rather than resolved one way — worth knowing both exist: Jared's version is simpler to teach (same gap as the dominant scale, just a different mode over it) and he says himself he's still internalizing it for his own playing; the book version is the "official" named bebop-dorian scale in the standard jazz-theory literature. [~14:23–16:03] → [[Bebop Vocabulary]]
+  - Captured here as a genuine, sourced disagreement between two legitimate teaching sources rather than resolved one way — worth knowing both exist: Jared's version is simpler to teach (same gap as the dominant scale, just a different mode over it) and he says himself he's still internalizing it for his own playing
+    - The book version is the "official" named bebop-dorian scale in the standard jazz-theory literature. [~14:23–16:03]
+    - → [[Bebop Vocabulary]]
 - **The directional-slide fretting technique for the passing tone — a real, transferable playing technique, not just theory.**
   - Ascending, slide INTO the passing tone from below/inside the shape; descending, play the *same physical target note* but reached from the opposite side of the box, sliding into it from above/outside.
   - He plays it explicitly both ways on all three chord types.

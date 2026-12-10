@@ -96,22 +96,22 @@ FM isn't a niche curiosity for the genres you work in:
 ## From videos
 
 - **Translate synesthetic/color creative feedback into an FM ratio change, not a volume or envelope change.**
-  - On "We Are the World"'s bell intro, given the note "those are silver bells, I need golden," the fix was iteratively adjusting FM ratio (nothing else) until the timbre read warmer/richer
-  - a concrete example of a producer's non-technical, color-language note mapping onto FM ratio as the actual parameter to move, found in 5-10 minutes of by-ear tweaking.
+  - On "We Are the World"'s bell intro, given the note "those are silver bells, I need golden," the fix was iteratively adjusting FM ratio (nothing else) until the timbre read warmer/richer.
+  - A concrete example of a producer's non-technical, color-language note mapping onto FM ratio as the actual parameter to move, found in 5-10 minutes of by-ear tweaking.
   - → [[Vintage Gear Worklist]] — Anthony Marinelli, [[MJ's We Are the World Synclavier Intro]]
 - **Non-integer, near-3.5 FM ratios (slightly different per partial/operator) are what produce a bell/gong/metallic tone — not a whole-number ratio.**
-  - A full parameter reverse-engineering of Michael Jackson's "Beat It" intro (a 4-partial Synclavier patch, cross-checked against a modern app emulation to confirm every number matches): each partial runs an FM ratio near 3.48-3.50 (e.g. 3.496, 3.503, 3.483) rather than a "safe" harmonic ratio like 1, 2, or 4
+  - A full parameter reverse-engineering of Michael Jackson's "Beat It" intro (a 4-partial Synclavier patch, cross-checked against a modern app emulation to confirm every number matches): each partial runs an FM ratio near 3.48-3.50 (e.g. 3.496, 3.503, 3.483) rather than a "safe" harmonic ratio like 1, 2, or 4.
   - Demonstrated A/B, a ratio of exactly 4 sounds clean/ordinary while the near-3.5-but-each-partial-different ratios beat against each other for genuine inharmonic bell/gong character.
-  - Full patch anatomy for reference: each partial's base tone is additive-built from decaying sine harmonics (~100/50/25/12/6/3%, sawtooth-like before FM)
-  - Partials pair up an octave apart (2 high, 2 low) so a single note plays in octaves by construction
-  - Each partial carries its own independent envelope (wildly different decay lengths per partial, e.g. ~7s vs. ~1.5s final decay) so the harmonic balance shifts over the note's duration
-  - Portamento was applied to exactly one of the four partials, not globally
+  - Full patch anatomy for reference: each partial's base tone is additive-built from decaying sine harmonics (~100/50/25/12/6/3%, sawtooth-like before FM).
+  - Partials pair up an octave apart (2 high, 2 low) so a single note plays in octaves by construction.
+  - Each partial carries its own independent envelope (wildly different decay lengths per partial, e.g. ~7s vs. ~1.5s final decay) so the harmonic balance shifts over the note's duration.
+  - Portamento was applied to exactly one of the four partials, not globally.
   - And "chorus" here means a full extra copy of ALL partials pitched slightly higher (not a stereo-width effect) — A/B'd, most of the patch's perceived character comes from this doubled-voice layer.
   - Bit depth (8-bit, matching the original hardware) was also load-bearing — 24-bit read as "too clean."
   - → [[Voice Architecture]], [[Vintage Gear Worklist]] — Anthony Marinelli (feat. Kevin Maloney), [[MJ's Beat It Intro Breakdown on Synclavier]]
 - **FM (additive) and analog/subtractive synthesis framed as deliberately complementary "opposite directions," not competing options.**
   - FM builds complex tones by adding components together from scratch; subtractive synthesis starts full-spectrum and removes harmonics with filters.
-  - Demonstrated in practice: an FM tone (Synclavier, raw sawtooth-like character) run through an analog filter/flanger/phase-shifter chain (Roland System 100), with the filter automated live to follow a written orchestral score's dynamics (mezzo forte, forte)
+  - Demonstrated in practice: an FM tone (Synclavier, raw sawtooth-like character) run through an analog filter/flanger/phase-shifter chain (Roland System 100), with the filter automated live to follow a written orchestral score's dynamics (mezzo forte, forte).
   - The combination read as more dimensional and expressive than either the FM tone or the analog processing alone.
   - A useful default: reach for FM+analog together rather than treating one as a replacement for the other.
   - → [[Filters and Resonance]], [[Vintage Gear Worklist]] — Anthony Marinelli, [[Blue Thunder - The Sounds I Made For The Film]]

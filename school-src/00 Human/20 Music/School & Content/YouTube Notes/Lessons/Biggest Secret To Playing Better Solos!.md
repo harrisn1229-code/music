@@ -24,7 +24,8 @@ A direct A/B: the same B minor backing progression (Bm–Gadd9–Dadd9–A–F�
 
 - **Take 1 vs. Take 2 (restated core comparison).**
   - Take 1: one B minor scale position, alternate-picked fast, technically fine but reads as "a mechanical exercise" — the diagnosis being that since all the backing chords ARE built from the B minor scale's own notes, running the scale straight through technically "works" but ignores the individual chord colors passing underneath.
-  - Take 2: same backing, but each chord gets its own targeted chord-tone/extension approach (root-5th-9th-♭3 arpeggiated dissonance on Bm; a sweep-picked/tapped lick outlining G major's chord tones plus 9th; a bend; a legato/hybrid-picked scalar phrase; a 3-notes-per-string A major arpeggio; a diminished-shape run resolving to B) — reads as musical AND still technically impressive, which is the video's stated goal (fast/technical playing and musicality aren't mutually exclusive).
+  - Take 2: same backing, but each chord gets its own targeted chord-tone/extension approach (root-5th-9th-♭3 arpeggiated dissonance on Bm; a sweep-picked/tapped lick outlining G major's chord tones plus 9th; a bend; a legato/hybrid-picked scalar phrase; a 3-notes-per-string A major arpeggio; a diminished-shape run resolving to B)
+    - Reads as musical AND still technically impressive, which is the video's stated goal (fast/technical playing and musicality aren't mutually exclusive).
 - **New: precise semitone-bend articulation.**
   - A specific technique warning: semitone (half-step) bends are commonly OVER-bent by players, landing closer to a whole-tone bend than the intended half-step — because the physical distance is small, it's easy to misjudge by feel.
   - The fix is deliberate pitch-checking (ear or reference) to land exactly on the intended half-step, not "a little more" for extra expression, since overshooting changes the actual harmonic content of the bend, not just its intensity.

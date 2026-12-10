@@ -72,7 +72,8 @@ briefed: backlog
 
 ## Drilling this into your own playing
 
-- **Isolate the insertion point first, out of time.** Loop just the I→IV bar (bar 4 in G: the G-to-C move) with a static drone or slow metronome and run the plain **Dm7 → G7 → C** arpeggio shapes (line 1's shape) until landing on a chord tone of C on the downbeat is automatic — matches Ruch's own stated priority above and the practice model already documented on [[Woodshedding Changes with a Looper]].
+- **Isolate the insertion point first, out of time.** Loop just the I→IV bar (bar 4 in G: the G-to-C move) with a static drone or slow metronome and run the plain **Dm7 → G7 → C** arpeggio shapes (line 1's shape) until landing on a chord tone of C on the downbeat is automatic
+  - Matches Ruch's own stated priority above and the practice model already documented on [[Woodshedding Changes with a Looper]].
 - **Drill the diminished-7-off-the-3rd move on its own.** From the 3rd of any dominant 7 chord, run a diminished-7 arpeggio and resolve a half step down to a chord tone of the target — this is line 1/2's signature "flat-nine" color and the most reusable single device here (transfers to any V→I in any key); see [[Diminished Chords]] for the fuller position-by-position version of the same shape.
 - **Drill the relative-major-over-minor substitution separately from the rest of the line.** Over any minor 7 chord, arpeggiate the major 7 chord a minor 3rd above its root (F maj7 over Dm7, or transposed: any m7's relative major) until the ♭3-5-♭7-9 sound is familiar on its own, decoupled from line 3's specific fingering — the device generalizes to any minor ii chord, not just Dm7.
 - **Isolate the ♯9→♭9 "Hendrix chord" tension shape on its own dominant chord**, practiced as a target color rather than embedded in a full line — grab it with the 1st-finger barre as described, resolve it down into the I chord's 3rd, repeat until it's a reflex.

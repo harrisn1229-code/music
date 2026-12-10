@@ -39,7 +39,9 @@ briefed: backlog
 - **Autotune pulled back further than ever, as an ongoing direction, not a one-off.**
   - "We really kicked back off the autotune more than we ever have in the past" — framed as something they want to keep pushing further (more raw vocal, less correction) in future work, paired with the no-comping philosophy below.
   - *(no specific Retune/plugin settings given — qualitative only)* → [[Vocal Tuning]]
-- **No vocal comping — full continuous takes, redo instead of punch.** Shake records an entire verse or an entire song in one uninterrupted pass rather than assembling a comp from multiple takes; if a line doesn't land, she'll redo the *whole* take rather than punch in a fix, explicitly to preserve "one expression and one flow" — likened to ordinary speech, where you can't go back and re-say a sentence differently mid-conversation. → [[Vocal Comping and Takes]], [[1 Main Vocal Track]]
+- **No vocal comping — full continuous takes, redo instead of punch.** Shake records an entire verse or an entire song in one uninterrupted pass rather than assembling a comp from multiple takes; if a line doesn't land, she'll redo the *whole* take rather than punch in a fix, explicitly to preserve "one expression and one flow"
+  - Likened to ordinary speech, where you can't go back and re-say a sentence differently mid-conversation.
+  - → [[Vocal Comping and Takes]], [[1 Main Vocal Track]]
 - **The *Naked Lunch* framing for why they don't over-edit a take.**
   - They illustrate the philosophy with a clip from David Cronenberg's *Naked Lunch* — Burroughs/Kerouac/Ginsberg-styled characters arguing over whether rewriting is "deceit," a betrayal of the original tumbling-out of thought, versus a moral duty to consider every angle.
   - Used here specifically to frame vocal takes: reworking/comping a performance risks losing the honesty of the original delivery. → [[Vocal Comping and Takes]]

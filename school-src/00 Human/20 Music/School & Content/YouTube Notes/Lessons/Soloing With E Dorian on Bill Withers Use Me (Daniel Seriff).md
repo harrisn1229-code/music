@@ -21,7 +21,8 @@ briefed: backlog
 - A short, focused intermediate guitar lesson from Daniel Seriff (the same teacher behind [[NO ONE is teaching Dorian LIKE THIS! (Daniel Seriff)]]) built around his own "Use Me" (Bill Withers) jam-track upload, played over the tune's E minor 7 → A7 changes.
   - The target problem is a very common one: players learn a scale, then only ever run it straight up and down, and it "doesn't sound like music."
   - The fix taught here is a classic broken-thirds scale sequence ("jump in thirds" — skip a note, back a note, repeat) worked out fully ascending and descending over the E Dorian shape at the 12th fret, with the pattern also given as scale-degree numbers (1 2 ♭3 4 5 6 ♭7) so it transposes to any key.
-  - The more important half of the lesson, credited to teacher **Tom Quayle**, is what to do with the sequence *after* it's under your fingers: never play it verbatim in a solo — drill it briefly, then immediately break it into small fragments and drop those into real phrasing over the backing track, because a sequence practiced only as a mechanical run-through never shows up in actual improvising.
+  - The more important half of the lesson, credited to teacher **Tom Quayle**, is what to do with the sequence *after* it's under your fingers: never play it verbatim in a solo
+    - Drill it briefly, then immediately break it into small fragments and drop those into real phrasing over the backing track, because a sequence practiced only as a mechanical run-through never shows up in actual improvising.
   - Short (10 min), single concept, no ad break, and the demonstrated musical result (Seriff soloing over his own track using fragments of the pattern) is on-camera, not just described.
 
 ## Techniques
@@ -34,7 +35,8 @@ briefed: backlog
 - **Application method: grab small fragments of the sequence rather than the full run, and place them rhythmically/in the groove/pocket over the backing track** — this is the specific move that turns a mechanical exercise into music; demonstrated live with Seriff soloing over the "Use Me" backing track using pulled fragments rather than the complete pattern. (~4:45–5:30)
 - **Long-term integration step: after the isolated drilling, work the fragments into your existing repertoire/material** rather than treating the sequence as a standalone party piece — named as the intended endpoint (shown, per Seriff, "on the outro") though the transcript cuts before that section is elaborated. (~6:00–6:20)
 - **Practice mistake to avoid, restated from his other Dorian lesson's philosophy:** never restrict yourself to playing an exercise verbatim in performance/improvisation just because you can play it fast — speed on the isolated drill is explicitly deprioritized in favor of musical use. (~4:55–5:15)
-- **Source material named for further practice**: Seriff's own "Use Me" (Bill Withers) backing/jam-track video (linked from his channel, not this video directly) is the vehicle for the demo — a one-chord-family Dorian vamp, good generic practice bed for this sequence or any Dorian soloing drill. Not itself analyzed as a song-teaching video (no chords/voicings/arrangement content — it's purely the improvisation-technique lesson), so no separate `Library` song entry was created for it.
+- **Source material named for further practice**: Seriff's own "Use Me" (Bill Withers) backing/jam-track video (linked from his channel, not this video directly) is the vehicle for the demo
+  - A one-chord-family Dorian vamp, good generic practice bed for this sequence or any Dorian soloing drill. Not itself analyzed as a song-teaching video (no chords/voicings/arrangement content — it's purely the improvisation-technique lesson), so no separate `Library` song entry was created for it.
 
 ## Routed to
 - [[Scale Sequences in Thirds]] — new technique note, the full broken-thirds sequence + the drill-then-fragment practice method, created from this video

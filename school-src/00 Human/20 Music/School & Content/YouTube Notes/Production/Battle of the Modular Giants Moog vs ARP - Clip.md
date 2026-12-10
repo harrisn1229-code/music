@@ -19,7 +19,8 @@ tags: [yt-note, music, production, synthesis, bass, sound-design, moog, arp-2600
 ## Synopsis
 
 - A head-to-head bass-patch "shootout" at Rosen Sound: Rob Rosen on a 1973 Moog System 55, Anthony Marinelli on an ARP 2600, both building a bass patch under matched constraints (3 oscillators, 2 envelope generators — one filter, one VCA) and comparing results live.
-  - Genuinely useful because both patches are described in enough concrete detail to reconstruct the logic on any subtractive synth, and because the two builders independently make different, equally-valid choices at the same decision points (where to drive the signal, how much keyboard tracking to use) — a real A/B on synthesis choices that are usually presented as single "correct" answers elsewhere.
+  - Genuinely useful because both patches are described in enough concrete detail to reconstruct the logic on any subtractive synth, and because the two builders independently make different, equally-valid choices at the same decision points (where to drive the signal, how much keyboard tracking to use)
+    - A real A/B on synthesis choices that are usually presented as single "correct" answers elsewhere.
 
 ## Techniques
 

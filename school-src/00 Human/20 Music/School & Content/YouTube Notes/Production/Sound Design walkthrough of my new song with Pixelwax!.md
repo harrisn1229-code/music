@@ -33,7 +33,9 @@ tags: [yt-note, music, production, sound-design, bass, wavetable, operator, seru
 - **Vocoder as a pure character effect on an instrument, not a vocal-morph tool** — dropped straight on a bass for its robotic/Daft-Punk-adjacent coloring; Carrier must stay on Modulator (not Noise) or the result turns harsh. → [[Vocoder]], [[Bass Design]]
 - **Stack a second OTT plainly in series when one isn't enough** — no macro/rack needed, just insert another instance after the first. → [[OTT]]
 - **Automate a shimmer reverb SEND's level (not the device's own Dry/Wet) to bloom per-hit and close immediately** — prevents a beautiful long shimmer tail from bleeding across the whole song when it should only color individual chord hits. → [[Reverb]], [[Automation]]
-- **Reused patches/chains across sounds**: the same Grain Delay "sparkle" patch reused on a guitar layer; the same Ableton Guitar & Bass pack (Electric Bass, Guitar Soft Tremolo preset) providing both a bass and guitar layer; credited sample-pack sounds (Blake Scallon) and a credited preset (Cymatics' San Holo lead — simple saw + noise modulating Coarse pitch for lo-fi character) used honestly rather than hidden. *(No dedicated routing — noted as a workflow philosophy: presets and packs are legitimate building blocks, not something to be embarrassed about.)*
+- **Reused patches/chains across sounds**: the same Grain Delay "sparkle" patch reused on a guitar layer
+  - The same Ableton Guitar & Bass pack (Electric Bass, Guitar Soft Tremolo preset) providing both a bass and guitar layer
+  - Credited sample-pack sounds (Blake Scallon) and a credited preset (Cymatics' San Holo lead — simple saw + noise modulating Coarse pitch for lo-fi character) used honestly rather than hidden. *(No dedicated routing — noted as a workflow philosophy: presets and packs are legitimate building blocks, not something to be embarrassed about.)*
 
 ## Routed to
 

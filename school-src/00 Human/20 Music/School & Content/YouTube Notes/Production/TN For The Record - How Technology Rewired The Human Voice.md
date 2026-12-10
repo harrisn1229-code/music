@@ -18,7 +18,8 @@ briefed: backlog
 ## Synopsis
 
 - A Tape Notes video post, hosted externally (not native Patreon media) and carrying no caption track, so no transcript could be pulled (captions unavailable, and this is a queue drain — Whisper is not run automatically here).
-  - The post's own blurb is truncated in the metadata Nate has access to, but reads as the announcement of a new content format: *"we've been beavering away working on some new content ideas based on your feedback and we're excited to give you guys the first..."* — strongly suggesting this is the first episode of a new Tape Notes series, separate from the numbered artist-episode format (TN 18x), likely a more essay/documentary-style piece given the title's framing ("How Technology Rewired the Human Voice") rather than an artist name.
+  - The post's own blurb is truncated in the metadata Nate has access to, but reads as the announcement of a new content format: *"we've been beavering away working on some new content ideas based on your feedback and we're excited to give you guys the first..."*
+    - Strongly suggesting this is the first episode of a new Tape Notes series, separate from the numbered artist-episode format (TN 18x), likely a more essay/documentary-style piece given the title's framing ("How Technology Rewired the Human Voice") rather than an artist name.
 
 ## What to watch for
 

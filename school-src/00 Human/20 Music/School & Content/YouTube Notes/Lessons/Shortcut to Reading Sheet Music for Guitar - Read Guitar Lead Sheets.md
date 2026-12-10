@@ -20,9 +20,11 @@ tags: [yt-note, music, guitar, theory, sight-reading, notation, jazz]
 ## Synopsis
 
 - Jared Borkowski (soundguitarlessons.com) answers a student's question — "what's a good way to start reading jazz lead sheets out of the real book?" — with one specific, unconventional shortcut he built for himself: **pick exactly one fretboard spot per written pitch, in one register, and drill until the mapping is automatic.**
-  - The framing is a direct comparison to piano: a pianist has exactly one key per written pitch, so sight-reading pitch recognition is a solved problem before you even touch rhythm; a guitarist has that same pitch playable in four to six different places, and *that* — not note-naming — is the actual source of guitar reading's reputation for being uniquely hard.
+  - The framing is a direct comparison to piano: a pianist has exactly one key per written pitch, so sight-reading pitch recognition is a solved problem before you even touch rhythm
+    - A guitarist has that same pitch playable in four to six different places, and *that* — not note-naming — is the actual source of guitar reading's reputation for being uniquely hard.
   - Rather than teaching a full position system top to bottom (the conventional method-book approach, which he says can take years to reach the point of reading fluently around the whole neck), he deliberately narrows the problem: freeze one location per note in a single working register, ignore rhythm completely at first, and just drill "jump to the note" against real lead-sheet melodies (he demos on Pat Metheny's "Bright Size Life," a second unnamed tune, and "What a Wonderful World").
-  - This is a companion piece to [[Reading Notation on Guitar]] rather than a replacement for the position system taught there — it's a specific *training method* for building fluency once (or instead of) working through the full CAGED/position map, and it's aimed squarely at "I know some theory, I want to start actually reading real book melodies" rather than at beginners.
+  - This is a companion piece to [[Reading Notation on Guitar]] rather than a replacement for the position system taught there
+    - It's a specific *training method* for building fluency once (or instead of) working through the full CAGED/position map, and it's aimed squarely at "I know some theory, I want to start actually reading real book melodies" rather than at beginners.
 
 ## What's taught
 
@@ -49,7 +51,8 @@ tags: [yt-note, music, guitar, theory, sight-reading, notation, jazz]
 - **Working with tunes you already know vs. don't.** Recognizing a familiar tune as you decode it (his in-video reaction to landing on a phrase from "Bright Size Life") is called out as a good feedback signal and genuinely motivating; he explicitly also recommends practicing on tunes you *don't* know, since that's closer to real cold-reading conditions.
 
 **Reinforced background (already documented, confirmed by this video)**
-- Guitar is a transposing instrument — written pitch sounds an octave below what's played/heard relative to piano or violin; classical guitar scores sometimes mark this with a small **8** below the treble clef (the `8vb` clef), and many guitarists separately learn to read "up an octave" so they can play piano/violin sheet music at true pitch. Matches [[Reading Notation on Guitar]] §1 exactly — no new information here, just an independent confirmation from a second source.
+- Guitar is a transposing instrument — written pitch sounds an octave below what's played/heard relative to piano or violin
+  - Classical guitar scores sometimes mark this with a small **8** below the treble clef (the `8vb` clef), and many guitarists separately learn to read "up an octave" so they can play piano/violin sheet music at true pitch. Matches [[Reading Notation on Guitar]] §1 exactly — no new information here, just an independent confirmation from a second source.
 - Pay attention to the key signature before naming any note — several of his on-camera reads are explicitly gated on checking sharps/flats first (e.g., catching an F♯ because the key signature carries it, catching a B♭ the same way) rather than misreading the note as natural.
 
 **Free companion resource (chords, not notation)**

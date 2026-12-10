@@ -38,7 +38,9 @@ briefed: backlog
 
 ### Wants and Needs — Cardo's drums + the beat switch
 - **Cardo's drum pattern kept deliberately minimal: a rim, a two-step hi-hat pattern, and one hard-hitting 808** — no dense hat rolls or extra percussion, just three elements doing distinct jobs. → [[Genre Drum Patterns]]
-- **A melodic beat-switch built by reusing the counter-melody and adding new chords underneath on a soft pad**, timed to lead directly into the next section of the song (where Drake's vocal enters) — copy the existing counter-melody line over, then write a fresh chord layer under it on a different, softer patch, rather than composing the switch-up from scratch. → [[Arrangement and Song Form]]
+- **A melodic beat-switch built by reusing the counter-melody and adding new chords underneath on a soft pad**, timed to lead directly into the next section of the song (where Drake's vocal enters)
+  - Copy the existing counter-melody line over, then write a fresh chord layer under it on a different, softer patch, rather than composing the switch-up from scratch.
+  - → [[Arrangement and Song Form]]
 - **Glide on one-shots as a stand-in for a real synth's pitch wheel** — playing one-shot samples with Glide/portamento between notes reproduces the expressive pitch-bend character of a hardware synth's pitch wheel without one. → [[Sound Selection Guide]]
 - **A "crying," distorted lead built from a cassette/tape-style distortion stage plus a washing reverb** — distortion for the harsh "crying" edge, reverb afterward specifically to wash/soften it rather than leave it dry and harsh. Owned chain: [[Cassette]] → [[Reverb]]. → [[Saturation and Distortion]]
 

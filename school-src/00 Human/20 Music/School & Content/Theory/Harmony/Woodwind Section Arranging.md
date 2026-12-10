@@ -7,7 +7,8 @@ created: 2026-08-31
 
 # Woodwind Section Arranging
 
-What actually defines a woodwind, the four families that make up an orchestral section, how doubling and auxiliary instruments work, and the transposition convention that makes woodwind writing different from strings. Third installment of the same crash-course series as [[String Section Arranging]] and [[Brass Section Arranging]] — and the one where the family is genuinely *diverse*: strings and brass each share one sound-production mechanism, woodwinds do not.
+- What actually defines a woodwind, the four families that make up an orchestral section, how doubling and auxiliary instruments work, and the transposition convention that makes woodwind writing different from strings.
+- Third installment of the same crash-course series as [[String Section Arranging]] and [[Brass Section Arranging]] — and the one where the family is genuinely *diverse*: strings and brass each share one sound-production mechanism, woodwinds do not.
 
 ## What makes an instrument a woodwind
 
@@ -28,7 +29,8 @@ What actually defines a woodwind, the four families that make up an orchestral s
 
 The section is built from **four types of player: flutes, oboes, clarinets, bassoons.** A smaller orchestra carries two of each; up to three of each is normal at full size.
 
-**More than four instruments show up anyway, because of doubling.** A player in one of the four categories also plays an **auxiliary instrument** — a variation on their main one — and may switch between them *inside the same piece*, which is a real added technicality of the job.
+- **More than four instruments show up anyway, because of doubling.** A player in one of the four categories also plays an **auxiliary instrument**
+- A variation on their main one — and may switch between them *inside the same piece*, which is a real added technicality of the job.
 
 | Main | Auxiliary | What it adds |
 |---|---|---|
@@ -58,11 +60,15 @@ This is also why the **saxophone is a woodwind despite being made of brass** —
 
 ## Transposing instruments — the big one for composing
 
-**Many woodwinds are transposing instruments: the note that sounds is not the note on the page.** An alto sax player reads a C, thinks a C, and an **E♭** comes out. The tenor sax is in B♭ — the same player reading the same written C on tenor now sounds a **B♭**.
+- **Many woodwinds are transposing instruments: the note that sounds is not the note on the page.** An alto sax player reads a C, thinks a C, and an **E♭** comes out.
+- The tenor sax is in B♭ — the same player reading the same written C on tenor now sounds a **B♭**.
 
-**Why this exists: it's built for doubling.** Since a player switches between instruments within their family, the goal is for the **same fingering to produce the same written note on every instrument in that family**, regardless of size. The keys and holes sit in the same places, but the differing sizes and shapes mean those positions produce different sounding pitches — so the player is handed sheet music "in the wrong key" to cancel that out. Bennett's analogy: imagine keyboards with identical layouts that each gave you different notes depending on the instrument's size — unworkable without exactly this convention.
+- **Why this exists: it's built for doubling.** Since a player switches between instruments within their family, the goal is for the **same fingering to produce the same written note on every instrument in that family**, regardless of size.
+- The keys and holes sit in the same places, but the differing sizes and shapes mean those positions produce different sounding pitches — so the player is handed sheet music "in the wrong key" to cancel that out.
+- Bennett's analogy: imagine keyboards with identical layouts that each gave you different notes depending on the instrument's size — unworkable without exactly this convention.
 
-**How to reason about it:** a non-transposing instrument is simply *in C* — the piano is "the C piano," the violin is in C. An **E♭ clarinet** is in E♭, three semitones above C, so **anything played on it sounds three semitones higher than written**, relative to the piano.
+- **How to reason about it:** a non-transposing instrument is simply *in C*
+- The piano is "the C piano," the violin is in C. An **E♭ clarinet** is in E♭, three semitones above C, so **anything played on it sounds three semitones higher than written**, relative to the piano.
 
 > **Worked example.** To have the E♭ clarinet sound in **D major** alongside the rest of the ensemble, you write its part in **B major** — three semitones *lower* than the intended key, cancelling the instrument's three-semitone-*sharp* offset.
 
@@ -91,7 +97,8 @@ The video's cheat sheet before its guess-the-instrument quiz — useful as timbr
 ## From videos
 
 - **The full framework above**
-  - The edge-vibration definition and the four edge types (single reed, double reed, blown-across hole, fipple), the four orchestral families plus the doubling/auxiliary system (piccolo, cor anglais, contrabassoon) worked through Bartók's *Dance Suite*, the fixed-bottom/flexible-top range rule, the woodwind-vs-brass lip-vs-edge distinction, the transposing-instrument convention with the E♭ clarinet D-major→B-major worked example, and the eight-instrument timbre cheat sheet — third installment of the orchestra crash-course series (strings, then brass, then woodwinds).
+  - The edge-vibration definition and the four edge types (single reed, double reed, blown-across hole, fipple), the four orchestral families plus the doubling/auxiliary system (piccolo, cor anglais, contrabassoon) worked through Bartók's *Dance Suite*, the fixed-bottom/flexible-top range rule, the woodwind-vs-brass lip-vs-edge distinction, the transposing-instrument convention with the E♭ clarinet D-major→B-major worked example, and the eight-instrument timbre cheat sheet
+    - Third installment of the orchestra crash-course series (strings, then brass, then woodwinds).
   - Includes the pinned on-screen correction to the saxophone transposition intervals.
   - → [[String Section Arranging]], [[Brass Section Arranging]] — David Bennett Music Theory, [[Beginner's guide to WOODWIND instruments]]
 

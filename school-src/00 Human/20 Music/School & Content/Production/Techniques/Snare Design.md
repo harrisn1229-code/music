@@ -26,13 +26,13 @@ tags: [technique, drums, sound-design, production]
   - Every future snare becomes a variation on the rack instead of a from-scratch build.
   - → [[Randomized Rack Design]]
 - **Resample to lock in a keeper.**
-  - Because a macro-mapped rack like this is randomizable, highlight a short section (roughly half a bar), Command+L to loop it, add a new audio track, and continuously resample the snare rack while nudging macros
+  - Because a macro-mapped rack like this is randomizable, highlight a short section (roughly half a bar), Command+L to loop it, add a new audio track, and continuously resample the snare rack while nudging macros.
   - Live 12.2's take-lane dropdown (or Enter on a stacked take) makes it fast to audition and keep the best pass.
   - → [[Randomized Rack Design]]
 
 ## Layering and texture options
 - **Metallic (SOPHIE/umu-style) snares via [[Grain Delay]].**
-  - Grain Delay samples small snippets of the incoming signal (snippet size set by its Frequency knob)
+  - Grain Delay samples small snippets of the incoming signal (snippet size set by its Frequency knob).
   - With Time at zero, turning up **Spray** randomly and differently offsets the left/right timing on every grain cycle — the result reads as metallic, and the effect gets more varied (and "cooler") the more Feedback and Frequency get pushed.
   - This is a texture layer over an existing plain snare, not a replacement for the body/tail build above.
 - **Foley/percussion browser layering.**
@@ -72,15 +72,15 @@ tags: [technique, drums, sound-design, production]
 ## From videos
 
 - **Space the snare out to once per bar (instead of the usual every-other-beat density) specifically to create rhythmic CONTRAST against a fast hi-hat pattern, then layer it with a separate ambient percussive hit (its own reverb) to help it sit in the mix.**
-  - Reverse-engineering Brent Faiyaz's own "kind of weird" snare spacing on *Mercedes*: rather than the expected frequent hits, the snare lands only once per bar
-  - Deliberately playing against fast-moving hi-hats above it for a fast/slow contrast. loner's general recommendation, stated directly on camera: **"I'd really recommend layering your snares like this especially if you're finding it hard to get the snare to sit in the mix nicely"**
+  - Reverse-engineering Brent Faiyaz's own "kind of weird" snare spacing on *Mercedes*: rather than the expected frequent hits, the snare lands only once per bar.
+  - Deliberately playing against fast-moving hi-hats above it for a fast/slow contrast. loner's general recommendation, stated directly on camera: **"I'd really recommend layering your snares like this especially if you're finding it hard to get the snare to sit in the mix nicely"**.
   - Pairing the snare with a distinct ambient-percussion hit (separately reverbed) rather than relying on EQ/compression alone to carve its space.
   - → [[Reverb]], [[Rhythm and Groove]], [[Brent Faiyaz Ambient Synth Chain]] — loner, [how to make ambient synth beats for brent faiyaz (r&b music theory trick!?)](https://www.youtube.com/watch?v=ugup5iVzGYY)
 - **A stick sound layered underneath a snare/rim, kept nearly inaudible on its own, purely to add depth rather than to be consciously heard.**
   - "You can hardly even hear that, but it just adds a little bit more depth to the snare" — one more confirmation of below-the-threshold-of-audibility layering as a legitimate, deliberate mixing move.
   - → [[Layering and Stacking]], [[Frank Ocean Chill Ambient Chain]] — loner, [how to make chill ambient beats for frank ocean (sad/melodic chord technique)](https://www.youtube.com/watch?v=whI75NJcom8)
 - **A rim hit repurposed as a snare, discovered by trying it in the snare slot rather than swapping in a different sample.**
-  - In a 10-sound constraint challenge with no extra samples allowed, getting stuck on what to use for a snare — with only a rim already used elsewhere in the kit — was solved by trying the rim in the snare's place
+  - In a 10-sound constraint challenge with no extra samples allowed, getting stuck on what to use for a snare — with only a rim already used elsewhere in the kit — was solved by trying the rim in the snare's place.
   - It read convincingly.
   - The general lesson stated on camera: manipulating/recontextualizing a sound (not just processing it) reveals how far it can be taken beyond its "default" role.
   - → [[Sampling and Sound Selection]] — loner, [i made beats WITHOUT VSTs for an entire week!?](https://www.youtube.com/watch?v=gZMSr8CjqOc)
@@ -91,23 +91,23 @@ tags: [technique, drums, sound-design, production]
   - So the decay only shapes the tail, not the initial transient — a small drum-envelope habit that applies equally to synth snares as kicks.
   - → [[Kick Design]] — Max Konyi, [Synthwave in Studio One with Stock Instruments | Weekly Challenge #9](https://www.youtube.com/watch?v=IA61_2JAd84)
 - **Duplicate a snare to a new pad, drench it 100% wet in a specific convolution IR (e.g. "Springs"), then apply that verb-drenched duplicate to only SOME hits for per-hit variation**
-  - Copy a snare sample to a new Drum Rack slot (Option/Alt-drag on Mac, Ctrl-drag on Windows), name it distinctly ("snare verb"), and put a 100%-Dry/Wet Hybrid Reverb on it with Blend fully to the **Convolution** side, choosing an evocative built-in IR ("Springs") rather than the algorithmic half
+  - Copy a snare sample to a new Drum Rack slot (Option/Alt-drag on Mac, Ctrl-drag on Windows), name it distinctly ("snare verb"), and put a 100%-Dry/Wet Hybrid Reverb on it with Blend fully to the **Convolution** side, choosing an evocative built-in IR ("Springs") rather than the algorithmic half.
   - Then in the clip, swap only alternating/selected snare hits over to that verb-drenched pad instead of applying the effect to every hit, so dry and reverb-drenched snares trade off across the pattern for texture variety.
   - → [[Hybrid Reverb]] — You Suck at Producing (Underbelly ft. Arbor), [how to turn simple lofi beats into FULL SONGS ft. @prodarbour](https://www.youtube.com/watch?v=VOMJUqx_rm0)
 - **A full SOPHIE-style metallic-snare build order: Operator body → noise tail → Phaser-Flanger → Grain Delay → Drum Bus**
-  - a dedicated metallic-snare pass that extends the plain body/tail recipe above with a specific delay-stacking chain for the metal character.
-  - Body: fixed-frequency Operator at **200 Hz**, Sustain down, one voice, Retrigger on, pitch-envelope click
+  - A dedicated metallic-snare pass that extends the plain body/tail recipe above with a specific delay-stacking chain for the metal character.
+  - Body: fixed-frequency Operator at **200 Hz**, Sustain down, one voice, Retrigger on, pitch-envelope click.
   - Same as above, plus a new refinement: draw extra harmonic bars onto the oscillator and set **Repeat to 1** for a brighter body (see [[Operator]]'s drawn-harmonics technique, applied here to a snare specifically).
   - Tail: a second, looped noise oscillator turned fully up.
   - Metal stage 1 — **[[Phaser-Flanger]]** as a self-modulating auto-flange: oscillating frequency pushed into flange range, Feedback maxed, driven by its own envelope follower (quick attack, ~0.5 short release), LFO waveform set to **Sample & Hold**, **Phase ≈ 14** for a slight L/R time offset, Warmth maxed, some dry snare bled through.
   - Metal stage 2 — **[[Grain Delay]]**: Feedback maxed, short delay time, Spray on — chaining two different delay-family devices (flanger + granular delay) compounds two distinct metallic characters into one hit.
   - Tame stage — **[[Drum Bus]]**: Transients pulled fully down, Crunch driven, Damping maxed, to pull the bright ringing result back into a drum-shaped hit.
-  - Optional finishing: resample while still tweaking, an optional compressed-room reverb, and/or a resonator pass (possibly [[Corpus]], not confidently identified in the audio) for a tonal "color snare." The channel's own explicit thesis: **"if you want to make anything metal, just use delays"**
-  - a flanger and a Grain Delay are both forms of delay.
+  - Optional finishing: resample while still tweaking, an optional compressed-room reverb, and/or a resonator pass (possibly [[Corpus]], not confidently identified in the audio) for a tonal "color snare." The channel's own explicit thesis: **"if you want to make anything metal, just use delays"**.
+  - A flanger and a Grain Delay are both forms of delay.
   - → [[Operator]], [[Phaser-Flanger]], [[Grain Delay]], [[Drum Bus]], [[Corpus]] — dnksaus, [How to Metallic Snares like SOPHIE](https://www.youtube.com/watch?v=MuD_Rq04tic)
 - **Snare Drum of Fire: a metallic-snare rack used as a capture tool, not a finished sound**
-  - a Dank Sauces Rack Pack rack for recording metallic snares
-  - The workflow is to build the rack, record with a scratch MIDI pattern to hear it working, then delete that MIDI, drop in your own favorite snare sample, align it to the grid/transient, and adjust the transients from there
+  - A Dank Sauces Rack Pack rack for recording metallic snares.
+  - The workflow is to build the rack, record with a scratch MIDI pattern to hear it working, then delete that MIDI, drop in your own favorite snare sample, align it to the grid/transient, and adjust the transients from there.
   - The rack shapes whatever snare sample gets fed into it rather than generating the sound from nothing.
   - Sibling to the dedicated metallic-snare [[Grain Delay]] technique above.
   - → [[Grain Delay]], [[Plugin Wishlist]] — dnksaus, [Dank Sauces Rack Pack - Demoing Every Rack!](https://www.youtube.com/watch?v=xuKc_a6xxjk)
@@ -115,7 +115,7 @@ tags: [technique, drums, sound-design, production]
   - Split a synth snare's noise/texture layer with a high/low splitter first, then vocode just one band (Formant up, Release tuned toward a ride-cymbal-like character, Depth/Brightness adjusted) so the vocoding only colors part of the hit rather than the whole thing.
   - → [[Vocoder]] — dnksaus, [Why Vocoder is Ableton's Most Versatile Device!!](https://www.youtube.com/watch?v=v6tJJ2Y8Eos)
 - **Reinvent any drum hit as a new snare: kill Warp, triple the pitch**
-  - Take an existing one-shot (drum or otherwise), turn off Warp mode entirely and multiply the playback pitch by roughly 3x
+  - Take an existing one-shot (drum or otherwise), turn off Warp mode entirely and multiply the playback pitch by roughly 3x.
   - Reliably turns an unrelated hit into a usable brand-new snare sound, framed as part of an ongoing personal habit of making custom snares this way.
   - Fully randomizable in rack form.
   - → [[Randomized Rack Design]], [[Plugin Wishlist]] — dnksaus, [Instrument Racks + Dank Sauces Updates](https://www.youtube.com/watch?v=Kd16qh8_h4g)
@@ -128,7 +128,7 @@ tags: [technique, drums, sound-design, production]
 - **Corpus as a splinky texture layer under an existing snare** — map most macros except Width/L-R/Spread, keep Dry/Wet mapped, optionally add an LFO for a "splinky" modulated character, and cap decay so it doesn't ring out. → [[Corpus]] — dnksaus, [craft UNIQUE snares](https://www.youtube.com/watch?v=WeHN9GPokMA)
 - **Ask "does this snare slap?" as a blunt gut-check, played at full volume (Zedd)**
   - For genres that want a big snare, play the snare alone at full volume and force a direct yes/no answer instead of second-guessing it through endless EQ/compression tweaks.
-  - — Sol State, [I watched 300 hours of music production streams, here are my 17 FAVORITE tips](https://www.youtube.com/watch?v=JQHvtinwQQ8)
+  - *Source:* Sol State, [I watched 300 hours of music production streams, here are my 17 FAVORITE tips](https://www.youtube.com/watch?v=JQHvtinwQQ8)
 - **Snare chain: fast/aggressive distortion for transient beef-up, then an EQ that cuts low-end artifacts and boosts the frequencies that make it stand out.**
   - The snare gets hit with fast distortion first, then an EQ pass that cuts unwanted low-end artifacts and boosts the parts of the snare that actually stand out — the sample itself is doing most of the work, this is a light touch on top.
   - → [[EQ]] — Laxcity (Sol State), [Laxcity Breaks Down "Focus" (18 HUGE Music Production Tips & Tricks) [part 2]](https://www.youtube.com/watch?v=99hrrt4tYko)

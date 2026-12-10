@@ -35,9 +35,9 @@ swept: 2026-07-19
 ### 3. Bass — root–fifth, invisible
 - Half notes mirroring the kick (1 and 3, occasional pickup 8th). Never busy — in João-style solo arrangements the guitar thumb *is* the bass. → [[1 Electric Bass DI Track|Electric Bass DI Track]], clean, dark top.
 - **Two distinct root-fifth treatments depending which bossa lineage the track is aiming at.**
-  - A **traditional Brazilian** feel (Getz/Gilberto's "The Girl from Ipanema") matches this section's half-note description almost exactly
+  - A **traditional Brazilian** feel (Getz/Gilberto's "The Girl from Ipanema") matches this section's half-note description almost exactly.
   - Mostly root-fifth per chord, but with the option to **double the root** instead of playing the fifth on some repeats, varying octave placement bar to bar rather than looping one shape.
-  - A **jazz-bossa** feel (Horace Silver's "Song for My Father") instead uses a syncopated **dotted-quarter, eighth, dotted-quarter, eighth** rhythm with a **root, fifth-fifth, root-root, fifth-fifth** note pattern
+  - A **jazz-bossa** feel (Horace Silver's "Song for My Father") instead uses a syncopated **dotted-quarter, eighth, dotted-quarter, eighth** rhythm with a **root, fifth-fifth, root-root, fifth-fifth** note pattern.
   - Busier and more syncopated than the traditional half-note version, worth reaching for when the arrangement leans more jazz-combo than Brazilian-guitar.
   - Full root-fifth theory and a 3-step formula for adapting the same two notes to other styles → [[Root-Fifth Bass Lines and the 3-Step Style Rhythm Formula]]. — BassBuzz, [[Bass Lines *Any Style* with Just 2 Notes (for Beginners)]]
 
@@ -85,11 +85,11 @@ Worth noting that shapes 2→3 being one finger apart is the same derivative-fin
 [[How to Play a Bossa Nova Guitar Rhythm]] *(enriched 2026-08-11)* — where the Beato video above teaches Ipanema's *chords*, this one teaches **the pattern itself as its own subject**, built from zero with an incremental practice method. Full standalone reference → [[Bossa Nova Comping Pattern]].
 
 - **Bass-controlled voicing:**
-  - Fret the bass note (e.g. D major 7 rooted at the 5th fret/A string) instead of using an open string, so the thumb has full independent control over the bass line
+  - Fret the bass note (e.g. D major 7 rooted at the 5th fret/A string) instead of using an open string, so the thumb has full independent control over the bass line.
   - The same "bass player vs. chordal player, two separate voices" idea as Pillar 1 above.
 - **The two-bar hit list:**
-  - Bass = half notes on 1 & 3 throughout
-  - Chord attacks land *with* the bass only once (bar 1 beat 1), then on beat 2, and everywhere else on offbeats
+  - Bass = half notes on 1 & 3 throughout.
+  - Chord attacks land *with* the bass only once (bar 1 beat 1), then on beat 2, and everywhere else on offbeats.
   - Only 2 of ~6 chord attacks in the whole cycle land on the beat, with a final on-beat hit closing bar 2 on beat 4.
 - **Incremental build method:** add one chord attack at a time over a rock-steady bass rather than reading the finished pattern off a chart; isolate offbeats (skip every downbeat, compare to a ska/reggae feel) if the syncopation is the sticking point.
 - **Next level:** alternate root/5th in the bass instead of a static root, mainly worth it when sustaining one chord for a longer stretch.

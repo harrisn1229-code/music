@@ -32,7 +32,10 @@ briefed: backlog
   - Credited as the way George Benson and Mark Whitfield think about the sound, and framed as opening up more options than the plain arpeggio/chord reading. → [[Diminished Chords]], [[Upper Structure Triads from Seventh Chords]]
 - **Benefit 1 — triad flexibility.**
   - The conventional approach plays a diminished arpeggio/chord off the dominant 7♭9's own chord tones for bebop-style lines.
-  - Reframed as triads, the same symmetric family gives **four usable major triads a minor 3rd apart** (worked from A: A, C, E♭, G♭, over C7) — any single one can be used to resolve the dominant chord into its I chord (F major here, since C7 is the V of F); **two can be combined** (worked example: A and G♭ together); and the triads can be **mixed back in with the plain diminished arpeggio** vocabulary rather than treated as a full replacement for it. → [[Upper Structure Triads from Seventh Chords]] § the altered-dominant diminished-scale derivation (the same four-triad-family mechanism, documented there from other videos)
+  - Reframed as triads, the same symmetric family gives **four usable major triads a minor 3rd apart** (worked from A: A, C, E♭, G♭, over C7)
+    - Any single one can be used to resolve the dominant chord into its I chord (F major here, since C7 is the V of F)
+    - **two can be combined** (worked example: A and G♭ together); and the triads can be **mixed back in with the plain diminished arpeggio** vocabulary rather than treated as a full replacement for it.
+    - → [[Upper Structure Triads from Seventh Chords]] § the altered-dominant diminished-scale derivation (the same four-triad-family mechanism, documented there from other videos)
 - **Benefit 2 — one line, transposed in minor thirds, becomes four lines.**
   - Build a single line over the A-triad-over-C7-to-F-major resolution: add a **chromatic approach note between the E of the A triad and the 5th (C) of the F major target chord**, producing a usable 5-to-1 line.
   - Because the whole triad family moves in minor thirds, **the identical line shape transposes down through all four rotations** — A → G♭ → E♭ → C — turning one worked-out line into four distinct usable lines with no new construction work, just the transposition.

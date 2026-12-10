@@ -22,7 +22,8 @@ A single-trick sweep-picking video: solves the specific problem of reversing dir
 
 ## What's taught
 
-- **The problem, isolated:** normal sweep picking uses a fully relaxed hand with no anchor point, changing picking angle continuously as it follows the strings — this works fine for one-directional sweeps but breaks down exactly at a direction change, where the upstroke that ended the ascent leaves the pick trapped between two strings with no clean path to the downstroke needed for the descent.
+- **The problem, isolated:** normal sweep picking uses a fully relaxed hand with no anchor point, changing picking angle continuously as it follows the strings
+  - This works fine for one-directional sweeps but breaks down exactly at a direction change, where the upstroke that ended the ascent leaves the pick trapped between two strings with no clean path to the downstroke needed for the descent.
 - **The fix: anchor + wrist rotation.**
   - At the top note of the arpeggio, anchor the picking hand (stop following the strings) and add a small upward wrist motion that lifts the pick clear of the dead zone before beginning the descending sweep.
   - Everywhere else in the arpeggio, the normal relaxed hand-follows-the-strings motion continues unchanged — this is a change at one specific point, not a wholesale technique overhaul.

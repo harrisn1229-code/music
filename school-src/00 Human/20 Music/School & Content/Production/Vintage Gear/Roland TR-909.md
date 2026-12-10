@@ -21,7 +21,7 @@ briefed: backlog
 - **Hybrid architecture — the key fact**: kick, snare, toms, clap are *analog synthesis*; hi-hats and cymbals are *6-bit samples* clocked through analog VCAs. That crunchy, gritty 909 hat sizzle is literally low-bit-rate digital audio — lo-fi by necessity, iconic by accident.
 - **The kick**
   - Is a triangle-wave VCO shaped toward sine with a fast pitch envelope and a click transient circuit on top — punchier, more mid-forward and shorter than the 808's sub ring.
-  - It's a *dance-floor thump* (energy ~60–100 Hz) where the 808 is a *bass note*
+  - It's a *dance-floor thump* (energy ~60–100 Hz) where the 808 is a *bass note*.
   - → [[Kick Design]], [[TRANSIENT Slot]].
 - **The clap** = filtered noise retriggered through a multi-tap envelope (the "several people clapping" flam) + a reverb-ish noise tail — the house-music clap.
 - **The open hat's 6-bit crunch** + accent structure defined the offbeat "tsss" of house; **shuffle/flam and per-step accent** gave 909 patterns their swing.

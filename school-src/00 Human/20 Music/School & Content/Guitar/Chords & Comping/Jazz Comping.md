@@ -7,7 +7,10 @@ source: youtube enrichment
 
 # Jazz Comping
 
-Part of [[Music Theory]] → [[Chord Voicings]], the rhythm/accompaniment side. Comping = accompanying, not soloing — the goal on every idea below is something solid and cohesive that supports whatever else is happening, not the flashiest thing playable in the moment. No home existed yet for comping-specific technique (as opposed to voicing vocabulary, which lives on [[Chord Voicings]]) — created from three concrete comping moves surfaced across [[BODY AND SOUL Guitar Lesson (chords, tab, scales, melody) No. 18 of Top 25 Jazz Standards for Guitar|Body and Soul]] and [[SOMEDAY MY PRINCE WILL COME Guitar Lesson (tab, chords, scales) Top Jazz Standards for Guitar No. 17|Someday My Prince Will Come]].
+- Part of [[Music Theory]] → [[Chord Voicings]], the rhythm/accompaniment side.
+- Comping = accompanying, not soloing — the goal on every idea below is something solid and cohesive that supports whatever else is happening, not the flashiest thing playable in the moment.
+- No home existed yet for comping-specific technique (as opposed to voicing vocabulary, which lives on [[Chord Voicings]])
+- Created from three concrete comping moves surfaced across [[BODY AND SOUL Guitar Lesson (chords, tab, scales, melody) No. 18 of Top 25 Jazz Standards for Guitar|Body and Soul]] and [[SOMEDAY MY PRINCE WILL COME Guitar Lesson (tab, chords, scales) Top Jazz Standards for Guitar No. 17|Someday My Prince Will Come]].
 
 ## From videos
 
@@ -37,7 +40,9 @@ Part of [[Music Theory]] → [[Chord Voicings]], the rhythm/accompaniment side. 
   - **Worked** — across a tune's first four bars, one such chord before every target change.
   - **Use** — comping (adds density "players love") or lead lines (a passing colour, even if nobody else plays it).
   - **Density** is a taste call (sparse or constant). Drill it until you can dial it either way.
-- **Jazz-waltz (3/4) comping backdrop: bass note alone on beat 1, chord stabs on the "and" of 2 and on beat 3 — "1, and-of-2, 3."** → [[Groove and Microtiming]] — Sound Guitar Lessons With Jared, [[SOMEDAY MY PRINCE WILL COME Guitar Lesson (tab, chords, scales) Top Jazz Standards for Guitar No. 17]]
+- **Jazz-waltz (3/4) comping backdrop: bass note alone on beat 1**
+  - Chord stabs on the "and" of 2 and on beat 3 — "1, and-of-2, 3."
+  - → [[Groove and Microtiming]] — Sound Guitar Lessons With Jared, [[SOMEDAY MY PRINCE WILL COME Guitar Lesson (tab, chords, scales) Top Jazz Standards for Guitar No. 17]]
   - A real fallback: "if you only do this the whole time, it's still going to sound great."
   - **Variation** — bass and chord together on beat 1, then the chord alone on beats 2 and 3.
   - **Why** — most jazz vocabulary lives in 4/4, so 3/4 needs its own go-to pattern.
@@ -48,4 +53,10 @@ Part of [[Music Theory]] → [[Chord Voicings]], the rhythm/accompaniment side. 
 
 ## Related
 
-[[Chord Voicings]] · [[Chord Substitution]] · [[Diminished Chords]] · [[Guide Tones]] · [[Groove and Microtiming]] · [[Chord Melody Arranging]] · [[Bebop Vocabulary Practice (Joe Pass Method)]] (single-line bebop vocabulary rather than comping, but the "no chord symbols given, do your own analysis" chordal-thinking method it teaches is the same skill this page's rootless/altered-comping vocabulary depends on)
+- [[Chord Voicings]]
+- [[Chord Substitution]]
+- [[Diminished Chords]]
+- [[Guide Tones]]
+- [[Groove and Microtiming]]
+- [[Chord Melody Arranging]]
+- [[Bebop Vocabulary Practice (Joe Pass Method)]] (single-line bebop vocabulary rather than comping, but the "no chord symbols given, do your own analysis" chordal-thinking method it teaches is the same skill this page's rootless/altered-comping vocabulary depends on)

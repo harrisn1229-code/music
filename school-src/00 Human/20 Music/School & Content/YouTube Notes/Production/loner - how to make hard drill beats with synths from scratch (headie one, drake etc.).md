@@ -19,7 +19,8 @@ briefed: backlog
 
 ## Synopsis
 
-- loner breaks down a from-scratch dark UK drill beat aimed at artists like Headie One and Central Cee (also name-checking American drill), built almost entirely from two synth/sample layers plus a compact drum kit — a good demonstration of how little material a hard drill beat actually needs when the harmonic color and the drum bounce are both dialed in.
+- loner breaks down a from-scratch dark UK drill beat aimed at artists like Headie One and Central Cee (also name-checking American drill), built almost entirely from two synth/sample layers plus a compact drum kit
+  - A good demonstration of how little material a hard drill beat actually needs when the harmonic color and the drum bounce are both dialed in.
   - The build has three real phases:
     - (1) a dark minor-chord pad from Analog Lab 5's Solina engine (captioned "Selena"/"Celina"), voiced with a deliberately "wrong" chord tone for menace, then pushed through a ShaperBox half-time-style preset, reverb, and EQ
     - (2) a Splice "middle eastern vocals" sample chosen for a dark/airy character, pitched into key, time-stretched, chopped, and layered with a gating ShaperBox preset, a second half-time pass, EQ, an automated octave-up pitch shift that only engages at certain points, reverb, and panning tremolo

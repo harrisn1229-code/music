@@ -20,9 +20,11 @@ briefed: backlog
 ## Synopsis
 
 - A tight, three-level guitar lesson from Jack Ruch that takes a single plain 1-4-5 12-bar blues in C and reharmonizes it with progressively denser jazz devices, comping and soloing over each version so the harmonic difference is heard, not just described.
-  - Level 1 inserts **major ii–V–I's** at four specific spots in the form (into bar 4's IV chord, back to I at bar 6, replacing the V-to-IV move at bars 9–10, and in the final turnaround) — the same device documented generally on [[The ii-V-I]] and [[Reharmonization]] § 2, applied here as a repeatable "insert a ii–V wherever you're about to land" checklist rather than a single worked example.
+  - Level 1 inserts **major ii–V–I's** at four specific spots in the form (into bar 4's IV chord, back to I at bar 6, replacing the V-to-IV move at bars 9–10, and in the final turnaround)
+    - The same device documented generally on [[The ii-V-I]] and [[Reharmonization]] § 2, applied here as a repeatable "insert a ii–V wherever you're about to land" checklist rather than a single worked example.
   - Level 2 stacks **minor ii–V–i's** on top of that (targeting the relative minor at bars 2–3, à la Charlie Parker's *Blues for Alice* changes, and D minor at bar 8), plus turns the turnaround into a full **VI–ii–V** by using A7 as a secondary dominant into D minor.
-  - Between levels 2 and 3 there's a short but clear statement of the soloing philosophy underneath all of it: think in the reharmonized changes (even when the band is only playing the plain progression) and outline their chord tones, rather than running the blues/pentatonic scale — new chords means new target tones, which is what actually produces more melodic, less scale-bound lines.
+  - Between levels 2 and 3 there's a short but clear statement of the soloing philosophy underneath all of it: think in the reharmonized changes (even when the band is only playing the plain progression) and outline their chord tones, rather than running the blues/pentatonic scale
+    - New chords means new target tones, which is what actually produces more melodic, less scale-bound lines.
   - Level 3 tritone-substitutes every functioning dominant in the whole progression (both the plain V's and the V's inside the inserted ii–V's), turning diatonic root motion into a chromatically descending bass line.
   - The video is short (10:12) and dense — nearly every sentence carries a concrete chord-by-chord instruction rather than general theory talk, and it plays as a natural "next lesson" after the vault's existing Jack Ruch jazz-blues material ([[The Key To Understanding A Jazz Blues]], [[Think Different with Chord Substitutions]]).
   - Confidence: high — clean single-speaker lesson audio, real (non-auto-generated) captions, no garbling.
@@ -36,14 +38,18 @@ briefed: backlog
   - **Bar 6, heading back to the I chord (C):** insert **Dm7 → G7 → C** — the textbook C-major ii–V–I, dropped in ahead of the tonic bar. → [[The ii-V-I]] § *The major version*
   - **Bars 9–10, where the plain form has V (G7) moving to IV (F7):** replace that stretch with a ii–V of its own — **Dm7 (bar 9) → G7 (bar 10) → C7 (bar 11)** — turning what was a single V-to-IV move into a full two-five landing on the I7 that follows.
   - **The turnaround (final bar):** close with a **2-5-1 back to C** rather than a plain V or I.
-  - **General device stated directly in the lesson and worth lifting out on its own:** *any spot in a progression where you're about to land on a chord* is a candidate for dropping a ii–V in front of it — this is the same "interpolate a ii" reharmonization tool as [[Reharmonization]] § 2 and [[Chord Substitution]] § 4, here demonstrated as a repeatable checklist run across an entire 12-bar form rather than a single textbook example. → [[The ii-V-I]], [[Reharmonization]], [[Chord Substitution]]
+  - **General device stated directly in the lesson and worth lifting out on its own:***any spot in a progression where you're about to land on a chord* is a candidate for dropping a ii–V in front of it
+    - This is the same "interpolate a ii" reharmonization tool as [[Reharmonization]] § 2 and [[Chord Substitution]] § 4, here demonstrated as a repeatable checklist run across an entire 12-bar form rather than a single textbook example.
+    - → [[The ii-V-I]], [[Reharmonization]], [[Chord Substitution]]
 
 - **Level 2 — minor ii–V–i's, layered on top of Level 1's changes:**
   - **Bars 2–3, targeting A minor (the relative minor of C):** **B half-diminished (Bm7♭5) → E7 (or E7 altered) → Am** — the minor-key ii°–V–i shape.
     - Explicitly named as **"very similar to the changes Charlie Parker used in Blues for Alice"** — i.e. this isn't an arbitrary insertion, it's referencing a real, recognized jazz-blues reharmonization lineage.
     - Stated to transition especially smoothly into the Level-1 ii–V that follows it at bar 4.
   - **Bar 8, targeting D minor:** **E half-diminished (Em7♭5) → A7 altered → Dm** — same minor ii–V–i shape, different target.
-  - **The turnaround upgraded to a full 6–2–5:** use **A7 as a secondary dominant resolving to D minor**, turning the plain turnaround into a VI–ii–V shape — matches [[Turnarounds]]'s documented **VI7 turnaround** variant (`Cmaj7 A7 Dm7 G7`), here used specifically to set up the *minor* ii–V–i that leads back into the top of the form rather than resolving straight to C. → [[Turnarounds]] § *VI7*, [[Secondary Dominants]]
+  - **The turnaround upgraded to a full 6–2–5:** use **A7 as a secondary dominant resolving to D minor**, turning the plain turnaround into a VI–ii–V shape
+    - Matches [[Turnarounds]]'s documented **VI7 turnaround** variant (`Cmaj7 A7 Dm7 G7`), here used specifically to set up the *minor* ii–V–i that leads back into the top of the form rather than resolving straight to C.
+    - → [[Turnarounds]] § *VI7*, [[Secondary Dominants]]
   - **Minor ii–V–i, general shape as stated:** half-diminished ii° → dominant/altered-dominant V → minor i. Matches the minor version already documented on [[The ii-V-I]] § *The minor version* (`Dm7♭5 → G7♭9 → Cm7` in C minor) — this lesson is the same shape applied twice inside a still-major-key blues, targeting the relative minor and the iv chord's own minor color rather than a whole piece being in a minor key.
 
 - **Soloing philosophy tying the reharmonizations to improvisation — the lesson's real payoff, not just a chord-substitution exercise:**

@@ -43,7 +43,8 @@ swept: 2026-07-19
 **Main loop (intro/verse/chorus):** Dm – C – G
 → **i – VII – IV** (in D Dorian)
 
-Centered on Dm rather than resolving to a major tonic — the C and G major chords are both diatonic to D Dorian (D E F G A B C), which is what gives the loop its moody, modal (rather than straightforwardly minor) color. Outro moves to C – F – Dm – G.
+- Centered on Dm rather than resolving to a major tonic — the C and G major chords are both diatonic to D Dorian (D E F G A B C), which is what gives the loop its moody, modal (rather than straightforwardly minor) color.
+- Outro moves to C – F – Dm – G.
 
 *Unverified — chart-derived reading, not yet user-confirmed.*
 

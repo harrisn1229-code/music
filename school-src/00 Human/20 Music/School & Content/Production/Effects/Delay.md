@@ -18,7 +18,7 @@ Repeats — for depth, rhythmic interest, width, and dramatic tape/feedback thro
 ## From videos
 
 - **A very tight (short-time, low-feedback) analog delay used purely to THICKEN a repeated bass note, not for audible echo/rhythm.**
-  - Tuned so tight the individual repeats aren't perceived as discrete echoes — the delay reads as added density/weight on the note itself rather than a rhythmic effect
+  - Tuned so tight the individual repeats aren't perceived as discrete echoes — the delay reads as added density/weight on the note itself rather than a rhythmic effect.
   - Too much added past a point starts to thin the sound out instead of thickening it, so there's a ceiling to find by ear.
   - Layered with the phaser entry on [[Modulation]] (delay for thickness, phaser for sweep) and, like every effect in this source, always mult'd against the dry signal — see [[Parallel Processing]].
   - → [[Bass Design]], [[Modulation]], [[Parallel Processing]] — Anthony Marinelli, [[Synth Bass on Steroids - The Power of EFX Pedals]]
@@ -29,7 +29,7 @@ Repeats — for depth, rhythmic interest, width, and dramatic tape/feedback thro
   - → [[Reverb]] — Sage Audio, [How to Time Every Audio Effect to the BPM](https://www.youtube.com/watch?v=MXz2hPL36PQ)
 - **A "throw" delay kept permanently set up as a quick reach-for-anything effect: a single delay tap, often with little or no regeneration at all.**
   - "One of my PCM 42 things — one of the things I'll usually have set up as just a throw that I can quickly put a little bit of on anything — is just a one-time delay, and a lot of times it doesn't even have any regeneration." The move itself needs no specialized hardware
-  - a stock delay with Feedback pulled to (or near) 0, always patched and ready, reproduces the behavior
+  - A stock delay with Feedback pulled to (or near) 0, always patched and ready, reproduces the behavior.
   - The named unit (Lexicon PCM 42) is a personal-favorite tool for it.
   - → [[Echo]], [[TEXTURE Slot]] — Mix with the Masters (Andy Wallace), [[Mix with the Masters 2011 - Andy Wallace]]
 - **Cross-wire a delay unit's own internal stereo FEEDBACK path — left channel's repeats feed back into the right side and vice versa — for a genuinely bouncing delay, distinct from the cross-feed-a-SEND trick logged below.**
@@ -54,7 +54,8 @@ Repeats — for depth, rhythmic interest, width, and dramatic tape/feedback thro
   - Worth remembering as a technique in itself: when chasing a specific record's vibe, a named delay-timing choice (quarter vs. dotted-eighth vs. triplet) can be as much a part of "that sound" as the reverb character around it.
   - → [[Reverb]] (effect) — Mix with the Masters (Bob Clearmountain), [[Bob Clearmountain's mixing techniques]]
 - **A delay pushed so far down it's barely detectable even to the engineer re-listening carefully — "just enough" to nudge a part slightly bigger, not to be heard as a discrete echo.**
-  - Eddie Kramer, re-listening to the guitar blend on "All Along The Watchtower": "I'm hearing just a touch of some kind of delay, but it's very, very, very faint — just enough to sort of make it maybe slightly bigger, that we could have added at the very end in the mixdown process." Genuinely uncertain even to the original engineer whether it was a deliberate mixdown addition or an artifact of many tape-generation transfers
+  - Eddie Kramer, re-listening to the guitar blend on "All Along The Watchtower": "I'm hearing just a touch of some kind of delay, but it's very, very, very faint — just enough to sort of make it maybe slightly bigger, that we could have added at the very end in the mixdown process."
+  - Genuinely uncertain even to the original engineer whether it was a deliberate mixdown addition or an artifact of many tape-generation transfers.
   - Worth remembering that "barely there" is a legitimate, intentional delay setting in its own right (subtle size/thickness, not an audible repeat), not a failed or half-finished move.
   - → [[1 Acoustic Guitar Track|Acoustic Guitar Track]] — Mix with the Masters (Eddie Kramer), [[Eddie Kramer's story behind "All Along The Watchtower" by Jimi Hendrix]]
 - **A kept-not-rebuilt vocal delay send (H-Delay + a Valhalla delay from the producer's own engineer) with a ~1.5 kHz EQ cut on the return's harsh midrange.**
@@ -64,13 +65,14 @@ Repeats — for depth, rhythmic interest, width, and dramatic tape/feedback thro
   - "Usually I'll tuck the quarter note so I don't really hear it, then I'll have a filtered reverb that I hear it, and then the half verb blast... once you hear these things, turn it down, listen to it again, and I usually just turn it down a little bit more. So those are more of a feel."
   - → [[Reverb]] (effect), [[Depth and Space]], [[Dua Lipa Vocal Chain]] — Mix with the Masters (Josh Gudwin), [[Mixing Dua Lipa's vocals with Josh Gudwin]]
 - **Tape delay as the default vocal delay type specifically BECAUSE it's inaccurate — mid-focused, rolled off on top and bottom, with a slow (not fast) modulation swim.**
-  - Greg Wells: "I'm a big fan of kind of tape delay on a vocal because it's not very accurate on top or bottom — it's all sort of mid-range, just like weird kind of dreamy Echo Reflections. I like a little bit of modulation on that delay, just a bit, so it swims a little bit... slow, not fast." Separately, he layers a **ping-pong, rolled-off delay together with a second, independent MONO delay running behind it** purely for a "weird depth perception" effect the listener isn't meant to consciously register
+  - Greg Wells: "I'm a big fan of kind of tape delay on a vocal because it's not very accurate on top or bottom — it's all sort of mid-range, just like weird kind of dreamy Echo Reflections. I like a little bit of modulation on that delay, just a bit, so it swims a little bit... slow, not fast."
+  - Separately, he layers a **ping-pong, rolled-off delay together with a second, independent MONO delay behind it**, purely for a "weird depth perception" effect the listener isn't meant to consciously register.
   - Part of the same "spatial stuff you might not even notice in the mix" discipline, compensating for the fundamentally unnatural two-speakers/no-visual listening situation.
   - *(qualitative — no time/feedback/mod-rate values given)*
   - → [[Reverb]] (effect), [[Depth and Space]], [[EchoBoy]], [[1 Main Vocal Track]] — Greg Wells (Mix with the Masters), [[Bringing vocals out of the speakers with Greg Wells]]
 - **The ORIGINAL printed tape delay, carried over from a demo/writing session, run as the ONLY vocal effect through an entire verse — then joined by a second, panned-wide delay at the chorus, two delay roles in one three-step build.**
   - Tom Elmhirst, Adele's "Rolling in the Deep": the verse is dry vocal + only "the original tape delay that I got there" (printed early, never replaced) — no reverb, nothing else — until the bridge brings in reverb (see [[Reverb]] (effect)).
-  - At the chorus, TWO further delays arrive together: a standard synced eighth-note delay, plus a second, wider eighth-note delay explicitly panned hard to the extremes ("going off to the canyon... much more panoramic, left and right")
+  - At the chorus, TWO further delays arrive together: a standard synced eighth-note delay, plus a second, wider eighth-note delay explicitly panned hard to the extremes ("going off to the canyon... much more panoramic, left and right").
   - Described as adding "a bed of lovely atmospherics" without eating up mix space, despite running two simultaneous delay returns.
   - Full staged build: [[Arrangement and Song Form]].
   - → [[Delay Send Other]], [[Reverb Send Long]], [[Arrangement and Song Form]], [[1 Main Vocal Track]], [[Width and Stereo]] — Mix with the Masters (Tom Elmhirst), [[Tom Elmhirst breaks down his mix of 'Rolling in the Deep' by Adele]]
@@ -93,7 +95,7 @@ Repeats — for depth, rhythmic interest, width, and dramatic tape/feedback thro
   - → [[EchoBoy]], [[ValhallaRoom]], [[Delay Send Other]], [[Reverb]] (effect) — Kevin Davis (Mix with the Masters), [Mixing Vocals from 'Dancing With A Stranger' with Kevin Davis](https://www.youtube.com/watch?v=bQIZONdZvk8)
 - **A single slap delay, no reverb at all, as the ONLY vocal effect on the whole song — used to build a second rhythm that syncopates against tightly-picked rhythm guitar, not for space.**
   - The song starts completely bone dry (no reverb, no delay, nothing on the vocal) and effects are introduced gradually as the song progresses to build intensity ("not necessarily louder... slightly leaning in a bit more").
-  - The one effect ever used: a slap delay
+  - The one effect ever used: a slap delay.
   - "I haven't used a reverb on him necessarily, I've just used a slap." Against guitars playing tight, picked rhythm parts, the slap's repeat creates "a second rhythm to his voice," so the vocal and guitar start "bouncing off of each other"
   - Combined with the drums and bass already being rhythmically locked, this is framed as the move that makes the whole track "basically become like a dance song." A case of a delay choice driving arrangement-level groove, not adding ambience.
   - → [[1 Main Vocal Track]], [[Rhythm and Groove]], [[Arrangement and Song Form]] — Mix with the Masters (Ben Baptie), [[Julian Casablancas' vocal sound with Ben Baptie]]
@@ -102,19 +104,19 @@ Repeats — for depth, rhythmic interest, width, and dramatic tape/feedback thro
   - *(qualitative only — no time/feedback values given)*
   - → [[1 Main Vocal Track]], [[Vocoder]] — Mix with the Masters (Benny Blanco & Selena Gomez), [Behind the Track｜'Younger And Hotter Than Me' by Selena Gomez & benny blanco](https://www.youtube.com/watch?v=rkJ-LaoArUY)
 - **Track the lead vocal against a heavy "slappy" delay DURING WRITING, not as a mix effect applied afterward — the delay shapes the actual phrasing/syllable placement of the performance.**
-  - On Billie Eilish's "Birds of a Feather," Finneas builds instrumental ideas in his own room while Billie's vocal is already tracked with delay printed into the monitor chain
+  - On Billie Eilish's "Birds of a Feather," Finneas builds instrumental ideas in his own room while Billie's vocal is already tracked with delay printed into the monitor chain.
   - She sings *with* the delay repeats audible and "feeds off" them, meaning the delay does real compositional work on the writing (where syllables land, how phrases breathe) rather than just adding space to a finished take.
   - Reusable move: put a slapback/delay send on the vocal chain BEFORE tracking is done, not after.
   - → [[1 Main Vocal Track]], [[Melody Writing]] — Finneas, [[Behind the Track - 'BIRDS OF A FEATHER' by Billie Eilish]]
 - **"A bit of delay" paired with a panning tremolo, as one vocal take's sole distinguishing move against its otherwise-identical twin.**
-  - On a bouncy/melodic Playboi Carti/Lil Keed-style sample flip, two self-recorded vocal takes share a base AlterBoy → EQ → reverb chain
+  - On a bouncy/melodic Playboi Carti/Lil Keed-style sample flip, two self-recorded vocal takes share a base AlterBoy → EQ → reverb chain.
   - Take 2 adds a tremolo control panning side-to-side plus a light delay — the pairing (not the delay alone) is what makes the take read as distinct once both are bounced, double-timed, and chopped together.
   - *(qualitative only — no time/feedback given)* Full build: [[Jetsonmade Bouncy Melodic Sample Chain]].
   - → [[Modulation]], [[Little AlterBoy]], [[Vocal Stacks and Ad-libs]] — loner, [how jetsonmade makes bouncy/melodic beats for playboi carti & lil keed (from scratch)](https://www.youtube.com/watch?v=OQZbvASWIQE)
 - **A super-heavy ping-pong delay with exact numbers for once: 16th notes, mix pushed really high, feedback ~93%, drive up, the delay's own modulation brought DOWN — run on a reversed vocal-chop texture layer, then the whole finished vocal stack pitched down on the master as the final step.**
   - Applied to a reversed/re-pitched vocal chop (see [[Sampling and Sound Selection]] for the reverse-chop context), looped across the whole section it plays over.
-  - Notably the delay's internal modulation is pulled DOWN here for a cleaner/less-wobbly repeat character
-  - The opposite direction from a same-channel third vocal-stack layer earlier in the same build, where modulation was nudged UP for grit (see [[Little AlterBoy]])
+  - Notably the delay's internal modulation is pulled DOWN here for a cleaner/less-wobbly repeat character.
+  - The opposite direction from a same-channel third vocal-stack layer earlier in the same build, where modulation was nudged UP for grit (see [[Little AlterBoy]]).
   - Worth remembering delay-mod direction is a per-layer character choice, not a fixed default.
   - Closing move: a pitch-shift plugin ("sound shifter") on the MASTER, pitching the whole consolidated vocal stack down — stated as a standing preference ("things sound better pitched down").
   - → [[Pitch and Formant]], [[Sampling and Sound Selection]], [[Little AlterBoy]] — loner, [how to add your own vocals to your r&b samples (in depth tutorial)](https://www.youtube.com/watch?v=NP27-3YFlDk)
@@ -126,7 +128,7 @@ Repeats — for depth, rhythmic interest, width, and dramatic tape/feedback thro
   - A counter-melody guitar, a reversed brass-chop layer, and a heavily-reverbed ride cymbal (hit only on beat one) each get their own delay stage on top of already-heavy reverb — a low-key utility use, distinct from the rhythmic/creative delay uses logged elsewhere on this page.
   - → [[Reverb]] (effect), [[EQ Eight]], [[Sampling and Sound Selection]] — loner, [how to make moody vintage r&b samples for partynextdoor (sounds like a real jazz sample)](https://www.youtube.com/watch?v=wD4RzEKo7vU)
 - **A degrade-tuned delay on a pitched-down rim shot: wet/level pulled down, a low-pass filter closing the cutoff so repeats lose their highs, plus two further unnamed knobs pulled down for an almost-bit-crushed repeat character.**
-  - Rim shot pitched down two semitones first, then this delay treatment applied for texture
+  - Rim shot pitched down two semitones first, then this delay treatment applied for texture.
   - "it sounded really cool and added to the whole vibe." *(exact device/parameters unconfirmed past the qualitative description, auto-caption transcript)* On the same beat, a bell one-shot gets a "pretty heavy" delay + medium spring reverb, and a Postcard Piano lead closes its 5-stage chain (EQ → valve comp → vintage verb → **this delay**) with a plain finishing delay stage.
   - → [[ValhallaDelay]], [[Saturation and Distortion]], [[Sound Selection Guide]], [[Frank Ocean Chill Ambient Chain]] — loner, [how to make chill ambient beats for frank ocean (sad/melodic chord technique)](https://www.youtube.com/watch?v=whI75NJcom8)
 - **Dotted-time preset with wow/flutter-style character pulled down, on an electric-piano chord bed — a second, independent confirmation of the "turn the delay's own wow/flutter down" move already logged below.**
@@ -134,7 +136,7 @@ Repeats — for depth, rhythmic interest, width, and dramatic tape/feedback thro
   - The first preset tried was kept without further auditioning.
   - → [[Kramer Tape]], [[Reverb]], [[EQ]], [[1 Electric Piano Track]] — loner, [making a soulful afrobeats beat for rema & wizkid from scratch (use voice notes to start ideas!?)](https://www.youtube.com/watch?v=e-KvnLXHAy4)
 - **Mono/single delay set to 1/8 with feedback pushed up but the delay's own wow-flutter and internal EQ both pulled DOWN, mix pushed up, on a counter-melody finishing chain.**
-  - After reverb on a piano counter-melody, a delay is added deliberately kept **single/mono** (not stereo) for a more focused throw, time set to **1/8**, **feedback raised**, the delay's built-in **wow & flutter reduced** (less pitch-wobble character than the delay's default), its internal **EQ pulled down**, and overall **mix pushed up** for a heavy/wet result
+  - After reverb on a piano counter-melody, a delay is added deliberately kept **single/mono** (not stereo) for a more focused throw, time set to **1/8**, **feedback raised**, the delay's built-in **wow & flutter reduced** (less pitch-wobble character than the delay's default), its internal **EQ pulled down**, and overall **mix pushed up** for a heavy/wet result.
   - Chain continues into a high-cut filter and finally [[Cassette]] for crunch.
   - *(general starting point — qualitative "up"/"down" moves only, no exact values given, auto-caption transcript)*
   - → [[Reverb]], [[Cassette]], [[Melody Writing]] — loner, [use these 4 techniques & never have melody/sample block again!? (how to overcome beat block)](https://www.youtube.com/watch?v=V3YjbP0vOkw)
@@ -144,12 +146,12 @@ Repeats — for depth, rhythmic interest, width, and dramatic tape/feedback thro
   - Separately, a flute added later to strengthen the hook gets a massive reverb plus a "really big delay" of its own.
   - → [[ValhallaDelay]], [[Reverb]], [[Arrangement and Song Form]], [[Tory Lanez Underwater Synth Chain]] — loner, [how to make melodic r&b beats for tory lanez & chris brown (underwater synth/vocal sample)](https://www.youtube.com/watch?v=7JCup6FVW5o)
 - **Different vocal layers in a stack should get genuinely different delay treatment, not the same chain copied twice.**
-  - Credited to Corbinian's producer-sample-style breakdowns: "different vocals have different effects, some have lots of delay, some don't." Applied on two Splice vocal-loop layers in the same build: loop 1 gets a short-but-heavy delay into a reverse-pitch reverb
+  - Credited to Corbinian's producer-sample-style breakdowns: "different vocals have different effects, some have lots of delay, some don't." Applied on two Splice vocal-loop layers in the same build: loop 1 gets a short-but-heavy delay into a reverse-pitch reverb.
   - Loop 2 (underneath) gets a heavier AND longer delay into a plate reverb, with more high end filtered out — a deliberately different treatment, not a duplicate chain.
   - → [[ValhallaDelay]], [[Vocal Stacks and Ad-libs]], [[Future-Style Vintage Sample Chain]] — loner, [this is how frank dukes & cubeatz make vintage samples in 2022!?](https://www.youtube.com/watch?v=Nak-TAIPQ-c)
 - **A long-time, basic ping-pong delay with feedback pushed really high, as the finishing move on a counter-melody, deliberately contrasted against a short triplet delay used elsewhere in the same build.**
-  - An Augmented Voices counter-melody line (built from the plugin's Lead section, rhythmically anchored "hitting on the one") gets a simple delay set really long, ping-pong mode, feedback maxed
-  - a washier, more sustained treatment than the triplet-timed [[ValhallaDelay]] used on the chord/pad layer of the same sample.
+  - An Augmented Voices counter-melody line (built from the plugin's Lead section, rhythmically anchored "hitting on the one") gets a simple delay set really long, ping-pong mode, feedback maxed.
+  - A washier, more sustained treatment than the triplet-timed [[ValhallaDelay]] used on the chord/pad layer of the same sample.
   - *(general starting point — no exact time/feedback numbers given)*
   - → [[ValhallaDelay]], [[Melody Writing]] — loner, [is this the best new vst for adding vocals to your melodies!?](https://www.youtube.com/watch?v=uQyDT0NEfTE)
 - **A tight-timing but heavily-wet delay as the FINAL move on a melody, after reverb and an octave-down pitch shift already ran.**
@@ -157,8 +159,8 @@ Repeats — for depth, rhythmic interest, width, and dramatic tape/feedback thro
   - The delay here adds density/wash rather than a rhythmic echo effect, consistent with the reverb-first approach on the same layer.
   - → [[Reverb]], [[Sampling and Sound Selection]] — loner, [making a billboard number 1 pop beat for post malone's next album from scratch!?](https://www.youtube.com/watch?v=WX_IB6K-xIo)
 - **A light ping-pong delay used as a width tool, not an audible echo, on the last-but-one stage of a guitar counter-melody's amp chain.**
-  - After amp → EQ → stacked chorus, a delay set to **ping-pong mode** is added specifically "because it helps with the width," kept light enough that it doesn't read as a distinct repeat
-  - a delay reached for the same job a chorus usually does, immediately before a closing room reverb.
+  - After amp → EQ → stacked chorus, a delay set to **ping-pong mode** is added specifically "because it helps with the width," kept light enough that it doesn't read as a distinct repeat.
+  - A delay reached for the same job a chorus usually does, immediately before a closing room reverb.
   - → [[Chorus-Ensemble]], [[Reverb]], [[Width and Stereo]], [[Sound Selection Guide]], [[Afro Sample Chain]] — loner, [how i made the sample that got a 1 million stream placement (it's easier than you think!?)](https://www.youtube.com/watch?v=atjGOpxBzag)
 - **A tape-flavored "space echo" reverb/delay preset as the opening stage of a fully-wet textural macro chain, replicating a hardware pedal's character without owning the pedal.**
   - First stage of a 6-stage "one/two knob pedal" build: a preset described as "nice little reverb, a bit of a tape effect as well" → octave-up pitch shift → Portal (granular texture) → chorus → half-time → low-pass EQ, saved as a reusable "Sparkle" preset and dragged onto new tracks/projects.
@@ -194,8 +196,8 @@ Repeats — for depth, rhythmic interest, width, and dramatic tape/feedback thro
   - Full contrast + reverb-side detail on [[Reverb]].
   - → [[Sampling and Sound Selection]] *(general starting point — no exact time/feedback values given)* — loner, [how Kanye West changed sampling FOREVER!?](https://www.youtube.com/watch?v=AwtJV33IWPA)
 - **A whole rack built around one idea: map an LFO to delay time and everything else is a finishing macro.**
-  - The "Glitch Delay" build proves the concept by hand first
-  - Drag a delay's time slider around manually while a loop plays, hear that this manual drag alone IS the effect
+  - The "Glitch Delay" build proves the concept by hand first.
+  - Drag a delay's time slider around manually while a loop plays, hear that this manual drag alone IS the effect.
   - Then automates it: [[LFO]] mapped to a Delay Time macro (Random wave, ~5 Hz, Control=0.5/Amount=0.5 for "full modulation"), plus a Feedback macro (higher = more metallic), a **two-chain-crossfade dry/wet macro** (not the delay's own Dry/Wet knob — done to leave room for a nested Ping Pong sub-rack sharing the same macros), and LFO Rate/Curve each mapped to their own performance macros.
   - **Re-Pitch** transition mode reads as tape-throw pitch-bend, **Jump** mode as hard clicks/mangling — a limiter belongs at the chain end before pushing either extreme.
   - Full build + macro table: [[Glitch Delay Rack]].
@@ -207,11 +209,11 @@ Repeats — for depth, rhythmic interest, width, and dramatic tape/feedback thro
   - *(general starting point — exact time/feedback numbers not given in the source)*
   - → [[Grain Delay]] — asd, [ableton sound design | GRAIN DELAY [2/2] Applications](https://www.youtube.com/watch?v=xUpbxrxkJiQ)
 - **Deliberately mismatched delay times across two elements in the same beat reads as swing — an alternative to swing quantization.**
-  - A hi-hat delay and a vocal-chop delay set to different time values (not the same division) on the same house beat
+  - A hi-hat delay and a vocal-chop delay set to different time values (not the same division) on the same house beat.
   - The video names that time mismatch itself, not either delay in isolation, as "a massive key to creating swing."
   - → [[Delay]] (Ableton), [[House - EDM|House / EDM]], [[Genre Drum Patterns]] — loner, [how to make authentic house beats for drake's 'honestly, nevermind'!?](https://www.youtube.com/watch?v=E63Q8-gXoMU)
 - **Automate both delay send/amount AND feedback level together across a transition, so the echo trail's density builds rather than sitting static.**
-  - On a synth "key bell" lead crossing a song transition, the delay wasn't left at a fixed setting
+  - On a synth "key bell" lead crossing a song transition, the delay wasn't left at a fixed setting.
   - Both how much delay was applied and the feedback amount were automated to change through the section, thickening the repeats as the transition progressed rather than throwing a constant echo.
   - → [[Automation]], [[Rhythm and Groove]] — loner, [mike dean's secret 'astroworld' synth techniques!?](https://www.youtube.com/watch?v=2bJGXDlSFdY)
 - **Delay named as the single most important stage in a "woozy" psychedelic effects chain, not just one link in it**
@@ -219,17 +221,17 @@ Repeats — for depth, rhythmic interest, width, and dramatic tape/feedback thro
   - Worth reaching for delay early/deliberately when the goal is a specific hazy character, not just space.
   - → [[Delay]] (Ableton), [[Cassette]], [[Saturation and Distortion]] — loner, [the secrets behind mike dean's 'rodeo' production!?](https://www.youtube.com/watch?v=V9FhndW8t74)
 - **LFO-modulate a pitch-shift delay's dry/wet AND filter for an evolving, "guitar pedal" texture, instead of a static blend.**
-  - With a pitch-shift delay's dry/wet pulled down, map an LFO to dry/wet at roughly halfway, sync that LFO to tempo but slow it down (~2:1 ratio) and change its waveform shape, then separately pull the delay's own low-pass filter down and add a second LFO for further movement
+  - With a pitch-shift delay's dry/wet pulled down, map an LFO to dry/wet at roughly halfway, sync that LFO to tempo but slow it down (~2:1 ratio) and change its waveform shape, then separately pull the delay's own low-pass filter down and add a second LFO for further movement.
   - Described as sounding like a dedicated modulation pedal (Blooper/Chase Bliss Thermae) rather than a plain delay.
   - A short, deliberately un-tempo-synced delay time (low feedback) layered underneath adds subtle grain without reading as an audible echo.
   - → [[Serum 2]], [[ValhallaDelay]] — loner, [these one shot secrets will transform your melodies!?](https://www.youtube.com/watch?v=TNLIX3Z4Ohk)
 - **Pitch-shifting delay on a stretched bell layer, not a flat echo**
-  - Ran a stretched Mellotron bell part through a pitch-shifting delay pedal (Chase Bliss Thermae) so each repeat lands at a different pitch instead of the same note echoing
+  - Ran a stretched Mellotron bell part through a pitch-shifting delay pedal (Chase Bliss Thermae) so each repeat lands at a different pitch instead of the same note echoing.
   - Worth reaching for a pitch-shift-capable delay specifically when a melodic layer needs its repeats to add harmonic movement, not just space.
   - Owned equivalents that shift pitch per repeat: [[Shifter]] (feedback-gated pitch climb), [[Pitch Loop 89]] (per-ear pitch-delay + vibrato). → `Chase Bliss Thermae` (wishlist), [[Ambient Texture and Field Recording]]
-  - — loner, [do you need pedals to make industry level melodies!?](https://www.youtube.com/watch?v=H-3SmPmGJOg)
+  - *Source:* loner, [do you need pedals to make industry level melodies!?](https://www.youtube.com/watch?v=H-3SmPmGJOg)
 - **The ~130 ms perceptual threshold: delay time under ~130 ms reads as ONE thicker signal, over ~130 ms reads as TWO distinct signals (an audible echo)**
-  - The psychoacoustic dividing line between "thickening" and "echo" use of a delay
+  - The psychoacoustic dividing line between "thickening" and "echo" use of a delay.
   - Keep delay time under ~130 ms for a fuller, louder-sounding vocal/guitar/any source you want to feel bigger without it reading as a repeat, and go longer only when a distinct, heard echo is the actual goal.
   - → [[Delay]] (Ableton), [[Echo]], [[TEXTURE Slot]] — Sage Audio, [Delay Masterclass](https://www.youtube.com/watch?v=wjzowK7iurc)
 - **Manual tempo-synced delay time via the BPM formula, then detune off it on purpose for push/drag feel**
@@ -237,39 +239,39 @@ Repeats — for depth, rhythmic interest, width, and dramatic tape/feedback thro
   - Once you have that number, shave a few ms off for a "pushed" delay that rushes ahead of the beat, or add a few ms for a "dragged" delay that lags behind — finer, more musical control than a plugin's quantized note-division dropdown alone.
   - → [[Delay]] (Ableton), [[Echo]], [[Rhythm and Groove]] — Sage Audio, [Delay Masterclass](https://www.youtube.com/watch?v=wjzowK7iurc)
 - **Keep stereo delay L/R times identical unless deliberately widening — a mismatched L/R delay time IS a doubler**
-  - Setting different delay times on the left vs. right channel of a stereo delay meaningfully widens the stereo image, the same mechanism a dedicated doubler plugin uses on purpose
+  - Setting different delay times on the left vs. right channel of a stereo delay meaningfully widens the stereo image, the same mechanism a dedicated doubler plugin uses on purpose.
   - If that's not the goal, keep L/R delay times matched so the image doesn't shift unintentionally.
   - Corroborates the "why" behind the dnksaus/Echo "unlink L/R for width, check mono" technique below.
   - → [[Echo]], [[Width and Stereo]], [[Stereo Field]] — Sage Audio, [Delay Masterclass](https://www.youtube.com/watch?v=wjzowK7iurc)
 - **Feedback vs. crosstalk — two distinct knobs doing two distinct jobs**
-  - Feedback re-feeds the delayed signal into itself below unity gain so repeats naturally diminish rather than run away
+  - Feedback re-feeds the delayed signal into itself below unity gain so repeats naturally diminish rather than run away.
   - Crosstalk bleeds the left channel's delay into the right (and vice versa), a widening move via mild phase cancellation that also emulates a common analog tape-delay hardware defect.
   - [[Echo]]'s Feedback (⑤) is the direct owned match; Echo has no dedicated crosstalk knob, but its Ping Pong/Mid-Side Channel Mode (①) is the closest owned equivalent for that cross-channel bleed character.
   - → [[Echo]], [[Stereo Field]] — Sage Audio, [Delay Masterclass](https://www.youtube.com/watch?v=wjzowK7iurc)
 - **Delay as a compositional instrument: an extra snare hit, or a time-based arpeggiator**
-  - a delay tap on a snare that's strong/loud enough reads as an additional snare hit, changing the perceived pattern rather than just adding space (the same logic applies to any source)
+  - A delay tap on a snare that's strong/loud enough reads as an additional snare hit, changing the perceived pattern rather than just adding space (the same logic applies to any source).
   - Stacking multiple delays and adding frequency-based modulation (vibrato) to the repeats can turn a delay chain into an improvised arpeggiator, generating new pitched, rhythmic content from a single input rather than plain echoes.
   - → [[Modulation]], [[Rhythm and Groove]] — Sage Audio, [Delay Masterclass](https://www.youtube.com/watch?v=wjzowK7iurc)
 - **Creative temporal mid/side: run a genuinely different delay type on the mid image than on the side, not just the same send at a different level.**
   - Worked example: a different delay/reverb on drum overheads' mid vs. side, giving the sides their own distinct stereo imaging separate from the center.
   - → [[Reverb]], [[Width and Stereo]] — Sage Audio, [Mid Side Masterclass](https://www.youtube.com/watch?v=SHxih1xc5yM)
 - **Live-performed dub mixing: a self-feeding echo return, faders ridden in real time, bass left dry**
-  - The genre's defining move: a 100%-wet Echo return with its OWN send routed back into itself, so raising the return track's fader both increases the echo's volume AND feeds more signal into its own delay line
-  - a single fader ride builds a runaway self-reinforcing echo live.
+  - The genre's defining move: a 100%-wet Echo return with its OWN send routed back into itself, so raising the return track's fader both increases the echo's volume AND feeds more signal into its own delay line.
+  - A single fader ride builds a runaway self-reinforcing echo live.
   - Everything except the bass gets sent to it; low Feedback keeps a normal throw to a single repeat.
   - Full recipe on → [[Echo]]
-  - — You Suck at Producing, [Dub Mixing Techniques (Scientist, Prince Fatty)](https://www.youtube.com/watch?v=FjUPE1DH37s)
+  - *Source:* You Suck at Producing, [Dub Mixing Techniques (Scientist, Prince Fatty)](https://www.youtube.com/watch?v=FjUPE1DH37s)
 - **A dub-style echo on only occasional snare hits, for a "Rastafari" character**
   - Rather than a delay running across the whole drum bus, throw a dub-flavored echo onto select snare hits only (not every hit) — the sparse, occasional placement itself is what reads as classic dub/reggae flavor rather than a generic delay throw.
   - → [[Rhythm and Groove]] — You Suck at Producing (Underbelly), [Ableton Tricks I Learned From Remixing Mr. Bill](https://www.youtube.com/watch?v=xk8HsgS9Gbc)
 - **Isolated delay-return channel = word-targeted echoes and a separate FX target**
-  - Put delay on its own return channel with dry removed (100% wet) so that channel carries only echo, then automate the *send* level from the source instead of running delay on the source directly
+  - Put delay on its own return channel with dry removed (100% wet) so that channel carries only echo, then automate the *send* level from the source instead of running delay on the source directly.
   - This delays exactly one word/hit in a phrase rather than the whole line, and the same automated send drives rhythmical effects, not just word-targeting.
   - Because the channel is echo-only, it's also a separate processing target: run its own stereo width, pitch shift, or a slow LFO/vibrato + fast filter to "morph" the echo into a gnarly, degrading character distinct from the dry source.
   - Key knobs: tempo-synced delay time and feedback.
   - → [[Automation]] — Synthet, [this delay trick is essential..](https://www.youtube.com/watch?v=JNkOyAfJRb8) · [every trick to EAR CANDY](https://www.youtube.com/watch?v=MqqKtwdHAGw)
 - **A full-lineup delay tour — every Ableton delay device is a distinct sound-design engine, not just an echo variant**
-  - Run in sequence on one source: stock **[[Delay]]** (Re-Pitch-mode modulation "itching," feedback pinned to either extreme for a clean jump-around effect), **[[Grain Delay]]** (layered XY-automation passes), **[[Spectral Time]]** (Tilt-automation space-laser sweeps, Freeze in ms mode), **[[Echo]]** (Noisy character, envelope-follower-driven reverb Decay), **[[Shifter]]** (Window-shaped texture, feedback-gated pitch climb), **[[Phaser-Flanger]]** (envelope-follower auto-modulation), **[[Beat Repeat]]** (Mix/Insert/Gate output modes), plus three previously-undocumented devices
+  - Run in sequence on one source: stock **[[Delay]]** (Re-Pitch-mode modulation "itching," feedback pinned to either extreme for a clean jump-around effect), **[[Grain Delay]]** (layered XY-automation passes), **[[Spectral Time]]** (Tilt-automation space-laser sweeps, Freeze in ms mode), **[[Echo]]** (Noisy character, envelope-follower-driven reverb Decay), **[[Shifter]]** (Window-shaped texture, feedback-gated pitch climb), **[[Phaser-Flanger]]** (envelope-follower auto-modulation), **[[Beat Repeat]]** (Mix/Insert/Gate output modes), plus three previously-undocumented devices.
   - **[[Pitch Hack]]** and **[[Gated Delay]]** (Creative Extensions pack, free), **[[Filter Delay]]** (independent L/R/center delay lines), **[[Vector Delay]]** (Inspired by Nature pack, physics-style XY modulation), and **[[Pitch Loop 89]]** (per-ear pitch-delay + vibrato).
   - Two default homes once a chain is dialed in: chop it for a transition into the next hit, or leave it running as background "texture mode."
   - → [[Ambient Texture and Field Recording]] — dnksaus, [Ableton Delay Sound Design](https://www.youtube.com/watch?v=DCIEayyv1bk)
@@ -282,7 +284,7 @@ Repeats — for depth, rhythmic interest, width, and dramatic tape/feedback thro
   - A genuinely different mechanism from a normal echo.
   - → [[Spectral Time]] — dnksaus, [The Underrated Spectral Stock Plugins in Ableton](https://www.youtube.com/watch?v=AoYHYsrnjYo)
 - **Treat a delay as a "time machine," not just an echo**
-  - With feedback down and dry/wet up, a delay is really a rolling record buffer
+  - With feedback down and dry/wet up, a delay is really a rolling record buffer.
   - Scrubbing its time knob jumps to any point in the recent past (a bar back in sync mode, several seconds in free/time mode).
   - Three behaviors for handling that jump: Repitch (pitch-bends to catch up, tape-throw character), Fade (clean crossfade, a "scrubbing" effect), Jump (hard cut, glitchy).
   - → [[Echo]] — dnksaus, [delay just became an AUTO SLICER](https://www.youtube.com/watch?v=zAjmcohzIwc)
@@ -292,8 +294,8 @@ Repeats — for depth, rhythmic interest, width, and dramatic tape/feedback thro
 - **Design your delays — modulate the tail**
   - "I really like to design my delays so they're not just whatever; they have some modulation to them": automate reverb wet (or filter/width) rising across the delay tail so echoes bloom as they decay
   - Put the movement plugin AFTER the delay so only the trail warbles.
-  - Owned: [[EchoBoy]] wobble/modulation section, [[Timeless 3]] mod matrix, [[ValhallaDelay]] era modes
-  - — Lophiile, [Alina Baraz Beat Breakdown](https://www.youtube.com/watch?v=mdfdbKBmY_A)
+  - Owned: [[EchoBoy]] wobble/modulation section, [[Timeless 3]] mod matrix, [[ValhallaDelay]] era modes.
+  - *Source:* Lophiile, [Alina Baraz Beat Breakdown](https://www.youtube.com/watch?v=mdfdbKBmY_A)
 - **Sample delay instead of nudging hats off-grid** — he used to drag hi-hat audio off the grid for feel; now a simple sample-delay on the track does the humanize without wrecking editability — Lophiile, [Paradise breakdown](https://www.youtube.com/watch?v=L968H6x2sBY)
 - **An 80s short slapback (~80–120 ms) on *every* vocal** — Howard's habit; a tiny slap adds size/vibe without reading as an obvious echo. Pair with echo-boy automated to fill only the gaps between phrases. → [[Automation]] — Disclosure, [Watch Your Step](https://youtu.be/5l2j2U9585c)
 - **Delay a bass only on its *top end*, never the lows** — feeding sub/low frequencies into a delay "sounds mental" (smears the mud); high-pass into the delay so only the upper harmonics repeat. → [[BASS Slot]] — Disclosure, [F For You](https://youtu.be/z8oFLozPtbg)

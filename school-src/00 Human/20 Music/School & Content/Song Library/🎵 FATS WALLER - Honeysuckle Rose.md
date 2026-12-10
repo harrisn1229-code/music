@@ -50,8 +50,14 @@ In F: **I7 – IV – II7 – V7**, two bars each. Learn Jazz Standards states o
 
 ## For bass
 
-- **The A section is the hard part, not the bridge.** Only two roots — G and C — across four bars. There is no root motion to lean on, so the line has to generate its own interest through approach notes and chromatics. Good tune for exactly that problem. → [[Chromatic Bass Lines]]
-- **Bridge root motion breaks once:** `F → B♭` (down a 5th), then **`B♭ → G` (down a m3 — the hinge)**, then `G → C → F` (fifths home). That third-drop is the fingerprint of this bridge, and the thing that distinguishes it by ear from the rhythm-changes release, which is an unbroken fifths chain.
+- **The A section is the hard part, not the bridge.**
+  - Only two roots — G and C — across four bars.
+  - There is no root motion to lean on, so the line has to generate its own interest through approach notes and chromatics.
+  - Good tune for exactly that problem.
+  - → [[Chromatic Bass Lines]]
+- **Bridge root motion breaks once:**
+  - `F → B♭` (down a 5th), then **`B♭ → G` (down a m3 — the hinge)**, then `G → C → F` (fifths home).
+  - That third-drop is the fingerprint of this bridge, and the thing that distinguishes it by ear from the rhythm-changes release, which is an unbroken fifths chain.
 - **Oscar Pettiford** on Thelonious Monk's version is the cited bass reference — his line mirrors Monk's left-hand Gm7/C7 and transposes it up a minor third. *(Single-sourced, Reverb "Bass Walk of the Week.")*
 
 ## Related repertoire

@@ -12,13 +12,18 @@ swept: 2026-08-01
 
 # Writing for Voice (Text Setting)
 
-Part of [[Music Theory]]. Setting words to music — distinct from [[Vocal Harmony]], which is about choosing intervals for harmony *parts*; this page is about fitting a melody to lyric text in the first place.
+- Part of [[Music Theory]].
+- Setting words to music — distinct from [[Vocal Harmony]], which is about choosing intervals for harmony *parts*
+- This page is about fitting a melody to lyric text in the first place.
 
 ## Scansion
-**Scansion** = identifying accented vs. unaccented syllables in the text *before* writing melody. It's usually easier to write words first, then set them to music — but some great songs came from music and lyrics together, or even music first, so don't treat the order as a hard rule.
+- **Scansion** = identifying accented vs. unaccented syllables in the text *before* writing melody.
+- It's usually easier to write words first, then set them to music
+- But some great songs came from music and lyrics together, or even music first, so don't treat the order as a hard rule.
 
 - Long notes and downbeats are for **accented** syllables.
-- A rhythm that matches scansion exactly can still feel dull — adding rhythmic variety (an unaccented syllable landing on a long note, a rest for a breath — singers love to breathe) keeps it interesting without breaking the underlying scansion.
+- A rhythm that matches scansion exactly can still feel dull
+  - Adding rhythmic variety (an unaccented syllable landing on a long note, a rest for a breath — singers love to breathe) keeps it interesting without breaking the underlying scansion.
 
 ## Melody
 - Good vocal melodies are **predominantly stepwise**, with occasional leaps — especially leaping *into* an accented syllable.
@@ -42,4 +47,6 @@ Part of [[Music Theory]]. Setting words to music — distinct from [[Vocal Harmo
 
 ## From videos
 
-- **Scansion-first text setting, melisma/word-extension notation, and accompaniment "room to breathe" rules** — full breakdown above. → [[Vocal Harmony]] — Toby W. Rush, [[Music Theory for Musicians and Normal People - Enrichment|Music Theory for Musicians and Normal People]], p.62
+- **Scansion-first text setting, melisma/word-extension notation, and accompaniment "room to breathe" rules**
+  - Full breakdown above.
+  - → [[Vocal Harmony]] — Toby W. Rush, [[Music Theory for Musicians and Normal People - Enrichment|Music Theory for Musicians and Normal People]], p.62

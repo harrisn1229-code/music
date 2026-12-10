@@ -23,9 +23,14 @@ briefed: backlog
   - Whisper transcript (no captions) — high confidence.
 
 ## Techniques
-- **Speed-up sampling** — the "bubbly" chorus synth and most of the track are slow R&B/license-free samples **sped up hard** (an 87 BPM part running at 136 BPM); the flutter/character comes *from* the speed-up. Everything is **pitched to match the key** with a key-match sampler (ADSR Sample / Splice Bridge). → new [[Sampling and Sound Selection]] note; [[TEXTURE Slot]] / [[BED Slot]].
+- **Speed-up sampling** — the "bubbly" chorus synth and most of the track are slow R&B/license-free samples **sped up hard** (an 87 BPM part running at 136 BPM)
+  - The flutter/character comes *from* the speed-up. Everything is **pitched to match the key** with a key-match sampler (ADSR Sample / Splice Bridge). → new [[Sampling and Sound Selection]] note; [[TEXTURE Slot]] / [[BED Slot]].
 - **Evocative, not literal, sound selection** — "underwater" is built from *sounds* (ancient flute, reverse vocal, plucks, a distorted reverse-reverb pad) with **no water SFX at all**; pick sounds for the feeling, not the label. Hours spent auditioning "what sits with the bubbly vibe without covering it." → [[Sampling and Sound Selection]], [[Sound Palette]].
-- **Where to get samples (community > trawling):** trade packs with people on Discord (more interesting than YouTube wormholes); sample **movies via PlayPhrase.me** (type a phrase → clips of people saying it); keep your ears open in real life ("When a Fire Starts to Burn" was found by accident); get a **great singer to improvise oohs/ahs over your chords** and sample that (Lianne La Havas → "Simulation"); use **top-loops not full loops** and **play your own drums in** — drums are the most revealing of a stock loop. → [[Sampling and Sound Selection]].
+- **Where to get samples (community > trawling):** trade packs with people on Discord (more interesting than YouTube wormholes); sample **movies via PlayPhrase.me** (type a phrase → clips of people saying it); keep your ears open in real life ("When a Fire Starts to Burn" was found by accident)
+  - Get a **great singer to improvise oohs/ahs over your chords** and sample that (Lianne La Havas → "Simulation")
+  - Use **top-loops not full loops** and **play your own drums in**
+  - Drums are the most revealing of a stock loop.
+  - → [[Sampling and Sound Selection]].
 - **Double-sidechain bass** — the sawtooth [[Repro-1]] bass gets **two** sidechains off the kick: one grabbing the **whole volume gently (~3–4 dB)** and a second, aggressive **[[Pro-MB]] grabbing only the lows (~12 dB)** so the sub ducks hard while the mid detail stays. → [[Sidechaining]], [[Multiband Compression]], [[BASS Slot]] / [[SUB Slot]], [[3 Bass Bus|Bass Bus]].
 - **OTT to tighten a wide bass's mono center** — the synth bass has lots of default chorus/sides, so a touch of [[OTT]] (upward — "keeps the quiet parts loud, a push not a squash") makes the **mono** low end punchier. → [[Multiband Compression]], [[Stereo Field]].
 - **MS-20 → 303 acid trick** *(with settings)* — to fake a 303 out of the Korg MS-20: an **aggressive resonant filter (~+20 dB) sweeping**, fed into a distortion unit ([[Decapitator]]) driven **hard so the resonant peak drives the distortion**, not the whole sound.

@@ -40,7 +40,9 @@ enrich_checked: 2026-08-26
 - **Close** — `IV – iv (borrowed) – I/iii – V7 – ii – V7 – I`, with a genuine **ii–V–I (Dm7 – G7 – C6)** in the final phrase.
 - The opening 1–6–2 and the closing ii–V–I are why this page is tagged `progressions: [ii-V-I, turnaround]`.
 
-The **opening phrase's harmonization below (Borton's actual arrangement)** voices bar 4 as **F major13** rather than the Real Book's plain Dm7 — not a different chord, just a different bass/root choice: **Dm7 and F6 share every pitch** (D-F-A-C = the same four notes read from either root), the identical relative-major/relative-minor overlap already logged on this vault's [[🎵 ANTÔNIO CARLOS JOBIM - The Girl from Ipanema]] page. → [[Chord Naming by Context]]
+- The **opening phrase's harmonization below (Borton's actual arrangement)** voices bar 4 as **F major13** rather than the Real Book's plain Dm7
+- Not a different chord, just a different bass/root choice: **Dm7 and F6 share every pitch** (D-F-A-C = the same four notes read from either root), the identical relative-major/relative-minor overlap already logged on this vault's [[🎵 ANTÔNIO CARLOS JOBIM - The Girl from Ipanema]] page.
+- → [[Chord Naming by Context]]
 
 ## Opening phrase — as harmonized
 

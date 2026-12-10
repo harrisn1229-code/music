@@ -19,7 +19,8 @@ briefed: backlog
 
 ## Synopsis
 
-- Jared Borowski (Sound Guitar Lessons With Jared) gives **delayed resolution** its own dedicated, systematic treatment — the exact device his [[Georgia on My Mind Chords (Guitar Lesson) - Easiest way to play the REAL chords|Georgia on My Mind chords lesson]] pointed to but didn't teach ("references a separate video of his on the theory of delayed resolution — not yet in the vault" — this is that video).
+- Jared Borowski (Sound Guitar Lessons With Jared) gives **delayed resolution** its own dedicated, systematic treatment
+  - The exact device his [[Georgia on My Mind Chords (Guitar Lesson) - Easiest way to play the REAL chords|Georgia on My Mind chords lesson]] pointed to but didn't teach ("references a separate video of his on the theory of delayed resolution — not yet in the vault" — this is that video).
   - Defined directly: instead of resolving to the expected tonic chord at the end of a progression, substitute an unexpected chord that still contains the melody's tonic note, leaving the tension hanging longer before finally arriving home.
   - The whole lesson works one fixed setup — a ii–V–I in C major with the melody landing on the tonic note **C** — and reharmonizes that final C ten different ways by treating it as a different chord tone (root, 3rd, 5th, 7th, ♭7, 9th) each time, both as single substitute chords and as full delaying progressions, closing with a bonus tip on applying the same idea to single-note lead lines rather than full harmony.
   - Highly concrete and example-driven — exact chord names and voicing logic throughout, not vague theory-speak — a strong direct feed for [[Reharmonization]] technique #1 (Change the chord's function under a held note), which this video expands into a fully worked-out, named device.

@@ -30,7 +30,9 @@ tags: [yt-note, music, production, reverb, space]
 - **Pre-delay is a clarity knob, not just a distance knob** — pushing Pre-Delay to 250 ms creates an audible gap between the dry note's attack and the first reflection, giving the source time to "breathe" before the room arrives; without pre-delay, the reverb can start covering the transient/consonant detail of the note the instant it's struck. → [[Reverb]] (Ableton), [[Depth and Space]]
 - **Freeze turns the diffuse tail into a sustain-forever pad** — the Freeze button on the Diffusion Network locks the current tail so it rings indefinitely instead of decaying, an instant way to turn any note into an ambient hold. → [[Reverb]] (Ableton)
 - **The core workflow rule: reverb belongs on a return, Dry/Wet at 100%, controlled by the send knob** — running Dry/Wet high directly on the source track "cannibalizes" the dry signal, replacing it with the wet reverb instead of adding on top of it.
-  - Put the reverb on a return track instead, set its own Dry/Wet to 100% (pure wet), and dial how much of it any given track hears via that track's send knob to the return — this also means multiple tracks can share exactly one reverb instance/space for a cohesive room, rather than each getting its own separate reverb. → [[Reverb]] (Ableton), [[Depth and Space]]
+  - Put the reverb on a return track instead, set its own Dry/Wet to 100% (pure wet), and dial how much of it any given track hears via that track's send knob to the return
+    - This also means multiple tracks can share exactly one reverb instance/space for a cohesive room, rather than each getting its own separate reverb.
+    - → [[Reverb]] (Ableton), [[Depth and Space]]
 
 ## Routed to
 - [[Reverb]] (Ableton) — added a Techniques bullet covering the Early Reflections/Diffusion Network structure, pre-delay-for-clarity, Freeze-as-pad, and the send/return workflow habit

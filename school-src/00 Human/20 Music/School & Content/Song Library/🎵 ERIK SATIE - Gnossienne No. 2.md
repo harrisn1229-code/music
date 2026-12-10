@@ -35,7 +35,8 @@ swept: 2026-07-19
 **Key:** F minor (modal — Dorian/Phrygian color, no bar lines)
 
 **Core:** Fm – Cm – Fm … B♭m
-→ **i – v – i … iv** — like its sister No. 1, it circles a tiny set of chords (Fm, Cm, B♭m) over a steady left hand, with major-mode (Dorian) inflections giving the archaic, hypnotic shimmer. A touch more rhythmically marked than No. 1.
+- → **i – v – i … iv** — like its sister No. 1, it circles a tiny set of chords (Fm, Cm, B♭m) over a steady left hand, with major-mode (Dorian) inflections giving the archaic, hypnotic shimmer.
+- A touch more rhythmically marked than No. 1.
 
 > Modal and static by design. From your sheet: `Songs/Files/Erick Satie - Gnossiennes.pdf`; harmony cross-checked online.
 

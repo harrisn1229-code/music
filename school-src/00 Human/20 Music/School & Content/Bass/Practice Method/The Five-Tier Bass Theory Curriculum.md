@@ -68,7 +68,9 @@ BassBuzz's answer to "how much theory do I need for bass?" — match the theory 
   - Counter-caveat: famous musicians who can't read "usually got famous playing with one band". Reading is about flexibility across many projects.
   - **Lee Sklar** (session legend, *Music Radar* interview): *"You have to be able to read on many levels, Nashville number charts, chord charts, notated music and so on."*
   - → [[Reading Bass Clef]] § *From videos*, [[Sight Reading]].
-- **Circle of fifths — downgraded on purpose.** Theory-book authors call it "the Rosetta Stone of music theory"; the video disagrees: *"for the modern musician, the circle of fifths is like, kind of useful for memorizing key signatures, but it's not the frigging Rosetta Stone. It's just a map of how different keys are related."*
+- **Circle of fifths — downgraded on purpose.**
+  - Theory-book authors call it "the Rosetta Stone of music theory"
+  - The video disagrees: *"for the modern musician, the circle of fifths is like, kind of useful for memorizing key signatures, but it's not the frigging Rosetta Stone. It's just a map of how different keys are related."*
   - Advice (from a speaker with undergrad theory and 15 years teaching): **"if you want to be a working pro, skip the circle and work on your groove."**
   - → [[Circle of Fifths]] § *From videos*.
 
@@ -111,12 +113,27 @@ The video's real payoff is learning to **recognize which tier a piece of theory 
 ## Related
 
 - [[Goal-Tiered Practice and the Self-Taught Bass Commandments]] — the general goal-ladder and practice-design framework this note sits inside.
-- [[The BassBuzz 55-Step Bass Learning Roadmap]] — a sibling BassBuzz five-level framework ordered by *sequence* (Level 0 → 5, the order to learn everything), where this note is ordered by *goal* (how much theory a player needs). Different axis, overlapping material; cross-check both when scoping what to learn.
+- [[The BassBuzz 55-Step Bass Learning Roadmap]] — a sibling BassBuzz five-level framework ordered by *sequence* (Level 0 → 5, the order to learn everything), where this note is ordered by *goal* (how much theory a player needs).
+  - Different axis, overlapping material; cross-check both when scoping what to learn.
 - [[Music Theory for Bass]] — BassBuzz's companion "what it is" survey video; this note is the "how much and when".
-- [[Bass Fretboard Note Memorization System]] · [[Bass Scale Shapes — Major, Minor, Pentatonic & Blues]] · [[Scales]] · [[Circle of Fifths]] · [[Reading Bass Clef]] · [[Sight Reading]] · [[Chord Progressions]] · [[Intervals]] · [[Diatonic Modes]] · [[Scale Modes Reference]] · [[Blues Scales and Blue Notes]] · [[Theory Index]]
+- [[Bass Fretboard Note Memorization System]]
+- [[Bass Scale Shapes — Major, Minor, Pentatonic & Blues]]
+- [[Scales]]
+- [[Circle of Fifths]]
+- [[Reading Bass Clef]]
+- [[Sight Reading]]
+- [[Chord Progressions]]
+- [[Intervals]]
+- [[Diatonic Modes]]
+- [[Scale Modes Reference]]
+- [[Blues Scales and Blue Notes]]
+- [[Theory Index]]
 - [[The 10 Rules of Bass Playing (That Pros Break)]] — the Billy Sheehan ear-driven exception, above.
 
 ## From videos
 
-- **A sixth data point — Billy Sheehan's ear-driven exception, full detail above.** → BassBuzz, [[The 10 Rules of Bass Playing (That Pros Break)]]
-- **Full five-level theory-by-goal framework above** — the bedroom player / casual jammer / bar band bassist / working pro / extreme jazz-fusion shredder ladder, per-tier theory checklists, the Lee Sklar reading quote, the circle-of-fifths downgrade, and the "will this get me closer to my goal?" filter. — BassBuzz, [[Music theory you actually need, none of the sh*t you don't]]
+- **A sixth data point — Billy Sheehan's ear-driven exception, full detail above.**
+  - → BassBuzz, [[The 10 Rules of Bass Playing (That Pros Break)]]
+- **Full five-level theory-by-goal framework above**
+  - The bedroom player / casual jammer / bar band bassist / working pro / extreme jazz-fusion shredder ladder, per-tier theory checklists, the Lee Sklar reading quote, the circle-of-fifths downgrade, and the "will this get me closer to my goal?" filter.
+  - BassBuzz, [[Music theory you actually need, none of the sh*t you don't]]

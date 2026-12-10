@@ -42,6 +42,6 @@ tags: [chain, drums, group]
 - **"Always overdrive your shakers — ALWAYS"** — chasing the 7-inch-record breakup: distortion on shakers/cabasa as a rule, not a choice — Disclosure, [Prince Edit stream](https://youtu.be/hOvLf9nX500) → [[Saturation and Distortion]]
 - **Pan and de-grid the extras** — hat rolls/open hats/percussion off-center and swung/off-grid; the core hat can stay center but the ornaments shouldn't stack on it — Kenny Beats, [Trap Drums More Interesting](https://youtu.be/fo-E8dY81Nw) → [[Width and Stereo]]
 - **909 hat volume-envelope hold trick — one sample, two lengths.**
-  - Pull the volume envelope's hold stage all the way up: hold the key down and the hat sustains for as long as you hold it, release early and it stays short
+  - Pull the volume envelope's hold stage all the way up: hold the key down and the hat sustains for as long as you hold it, release early and it stays short.
   - One key gives you both a long and a short hat, no second sample needed.
-  - — Disclosure (Sol State), [How Disclosure Makes A Remix/Edit](https://www.youtube.com/watch?v=jS9rs9y3kFs)
+  - *Source:* Disclosure (Sol State), [How Disclosure Makes A Remix/Edit](https://www.youtube.com/watch?v=jS9rs9y3kFs)

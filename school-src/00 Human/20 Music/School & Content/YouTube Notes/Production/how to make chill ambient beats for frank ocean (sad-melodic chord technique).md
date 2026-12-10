@@ -41,7 +41,9 @@ briefed: backlog
   - Unowned — see [[Plugin Wishlist]] (already tracked from other loner builds). → [[Sound Selection Guide]]
 
 ### Flute — Kontakt "Ventus Ethnic Winds" (ocarina), 4-stage FX chain
-- **A whole written counter-melody trimmed down to one closing run, once the chord progression it inspired was already locked in.** The flute originally carried the full counter-melody the chords were built around, but most of it got cut, leaving only a short run at the end — the counter-melody's job (giving the chords direction) was already done by the time it was written, so the majority of it wasn't needed as an audible part. → [[Melody Writing]], [[Kontakt 7]]
+- **A whole written counter-melody trimmed down to one closing run, once the chord progression it inspired was already locked in.** The flute originally carried the full counter-melody the chords were built around, but most of it got cut, leaving only a short run at the end
+  - The counter-melody's job (giving the chords direction) was already done by the time it was written, so the majority of it wasn't needed as an audible part.
+  - → [[Melody Writing]], [[Kontakt 7]]
 - **4-stage effects chain built specifically to make a soft ocarina flute "sound completely different": Reversed Rhythm reverb (textured) → medium vintage verb → half-time Cassette on the Crushed preset → EQ (cut low + some mids) → Portal's "Dreamy Music Box" preset at ~50% dry/wet.**
   - The Cassette Crushed preset on a soft source is called a repeat favorite: "I love to put this on these types of sound — when you have a soft sound and you add this to it, it gives a nice little bit of crunch to it without doing too much and sounding too weird." → [[Kontakt 7]], [[ValhallaVintageVerb]], [[Cassette]], [[Portal]], [[EQ]], [[Reverb]]
 

@@ -41,7 +41,9 @@ briefed: backlog
 ### 808s and bass sounds
 - **808 slide workflow (audio 808s):** pitch the sample to the right note FIRST with warp *off* (clean stretch), then enable warp in **Tones** mode ("best for bass"), open the clip **transposition envelope**, and draw slides directly — way easier than MIDI slides. → [[1 Digital Bass Track|Digital Bass Track]], [[SUB Slot]]
 - **Tune 808s up high, then bring them back down** — pitch the 808 up an octave+ to actually *hear* the note center, tune it there, then drop it back; never guess at the note while it's sub-low. → [[Kick Design]], [[SUB Slot]]
-- **Real-bass VSTs he reaches for:** NI **Scarbee Rickenbacker (Pure Neck DI)** — "one of the best bass VSTs" (in Komplete → [[Kontakt 7]]); NI Motown bass; **Trilian** is his main now; Diva is good-sounding but pricey/CPU-heavy for what it is. Chain on his preset: Ableton [[Saturator]] "A Bit Warmer" preset → compressor (old preset, barely doing anything) → **Ampeg amp sim** for realism. → [[Sound Selection Guide]], [[BASS Slot]]
+- **Real-bass VSTs he reaches for:** NI **Scarbee Rickenbacker (Pure Neck DI)** — "one of the best bass VSTs" (in Komplete → [[Kontakt 7]]); NI Motown bass; **Trilian** is his main now
+  - Diva is good-sounding but pricey/CPU-heavy for what it is. Chain on his preset: Ableton [[Saturator]] "A Bit Warmer" preset → compressor (old preset, barely doing anything) → **Ampeg amp sim** for realism.
+  - → [[Sound Selection Guide]], [[BASS Slot]]
 - **Sidechain the bass last** — after the line and sound are right, duck it to the kick and call it done. → [[Sidechaining]]
 
 ### Drum shaping (repeated all stream)

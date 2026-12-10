@@ -23,7 +23,9 @@ A complete guide to chord-chart symbol conventions — which abbreviation maps t
 ## What's taught
 
 - **Basic triad symbols**: bare letter (`C`) = major; lowercase `m` or a minus sign (`C-`) = minor (uppercase `M` is ambiguous/risks being read as major); `dim` or `°` = diminished; `aug`, `+`, or `(♯5)` = augmented; `sus4` (or bare `sus`, since sus4 is the default) / `sus2` = suspended triads.
-- **7th chords**: bare `7` = dominant 7 (the word "dominant" is never spelled out); `m7` = minor 7; `maj7`, `M7`, or a triangle (`△7`) = major 7; `mM7` (lowercase-then-uppercase M) = minor-major 7; `dim7`/`°7` = fully diminished 7 (a stack of minor 3rds — its top note reads like a 6th but functions as a diminished 7th); half-diminished 7 = a circle with a slash through it (`ø7`), often written instead as `m7♭5` to avoid the confusing symbol.
+- **7th chords**: bare `7` = dominant 7 (the word "dominant" is never spelled out); `m7` = minor 7; `maj7`, `M7`, or a triangle (`△7`) = major 7; `mM7` (lowercase-then-uppercase M) = minor-major 7
+  - `dim7`/`°7` = fully diminished 7 (a stack of minor 3rds — its top note reads like a 6th but functions as a diminished 7th)
+  - Half-diminished 7 = a circle with a slash through it (`ø7`), often written instead as `m7♭5` to avoid the confusing symbol.
 - **The stacking rule for 9/11/13**: a bare `9`, `11`, or `13` symbol implies **every lower extension is stacked in too** — `C9` actually means C7 with a 9th added (i.e. "C7add9," though nobody writes it that way), `C11` implies the 7th and 9th are present too, `C13` implies 7-9-11 are all present.
   - To get *only* the named extension with nothing else stacked underneath, you must write `add` explicitly (`Cadd11` = just C major plus an 11, no 7th or 9th).
   - `maj9`/`maj11`/`maj13` follow the identical stacking logic but with a major 7 instead of a dominant 7 as the stacked base — same for `m9`/`m11`/`m13` with a minor triad.

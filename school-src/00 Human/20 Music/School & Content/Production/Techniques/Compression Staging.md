@@ -36,7 +36,7 @@ swept: 2026-07-19
 
 ## From videos
 - **Record a full, real drum performance, then use a transient shaper to strip it down to top-end energy only, so a "real player" texture sits under programmed drums without fighting them for low end.**
-  - Joy Anonymous tracked a full live drum take from a session drummer, then ran it through a fast transient shaper (LHI Audio ST4B) to cut the low end and shift/phase the remaining transients for a slightly "alien" character
+  - Joy Anonymous tracked a full live drum take from a session drummer, then ran it through a fast transient shaper (LHI Audio ST4B) to cut the low end and shift/phase the remaining transients for a slightly "alien" character.
   - The goal was to keep the audible feel of a real player's energy and fills without the recording competing with the main programmed kit for low-frequency space.
   - The drummer approved once he heard the intent: "you might not even need my drums here" / "I like hearing your energy in there."
   - → [[Layering and Stacking]] — Joy Anonymous (Tape Notes), [[TN 186 Joy Anonymous - Full Video Episode]]
@@ -47,26 +47,26 @@ swept: 2026-07-19
   - → [[EQ]], [[1 Main Vocal Track]] — Overmono (Tape Notes), [[TN 187 Overmono - Full Video Episode]]
 - **Layer several LIGHT limiters with different characters instead of one limiter doing all the work — each stage catches only 1-2dB, but the different attack/release/algorithm per stage adds up to more level without one obvious "sound."**
   - Overmono's default mastering chain runs four limiters in series (a punchy bus processor → an EQ+comp-flavored limiter → a "smeary" limiter used very lightly since it can "ruin music really quickly" → a final transparent-mode limiter), each doing 1-2dB rather than one limiter pulling 6dB+.
-  - The logic: a single heavy limiter with one attack/release setting either acts like a clipper (fast) or squashes transients hard (slow)
+  - The logic: a single heavy limiter with one attack/release setting either acts like a clipper (fast) or squashes transients hard (slow).
   - Layering lets you get a little of several different characters instead of committing to one.
   - → [[Master Chain]], [[Limiting]] — Overmono (Tape Notes), [[TN 187 Overmono - Full Video Episode]]
 - **Four stackable drum-bus compression techniques: standard glue, parallel, emphasis/de-emphasis, and harmonic-placement.**
   - Standard: attack slow enough to preserve drum transients, **release above ~20 ms** to avoid low-frequency distortion, **3-6 dB of gain reduction** as a subtle-glue guideline.
   - Parallel: a UNITY-gain send (not an output change) off the drum bus to a separate aux, heavily compressed with makeup gain while keeping the same longer-attack/shorter-release philosophy, blended back in via fader to pull up masked low-level detail (snare buzz, stick rattle) without flattening the main bus's transients.
   - Emphasis/de-emphasis (a single-band-compressor workaround for multiband-style frequency-selective compression, borrowed from vinyl mastering): EQ BEFORE the compressor attenuates a range you want left uncompressed (e.g. dip the kick's low end), letting the compressor bear down harder on everything else, then an equal-and-opposite BOOST after the compressor restores tonal balance.
-  - Harmonic distortion placed BEFORE compression gets compressed along with the signal (more prevalent, especially with makeup gain or parallel compression)
-  - Placed AFTER, it's generated off the now-controlled uniform signal instead
+  - Harmonic distortion placed BEFORE compression gets compressed along with the signal (more prevalent, especially with makeup gain or parallel compression).
+  - Placed AFTER, it's generated off the now-controlled uniform signal instead.
   - Both at once is the most intense option, reserved for drums that need to cut aggressively.
   - → [[Parallel Processing]], [[Multiband Compression]], [[Saturation and Distortion]], [[2 Drums Group]] — Sage Audio, [4 Ways to Use Drum Bus Compression](https://www.youtube.com/watch?v=eY-vIUZzA4s)
 - **A small pre-compressor EQ boost gets amplified twice — once by the compressor's own gain-hungry reaction, once by makeup gain — so use it deliberately, not just for tone.**
-  - Boosting a range slightly before it hits a compressor makes the compressor work a bit harder on that range specifically
+  - Boosting a range slightly before it hits a compressor makes the compressor work a bit harder on that range specifically.
   - Makeup gain afterward then lifts the whole signal including that already-emphasized range further, which can read as a subtly more "processed"/pushed character on that band versus a flat pre-compressor EQ.
   - Useful as a staging tool: decide what you want the compressor emphasizing before it ever sees the signal, rather than only correcting after the fact.
   - → [[EQ]] — Sage Audio, [This Makes Equalizing Vocals A Lot Easier](https://www.youtube.com/watch?v=dM8TyAYzpxs)
 - **Peak level is usually driven by transients, RMS (average loudness) by tonal content — compression's real job is to close that gap by trading transient headroom for overall level.**
   - Most unmixed recordings arrive with peak too high relative to RMS, causing temporal masking (a loud transient covers what follows it).
   - Peak-compressing the transient content frees the headroom needed to raise overall level, lifting RMS-driving tonal content and reducing that masking — worked example: compress an acoustic guitar's transients specifically to gain the headroom to bring its sustain up.
-  - **Genre changes how much of this is appropriate:** a well-recorded, well-performed take can already establish much of the target peak/RMS relationship live (see [[Gain Staging]])
+  - **Genre changes how much of this is appropriate:** a well-recorded, well-performed take can already establish much of the target peak/RMS relationship live (see [[Gain Staging]]).
   - In jazz, that dynamic relationship often IS the performance and over-compressing it fights the musicians.
   - In rock, typically just kick/snare drive the peak level while vocal/bass/guitar drive the RMS — so vocal/bass/guitar can usually take heavier compression while kick/snare get compressed more conservatively to retain punch.
   - → [[EQ]] (ADSR framing), [[Gain Staging]], [[Genres Index]] — Sage Audio, [Arrangement and Music Mixing: Understanding the Relationship](https://www.youtube.com/watch?v=_--yEbcNjAs)
@@ -85,8 +85,10 @@ swept: 2026-07-19
   - *(no ratio/threshold given — qualitative)*
   - → [[Bass Design]], [[SUB Slot]] — Mosty (Mix with the Masters), [[Mosty mixing a reggaeton track]]
 - **A UA 33609 stereo bus compressor as a near-automatic, by-instrument-type reach for gluing a strings sub-mix — a third data point for this same unit, this time picked by instrument family rather than by bus role.**
-  - After routing a harmonized string pair through a shared Aux and EQ-carving them apart (see [[Masking and Carving]]), Marcella Araica adds a 33609 to the sub-mix itself: "on the sub-mix of the strings I'm going to put a 33609 because I think that stereo compressor always is wonderful for strings... there's a number of different things that you could use but that's kind of automatic, I'm like, okay, I'm going to go for this." No ratio/threshold/GR given
-  - a stated go-to by *what kind of source* it's gluing (strings), distinct from the drums-vs-music-bus role-based dialing already logged below for the same unit.
+  - After routing a harmonized string pair through a shared Aux and EQ-carving them apart (see [[Masking and Carving]]), Marcella Araica adds a 33609 to the sub-mix itself.
+  - "on the sub-mix of the strings I'm going to put a 33609 because I think that stereo compressor always is wonderful for strings... there's a number of different things that you could use but that's kind of automatic, I'm like, okay, I'm going to go for this."
+  - No ratio, threshold or GR given.
+  - A stated go-to by *what kind of source* it's gluing (strings), distinct from the drums-vs-music-bus role-based dialing already logged below for the same unit.
   - Owned nearest-lane stand-in: [[API-2500]].
   - → [[Masking and Carving]], [[API-2500]], [[Plugin Wishlist]] — Mix with the Masters (Marcella Araica), [[Blending melodies with Marcella Araica]]
 - **The SAME bus compressor dialed to two deliberately different intensities depending on the bus's role — one plugin, two jobs.**
@@ -98,29 +100,39 @@ swept: 2026-07-19
   - *(no ratio/threshold/GR figures given — qualitative)*
   - → [[3 Drums Bus|Drums Bus]], [[3 Inst-Synth Bus|Inst-Synth Bus]], [[Committing and Printing]], [[Plugin Wishlist]] — Mix with the Masters (Marcella Araica), [[Printing stems through analog equipment with Marcella Araica]]
 - **Two named engineer philosophies on why compressors — plural, in combination — do more than any single stage's gain reduction: Michael Brauer treats them as tone machines, Chris Lord-Alge stacks a compressor AFTER a limiter for extra energy.**
-  - Greg Wells: "the best effect on a vocal is the right kind of and the right combination of compressors and how they react to each other." Brauer "uses them to create different colors and different vibes — even if he's not even really engaging the gain reduction in the compressor, he'll just route things through different compressors"
-  - a compressor reached for as a color stage, whether or not it's doing meaningful leveling work (see [[UAD Teletronix LA-2A]], [[UAD UA 1176LN]]).
+  - Greg Wells: "the best effect on a vocal is the right kind of and the right combination of compressors and how they react to each other."
+  - Brauer "uses them to create different colors and different vibes — even if he's not even really engaging the gain reduction in the compressor, he'll just route things through different compressors"
+  - A compressor reached for as a color stage, whether or not it's doing meaningful leveling work (see [[UAD Teletronix LA-2A]], [[UAD UA 1176LN]]).
   - Lord-Alge, per Wells, "will limit something and then compress the limiter after — you know, like, limiting, it's like there's a ceiling, you wouldn't think it could be compressed more, but he wants to hear how that reacts to a compressor, because it sort of adds this other crazy energy to it"
-  - a fourth stage stacked past this note's own 1176→CL 1B→Pro-C 2→LALA→LA-2A→Glue staging model, added specifically for character rather than more control.
+  - A fourth stage stacked past this note's own 1176→CL 1B→Pro-C 2→LALA→LA-2A→Glue staging model, added specifically for character rather than more control.
   - *(secondhand — Wells describing Brauer's and Lord-Alge's approaches; no ratio/threshold/GR values given)*
   - → [[Compression]] (effect), [[UAD Teletronix LA-2A]], [[UAD UA 1176LN]], [[1 Main Vocal Track]] — Greg Wells (Mix with the Masters), [[Bringing vocals out of the speakers with Greg Wells]]
 - **"Every little thing is doing a little thing" — the general philosophy behind staging, stated directly rather than just demonstrated: many plugins, each doing a small, mostly-inaudible-alone move, gradually molding the sound rather than one drastic pass.**
-  - "All these things that I do — when I do multiple plugins like this — every little thing is doing a little thing. Usually, sometimes I might be doing drastic EQ if I need to, but ultimately, sometimes I just like to do things in little stages and just gradually mold it into the mix." Demonstrated across a whole vocal chain (warmth stage, compression, de-ess, several rounds of narrow-Q resonance notching, multiband compression, a low-mid trim, a top-end/air cut)
+  - "All these things that I do — when I do multiple plugins like this — every little thing is doing a little thing. Usually, sometimes I might be doing drastic EQ if I need to, but ultimately, sometimes I just like to do things in little stages and just gradually mold it into the mix."
+  - Demonstrated across a whole vocal chain:
+    - Warmth stage.
+    - Compression.
+    - De-ess.
+    - Several rounds of narrow-Q resonance notching.
+    - Multiband compression.
+    - A low-mid trim.
+    - A top-end/air cut.
   - Each individually subtle enough to A/B in and out, cumulative effect being what actually reads as "mixed." Worth reading as this note's own thesis ("stages beat one big squash") extended past compression alone to a whole chain of different processor types.
   - → [[EQ]] (effect), [[De-essing]], [[Saturation and Distortion]], [[Multiband Compression]], [[1 Main Vocal Track|Main Vocal Track]] — Mix with the Masters (Stuart White), [[Mixing vocals in the box with Stuart White]]
 - **Feed a fast compressor a boosted low end from the EQ just ahead of it, so it reacts to the source's bass response — not just its peaks — then follow with a much slower unit purely as a leveler, for contrast.**
-  - Vocal chain: [[UAD Pultec EQP-1A|Pultec]] (boost ~100 Hz) → [[UAD UA 1176LN|1176]] (fast attack/release — grabs peaks quickly, and grabs the bass response too because the EQ ahead fed it more low end: "you're adding and making a compressor work a bit harder than it actually would do if it didn't have the bottom end in there")
+  - Vocal chain: [[UAD Pultec EQP-1A|Pultec]] (boost ~100 Hz) → [[UAD UA 1176LN|1176]].
+  - The 1176 runs fast attack/release, so it grabs peaks quickly, and grabs the bass response too because the EQ ahead fed it more low end: "you're adding and making a compressor work a bit harder than it actually would do if it didn't have the bottom end in there."
     - → [[UAD Tube-Tech CL 1B mkII|Tube-Tech CL 1B]] (much slower attack/release, run purely to round the voice off consistently).
   - A fast-then-slow stage pair like the classic 1176→LA-2A, but built from two units with genuinely different character, and with an EQ move upstream deliberately shaping what the fast stage reacts to.
   - → [[UAD Pultec EQP-1A]], [[UAD UA 1176LN]], [[UAD Tube-Tech CL 1B mkII]], [[Compression]] (effect), [[BASS Slot]] — Mix with the Masters (Ben Baptie), [[Julian Casablancas' vocal sound with Ben Baptie]]
 - **"Make it longer, not louder" — when a kick can't get any louder against the compressor, extend its sustain instead.**
-  - The ear judges perceived size by *duration it hears the sound*, not just amplitude
+  - The ear judges perceived size by *duration it hears the sound*, not just amplitude.
   - So when a kick needs to "hit a little harder" but pushing more gain into the compressor just distorts the mix, extend the kick's release/decay (a longer tail on the same hit) rather than raising level.
   - Same peak, same processing, but it reads as bigger because the ear hears it for longer.
   - Paired with a reframe of Release as "Weight": once a band's been cut/ducked, restoring it is a release move, not a gain move — see [[Compression]] (effect) for the full recipe.
   - → [[Kick Design]] — Jaycen Joshua (Mix with the Masters), [Mixing Summits with Jaycen Joshua](https://www.youtube.com/watch?v=L6xx7DWKzng)
 - **Drum bus processing kept simple: EQ + Glue Compressor is "so good it's kind of all you need."**
-  - Ableton's stock Glue Compressor alone handles most of the glue work
+  - Ableton's stock Glue Compressor alone handles most of the glue work.
   - If drums need to "smack super hard," blend a parallel-compressed copy back in rather than crushing the drum bus straight — parallel compression is the real lever for punch, not a heavier bus setting.
   - → [[Glue Compressor]], [[Parallel Processing]] — Oliver (Sol State), [IN THE STUDIO WITH OLIVER](https://www.youtube.com/watch?v=FOJ-q8k8has)
 - **Editing IS the first compression stage** — chop all dead space between vocal phrases before compressing: every comp raises the floor of whatever you leave, and uncut room noise across stacked tracks reads as "muddy vocal" — Kenny Beats, [Recording Vocals the Right Way](https://youtu.be/3Nw1d37nluo)

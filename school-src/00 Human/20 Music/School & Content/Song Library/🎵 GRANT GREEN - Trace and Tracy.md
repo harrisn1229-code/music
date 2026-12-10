@@ -47,12 +47,25 @@ music_enriched: true
 
 ## Solo breakdown (Nathan Borton's transcription)
 
-- **Tonic minor — implied 5–1 inside a static chord.** Two phrases from the same line: **D natural → E♭** over the E♭ minor (iv) chord (D is the major 3rd of B♭7, V7 of E♭ minor — an implied 5-1 compressed into two notes), and **A natural → B♭** over the B♭ minor (i) chord (A is the major 3rd of F7, V7 of B♭ minor), the identical device transposed to the other chord. → [[Tonic Minor Soloing]]
-- **A full 5–1 line played straight over a static chord.** A complete phrase outlining **F7 moving to B♭ minor**, played in its entirety over an unmoving B♭m vamp (the V chord isn't actually sounding), with a plain minor phrase tagged onto the end to land back in blues/pentatonic language. → [[Tonic Minor Soloing]]
-- **Color tones over B♭ minor.** Deliberately lands on and emphasizes the **9th (C natural)**, the **natural 13th (G)**, and (named as a further option) the **11th (E♭)** of B♭ minor — chord extensions used as a conscious melodic feature of the tonic-minor and blues lines rather than incidental passing tones. → [[Extended Chords]]
-- **The "dilla rhythm."** A named rhythmic embellishment cell that interrupts a straight eighth-note line to move through scale or arpeggio tones — demonstrated walking down the tonic minor scale, and separately embellishing a **B♭ minor 6 arpeggio**. Part of Green's broader habit in this solo of constantly shifting between eighth notes, quarter notes, and triplets. → [[Dilla Rhythm Ornamentation]]
-- **Blues language, end of chorus 1.** A phrase built from a **small, one-octave blues box** — moved around the neck rather than parked in a single position, the same "many small boxes over the whole neck" idea documented on [[String-Group Pentatonic Bursts]] and [[Diagonal Pentatonic Blues Soloing]]. → [[Blues Lead Phrasing and Touch]]
-- **Blues language, start of chorus 2.** The **blues scale played vertically, up and down the neck** rather than horizontally within one box — milking the high register — and again landing on the **minor 11th** extension (part of the blues scale itself), tying the color-tone habit above directly into blues-scale vocabulary. → [[Blues Lead Phrasing and Touch]], [[Extended Chords]]
+- **Tonic minor — implied 5–1 inside a static chord.**
+  - Two phrases from the same line: **D natural → E♭** over the E♭ minor (iv) chord (D is the major 3rd of B♭7, V7 of E♭ minor — an implied 5-1 compressed into two notes), and **A natural → B♭** over the B♭ minor (i) chord (A is the major 3rd of F7, V7 of B♭ minor), the identical device transposed to the other chord.
+  - → [[Tonic Minor Soloing]]
+- **A full 5–1 line played straight over a static chord.**
+  - A complete phrase outlining **F7 moving to B♭ minor**, played in its entirety over an unmoving B♭m vamp (the V chord isn't actually sounding), with a plain minor phrase tagged onto the end to land back in blues/pentatonic language.
+  - → [[Tonic Minor Soloing]]
+- **Color tones over B♭ minor.**
+  - Deliberately lands on and emphasizes the **9th (C natural)**, the **natural 13th (G)**, and (named as a further option) the **11th (E♭)** of B♭ minor — chord extensions used as a conscious melodic feature of the tonic-minor and blues lines rather than incidental passing tones.
+  - → [[Extended Chords]]
+- **The "dilla rhythm."**
+  - A named rhythmic embellishment cell that interrupts a straight eighth-note line to move through scale or arpeggio tones — demonstrated walking down the tonic minor scale, and separately embellishing a **B♭ minor 6 arpeggio**.
+  - Part of Green's broader habit in this solo of constantly shifting between eighth notes, quarter notes, and triplets.
+  - → [[Dilla Rhythm Ornamentation]]
+- **Blues language, end of chorus 1.**
+  - A phrase built from a **small, one-octave blues box** — moved around the neck rather than parked in a single position, the same "many small boxes over the whole neck" idea documented on [[String-Group Pentatonic Bursts]] and [[Diagonal Pentatonic Blues Soloing]].
+  - → [[Blues Lead Phrasing and Touch]]
+- **Blues language, start of chorus 2.**
+  - The **blues scale played vertically, up and down the neck** rather than horizontally within one box — milking the high register — and again landing on the **minor 11th** extension (part of the blues scale itself), tying the color-tone habit above directly into blues-scale vocabulary.
+  - → [[Blues Lead Phrasing and Touch]], [[Extended Chords]]
 
 ## Steal this
 

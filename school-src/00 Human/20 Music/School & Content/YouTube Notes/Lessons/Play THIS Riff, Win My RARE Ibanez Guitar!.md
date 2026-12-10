@@ -22,7 +22,8 @@ A gear-giveaway contest video built around a single practice riff, presented as 
 
 ## What's taught
 
-- **The riff's four sequential technical demands, in order:** (1) dead-note rhythmic accents switching into a mix of palm-muted and open notes, with quick 16th-note bursts woven in; (2) a note-value transition from eighth-note triplets straight into fast continuous downstrokes — a subdivision-switch demand rather than a picking-technique one; (3) the closing measures are pure tremolo-picking speed/stamina on a fixed note or dyad.
+- **The riff's four sequential technical demands, in order:** (1) dead-note rhythmic accents switching into a mix of palm-muted and open notes, with quick 16th-note bursts woven in; (2) a note-value transition from eighth-note triplets straight into fast continuous downstrokes — a subdivision-switch demand rather than a picking-technique one
+  - (3) the closing measures are pure tremolo-picking speed/stamina on a fixed note or dyad.
 - **Structured as a 10-BPM-per-day play-along ladder from 120 to 220 BPM**, explicitly framed as a multi-day/multi-week progression rather than a single-session drill — practice files (backing tracks, tabs) offered as the practice vehicle.
 - **No new mechanical technique beyond what's already covered elsewhere in this vault** (palm muting, dead notes, subdivision switching, tremolo picking) — the video's actual novelty is the riff's specific combination and sequencing of those four elements into one continuous 20-second phrase, useful as a compact "everything at once" etude.
 

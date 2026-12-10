@@ -27,7 +27,9 @@ briefed: backlog
 
 ## Techniques — the big lessons
 
-- **Additive EQ instead of subtractive (the anti-mud revelation)** — surgical cuts leave "all the mush around" the frequency you wanted; instead **turn the whole track down and boost only the prominent frequencies you actually need** (e.g. −8 dB on the whole track, +17 dB on the dominant band). "EQ *is* a volume knob" — a huge fix for muddiness. → [[EQ]], [[Masking and Carving]], [[Pro-Q 4]]
+- **Additive EQ instead of subtractive (the anti-mud revelation)** — surgical cuts leave "all the mush around" the frequency you wanted
+  - Instead **turn the whole track down and boost only the prominent frequencies you actually need** (e.g. −8 dB on the whole track, +17 dB on the dominant band). "EQ *is* a volume knob" — a huge fix for muddiness.
+  - → [[EQ]], [[Masking and Carving]], [[Pro-Q 4]]
 - **Peak-reduction automation as dynamic control** — automate the **compressor's peak reduction** (not just fader volume): when the reduction backs off, the vocal is compressed *less*, so a "just you and her, naked" moment pops out of the lush treatment. Combine with lowering the group volume; also **lower the volume of loud words going into the comp** so they don't over-trigger it. → [[Compression]], [[Automation]], [[Depth and Space]]
 - **Post-de-ess air boost = "sibilance back without the sibilance"** — de-ess heavily, then **boost the highs back** (gem Dopamine air / a 16k Pultec lift) so the vocal is loud, bright, and not harsh. Placement matters — after the de-esser. → [[De-essing]], [[EQ]], [[AIR Slot]]
 

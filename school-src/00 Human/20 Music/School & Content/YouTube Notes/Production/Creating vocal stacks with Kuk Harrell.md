@@ -35,7 +35,9 @@ briefed: backlog
 - **Stacks always come in an even number — specifically four, never two.**
   - "If you stack something you always want to do four, don't do two — because if you do two you've just got three there and it really doesn't create anything special. So always just do an even number of four."
   - Two takes plus the lead reads as three competing voices; four becomes texture rather than a countable extra voice. → [[1 Double Vocal Track]], [[1 Backup Vocal Track]], [[Layering and Stacking]]
-- **Blend later stack layers down in level for balance, rather than matching the first two at full strength.** The third/fourth notes in the stack ("this particular note is blended down just a little bit because [they] have to be balanced properly") sit under the first pair once the mono-check/level-match phase (above) has confirmed they're in tune and lined up — the level-matching discipline is for judging the blend, not the final print level. → [[1 Harmony Vocal Track]]
+- **Blend later stack layers down in level for balance, rather than matching the first two at full strength.** The third/fourth notes in the stack ("this particular note is blended down just a little bit because [they] have to be balanced properly") sit under the first pair once the mono-check/level-match phase (above) has confirmed they're in tune and lined up
+  - The level-matching discipline is for judging the blend, not the final print level.
+  - → [[1 Harmony Vocal Track]]
 - **"Give it to me sexy" — the specific soft-delivery direction for a unison layer under an already-powerful lead.**
   - "If the lead is powerful, most of the time it is... I wanted to have some layer and some sweet texture to it, I just simply have them sing that unison part a little bit softer — my term is usually 'now give it to me sexy.'"
   - The softer unison sits as texture "not taking up too much space," and because it was tracked rather than just turned down, he can push its level back up later if he wants more of that specific note.

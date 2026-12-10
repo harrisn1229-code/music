@@ -68,7 +68,8 @@ A good slap has two components — **note** (sounds the same as if the string we
 - **Scenario A — note only, no percussion.**
   - Reproduced by hitting too softly.
   - Fix: hit harder, and confirm it's coming from the forearm rotation, not the thumb muscle.
-  - A second possible cause: **action set too high** — if there's more than roughly **5 mm of clearance between the E string and the 12th fret**, the bass may need a setup (truss rod tightening, or lowering the bridge saddles); the video's advice for anyone unsure how to do this themselves is to get a professional to do it rather than guess.
+  - A second possible cause: **action set too high** — if there's more than roughly **5 mm of clearance between the E string and the 12th fret**, the bass may need a setup (truss rod tightening, or lowering the bridge saddles)
+    - The video's advice for anyone unsure how to do this themselves is to get a professional to do it rather than guess.
 - **Scenario B — percussion only, no note.**
   - Reproduced by holding the thumb too tense and leaving it resting on the string after the smack.
   - Fix: relax the thumb (see Drill 2 below).

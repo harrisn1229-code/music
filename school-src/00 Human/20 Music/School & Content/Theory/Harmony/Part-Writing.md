@@ -63,7 +63,11 @@ The 7th of any seventh chord **must always resolve down by step** — approach i
 ## From videos
 
 - **A real-world pop-production instance of independent-voice harmony implied by parts: "Take Me Out"'s arrangement gives each band member ONE moving note (root, third, a note that becomes the next chord's fifth…) rather than anyone playing full chords, under a strict one-note-at-a-time / rigidly-on-the-beat rule**
-  - Not chorale voice-leading in the Bach sense (no SATB range/doubling rules applied), but the same underlying principle this page is built on — harmony assembled from several independent single-note lines rather than stated vertically by one instrument — worked in a rock/pop arrangement instead of a chorale.
+  - Not chorale voice-leading in the Bach sense (no SATB range/doubling rules applied), but the same underlying principle this page is built on
+    - Harmony assembled from several independent single-note lines rather than stated vertically by one instrument
+    - Worked in a rock/pop arrangement instead of a chorale.
   - → [[Melody Writing]], [[Arrangement and Song Form]] — Alex Kapranos (Mix with the Masters), [[Creating unique arrangements with Alex Kapranos]]
-- **The vertical + horizontal rule set for writing in 4-voice chorale style, and the doubling-by-inversion table** — full breakdown above; the underlying goal in every rule is voice independence — no two voices behaving identically. → [[Chord Progressions]] — Toby W. Rush, [[Music Theory for Musicians and Normal People - Enrichment|Music Theory for Musicians and Normal People]], p.22–25
+- **The vertical + horizontal rule set for writing in 4-voice chorale style, and the doubling-by-inversion table**
+  - Full breakdown above; the underlying goal in every rule is voice independence — no two voices behaving identically.
+  - → [[Chord Progressions]] — Toby W. Rush, [[Music Theory for Musicians and Normal People - Enrichment|Music Theory for Musicians and Normal People]], p.22–25
 - **Melodic minor exists to fix a part-writing problem, not as an abstract scale choice** — the augmented-2nd gap in harmonic minor is specifically what melodic minor's raised-6th-ascending/unraised-7th-descending rule solves. — Toby W. Rush, [[Music Theory for Musicians and Normal People - Enrichment|Music Theory for Musicians and Normal People]], p.26

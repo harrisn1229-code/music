@@ -8,25 +8,32 @@ source: Drums Cheat Sheet (single-page poster) — see [[Drums Cheat Sheet - Enr
 
 # Drum Notation
 
-Part of [[Music Theory]] and the percussion branch of [[Notation]]. **How a drum kit is written down** — the neutral clef, which staff position and notehead shape means which piece of the kit, the articulation marks that are the difference between four different snare sounds, and how a written bar maps onto a DAW grid.
+- Part of [[Music Theory]] and the percussion branch of [[Notation]].
+- **How a drum kit is written down** — the neutral clef, which staff position and notehead shape means which piece of the kit, the articulation marks that are the difference between four different snare sounds, and how a written bar maps onto a DAW grid.
 
-The general symbol system (note values, rests, ties, dots, repeats, dynamics) is in [[Notation]] and [[Time Signatures & Note Values]] and is not repeated here. What follows is only what changes when the staff stops encoding pitch and starts encoding *which drum*.
+- The general symbol system (note values, rests, ties, dots, repeats, dynamics) is in [[Notation]] and [[Time Signatures & Note Values]] and is not repeated here.
+- What follows is only what changes when the staff stops encoding pitch and starts encoding *which drum*.
 
 ---
 
 ## 1. The drum (neutral) clef
 
-Drum parts use the **percussion / neutral clef** — two thick vertical bars (𝄥) — not treble or bass. It carries no pitch information at all. Its only job is to announce: *the vertical axis on this staff is kit position, by convention, not frequency.*
+- Drum parts use the **percussion / neutral clef** — two thick vertical bars (𝄥) — not treble or bass.
+- It carries no pitch information at all.
+- Its only job is to announce: *the vertical axis on this staff is kit position, by convention, not frequency.*
 
 Consequences worth internalising:
 
-- **There is no absolute standard.** The layout below is the common modern convention (and the one the vault's cheat-sheet poster uses), but charts vary — a well-engraved part prints its own key at the top. **Read the key before the notes.**
+- **There is no absolute standard.**
+  - The layout below is the common modern convention (and the one the vault's cheat-sheet poster uses), but charts vary — a well-engraved part prints its own key at the top.
+  - **Read the key before the notes.**
 - **Ledger lines above and below are in constant use** — cymbals sit above the staff, the feet sit below it. Unlike pitched notation, that's normal here, not an extreme register.
 - The horizontal axis is unchanged: time, read left to right, in the printed meter.
 
 ## 2. The drum key — 23 voices
 
-The full key from the cheat sheet, which is as complete a kit map as a single staff supports. **Notehead shape carries as much information as staff position** — that is the part pitched readers miss.
+- The full key from the cheat sheet, which is as complete a kit map as a single staff supports.
+- **Notehead shape carries as much information as staff position** — that is the part pitched readers miss.
 
 ### Cymbals and upper voices
 
@@ -61,9 +68,16 @@ The full key from the cheat sheet, which is as complete a kit map as a single st
 
 **The three rules that follow from this table:**
 
-1. **X = metal, round = skin.** X-heads are cymbals and cross-stick; plain noteheads are drums. A diamond means the cymbal is being struck somewhere specific (bell) or is a small/short cymbal (splash); a circled X means it's the extreme one (China, or a choked splash).
-2. **The four snare articulations are four different sounds, not four velocities.** Ghost, buzz, measured doubles and rim click are separate symbols because they are separate techniques — see [[Drum Rudiments]]. Programming them as "the same sample, quieter" is the single most common way a MIDI drum part fails to read as a drummer.
-3. **Hi-hat has three notations** — closed (hands), open (hands, with the `o`), and foot (X *below* the staff). A drum rack needs three destinations and a choke group, not one hat pad.
+1. **X = metal, round = skin.**
+   - X-heads are cymbals and cross-stick; plain noteheads are drums.
+   - A diamond means the cymbal is being struck somewhere specific (bell) or is a small/short cymbal (splash)
+   - A circled X means it's the extreme one (China, or a choked splash).
+2. **The four snare articulations are four different sounds, not four velocities.**
+   - Ghost, buzz, measured doubles and rim click are separate symbols because they are separate techniques — see [[Drum Rudiments]].
+   - Programming them as "the same sample, quieter" is the single most common way a MIDI drum part fails to read as a drummer.
+3. **Hi-hat has three notations**
+   - Closed (hands), open (hands, with the `o`), and foot (X *below* the staff).
+   - A drum rack needs three destinations and a choke group, not one hat pad.
 
 ## 3. Articulation and repeat marks in drum parts
 
@@ -73,7 +87,9 @@ Shared with [[Notation]] and [[Dynamics & Articulations]], but these are the one
 - **Parentheses** — ghost note. Distinct from a general dynamic marking: it is a specific stroke height.
 - **Tie** — only the first note is struck. On drums this mostly appears at the tail of roll figures.
 - **`o` / `+` above a hat** — open / closed. (The cheat sheet uses `o` for open; `+` for closed is the other common convention.)
-- **Single-measure repeat (𝄎)** — "play the previous bar again." Drum charts lean on this harder than any other kind of part; a whole 32-bar section may be one written bar plus repeat signs.
+- **Single-measure repeat (𝄎)**
+  - "play the previous bar again." Drum charts lean on this harder than any other kind of part
+  - A whole 32-bar section may be one written bar plus repeat signs.
 - **Two-measure repeat** — the double-slash version, for a two-bar groove.
 - **Multi-measure repeat / repeat barlines (𝄆 … 𝄇)** — the section-level version.
 - **R / L under the notes** — sticking. Not optional information: the same rhythm with different sticking is a different rudiment and a different sound. See [[Drum Rudiments]].
@@ -81,11 +97,14 @@ Shared with [[Notation]] and [[Dynamics & Articulations]], but these are the one
 
 ## 4. Reading a written bar as a DAW grid
 
-The most transferable idea on the cheat-sheet poster is that it prints the **same bar twice**, once notated and once as a **step grid** (kit voices down the left, 16 columns across: `1/16 · 1/8 · 3/16 · 1/4 · 5/16 · 3/8 · 7/16 · 2/4 · 9/16 · 5/8 · 11/16 · 3/4 · 13/16 · 7/8 · 15/16 · 4/4`, quarters in heavy rule). The grid is a piano roll with columns labelled as fractions of the bar instead of `1 e & a`.
+- The most transferable idea on the cheat-sheet poster is that it prints the **same bar twice**, once notated and once as a **step grid** (kit voices down the left, 16 columns across: `1/16 · 1/8 · 3/16 · 1/4 · 5/16 · 3/8 · 7/16 · 2/4 · 9/16 · 5/8 · 11/16 · 3/4 · 13/16 · 7/8 · 15/16 · 4/4`, quarters in heavy rule).
+  - The grid is a piano roll with columns labelled as fractions of the bar instead of `1 e & a`.
 
 Both directions are worth practising:
 
-- **Chart → piano roll.** Staff position picks the drum-rack pad; horizontal position picks the step. Accents become high velocities, parentheses become low ones (a workable default: accent ~110–127, normal ~85–100, ghost ~25–45 — *general starting point*).
+- **Chart → piano roll.**
+  - Staff position picks the drum-rack pad; horizontal position picks the step.
+  - Accents become high velocities, parentheses become low ones (a workable default: accent ~110–127, normal ~85–100, ghost ~25–45 — *general starting point*).
 - **Piano roll → chart.** Writing out a programmed beat in notation is the fastest way to notice that it has no ghost notes, no open hats, and no dynamic range at all.
 
 The two worked examples on the poster:

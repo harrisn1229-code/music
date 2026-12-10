@@ -19,7 +19,8 @@ briefed: backlog
 
 ## Synopsis
 
-- A gear-demo/build video rather than a beat-recreation breakdown: loner cooks up one sample from scratch specifically to review two new instruments Arturia sent him — **Augmented Strings** and **Augmented Voices** (named on-screen as part of "Arturia's V Collection 9," though these are Spitfire Audio's Augmented Strings/Voices line, the same instruments already logged from two earlier loner videos — see [[Plugin Wishlist]]).
+- A gear-demo/build video rather than a beat-recreation breakdown: loner cooks up one sample from scratch specifically to review two new instruments Arturia sent him
+  - **Augmented Strings** and **Augmented Voices** (named on-screen as part of "Arturia's V Collection 9," though these are Spitfire Audio's Augmented Strings/Voices line, the same instruments already logged from two earlier loner videos — see [[Plugin Wishlist]]).
   - The title question is specifically about Augmented Voices as a vocal-sample substitute.
   - Structure: build the harmonic/pad foundation in Augmented Strings first (chord progression with a diminished ending, a modulated pad layer, a plucky bounce line), process it (EQ, reverb, triplet delay, tape detune), then move to Augmented Voices for a big realistic choir topline, a pulsing texture layer, and a counter-melody — plus a synth bass built on Arturia's Korg MS-20 emulation.
   - He also stumbles on and isolates a hidden texture buried inside one of the bass presets, and closes with the arrangement/drop-out structure that turns the finished loop into a sample with movement.
@@ -33,7 +34,8 @@ briefed: backlog
   - After the main progression, one final chord is added specifically as a diminished chord (reasoned via the harmonic minor scale), then the top three notes of that chord are moved up an octave rather than leaving it in closed position — a targeted voicing move to make the ending chord read as a distinct top-line event rather than just another block chord. → [[Diminished Chords]], [[Chord Progressions]]
 - **A second Augmented Strings instance, Pad presets, "City of Demons" preset, layered underneath the chord progression as a pad bed** — copied from a separate instance of the same plugin rather than a different instrument, keeping the pad and the chords in the same sonic family. → [[Sound Selection Guide]], [[Layering and Stacking]]
 - **LFO1 mapped to the pad's Filter A cutoff, synced to tempo at a 1/1 rate, to make an otherwise-boring pad "pulse."**
-  - The pad on its own was "kind of boring," so an unused LFO is routed to filter cutoff and set to sync at 1/1 (once per bar) — the effect brings the high end in slowly, then filters back out, i.e. a slow tempo-locked pulse rather than a fast wobble; depth was then pulled back slightly because the initial amount read as "a little bit harsh."
+  - The pad on its own was "kind of boring," so an unused LFO is routed to filter cutoff and set to sync at 1/1 (once per bar) — the effect brings the high end in slowly, then filters back out, i.e. a slow tempo-locked pulse rather than a fast wobble
+    - Depth was then pulled back slightly because the initial amount read as "a little bit harsh."
   - *(general starting point — exact depth value not given, described as "just a little bit" reduction)* → [[Modulation]], [[BED Slot]]
 - **"Gentle Modulation" preset in Sketch Cassette (captioned "sketch cassette 2") added purely for vintage character on the chord/pad layer, before any EQ or delay processing runs.** → [[Plugin Wishlist]]
 - **"Impetuous" preset — a plucky violin-type sound — used as a bounce/counter line, then requantized to a third-note (triplet) grid to change the feel of an otherwise "basic," static-sounding chord progression.** Explicit before/after: the progression felt too static, so a plucky violin layer was added and then its notes were snapped to third-of-a-beat (triplet) subdivisions instead of straight quantization — "that fits perfectly as to how I've imagined it." → [[Rhythm and Groove]], [[Melody Writing]]
@@ -50,8 +52,11 @@ briefed: backlog
   - *(general starting point — no exact time/feedback numbers given)* → [[Delay]], [[Melody Writing]]
 
 ### Synth bass — Arturia's Korg MS-20 emulation
-- **Arturia's Korg MS-20 V (V Collection 9), a preset chosen and pushed through an added distortion stage, as the sample's synth bass.** Reasoned on-screen purely from the source ("it's a Korg synth, there's gonna be some great basses in here"); a preset is picked and a distortion device added on top specifically "to progress the sample" as later sections strip other elements away. → `Korg MS-20` (queued, unchecked — see [[Vintage Gear Worklist]]), [[Saturation and Distortion]]
-- **Discovering and isolating a hidden texture layer baked inside a bass preset.** The chosen MS-20 preset carried "a really nice texture in the background" underneath its bass content; rather than accept it bundled in, the strings/bass portion of the preset was muted/removed to expose and keep only the texture element as its own standalone layer — worth remembering that a preset's most useful part isn't always its headline sound. → [[Sampling and Sound Selection]], [[Layering and Stacking]]
+- **Arturia's Korg MS-20 V (V Collection 9), a preset chosen and pushed through an added distortion stage, as the sample's synth bass.** Reasoned on-screen purely from the source ("it's a Korg synth, there's gonna be some great basses in here")
+  - A preset is picked and a distortion device added on top specifically "to progress the sample" as later sections strip other elements away. → `Korg MS-20` (queued, unchecked — see [[Vintage Gear Worklist]]), [[Saturation and Distortion]]
+- **Discovering and isolating a hidden texture layer baked inside a bass preset.** The chosen MS-20 preset carried "a really nice texture in the background" underneath its bass content; rather than accept it bundled in, the strings/bass portion of the preset was muted/removed to expose and keep only the texture element as its own standalone layer
+  - Worth remembering that a preset's most useful part isn't always its headline sound.
+  - → [[Sampling and Sound Selection]], [[Layering and Stacking]]
 
 ### Arrangement
 - **A 9-bar intro before the main section lands, followed by a subtractive drop-out structure across the loop's variations rather than adding new elements.**

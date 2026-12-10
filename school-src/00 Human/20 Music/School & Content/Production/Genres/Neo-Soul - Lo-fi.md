@@ -25,7 +25,7 @@ swept: 2026-07-19
   - Full method + worked A minor example: [[Chord Progressions]]
   - → [[How to Write Neo-Soul and R&B Chords - A Simple Method|Max Konyi]].
 - **A half-diminished-centered jazzy vamp is a strong, easy default loop**
-  - F♯ø7 → Fm6 → C9/E (over E), ambiguous between major/minor
+  - F♯ø7 → Fm6 → C9/E (over E), ambiguous between major/minor.
   - The iiø7 half-diminished pre-dominant color (see [[Borrowed Chords|Borrowed Chords]]'s workhorse table) doing the genre's harmonic heavy lifting on its own, looped with a secondary low-octave arpeggio layer under the main voicing for movement without changing the harmony. → Max Konyi, [[Jazzy LoFi Hip-Hop - Beat Breakdown]]
 
 ### 3. Bass — round, felt, behind
@@ -34,10 +34,10 @@ swept: 2026-07-19
 ### 4. Texture — the lo-fi layer
 - [[RC-20 Retro Color]] is the genre plugin: wobble + noise + crush on keys, loops, even the whole [[2 Drums Group|Drums Group]]. [[Kramer Tape]] 7.5 ips for the rounder version.
 - **A concrete from-scratch RC-20 lofi preset, module by module**
-  - **Noise** — pink over white (skip vinyl this time), quiet
-  - **Wobble/Flux** — full flux to audition, then pulled back to a subtler amount, following the notes slightly, switched to MONO (not RC-20's stereo default)
-  - **Distort** — subtle tube for grit, skip Digital/bitcrush this pass
-  - **Space** — big
+  - **Noise** — pink over white (skip vinyl this time), quiet.
+  - **Wobble/Flux** — full flux to audition, then pulled back to a subtler amount, following the notes slightly, switched to MONO (not RC-20's stereo default).
+  - **Distort** — subtle tube for grit, skip Digital/bitcrush this pass.
+  - **Space** — big.
   - **Magnetic** — a volume-fluctuation + flutter/tremolo layer, dialed to taste.
   - Sidechain everything against the kick as a baseline habit — "especially in lofi" — for the genre's spacious, meaningful-kick-hit feel.
   - → [[RC-20 Retro Color]], [[Sidechaining]] — Max Konyi, [[Jazzy LoFi Hip-Hop - Beat Breakdown]]
@@ -82,7 +82,7 @@ swept: 2026-07-19
 
 - **A genuinely jazzier, 6/8 sibling lane — recognized by counting the drums in THREE, not the usual four.**
   - PARTYNEXTDOOR's "Joy" (*P3*) sits in 6/8; the tell is the drums grouping one-two-three, one-two-three instead of one-two-three-four.
-  - Built on a Bm9–C♯m7–Amaj9 vamp (minor 9ths/7ths resolving on a major 9th with an inverted color tone — see [[Chord Inversions]]), a rolled bass-note-first chord voicing for natural bounce, and swing pushed to ~50% specifically because it's "unique" 6/8 material
+  - Built on a Bm9–C♯m7–Amaj9 vamp (minor 9ths/7ths resolving on a major 9th with an inverted color tone — see [[Chord Inversions]]), a rolled bass-note-first chord voicing for natural bounce, and swing pushed to ~50% specifically because it's "unique" 6/8 material.
   - The same swing-for-odd-meters habit this channel also applies to afrobeats.
   - Arrangement built entirely by subtraction across four 8-bar sections rather than new material per section.
   - Full recipe: [[PARTYNEXTDOOR Jazz Sample Chain]].
@@ -97,7 +97,7 @@ swept: 2026-07-19
   - Vocalize the target beat into the track first (voice/body find a groove faster and more expressively than fingers on a MIDI grid), then program the actual drum hits to match what got beatboxed — reveals swing/feel before committing to a grid.
   - → [[Rhythm and Groove]]
 - **86 BPM chill-hop kit: tight high-pitched kick, a second kick-sample pitched way up and repurposed as the snare, 3 panned clap layers at low volume, jazz hats, filtered "weird sample" toms, shaker + cymbals**
-  - a full worked drum-kit build for the genre, several elements repurposed/found rather than purpose-sourced.
+  - A full worked drum-kit build for the genre, several elements repurposed/found rather than purpose-sourced.
   - → [[Sound Selection Guide]]
 - **Jazzy extended-chord progression example:** Dm9 → Am7(11) → F♯m7♭5 → Fmaj7 → E♭9(♯11) → Dm → Am, repeat with F♯m7♭5 → Am9 → Am6 → an altered chord — a dense ii-based extended/altered vocabulary that still sits comfortably under a laid-back beat.
 - **Lock harmony with a rough real-guitar take before finalizing the arrangement** — a quick, deliberately unpolished guitar pass just to confirm the chord voicings read well over the groove; refine or re-record after.

@@ -54,11 +54,11 @@ Mic'd with the [[Shure SM57]] (dust-cap edge, ~1" off grille); Master low + Volu
 ## Alternatives / Comparisons
 
 - **[[Mara S10V]] ($799, single 6L6)**
-  - a US-built boutique amp pitched directly at Blues Junior buyers: 6L6 (American clean-to-breakup) vs. the Blues Junior's EL84 pair (British voice, earlier breakup)
-  - Canadian Hammond transformers vs. stock imports
-  - Solid pine cab vs. the Blues Junior's particle board
+  - A US-built boutique amp pitched directly at Blues Junior buyers: 6L6 (American clean-to-breakup) vs. the Blues Junior's EL84 pair (British voice, earlier breakup).
+  - Canadian Hammond transformers vs. stock imports.
+  - Solid pine cab vs. the Blues Junior's particle board.
   - Hand-wired USA build at the same street price — sales-pitch framing (affiliate link, no real A/B), worth a look if ever shopping a Blues Junior replacement/second amp, but not a verified tone upgrade.
-  - — Daniel Seriff, [Don't Buy A Blues Junior Before Watching This Video](https://www.youtube.com/watch?v=VXbj448lntQ)
+  - *Source:* Daniel Seriff, [Don't Buy A Blues Junior Before Watching This Video](https://www.youtube.com/watch?v=VXbj448lntQ)
 
 ## Key Parameters
 

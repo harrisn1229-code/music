@@ -21,7 +21,9 @@ briefed: backlog
 ## Synopsis
 
 - Nathan Borton's 13-minute lesson is a **soloing-vocabulary tour of [[Rhythm Changes]]**, organized as seven escalating "concepts," each demonstrated with a lick and then generalized into a reusable simplification strategy for the form.
-  - The throughline, stated explicitly up front, is that **most players over-chase the changes** — trying to outline every one of the fast-moving chords in the A section — and get discouraged; every concept in the video is instead a way to **collapse the busy changes into a smaller number of playable sounds**: first blues, then the major tonic sound, then the dominant (V) sound, then ii–V vocabulary (including "long" two-bar ii–Vs), then a chromatic walk-up lick usable over both a static key center and each bridge dominant treated as its own mini key, and finally two "advanced sub" concepts — a diminished-scale/arpeggio sound over the first four bars (traced to Ben Webster's Cotton Tail solo) plus the ♯IV° that follows the IV chord, and a "cycling dominants" descending-dominant-chain concept for the same four bars, paired with the Coltrane 1-2-3-5 pattern for soloing over it.
+  - The throughline, stated explicitly up front, is that **most players over-chase the changes** — trying to outline every one of the fast-moving chords in the A section — and get discouraged
+    - Every concept in the video is instead a way to **collapse the busy changes into a smaller number of playable sounds**: first blues, then the major tonic sound, then the dominant (V) sound, then ii–V vocabulary (including "long" two-bar ii–Vs), then a chromatic walk-up lick usable over both a static key center and each bridge dominant treated as its own mini key, and finally two "advanced sub" concepts
+      - A diminished-scale/arpeggio sound over the first four bars (traced to Ben Webster's Cotton Tail solo) plus the ♯IV° that follows the IV chord, and a "cycling dominants" descending-dominant-chain concept for the same four bars, paired with the Coltrane 1-2-3-5 pattern for soloing over it.
   - This is the vault's **first video dedicated specifically to rhythm-changes vocabulary/soloing strategy** (as opposed to the form's harmonic analysis, already on [[Rhythm Changes]], or general chord-tone practice methodology, on [[Chord-Tone Soloing]]) — it slots directly on top of both.
 
 ## What's taught
@@ -34,10 +36,12 @@ briefed: backlog
   - Framed as "a common way that jazz musicians handle lots of chords moving really fast," i.e. a named instance of treating a fast turnaround as a single prolonged tonic function. → [[Chord-Tone Soloing]] § *Prolongation*.
 - **Concept 3 — Dominant (V) sound over the A section, tonic vs. altered.**
   - Instead of the I-chord (tonic) sound of Concept 2, play off the **V chord of the key** (still one static sound over the whole four bars) — works over any diatonic progression, not just this one.
-  - Explicitly distinguishes two dominant colors: a **tonic dominant** (built from the notes of the underlying key — stable, doesn't pull anywhere) vs. an **altered dominant** (deliberately unstable, wants to resolve to its own I) — the lesson uses the *tonic* dominant sound here, and plays the altered version audibly as a contrast so the difference is heard, not just described.
+  - Explicitly distinguishes two dominant colors: a **tonic dominant** (built from the notes of the underlying key — stable, doesn't pull anywhere) vs. an **altered dominant** (deliberately unstable, wants to resolve to its own I)
+    - The lesson uses the *tonic* dominant sound here, and plays the altered version audibly as a contrast so the difference is heard, not just described.
   - Also demonstrates **mixing tonic-dominant and major language in one line** — major-sound opening, tonic-dominant continuation an octave down, connected into a single phrase. → [[Altered Chords]], [[The ii-V-I]].
 - **Concept 4 — ii–V vocabulary, short and "long."**
-  - Standard short ii–V licks, deployed right before the IV chord and over the turnarounds back to I at the end of each A. Over the **B section (bridge)**, use **"long" ii–Vs spanning two full bars per dominant** instead of one — licensed because *every dominant chord can also be read as its own ii chord* (D7 ≈ Dm7, i.e. its own relative ii).
+  - Standard short ii–V licks, deployed right before the IV chord and over the turnarounds back to I at the end of each A. Over the **B section (bridge)**, use **"long" ii–Vs spanning two full bars per dominant** instead of one
+    - Licensed because *every dominant chord can also be read as its own ii chord* (D7 ≈ Dm7, i.e. its own relative ii).
   - The same long-ii–V logic **also collapses the A section**: instead of tracking I–vi–ii–V, think of the first four bars as **two long ii–Vs — Cm7–F7, Cm7–F7** — a further simplification on top of Concepts 2–3. → [[Rhythm Changes]] § *The B section*, [[The ii-V-I]], [[Turnarounds]].
 - **Concept 5 — The walk-up progression (chromatic connector, three uses).**
   - A named "walk-up progression" lick that:

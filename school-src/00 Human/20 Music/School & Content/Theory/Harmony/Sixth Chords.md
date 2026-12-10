@@ -11,7 +11,8 @@ swept: 2026-08-30
 
 # Sixth Chords
 
-Part of [[Music Theory]] → [[Chords]]. A **6th chord** (e.g. C6) is a major (or minor) triad with the 6th scale degree added on top — milder color/tension than adding a 7th. Common in jazz/swing and has an "old-fashioned" association, though it shows up across pop and rock too.
+- Part of [[Music Theory]]
+- → [[Chords]]. A **6th chord** (e.g. C6) is a major (or minor) triad with the 6th scale degree added on top — milder color/tension than adding a 7th. Common in jazz/swing and has an "old-fashioned" association, though it shows up across pop and rock too.
 
 ## The minor-6th naming trap
 
@@ -21,11 +22,13 @@ Part of [[Music Theory]] → [[Chords]]. A **6th chord** (e.g. C6) is a major (o
 
 ## Enharmonic identity with minor 7th chords
 
-Any 6th chord is identical, note-for-note, to the minor 7th chord built a minor 3rd **lower** — its relative minor (B♭6 = Gm7; C6 = Am7) — the same phenomenon [[Chord Inversions]] documents for sus4/sus2 pairs. Which name is "correct" depends on context (which note reads as the root); when context is genuinely ambiguous (an unaccompanied vocal chord, no bass to anchor it), either name is defensible.
+- Any 6th chord is identical, note-for-note, to the minor 7th chord built a minor 3rd **lower** — its relative minor (B♭6 = Gm7; C6 = Am7) — the same phenomenon [[Chord Inversions]] documents for sus4/sus2 pairs.
+- Which name is "correct" depends on context (which note reads as the root); when context is genuinely ambiguous (an unaccompanied vocal chord, no bass to anchor it), either name is defensible.
 
 ## Classical vs. modern "6" — a real notation collision
 
-Classical figured-bass notation uses a superscript 6 to mean **first inversion** (the outer-note interval of an inverted triad is a 6th) — completely different from modern pop/jazz "6," which means an added 6th degree. "C6" in a classical harmonic analysis = C/E; "C6" on a jazz chart = C major + A. Context (which tradition you're reading) disambiguates.
+- Classical figured-bass notation uses a superscript 6 to mean **first inversion** (the outer-note interval of an inverted triad is a 6th) — completely different from modern pop/jazz "6," which means an added 6th degree.
+- "C6" in a classical harmonic analysis = C/E; "C6" on a jazz chart = C major + A. Context (which tradition you're reading) disambiguates.
 
 ## From videos
 

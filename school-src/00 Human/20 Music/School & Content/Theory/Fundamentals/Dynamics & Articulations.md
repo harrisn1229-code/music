@@ -39,7 +39,10 @@ Full ladder, loudest to softest: **fff** (very very loud) → **ff** (very loud)
 
 ## Symbols affecting groups of notes
 - **8va (ottava)** — play an octave higher (or lower, depending on placement); **15ma** = two octaves; **22ma** = three octaves.
-- **Slur** — most commonly groups notes to be played smoothly/connected; in vocal parts, a slur over multiple notes on one syllable is a **melisma**; can also serve as a phrase marking over a larger group, showing the music's overall shape.
+- **Slur**
+  - Most commonly groups notes to be played smoothly/connected
+  - In vocal parts, a slur over multiple notes on one syllable is a **melisma**
+  - Can also serve as a phrase marking over a larger group, showing the music's overall shape.
 - **Pedaling marks** — show when the piano's damper pedal should be held down/released; older scores use different symbols for down vs. up than modern notation.
 
 ## Related
@@ -48,6 +51,16 @@ Full ladder, loudest to softest: **fff** (very very loud) → **ff** (very loud)
 
 ## From videos
 
-- **Two articulation terms not covered by Toby Rush's glossary above, plus staccato's original literal meaning.** Marcatissimo (heavier than marcato) and martelé (bowed-strings-specific, a heavy down-bow accent) added to the table above; staccato was originally a durational instruction ("half the written value"), not just "short." → [[Notation]] — [[The Elements of Rhythm - Sound, Symbol, and Time - Enrichment|The Elements of Rhythm]], p.44–45
-- **Executing staccato on classical guitar is a right-hand move, not left-hand damping.** To make a beat short, replant the picking-hand fingers back on the strings early right after striking, rather than muting with the fretting hand — used on the middle beat of a waltz's low-high-high pattern for a "bounce"/dance feel; staccato/legato choice where the score doesn't mark it is presented as interpretive, not a rule to look up. Full extraction (plus muting technique and a "vary the repeat" tip) on **[[Classical Guitar Expression & Muting]]**. — Jared, [[Piece No. 6 of 7 Easy Classical Guitar Songs for Beginners — With sheet music & classical guitar tabs|Piece #6 of 7 Easy Classical Guitar Songs for Beginners]]
-- **Full dynamics ladder + articulation symbol glossary** — condensed reference above. → [[Notation]] — Toby W. Rush, [[Music Theory for Musicians and Normal People - Enrichment|Music Theory for Musicians and Normal People]], p.16
+- **Two articulation terms not covered by Toby Rush's glossary above, plus staccato's original literal meaning.**
+  - Marcatissimo (heavier than marcato) and martelé (bowed-strings-specific, a heavy down-bow accent) added to the table above
+  - Staccato was originally a durational instruction ("half the written value"), not just "short."
+  - → [[Notation]] — [[The Elements of Rhythm - Sound, Symbol, and Time - Enrichment|The Elements of Rhythm]], p.44–45
+- **Executing staccato on classical guitar is a right-hand move, not left-hand damping.**
+  - To make a beat short, replant the picking-hand fingers back on the strings early right after striking, rather than muting with the fretting hand
+  - Used on the middle beat of a waltz's low-high-high pattern for a "bounce"/dance feel
+  - Staccato/legato choice where the score doesn't mark it is presented as interpretive, not a rule to look up.
+  - Full extraction (plus muting technique and a "vary the repeat" tip) on **[[Classical Guitar Expression & Muting]]**.
+  - Jared, [[Piece No. 6 of 7 Easy Classical Guitar Songs for Beginners — With sheet music & classical guitar tabs|Piece #6 of 7 Easy Classical Guitar Songs for Beginners]]
+- **Full dynamics ladder + articulation symbol glossary**
+  - Condensed reference above.
+  - → [[Notation]] — Toby W. Rush, [[Music Theory for Musicians and Normal People - Enrichment|Music Theory for Musicians and Normal People]], p.16

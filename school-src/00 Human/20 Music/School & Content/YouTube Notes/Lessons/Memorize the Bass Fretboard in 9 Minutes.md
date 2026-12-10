@@ -37,7 +37,9 @@ briefed: backlog
   - The identical pitch on a neighboring string: **up one string, down five frets** (or the mirror: down one string, up five frets).
   - Worked examples: 6th fret E string (B♭) → 1st fret A string (also B♭, since 6 − 5 = 1); 3rd fret D string (F) → 8th fret A string (also F, since 3 + 5 = 8).
 - **Dot-marker mnemonics.**
-  - The inlay dots form a "skeleton" of known landmarks so you're never more than one fret away from a memorized note: open strings E A D G = "eat and drink grapes"; 3rd fret G C F B♭ = "guitarists can frequently be flat"; 5th fret A D G C = "and drink grapes, captain" (or "all dogs get cats"); 7th fret B E A D = "bead" (spells the word); 9th fret C♯ F♯ B E = "if you C♯, you'll F♯, and then be" (BassBuzz's own admittedly weak mnemonic).
+  - The inlay dots form a "skeleton" of known landmarks so you're never more than one fret away from a memorized note: open strings E A D G = "eat and drink grapes"; 3rd fret G C F B♭ = "guitarists can frequently be flat"
+    - 5th fret A D G C = "and drink grapes, captain" (or "all dogs get cats"); 7th fret B E A D = "bead" (spells the word)
+    - 9th fret C♯ F♯ B E = "if you C♯, you'll F♯, and then be" (BassBuzz's own admittedly weak mnemonic).
   - The 12th fret repeats the open strings (the octave point); frets past the 12th mirror the lower dots (15th = same shape as 3rd, etc.).
   - Take one dot fret at a time — expect this to take weeks to fully internalize.
 - **Bass GPS drill.**

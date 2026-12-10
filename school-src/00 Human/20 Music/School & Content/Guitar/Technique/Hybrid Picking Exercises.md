@@ -19,12 +19,18 @@ music_enriched: true
 
 ## Foundation: planting (before any of the seven)
 
-**Planting** — before you pluck, the finger settles onto the string ("am I on the right spot?"). Taken from classical right-hand pedagogy. Same idea as the plant → pluck calibration in [[Right-Hand Pinky Fingerstyle Technique]] (exercises 1–2): one technique, two contexts.
+- **Planting**
+  - Before you pluck, the finger settles onto the string ("am I on the right spot?").
+  - Taken from classical right-hand pedagogy.
+  - Same idea as the plant → pluck calibration in [[Right-Hand Pinky Fingerstyle Technique]] (exercises 1–2): one technique, two contexts.
 
 - **Why** — without it, tone, volume and attack point vary pluck to pluck. It gives "security, confidence, consistency, tone, timbre, control".
 - **In real time** — the instant you pluck the current note, the next finger is already landing on its string. It isn't a separate step.
 - **Feel** — pause mid-phrase and you should feel "planted, stable, ready", not reaching blind.
-- **Drill** — on open strings: pluck with the pick, then plant-and-pluck with the **middle** finger, string to string. The tone and volume must be identical every time. If not, keep drilling planting before the numbered exercises.
+- **Drill**
+  - On open strings: pluck with the pick, then plant-and-pluck with the **middle** finger, string to string.
+  - The tone and volume must be identical every time.
+  - If not, keep drilling planting before the numbered exercises.
 - **Why the picking hand** — it is "the expressive hand": dynamics, tone, timbre and speed control live there, not in the fretting hand.
 - Works with fingerpicks, nails or bare fingertips.
 
@@ -90,8 +96,18 @@ music_enriched: true
 
 ## From videos
 
-- **Assign the pick and the middle finger to two different strings across a skip, rather than picking both.** Worked example: a B minor hammer-on/pull-off lick that skips from the G string to the high E string (jumping over the untouched B string) — assigning the pick to the G string and the middle finger to the high E string makes the skip noticeably cleaner than trying to pick both notes, since the two strokes can happen independently instead of racing the pick across the skipped string. An upstroke follows every pick stroke, with the middle finger covering the rest of the notes. → [[Top 6 BEST + EASY Shred Licks (you must know!) - guitar lesson + tabs]] — BERNTH, [Top 6 BEST + EASY Shred Licks (you must know!) | guitar lesson + tabs](https://www.youtube.com/watch?v=H2QiKsCtzl0)
+- **Assign the pick and the middle finger to two different strings across a skip, rather than picking both.**
+  - Worked example: a B minor hammer-on/pull-off lick that skips from the G string to the high E string (jumping over the untouched B string)
+  - Assigning the pick to the G string and the middle finger to the high E string makes the skip noticeably cleaner than trying to pick both notes, since the two strokes can happen independently instead of racing the pick across the skipped string.
+  - An upstroke follows every pick stroke, with the middle finger covering the rest of the notes.
+  - → [[Top 6 BEST + EASY Shred Licks (you must know!) - guitar lesson + tabs]] — BERNTH, [Top 6 BEST + EASY Shred Licks (you must know!) | guitar lesson + tabs](https://www.youtube.com/watch?v=H2QiKsCtzl0)
 
-- **Hybrid picking (pick + middle finger) as the string-transition fix inside a legato-driven jump-back sequencing lick**, deployed specifically at the transitions between hammer-on runs rather than as the whole picking approach — full mechanic and worked B minor pattern documented on [[Legato and Picking Technique Mixing]]. → [[How To Instantly Boost Your Guitar Speed - Legato + Hybrid Picking]] — BERNTH, [How To Instantly Boost Your Guitar Speed: Legato + Hybrid Picking](https://www.youtube.com/watch?v=Adr2tL8hSsM)
-- **Deliberate large interval skips via hybrid picking, aimed specifically at fixing "boring pentatonic" complaints.** Add the picking-hand middle finger alongside the pick so a string can be skipped cleanly, then solo with bigger interval jumps (skip a string between notes) instead of the default stepwise up/down motion. The framing is diagnostic, not just technical: listeners' ears predict and get bored by pure ascending/descending motion within the first few notes, *regardless of which scale is used* — breaking directional predictability (not switching to a more complex scale) is what actually fixes a scale that sounds boring. — BERNTH, [5 EASY METAL GUITAR SOLO TRICKS (that sound advanced!)](https://www.youtube.com/watch?v=lQ4naP--w04)
+- **Hybrid picking (pick + middle finger) as the string-transition fix inside a legato-driven jump-back sequencing lick**
+  - Deployed specifically at the transitions between hammer-on runs rather than as the whole picking approach — full mechanic and worked B minor pattern documented on [[Legato and Picking Technique Mixing]].
+  - → [[How To Instantly Boost Your Guitar Speed - Legato + Hybrid Picking]] — BERNTH, [How To Instantly Boost Your Guitar Speed: Legato + Hybrid Picking](https://www.youtube.com/watch?v=Adr2tL8hSsM)
+- **Deliberate large interval skips via hybrid picking, aimed specifically at fixing "boring pentatonic" complaints.**
+  - Add the picking-hand middle finger alongside the pick so a string can be skipped cleanly, then solo with bigger interval jumps (skip a string between notes) instead of the default stepwise up/down motion.
+  - The framing is diagnostic, not just technical: listeners' ears predict and get bored by pure ascending/descending motion within the first few notes, *regardless of which scale is used*
+  - Breaking directional predictability (not switching to a more complex scale) is what actually fixes a scale that sounds boring.
+  - *Source:* BERNTH, [5 EASY METAL GUITAR SOLO TRICKS (that sound advanced!)](https://www.youtube.com/watch?v=lQ4naP--w04)
 - **The full foundation-plus-seven-exercise system on this page** — planting, the five chordal exercises (ascending, descending, full-plant ascending/sequential-plant descending, pick-chord alternation, full block chord), and the two lead exercises (melodic-thirds/pentatonic string-crossing, harmonic double-stops/drone note) — Jared, [[The 7 Best Hybrid Picking Exercises for Guitar]].

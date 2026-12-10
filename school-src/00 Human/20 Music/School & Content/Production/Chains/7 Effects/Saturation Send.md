@@ -19,7 +19,15 @@ tags: [chain, send, saturation]
 ## Signal chain
 
 ### 1. [[Decapitator]] — The dirt
-- **Style E** (① — Chandler/EMI TG, aggressive but keeps low-end weight + airy top; the parallel-attitude default) · **Drive 6.0** (② — genuinely dirty; subtle defeats the purpose on a parallel path) · **Low Cut 150 Hz** (⑥ — keep flabby lows out of the saturation circuit) · **Tone slightly Bright, ~1 o'clock** (⑦) · **High Cut 10 kHz** (⑧ — tame fizz at the source) · **Thump off · Steep off** · **Auto on** (⑩ — output stays level-matched) · **Mix 100%** (⑪ — the send level is the parallel blend, so the plugin runs full wet)
+- Settings (circled numbers are the plugin's panel positions):
+  - **Style E** (①): Chandler/EMI TG; aggressive but keeps low-end weight and an airy top; the parallel-attitude default.
+  - **Drive 6.0** (②): genuinely dirty; subtle defeats the purpose on a parallel path.
+  - **Low Cut 150 Hz** (⑥): keep flabby lows out of the saturation circuit.
+  - **Tone slightly Bright, ~1 o'clock** (⑦).
+  - **High Cut 10 kHz** (⑧): tame fizz at the source.
+  - **Thump off · Steep off.**
+  - **Auto on** (⑩): output stays level-matched.
+  - **Mix 100%** (⑪): the send level is the parallel blend, so the plugin runs full wet.
 - **Punish (③): off by default — punch it in for a hook / rap-verse attitude moment**, then print the result. Alt **Style P** (Culture Vulture pentode) for thicker, odd-harmonic grit.
 
 ### 2. [[Pro-Q 4]] — Shape the dirt

@@ -33,7 +33,8 @@ music_enriched: true
 ## Chords
 - **Key:** E♭ major.
 - The portion of the tune covered here is a **chain of secondary dominants**, not a stock progression: **E♭ (I) → B♭7 (V7) → E♭ (I) → E♭7 (V7/IV) → A♭ (IV) → C7 (V7/ii) → Fm (ii) → G7 (V7/vi) → Cm (vi) → A♭ (IV) → A° (passing diminished)**.
-- Every secondary dominant resolves down a fifth into its target exactly as expected (E♭7→A♭, C7→Fm, G7→Cm), which is what makes it a clean teaching vehicle for [[Secondary Dominants]] — but because the ii chord itself never gets its own dominant (no true ii-V-I pair), and the sequence isn't a stock turnaround/axis/1-6-2-5 shape, it doesn't map onto any single entry in this vault's `progressions:` controlled vocabulary.
+- Every secondary dominant resolves down a fifth into its target exactly as expected (E♭7→A♭, C7→Fm, G7→Cm), which is what makes it a clean teaching vehicle for [[Secondary Dominants]]
+  - But because the ii chord itself never gets its own dominant (no true ii-V-I pair), and the sequence isn't a stock turnaround/axis/I–VI–ii–V shape, it doesn't map onto any single entry in this vault's `progressions:` controlled vocabulary.
 - Tagged `progressions: []` rather than forced onto the nearest-sounding label — only the primary V7-I at the very top (B♭7→E♭) is a "real" dominant-tonic cadence in the classic sense.
 
 Progression (as walked through in the source video, not the full lead sheet — this is what's covered):
@@ -44,7 +45,10 @@ Progression (as walked through in the source video, not the full lead sheet — 
 - **… → A♭ → A° (diminished passing chord)** — not a functioning dominant, but a diminished sound with enough space in the form to address it with a version of the same diminished lick.
 
 ## Soloing devices worked over this tune
-- **Movable diminished-7 arpeggio lick off the chord's own 3rd** — start on the 3rd of whichever dominant is sounding, ascend a dim7 arpeggio (3rd–5th–♭7–upper tone), then resolve down into the 3rd of the target chord. Same shape relocated to all five spots above (B♭7→E♭, E♭7→A♭, C7→Fm, G7→Cm, A♭→A°). → [[Diminished Chords]], [[Arpeggio Shapes for Playing Over Changes]]
+- **Movable diminished-7 arpeggio lick off the chord's own 3rd**
+  - Start on the 3rd of whichever dominant is sounding, ascend a dim7 arpeggio (3rd–5th–♭7–upper tone), then resolve down into the 3rd of the target chord.
+  - Same shape relocated to all five spots above (B♭7→E♭, E♭7→A♭, C7→Fm, G7→Cm, A♭→A°).
+  - → [[Diminished Chords]], [[Arpeggio Shapes for Playing Over Changes]]
 - **E♭ major pentatonic** as the base solo template through the whole form, into which the diminished lick gets substituted one spot at a time, then blended with "minor-y bluesy" phrasing for a full solo. → [[Blues Scales and Blue Notes]]
 
 ## Why I like it

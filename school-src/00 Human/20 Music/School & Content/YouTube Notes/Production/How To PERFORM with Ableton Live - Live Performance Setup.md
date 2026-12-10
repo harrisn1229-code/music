@@ -25,7 +25,8 @@ briefed: 2026-W31
 
 ## What's taught
 
-- **Two-deck DJ layer for straightforward song-to-song transitions (~0:45).** Two tracks ("Deck A"/"Deck B") each hold full-song audio clips, mimicking a traditional two-turntable DJ setup — trigger clips from a hardware controller (APC40 here), ride the channel fader to bring a deck in/out, and use a mapped filter (high-pass going one way, low-pass the other, modeled on a DJM mixer's filter knob) to sweep between songs instead of a hard cut.
+- **Two-deck DJ layer for straightforward song-to-song transitions (~0:45).** Two tracks ("Deck A"/"Deck B") each hold full-song audio clips, mimicking a traditional two-turntable DJ setup
+  - Trigger clips from a hardware controller (APC40 here), ride the channel fader to bring a deck in/out, and use a mapped filter (high-pass going one way, low-pass the other, modeled on a DJM mixer's filter knob) to sweep between songs instead of a hard cut.
 - **"Song group" track stack: backing track + live instrument stack + sidechain-trigger track (~2:00).**
   - Each performed song gets its own group of three tracks:
     - (1) a **backing track** carrying every instrument the performer is *not* playing live
@@ -34,9 +35,12 @@ briefed: 2026-W31
 - **Instrument stacks stay always-on for MIDI, but the rack itself is muted/off by default (~2:40).**
   - Each song's instrument stack has its MIDI *From* set to the USB keyboard with Monitor set to **In**, so it's always receiving MIDI without needing to arm the track — but the instrument rack device itself defaults to **off**, so idle songs' synths aren't all running simultaneously and taxing the CPU.
   - A **dummy automation clip** on that track turns the instrument-rack device on right at the top of the song and off at the very end, so switching songs is just triggering the right group's dummy clip.
-- **Automated chain selector to swap instrument sounds mid-song, hands-free (~3:30).** Inside a song's instrument rack, the **chain selector** is automated across the timeline so it switches which chain (pluck → alternate sound → Reese, etc.) is active at specific bars without the performer touching anything — the performer just plays the keyboard and trusts the automation to route to the right patch at the right moment.
+- **Automated chain selector to swap instrument sounds mid-song, hands-free (~3:30).** Inside a song's instrument rack, the **chain selector** is automated across the timeline so it switches which chain (pluck → alternate sound → Reese, etc.) is active at specific bars without the performer touching anything
+  - The performer just plays the keyboard and trusts the automation to route to the right patch at the right moment.
 - **Drum-rack beat pad with choke groups for a clean live-percussion layer (~5:10).** A Drum Rack loaded with the full routine's one-shots across 16 pads, with **choke groups** set up so triggering one pad cuts off a previous still-ringing sample cleanly (standard hi-hat-style choking, applied here to a performance pad routine rather than a drum kit).
-- **Real-time MIDI quantize via a Max for Live device, engaged only during performance (~5:45).** A MIDI-quantize M4L device (only active while the project is playing) shifts live-played notes onto the grid in real time — the performer has to play *slightly ahead* of the beat so the quantizer has room to shift the note back onto the grid; playing late instead of early means the note misses the quantize window and the beat is missed rather than corrected. → [[MIDI Generate and Transform Tools]]
+- **Real-time MIDI quantize via a Max for Live device, engaged only during performance (~5:45).** A MIDI-quantize M4L device (only active while the project is playing) shifts live-played notes onto the grid in real time
+  - The performer has to play *slightly ahead* of the beat so the quantizer has room to shift the note back onto the grid; playing late instead of early means the note misses the quantize window and the beat is missed rather than corrected.
+  - → [[MIDI Generate and Transform Tools]]
 - **Separate cue/headphone output so the click track and pre-listen never reach the crowd (~7:00).**
   - The metronome is routed to a **different audio output** (output 3 here) than the main mix, feeding only the performer's headphones — not the house PA.
   - A dedicated **return track** is also routed to that same headphone output, carrying a bit of every track's signal, so the performer can hear a personal cue mix (a touch of everything plus the click) that's completely separate from what the audience hears.

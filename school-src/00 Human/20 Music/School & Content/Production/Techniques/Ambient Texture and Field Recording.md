@@ -32,10 +32,10 @@ swept: 2026-07-19
   - Joy Anonymous record entire raw source jams (and at least one released lead vocal) on iPhone mics deliberately: "the compressor on the iPhone is phenomenal," and incidental room noise (footsteps, a chair creak, table-knock percussion) is treated as a feature to actively lean into rather than an imperfection to clean up in the mix.
   - → [[Creative Process and Idea Capture]] — Joy Anonymous (Tape Notes), [[TN 186 Joy Anonymous - Full Video Episode]]
 - **FM synthesis for organic nature sounds (birds, insects, frogs) — why it beats subtractive synthesis for this, plus the actual patch mechanics.**
-  - The core case: FM can produce pure sidebands with the fundamental largely removed, giving a thin, transparent, unpitched texture
+  - The core case: FM can produce pure sidebands with the fundamental largely removed, giving a thin, transparent, unpitched texture.
   - Analog/subtractive synthesis "always has too much fundamental" by comparison, making it harder to avoid an obviously musical/tonal quality.
-  - Patch mechanics: (1) very low FM ratio (4-8 octaves below the carrier) on a near-pure sine gives a subtle "glottal scrape"/rasp without turning metallic
-  - (2) two partials, the second on a short delay relative to note-start, gives expressive variation on a keyboard with zero velocity/aftertouch — a short note triggers only partial 1, holding the note lets partial 2 (often a rising pitch) join in
+  - Patch mechanics: (1) very low FM ratio (4-8 octaves below the carrier) on a near-pure sine gives a subtle "glottal scrape"/rasp without turning metallic.
+  - (2) two partials, the second on a short delay relative to note-start, gives expressive variation on a keyboard with zero velocity/aftertouch — a short note triggers only partial 1, holding the note lets partial 2 (often a rising pitch) join in.
   - (3) simpler is better — a little odd FM plus a pitch swoop goes further than a developed patch.
   - Playing phrasing matters as much as the patch: "if you don't play it like a bird, it doesn't work."
   - → [[FM Synthesis]] — Anthony Marinelli, [[Creating Nature Sounds on Synthesizer-Birds & Bugs]]
@@ -50,12 +50,12 @@ swept: 2026-07-19
   - Unglamorous studio ephemera that composer Atticus Ross treated as "magic," folding it into the texture bed alongside the deliberately-composed modular-synth/guitar material rather than discarding it as unusable off-cuts.
   - → [[Sampling and Sound Selection]] — Atticus Ross (Mix with the Masters), [Behind the Track｜ 'Love & Mercy' – Brian Wilson Tribute](https://www.youtube.com/watch?v=jTwSMtPakok)
 - **A literal bird-sound texture layer, deliberately on-the-nose given the song's own title, kept low/background throughout — the one element that goes unmentioned until the very end of the breakdown.**
-  - Billie Eilish's "Birds of a Feather" carries a real bird-sound layer "way in the background" the whole song
+  - Billie Eilish's "Birds of a Feather" carries a real bird-sound layer "way in the background" the whole song.
   - Both speakers acknowledge the literalism directly ("a little on the nose and literal") but keep it anyway because "they sounded nice" — a case for not disqualifying an on-the-nose idea purely for being too literal, if the texture itself earns its place.
   - A companion, deliberately quiet stereo mellotron pair fades in over the second half of the first verse and lives through the pre-chorus, similarly kept "really delicate and quiet" rather than pushed forward.
   - → [[Sound Selection Guide]], [[Arrangement and Song Form]] — Finneas, [[Behind the Track - 'BIRDS OF A FEATHER' by Billie Eilish]]
 - **"Very simple, sometimes literally just one instrument and him singing over the top" — restraint stated directly as the actual key to a Frank Ocean-style beat's texture layers.**
-  - A chopped perc loop (bandpass EQ + medium reverb) and a water-stream SFX (volume pulled way down, low end cut since it was "pointless" at full range) are both kept deliberately understated rather than built into full sound-design passes
+  - A chopped perc loop (bandpass EQ + medium reverb) and a water-stream SFX (volume pulled way down, low end cut since it was "pointless" at full range) are both kept deliberately understated rather than built into full sound-design passes.
   - The texture is felt as atmosphere, never a competing element.
   - → [[EQ]], [[Reverb]], [[Sound Selection Guide]], [[Frank Ocean Chill Ambient Chain]] — loner, [how to make chill ambient beats for frank ocean (sad/melodic chord technique)](https://www.youtube.com/watch?v=whI75NJcom8)
 - **A phone-style "recording from a shopping center" as the sole texture layer under a UK garage beat, added purely for ambience and a subtle high-end lift.**
@@ -66,36 +66,36 @@ swept: 2026-07-19
   - A minimal-effort confirmation that texture layers often need no processing at all when the source is already right.
   - → [[XO]], [[Sampling and Sound Selection]], [[Tory Lanez Underwater Synth Chain]] — loner, [how to make melodic r&b beats for tory lanez & chris brown (underwater synth/vocal sample)](https://www.youtube.com/watch?v=7JCup6FVW5o)
 - **Turn any sample into a pad in two moves: set a loop point past the transient, then flip on a granular engine.**
-  - Drag a sample's loop-start point across its waveform until the attack is cut out (the loop begins mid-sustain, letting it hold indefinitely), then switch on the granular engine
+  - Drag a sample's loop-start point across its waveform until the attack is cut out (the loop begins mid-sustain, letting it hold indefinitely), then switch on the granular engine.
   - An ordinary stock piano one-shot instantly reads as "a completely different sound," pad-like, with no dedicated pad patch needed.
   - Grain size trades choppiness for smoothness (low ≈ 80 = more textured/grainy, high ≈ 700 = smoother); push further toward "pad" with a raised amplitude Attack and an octave-down pitch shift.
   - Layer a plain sine underneath for body and a low-level noise/texture-bank layer (e.g. a "rain" preset) on top for a complete 3-layer patch.
   - → [[Layering and Stacking]], [[Sound Selection Guide]], [[BED Slot]], [[Plugin Wishlist]] — loner, [easy ambient sound design technique!? | making a melodic r&b synth beat for drake from scratch](https://www.youtube.com/watch?v=I5nYK1mCmW4)
 - **Reprocess a previously-used one-shot into a genuinely different sound by running it through a tape-mellotron-style instrument (loop → detune/flutter → tape saturation/noise → a bit crusher/flanger/reverb/rotary-speaker chain), instead of designing a fresh sound from scratch.**
-  - Explicit reuse workflow: drag the old one-shot in, loop it, move the start point, pitch down an octave, add flutter for wobble/detune, let the instrument's own tape-mechanism saturation and noise color it, then finish through its built-in effect slots (here: bit crusher → flanger → reverb → rotary speaker)
-  - a repeatable way to get new mileage out of a one-shot you've already used elsewhere in a beat.
+  - Explicit reuse workflow: drag the old one-shot in, loop it, move the start point, pitch down an octave, add flutter for wobble/detune, let the instrument's own tape-mechanism saturation and noise color it, then finish through its built-in effect slots (here: bit crusher → flanger → reverb → rotary speaker).
+  - A repeatable way to get new mileage out of a one-shot you've already used elsewhere in a beat.
   - → [[Sampling and Sound Selection]], [[Saturation and Distortion]], [[Modulation]], [[Plugin Wishlist]] — loner, [easy ambient sound design technique!? | making a melodic r&b synth beat for drake from scratch](https://www.youtube.com/watch?v=I5nYK1mCmW4)
 - **Simulate cross-mic bleed (the whole band leaking into every mic from being tracked live together) with a tape-noise pass, pitched up and buried under the mix — plus a separate crowd-noise layer for the same "live room" illusion.**
   - Noticed on every stem of the reference Marvin Gaye tracks: the other instruments audibly bleed into each individual stem.
-  - Recreated by putting a tape-emulation plugin ("Reels," see [[Plugin Wishlist]]) on the master bus, engaging its mic-noise button, turning up the hiss, bouncing that pass to audio, pitching the bounce UP an octave, then laying it quietly in the background on top of the full mix
-  - a separate Splice crowd-noise sample layered alongside it finishes the effect.
+  - Recreated by putting a tape-emulation plugin ("Reels," see [[Plugin Wishlist]]) on the master bus, engaging its mic-noise button, turning up the hiss, bouncing that pass to audio, pitching the bounce UP an octave, then laying it quietly in the background on top of the full mix.
+  - A separate Splice crowd-noise sample layered alongside it finishes the effect.
   - A second, un-pitched pass of the same tape plugin was run over the finished mix afterward purely as a vintage-tape color stage, distinct from this bleed-simulation use.
   - → [[Layering and Stacking]], [[Sound Selection Guide]] — loner, [these 1970's soul secrets will change how you make melodies!?](https://www.youtube.com/watch?v=oRLzsshf6yg)
 - **Reamp a virtual instrument through real speakers with a 3-mic (L/R/center) setup to capture natural room reverb, instead of a plugin reverb.**
   - Play the MIDI part out to real studio monitors and record it back in with three mic positions — left of the speakers, right, and dead center (turn off input monitoring on the interface first or the mic/speaker loop feeds back).
   - Keep the center capture panned center, pan the L/R captures hard left and hard right, then EQ all three with a basic cut-lows/boost-highs curve to widen everything out.
   - Suggested next experiments: blend the ambience capture in UNDER the dry virtual instrument rather than replacing it, vary the mic-to-speaker distance, or try the reamp on a totally unrelated VST.
-  - **No real speakers available? Phone-speaker substitute:** bounce the part to audio, email it to yourself, play it back out of a phone's built-in speaker while re-recording on a mic, then blend that captured take back on top of the dry source
-  - a workable fallback that leans into the phone speaker's own coloration as texture rather than fighting it.
+  - **No real speakers available? Phone-speaker substitute:** bounce the part to audio, email it to yourself, play it back out of a phone's built-in speaker while re-recording on a mic, then blend that captured take back on top of the dry source.
+  - A workable fallback that leans into the phone speaker's own coloration as texture rather than fighting it.
   - → [[Stereo Field]], [[TEXTURE Slot]], [[Sampling and Sound Selection]] — loner ft. London Rayne, [this producers unique tricks will tranform your samples!?](https://www.youtube.com/watch?v=INQDFQLR-h4)
 - **Build a playable "instrument" from a tuned field recording: find a bird sound, identify its pitch by ear, tune it to C, then trigger it like a one-shot**
   - Rather than leaving it as a static background layer, the tuning step is what makes it "playable" in time with the melody, part of Travis Scott's "worldbuilding" approach to album-level texture.
-  - Companion habit: choose found-sound textures for narrative/emotional meaning, not just as ear candy — cited example: breaths layered into "Meadow Creek" specifically to symbolize the moment before taking a game-winning shot
+  - Companion habit: choose found-sound textures for narrative/emotional meaning, not just as ear candy — cited example: breaths layered into "Meadow Creek" specifically to symbolize the moment before taking a game-winning shot.
   - The closing framing is "visualizing and creating with intent" rather than adding a texture because it sounds interesting in isolation.
   - → [[Sound Selection Guide]], [[Arrangement and Song Form]] (mini switchups) — loner, [Travis Scott's 'OWL PHARAOH' techniques are CRAZY!?](https://www.youtube.com/watch?v=16Uuczs3wKw)
 - **A fast song-to-pad recipe: Region-slice a musical/vocal source at the max 64 regions → pick one slice → Texture-warp/stretch it → large spacious reverb**
-  - In [[Simpler]], set the slicing algorithm to **Region** (equal-length slices, unlike Transient's peak-placed ones) and push the **Regions** parameter to its **maximum of 64** for the finest possible slicing of a song snippet with real harmonic/vocal content
-  - Audition individual 64ths for one that sounds interesting in isolation, switch that slice's Warp mode to **Texture** and stretch it out into an evolving pad, then send it through a **large, spacious reverb**
+  - In [[Simpler]], set the slicing algorithm to **Region** (equal-length slices, unlike Transient's peak-placed ones) and push the **Regions** parameter to its **maximum of 64** for the finest possible slicing of a song snippet with real harmonic/vocal content.
+  - Audition individual 64ths for one that sounds interesting in isolation, switch that slice's Warp mode to **Texture** and stretch it out into an evolving pad, then send it through a **large, spacious reverb**.
   - Described as sounding noticeably better with the reverb added than the dry stretched result alone.
   - A quick way to mine an ambient bed out of any existing song material rather than field-recorded/foley sources.
   - → [[Simpler]], [[Granular Synthesis]], [[Reverb]] — asd (ableton sound design), [Granular Warping Techniques in Simpler](https://www.youtube.com/watch?v=sfIH55dm8NQ)
@@ -110,8 +110,8 @@ swept: 2026-07-19
   - → [[Sound Selection Guide]], [[TEXTURE Slot]] — loner, [the secrets behind sza's 'sos' production!?](https://www.youtube.com/watch?v=qbkFwpExtVQ)
 - **Record a texture plugin's output live and browse presets while it runs, instead of dialing in a target sound first.**
   - Loaded a glitch/buffer-freeze texture plugin (Portal) on a sample for its "pedal-lock"-style sounds, hit record into an audio editor, then left it running while flipping through presets — the goal was catching a moment worth keeping rather than programming toward a known result.
-  - A captured take that read as almost percussive got repurposed as a drum fill rather than used melodically, then reversed and chopped at the tail to land the transition by ear
-  - a reminder that a captured texture's *transient character*, not its intended use, should decide where it ends up in the arrangement.
+  - A captured take that read as almost percussive got repurposed as a drum fill rather than used melodically, then reversed and chopped at the tail to land the transition by ear.
+  - A reminder that a captured texture's *transient character*, not its intended use, should decide where it ends up in the arrangement.
   - → [[Portal]], [[Sampling and Sound Selection]] — loner, [do you need pedals to make industry level melodies!?](https://www.youtube.com/watch?v=H-3SmPmGJOg)
 - **Reverb + granular texture stacked together can over-clutter a melodic phrase — restraint means simplifying the source, not adding more processing to fix it.**
   - Two melodic phrases (Mellotron key sounds) got cut back to a single one-shot note each after running the full phrases through a reverb pedal and a granular texture pedal together made them "way too cluttered with the reverbs and delays"
@@ -120,9 +120,9 @@ swept: 2026-07-19
 - **Vocoder on pure white noise, with vinyl crackle layered on top, as a from-scratch evolving atmosphere generator**
   - No vocal or musical source needed: run white noise through a Vocoder (Attack near max for smoothness, Release lowered, band count and Formant adjusted for tone, width controls for spread), add [[Vinyl Distortion]]'s Crackle on top for texture, and map an LFO to the Vocoder's Attack so the atmosphere's character continuously shifts rather than sitting static.
   - Full recipe on → [[Vocoder]]
-  - — You Suck at Producing, [Creating Atmospheres Using White Noise](https://www.youtube.com/watch?v=0tGmpcPL3Sk)
+  - *Source:* You Suck at Producing, [Creating Atmospheres Using White Noise](https://www.youtube.com/watch?v=0tGmpcPL3Sk)
 - **Two jobs for one texture layer: fill silence between hits, and blanket the whole mix for cohesion**
-  - Loop a short white-noise sample under the gaps between sparse drum hits so there's no dead air (a smaller-scale version of this note's "kills dead silence" thesis, applied inside one part rather than across the mix)
+  - Loop a short white-noise sample under the gaps between sparse drum hits so there's no dead air (a smaller-scale version of this note's "kills dead silence" thesis, applied inside one part rather than across the mix).
   - Separately, drag a single low-level sample combining vinyl crackle with soft ambient/nature sound (birds) under the *entire* mix — the literal "blanket" that ties otherwise-separate, pristine digital elements into something reading as one cohesive, worn-in recording.
   - → [[Sidechaining]], [[Overdrive]] (the same video's other warmth moves) — You Suck at Producing, [Warmth](https://www.youtube.com/watch?v=Yv3v9SsoDMw)
 - **Check for a Creative Commons license before using a free-recording site's sample commercially**
@@ -130,19 +130,19 @@ swept: 2026-07-19
   - Separately: this caution doesn't apply to old, recognizable **public-domain melodies** — those are free to replicate and reuse outright.
   - → [[Sampling and Sound Selection]] — Synthet, [every trick to EAR CANDY](https://www.youtube.com/watch?v=MqqKtwdHAGw)
 - **The full foley-to-texture pipeline: consolidate → granulate → record a live tweak pass → layer further**
-  - Source foley from a sample pack, freesound.org, or your own recordings (an iPhone's Voice Memos app works — record a crumpled-paper hit or similar, then copy/paste it straight onto a Mac)
-  - Drag a batch of foley one-shots onto a dashed grid (Command/Control-4) so they play back-to-back, consolidate (Command/Control-J) into one file, then drop that into [[Granulator 3]] with some multiband compression after it, optionally chained into [[Grain Delay]] (Spray for L/R variation, an MPE Slide + mouse-XY dual control of its position) for further texture
+  - Source foley from a sample pack, freesound.org, or your own recordings (an iPhone's Voice Memos app works — record a crumpled-paper hit or similar, then copy/paste it straight onto a Mac).
+  - Drag a batch of foley one-shots onto a dashed grid (Command/Control-4) so they play back-to-back, consolidate (Command/Control-J) into one file, then drop that into [[Granulator 3]] with some multiband compression after it, optionally chained into [[Grain Delay]] (Spray for L/R variation, an MPE Slide + mouse-XY dual control of its position) for further texture.
   - Record a new audio track live while turning knobs (Variation, a random per-ear-differing LFO, Spread) to capture an evolving texture pass rather than a static setting.
   - → [[Granulator 3]], [[Grain Delay]] — dnksaus, [Texturing Your Tracks in Ableton](https://www.youtube.com/watch?v=9Bab-gq4E00)
 - **Reverse + foley-as-impulse-response for a percussive texture layer**
-  - Once a granulated texture exists, reverse the whole sample and run it through [[Hybrid Reverb]] with another foley/percussion one-shot dropped in as the convolution impulse response (convolution-only is fine)
-  - After consolidating, switch to Beats mode with the single-arrow warp mode and turn transient preservation down for a differently-shaped result
+  - Once a granulated texture exists, reverse the whole sample and run it through [[Hybrid Reverb]] with another foley/percussion one-shot dropped in as the convolution impulse response (convolution-only is fine).
+  - After consolidating, switch to Beats mode with the single-arrow warp mode and turn transient preservation down for a differently-shaped result.
   - Freeze and flatten once it's dialed in.
   - → [[Hybrid Reverb]] — dnksaus, [Texturing Your Tracks in Ableton](https://www.youtube.com/watch?v=9Bab-gq4E00)
 - **The "Flux" grain-size envelope move for evolving texture, then a reversed offset layer under the snare**
-  - In the Envelopes tab, set the grid to dashed and modulate the *max* of Grain Size for a slowly evolving grain character (this move is called "Flux")
+  - In the Envelopes tab, set the grid to dashed and modulate the *max* of Grain Size for a slowly evolving grain character (this move is called "Flux").
   - Duplicating/scrunching/extending/inverting that automation across the whole clip and re-consolidating, then switching to Beats mode at a bar/half-bar length (transient preservation off) and finally reversing + offsetting the result by about half a bar, produces a distinct textural layer that sits well under a snare hit.
-  - — dnksaus, [Texturing Your Tracks in Ableton](https://www.youtube.com/watch?v=9Bab-gq4E00)
+  - *Source:* dnksaus, [Texturing Your Tracks in Ableton](https://www.youtube.com/watch?v=9Bab-gq4E00)
 - **Layer texture through MIDI instead of audio-only**
   - Group a synth into an Instrument Rack, drag a texture sample in, then either slice it (if long enough) or convert it to [[Sampler]] and randomize its start point/pan/pitch per note (see [[Sampler]] for the exact Velocity→Sample Offset recipe) so a held or repeated note never plays the identical texture twice.
   - → [[Sampler]] — dnksaus, [Texturing Your Tracks in Ableton](https://www.youtube.com/watch?v=9Bab-gq4E00)
@@ -150,20 +150,20 @@ swept: 2026-07-19
   - [[Meld]]'s dedicated texture synth engines plus its built-in modulators (and a filter) can generate a usable weird texture from scratch when field-recorded/foley material isn't available.
   - → [[Meld]] — dnksaus, [Texturing Your Tracks in Ableton](https://www.youtube.com/watch?v=9Bab-gq4E00)
 - **Make a texture track its source's dynamics or fall/rise with a transient**
-  - An [[Envelope Follower]] mapped to a volume-raising [[Utility]] makes a texture layer follow a drum loop or lead line's dynamics rather than sitting static
+  - An [[Envelope Follower]] mapped to a volume-raising [[Utility]] makes a texture layer follow a drum loop or lead line's dynamics rather than sitting static.
   - Frequency-shifting the texture, running [[Auto Pan]] in sample-and-hold mode, or having a delay rise/fall in time with the source's transient are further movement options for the same layer.
   - → [[Envelope Follower]], [[Auto Pan]] — dnksaus, [Texturing Your Tracks in Ableton](https://www.youtube.com/watch?v=9Bab-gq4E00)
 - **Build ambient beds from a randomized "sound blender" rack**
-  - Load ~8 unrelated instruments into one rack, randomize which one fires per note (chain-selector + [[Expression Control]], see [[Randomized Rack Design]]), record long overdubbed passes through a [[Looper]] with modulated speed/reverse/feedback and a glitch chain ([[Echo]] → [[Beat Repeat]]), then resample the result into a finished ambient-bed clip
+  - Load ~8 unrelated instruments into one rack, randomize which one fires per note (chain-selector + [[Expression Control]], see [[Randomized Rack Design]]), record long overdubbed passes through a [[Looper]] with modulated speed/reverse/feedback and a glitch chain ([[Echo]] → [[Beat Repeat]]), then resample the result into a finished ambient-bed clip.
   - Layer a root note, a bass part, and a placeholder vocal over it to judge how it sits as an actual song foundation rather than an isolated sound-design experiment.
   - → [[Looper]] — dnksaus, [looper is actually a SOUND BLENDER](https://www.youtube.com/watch?v=fDTkW7H4FaE)
 - **Archive every good resample immediately**
-  - Right-click a rendered clip → Show in Finder → drag it into a personal sample-bank folder and label it, so ambient-bed renders accumulate into a reusable personal library across sessions instead of getting lost in one project
-  - — dnksaus, [looper is actually a SOUND BLENDER](https://www.youtube.com/watch?v=fDTkW7H4FaE)
+  - Right-click a rendered clip → Show in Finder → drag it into a personal sample-bank folder and label it, so ambient-bed renders accumulate into a reusable personal library across sessions instead of getting lost in one project.
+  - *Source:* dnksaus, [looper is actually a SOUND BLENDER](https://www.youtube.com/watch?v=fDTkW7H4FaE)
 - **Trashy capture paths as texture**
-  - Phone-mic room drums ("just put my phone in the room"), sampling a keyboard through a Discord call, iPhone-mic room recordings (Mount Dwel's whole aesthetic: "he's really into doing stuff in the room with iPhone mics, that's why it sounds all roomy") — the degraded capture IS the ambience
-  - Also the "goat birds" nature sample he hears "in so many records" for instant air
-  - — Lophiile, [Alina Baraz breakdown](https://www.youtube.com/watch?v=mdfdbKBmY_A) & [Starting a Song from a Drum Loop](https://www.youtube.com/watch?v=DBK3n5pX35A)
+  - Phone-mic room drums ("just put my phone in the room"), sampling a keyboard through a Discord call, iPhone-mic room recordings (Mount Dwel's whole aesthetic: "he's really into doing stuff in the room with iPhone mics, that's why it sounds all roomy") — the degraded capture IS the ambience.
+  - Also the "goat birds" nature sample he hears "in so many records" for instant air.
+  - *Source:* Lophiile, [Alina Baraz breakdown](https://www.youtube.com/watch?v=mdfdbKBmY_A) & [Starting a Song from a Drum Loop](https://www.youtube.com/watch?v=DBK3n5pX35A)
 - **A road recording under the whole song** for a nighttime-city feel (Burial's ambient-soundscape influence) + vinyl crackle — Disclosure, [How We Made Latch](https://youtu.be/u-0Q41XB7U4)
 - **Rainforest noise in the chorus** as a subtle bed you don't consciously notice — Disclosure, [Talk (with Khalid)](https://youtu.be/PBbnvElf9ac)
 - **Vinyl crackle / a baseline of hiss** so the track never hits dead silence — Disclosure, [Simply Won't Do](https://youtu.be/9hH6cINBMPE)

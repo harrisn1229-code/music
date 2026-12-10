@@ -21,7 +21,8 @@ briefed: backlog
 ## Synopsis
 
 - A from-scratch breakdown of an 80s synthwave/pop instrumental in the vein of The Weeknd's *Dawn FM*-era sound — loner's usual "here's exactly how I built this" format, walking through sound design, bass, drums, extra melodic layers, and arrangement in order.
-  - The build leans on a single Juno-style software synth for almost every melodic/harmonic role (main pad, bass, second "chorus-lift" pad, pluck texture, bell counter-melody), each instance run through its own small effects chain rather than one shared bus — the recurring recipe across all of them is dry-and-bright at the source, then chorus + reverb (sometimes heavy) + EQ (cut lows, sometimes mids) + delay to taste.
+  - The build leans on a single Juno-style software synth for almost every melodic/harmonic role (main pad, bass, second "chorus-lift" pad, pluck texture, bell counter-melody), each instance run through its own small effects chain rather than one shared bus
+    - The recurring recipe across all of them is dry-and-bright at the source, then chorus + reverb (sometimes heavy) + EQ (cut lows, sometimes mids) + delay to taste.
   - The most valuable material is the layering logic: rather than one "big" pad doing everything, the pad, bass, and drums each carry a distinct piece of the bounce/rhythm, and additional layers (second pad, pluck, bell) are reserved for specific song moments (chorus lift, transitions, end-of-verse variation) instead of running throughout.
   - Drums come from two Splice kits picked specifically for their "80s pop" character rather than a generic trap/hip-hop bank, with the video's now-familiar hi-hat recipe (shorten, pitch down, nudge off the kick with a named keyboard-shortcut workflow: Select None → Ctrl+A → Shift-right twice) making its third confirmed appearance across this channel's back catalog.
   - Arrangement is kept deliberately simple — a quick two-part intro, panned descending toms into a Splice "BWB kit" riser, a chopped-and-duplicated snare roll built with the Cut tool, and a verse/chorus contrast built entirely from muting the main pad (verse = no pad, chorus = pad + arp + everything) rather than writing new parts per section.
@@ -64,7 +65,8 @@ briefed: backlog
 
 **Bell counter-melody**
 - A simple bell patch (again from the Juno instrument), added as a **one-off melodic variation device**: it only shows up "for the end of the verses and stuff, just to give it a bit of variation," not throughout.
-- Delay recipe called out as a repeat favorite ("I like to use this delay a lot"): **tape-style, eighth-note, ping-pong** (bounces side to side), with **modulation turned down**, **drive set low**, and **mix pushed up quite a lot** — the wet delay signal is doing most of the audible work on this layer. Owned lane: **EchoBoy** (tape echo types + built-in ping-pong routing match this recipe closely).
+- Delay recipe called out as a repeat favorite ("I like to use this delay a lot"): **tape-style, eighth-note, ping-pong** (bounces side to side), with **modulation turned down**, **drive set low**, and **mix pushed up quite a lot**
+  - The wet delay signal is doing most of the audible work on this layer. Owned lane: **EchoBoy** (tape echo types + built-in ping-pong routing match this recipe closely).
 - → [[EchoBoy]], [[Arrangement and Song Form]]
 
 **Arrangement / structure**

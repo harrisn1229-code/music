@@ -19,7 +19,8 @@ briefed: backlog
 
 ## Synopsis
 
-- A pure performance montage, not a lesson: BassBuzz's Josh plays through 30 iconic basslines back-to-back in 6:37 (~13 seconds each), "played chronologically from Cream to Led Zeppelin to Gorillaz" per the description — this is the classic-rock/general sibling of [[Top 30 Most Iconic FUNK Bass Riffs]], sharing that video's exact format (same channel, same runtime ballpark, same companion-resource pattern) and its beginner-repertoire siblings [[First 50 Songs You Should Play on Bass]] and [[5 Beginner Bass Riffs (You Can’t F*** Up)]].
+- A pure performance montage, not a lesson: BassBuzz's Josh plays through 30 iconic basslines back-to-back in 6:37 (~13 seconds each), "played chronologically from Cream to Led Zeppelin to Gorillaz" per the description
+  - This is the classic-rock/general sibling of [[Top 30 Most Iconic FUNK Bass Riffs]], sharing that video's exact format (same channel, same runtime ballpark, same companion-resource pattern) and its beginner-repertoire siblings [[First 50 Songs You Should Play on Bass]] and [[5 Beginner Bass Riffs (You Can’t F*** Up)]].
   - There is essentially no spoken narration; the video never names a song on-screen.
   - The actual song list comes from a companion Spotify playlist linked in the description, reproduced in order below, cross-checked against four lyric fragments clean enough to identify in the captions.
   - A second companion resource — a Noteflight score with tab/sheet music for all 30, "in order" — is linked in the description but wasn't loadable from this environment (see Source).
@@ -87,4 +88,6 @@ None of the other riffs come with any settings, fingering, or arrangement detail
 - [Top 30 Most Iconic Bass Riffs](https://www.youtube.com/watch?v=XP5Fr_ugxPY) — BassBuzz, 6:37, uploaded 2023-01-28.
 - Companion song list: [Spotify playlist](https://open.spotify.com/playlist/3ZEqrMzUGcmRv9T7qDMS4K) (linked in the video description) — source of the numbered list above; the video itself never enumerates the songs in on-screen text or narration.
 - Companion tab/sheet music: [Noteflight score](https://www.noteflight.com/scores/view/b6aba8d47d8e6e620b177f33b0d55a0460bc8e5e) "for every iconic bass riff, in order" (linked in the description; page not fetched in this pass, so its contents aren't reflected above beyond the description's own claim).
-- Transcript: captions, **low confidence** — only 74 words of caption text exist for a 6:37 runtime because this is a non-narrated performance montage; the captions capture stray sung/played lyrics bleeding through the mix rather than instruction. Four phrases were clean enough to positively identify a song (see Content section above); the rest are too generic to attribute to a specific riff and are left unmatched rather than guessed. Full transcript: [[Top 30 Most Iconic Bass Riffs (transcript)]].
+- Transcript: captions, **low confidence** — only 74 words of caption text exist for a 6:37 runtime because this is a non-narrated performance montage
+  - The captions capture stray sung/played lyrics bleeding through the mix rather than instruction. Four phrases were clean enough to positively identify a song (see Content section above)
+  - The rest are too generic to attribute to a specific riff and are left unmatched rather than guessed. Full transcript: [[Top 30 Most Iconic Bass Riffs (transcript)]].

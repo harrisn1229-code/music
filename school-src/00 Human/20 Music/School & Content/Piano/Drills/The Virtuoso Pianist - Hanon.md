@@ -52,16 +52,26 @@ These are printed in the book and they are the method, not preamble:
 ## How to run it
 
 - **Part I as a warm-up set** is the normal use — 15 minutes, exercises 1–20 in order, at whatever tempo is clean.
-- Nate's lane here is **writing and producing, not classical pedagogy**, so the honest scope is: enough keyboard facility to voice chords and play parts in, not a route to Part III. Parts II and III are available if wanted, but nothing in the school assumes them.
+- Nate's lane here is **writing and producing, not classical pedagogy**, so the honest scope is: enough keyboard facility to voice chords and play parts in, not a route to Part III.
+  - Parts II and III are available if wanted, but nothing in the school assumes them.
 - Hanon is famously criticised for being unmusical — the criticism is fair and doesn't matter for this purpose. It builds hands. Musicality comes from the repertoire, not the drill book.
 
 ## Practice index
 
-Read start to finish across all 116 pages to build this. One row per exercise, keyed `hanon-1` … `hanon-60` in the progress file (`Machine/School/progress-nate.json`) — no note per exercise, this table is the whole index. Page numbers are the PDF's own page count (1–116, matching the `pages` parameter), not the printed book-page numbers visible in some scans.
+- Read start to finish across all 116 pages to build this.
+- One row per exercise, keyed `hanon-1` … `hanon-60` in the progress file (`Machine/School/progress-nate.json`) — no note per exercise, this table is the whole index.
+- Page numbers are the PDF's own page count (1–116, matching the `pages` parameter), not the printed book-page numbers visible in some scans.
 
-**Page numbers corrected 2026-08-20 (spec-172).** Exercises 32–38 were each recorded one page late. Verified against the scan: PDF p.42 carries *"Turning the thumb under the 2nd finger. / 32. / M.M. ♩ = 40 to 72"*, p.46 carries both 36 and 37, p.47 carries 38 (running onto 48), and p.49 carries 39 with M.M. ♩=60 to 120 — which is where the drift ends, absorbed by 38's two-page span. Exercise 39 onward was already right. Caught when the page images went on screen and stopped matching the text beside them.
+- **Page numbers corrected 2026-08-20 (spec-172).** Exercises 32–38 were each recorded one page late.
+- Verified against the scan: PDF p.42 carries *"Turning the thumb under the 2nd finger. / 32. / M.M. ♩ = 40 to 72"*, p.46 carries both 36 and 37, p.47 carries 38 (running onto 48), and p.49 carries 39 with M.M. ♩=60 to 120
+- Which is where the drift ends, absorbed by 38's two-page span.
+- Exercise 39 onward was already right.
+- Caught when the page images went on screen and stopped matching the text beside them.
 
-**Tempo sourcing, honestly:** Part I's own text gives one blanket mark for all 20 exercises — *"begin with the metronome set at 60, gradually increasing the speed up to 108."* Part II opens with the same "M.M. ♩=60 to 108" heading over Exercise 21 and no new mark appears until Exercise 32, so 21–31 carry that same block figure, not an independently-printed one. From Exercise 32 on, and throughout Part III, **every exercise (or exercise-group) prints its own M.M. mark**, and those are transcribed exactly. Exercises 36–38 print no tempo at all in this scan — left blank rather than guessed.
+- **Tempo sourcing, honestly:** Part I's own text gives one blanket mark for all 20 exercises
+- *"begin with the metronome set at 60, gradually increasing the speed up to 108."* Part II opens with the same "M.M. ♩=60 to 108" heading over Exercise 21 and no new mark appears until Exercise 32, so 21–31 carry that same block figure, not an independently-printed one.
+- From Exercise 32 on, and throughout Part III, **every exercise (or exercise-group) prints its own M.M. mark**, and those are transcribed exactly.
+- Exercises 36–38 print no tempo at all in this scan — left blank rather than guessed.
 
 | # | Part | What it trains | Page(s) | Tempo target (M.M. ♩) |
 |---|---|---|---|---|
@@ -126,7 +136,12 @@ Read start to finish across all 116 pages to build this. One row per exercise, k
 | 59 | III | Fourfold trill in sixths, combining 1st+4th and 2nd+5th fingers | 109–110 | 40→84 |
 | 60 | III | The tremolo — "played with the same rapidity as the roll on the drum" | 111–116 | 48→72 |
 
-Pages 98–110 (Exercises 56–59) are page **ranges**, not single-page pins — this stretch of the scan has several short exercises sharing pages. The drift once noted here has a concrete cause, found 2026-09-14: **PDF pp. 98 and 99 are the same image** (both pages reference the same embedded scan object), so one real page — the opening of Exercise 56, carrying its heading, its C-major start and its printed metronome mark — is absent from the file. p. 98 is the *special fingerings for the fourfold trill* page, which belongs with Exercises 54–55; Exercise 56's readable material begins at p. 100, part-way in at A minor. The starts of Exercises 57 (p. 104), 58 (p. 107), 59 (p. 109) and 60 (p. 111) were each re-read off the raster and are exact.
+- Pages 98–110 (Exercises 56–59) are page **ranges**, not single-page pins — this stretch of the scan has several short exercises sharing pages.
+- The drift once noted here has a concrete cause, found 2026-09-14: **PDF pp. 98 and 99 are the same image** (both pages reference the same embedded scan object), so one real page
+- The opening of Exercise 56, carrying its heading, its C-major start and its printed metronome mark
+- Is absent from the file. p. 98 is the *special fingerings for the fourfold trill* page, which belongs with Exercises 54–55
+- Exercise 56's readable material begins at p. 100, part-way in at A minor.
+- The starts of Exercises 57 (p. 104), 58 (p. 107), 59 (p. 109) and 60 (p. 111) were each re-read off the raster and are exact.
 
 ## Progress
 
@@ -136,4 +151,6 @@ Pages 98–110 (Exercises 56–59) are page **ranges**, not single-page pins —
 
 ## Related
 
-[[Drill Index]] · [[Chord Inversions]] · [[Chords by Key]]
+- [[Drill Index]]
+- [[Chord Inversions]]
+- [[Chords by Key]]

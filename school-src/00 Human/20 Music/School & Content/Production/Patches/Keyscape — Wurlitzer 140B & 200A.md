@@ -36,14 +36,14 @@ swept: 2026-07-19
 ## From videos
 
 - **Real Wurlitzer engineering context this digital patch doesn't need to worry about, but worth knowing for authenticity**
-  - The 200 (non-A) and 200A differ mainly in amp construction — 200A moved the preamp board to reduce noise, but a "vintage" noise floor is more a symptom of an aging/dying amp than inherent tone character
-  - a tech recommends replacing dead/hissy amps (Vintage Vibe and similar) rather than treating hiss as part of the sound.
-  - **Not every Wurlitzer has an effects loop that returns through its internal speakers** (unlike a Rhodes) — plugging a pedal into some units' aux out just sends to the recording desk, bypassing the onboard speakers entirely
-  - a custom board was needed on one unit specifically to route pedal effects back through the internal speaker cabinet with correct impedance (no need to pad the pedal's input level down).
-  - **A parallel dry/wet miking-adjacent technique, borrowed from how guitarists reamp**: mult the Wurlitzer's line out BEFORE the effects loop, so you keep a clean, full-transient/full-fidelity dry signal alongside the effected one
+  - The 200 (non-A) and 200A differ mainly in amp construction — 200A moved the preamp board to reduce noise, but a "vintage" noise floor is more a symptom of an aging/dying amp than inherent tone character.
+  - A tech recommends replacing dead/hissy amps (Vintage Vibe and similar) rather than treating hiss as part of the sound.
+  - **Not every Wurlitzer has an effects loop that returns through its internal speakers** (unlike a Rhodes) — plugging a pedal into some units' aux out just sends to the recording desk, bypassing the onboard speakers entirely.
+  - A custom board was needed on one unit specifically to route pedal effects back through the internal speaker cabinet with correct impedance (no need to pad the pedal's input level down).
+  - **A parallel dry/wet miking-adjacent technique, borrowed from how guitarists reamp**: mult the Wurlitzer's line out BEFORE the effects loop, so you keep a clean, full-transient/full-fidelity dry signal alongside the effected one.
   - Since once an effect (e.g. a phaser) is printed onto the signal it can't be un-effected later, preserving the dry copy is the same logic as a guitarist keeping a DI for later reamping.
-  - **A deliberate low-end-shaping mic'ing choice**: engineers who close-mic a Wurlitzer's small internal speakers (described as literally car-door-speaker-sized) specifically get less deep low end than the line/DI signal
-  - a way to keep the part from conflicting with a bass part in the mix, achieved by mic choice/placement rather than an EQ move after the fact.
+  - **A deliberate low-end-shaping mic'ing choice**: engineers who close-mic a Wurlitzer's small internal speakers (described as literally car-door-speaker-sized) specifically get less deep low end than the line/DI signal.
+  - A way to keep the part from conflicting with a bass part in the mix, achieved by mic choice/placement rather than an EQ move after the fact.
   - A kill switch on the internal speakers lets you record purely DI without speaker bleed when that's preferred instead. → Anthony Marinelli Music (feat. Ben Bove/retrorentals.net), [[Wurlitzer Electric Piano Sound Comparison - 120 vs 140 140B 200]]
 
 ## See also

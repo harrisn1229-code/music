@@ -22,7 +22,9 @@ Second installment of the orchestra crash-course (after [[How to compose for Str
 
 ## Techniques
 
-- See [[Brass Section Arranging]] for the complete breakdown — summary here: pitch comes from buzzing the lips against the mouthpiece (embouchure) to resonate the air column inside the tube; tube length sets which harmonic series is available, and valves/slides change that length to switch between series, while embouchure alone moves between notes *within* a series (demonstrated cleanly on the valveless bugle, which only ever accesses one series).
+- See [[Brass Section Arranging]] for the complete breakdown
+  - Summary here: pitch comes from buzzing the lips against the mouthpiece (embouchure) to resonate the air column inside the tube
+  - Tube length sets which harmonic series is available, and valves/slides change that length to switch between series, while embouchure alone moves between notes *within* a series (demonstrated cleanly on the valveless bugle, which only ever accesses one series).
   - A typical orchestral brass section: 4 French horns, 2-3 trumpets, 2 tenor trombones, 1 bass trombone, 1 tuba.
   - Range extends well beyond an instrument's "official" ceiling for a skilled player via embouchure control.
   - Cylindrical-bore instruments (trumpet, trombone) sound brighter; conical-bore instruments (French horn, tuba, euphonium, flugelhorn) sound more mellow — mutes further shape tone/volume.

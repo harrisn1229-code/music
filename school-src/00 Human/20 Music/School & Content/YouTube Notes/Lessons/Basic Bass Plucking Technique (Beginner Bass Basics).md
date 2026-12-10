@@ -20,7 +20,8 @@ briefed: backlog
 ## Synopsis
 
 - A short, focused BassBuzz beginner video that isolates the plucking-hand fundamentals down to their absolute floor — thumb anchoring, alternating index-middle plucking, and the pull-across-not-up tone rule — then immediately puts them to work in a two-string, open-string "disco" play-along groove (E and A strings only, no fretting).
-  - Every core mechanic here (thumb anchor, alternating plucking, pull-across) is already the vault's most thoroughly documented beginner topic — see [[String Crossing and Plucking Patterns]] and [[Bass Note Muting Technique]], both of which already carry multiple independent corroborations of these exact same rules from other BassBuzz videos, including [[Beginner Bass Lesson No. 1 (Your Very First Lesson)]]'s near-identical Step 5.
+  - Every core mechanic here (thumb anchor, alternating plucking, pull-across) is already the vault's most thoroughly documented beginner topic
+    - See [[String Crossing and Plucking Patterns]] and [[Bass Note Muting Technique]], both of which already carry multiple independent corroborations of these exact same rules from other BassBuzz videos, including [[Beginner Bass Lesson No. 1 (Your Very First Lesson)]]'s near-identical Step 5.
   - The video's one genuinely fresh contribution is the specific two-open-string groove itself, built up across three tempos (slow/medium/full), plus a crisp, explicit statement of the left-hand mute move needed to keep two open strings from ringing together mid-groove.
 
 ## What's taught

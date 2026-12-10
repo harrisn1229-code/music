@@ -40,7 +40,8 @@ Part of [[Music Theory]] → [[Transcribing and Playing by Ear]]. Brandon D'Eon'
 
 ## Caveat
 
-No single form here is essential on its own — the biggest lever for real-world ear development named in the source is simply **spending time playing with real musicians**, with this ranking meant as a sequencing guide, not a checklist to complete in full.
+- No single form here is essential on its own
+- The biggest lever for real-world ear development named in the source is simply **spending time playing with real musicians**, with this ranking meant as a sequencing guide, not a checklist to complete in full.
 
 ## Related
 

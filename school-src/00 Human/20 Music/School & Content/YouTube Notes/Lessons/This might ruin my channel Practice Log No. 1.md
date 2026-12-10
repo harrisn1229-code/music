@@ -49,7 +49,8 @@ briefed: backlog
 ## Routed to
 
 - [[Guitar Nail Care]] — new technique note; the full glue/buff/cuticle-oil extraction, reusable beyond this one video.
-- Practice-window structure (timer app, category breakdown, "finish the system, then practice it" rule) is kept on this page only — it's Jared's personal system, distinct from Nate's own automated lane-based practice tracking in [[Practice System Config]] / Practice Goals *(retired 2026-08-12, spec-158)*, and not force-fit into that architecture. Worth a read if refining that system later, but not adopted here.
+- Practice-window structure (timer app, category breakdown, "finish the system, then practice it" rule) is kept on this page only
+  - It's Jared's personal system, distinct from Nate's own automated lane-based practice tracking in [[Practice System Config]] / Practice Goals *(retired 2026-08-12, spec-158)*, and not force-fit into that architecture. Worth a read if refining that system later, but not adopted here.
 - **Follow-up:** the "Vocabulary" category previewed here (scales through the circle of fourths, arpeggios/chord-tone work) is demonstrated in full on [[The Scale Practice Method That Forces You to Really Know Your Fretboard]] (practice log #5) → [[Circle-of-Fourths One-Position Scale Drill]].
 - **Direct sequel — Practice Log #2:** [[The ultimate practice system is coming together (how I'm tracking progress)]] delivers the concrete tracking-system walkthrough this video only previewed — the spreadsheet design (planning sheet = tracking record), the milestone-not-a-diary philosophy, red-cell visual triage, and the arpeggio/chord-tone vocabulary grid.
 

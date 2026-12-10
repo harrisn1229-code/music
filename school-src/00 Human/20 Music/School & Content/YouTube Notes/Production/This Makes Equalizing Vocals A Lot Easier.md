@@ -29,7 +29,10 @@ tags: [yt-note, music, production, eq, vocal, de-essing, dynamic-eq]
   - Delay does the same thing.
   - **Practical implication: if you EQ only at the start of a chain without accounting for this, a lot of that balance gets quietly undone by everything downstream.** → [[EQ]], [[Compression]], [[Reverb]], [[Delay]], [[Saturation and Distortion]], [[All Processing is Connected - Crucial Knowledge for Pro Mixes & Masters]]
 - **Why EQ the start of a vocal chain at all, if downstream processors will partly undo it? To control what gets FED into those processors, not to fully balance the vocal in one pass.**
-  - The first EQ's job is damage control and pre-shaping, not final tone: high-pass below the fundamental to remove plosives/rumble/unmusical low content before it can be amplified by later saturation or compression; a bell cut on an overly hot low-mid range before it gets compressed harder than it should be; a small boost on a range you WANT more of before a compressor, since makeup gain after compression will amplify that pre-boosted range further and can pick up a slightly more "processed" character as a side effect. → [[EQ]], [[Compression Staging]]
+  - The first EQ's job is damage control and pre-shaping, not final tone: high-pass below the fundamental to remove plosives/rumble/unmusical low content before it can be amplified by later saturation or compression
+    - A bell cut on an overly hot low-mid range before it gets compressed harder than it should be
+    - A small boost on a range you WANT more of before a compressor, since makeup gain after compression will amplify that pre-boosted range further and can pick up a slightly more "processed" character as a side effect.
+    - → [[EQ]], [[Compression Staging]]
 - **Dynamic EQ vs. a dedicated de-esser for sibilance — same CPU cost, different control tradeoffs, plus a dual-filter dynamic-EQ recipe if you go that route.**
   - Both cost about the same computationally (a dynamic bell filter ≈ a de-esser as a processing load).
   - Dynamic EQ makes it EASIER to pinpoint the exact offending frequency; a dedicated de-esser or multiband compressor typically gives MORE control over the attack/release of the reaction.

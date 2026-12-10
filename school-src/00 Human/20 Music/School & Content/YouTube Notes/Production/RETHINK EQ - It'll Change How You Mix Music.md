@@ -18,7 +18,8 @@ tags: [yt-note, music, production, eq, psychoacoustics, dynamics, saturation]
 
 ## Synopsis
 
-- A conceptual reframe of EQ from Sage Audio: rather than "a tool that controls frequency response," the video walks through five side effects EQ has beyond tone-shaping — it works like a granular extension of the channel fader, it interacts with perceived loudness in a frequency-dependent (not flat) way, it reshapes dynamic range, it can isolate or amplify harmonic distortion introduced elsewhere in the chain, and at extreme settings it can produce genuine psychoacoustic illusions (phantom harmonics, perceived pitch shift).
+- A conceptual reframe of EQ from Sage Audio: rather than "a tool that controls frequency response," the video walks through five side effects EQ has beyond tone-shaping
+  - It works like a granular extension of the channel fader, it interacts with perceived loudness in a frequency-dependent (not flat) way, it reshapes dynamic range, it can isolate or amplify harmonic distortion introduced elsewhere in the chain, and at extreme settings it can produce genuine psychoacoustic illusions (phantom harmonics, perceived pitch shift).
   - None of this changes how to turn the knobs day-to-day, but it explains why an EQ move sometimes has a bigger or smaller effect on the overall mix than the dB number alone would suggest.
 
 ## Techniques
@@ -37,7 +38,8 @@ tags: [yt-note, music, production, eq, psychoacoustics, dynamics, saturation]
   - Chain: send to a parallel/aux track, low-pass to isolate just the fundamental, saturate, then EQ the resulting harmonic stack — boost a shelf above the fundamental to emphasize the added harmonics, or high-pass out the original fundamental entirely to isolate the distortion-generated content by itself, blending that back in at a controlled level.
   - This is a more precise way to dial in "how much grit vs. how much fundamental" than adjusting the saturator's own drive/mix alone. → [[Saturator]], [[Saturation and Distortion]]
 - **Extreme EQ boosts can create psychoacoustic illusions — phantom harmonics and perceived pitch shift — worth knowing as a ceiling, not a technique to reach for casually.**
-  - A large boost at a fundamental (e.g. +30 dB at 100 Hz) can shift the perceived pitch by up to roughly a semitone even though the actual fundamental frequency hasn't moved; a large boost at one frequency (e.g. 2 kHz) can cause the ear to perceive harmonics above it (4 kHz, 8 kHz…) that are not physically present in the signal at all.
+  - A large boost at a fundamental (e.g. +30 dB at 100 Hz) can shift the perceived pitch by up to roughly a semitone even though the actual fundamental frequency hasn't moved
+    - A large boost at one frequency (e.g. 2 kHz) can cause the ear to perceive harmonics above it (4 kHz, 8 kHz…) that are not physically present in the signal at all.
   - Useful mainly as an explanation for "why does this EQ move sound more drastic than the dB reading suggests" at aggressive settings. → [[EQ]]
 
 ## Routed to

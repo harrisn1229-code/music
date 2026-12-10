@@ -68,7 +68,7 @@ The question the placement asked (VOX-10), and the one worth having a real answe
   - *(general starting point — no specific Retune/Humanize values given, just the deliberate alternation)*
   - → [[Charli XCX Vocal Chain]] — Charli XCX / A.G. Cook / Finn Keane (Tape Notes), [[TN 185 Charli XCX, A. G. Cook, Finn Keane - Full Video Episode]]
 - **A working producer's blunt statement of the "when not to tune" case: heavy tuning/gridding is what sucks the soul out of a track.**
-  - Atticus Ross, describing a 90s over-produced radio-rock workflow he actively rejects
+  - Atticus Ross, describing a 90s over-produced radio-rock workflow he actively rejects.
   - Drums snapped perfectly in time, guitar glitches cleaned up, vocal "perfectly aligned to their grid, tuned"
   - "to my mind every essence of any soul would be sucked out of the music, and it would just become an unbearable listening experience to me... the imperfections are as important as the things that are correct." A direct, real-world reinforcement of this page's existing "when the deviation is the expression" and "when the genre's identity is a human voice" rules above
   - Not a new rule, but a working example of a producer choosing to leave a vocal untuned/unquantized as policy, not by accident.
@@ -87,27 +87,27 @@ The question the placement asked (VOX-10), and the one worth having a real answe
   - Pitch reference: **6 cents = 1 Hz**. Formant shifting (independent of pitch) makes a take read as a deeper/higher voice without moving the sung notes.
   - → [[Pitch and Formant]] — Sage Audio, [3 Ways to Tune Vocals (Explained in Detail)](https://www.youtube.com/watch?v=JX93IhTnuno)
 - **Sing a scratch/demo vocal through Auto-Tune deliberately for its texture, not correction.**
-  - Finneas recorded a chorus hook as a scratch vocal in his own voice and ran it through Auto-Tune specifically because the result sounded "very atypical" of his other output
-  - a demo-vocal identity/texture choice, not pitch correction, and the resulting texture is part of why the idea (later handed to Billie Eilish) read as catchy enough to keep.
+  - Finneas recorded a chorus hook as a scratch vocal in his own voice and ran it through Auto-Tune specifically because the result sounded "very atypical" of his other output.
+  - A demo-vocal identity/texture choice, not pitch correction, and the resulting texture is part of why the idea (later handed to Billie Eilish) read as catchy enough to keep.
   - → [[Auto-Tune Pro]], [[Melody Writing]] — Mix with the Masters (Finneas), [[Vocal production for Billie Eilish by Finneas]]
 - **Tune constantly, but hold a zero-audible-artifact bar — the same "invisible technique, missed if removed" test applied to reverb, delay, and doubling.**
   - Greg Wells: "same with tuning on a vocal — I never want to hear tuning on a vocal. I tune vocals all the time because it sounds better, but I don't want to hear any artifacts or any unnatural thing of tuning — there's a way to use the tuning plugins..." (transcript cuts off before naming the specific technique).
   - Confirms tuning belongs in the same "felt not heard" category as this vault's other vocal-effect discipline, not a special case where audible correction is acceptable.
   - → [[Pitch and Formant]], [[Artificial Double Tracking (ADT)]], [[Auto-Tune Pro]] — Greg Wells (Mix with the Masters), [[Bringing vocals out of the speakers with Greg Wells]]
 - **Un-tune the first verse specifically, leaving later sections corrected, to build a raw-to-big arc across the song.**
-  - They'd already tuned the vocal when the call came: "No — take the tune off of the first verse. It should just feel so raw it sounds like she's just speaking." Every breath was deliberately kept in on top of the un-tuned verse, reinforcing an intimate, whispered-close quality that then opens up big once the chorus arrives
+  - They'd already tuned the vocal when the call came: "No — take the tune off of the first verse. It should just feel so raw it sounds like she's just speaking." Every breath was deliberately kept in on top of the un-tuned verse, reinforcing an intimate, whispered-close quality that then opens up big once the chorus arrives.
   - Tuning treated as a per-SECTION arrangement choice, not one setting for the whole vocal.
   - → [[1 Main Vocal Track]], [[Vocal Stacks and Ad-libs]] — Mix with the Masters (Benny Blanco & Selena Gomez), [Behind the Track｜'Younger And Hotter Than Me' by Selena Gomez & benny blanco](https://www.youtube.com/watch?v=rkJ-LaoArUY)
 - **Leave a decades-old archival vocal completely untreated — "straight off the tape... no autotune involved" — as a deliberate authenticity choice when scoring around archival source material, not an oversight.**
-  - Building the "In My Room" section of the "Love & Mercy" bed-montage from Brian Wilson's own original master tape, composer Atticus Ross leaves the vocal exactly as recorded, stated directly on camera, rather than repairing/tuning it to sit against newly-composed modular-synth/guitar material built around it
+  - Building the "In My Room" section of the "Love & Mercy" bed-montage from Brian Wilson's own original master tape, composer Atticus Ross leaves the vocal exactly as recorded, stated directly on camera, rather than repairing/tuning it to sit against newly-composed modular-synth/guitar material built around it.
   - The imperfection of the original performance is the point, the opposite move from correcting a modern vocal to fit a polished mix.
   - → [[1 Main Vocal Track]] — Atticus Ross (Mix with the Masters), [Behind the Track｜ 'Love & Mercy' – Brian Wilson Tribute](https://www.youtube.com/watch?v=jTwSMtPakok)
 - **Deliberately pulling autotune back further than ever, to lean into a raw/natural vocal character rather than a corrected one.**
-  - 070 Shake and producer Dave state they've "kicked back off the autotune more than we ever have in the past," framed as an ongoing direction (wanting to go "deeper into... being as raw as I can with my voice"), and pair it with a near-zero vocal-FX chain and no comping (full takes only, redo rather than punch — see [[Vocal Comping and Takes]])
+  - 070 Shake and producer Dave state they've "kicked back off the autotune more than we ever have in the past," framed as an ongoing direction (wanting to go "deeper into... being as raw as I can with my voice"), and pair it with a near-zero vocal-FX chain and no comping (full takes only, redo rather than punch — see [[Vocal Comping and Takes]]).
   - The autotune pullback is one piece of a broader "let the performance be the sound" philosophy, not an isolated setting change.
   - *(no specific Retune/humanize numbers given — qualitative "pulled back" only)*
   - → [[1 Main Vocal Track]] — Mix with the Masters (070 Shake & Dave), [Behind the Track｜'Elephant' by 070 Shake](https://www.youtube.com/watch?v=OKBT8-0l9AI)
 - **Deliberately extreme, obviously-artificial pitch correction is a distinct creative tool from natural-sounding tuning, not a worse version of the same job.**
-  - Going for a hard-quantized, robotic vocal effect ("sound like a robot singing in a toilet") is a different goal than Melodyne-style natural tuning
+  - Going for a hard-quantized, robotic vocal effect ("sound like a robot singing in a toilet") is a different goal than Melodyne-style natural tuning.
   - The choice is about what a given part actually needs (do you want it to sound like a person, or like a machine), not about which tool/approach is objectively better.
   - → [[Vocal Stacks and Ad-libs]] — Disclosure, [10 Dance-Vocal Tricks](https://www.youtube.com/watch?v=CWmIqmSzhE8)

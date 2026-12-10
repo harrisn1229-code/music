@@ -43,16 +43,16 @@ briefed: backlog
 - [x] Sequential Circuits DrumTraks — Sequential Circuits → [[Sequential Circuits DrumTraks]]
 - [x] Casio RZ-1 — Casio → [[Casio RZ-1]]
 - [ ] Vermona DRM1 — Vermona — analog drum synth, synced to an 808-through-guitar-amp signal as the recurring layered drum signature across Tame Impala's *Deadbeat*
-  - See [[Sound Selection Guide]] — Kevin Parker (Tape Notes), [[TN 188 Tame Impala - Full Video Episode (Part 1)]] **Second sighting**
-  - 8-voice analogue drum synth, 73 dedicated real-time-tweak knobs, no preset storage/step sequencing
+  - See [[Sound Selection Guide]] — Kevin Parker (Tape Notes), [[TN 188 Tame Impala - Full Video Episode (Part 1)]] **Second sighting**.
+  - 8-voice analogue drum synth, 73 dedicated real-time-tweak knobs, no preset storage/step sequencing.
   - In Charli XCX / A.G. Cook / Finn Keane's studio gear list, no specific technique given (listed as "Vermona DRM1 MKIV"). → [[TN 185 Charli XCX, A.G. Cook, Finn Keane - Gear List]]
-  - Tape Notes **Third sighting, full technique** — layered under a live-recorded (chopped/edited) drum kit take for the first time, described as pairing live drums with the Vermona specifically
-  - Live kit for character/roughness, Vermona for a "classic electronic" backbone
+  - Tape Notes **Third sighting, full technique** — layered under a live-recorded (chopped/edited) drum kit take for the first time, described as pairing live drums with the Vermona specifically.
+  - Live kit for character/roughness, Vermona for a "classic electronic" backbone.
   - Also layered again with a [[Roland TR-606]] for "heavy but crunchy" character elsewhere on the same album.
   - Parallel compression/saturation on the combined drums was tried and rejected for taking away from the "joy... roughness of it."
   - → [[Layering and Stacking]], [[Compression Staging]] — [[TN 185 Charli XCX, A. G. Cook, Finn Keane - Full Video Episode]]
 - [ ] Roland TR-1000 Rhythm Creator — Roland — Roland's flagship 14-voice hybrid (analog circuits + digital engine) drum machine with stereo sampling
-  - In Overmono's studio gear list, no specific technique given
+  - In Overmono's studio gear list, no specific technique given.
   - [[TN 187 Overmono - Gear List]] — Tape Notes **Third sighting**
   - Also confirmed in Joy Anonymous's studio gear list, no specific technique given. → [[TN 186 Joy Anonymous - Gear List]]
   - Tape Notes **Fourth sighting, with technique** — used live as part of Joy Anonymous's stage rig, praised as "a very alive machine" they were still exploring. → [[TN 186 Joy Anonymous - Full Video Episode]]
@@ -61,8 +61,8 @@ briefed: backlog
 
 ## Synths
 - [ ] Moog Matriarch — Moog — 4-note paraphonic semi-modular analog synth **Second sighting, technique** — played live by a collaborator (Tommy Champion) into a larger modular rig for a bass/chord part on Joy Anonymous's "Like You Used To," run through a Szechuan Saturator
-  - The same modular rig was later brought on stage to perform the song live. → [[TN 186 Joy Anonymous - Full Video Episode]] — Tape Notes, 49-note keybed, 4 analog oscillators, stereo ladder filters, dual envelopes, stereo analog bucket-brigade delay, 90 patch points
-  - In Joy Anonymous's studio gear list, no specific technique given — [[TN 186 Joy Anonymous - Gear List]] — Tape Notes
+  - The same modular rig was later brought on stage to perform the song live. → [[TN 186 Joy Anonymous - Full Video Episode]] — Tape Notes, 49-note keybed, 4 analog oscillators, stereo ladder filters, dual envelopes, stereo analog bucket-brigade delay, 90 patch points.
+  - In Joy Anonymous's studio gear list, no specific technique given — [[TN 186 Joy Anonymous - Gear List]] — Tape Notes.
 - [ ] Korg PS-3300 (FS reissue) — Korg — fully polyphonic (fewer than 50 originals built, late 1970s): 3 complete, independently-mixable oscillator/filter/level "modules" per note, patchable modulation matrix with a voltage-processor attenuator utility, a dedicated delay-stage AR envelope, and sample & hold that can sample noise (random) or a slow sine LFO (a non-random, trending stepped output)
   - Anthony Marinelli Music (feat. Korg's Luke), [[New Korg PS-3300 FS Deep Dive at NAMM 2024]]
 - [x] Minimoog Model D — Moog → [[Minimoog Model D]]
@@ -72,7 +72,7 @@ briefed: backlog
 - [x] Roland Jupiter-4 — Roland → [[Roland Jupiter-4]]
 - [x] Roland SH-101 — Roland → [[Roland SH-101]]
 - [ ] Roland SH-1 — Roland — 1978 single-VCO mono synth, distinct from the more common SH-101
-  - Kevin Parker's "trusty" solo synth on Tame Impala's "My Old Ways" (*Deadbeat*), chosen for its simple/"primitive" tone, framed as a deliberate callback to 60s organ-style noodling solos (The Doors' "Light My Fire")
+  - Kevin Parker's "trusty" solo synth on Tame Impala's "My Old Ways" (*Deadbeat*), chosen for its simple/"primitive" tone, framed as a deliberate callback to 60s organ-style noodling solos (The Doors' "Light My Fire").
   - See [[Sound Selection Guide]] — Kevin Parker (Tape Notes), [[TN 188 Tame Impala - Full Video Episode (Part 1)]]
 - [x] Roland TB-303 — Roland → [[Roland TB-303]]
 - [x] Roland JX-3P / JX-8P — Roland → [[Roland JX-3P - JX-8P]]
@@ -82,32 +82,39 @@ briefed: backlog
 - [x] Sequential Prophet-600 — Sequential Circuits → [[Sequential Prophet-600]]
 - [x] Sequential Prophet VS — Sequential Circuits → [[Sequential Prophet VS]]
 - [ ] Roland System 100 — Roland — semi-modular synth/processor with a filter, flanger, and phase shifter
-  - Used to process a Synclavier FM tone (raw sawtooth-like character) on the 1981 film *Blue Thunder* score, with the filter automated live to follow the written orchestral score's dynamic markings (mezzo forte, forte) so the synth part's expression tracked the orchestra's own phrasing
+  - Used to process a Synclavier FM tone (raw sawtooth-like character) on the 1981 film *Blue Thunder* score, with the filter automated live to follow the written orchestral score's dynamic markings (mezzo forte, forte) so the synth part's expression tracked the orchestra's own phrasing.
   - Anthony Marinelli Music, [[Blue Thunder - The Sounds I Made For The Film]]
 - [ ] Yamaha DX7 — Yamaha
 - [ ] Yamaha CS-80 — Yamaha
 - [ ] Yamaha CS-5 / CS-15 — Yamaha Overmono used a CS-15 dry-ish for Barum's bassline — just a compressor and a touch of F501-style chorus, praised for sounding "amazing straight out of the box" with minimal processing needed.
-  - → [[TN 187 Overmono - Full Video Episode]] — Tape Notes
+  - → [[TN 187 Overmono - Full Video Episode]] — Tape Notes.
 - [ ] Oberheim OB-X / OB-Xa — Oberheim
 - [ ] Oberheim SEM (Synthesizer Expander Module) — Oberheim — named source for Jake One's bright, unorthodox synth sound (Travis Scott, *A Man*)
   - No owned SEM-specific emulation, best-match reference in the meantime is [[Oberheim OB-Xa]] (a different, fuller polysynth, not a true substitute) — loner, [the secret samplemaker behind Southside's best beats!?](https://www.youtube.com/watch?v=WLOHe9CJChY).
-  - **Design credits, for whenever this gets its own note**: architecture by Tom Oberheim and Jim Cooper
-  - Oscillator section designed by E-mu founder Dave Rossum
+  - **Design credits, for whenever this gets its own note**: architecture by Tom Oberheim and Jim Cooper.
+  - Oscillator section designed by E-mu founder Dave Rossum.
   - Filter section designed by Dennis Collins (formerly of ARP) — Oberheim brought in outside designers rather than building every section in-house.
-  - Documented on a one-of-a-kind custom 8-voice modular SEM rig (8 SEM units + sequencer/programmer/patch-bay modules, built by synthesist Casey Young in the 1970s)
-  - — Anthony Marinelli Music, [The ONLY Modular Oberheim 8 Voice w/Rob Rosen-Clip](https://www.youtube.com/watch?v=AWi0m9crnJM)
+  - Documented on a one-of-a-kind custom 8-voice modular SEM rig (8 SEM units + sequencer/programmer/patch-bay modules, built by synthesist Casey Young in the 1970s).
+  - *Source:* Anthony Marinelli Music, [The ONLY Modular Oberheim 8 Voice w/Rob Rosen-Clip](https://www.youtube.com/watch?v=AWi0m9crnJM)
 - [ ] Oberheim OB-8 — Oberheim — possible unconfirmed mention: 070 Shake's producer Dave describes a vintage hardware synth as "a Code 8" bought secondhand via Reverb from Billy Corgan (Smashing Pumpkins)
-  - Auto-caption garble makes the actual product name uncertain — OB-8 is a plausible phonetic match but NOT confirmed, treat as a lead not a source
-  - — Mix with the Masters (070 Shake & Dave), [Behind the Track｜'Elephant' by 070 Shake](https://www.youtube.com/watch?v=OKBT8-0l9AI)
+  - Auto-caption garble makes the actual product name uncertain — OB-8 is a plausible phonetic match but NOT confirmed, treat as a lead not a source.
+  - *Source:* Mix with the Masters (070 Shake & Dave), [Behind the Track｜'Elephant' by 070 Shake](https://www.youtube.com/watch?v=OKBT8-0l9AI)
 - [ ] Oberheim SEM / Four Voice — Oberheim
 - [ ] ARP 2600 — ARP — Anthony Marinelli's stated favorite/desert-island synth (self-contained semi-modular with built-in speakers, "one of every module," easiest to program by his account — see [[Lightning Round w Super Synth Tech Rob Rosen - Clip]]).
-  - **Live-performance mod source for whenever this gets its own note**: a set of custom hardware mods installed ~1979 for pre-memory live/session flexibility
-  - Per-oscillator octave switches (Minimoog-style, with fine-tune preset-voltage knobs giving effectively 5 selectable octave positions, also usable to dial in fixed intervals between oscillators for instant unison/interval switching), a switch extending ADSR/AR times to ~10× the stock max (long enough to "hit a note and walk away"), a separate gate/clock input for the AR envelope generator independent of the keyboard gate (lets one envelope free-run off a clock/LFO while the other stays keyboard-triggered), clean on/off switches on filter/VCA inputs to kill noisy-pot hum when a module isn't in use, and extra mult (passive multiple) jacks patched in for routing flexibility and as informal mini-to-1/4" cable extenders.
-    - — Anthony Marinelli Music, [ARP 2600 Custom Mods](https://www.youtube.com/watch?v=KoiG6ToV5Gs).
-  - **A detailed A/B against the modern Korg ARP 2600 M reissue, worth mining for whenever this note is built**: raw sawtooth reads fuller/lower-content on the Korg (less inherent high-end sizzle — compensate by driving the preamp for saturation)
-  - Sine wave is purer/more accurate on the Korg vs. a more character-distorted vintage sine
-  - Triangle wave is brighter/more harmonically buzzy on the vintage unit vs. a purer, lower-harmonic-content Korg triangle (a real programming consideration — filter more aggressively on the vintage unit to compensate)
-  - Filter sweep is smoother/more linear low-to-high on the vintage unit vs. the Korg, whose sweep concentrates more action near the top of its range
+  - **Live-performance mod source for whenever this gets its own note**: a set of custom hardware mods installed ~1979 for pre-memory live/session flexibility.
+  - Modifications noted on one synth:
+    - Per-oscillator octave switches (Minimoog-style), with fine-tune preset-voltage knobs giving effectively 5 selectable octave positions.
+      - Also usable to dial in fixed intervals between oscillators for instant unison/interval switching.
+    - A switch extending ADSR/AR times to ~10× the stock max (long enough to "hit a note and walk away").
+    - A separate gate/clock input for the AR envelope generator, independent of the keyboard gate.
+      - Lets one envelope free-run off a clock/LFO while the other stays keyboard-triggered.
+    - Clean on/off switches on filter/VCA inputs to kill noisy-pot hum when a module isn't in use.
+    - Extra mult (passive multiple) jacks for routing flexibility and as informal mini-to-1/4" cable extenders.
+    - *Source:* Anthony Marinelli Music, [ARP 2600 Custom Mods](https://www.youtube.com/watch?v=KoiG6ToV5Gs).
+  - **A detailed A/B against the modern Korg ARP 2600 M reissue, worth mining for whenever this note is built**: raw sawtooth reads fuller/lower-content on the Korg (less inherent high-end sizzle — compensate by driving the preamp for saturation).
+  - Sine wave is purer/more accurate on the Korg vs. a more character-distorted vintage sine.
+  - Triangle wave is brighter/more harmonically buzzy on the vintage unit vs. a purer, lower-harmonic-content Korg triangle (a real programming consideration — filter more aggressively on the vintage unit to compensate).
+  - Filter sweep is smoother/more linear low-to-high on the vintage unit vs. the Korg, whose sweep concentrates more action near the top of its range.
   - Vintage unit has more resonance headroom in the high range.
   - **Envelope generator character is the biggest functional difference**: on the VCA's linear input, the Korg gives very short, clean, percussive decay times while the vintage unit reads scratchier/anomalous and "squishes"
   - On the exponential input the Korg gives a crisp near-click transient vs. a "pebbly" vintage attack — the Korg is the clear pick for clean percussive synth-drum-style attacks.
@@ -115,47 +122,47 @@ briefed: backlog
   - **New capabilities the Korg reissue has that no vintage 2600 ever did**: a built-in reverb (smooth, long decay, praised as a standout feature), true 2-voice/unison capability via a second Keyboard Control Voltage output on its 3620 keyboard, and a ring modulator that's genuinely usable as a second VCA when DC-coupled (nulls out cleanly, no audio-mode leakage).
   - Preamp is more linear/controlled on the Korg (good for subtle overdrive without losing control, though it can still be pushed "out of control" at extremes like the vintage unit's famously less-controlled preamp).
   - Everything else (sample & hold, voltage processors, white noise) is identical between the two.
-  - **Verdict**: the reissue can replicate nearly everything the vintage original does with minor nuance adjustments, plus adds real capabilities the original lacks
+  - **Verdict**: the reissue can replicate nearly everything the vintage original does with minor nuance adjustments, plus adds real capabilities the original lacks.
   - Judged a worthwhile "second/third 2600" at its price point rather than a mere approximation.
   - Anthony Marinelli Music, [[ARP 2600 Tonus vs Korg 2600 M - Synth Showdown]].
-  - **Earliest-production-run history and design evolution ("Blue Marvin," unit #19 of ~20-25 built, provenance traced from a stranger's basement via a Reddit post to restoration in partnership with the Alan R. Pearlman Foundation)**
+  - **Earliest-production-run history and design evolution ("Blue Marvin," unit #19 of ~20-25 built, provenance traced from a stranger's basement via a Reddit post to restoration in partnership with the Alan R. Pearlman Foundation)**.
     - This earliest ARP 2600 run predates "multiples" (mult jacks) entirely, has no fine-tune control on the filter's initial frequency (coarse-only, unlike the oscillators which did have fine-tune from the start), and has a genuinely unlabeled/ambiguous voltage-processor section compared to later units' clearly labeled +10V/-10V/keyboard-CV sources.
   - Modules are a different physical shape (rectangular vs. the later gray-face units' square modules) and are fully epoxy-potted — unrepairable if they fail, a real reliability risk on any surviving unit this early.
   - **Production timeline**: ~20-25 "Blue Marvin" units → the "Gray Meanie" (same futuristic case, ~35 units, added multiples + filter fine-tune) → the switch to the later road-case-style chassis for durability, since the earliest case design was fragile and prone to cracking.
   - **A hand-corrected silkscreening error**: this early unit's waveform icons were originally silkscreened swapped/incorrect, and were individually hand-repainted by an ARP employee's artist wife.
-  - **Genuinely wide open input headroom on this earliest unit**: mixing multiple oscillators in past roughly the halfway mark clips immediately into rich, warm, Moog-Modular-like harmonic saturation
+  - **Genuinely wide open input headroom on this earliest unit**: mixing multiple oscillators in past roughly the halfway mark clips immediately into rich, warm, Moog-Modular-like harmonic saturation.
   - Later "cleaned up" 2600 revisions require driving levels much further to get the same character, a real gain-staging difference worth knowing when comparing eras.
-  - **A microtonal keyboard feature lost in later revisions**: the earliest ARP keybeds had a variable-tone-interval control letting a physical half-step key movement output any interval (not just a chromatic half-step)
-  - Reconfigurable to whole-tone, quarter-tone, or even a full 13-tone-per-octave scale, effectively turning a 4-octave keyboard into up to 8 "octaves" of tone control
-  - a percussionist who'd played with George Harrison taught a 13-tone scale learned in India, usable directly on this keybed.
+  - **A microtonal keyboard feature lost in later revisions**: the earliest ARP keybeds had a variable-tone-interval control letting a physical half-step key movement output any interval (not just a chromatic half-step).
+  - Reconfigurable to whole-tone, quarter-tone, or even a full 13-tone-per-octave scale, effectively turning a 4-octave keyboard into up to 8 "octaves" of tone control.
+  - A percussionist who'd played with George Harrison taught a 13-tone scale learned in India, usable directly on this keybed.
   - Later 3620 keybeds dropped this in exchange for a built-in LFO and a pitch/mod wheel.
-  - **Keybed mechanism changed generation to generation**: earliest units used a Pratt-Read-style spring keybed (feel closer to a Minimoog's), later 3620 units moved to a cheaper contact-wire ("guitar-wire"-style) mechanism
+  - **Keybed mechanism changed generation to generation**: earliest units used a Pratt-Read-style spring keybed (feel closer to a Minimoog's), later 3620 units moved to a cheaper contact-wire ("guitar-wire"-style) mechanism.
   - Many players prefer the older keybed's feel. — Anthony Marinelli Music (feat. Ryan Hawkins & Nick Tomasi), [[Rare ARP 2600 Blue Marvin Discovery w Ryan Hawkins & Rob Rosen]]
 - [ ] ARP Odyssey — ARP
 - [ ] ARP Solina String Ensemble — ARP/Eminent
 - [ ] Korg MS-20 — Korg — named source for a synth-bass patch (Arturia MS-20 V, V Collection 9, chosen "because it's a Korg synth"), preset pushed through an added distortion stage
-  - — loner, [is this the best new vst for adding vocals to your melodies!?](https://www.youtube.com/watch?v=uQyDT0NEfTE)
-  - Also the real hardware, chopped and run through a spring reverb tank to get a guitar-like tone ("spring makes anything sound like a guitar")
-  - Mix with the Masters (Lola Young, Jared Solomon), [Behind the Track｜'Messy' by Lola Young](https://www.youtube.com/watch?v=02QKFlkbmYY) **Third sighting, with technique**
-  - 1978 patchable semi-modular monosynth (two oscillators, aggressive HP/LP filter, External Signal Processor)
+  - *Source:* loner, [is this the best new vst for adding vocals to your melodies!?](https://www.youtube.com/watch?v=uQyDT0NEfTE)
+  - Also the real hardware, chopped and run through a spring reverb tank to get a guitar-like tone ("spring makes anything sound like a guitar").
+  - Mix with the Masters (Lola Young, Jared Solomon), [Behind the Track｜'Messy' by Lola Young](https://www.youtube.com/watch?v=02QKFlkbmYY) **Third sighting, with technique**.
+  - 1978 patchable semi-modular monosynth (two oscillators, aggressive HP/LP filter, External Signal Processor).
   - Paired with a [[Minimoog Model D]] for a closing clipped white-noise-style texture timed to cymbal hits — one synth carrying a low layer, the other the noise character.
   - → [[Layering and Stacking]] — Charli XCX / A.G. Cook / Finn Keane (Tape Notes), [[TN 185 Charli XCX, A.G. Cook, Finn Keane - Gear List]], [[TN 185 Charli XCX, A. G. Cook, Finn Keane - Full Video Episode]]
 - [ ] Korg Polysix — Korg
 - [ ] Korg Mono/Poly — Korg
 - [ ] Korg M1 — Korg — second sighting: 1988 sample-based workstation, onboard 16-bit PCM drums/percussion, up to four separate drum kits
-  - Jack Antonoff / Bleachers (Tape Notes), [[TN 182 Bleachers (Jack Antonoff) - Gear List]] **Third sighting, with technique**
+  - Jack Antonoff / Bleachers (Tape Notes), [[TN 182 Bleachers (Jack Antonoff) - Gear List]] **Third sighting, with technique**.
   - The M1's built-in drum sounds, kept with their stock early-90s reverb character deliberately unchanged (a "bad sound that becomes cool in context," compared to This Kiss/You're Still the One-era Shania Twain productions), used as the tight rhythmic grid/foundation on We Should Talk, against which loose live instrumentation is deliberately played "off the grid."
   - → [[Jack Antonoff Vocal Chain]] — [[TN 182 Bleachers (Jack Antonoff) - Full Video Episode]]
 - [ ] Korg Wavestation — Korg
 - [ ] Korg Triton — Korg
 - [ ] Moog Modular — Moog — earliest confirmed pop/rock uses, chronologically: Zodiac's *Cosmic Sounds* (May 1967, first rock album to feature it) and The Doors' "Strange Days" (1967, subtle use by Jim Morrison), both via Paul Beaver (Moog's US West Coast rep, who also demoed the instrument to George Harrison, the Monkees, and the Byrds)
   - Simon & Garfunkel's "Save the Life of My Child" (1968) had Robert Moog himself help set up the session — David Bennett Music Theory, [[The First Songs to use Synth]].
-  - **The 904A filter module** (a genuine vintage unit, not a reissue) used with 3 oscillators in unison, PWM from a low-frequency 4th oscillator, output through a 4-channel quad mixer with onboard bass/treble EQ
-  - Quad output was a deliberate late-60s/early-70s convention this system was designed around
+  - **The 904A filter module** (a genuine vintage unit, not a reissue) used with 3 oscillators in unison, PWM from a low-frequency 4th oscillator, output through a 4-channel quad mixer with onboard bass/treble EQ.
+  - Quad output was a deliberate late-60s/early-70s convention this system was designed around.
   - Anthony Marinelli Music, [[How to Supercharge Your Tracks with Filter Pedals]].
   - **Corrects a common misconception, per producers Malcolm Cecil and Robert Margouleff (TONTO's builders): NO Minimoog was used on any of Stevie Wonder's classic-period albums** (*Talking Book*, *Innervisions*, *Fulfillingness' First Finale*, *Songs in the Key of Life*) — only the Moog Modular 3C (part of TONTO).
   - The 3C's harmonic saturation character is described as genuinely distinct from a Minimoog's, most audible by deliberately overdriving its (very hot) internal mixer and output-gain stages well past unity for coloration — "every little thing adds up," per Anthony's own patching demo.
-  - **The TONTO joystick — a custom expression controller Cecil and Margouleff built for Stevie specifically to enable pitch-bending and vibrato** (Cecil: "you can't play the blues if you can't bend the notes... you need something that's impulsive"): a repurposed model-airplane RC joystick with voltage-controllers wired inside and rubber bands added so it self-centers/snaps back to zero on release
+  - **The TONTO joystick — a custom expression controller Cecil and Margouleff built for Stevie specifically to enable pitch-bending and vibrato** (Cecil: "you can't play the blues if you can't bend the notes... you need something that's impulsive"): a repurposed model-airplane RC joystick with voltage-controllers wired inside and rubber bands added so it self-centers/snaps back to zero on release.
   - One axis mapped to pitch bend, the other to filter cutoff.
   - Audible on "Boogie On Reggae Woman." A DIY precursor to a modern MPE-style expressive controller, built from a hobbyist RC part. — Anthony Marinelli Music (feat. Malcolm Cecil & Robert Margouleff), [[Stevie Wonder's REAL Superstition Bass - Minimoog vs Moog IIIc]]
 - [ ] Korg PS-3100 — Korg — vintage polyphonic synth with resonating filters per-voice
@@ -175,28 +182,28 @@ briefed: backlog
 - [ ] Waldorf Microwave — Waldorf
 - [ ] PPG Wave 2.2/2.3 — PPG
 - [ ] Vermona PERfourMER MKII — Vermona — 4-channel independent monophonic analog synth in one desktop/rack unit
-  - In Overmono's studio gear list, no specific technique given
+  - In Overmono's studio gear list, no specific technique given.
   - [[TN 187 Overmono - Gear List]] — Tape Notes **Second sighting, full technique**
   - Used on Barum for a chord layer that evolves/detunes naturally: one polyphony mode randomly cycles which of the unit's 4 independent voices plays each repeated note, each voice carrying different envelope/release settings, producing an organic drift they couldn't replicate on anything else (including attempting it in Reason).
   - Run through a "Decades Expander" for chorus + ring-mod.
   - → [[TN 187 Overmono - Full Video Episode]]
 - [ ] Roland SH-2 — Roland — duophonic analog synth
-  - In Overmono's studio gear list, no specific technique given — [[TN 187 Overmono - Gear List]] — Tape Notes **Second sighting, with technique** — used for a minimal, mostly-2-note bassline on Night in Shining Prada
+  - In Overmono's studio gear list, no specific technique given — [[TN 187 Overmono - Gear List]] — Tape Notes **Second sighting, with technique** — used for a minimal, mostly-2-note bassline on Night in Shining Prada.
   - Doubled through a re-amped Marshall stack (see the TR-1000 entry above) purely to add audible upper harmonics on small speakers, used as an alternative to a saturation plugin when the direct signal read as "too subby."
   - → [[TN 187 Overmono - Full Video Episode]]
 - [ ] Elektron Monomachine — Elektron — discontinued (2004) 6-track digital hardware synth/sequencer, crisp/digital/futuristic sound, cult status among electronic producers; in Overmono's studio gear list, no specific technique given — [[TN 187 Overmono - Gear List]] — Tape Notes
 - [ ] Oberheim OB-6 — Oberheim/Sequential — 6-voice analog polysynth
   - In Overmono's studio gear list, explicitly captioned "used alongside Prophet 10 to add layers"
-  - a real layering technique, not a bare name-drop
+  - A real layering technique, not a bare name-drop.
   - See [[Sound Selection Guide]] — [[TN 187 Overmono - Gear List]]
   - Tape Notes **Second sighting** — same "lush, brassy" layering role, this time under a Prophet 6/Prophet 10 stack on Night in Shining Prada.
   - → [[TN 187 Overmono - Full Video Episode]]
 - [ ] Sequential Prophet-6 — Sequential — 6-voice analog polysynth
-  - Overmono's signature Night in Shining Prada chord layer used this specific unit's built-in phaser, which they couldn't replicate on their own Prophet-10 with an outboard/plugin phaser
+  - Overmono's signature Night in Shining Prada chord layer used this specific unit's built-in phaser, which they couldn't replicate on their own Prophet-10 with an outboard/plugin phaser.
   - So later sessions returned to the *same physical Prophet 6 at the same studio* to re-record the part rather than emulate it.
-  - → [[TN 187 Overmono - Full Video Episode]] — Tape Notes
+  - → [[TN 187 Overmono - Full Video Episode]] — Tape Notes.
 - [ ] Sequential Prophet-10 — Sequential — 10-voice analog polysynth, modern evolution of the Prophet-5 architecture with expanded polyphony
-  - In Overmono's studio gear list, layered with the OB-6 above for additional voicing
+  - In Overmono's studio gear list, layered with the OB-6 above for additional voicing.
   - [[TN 187 Overmono - Gear List]] — Tape Notes **Second sighting, with technique**
   - 8+ layered Prophet parts on Barum's breakdown, gradually panned narrower over several bars (inspired by an unnamed Stephen Stills record) so the section feels like it's "closing in," snapping back to full width at the next section — see [[Depth and Space]].
   - → [[TN 187 Overmono - Full Video Episode]]
@@ -205,13 +212,13 @@ briefed: backlog
 
 ## Early Electronic Instruments (pre-Moog)
 - [ ] Electro-Theremin / Tannerin — Paul Tanner/Bob Whitsell — an early-1960s box built to play a theremin-like sound via a slide oscillator instead of hand-antenna gestures, easier to pitch accurately than a true theremin
-  - The lead sound on the Beach Boys' "Good Vibrations" (1966)
+  - The lead sound on the Beach Boys' "Good Vibrations" (1966).
   - Brian Wilson's own framing: "as long as we're doing something eerie today, why not get real eerie and put a theremin on it"
-  - Also on "I Just Wasn't Made for These Times" (*Pet Sounds*, 1966)
+  - Also on "I Just Wasn't Made for These Times" (*Pet Sounds*, 1966).
   - David Bennett Music Theory, [[The First Songs to use Synth]]
 - [ ] Clavioline — Selmer/Gebrüder Jörgensen — a monophonic tube keyboard synth predating the Moog by over a decade
-  - The lead melody (not a background texture) on "Telstar" by the Tornados (1962, UK/US #1 both sides of the Atlantic)
-  - Also used by Del Shannon's band on "Runaway" (1961) via Max Crook's self-built "Musitron," a heavily modified Clavioline
+  - The lead melody (not a background texture) on "Telstar" by the Tornados (1962, UK/US #1 both sides of the Atlantic).
+  - Also used by Del Shannon's band on "Runaway" (1961) via Max Crook's self-built "Musitron," a heavily modified Clavioline.
   - The Beatles also used a Clavioline on "Baby You're a Rich Man" (1967) — David Bennett Music Theory, [[The First Songs to use Synth]]
 - [ ] Musitron (Max Crook's custom-modified Clavioline) — self-built — a hand-modified Clavioline built from parts of "probably three other instruments"; played the synth line on Del Shannon's "Runaway" (1961) — David Bennett Music Theory, [[The First Songs to use Synth]]
 - [ ] Hammond Novachord — Hammond — one of the earliest polyphonic electronic instruments (predates the monophonic-only early Moog by decades)
@@ -219,61 +226,61 @@ briefed: backlog
 
 ## Samplers
 - [ ] BOSS SP-505 Groove Sampling Workstation — Boss/Roland — 2002 hardware sampler/sequencer (between the SP-303 and SP-808): 8-voice CD-quality sampling, 26 DSP effects (Vinyl Simulator etc.), 4-track pattern sequencer
-  - In Joy Anonymous's studio gear list, no specific technique given — [[TN 186 Joy Anonymous - Gear List]] — Tape Notes
+  - In Joy Anonymous's studio gear list, no specific technique given — [[TN 186 Joy Anonymous - Gear List]] — Tape Notes.
 - [ ] BOSS RC-505 Loop Station — Boss/Roland — 5-simultaneous-stereo-track **Second sighting, full technique** — described as "the cornerstone of the source material": used to loop live no-intention jams (with a single room mic) into a private sample bank later mined for whole songs
   - Live, it drives a stem-mixing/looping setup with internal memory for ~99 saved loops.
   - Also used FIVE-linked for a one-off anniversary show recreating a full album live.
-  - → [[Creative Process and Idea Capture]] — [[TN 186 Joy Anonymous - Full Video Episode]] hand-operated tabletop looper, independent volume faders, onboard input/track effects
-    - In Joy Anonymous's studio gear list, no specific technique given — [[TN 186 Joy Anonymous - Gear List]] — Tape Notes
+  - → [[Creative Process and Idea Capture]] — [[TN 186 Joy Anonymous - Full Video Episode]] hand-operated tabletop looper, independent volume faders, onboard input/track effects.
+    - In Joy Anonymous's studio gear list, no specific technique given — [[TN 186 Joy Anonymous - Gear List]] — Tape Notes.
 - [ ] Mellotron — Streetly Electronics — arguably the first "sampler": each key triggers a pre-recorded tape loop of an individual instrument note (originally 3-track tape strips), giving a keyboard player access to real recorded flute/string/choir tone rather than a synthesized approximation.
-  - On "Strawberry Fields Forever," played individual flute-tape notes for the intro
-  - On "The Continuing Story of Bungalow Bill" the same instrument instead played back one long pre-recorded tape loop of a Spanish guitar intro as a single sustained sample rather than note-by-note
-  - The (still-unidentified) player of that original guitar recording is uncredited/unknown
+  - On "Strawberry Fields Forever," played individual flute-tape notes for the intro.
+  - On "The Continuing Story of Bungalow Bill" the same instrument instead played back one long pre-recorded tape loop of a Spanish guitar intro as a single sustained sample rather than note-by-note.
+  - The (still-unidentified) player of that original guitar recording is uncredited/unknown.
   - David Bennett Music Theory, [[13 songs you didn't know sample other songs]]
 - [ ] Fairlight CMI — Fairlight
 - [ ] Synclavier — New England Digital — **also functioned as an early all-in-one DAW**: a sequencer with physical transport buttons (record/punch/start/stop/rewind, modeled on a 24-track tape machine, no command-line-style interface) doing sound design + sequencing + multitrack-style recording in one machine
-  - Scored the 1983 film *War Games* using all-FM-synthesis patches (bass, "ska guitar," doubled tracks, an icy transition texture, a live-playable delayed-vibrato effect sound), with its internal click driving a LinnDrum via a Dr. Click clock converter (48 ppqn)
+  - Scored the 1983 film *War Games* using all-FM-synthesis patches (bass, "ska guitar," doubled tracks, an icy transition texture, a live-playable delayed-vibrato effect sound), with its internal click driving a LinnDrum via a Dr. Click clock converter (48 ppqn).
   - Same clock-sync lineage later demonstrated on a modern analog rig, see [[How I Create Dubstep on Analog Synths (without a computer)]].
-  - Limited polyphony (32 voices for a long stretch) forced an arrange-while-building workflow
-  - Bounce to multitrack in stages, printing EQ/effects/reverb at bounce time rather than deferring to a mix pass
+  - Limited polyphony (32 voices for a long stretch) forced an arrange-while-building workflow.
+  - Bounce to multitrack in stages, printing EQ/effects/reverb at bounce time rather than deferring to a mix pass.
   - Detailed further in [[Analog vs Digital Workflow Philosophy]]
   - Anthony Marinelli Music, [[War Games - The Sounds I Made For The Film]].
-  - **Also used for the additive/wavetable pipe-organ layer** underneath the Prophet-5 + Jupiter-8 on Michael Jackson's Thriller album-opening chord: 3 voices, each a sine-wave octave stack (fundamental + up to 4 octaves, drawbar-organ logic but all-octaves rather than octaves+thirds+fifths) with light FM added for buzz and one voice detuned ~8 cents (438 Hz) for width
+  - **Also used for the additive/wavetable pipe-organ layer** underneath the Prophet-5 + Jupiter-8 on Michael Jackson's Thriller album-opening chord: 3 voices, each a sine-wave octave stack (fundamental + up to 4 octaves, drawbar-organ logic but all-octaves rather than octaves+thirds+fifths) with light FM added for buzz and one voice detuned ~8 cents (438 Hz) for width.
   - Anthony Marinelli Music, [[How I Programmed The Synth Opening On Michael Jackson's Thriller The Synclavier Pt.3]].
-  - **Also carried one of four layers on the "Billie Jean" bass**: a 4-internal-component FM patch (a base component, a brighter/punchier component, an attack transient, and a fixed, mostly pitch-independent "digital hash" texture that behaves almost like a percussion element)
+  - **Also carried one of four layers on the "Billie Jean" bass**: a 4-internal-component FM patch (a base component, a brighter/punchier component, an attack transient, and a fixed, mostly pitch-independent "digital hash" texture that behaves almost like a percussion element).
   - Anthony Marinelli (feat. Ernest Tibbs), [[MJ's Billie Jean Bass - It's 4 Instruments!]].
-  - **"Beat It"'s intro is a recreated Synclavier factory preset**, originally an uncredited Danny Yeager composition/performance from a mail-order promotional demo record ("The Incredible Sounds of the Synclavier II")
-  - The team recreated the exact preset and replayed the same 7-note phrase rather than sampling the demo directly
+  - **"Beat It"'s intro is a recreated Synclavier factory preset**, originally an uncredited Danny Yeager composition/performance from a mail-order promotional demo record ("The Incredible Sounds of the Synclavier II").
+  - The team recreated the exact preset and replayed the same 7-note phrase rather than sampling the demo directly.
   - The preset's reverb tail is load-bearing to its identity (a short un-reverbed attack reads noticeably different/worse) — Anthony Marinelli Music (feat. Kevin), [[MJ's Beat It Intro - Real Sound & Story]].
   - **The "Smooth Criminal" bass**: a pitched-up stereo piano-hit sample layered with a monophonic sample of George Duke's own Minimoog (2+1 voices = 3 total, combined via the partial/timbre system).
   - Demonstrates real-time self-sampling for iterative sound design (layer new partials onto an existing sample, e.g. add a kick to a snare sample, then re-sample the combined result as one new sound), a DIY chorus/flange trick (duplicate the sample + detune the copy), and real-time pitch/tempo transposition of a whole sampled sequence, printable back into the sequencer.
   - Sequencer detail: originally 8-16 real-time tracks, expandable via 32 physical buttons assignable to up to 200 tracks, each named button/file recalling an entire designed timbre — Anthony Marinelli, [[1st Look At MJ's Smooth Criminal Bass]].
-  - **Full "Beat It" preset anatomy** (reverse-engineered parameter-by-parameter, confirmed against a modern app emulation): 4-partial FM patch, near-3.5 (not integer) FM ratios per partial for the bell/gong character, partials paired an octave apart, monophonic (1-voice) polyphony, 8-bit resolution, portamento on one partial only, and "chorus" = a full extra copy of all partials pitched slightly higher
+  - **Full "Beat It" preset anatomy** (reverse-engineered parameter-by-parameter, confirmed against a modern app emulation): 4-partial FM patch, near-3.5 (not integer) FM ratios per partial for the bell/gong character, partials paired an octave apart, monophonic (1-voice) polyphony, 8-bit resolution, portamento on one partial only, and "chorus" = a full extra copy of all partials pitched slightly higher.
   - Anthony Marinelli (feat. Kevin Maloney), [[MJ's Beat It Intro Breakdown on Synclavier]].
-  - **"We Are the World" bell intro**: FM bell patch built live in session per Quincy Jones' color-language direction ("silver bells, need golden") solved by tweaking FM ratio alone
-  - Recording deliberately stopped while the bell was still ringing to preserve its natural tail
+  - **"We Are the World" bell intro**: FM bell patch built live in session per Quincy Jones' color-language direction ("silver bells, need golden") solved by tweaking FM ratio alone.
+  - Recording deliberately stopped while the bell was still ringing to preserve its natural tail.
   - This pre-polyphonic-sampling era (1984-85) meant the finished intro had to be physically copied/spliced onto the front of the already-mixed multitrack tape — Anthony Marinelli, [[MJ's We Are the World Synclavier Intro]].
-  - **Hardware/design detail**: 32-voice FM/additive engine (24-harmonic sine-stack carrier + sine modulator per voice)
-  - New England Digital deliberately declined to add analog filters despite requests, offering only simple digital high-cut/high-mid switches — the resulting 8-bit aliasing/"hashy" buzz is now a prized, hard-to-reproduce character on modern clean digital synths
-  - 128 KB floppies stored FM patches AND sequences (hard drives were sample-only)
-  - Optional Winchester drives 5-20 MB before SCSI
-  - MIDI (1-in/4-out 5-pin DIN, up to 8 outputs) added after the fact, on top of an already-DAW-like built-in sequencer
+  - **Hardware/design detail**: 32-voice FM/additive engine (24-harmonic sine-stack carrier + sine modulator per voice).
+  - New England Digital deliberately declined to add analog filters despite requests, offering only simple digital high-cut/high-mid switches — the resulting 8-bit aliasing/"hashy" buzz is now a prized, hard-to-reproduce character on modern clean digital synths.
+  - 128 KB floppies stored FM patches AND sequences (hard drives were sample-only).
+  - Optional Winchester drives 5-20 MB before SCSI.
+  - MIDI (1-in/4-out 5-pin DIN, up to 8 outputs) added after the fact, on top of an already-DAW-like built-in sequencer.
   - SMPTE generate/sync support added later — Anthony Marinelli (feat. Kevin Maloney), [[Synclavier Under the Hood Tour]].
-  - **Resynthesis, keyboard hardware, and the modern product line**: frame-based resynthesis of samples (see [[Sampling and Sound Selection]] for the technique)
-  - The polyphonic-aftertouch keybed used modified pressure sensors originally built for a Sequential Prophet T8 (integrated by outside engineer Jeff Tripp — the same "adopt third-party hardware" pattern as the original's Able 60-sourced monitor/computer)
-  - Random per-partial stereo panning
+  - **Resynthesis, keyboard hardware, and the modern product line**: frame-based resynthesis of samples (see [[Sampling and Sound Selection]] for the technique).
+  - The polyphonic-aftertouch keybed used modified pressure sensors originally built for a Sequential Prophet T8 (integrated by outside engineer Jeff Tripp — the same "adopt third-party hardware" pattern as the original's Able 60-sourced monitor/computer).
+  - Random per-partial stereo panning.
   - RAM cost ~$450-500/MB at the time (fully-loaded systems ran into the hundreds of thousands of dollars).
-  - Modern line: Arturia Synclavier V (Cameron Jones' own code, not a third-party emulation) → Synclavier Go (iPad) → Synclavier Regen (hardware desktop unit)
-  - Regen is the first Synclavier product to add real analog-style filters, something deliberately never included on the original
+  - Modern line: Arturia Synclavier V (Cameron Jones' own code, not a third-party emulation) → Synclavier Go (iPad) → Synclavier Regen (hardware desktop unit).
+  - Regen is the first Synclavier product to add real analog-style filters, something deliberately never included on the original.
   - Anthony Marinelli (feat. Kevin Maloney), [[Synclavier Product Specialist Kevin Maloney - Full Interview]].
   - **Scored the film *Stand By Me*** entirely in resynthesized FM (upright bass, flute, wine-glass instrument) — real-time, director-in-the-room workflow with instant transpose/solo/start-stop, no click track — Anthony Marinelli, [[Stand By Me - The Sounds I made For The Film]]
 - [ ] E-mu Emulator I / II / III — E-mu Systems
 - [ ] E-mu Emax — E-mu Systems
 - [ ] E-mu Systems Sampler (model unspecified) — E-mu Systems
-  - Named generically as "E-mu Systems Sampler" in Jack Antonoff / Bleachers' studio gear list, no specific model given
+  - Named generically as "E-mu Systems Sampler" in Jack Antonoff / Bleachers' studio gear list, no specific model given.
   - May or may not be the same unit as one of the owned [[E-mu SP-1200]] / [[E-mu SP-12]] / [[E-mu Drumulator]], too ambiguous to bullet onto a specific owned note.
-  - Jack Antonoff / Bleachers (Tape Notes), [[TN 182 Bleachers (Jack Antonoff) - Gear List]] **Second sighting, with technique (still unspecified model)**
-  - Used to hold sustained "stagnant" pad/drone notes as part of the dense "V2" recording layer on Dancing, alongside an unidentified Korg synth doing the same job
+  - Jack Antonoff / Bleachers (Tape Notes), [[TN 182 Bleachers (Jack Antonoff) - Gear List]] **Second sighting, with technique (still unspecified model)**.
+  - Used to hold sustained "stagnant" pad/drone notes as part of the dense "V2" recording layer on Dancing, alongside an unidentified Korg synth doing the same job.
   - One of two full independent recordings of the song played simultaneously as the final mix.
   - → [[Jack Antonoff Vocal Chain]] — [[TN 182 Bleachers (Jack Antonoff) - Full Video Episode]]
 - [ ] Akai S900 / S950 — Akai
@@ -288,27 +295,27 @@ briefed: backlog
 
 ## Organs / Electric Pianos
 - [ ] Crumar (model unspecified) — Crumar — cheap 1970s Italian electronic keyboard with a binary chorus circuit (fully on or fully off, no in-between setting)
-  - Named as "Crumar Instruments" in Arlo Parks & Baird's studio gear list with no specific model
+  - Named as "Crumar Instruments" in Arlo Parks & Baird's studio gear list with no specific model.
   - [[TN 183 Arlo Parks & Baird - Gear List]]
-  - Tape Notes **Second sighting, full technique** — used as a happy-accident texture generator on Senses: crank the input gain with the chorus circuit on and play NO notes, producing a crackly, swirly noise texture, then run that through delay
+  - Tape Notes **Second sighting, full technique** — used as a happy-accident texture generator on Senses: crank the input gain with the chorus circuit on and play NO notes, producing a crackly, swirly noise texture, then run that through delay.
   - Described as sounding "pretty thin" in isolation but load-bearing enough that the whole mix would "fall apart" without it.
   - → [[Ear Candy and Hiding Synths]] — [[TN 183 Arlo Parks & Baird - Full Video Episode]]
 - [ ] Hammond B3 + Leslie — Hammond
 - [ ] Hammond Organ (model unspecified) — Hammond — electromechanical tonewheel organ (1934), additive synthesis via spinning metal tonewheels rather than acoustic pipes
-  - Named generically as "Hammond Organ" in Jack Antonoff / Bleachers' studio gear list with no model specified
-  - Possibly the same unit as the B3+Leslie entry above, possibly a different model
+  - Named generically as "Hammond Organ" in Jack Antonoff / Bleachers' studio gear list with no model specified.
+  - Possibly the same unit as the B3+Leslie entry above, possibly a different model.
   - No technique given either way. — Jack Antonoff / Bleachers (Tape Notes), [[TN 182 Bleachers (Jack Antonoff) - Gear List]]
 - [ ] Farfisa Compact — Farfisa
 - [ ] Vox Continental — Vox
 - [ ] Fender Rhodes — Fender/Rhodes — full mechanism explanation (bridle-strap linkage, unequal-leg tuning-fork tines, spring-isolated tone bar, per-note pickups, felt-vs-neoprene hammer tips, CBS-era production history) sourced from a dealer-demonstration one-key cutaway unit
-  - See [[Keyscape — Rhodes LA Custom E & Mark I]] (owned digital model) for the full writeup
+  - See [[Keyscape — Rhodes LA Custom E & Mark I]] (owned digital model) for the full writeup.
   - Anthony Marinelli Music (feat. Ben Bove/retrorentals.net), [[Inside World's Rarest Fender Rhodes]]
 - [ ] Wurlitzer 200A — Wurlitzer — possible unconfirmed mention: Alex Kapranos names a personally-owned Wurlitzer as a longtime-favorite melody-writing sound ("I've always loved Wurlitzers... I had a Wurlitzer for years")
   - Auto-caption garble ("wireless"/"whirl") makes this a medium-confidence reconstruction, not a verbatim quote — Mix with the Masters, [[Writing songs using simple sounds with Alex Kapranos]].
   - Solid-state amp, same era/family as the 140B — see [[Keyscape — Wurlitzer 140B & 200A]] (owned digital model) for the full A/B comparison, correction of that patch note's mistaken "140B is tube" claim, and the effects-loop/mic'ing technique detail.
 - [ ] Wurlitzer 120 / 145 — Wurlitzer — the genuine TUBE-era Wurlitzers (predate the solid-state 140B/200 series)
-  - The specific character heard on Ray Charles' "What'd I Say," noticeably less sustain than the solid-state models, and famously inconsistent unit-to-unit — individual reeds vary enough that techs spot-check each one
-  - a "toy piano"-ish quality on some notes, described by one tech as "a boat anchor" for players wanting a reliable gigging instrument, but prized for a raw early-rock character no later model fully replicates.
+  - The specific character heard on Ray Charles' "What'd I Say," noticeably less sustain than the solid-state models, and famously inconsistent unit-to-unit — individual reeds vary enough that techs spot-check each one.
+  - A "toy piano"-ish quality on some notes, described by one tech as "a boat anchor" for players wanting a reliable gigging instrument, but prized for a raw early-rock character no later model fully replicates.
   - Not modeled by the owned [[Keyscape — Wurlitzer 140B & 200A]] patch. — Anthony Marinelli Music (feat. Ben Bove/retrorentals.net), [[Wurlitzer Electric Piano Sound Comparison - 120 vs 140 140B 200]]
 - [ ] Hohner Clavinet D6 — Hohner
 - [ ] Mellotron M400 — Mellotron — named source: a Mellotron string/orchestral stack built as the arrangement's core, deliberately kept layered together WITH a friend's real violin/cello overdubs rather than replaced by them ("mix the Mellotron with the real strings... you kind of get this odd space where everything's existing")
@@ -318,20 +325,20 @@ briefed: backlog
 - [ ] Hohner Pianet — Hohner
 - [ ] Yamaha CP-70 / CP-80 — Yamaha
 - [ ] C. Bechstein grand (Trident Studios house piano, 1968–early '80s) — C. Bechstein — a 100+-year-old handmade grand, harder-than-usual hammers + a stiff key action, giving it a distinctively bright, present, mix-cutting tone
-  - Used on The Beatles ("Hey Jude," "Honey Pie," "Martha My Dear"), Elton John ("Your Song," "Tiny Dancer"), David Bowie (*Hunky Dory*, *Ziggy Stardust*, *Aladdin Sane*), Queen ("Seven Seas of Rhye," NOT Bohemian Rhapsody despite the claim — Queen had left Trident by 1975), T. Rex ("Get It On"), Harry Nilsson ("Without You"), Lou Reed (*Transformer*), Carly Simon ("You're So Vain"), Boomtown Rats ("I Don't Like Mondays")
+  - Used on The Beatles ("Hey Jude," "Honey Pie," "Martha My Dear"), Elton John ("Your Song," "Tiny Dancer"), David Bowie (*Hunky Dory*, *Ziggy Stardust*, *Aladdin Sane*), Queen ("Seven Seas of Rhye," NOT Bohemian Rhapsody despite the claim — Queen had left Trident by 1975), T. Rex ("Get It On"), Harry Nilsson ("Without You"), Lou Reed (*Transformer*), Carly Simon ("You're So Vain"), Boomtown Rats ("I Don't Like Mondays").
   - Post-1981 (studio closed) fate is murky — reportedly damaged in the move, possibly restrung/never-the-same, sold at auction 2008 for £200,000, current location unknown — David Bennett Music Theory, [[The most important piano in rock history]]
 
 ## Tape / Echo
 - [ ] Moogerfooger MF-104M Analog Delay — Moog — analog delay pedal from Bob Moog's Moogerfooger line, direct descendant of classic Moog modular synthesizers
-  - In Tom Misch's studio gear list, no specific technique given — [[TN 181 Tom Misch - Gear List]] — Tape Notes
+  - In Tom Misch's studio gear list, no specific technique given — [[TN 181 Tom Misch - Gear List]] — Tape Notes.
 - [ ] Roland Space Echo RE-201 — Roland — named source: an electric sitar run through a Space Echo became a song's actual production "backbone" specifically because it sounded "special and odd" — no owned hardware equivalent
   - Closest owned lane (tape-echo half only) is [[EchoBoy]]'s tape-character Echo Type — Mix with the Masters (Jack Antonoff), [[How Jack Antonoff creates songs from small ideas]]
   - Second confirmed mention: run "all over" a finished Trent Reznor lead vocal as a favorite, default-reach tape-echo character — "obviously I'm a big fan of the Space Echo" — no settings given — Mix with the Masters (Atticus Ross), [[Atticus Ross' Production Process]]
   - Third confirmed mention: played LIVE and manually (riding tape swells/speed by hand, not a static insert) alongside a Copycat and "the Benson" as one of three tape-echo units used to make a mix "impossible to duplicate" on Sabrina Carpenter's "Manchild"
   - Mix with the Masters (Jack Antonoff), [[Behind the Track｜'Manchild' by Sabrina Carpenter]] Also confirmed in Overmono's studio gear list. → [[TN 187 Overmono - Gear List]]
-  - Tape Notes Fourth confirmed mention: dry synth panned hard left + the SAME signal fully wet through this unit panned hard right, then both hard-panned copies summed to MONO ("against all logic") before further processing
+  - Tape Notes Fourth confirmed mention: dry synth panned hard left + the SAME signal fully wet through this unit panned hard right, then both hard-panned copies summed to MONO ("against all logic") before further processing.
   - An unusual thickness/character trick, distinct from a normal centered dry+wet blend, on Overmono's *Pure Devotion*. → [[Layering and Stacking]]
-  - Overmono (Tape Notes), [[TN 187 Overmono - Full Video Episode]] **Fifth confirmed mention, no new technique**
+  - Overmono (Tape Notes), [[TN 187 Overmono - Full Video Episode]] **Fifth confirmed mention, no new technique**.
   - Listed on Jack Antonoff's own studio gear list, corroborating the three prior Antonoff/Bleachers sightings above (all via Mix with the Masters) from a second, independent source.
   - Jack Antonoff / Bleachers (Tape Notes), [[TN 182 Bleachers (Jack Antonoff) - Gear List]] **Sixth confirmed mention, new technique — self-oscillating feedback played as a pitched instrument**: turn the unit's echo return up loud enough that it self-oscillates/feeds back, then manually ride the delay-time control live to tune the resulting drone to a note "not really in key but hovering around it"
   - Distinct from every prior sighting here, none of which used it in feedback/oscillation mode.
@@ -367,7 +374,7 @@ briefed: backlog
 
 ## Outboard
 - [ ] Fairchild 660 / 670 — Fairchild — named source, second confirmed mention: tracking live drums, CLA runs the room mic through a hardware Fairchild for light bus compression ONLY
-  - No reverb, since the room mic already captures real room ambience ("I got a Fairchild and it kicks ass, so why not use it")
+  - No reverb, since the room mic already captures real room ambience ("I got a Fairchild and it kicks ass, so why not use it").
   - Chris Lord-Alge (Mix with the Masters), [[Tracking live drums with Chris Lord-Alge]]
   - Also named earlier as a mastering-house unit trusted with a track's loudness ("the mastering house has vintage gear — a Fairchild — to do what you'd fake in plugins") — Disclosure, [Looking For Love](https://youtu.be/NlJt0pCptGk), see [[Limiting]]
   - Also the model behind Andrew Scheps' "drum crush" plugin, run as two mono instances deliberately UNLINKED left/right in a stacked parallel drum-bus compressor pair — see [[Parallel Processing]] — Mix with the Masters (Andrew Scheps), [[Mix buss & drum processing with Andrew Scheps]]
@@ -411,51 +418,51 @@ briefed: backlog
 
 ## Effects / Vocoders
 - [ ] Cry Baby Wah (Jim Dunlop) — Jim Dunlop — the most iconic guitar wah pedal in music history, foot-controlled rocker pedal that dynamically sweeps frequency for the expressive "wah-wah" effect
-  - In Tom Misch's studio gear list, no specific technique given — [[TN 181 Tom Misch - Gear List]] — Tape Notes
+  - In Tom Misch's studio gear list, no specific technique given — [[TN 181 Tom Misch - Gear List]] — Tape Notes.
 - [ ] Boss DS-1 Distortion — Boss — 1978 orange stompbox, hard-clipping circuit, abrasive/aggressive attack and smooth sustain, works for heavy rhythms/cutting solos without getting muddy at max volume
-  - In Arlo Parks & Baird's studio gear list, no specific technique given
+  - In Arlo Parks & Baird's studio gear list, no specific technique given.
   - [[TN 183 Arlo Parks & Baird - Gear List]]
   - Tape Notes **Second sighting, hedged/uncertain technique** — a fan-question answer about the guitar chain on *Devotion*: Baird, from memory, guesses "it might have been a DS1, but I don't know. I don't have a great collection of that sort of stuff"
-  - a DI guitar with possibly a formant shifter and "the cheapest distortion pedal," not confirmed.
+  - A DI guitar with possibly a formant shifter and "the cheapest distortion pedal," not confirmed.
   - Log as a lead, not a settled fact.
   - → [[TN 183 Arlo Parks & Baird - Full Video Episode]]
 - [ ] Electro-Harmonix Pitch Fork (Polyphonic Pitch Shifter) — Electro-Harmonix — compact effects pedal, transposes an instrument's pitch in real time over a ±3-octave range, glitch-free polyphonic tracking handles complex chords and fast single-note runs without warbling
-  - In Arlo Parks & Baird's studio gear list, no specific technique given
+  - In Arlo Parks & Baird's studio gear list, no specific technique given.
   - [[TN 183 Arlo Parks & Baird - Gear List]]
   - Tape Notes **Second sighting, full technique** — used on Jetta to pitch-shift a homemade, poorly-intonated baritone guitar part (replayed note-by-note rather than tuning-corrected) alongside a free chorus plugin.
-  - Also named as Baird's own must-have gear for the album — specifically the miniature **Pitch Fork Pico** model, reached for as a subtle chorus-like thickener, an octave doubler, and a way to play harmony/bass tones directly on guitar
+  - Also named as Baird's own must-have gear for the album — specifically the miniature **Pitch Fork Pico** model, reached for as a subtle chorus-like thickener, an octave doubler, and a way to play harmony/bass tones directly on guitar.
   - Baird's stated exception to an otherwise self-professed dislike of pedals.
   - → [[Arlo Parks Vocal Chain]] — [[TN 183 Arlo Parks & Baird - Full Video Episode]]
 - [ ] Boss SD-1 Super OverDrive — Boss — guitar overdrive pedal, asymmetrical clipping circuit for a warm, tube-like tone with focused midrange and defined low end
-  - In Charli XCX / A.G. Cook / Finn Keane's studio gear list, no specific technique given
+  - In Charli XCX / A.G. Cook / Finn Keane's studio gear list, no specific technique given.
   - [[TN 185 Charli XCX, A.G. Cook, Finn Keane - Gear List]]
   - Tape Notes **Second sighting, technique** — part of a deliberately minimal, one-pedal-per-sound DI guitar chain, this specific pedal reached for on two guitar layers on "Rock Music," swapped song to song for a different flavor of dry distortion rather than a fixed pedalboard.
   - → [[Analog vs Digital Workflow Philosophy]] — [[TN 185 Charli XCX, A. G. Cook, Finn Keane - Full Video Episode]]
 - [ ] Lovepedal Englishman — Lovepedal — "Vox-in-a-box" overdrive replicating a cranked vintage Vox AC30, Volume/Gain controls plus a 3-way "Fail" switch from clean boost to spitting British crunch
-  - In Charli XCX / A.G. Cook / Finn Keane's studio gear list, no specific technique given
+  - In Charli XCX / A.G. Cook / Finn Keane's studio gear list, no specific technique given.
   - [[TN 185 Charli XCX, A.G. Cook, Finn Keane - Gear List]]
-  - Tape Notes **Second sighting, full technique** — reached for specifically on parts wanting a heavier/grungier, amp-like broken-up tone
+  - Tape Notes **Second sighting, full technique** — reached for specifically on parts wanting a heavier/grungier, amp-like broken-up tone.
   - Its "Fail" switch used deliberately to simulate an amp "running out of power," keeping the guitar sounding unpolished/first-take.
   - Also the pedal on two guitar layers that go hard-panned stereo-wide for a brief contrast moment against an otherwise mono-centered arrangement.
   - → [[Width and Stereo]], [[Analog vs Digital Workflow Philosophy]] — [[TN 185 Charli XCX, A. G. Cook, Finn Keane - Full Video Episode]]
 - [ ] Boss PH-3 Phase Shifter — Boss — guitar/bass phaser combining classic multi-stage phasing with "Rise"/"Fall" unidirectional effects, tap-tempo sync + expression pedal input
-  - In Charli XCX / A.G. Cook / Finn Keane's studio gear list, no specific technique given — [[TN 185 Charli XCX, A.G. Cook, Finn Keane - Gear List]] — Tape Notes
+  - In Charli XCX / A.G. Cook / Finn Keane's studio gear list, no specific technique given — [[TN 185 Charli XCX, A.G. Cook, Finn Keane - Gear List]] — Tape Notes.
 - [ ] Gamechanger Audio Plasma Coil — Gamechanger Audio × Third Man Records — high-voltage distortion circuit supercharged with a multi-mode octave/boost circuit, aggressive Guitar World fuzz, dedicated latchable effects footswitch
-  - In Charli XCX / A.G. Cook / Finn Keane's studio gear list, no specific technique given
+  - In Charli XCX / A.G. Cook / Finn Keane's studio gear list, no specific technique given.
   - [[TN 185 Charli XCX, A.G. Cook, Finn Keane - Gear List]]
   - Tape Notes **Second sighting, full technique** — the Third Man Records edition used as the main lead guitar sound on "No One Lasts Forever" ("the most extreme guitar sound we went for"), pushed through heavy compression specifically "to bring out all the little horrible details"
   - The pedal's own knobs are manipulated live/manually during a studio jam rather than automated.
   - → [[Compression Staging]] — [[TN 185 Charli XCX, A. G. Cook, Finn Keane - Full Video Episode]]
 - [ ] Pro Co RAT 2 — Pro Co — industry-standard analog distortion pedal, rugged steel enclosure, simple 3-knob layout (Distortion, Filter, Volume), true-bypass
-  - In Charli XCX / A.G. Cook / Finn Keane's studio gear list, no specific technique given — [[TN 185 Charli XCX, A.G. Cook, Finn Keane - Gear List]] — Tape Notes
+  - In Charli XCX / A.G. Cook / Finn Keane's studio gear list, no specific technique given — [[TN 185 Charli XCX, A.G. Cook, Finn Keane - Gear List]] — Tape Notes.
 - [ ] Chase Bliss CXM 1978 — Chase Bliss × Meris — studio-grade reverb pedal emulating a Lexicon 224, motorized faders, three reverb algorithms, extensive MIDI control, shapeable stereo reverb trails
-  - In Charli XCX / A.G. Cook / Finn Keane's studio gear list, no specific technique given
+  - In Charli XCX / A.G. Cook / Finn Keane's studio gear list, no specific technique given.
   - [[TN 185 Charli XCX, A.G. Cook, Finn Keane - Gear List]]
-  - Tape Notes **Second sighting, full technique** — its large motorized reverb faders manually "ridden" live during a guitar/bass-register take, paired with a harmonic-pick playing technique that sometimes catches cleanly and sometimes doesn't
+  - Tape Notes **Second sighting, full technique** — its large motorized reverb faders manually "ridden" live during a guitar/bass-register take, paired with a harmonic-pick playing technique that sometimes catches cleanly and sometimes doesn't.
   - The inconsistency is kept rather than re-taken.
   - → [[Depth and Space]] — [[TN 185 Charli XCX, A. G. Cook, Finn Keane - Full Video Episode]]
 - [ ] Moog MF-108M Cluster Flux — Moog — Moogerfooger modulation pedal, traditional chorus/flange plus 6 waveshapes and positive/negative feedback for drastically altering the effect's character, compatible with keyboards/guitars/drum machines
-  - In Overmono's studio gear list, no specific technique given — [[TN 187 Overmono - Gear List]] — Tape Notes
+  - In Overmono's studio gear list, no specific technique given — [[TN 187 Overmono - Gear List]] — Tape Notes.
 - [ ] Moogerfooger 12-Stage Phaser — Moog — CV/patch-jack-equipped 12-stage phaser (deeper notch content than typical 4/6-stage units), onboard drive circuit doubles as a saturation source, LFO replaceable via external CV — see [[Modulation]] — Anthony Marinelli Music, [[TOP 5 GUITAR PEDAL PHASERS I LOVE ON SYNTHS]]
 - [ ] Mu-Tron Phaser II — Musitronics — 6-stage phaser, continuous depth/speed control + feedback (resonance-like); optical-circuit design — Anthony Marinelli Music, [[TOP 5 GUITAR PEDAL PHASERS I LOVE ON SYNTHS]]
 - [ ] Roland Jet Phaser — Roland — dual clean-phase/distortion ("jet") circuit, inertial Leslie-style speed ramping rather than an instant rate jump
@@ -464,14 +471,14 @@ briefed: backlog
   - → [[TN 187 Overmono - Full Video Episode]]
 - [ ] Maestro PS1A Phase Shifter — Maestro (Tom Oberheim design) — early phase shifter — Anthony Marinelli Music, [[TOP 5 GUITAR PEDAL PHASERS I LOVE ON SYNTHS]]
 - [ ] Sherman Filterbank / Minirestyler — Sherman/Rodec — switched-capacitor-filter (SCF) design by Herman Gillis, used by The Orb, David Bowie, Human League, Ziggy Marley
-  - Multi-stage distortion architecture (input diode limiter, filter non-linearity, VCA amplitude-modulated by a second dual-ratio filter for even-harmonic emphasis)
+  - Multi-stage distortion architecture (input diode limiter, filter non-linearity, VCA amplitude-modulated by a second dual-ratio filter for even-harmonic emphasis).
   - See [[Saturation and Distortion]], [[Filters and Resonance]] — Anthony Marinelli Music, [[The SCREAMING Filter - How Herman Gillis Created the Sherman Filterbank]] Also confirmed in Overmono's studio gear list. → [[TN 187 Overmono - Gear List]]
-  - Tape Notes **Second sighting, with technique** — a Rodec MX modular mixer with a built-in mini Sherman-style filter section (plus a Roland Jet Phaser, see the Effects section below) used to reamp/return a heavily filtered, phased pass of the full mix as a low-level textural layer under the main mix on Night in Shining Prada
+  - Tape Notes **Second sighting, with technique** — a Rodec MX modular mixer with a built-in mini Sherman-style filter section (plus a Roland Jet Phaser, see the Effects section below) used to reamp/return a heavily filtered, phased pass of the full mix as a low-level textural layer under the main mix on Night in Shining Prada.
   - "record the effect, not just the source," same philosophy as the wet-only Space Echo layers logged above.
   - → [[TN 187 Overmono - Full Video Episode]]
 - [ ] "Teaspoon" sampling pedal (unconfirmed name) — unknown maker
-  - Possible unconfirmed mention: Atticus Ross names a rare/discontinued sampling pedal he calls a "teaspoon" ("I don't think you can get them, but it has the ability to sample, and it just sounds unique in its own way"), used to freeze/glitch a single word inside a lead vocal at the transition into a breakdown, and separately on a sax line
-  - Auto-caption garble makes this an uncertain proper-noun ID, not a confirmed product name — treat as a lead, not a source
+  - Possible unconfirmed mention: Atticus Ross names a rare/discontinued sampling pedal he calls a "teaspoon" ("I don't think you can get them, but it has the ability to sample, and it just sounds unique in its own way"), used to freeze/glitch a single word inside a lead vocal at the transition into a breakdown, and separately on a sax line.
+  - Auto-caption garble makes this an uncertain proper-noun ID, not a confirmed product name — treat as a lead, not a source.
   - No owned hardware equivalent, closest owned lane is [[Portal]]'s glitch/buffer-freeze texture — Mix with the Masters (Atticus Ross), [[Atticus Ross' Production Process]]
 - [ ] Eventide H910 Harmonizer — Eventide
 - [ ] Eventide H3000 — Eventide
@@ -486,7 +493,7 @@ briefed: backlog
 - [ ] Roland VP-330 Vocoder Plus — Roland
 - [ ] EMS Vocoder 2000 — EMS
 - [ ] Korg VC-10 — Korg — second sighting: 1978 20-band analog vocoder, "robot voice"/"talking synthesizer" character
-  - Jack Antonoff / Bleachers (Tape Notes), [[TN 182 Bleachers (Jack Antonoff) - Gear List]] **Third sighting, general technique**
+  - Jack Antonoff / Bleachers (Tape Notes), [[TN 182 Bleachers (Jack Antonoff) - Gear List]] **Third sighting, general technique**.
   - Named alongside a TC Helicon and Auto-Tune as one of three interchangeable "digital and cold" vocal-processing flavors he reaches for specifically to convey a voice that sounds "stuck in the machine" — an emotional/character device, not correction or polish.
   - No settings given.
   - → [[Jack Antonoff Vocal Chain]] — [[TN 182 Bleachers (Jack Antonoff) - Full Video Episode]]

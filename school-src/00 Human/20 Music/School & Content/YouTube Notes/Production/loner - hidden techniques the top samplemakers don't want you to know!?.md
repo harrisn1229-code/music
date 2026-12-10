@@ -28,7 +28,9 @@ briefed: backlog
 
 ### The core lesson — mono + panning, not stereo width
 - **Kupla's samples are built almost entirely from mono stems, heavily panned, not from stereo-wide elements** — loner discovered this by dragging the original stems into FL Studio and finding nearly all of them in mono; recreating that (rather than defaulting every layer to stereo) is presented as the actual key to the "how do they get such a full sound" question the video opens with. → [[Width and Stereo]], [[Stereo Field]]
-- **The exceptions are deliberate: only the *textural* elements (things that come and go, not the main instrumental parts) were left in stereo** in the original Kupla sample — everything foundational (guitar, Wurli, vocal, bass) stays mono + panned; only a supporting melodic/textural layer (see Analog Lab "mob ties" element below) is kept stereo and panned hard to one side. → [[Width and Stereo]], [[TEXTURE Slot]]
+- **The exceptions are deliberate: only the *textural* elements (things that come and go, not the main instrumental parts) were left in stereo** in the original Kupla sample — everything foundational (guitar, Wurli, vocal, bass) stays mono + panned
+  - Only a supporting melodic/textural layer (see Analog Lab "mob ties" element below) is kept stereo and panned hard to one side.
+  - → [[Width and Stereo]], [[TEXTURE Slot]]
 - **"The key to using mono in your samples is lots of little layers, and panning."** — closing thesis, restated plainly: many mono layers, each individually panned to its own position, reads as fuller and wider in aggregate than fewer stereo layers.
 
 ### Guitar lead (main instrument)
@@ -40,7 +42,9 @@ briefed: backlog
 
 ### Guitar counter-melody (same instrument, second part)
 - Same guitar source, a counter-melody part; chain: **compressor → EQ (cut low end) → spring reverb (mix at 100%, i.e. fully wet on its own return) → Valhalla delay**.
-- **Dual-mixer-channel delay routing for a wet/dry blend with heavy mono panning**: the guitar is routed to **two separate mixer channels**, one of which feeds into the other (channel 2 → channel 3), so the final signal carries both the dry component and the wet (delayed) component in the same routed path; the whole thing is **heavy-panned to the left and printed mono**. → [[ValhallaDelay]], [[Delay]], [[Width and Stereo]]
+- **Dual-mixer-channel delay routing for a wet/dry blend with heavy mono panning**: the guitar is routed to **two separate mixer channels**, one of which feeds into the other (channel 2 → channel 3), so the final signal carries both the dry component and the wet (delayed) component in the same routed path
+  - The whole thing is **heavy-panned to the left and printed mono**.
+  - → [[ValhallaDelay]], [[Delay]], [[Width and Stereo]]
 
 ### Wurli / electric piano ("Whirly V2")
 - **Arturia Wurli V2, "Lonely Times" preset** — chosen specifically because the Kupla sample's Wurli-type part sounded very distorted/harsh, and this preset + treatment reproduces that. → [[Sound Selection Guide]], [[Plugin Wishlist]]

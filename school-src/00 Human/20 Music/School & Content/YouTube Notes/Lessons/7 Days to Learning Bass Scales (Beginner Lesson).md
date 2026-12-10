@@ -69,7 +69,8 @@ briefed: backlog
 - **[Day 5, ~11:00–12:45] Minor pentatonic scale — derivation, shape, and internalization riff.**
   - Derived by **removing the 2nd and 6th degrees from the minor scale**.
   - Root example E minor pentatonic. Fingering: index-pinky-index-ring-index-ring.
-  - Named songs that use this scale: Moby Dick (Led Zeppelin), I Shot the Sheriff (Bob Marley), Paranoid (Black Sabbath), Black Night (Deep Purple) — all explicitly flagged as harder teaching choices (tricky rhythm or too-fast note runs) than the riff actually used: the intro to "Knock on Wood" (Eddie Floyd; bass by Duck Dunn), which walks the scale in order and is called out as easy to teach because of that.
+  - Named songs that use this scale: Moby Dick (Led Zeppelin), I Shot the Sheriff (Bob Marley), Paranoid (Black Sabbath), Black Night (Deep Purple)
+    - All explicitly flagged as harder teaching choices (tricky rhythm or too-fast note runs) than the riff actually used: the intro to "Knock on Wood" (Eddie Floyd; bass by Duck Dunn), which walks the scale in order and is called out as easy to teach because of that.
   - Fingering: index-pinky-index-ring(or pinky) on the 9th fret, back to index, back to ring/pinky; listen for the offbeat notes specifically.
   - Homework: 5 min reviewing all four scale shapes learned so far, prioritizing the weakest one, plus 5 min reviewing favorite riffs.
 - **[Day 6, ~12:45–13:45] Second improv-with-drone session (minor / minor pentatonic).**

@@ -40,7 +40,8 @@ briefed: backlog
 
 **Finding every instance of the same move on the neck — worked on three string sets:**
 - **Strings 4-3-2 (D-G-B):** the 5th-position voicing above — A (frets 7-6-5) → E (frets 6-4-5), 2→3 hammer-on on the G string.
-- **Strings 5-4-3 (A-D-G):** a second A→E pairing, found by the same "closest voicing" search; Jared keeps **E as a constant pedal bass note under both chords** here (E is already the 5th of A, and the root of E, so it works under either harmony) — described as "a beautiful way to do a plagal cadence" or "neighbor IV chord." Locate the triad's 3rd on this string set, find the 2 a whole step below it, hammer 2→3 the same way.
+- **Strings 5-4-3 (A-D-G):** a second A→E pairing, found by the same "closest voicing" search; Jared keeps **E as a constant pedal bass note under both chords** here (E is already the 5th of A, and the root of E, so it works under either harmony)
+  - Described as "a beautiful way to do a plagal cadence" or "neighbor IV chord." Locate the triad's 3rd on this string set, find the 2 a whole step below it, hammer 2→3 the same way.
 - **Strings 3-2-1 (G-B-E, top three strings):** a third A→E pairing at the top of the neck, same method — find the closest E triad to the A triad, then find and hammer the 2→3 embellishment on whichever string carries the 3rd in that voicing.
 - Same underlying logic each time: **triad → find nearest triad of the target chord (voice leading) → find the 3rd → find the 2 a whole step below it → hammer 2 onto 3 → resolve.**
 

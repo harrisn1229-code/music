@@ -20,8 +20,8 @@ tags: [technique, synthesis, workflow, production]
 
 - **A second ARP 2600 (3620 keyboard) patch-free split trick**
   - Plug the keyboard's own "upper voice" output jack directly into an oscillator's input — that oscillator becomes the split's upper voice, freeing the rest for the lower voice, without a dedicated split/dual mode.
-  - **A real panel-reading gotcha to watch for**: a module's controls aren't always physically located in the section named for it
-  - On one synth, the filter TYPE selector lives in the VCA section, only found by tracing backward from the output rather than looking in the filter section
+  - **A real panel-reading gotcha to watch for**: a module's controls aren't always physically located in the section named for it.
+  - On one synth, the filter TYPE selector lives in the VCA section, only found by tracing backward from the output rather than looking in the filter section.
   - The same panel labels its three envelope generators A, C and E (skipping B/D), a shared-modulation-matrix numbering scheme rather than a literal row of three. → Anthony Marinelli, [[I Hate This Synth Because]]
 
 ## Read the panel in signal-flow order before touching a knob
@@ -73,9 +73,9 @@ Aim to get a from-memory recreation to roughly 80% right on the panel alone, wit
 - **Backward signal-tracing as a debugging method, demonstrated live when a patch cord failed mid-recording.** → [[Oscillators and Waveforms]] — Anthony Marinelli, [[How I Programmed the Theremin Sound On Thriller]]
 - **The 4-parameter (Pitch/Timbre/Duration/Volume) listening framework, demonstrated live against unfamiliar reference sounds with no prep.** → [[Sound Selection Guide]] — Anthony Marinelli, [[How I break down ANY sound]]
 - **The same 4-parameter framework applied to a short, worked patch: the flute-y Minimoog lead on Michael Jackson's PYT.**
-  - Pitch → single triangle-wave oscillator (Minimoog's practical stand-in for a pure sine, since it has no true sine oscillator) at a 4-foot range
-  - Timbre → filter cutoff low with a touch of resonance for body, not pushed further (thins out here)
-  - Duration → filter envelope long decay mostly sitting at high sustain, VCA envelope high sustain with a slightly softened attack (an instant attack read as harsh)
-  - a closing vibrato layer used oscillator 3 purely as a sine-wave LFO into oscillator 1's pitch — sawtooth/square LFO shapes were demonstrated as audibly worse alternatives.
+  - Pitch → single triangle-wave oscillator (Minimoog's practical stand-in for a pure sine, since it has no true sine oscillator) at a 4-foot range.
+  - Timbre → filter cutoff low with a touch of resonance for body, not pushed further (thins out here).
+  - Duration → filter envelope long decay mostly sitting at high sustain, VCA envelope high sustain with a slightly softened attack (an instant attack read as harsh).
+  - A closing vibrato layer used oscillator 3 purely as a sine-wave LFO into oscillator 1's pitch — sawtooth/square LFO shapes were demonstrated as audibly worse alternatives.
   - → [[Voice Architecture]] — Anthony Marinelli, [[How I Programmed the Lead Synth on Michael Jackson's PYT]]
 - **The panel-reading, tuning-reference-chain, and preset-timing methods above, plus the expression-pedal tricks** — all five "mistakes" and their fixes, demonstrated on ARP 2600/Minimoog. → Anthony Marinelli, [[5 Mistakes People Make With Synths]]

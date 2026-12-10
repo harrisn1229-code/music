@@ -27,13 +27,17 @@ briefed: backlog
 
 ## Techniques
 
-- **[0:00–0:20] Chorus BEFORE reverb, to thicken the dry vocal — his own custom Valhalla Space Modulator setting ("with a couple of things I've added to it"), applied first, before any reverb decision is made.** The stated goal is purely "making them sound a little thicker," not width or movement — chorus here is a body-adding step that happens ahead of the reverb chain, not a modulation effect layered on top of it. → [[ValhallaSpaceModulator]], [[Modulation]]
+- **[0:00–0:20] Chorus BEFORE reverb, to thicken the dry vocal — his own custom Valhalla Space Modulator setting ("with a couple of things I've added to it"), applied first, before any reverb decision is made.** The stated goal is purely "making them sound a little thicker," not width or movement
+  - Chorus here is a body-adding step that happens ahead of the reverb chain, not a modulation effect layered on top of it.
+  - → [[ValhallaSpaceModulator]], [[Modulation]]
 - **[0:20–0:55] A two-plate reverb blend on the lead vocal: a longer/darker plate + a shorter plate, run in combination rather than picking one.**
   - Demonstrated A/B/combined (plate 1 alone, plate 2 alone, both together) — the combination reads differently than either alone, implying the short plate supplies immediacy/attack character while the long dark plate supplies the sustaining tail.
   - No decay/mix numbers given (demonstrated by ear).
   - Later in the video he names **Little Plate** and "Valhalla stuff" directly as his go-to reverb family — a strong match for this owned pairing. → [[Little Plate]], [[ValhallaPlate]], [[Reverb]]
 - **[0:55–1:35] Delay throw + reverb combo on specific verse lines: EchoBoy delay throw, followed by a hall verb, printed only on select words/lines rather than run continuously.**
-  - "I also had a delay throw in here with a reverb on it on certain lines that he said in the verse" — confirms the throw-track pattern already logged on [[Delay Send Other]] (EchoBoy insert, high end cut, run as an arrangement event) but adds the specific pairing: the throw doesn't stand alone, a hall reverb rides directly behind it on the same selected words for a bigger, more dramatic accent than either device alone. → [[EchoBoy]], [[Delay]], [[Delay Send Other]]
+  - "I also had a delay throw in here with a reverb on it on certain lines that he said in the verse"
+    - Confirms the throw-track pattern already logged on [[Delay Send Other]] (EchoBoy insert, high end cut, run as an arrangement event) but adds the specific pairing: the throw doesn't stand alone, a hall reverb rides directly behind it on the same selected words for a bigger, more dramatic accent than either device alone.
+    - → [[EchoBoy]], [[Delay]], [[Delay Send Other]]
 - **[1:15–1:45] "Repeater" — a subtle 40s-style tape delay insert used purely as a thickener, not an audible echo.**
   - A/B'd with/without: barely perceptible in isolation but adds "a little more character."
   - Framed as a small, always-on texture layer distinct from the delay throw above — a second, much quieter delay stage doing a completely different job (density, not arrangement accent).

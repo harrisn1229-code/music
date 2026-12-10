@@ -23,7 +23,8 @@ A focused demo of the mod wheel as a route to many different effects, not just v
 ## Techniques
 
 - **The mod wheel is a routing choice, not a fixed vibrato control** — the same wheel can carry a square-wave LFO instead of triangle/sine (a more rhythmic, "steppy" modulation rather than smooth vibrato), and can be routed to the filter instead of oscillator pitch. Routed to the filter with a fast rate and no wheel movement at all, changing the LFO speed and a low initial cutoff produces a sample-and-hold-like stepped filter texture purely from static parameter choices, not live playing.
-- **Noise as an "overlooked" modulation/character source**: a small, subtle amount of noise blended into a saw oscillator adds "personality" that reads as flat/bland without it, but too much reads as simply duller rather than more textured — a little goes a long way. Layering a slow triangle-wave LFO on top of a light noise blend produces a "cassette wow-and-flutter" vintage-tape warble character.
+- **Noise as an "overlooked" modulation/character source**: a small, subtle amount of noise blended into a saw oscillator adds "personality" that reads as flat/bland without it, but too much reads as simply duller rather than more textured
+  - A little goes a long way. Layering a slow triangle-wave LFO on top of a light noise blend produces a "cassette wow-and-flutter" vintage-tape warble character.
 - **The real mechanism behind a classic mod-wheel "strings" patch: modulate the PITCH of only ONE of two oscillators, not both.**
   - Two sawtooth oscillators, no resonance; route a triangle-wave LFO (via the mod wheel) to ONLY oscillator A's pitch.
   - The result reads as a natural chorus/ensemble-strings effect because the two oscillators drift in and out of phase/pitch relative to each other.

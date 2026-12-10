@@ -27,7 +27,8 @@ briefed: backlog
 ## Techniques
 
 ### The plugin (Fink – Signatures)
-- **Interface layout:** a volume knob; a dynamics slider (bottom-left) that blends between "close to the mic" and "run through an amp"; a multi-function wheel that crossfades a bundle of effects 0–100%, and — when clicked — exposes individual controls for reverb, attack, release, start point, chorus, and delay; a reverb-type selector at the top (multiple room/length options); plus standard tune/pan/volume controls.
+- **Interface layout:** a volume knob; a dynamics slider (bottom-left) that blends between "close to the mic" and "run through an amp"
+  - A multi-function wheel that crossfades a bundle of effects 0–100%, and — when clicked — exposes individual controls for reverb, attack, release, start point, chorus, and delay; a reverb-type selector at the top (multiple room/length options); plus standard tune/pan/volume controls.
 - **Chord presets are real recorded chords, not a chord-detection algorithm layered on single notes** — loner calls this out as the reason it sounds convincingly like an actual performance rather than "a guitar VST" in the usual synthetic sense: play a single note and it triggers an actual multi-string chord voicing that was recorded as one performance.
 - **Keyboard is color-coded by chord quality** — green zone = major chords, blue zone = minor, yellow/neutral zone = a third quality (unspecified, likely diminished/other). One-note-per-chord triggering makes sketching a full progression fast: loner builds a 3-chord progression (G♯ major → C minor → A♯ major, i.e. root/relative-minor-adjacent movement in the key of C minor) in about a minute this way. → [[Chord Progressions]]
 - **"Brady" preset family = the nylon-string guitar (the Mal Brady Bouchier model).** Used "Brady pulled chords" for the main chord layer: release pulled down short, attack pushed up, chorus raised slightly for width.

@@ -25,15 +25,22 @@ tags:
 
 ## Pollack's analysis
 
-**Form:** Intro (8, phrased 2+2+4, itself a variation of the refrain) · Verse (16, four equal phrases, harmonically open — starts on I, ends on V) · Verse · Refrain (8, converging on the tonic) · Verse · Refrain · Outro. Unusually, **no verse comes between the last refrain and the outro** — the song simply exits from the refrain.
+**Form**
+- Intro (8, 2+2+4, itself a variation of the refrain) · Verse (16, four equal phrases, harmonically open: I to V) · Verse · Refrain (8, converging on the tonic) · Verse · Refrain · Outro.
+- Unusually, **no verse between the last refrain and the outro**; the song exits from the refrain.
 
-- Structurally this is the least adventurous thing in the early run: four-square phrasing, one key throughout, chords changing every two bars as a rule.
-- What carries it is vocabulary.
-- The verse's closing V never resolves to I — it hands off to the vi that opens the refrain, a **deceptive resolution** doing the work of relieving an otherwise flat scheme ([[HAR-C04 — Deceptive cadence]]), and the only complete V–I cadence in the song sits at the end of the refrain.
+**Harmony**
+- Structurally the least adventurous of the early run: four-square phrasing, one key, chords changing every two bars as a rule.
+- The verse's closing V never resolves to I; it hands off to the vi that opens the refrain, a **deceptive resolution** relieving an otherwise flat scheme ([[HAR-C04 — Deceptive cadence]]).
+  - The only complete V–I cadence sits at the end of the refrain.
+- Colour = a **minor iv borrowed from the parallel minor** ([[HAR-C08 — Borrowed chords and modal interchange]]), approached the hard way both times:
+  - Jumped into from vi in the verse, forcing an E♮/E♭ cross relation.
+  - Landing right after V/V in the refrain, forcing two at once ([[HAR-C07 — Secondary dominants]]).
+  - Set up from major IV, the same chord reads as sentimental barbershop.
 
-The colour is a **minor iv borrowed from the parallel minor** ([[HAR-C08 — Borrowed chords and modal interchange]]), approached the hard way both times: jumped into from vi in the verse, forcing an E♮/E♭ cross relation, and landing right after V-of-V in the refrain, forcing two at once ([[HAR-C07 — Secondary dominants]]). Set up conventionally from major IV the same chord reads as sentimental barbershop.
-
-The **added sixth** on the final chord — the one George Martin argued against — works because the descending three-note hook has already been sung over vi and V-of-V, chords where that E belongs, before arriving over a I chord where it does not. The open fifths and fourths in the two-part vocal, rather than the expected thirds, are the actual signature of the early sound.
+**Notable**
+- The **added sixth** on the final chord (the one George Martin argued against) works because the descending three-note hook has already been sung over vi and V/V, where that E belongs.
+- **Open fifths and fourths** in the two-part vocal, not the expected thirds, are the signature of the early sound.
 
 ## Why I like it
 - 

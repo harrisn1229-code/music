@@ -51,9 +51,12 @@ Part of [[Music Theory]] → [[Chord Progressions]]. Also called **modal mixture
   - Verses hover in **A major / minor**: chords keep resolving to A major while the surrounding harmony implies A minor.
   - Intro/interlude adds a raised 4th (**D♯**), suggesting Lydian on top.
   - Companion devices: countdown-structured metric intro ([[Time Signatures &amp; Note Values]]) and a key-dissolving chromatic-mediant ending ([[Chromatic Mediants and Pop Modulation]]).
-  - — David Bennett Music Theory, [[Radiohead's most complex song]]
+  - *Source:* David Bennett Music Theory, [[Radiohead's most complex song]]
 - **The minor iv borrow, its reverse, and 50/50 songs**
-  - **Minor iv into a major song** (Aeolian's iv into Ionian): "In My Life" (Beatles, A major) uses **Dm** instead of D; "Wake Me Up When September Ends" (Green Day); "Every Time We Say Goodbye" (Cole Porter — the lyric narrates "from major to minor" at the shift).
+  - **Minor iv into a major song**
+    - (Aeolian's iv into Ionian): "In My Life" (Beatles, A major) uses **Dm** instead of D
+    - "Wake Me Up When September Ends" (Green Day)
+    - "Every Time We Say Goodbye" (Cole Porter — the lyric narrates "from major to minor" at the shift).
   - **Reverse (borrow from the parallel major in a minor key)**: "Light My Fire" (Doors, A minor verse) uses **F♯ minor** (A major's vi) instead of diatonic F.
   - **"Which key?" unanswerable**: "Are You Gonna Be My Girl" (Jet) takes about half its chords from A major (A, D) and half from A minor (G, C); melody is minor (uses the ♭3). Just call it "in A."
   - **Disputed tonic**: "Give Me Shelter" (Rolling Stones) is almost all C♯ minor except a **C♯ major** tonic.
@@ -63,13 +66,15 @@ Part of [[Music Theory]] → [[Chord Progressions]]. Also called **modal mixture
   - **Aeolian ↔ Phrygian blend**: "Nights in White Satin" — covered in [[Diatonic Modes]].
   - **Ionian ↔ Lydian**: "Waterloo" (ABBA, D major) uses **E major** (Lydian's raised-4th-flavoured ii) instead of Em, reinforced by **G♯** in the melody.
     - Major II in a major key is also a **secondary dominant** (V/V). Both readings are valid; pick the more useful → [[Secondary Dominants]].
-  - — David Bennett Music Theory, [[Songs that use Modal Mixture]]
+  - *Source:* David Bennett Music Theory, [[Songs that use Modal Mixture]]
 - **Parallel major ↔ minor shifts (the brightness-spectrum endpoints)**
   - **Minor → major at the chorus** (opens up, brighter): "While My Guitar Gently Weeps" (A minor → A major), "Happy Together" (Turtles), "Runaway" (Del Shannon).
   - **Major → minor at the chorus** (closes in, darker): "I'm Still Standing" (Elton John, B♭ major verse → B♭ minor chorus).
   - **Mid-verse shift**: "Penny Lane" — B major slides to **B minor** partway, then modulates to A major for the chorus. The parallel shift is a transitional shade of darkness, separate from the modulation.
   - **Melody unchanged**: "My Favorite Things" — E♭ minor for two verses, E♭ major for the third. The melody uses only scale degrees **1, 2, 5**, identical in both modes.
-  - **Single-chord flicker (Picardy third)**: "Crazy" (Gnarls Barkley) — one bar of **C major** in an all-C-minor 8-bar loop at the start of verse 2. "Exit Music (For a Film)" (Radiohead) ends on **B major** after a whole song in B minor (full Picardy cadence; see [[Picardy Third]]).
+  - **Single-chord flicker (Picardy third)**
+    - "Crazy" (Gnarls Barkley) — one bar of **C major** in an all-C-minor 8-bar loop at the start of verse 2.
+    - "Exit Music (For a Film)" (Radiohead) ends on **B major** after a whole song in B minor (full Picardy cadence; see [[Picardy Third]]).
   - **Classical precedent**: Mozart's *Rondo alla Turca* shifts A minor → A major for the second theme.
   - **Not a modulation** — the tonic note never moves; call it a mode shift.
   - **Beyond major/minor**: "Norwegian Wood" shifts E **Mixolydian** (verse) → E **Dorian** (middle eight). One step apart, so subtler than major ↔ minor, same mechanism.
@@ -101,19 +106,19 @@ Part of [[Music Theory]] → [[Chord Progressions]]. Also called **modal mixture
     - Dropping F entirely (C sustained alone) pulls the centre toward minor, because F was anchoring the major feel.
   - "Burn the Witch": **F♯6/9 ↔ E** verse reads as Mixolydian (E = ♭VII of F♯).
     - Chorus strips chord 3rds to power chords, adds a **D** chord (native to F♯ Aeolian) and **A♮** in the vocal (Aeolian's ♭3), pulling Mixolydian → Aeolian to darken it.
-  - — David Bennett Music Theory, [[How Radiohead use Modes]]
+  - *Source:* David Bennett Music Theory, [[How Radiohead use Modes]]
 - **"Heroes" (Bowie, D major) — modal interchange vs a genuine key-wide mode**
   - Chorus lands on **C** and **Am**, both from D Mixolydian (C = ♭VII).
   - The vocal never touches **C♮**; it stays diatonic to D major → interchange.
   - Contrast: "Golden Years" (Bowie) is fully F♯ Mixolydian, and the melody *does* land on the ♭7.
-  - — David Bennett Music Theory, [[How David Bowie uses Modes]]
+  - *Source:* David Bennett Music Theory, [[How David Bowie uses Modes]]
 - **Minor v as a Mixolydian borrow**
   - Mixolydian's lowered 7th sits inside the V chord, so **v is a natural diatonic consequence** of being in Mixolydian, not a chromatic alteration.
   - Straight minor v: "Clocks" (Coldplay), "The Tourist" (Radiohead), "Strawberry Fields Forever," "All Things Must Pass."
   - Mid-song major-V → minor-v switch for mood: "Yellow," "Angels" (Robbie Williams), "The Darkness on the Edge of Town" (Springsteen, major V straight into minor v in one phrase).
   - **Full Mixolydian set reading as diatonic**: "Chicago" (Sufjan Stevens, D Mixolydian) — **I – v – ♭VII – IV** (D – Am – C – G); Am and C are native to D Mixolydian though chromatic in plain D major.
   - A second explanation for minor v (secondary supertonic) → [[Secondary Dominants]].
-  - — David Bennett Music Theory, [[Songs that use the Minor 5 chord]]
+  - *Source:* David Bennett Music Theory, [[Songs that use the Minor 5 chord]]
 - **Subtonic ♭VII — the most common borrowed chord**
   - The de facto "7th chord" of a major key, standing in for the almost-unused diatonic vii°.
   - Plain ♭VII: "Don't Stop" (Fleetwood Mac), "Mr. Blue Sky" (ELO), "I'll Be There for You" (Rembrandts).

@@ -45,7 +45,7 @@ tags: [chain, send, reverb]
   - Combine with an EQ dip around the vocal's 200–400 Hz masking range on the return afterward for the fuller fix — see [[Sidechaining]] for the full recipe this send could add if it doesn't already run a sidechain stage.
   - → [[Sidechaining]], [[Masking and Carving]] — Sage Audio, [The 5 MOST IMPORTANT Vocal Mixing Tips](https://www.youtube.com/watch?v=rXk1lvT6AhU)
 - **Reverb send pre-delay used deliberately as a groove/timing tool on a clap, not just for space.**
-  - Paul Epworth, opening the clap reverb in his Adele "Rolling in the Deep" session: "you can see how we're using the pre-delay to try and give a little bit of swing and timing to the feel of the rhythm track as well." No exact pre-delay value given (qualitative), but the framing is distinct from this note's own pre-delay rule above (dry-transient-vs-tail separation)
+  - Paul Epworth, opening the clap reverb in his Adele "Rolling in the Deep" session: "you can see how we're using the pre-delay to try and give a little bit of swing and timing to the feel of the rhythm track as well." No exact pre-delay value given (qualitative), but the framing is distinct from this note's own pre-delay rule above (dry-transient-vs-tail separation).
   - Here the pre-delay amount itself is treated as a rhythmic push, shifting the clap's perceived placement relative to the beat, not just keeping it upfront.
   - Worth trying on a backbeat element when a static grid feels stiff: nudge the send's pre-delay rather than (or alongside) moving the MIDI/audio itself.
   - → [[1 Drums Snare-Clap Track|Drums Snare-Clap Track]], [[Pocket and Microtiming]] — Mix with the Masters (Paul Epworth), [[Paul Epworth opens up the session for Adele's "Rolling In The Deep"]]
@@ -53,11 +53,11 @@ tags: [chain, send, reverb]
   - CLA peels a vocal's reverb send back to roughly **5% wet** specifically so it never announces itself: "I have it set so low I really [don't] hear reverb... let me see if I can just get it to not be a zombie." A concrete, low number to anchor this send's "you don't really hear it" philosophy (see Kenny Beats' bullet below) against.
   - → [[Reverb]] (effect), [[1 Main Vocal Track]] — Chris Lord-Alge (Mix with the Masters), [[Chris Lord-Alge processing vocals]]
 - **Clarity move for this send's return EQ: dip ~1.5–3.5 kHz in addition to the HPF/LPF, and keep pre-delay in the 10–50 ms window**
-  - This room send's Pro-Q 4 stage already band-limits (HPF 200–300 / LPF 4–6 kHz)
-  - The added clarity trick is a narrow attenuation around 1.5–3.5 kHz so that intelligibility band stays drier, paired with the pre-delay already on this note (20 ms sits inside the general 10–50 ms window this technique recommends)
+  - This room send's Pro-Q 4 stage already band-limits (HPF 200–300 / LPF 4–6 kHz).
+  - The added clarity trick is a narrow attenuation around 1.5–3.5 kHz so that intelligibility band stays drier, paired with the pre-delay already on this note (20 ms sits inside the general 10–50 ms window this technique recommends).
   - The transient passes through dry before the reflections arrive.
   - → [[Pro-R 2]] — Sage Audio, [Reverb Masterclass](https://www.youtube.com/watch?v=9G1ME30K2ro)
 - **The short tier is body, not audible space**
   - "you don't really hear it"
-  - His 2022 short verb is [[Pro-R 2]] preset *Vocal Backings Bright* (he used the original Pro-R at the time — the preset name may differ in Pro-R 2) (lightly tweaked) — set it so muting it thins the vocal rather than removing a reverb sound
-  - — Kenny Beats, [New Vocal Chain 2022](https://youtu.be/-SvBNOBWJ_8)
+  - His 2022 short verb is [[Pro-R 2]] preset *Vocal Backings Bright* (he used the original Pro-R at the time — the preset name may differ in Pro-R 2) (lightly tweaked) — set it so muting it thins the vocal rather than removing a reverb sound.
+  - *Source:* Kenny Beats, [New Vocal Chain 2022](https://youtu.be/-SvBNOBWJ_8)

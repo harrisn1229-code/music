@@ -33,7 +33,8 @@ source: Jens Larsen (music_enrich 2026-08-11)
 
 ## Caution: don't lean on it as a crutch
 
-Stated directly in the source: overusing the half-step-shift move on its own gets "boring" fast — it's a strong, recognizable device precisely because it's simple, which means repeating it too often flattens a solo into one trick. Mix it with other connective material (chord-tone targeting, diatonic passing tones) rather than making every chord change a half-step slide.
+- Stated directly in the source: overusing the half-step-shift move on its own gets "boring" fast — it's a strong, recognizable device precisely because it's simple, which means repeating it too often flattens a solo into one trick.
+- Mix it with other connective material (chord-tone targeting, diatonic passing tones) rather than making every chord change a half-step slide.
 
 ## Practice method
 
@@ -44,8 +45,15 @@ Stated directly in the source: overusing the half-step-shift move on its own get
 
 ## Related
 
-[[Single-Note Pentatonic Substitutions Over Changes]] (the one-note-swap sibling device, same "stay in one box, make the minimum edit" philosophy) · [[Dorian from the Minor Pentatonic Box]] (the diagonal/movable pentatonic fingering system both pages build on) · [[Chord-Tone Soloing]] (the fuller every-chord-tone-targeted version of "aim ahead of the change") · [[Chord Substitution]] (the half-step-up arpeggio plane read as a melodic device, not a harmonic substitution) · [[🎵 TADD DAMERON - Lady Bird]] (the tune this device is worked over) · [[Turnarounds]]
+- [[Single-Note Pentatonic Substitutions Over Changes]] (the one-note-swap sibling device, same "stay in one box, make the minimum edit" philosophy)
+- [[Dorian from the Minor Pentatonic Box]] (the diagonal/movable pentatonic fingering system both pages build on)
+- [[Chord-Tone Soloing]] (the fuller every-chord-tone-targeted version of "aim ahead of the change")
+- [[Chord Substitution]] (the half-step-up arpeggio plane read as a melodic device, not a harmonic substitution)
+- [[🎵 TADD DAMERON - Lady Bird]] (the tune this device is worked over)
+- [[Turnarounds]]
 
 ## From videos
 
-- **The whole page** — the E-minor-to-F-minor half-step pentatonic shift over Cmaj7→Fm7, the D♭maj7-over-Cmaj7 half-step-planed arpeggio device, the "melodic observation not reharm" framing, and the overuse caution — all worked chord-by-chord across the Lady Bird form. → [[🎵 TADD DAMERON - Lady Bird]], [[Turnarounds]] — Jens Larsen, [[Analysis and Jazz Guitar Solo ideas for a Jazz Standard - Lady Bird - Pentatonic, Lydian Dominant]]
+- **The whole page**
+  - The E-minor-to-F-minor half-step pentatonic shift over Cmaj7→Fm7, the D♭maj7-over-Cmaj7 half-step-planed arpeggio device, the "melodic observation not reharm" framing, and the overuse caution — all worked chord-by-chord across the Lady Bird form.
+  - → [[🎵 TADD DAMERON - Lady Bird]], [[Turnarounds]] — Jens Larsen, [[Analysis and Jazz Guitar Solo ideas for a Jazz Standard - Lady Bird - Pentatonic, Lydian Dominant]]

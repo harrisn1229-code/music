@@ -28,7 +28,8 @@ Explains 2/2 ("cut time") — mathematically interchangeable with 4/4 (a bar of 
   - This movement is literally nicknamed "the alla breve movement" for this reason.
 - **The historical meaning of "alla breve," and why the modern name doesn't quite fit anymore**: originally meant counting the *breve* (a now-obsolete note value, twice the length of a semibreve/whole note) as the prevailing beat; the modern equivalent concept would more sensibly be called "alla half note," since a half note (not a breve) is what actually gets counted as the beat in 2/2 today — the term survives as a historical holdover.
 - **Notation symbols**: 4/4 can be written as "common time," a plain C symbol; 2/2 ("cut time"/"cut common time") uses the same C symbol with a vertical line through it. Neither symbol carries any functional advantage over writing out the numeric time signature — it's purely an alternate notation convention.
-- **The underlying case for the distinction mattering at all, even though 2/2 and 4/4 are mathematically equivalent**: sheet music's whole purpose is communicating the composer's intent as precisely as possible to a performer who wasn't present when it was written — more information on the page (including which meter symbol communicates the intended feel) means a better chance of the music sounding as intended, especially before recorded audio existed as a reference.
+- **The underlying case for the distinction mattering at all, even though 2/2 and 4/4 are mathematically equivalent**: sheet music's whole purpose is communicating the composer's intent as precisely as possible to a performer who wasn't present when it was written
+  - More information on the page (including which meter symbol communicates the intended feel) means a better chance of the music sounding as intended, especially before recorded audio existed as a reference.
 
 ## Routed to
 

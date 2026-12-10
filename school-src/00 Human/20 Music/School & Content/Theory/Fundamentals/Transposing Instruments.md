@@ -12,11 +12,17 @@ swept: 2026-08-01
 
 # Transposing Instruments
 
-Part of [[Music Theory]] → [[Notation]]. Some instruments **sound** a different pitch than what's written on their part — a **transposing instrument**. Relevant if arranging or writing parts for horns/woodwinds beyond Ableton MIDI (session players, notated charts).
+- Part of [[Music Theory]]
+- → [[Notation]]. Some instruments **sound** a different pitch than what's written on their part — a **transposing instrument**. Relevant if arranging or writing parts for horns/woodwinds beyond Ableton MIDI (session players, notated charts).
 
 ## Why they exist
-- **Woodwinds** come in different sizes to cover a wider combined range without forcing players to learn new fingerings per size — one fingering system works across the whole family (soprano/alto/tenor/baritone sax, etc. all finger the same way).
-- **Brass** instruments were historically built in many different keys, especially before valves (when they could only play the harmonic overtones of a single fundamental note) — so music was written so fingerings/slide positions stayed consistent across instruments in different keys. Certain keys became preferred for timbre/range and stuck around even after valves made the original constraint obsolete.
+- **Woodwinds**
+  - Come in different sizes to cover a wider combined range without forcing players to learn new fingerings per size
+  - One fingering system works across the whole family (soprano/alto/tenor/baritone sax, etc. all finger the same way).
+- **Brass**
+  - Instruments were historically built in many different keys, especially before valves (when they could only play the harmonic overtones of a single fundamental note)
+  - So music was written so fingerings/slide positions stayed consistent across instruments in different keys.
+  - Certain keys became preferred for timbre/range and stuck around even after valves made the original constraint obsolete.
 
 ## Common transpositions (written → sounds)
 | Instrument | Sounds relative to written |

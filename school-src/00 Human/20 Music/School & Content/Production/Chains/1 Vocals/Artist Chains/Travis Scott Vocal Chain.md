@@ -70,7 +70,7 @@ Hard tune → dark EQ → heavy comp → saturate → the space. The intelligibi
 ## From videos
 
 - **Clone-into-two-layers with distinct JOBS, not just doubled processing.**
-  - God's Country's vocal is recorded once, cloned, and each clone gets a *different* chain: the "any vocal" default (Auto-Tune → reverb → EQ) on Layer 1, and a guitar amp + EQ specifically for cut-through on Layer 2
+  - God's Country's vocal is recorded once, cloned, and each clone gets a *different* chain: the "any vocal" default (Auto-Tune → reverb → EQ) on Layer 1, and a guitar amp + EQ specifically for cut-through on Layer 2.
   - Two layers solving two different problems (tone vs. presence) rather than a stack of the same processing twice.
   - → [[Auto-Tune Pro]], [[Morgan Amps Suite]], [[Saturation and Distortion]], [[Vocal Stacks and Ad-libs]] — loner, [the secrets behind Travis Scott's 'UTOPIA' production!?](https://www.youtube.com/watch?v=9vHZnAAegfw)
 

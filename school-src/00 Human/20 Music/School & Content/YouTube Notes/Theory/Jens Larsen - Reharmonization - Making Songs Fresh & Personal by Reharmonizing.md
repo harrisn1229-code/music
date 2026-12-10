@@ -22,7 +22,8 @@ briefed: backlog
 - Jens Larsen steps back from his usual "how far can you go" reharmonization videos to talk instead about how he actually uses reharmonization in real arrangements — subtler, more restrained, not chasing shock value.
   - Rather than presenting reharmonization techniques in the abstract, he works through the **A section of "Body and Soul"** (in D♭, the standard's usual key) bar by bar, offering 2–4 alternative harmonizations at each stage, always checked against the melody, not just against the chords.
   - This melody-first framing is the video's real thesis and the thing that separates it from a typical "here are some cool reharm tricks" video: every substitute is explicitly tested against whether the melody note is still a usable tone of the new chord, and several times Larsen explicitly rejects an otherwise-good-sounding chord because it doesn't fit the tune's actual melody.
-  - He also spends real time on *when* to deploy a given reharmonization within a song's form (first time through plain, later passes get the surprise) and closes with a discussion of influences (Bill Evans, Herbie Hancock, Brad Mehldau for harmonic reinterpretation; Jim Hall for meter/key-change moves; John Scofield for groove-based reinterpretation) and a practical bandstand reason to build these arrangements at all: giving a band an arrangement of a tune they already mostly know is easier to sight-read than handing them all-new original material.
+  - He also spends real time on *when* to deploy a given reharmonization within a song's form (first time through plain, later passes get the surprise) and closes with a discussion of influences (Bill Evans, Herbie Hancock, Brad Mehldau for harmonic reinterpretation; Jim Hall for meter/key-change moves; John Scofield for groove-based reinterpretation) and a practical bandstand reason to build these arrangements at all.
+    - Giving a band an arrangement of a tune they already mostly know is easier to sight-read than handing them all-new original material.
 
 ## What's taught
 
@@ -30,7 +31,10 @@ briefed: backlog
 
 - *(Caption confidence flag: several chord names are garbled or ambiguous in the auto-transcript — e.g. "this BL is sounding all fashion style" almost certainly means an "old-fashioned"-style altered dominant, and a few chord-quality words drop out entirely. Captured as the most internally-consistent reading rather than guessed further.)*
   - As stated: **E♭m7 – B♭7 – E♭m7 – A♭7 | D♭maj7 – G♭7 – D♭/F – Edim7 | E♭m7 – E♭m7/D♭ – Cø7 – F7 | B♭m7 – (turnaround back to D♭ or to E♭m for another A)**.
-  - Functionally: bars 1–2 are a two-bar ii–V (E♭m7 is the ii, A♭7 the V, with B♭7 as a passing/auxiliary dominant on the way); bars 3–4 use G♭7 as an auxiliary/secondary dominant off the IV; the D♭/F–Edim7 pair is heard as either an F-minor-flavored passing move or a D♭-with-bass-note reading resolving to a **♯4 diminished, functioning as a ii-chord-in-second-inversion with the 7th in the bass**; bars 9–12 are a long cadence to the vi degree (B♭m) via Cø7–F7; the closing bars carry an "old-fashioned"-style altered A♭7 (♭9/♯13-ish reading) before the turnaround.
+  - Functionally: bars 1–2 are a two-bar ii–V (E♭m7 is the ii, A♭7 the V, with B♭7 as a passing/auxiliary dominant on the way)
+    - Bars 3–4 use G♭7 as an auxiliary/secondary dominant off the IV
+    - The D♭/F–Edim7 pair is heard as either an F-minor-flavored passing move or a D♭-with-bass-note reading resolving to a **♯4 diminished, functioning as a ii-chord-in-second-inversion with the 7th in the bass**
+    - Bars 9–12 are a long cadence to the vi degree (B♭m) via Cø7–F7; the closing bars carry an "old-fashioned"-style altered A♭7 (♭9/♯13-ish reading) before the turnaround.
   - **The whole progression is "not really complicated" but dense — roughly two chords per bar throughout** — which is Larsen's stated reason for the reduce-then-refill strategy below rather than trying to wedge new chords into an already-full bar.
 
 ### 1. Reduce first, then refill
@@ -40,12 +44,20 @@ briefed: backlog
 
 ### 2. Line-cliché substitutes over a static two-bar ii–V
 
-- Over the two-bar E♭m7–A♭7 (functionally a slow ii–V), three interchangeable **line-cliché** options, all keeping the E♭m7 start (needed to fit the melody) and adding descending or held inner-voice motion before landing on A♭7 → D♭: (a) **E♭m7 → E♭m(maj7) → E♭m6 → A♭7 → D♭** — a chromatically descending 7th (the classic "my funny valentine"-style minor line cliché, moving ♭7 → maj7 → 6 inside a static E♭m chord); (b) the same shape played as its common alternate voicing (referred to by ear as "the other one," same line-cliché family, e.g. the **"Stairway to Heaven"**-style minor descending line); (c) an **A♭ pedal point** under either version — Larsen notes the whole two-bar unit, or even the *entire* opening passage, can be pedaled on A♭ underneath the moving upper chords.
-  - **Explicit criteria for when to reach for these:** they're the safe default any time a static ii–V needs "some movement but you don't want to go far away" — usable even while comping in real time, and audible enough that alert bandmates will hear and react to it. → [[Reharmonization]] § *7. Reharmonize the rhythm* (adjacent device), [[Guide Tones]] (the moving inner voice is a guide-tone-adjacent line), pedal point technique general case not yet a standalone note — candidate, see Routed to.
+- Over the two-bar E♭m7–A♭7 (functionally a slow ii–V), three interchangeable **line-cliché** options, all keeping the E♭m7 start (needed to fit the melody) and adding descending or held inner-voice motion before landing on A♭7 → D♭.
+  - (a) **E♭m7 → E♭m(maj7) → E♭m6 → A♭7 → D♭**
+  - A chromatically descending 7th (the classic "my funny valentine"-style minor line cliché, moving ♭7 → maj7 → 6 inside a static E♭m chord)
+  - (b) the same shape played as its common alternate voicing (referred to by ear as "the other one," same line-cliché family, e.g. the **"Stairway to Heaven"**-style minor descending line)
+  - (c) an **A♭ pedal point** under either version.
+  - Larsen notes the whole two-bar unit, or even the *entire* opening passage, can be pedaled on A♭ underneath the moving upper chords.
+  - **Explicit criteria for when to reach for these:** they're the safe default any time a static ii–V needs "some movement but you don't want to go far away"
+    - Usable even while comping in real time, and audible enough that alert bandmates will hear and react to it.
+    - → [[Reharmonization]] § *7. Reharmonize the rhythm* (adjacent device), [[Guide Tones]] (the moving inner voice is a guide-tone-adjacent line), pedal point technique general case not yet a standalone note — candidate, see Routed to.
 
 ### 3. Function-change substitute for a deliberate "surprise" — nonfunctional major 7 chords
 
-- A further-out option over the same E♭m7–B♭7 opening: keep the first two chords **identical to the plain version** (so the ear has the real progression established), then on the *second* pass through the same two bars, swap the expected motion for **A major 7 → C7 → D♭** — described as **"a sharp-4-diminished type sound resolving"** into the D♭ tonic.
+- A further-out option over the same E♭m7–B♭7 opening: keep the first two chords **identical to the plain version** (so the ear has the real progression established), then on the *second* pass through the same two bars, swap the expected motion for **A major 7 → C7 → D♭**
+  - Described as **"a sharp-4-diminished type sound resolving"** into the D♭ tonic.
   - **The mechanism stated directly: the substitute changes the chord's *function*, not just its color** — a major 7 chord "rests in itself" (i.e. sounds fully consonant on its own) while still being outside the key, so it reads as *consonant but surprising* rather than merely tense.
   - Larsen names this device — leaning on nonfunctional major-7 chords for reharmonization surprise — as the throughline he hears in Herbie Hancock and Bill Evans reharmonizations generally, not a one-off trick.
   - **Explicit placement rule: don't use this the first time through the form** — establish the plain version first (e.g. coming out of the bridge), then deploy the surprise chord on a later pass, ideally into the third A section. → [[Reharmonization]] § *1. Change the chord's function under a held note*, [[Diminished Chords]] (the ♯4-diminished-type resolving sound), [[Chord Substitution]]
@@ -58,7 +70,12 @@ briefed: backlog
 
 ### 5. Old-fashioned altered dominant + bass-note-movement substitution, with a chromatic-ascent mirror of the tritone sub
 
-- Over the D♭ → (two bars later) E♭ stretch that's really just an embellished tonic, two bass-driven options: (a) an **"old-fashioned"-sounding altered dominant, D♭ → C7alt(♭9/♭13)** — noted as functionally identical to G♭7 with a different bass note (i.e. **G♭7 respelled/heard as C7 altered**, purely a bass-note-movement reharmonization, not a new chord family), and (b) substituting **F minor7 with B♭7** at a spot where the melody carries the 3rd or the F-minor tone — flagged as a recurring, reusable move ("you'll see there's one other place in the song where you can do that") whenever a iii-type chord's 3rd sits in the melody, since that's exactly the condition that licenses turning it into its **tritone dominant**.
+- Over the D♭ → (two bars later) E♭ stretch that's really just an embellished tonic, two bass-driven options.
+  - (a) an **"old-fashioned"-sounding altered dominant, D♭ → C7alt(♭9/♭13)**
+  - Noted as functionally identical to G♭7 with a different bass note (i.e. **G♭7 respelled/heard as C7 altered**, purely a bass-note-movement reharmonization, not a new chord family)
+  - (b) substituting **F minor7 with B♭7** at a spot where the melody carries the 3rd or the F-minor tone.
+  - Flagged as a recurring, reusable move ("you'll see there's one other place in the song where you can do that") whenever a iii-type chord's 3rd sits in the melody.
+  - Since that's exactly the condition that licenses turning it into its **tritone dominant**.
   - Larsen then generalizes a **mirror-image bass-motion principle**: whenever a chromatically **descending** bass line under a major-scale progression works (tonic → chromatic-down → dominant), you can very often also make it work **ascending** instead — because "if you're going from C down to B♭, and B♭ is the dominant resolving to the next chord, then going from C *up* to E works too, because E is the tritone substitution of B♭."
   - Result: **both a chromatically descending and a chromatically ascending bassline are available under the identical melody**, worked concretely as D♭maj7 → D7 in place of the plain descending option. → [[Chord Substitution]] § *2. Tritone substitution*, [[Chromatic Bass Lines]]
 
@@ -76,7 +93,11 @@ briefed: backlog
 
 ### 8. Turnaround: a direct, out-of-key dominant back to the top
 
-For the A-section turnaround (heading either back to another A or to the bridge), beyond the standard dominant/diminished-at-the-end option and a direct move to the iii degree, Larsen highlights going **directly to B** (a dominant a half step above the target, out of key) as a favorite: "this is nice because it's so definitely not sounding like a one chord, and it's really a dominant — it's not really in the key, so it wants to move on" — deliberately maximizing pull back into the top of the form rather than resolving comfortably. → [[Turnarounds]], [[Chord Substitution]] § *2. Tritone substitution*
+- For the A-section turnaround (heading either back to another A or to the bridge), beyond the standard dominant/diminished-at-the-end option and a direct move to the iii degree, Larsen highlights going **directly to B** (a dominant a half step above the target, out of key) as a favorite.
+  - "this is nice because it's so definitely not sounding like a one chord, and it's really a dominant — it's not really in the key, so it wants to move on"
+  - Deliberately maximizing pull back into the top of the form rather than resolving comfortably.
+  - → 
+  - → [[Turnarounds]], [[Chord Substitution]] § *2. Tritone substitution*
 
 ### 9. Form awareness governs how much reharmonization to use, and where
 
@@ -95,7 +116,8 @@ A performance-practice note, general rather than tune-specific: heavier reharmon
 
 ### 12. Practical bandstand payoff of building a reharmonized arrangement
 
-- A rehearsal-efficiency reason to write reharmonized arrangements of tunes the band already knows, rather than all-original material: when musicians read a chart of a standard they already know **except for the reharmonized spots**, they only have to absorb the *changes* rather than sight-reading an entire new piece cold — described as a genuinely practical reason this approach is worth the arranging effort, separate from the artistic payoff.
+- A rehearsal-efficiency reason to write reharmonized arrangements of tunes the band already knows, rather than all-original material: when musicians read a chart of a standard they already know **except for the reharmonized spots**, they only have to absorb the *changes* rather than sight-reading an entire new piece cold
+  - Described as a genuinely practical reason this approach is worth the arranging effort, separate from the artistic payoff.
   - Mentioned alongside a concrete example: Larsen's own Patreon arrangement of "You Stepped Out of a Dream," where he altered both meter and harmony for a trio concert.
 
 ## Routed to

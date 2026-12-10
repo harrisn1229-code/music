@@ -27,7 +27,8 @@ A compact patch recreation of the flute-like lead on "P.Y.T. (Pretty Young Thing
 - **Filter set low with a touch of resonance** — enough resonance for a bit of body/presence, but not pushed further because heavy resonance thins the tone out here.
 - **Filter envelope**: long decay, mostly sitting at a high sustain level — a slow-evolving, mostly-static filter shape rather than an audible sweep.
 - **VCA envelope**: high sustain, with a SLIGHT slow attack — demonstrated A/B, a fast/instant attack reads harsh; softening the attack slightly gives a noticeably more "beautiful," flute-like onset.
-- **Vibrato via a dedicated third oscillator used purely as an LFO**: oscillator 3 carries no audio — it's switched to low-frequency mode and routed to modulate oscillator 1's pitch. Waveform shape changes the vibrato character audibly: sine gives smooth, musical vibrato; sawtooth and square each give a distinctly different (less musical) vibrato shape — sine is the correct choice here.
+- **Vibrato via a dedicated third oscillator used purely as an LFO**: oscillator 3 carries no audio — it's switched to low-frequency mode and routed to modulate oscillator 1's pitch. Waveform shape changes the vibrato character audibly: sine gives smooth, musical vibrato
+  - Sawtooth and square each give a distinctly different (less musical) vibrato shape — sine is the correct choice here.
 
 ## Routed to
 

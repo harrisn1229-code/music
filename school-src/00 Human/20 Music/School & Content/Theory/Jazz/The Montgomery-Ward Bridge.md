@@ -20,7 +20,8 @@ Part of [[Music Theory]] → [[Jazz Harmony]]. Also called the **commercial brid
 ```progression-songs
 ```
 
-Tin Pan Alley writers reached for it because it solves a specific problem cheaply: you have two A sections written and you need eight contrasting bars to finish the tune. This progression supplies them without inventing new material — it just walks the circle of fifths and hands you back to the last A.
+- Tin Pan Alley writers reached for it because it solves a specific problem cheaply: you have two A sections written and you need eight contrasting bars to finish the tune.
+- This progression supplies them without inventing new material — it just walks the circle of fifths and hands you back to the last A.
 
 The "Montgomery-Ward" name is the joke: a mail-order catalogue bridge. Off the shelf, works every time, nobody's proud of it.
 
@@ -57,8 +58,13 @@ Compare [[Turnarounds]]: the base turnaround `I–vi–ii–V` walks down in thi
 
 Fifth root motion is the strongest motion there is, which is why walking bass eats this progression alive. Three practical things:
 
-- **Land the II7's major 3rd.** In C, that's the **F♯** over `D7`. It's the only note in the progression outside the key, and it *is* the sound of the bridge. Pass through it and the bridge sounds diatonic and dull; land on it and it announces itself.
-- **The seam is yours.** `IV → II` is a minor-third drop with room in it. Chromatic approach from a half step either side, an octave leap, or a walk down `F – E – E♭ – D` — this is the one bar where the progression isn't telling you what to play.
+- **Land the II7's major 3rd.**
+  - In C, that's the **F♯** over `D7`.
+  - It's the only note in the progression outside the key, and it *is* the sound of the bridge.
+  - Pass through it and the bridge sounds diatonic and dull; land on it and it announces itself.
+- **The seam is yours.**
+  - `IV → II` is a minor-third drop with room in it.
+  - Chromatic approach from a half step either side, an octave leap, or a walk down `F – E – E♭ – D` — this is the one bar where the progression isn't telling you what to play.
 - **Everything else can be root-and-fifth and still sound right.** The harmony is doing the work. This is a good progression to practice *restraint* over. → [[Root-Fifth Bass Lines and the 3-Step Style Rhythm Formula]], [[Chromatic Bass Lines]]
 
 ## Where to hear it
@@ -73,9 +79,13 @@ All five use it as the **bridge**, not the verse — that's characteristic:
 
 ## Outside jazz
 
-Rare as a loop, common as a *lift*. The progression's defining feature — a non-diatonic II chord a whole step above the tonic, approached from IV — is the same move behind a lot of pre-chorus writing that needs to raise the temperature before a chorus without changing key.
+- Rare as a loop, common as a *lift*.
+- The progression's defining feature — a non-diatonic II chord a whole step above the tonic, approached from IV — is the same move behind a lot of pre-chorus writing that needs to raise the temperature before a chorus without changing key.
 
-The diatonic softening, **I – IV – ii7 – V7** (minor ii instead of II7), loses the F♯ and with it most of the character. It's smoother, more neo-soul, and much less distinctive. Worth knowing as the alternative but it's a different progression emotionally. → [[Loop-Based Harmony]]
+- The diatonic softening, **I – IV – ii7 – V7** (minor ii instead of II7), loses the F♯ and with it most of the character.
+- It's smoother, more neo-soul, and much less distinctive.
+- Worth knowing as the alternative but it's a different progression emotionally.
+- → [[Loop-Based Harmony]]
 
 ## Related
 

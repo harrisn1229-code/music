@@ -31,7 +31,9 @@ The 12 types, in the order Larsen builds them (each one an operation on the prev
 3. **Shell-derived voicings** *(Larsen's own coined term — no standard name exists)* — add the 9th to the 5th-string-root shell instead of the 5th, giving a Cmaj9-type sound. Some resulting shapes through the scale are usable, some aren't.
 4. **Drop 3 with bass note removed → drop 2 with bass note** — a shell voicing plus two added notes (one on each of the next two strings) becomes a drop-2-with-bass shape. The pedagogical point: you're always just adding notes to the same shell, not learning a new grip from scratch.
 5. **Rootless voicings** — take the fifth-string or sixth-string shell voicing and simply remove the bass note. Safe against soloist/bass-player clashes; take the same shell-voicing scale exercises but drop the root.
-6. **Rootless drop 3 → triads** — remove the root from a drop-3 voicing and what's left is a triad: Cmaj7 minus C = E minor triad; Dm7 minus D = F major triad; G7 minus G = B diminished triad. This triad-substitution relationship (a 7th chord minus its root = a specific triad) is the mechanism, not just a coincidence — it means a 2-5 progression can be reharmonized using triad inversions instead of full 7th-chord voicings, including a `G7♭9` reading as an **F major♭5 triad**.
+6. **Rootless drop 3 → triads** — remove the root from a drop-3 voicing and what's left is a triad: Cmaj7 minus C = E minor triad; Dm7 minus D = F major triad
+   - G7 minus G = B diminished triad. This triad-substitution relationship (a 7th chord minus its root = a specific triad) is the mechanism, not just a coincidence
+   - It means a 2-5 progression can be reharmonized using triad inversions instead of full 7th-chord voicings, including a `G7♭9` reading as an **F major♭5 triad**.
 7. **Drop 2** — same construction logic as drop 3 but dropping the 2nd-highest note instead of the 3rd.
    - Built the same way: shell → add a note on the next string → add one more.
    - Drop 2 inversions ARE commonly used (unlike drop 3) and give smooth voice-leading turnarounds.

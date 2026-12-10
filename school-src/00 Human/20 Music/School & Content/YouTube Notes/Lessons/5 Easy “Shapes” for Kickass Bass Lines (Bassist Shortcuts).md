@@ -78,7 +78,9 @@ briefed: backlog
 ### Shape 5 — "Supershapes" (combining/switching shapes within a bassline)
 - **Central claim:** it's far more common to change shapes throughout a bassline than to stay on one shape the entire way through.
 - **Worked demo, full breakdown — "Gangsters" (The Specials):** over A minor → A♭ major → A minor (a bar's rest) → A minor → A♭ major → A minor → root-fifth-on-A (repeating for the second half of the phrase), the line runs the **minor triad shape** on the A minor chord, the **major triad shape** on the A♭ major chord, and the **root-fifth shape** on the return to A — three different shapes from this video, combined in one real bassline.
-- **The general recipe extracted from that example:** given a chord progression's qualities (here, A minor, A♭ major, A minor, A♭ major, A minor), root-fifth (Shape 1) is usable across all of them regardless of quality; the octave shape (Shape 2) is a further option not used in this particular bassline but available; the minor triad shape belongs on the minor chords and the major triad shape on the major chords, once the quality is actually known.
+- **The general recipe extracted from that example:** given a chord progression's qualities (here, A minor, A♭ major, A minor, A♭ major, A minor), root-fifth (Shape 1) is usable across all of them regardless of quality
+  - The octave shape (Shape 2) is a further option not used in this particular bassline but available
+  - The minor triad shape belongs on the minor chords and the major triad shape on the major chords, once the quality is actually known.
 
 ### The 3-step process for learning any new shape
 Stated directly as generalizing past these five starter shapes to any future shape — scales, chords, arpeggios, or basslines — "there are a gazillion more to learn":

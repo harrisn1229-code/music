@@ -43,7 +43,8 @@ briefed: backlog
   - **Verdict: build pinky use early** — this is the one rule the video says to actually follow, even naming its own counter-example as suboptimal. → [[Fretting-Hand Strength, Stretch, Stamina, and Finger Control]] (reinforces that note's existing pinky-independence drilling with the reach/energy-savings *rationale* for why pinky use matters, not just how to drill it).
 - **Rule 4 — no thumb over the neck, unless you want to play like Louis Johnson.**
   - Standard reason: thumb-over-neck can crowd out pinky use (bad hand angle) and reads visually as "guitar player," described as the bass's worst look.
-  - The break: thumb-over gives you a free muting tool for the low strings when the plucking thumb is busy elsewhere (picking, slapping), and it opens up **secret low notes** you can add underneath a line — Louis Johnson's actual "Billie Jean" part has extra low notes under what most players learn as the bass line, added via the fretting thumb reaching over the top of the neck.
+  - The break: thumb-over gives you a free muting tool for the low strings when the plucking thumb is busy elsewhere (picking, slapping), and it opens up **secret low notes** you can add underneath a line
+    - Louis Johnson's actual "Billie Jean" part has extra low notes under what most players learn as the bass line, added via the fretting thumb reaching over the top of the neck.
   - **Verdict: situational tool**, not a technique to avoid outright — reach for it specifically for low-string muting or for adding a genuinely lower voice than the fretting fingers alone can reach. → [[Bass Note Muting Technique]] (a fretting-thumb-specific muting tool, distinct from that note's existing fretting-hand/plucking-hand and floating-thumb variants) and cross-linked from [[Bass Chords and Double Stops]] for the "extra note underneath the line" angle.
 - **Rule 5 — fret with your fingertips, unless you want to sound like Rocco Prestia.**
   - Standard reason: fingertip fretting avoids locking out the fingers, avoids accidentally muting adjacent strings, and gives cleaner, tighter notes.
@@ -90,7 +91,8 @@ briefed: backlog
 ## Not routed (and why)
 
 - Pure instrument-technique/musical-judgment content — no plugins, effects, or gear signal chain beyond the tone-knob move already folded into [[Bass EQ Frequency Zones — The Five Dwarves]] and [[Bass Tone Chain Priority]], so Steps 4 (plugin notes) and 6 (wishlist) of the enrichment workflow have nothing to do here.
-  - No full song was taught chord-by-chord or tabbed out — "Billie Jean," "Love Will Tear Us Apart," "Me and My Bass Guitar," and "Roxanne" are all brief illustrative mentions, not lesson breakdowns, so no new Library song note was created (consistent with how the vault's other technique notes cite illustrative songs inline without a dedicated page unless the source video actually tabs the part out).
+  - No full song was taught chord-by-chord or tabbed out
+    - "Billie Jean," "Love Will Tear Us Apart," "Me and My Bass Guitar," and "Roxanne" are all brief illustrative mentions, not lesson breakdowns, so no new Library song note was created (consistent with how the vault's other technique notes cite illustrative songs inline without a dedicated page unless the source video actually tabs the part out).
   - [[Song Practice]] is a machine-maintained dashboard and wasn't hand-edited.
 
 ## Source

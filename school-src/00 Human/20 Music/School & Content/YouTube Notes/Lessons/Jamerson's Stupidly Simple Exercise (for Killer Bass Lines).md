@@ -19,8 +19,15 @@ briefed: backlog
 
 ## Synopsis
 
-- BassBuzz reverse-engineers a single practice exercise James Jamerson (Motown's uncredited house bassist with the Funk Brothers, now in the Rock and Roll Hall of Fame) taught one-on-one to Ron Brown, documented in the *Standing in the Shadows of Motown* book — and unpacks it into a repeatable three-ingredient formula for writing basslines in any style: **root-fifth-octave** as the harmonic skeleton, a **chromatic approach walk** (three frets below a target, working up into the fifth or octave) as connective tissue, and **syncopation** as the rhythmic engine that gives the notes their tension-and-release.
-  - The most valuable part of the video isn't the exercise itself (which is genuinely simple, hence the title) but the demonstration that Jamerson's *own* recorded basslines are close-to-literal applications of it — worked out note-by-note on "Bernadette" (Four Tops), "For Once in My Life" (Stevie Wonder), and "Darling Dear" (Jackson 5) — followed by a from-scratch writing demo applying the formula to a new chord progression, and a genre-hopping victory lap showing the same devices surfacing in The Beatles, Stone Temple Pilots, and Rush.
+- BassBuzz reverse-engineers a single practice exercise James Jamerson (Motown's uncredited house bassist with the Funk Brothers, now in the Rock and Roll Hall of Fame) taught one-on-one to Ron Brown, documented in the *Standing in the Shadows of Motown* book.
+  - And unpacks it into a repeatable three-ingredient formula for writing basslines in any style.
+  - **root-fifth-octave** as the harmonic skeleton.
+  - A **chromatic approach walk** (three frets below a target, working up into the fifth or octave) as connective tissue.
+  - **syncopation** as the rhythmic engine that gives the notes their tension-and-release.
+  - The most valuable part of the video isn't the exercise itself (which is genuinely simple, hence the title) but the demonstration that Jamerson's *own* recorded basslines are close-to-literal applications of it.
+    - Worked out note-by-note on "Bernadette" (Four Tops), "For Once in My Life" (Stevie Wonder), and "Darling Dear" (Jackson 5)
+    - Followed by a from-scratch writing demo applying the formula to a new chord progression.
+    - A genre-hopping victory lap showing the same devices surfacing in The Beatles, Stone Temple Pilots, and Rush.
   - Confidence: automatic captions, but this is a spoken lesson (not sung/musical audio), so it transcribes cleanly; high confidence throughout.
 
 ## What's taught
@@ -47,7 +54,17 @@ briefed: backlog
 
 **Gear/technique tricks for the tone (sound selection):** Jamerson **plucked with one finger**, on a **Fender Precision Bass (P-bass)**, with **flatwound strings** and **high action** — named directly as part of "getting this sounding right" before the writing demo.
 
-**Applied writing demo:** a new chord progression, **G major7 – B minor7 – A minor7 – D7 – G major** (a 1‑3‑2‑5‑1, soul-flavored, framed as a "What's Going On"-style band exercise), worked from a plain root-note-per-chord starting point up to a full Jamerson-formula bassline: G chord = the exercise directly (root-fifth-octave + chromatic walk); chromatic walk into B's root; octave-fifth-root motion on B; chromatic walk into A; more root-fifth-octave; chromatic walk into D; repeat; chromatic walk back into G. Backstory aside: the "What's Going On" bassline itself is framed with the (widely told) anecdote that Marvin Gaye had to find a too-drunk-to-stand Jamerson in a bar and record him lying on his back in the studio.
+- **Applied writing demo:** a new chord progression.
+  - **G major7 – B minor7 – A minor7 – D7 – G major** (a 1‑3‑2‑5‑1, soul-flavored, framed as a "What's Going On"-style band exercise), worked from a plain root-note-per-chord starting point up to a full Jamerson-formula bassline.
+  - G chord = the exercise directly (root-fifth-octave + chromatic walk)
+  - Chromatic walk into B's root.
+  - Octave-fifth-root motion on B.
+  - Chromatic walk into A.
+  - More root-fifth-octave.
+  - Chromatic walk into D.
+  - repeat.
+  - Chromatic walk back into G. Backstory aside.
+  - The "What's Going On" bassline itself is framed with the (widely told) anecdote that Marvin Gaye had to find a too-drunk-to-stand Jamerson in a bar and record him lying on his back in the studio.
 
 **Cross-genre reach (why Jamerson is in the Rock and Roll Hall of Fame, not filed only under Motown/soul):**
 - **The Beatles — "Nowhere Man" (Paul McCartney):** verse, over an E chord — chromatic walk up to B (the chord's fifth, and the root of the next chord) plus heavy syncopation.

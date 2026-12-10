@@ -18,7 +18,8 @@ tags: [yt-note, music, production, eq, phase, izotope-rx]
 
 ## Synopsis
 
-- Sage Audio digs into a filter artifact most engineers never see directly: any EQ filter (minimum or linear phase, bell/notch/high-pass) causes real amplitude modulation on a signal whenever that signal's amplitude changes — even when the filter's cutoff is set far from that signal's own frequency, and even a "silent" low frequency can still leak through a high-pass set an octave or more above it.
+- Sage Audio digs into a filter artifact most engineers never see directly: any EQ filter (minimum or linear phase, bell/notch/high-pass) causes real amplitude modulation on a signal whenever that signal's amplitude changes
+  - Even when the filter's cutoff is set far from that signal's own frequency, and even a "silent" low frequency can still leak through a high-pass set an octave or more above it.
   - The payoff is a genuinely different approach for the cleanest possible surgical cuts: use iZotope RX's spectral/FFT editor to directly delete or attenuate selected time-frequency regions instead of filtering, which sidesteps the artifact entirely because nothing is being filtered — the unwanted information is just removed.
 
 ## Techniques
@@ -30,7 +31,8 @@ tags: [yt-note, music, production, eq, phase, izotope-rx]
   - Linear phase reduces (doesn't eliminate) the amplitude artifact but trades it for audible pre-ringing on top of the usual post-ringing; steeper slopes (24 dB/oct → 60 dB/oct) shift the tradeoff but never remove it.
   - Practical implication: **a filter near a signal's own frequency — even well outside its passband/stopband — is not as "surgical" as the dB/octave number implies**, and this applies to bells and notches too, not just high/low-pass. → [[EQ]], [[Phase Alignment]]
 - **The cleanest surgical EQ found: use iZotope RX's spectral editor to directly select and reduce/delete a time-frequency region instead of filtering it.**
-  - RX isn't built as an EQ, but its frequency-select tool lets you highlight a specific time+frequency region in the spectrogram (zoom the vertical/frequency axis for precision) and apply the Gain module to attenuate or remove just that selection — likely operating on the underlying spectral data directly rather than running it through a filter, so the usual filter-induced phase/amplitude-modulation artifacts don't apply.
+  - RX isn't built as an EQ, but its frequency-select tool lets you highlight a specific time+frequency region in the spectrogram (zoom the vertical/frequency axis for precision) and apply the Gain module to attenuate or remove just that selection
+    - Likely operating on the underlying spectral data directly rather than running it through a filter, so the usual filter-induced phase/amplitude-modulation artifacts don't apply.
   - Worked example on a vocal: cut everything below 80 Hz, reduce a narrow nasal band by 5 dB, boost ~3 kHz by 2–3 dB, add 3 dB of air above 11 kHz — all inside RX rather than a channel EQ. → [[RX Spectral Editor]], [[EQ]]
 - **Workflow: set RX as the DAW's external sample editor for a fast, non-destructive round-trip (Logic example, concept transfers).**
   - In Logic: enable advanced plugins → Audio → Audio Editor → select RX as the external editor.

@@ -26,7 +26,8 @@ Part of [[Music Theory]] → [[Jazz Harmony]]. A jazz-standard alternative to th
 
 ## Stevie Wonder's repeated use — the ii-V-of-iv setup
 
-Wonder used the backdoor progression twice on *Songs in the Key of Life*, both times preceded by a **ii–V targeting the IV chord** that gets redirected to land on the *minor* iv instead of the expected major IV — so the "2-5 of 4" flows directly into the backdoor progression's opening chord.
+- Wonder used the backdoor progression twice on *Songs in the Key of Life*, both times preceded by a **ii–V targeting the IV chord** that gets redirected to land on the *minor* iv instead of the expected major IV
+- So the "2-5 of 4" flows directly into the backdoor progression's opening chord.
 
 - **"Knock Me Off My Feet"** — key of C: the 2-5-of-4 setup redirects into Fm7–B♭7–Cmaj7.
 - **"Ordinary Pain"** — key of F: same device, Fm7's-family setup into B♭m7–E♭9.
@@ -35,7 +36,9 @@ Wonder used the backdoor progression twice on *Songs in the Key of Life*, both t
 
 - **"Misty"** — backdoor progression under the lyric "clinging to a cloud."
 - **"Just Friends"** — Cm7→F7→Gmaj7, key of G.
-- **"Stella by Starlight"** — an unusual case: the backdoor move resolves not to the piece's ultimate tonic (C) but to a *local*, temporarily-tonicized G (the tune has modulated to G at that point in the form, common in older jazz standards) — a "backdoor progression of five" rather than of the true I.
+- **"Stella by Starlight"**
+  - An unusual case: the backdoor move resolves not to the piece's ultimate tonic (C) but to a *local*, temporarily-tonicized G (the tune has modulated to G at that point in the form, common in older jazz standards)
+  - A "backdoor progression of five" rather than of the true I.
 
 ## The "backdoor dominant" — a lighter shorthand
 

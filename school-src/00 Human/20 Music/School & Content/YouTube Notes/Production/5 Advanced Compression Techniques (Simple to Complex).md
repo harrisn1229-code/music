@@ -20,7 +20,8 @@ tags: [yt-note, music, production, compression, saturation, parallel-processing,
 ## Synopsis
 
 - Five compression ideas ordered from simple to genuinely speculative, closing with an open question the presenter admits he hasn't solved.
-  - The two most concrete and reusable: (1) using a compressor with **no measured gain reduction at all** purely for its harmonic/timbral character (the Omnipressor and Molot at 1:1/no-attenuation settings both still color a signal), an analog-mastering-era habit most digital compressors can't replicate; and (2) a genuinely novel "parallel harmonic compression" recipe — boost a song's root note and its perfect fifth with a linear-phase EQ BEFORE a heavy parallel-compression stage, so the resulting harmonic distortion lands on in-key content, then attenuate those same two frequencies back down afterward.
+  - The two most concrete and reusable: (1) using a compressor with **no measured gain reduction at all** purely for its harmonic/timbral character (the Omnipressor and Molot at 1:1/no-attenuation settings both still color a signal), an analog-mastering-era habit most digital compressors can't replicate; and (2) a genuinely novel "parallel harmonic compression" recipe
+    - Boost a song's root note and its perfect fifth with a linear-phase EQ BEFORE a heavy parallel-compression stage, so the resulting harmonic distortion lands on in-key content, then attenuate those same two frequencies back down afterward.
   - Also covers gain-riding parallel compression (automating a parallel bus's level section-by-section to control pumping), why decorrelated stereo highs generate worse lossy-codec artifacts, and a speculative FFT-bin-rearrangement idea for gate-free noise reduction.
 
 ## Techniques

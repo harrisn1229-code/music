@@ -32,7 +32,8 @@ tags: [yt-note, music, guitar, theory, fretboard, notes, practice-method]
 - **"Find one note everywhere" drill — broader than the octave triangle.**
   - Pick a single note (worked example: E) and locate every instance of it across the entire fretboard up to the 12th fret, on every string — distinct from the octave-triangle's string-to-string relocation shape, this is an exhaustive single-note fretboard map.
   - Recommended to alternate this drill with the natural-notes-per-string approach on different practice days to keep the routine varied.
-- **Payoff framing (leads into the paid course's Chapter 2, not detailed here):** once notes are visualized reliably, the next step is applying interval structure (scale/arpeggio formulas) directly on top of that note knowledge to escape "box and shape" thinking entirely — matches the interval-based visualization approach already logged from [[The BEST System For Amazing Guitar SOLOS! (finally sound like a PRO)]].
+- **Payoff framing (leads into the paid course's Chapter 2, not detailed here):** once notes are visualized reliably, the next step is applying interval structure (scale/arpeggio formulas) directly on top of that note knowledge to escape "box and shape" thinking entirely
+  - Matches the interval-based visualization approach already logged from [[The BEST System For Amazing Guitar SOLOS! (finally sound like a PRO)]].
 
 No production/gear content.
 

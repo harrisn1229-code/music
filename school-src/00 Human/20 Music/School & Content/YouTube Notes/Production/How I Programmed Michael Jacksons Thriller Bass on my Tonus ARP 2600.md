@@ -31,7 +31,8 @@ The title-track "Thriller" bass on the actual ARP 2600 (Tonus/Moog-ladder-filter
 - **A genuine instrument-choice tradeoff, demonstrated directly: multi-trigger (ARP 2600) vs. single-trigger (Minimoog) behavior changes what a legato bassline sounds like.**
   - On the ARP, every new note retriggers its envelopes even when played connected/overlapping; on the Minimoog, holding one note and playing another does NOT retrigger — some notes get audibly "missed"/smoothed together instead of individually articulated.
   - Neither is wrong, but they produce different results on the same fast, connected bass part — check which behavior a part actually needs before assuming either instrument is a drop-in substitute for the other.
-- **Software emulation caveat, stated plainly**: an emulated ARP 2600 (Arturia) can replicate the full patch-routing potential, but specific filter circuit revisions differ even across REAL ARP 2600 hardware generations (early Moog-ladder-filter units vs. later models where it was removed) — know which physical unit a reference recording actually used before assuming any 2600 (real or emulated) will match it exactly.
+- **Software emulation caveat, stated plainly**: an emulated ARP 2600 (Arturia) can replicate the full patch-routing potential, but specific filter circuit revisions differ even across REAL ARP 2600 hardware generations (early Moog-ladder-filter units vs. later models where it was removed)
+  - Know which physical unit a reference recording actually used before assuming any 2600 (real or emulated) will match it exactly.
 
 ## Routed to
 

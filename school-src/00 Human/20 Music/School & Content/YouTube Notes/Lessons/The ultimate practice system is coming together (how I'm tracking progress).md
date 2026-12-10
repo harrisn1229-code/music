@@ -33,7 +33,8 @@ briefed: backlog
   - Explicitly rejects keeping a log of "what I practiced" — tried it before, found it useless because he'll never want to look back at a session-by-session diary.
   - Instead the sheet tracks **milestone completion per exercise/vocabulary item** — a stated tempo target that's either hit (checked off) or not.
   - The milestone *is* the record; there's no separate "what did I do today" entry.
-- **Color-coded milestone grid, red = not started.** Cells that haven't been filled in/attempted yet are colored red, making it visually obvious at a glance which vocabulary items are still untouched vs. which have a checked-off tempo — this is what drives session-to-session choice: skip what's already mastered at its current tempo, go straight to what's still red or has the lowest completed milestone.
+- **Color-coded milestone grid, red = not started.** Cells that haven't been filled in/attempted yet are colored red, making it visually obvious at a glance which vocabulary items are still untouched vs. which have a checked-off tempo
+  - This is what drives session-to-session choice: skip what's already mastered at its current tempo, go straight to what's still red or has the lowest completed milestone.
 - **One clean pass at a tempo checks it off; the next visit must beat it, never repeat it.**
   - E.g. major triad arpeggios checked off at 120 BPM — the next time that row comes up, the target becomes 125 BPM, not another rep at 120.
   - Whatever tempo is currently listed in the cell is the active milestone being chased.

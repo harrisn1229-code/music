@@ -35,7 +35,7 @@ Part of [[Music Theory]] → [[Secondary Dominants]]. Same slash logic as second
 ## From videos
 
 - **"IV minor as the way back to the tonic" — used twice in "Stella By Starlight"**
-  - Worked as **E♭m6 / A♭7** (in B♭): the "backdoor dominant" A♭7 is the same chord as E♭m6 with a different bass note (Larsen).
+  - Worked as **E♭m6 / A♭7** (in B♭): A♭7 is the backdoor dominant → [[Borrowed Chords]].
   - Voiced as the minor chord it carries a **♯11 in the melody** — a Lydian-flavoured minor-major colour, not a plain dominant.
   - **Solo scale**: **E♭ melodic minor** (same material as **A♭ Lydian dominant**).
   - **General rule for escaping any bare predominant** (one not part of a ii–V): go home via the **dominant** *or* the **IV-minor** chord.

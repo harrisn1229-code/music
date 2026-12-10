@@ -38,7 +38,8 @@ music_enriched: true
 
 - **Tonic vamp:** written on the chart as **Cm11**, played by the student as **Cm7 → Dm7 (passing) → back to Cm7**, occasionally substituting **Cm6**.
 - Jared's reframing: all of this is just **C Dorian** — Dm7 is the iii of the same B♭-major parent scale a whole step up from C, and Cm6 uses the same Dorian natural-6 — so none of it needs separate justification, it's one mode throughout.
-- Because the vamp is genuinely modal rather than a fixed tertian chord, **any diatonic chord from B♭ major works as a substitute voicing over the same vamp** (named but not fully worked in the lesson: B♭maj7, E♭maj7 and their inversions). → [[Diatonic Modes]], [[Jazz Comping]]
+- Because the vamp is genuinely modal rather than a fixed tertian chord, **any diatonic chord from B♭ major works as a substitute voicing over the same vamp** (named but not fully worked in the lesson: B♭maj7, E♭maj7 and their inversions).
+  - → [[Diatonic Modes]], [[Jazz Comping]]
 
 **Turnaround** (as played by the student, roughly the last stretch of the form): **F half-diminished (F♯ø7 as voiced) → F7♯9 → E7♯9 → A7♯5**. Practiced as a single memorized "string" of four linked voicings rather than reharmonized chord-by-chord. → [[Turnarounds]]
 

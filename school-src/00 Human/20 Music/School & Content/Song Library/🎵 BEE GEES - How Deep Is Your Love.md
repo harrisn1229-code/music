@@ -40,7 +40,8 @@ Key: E♭ major · ~104 BPM.
 **Chorus:** E♭ – E♭maj7 – A♭maj7 – A♭m6 – E♭maj7 – D♭6(9) – C7 – Fm7 – A♭m6
 → **I – Imaj7 – IVmaj7 – iv(m6) – Imaj7 – ♭VII6(9) – V7/ii – ii7 – iv(m6)** — built on the classic "major-IV-to-minor-iv" cliché plus a second borrowed ♭VI/♭VII color chord.
 
-Worth checking directly against the reputation this kind of soft-rock ballad has: this is **not** the plain I–vi–IV–V doo-wop loop or the axis progression — the actual changes are denser, leaning on secondary dominants (C7, G7) and borrowed minor/♭VII chords throughout, and never settle into that 4-chord shape.
+- Worth checking directly against the reputation this kind of soft-rock ballad has: this is **not** the plain I–vi–IV–V doo-wop loop or the axis progression
+- The actual changes are denser, leaning on secondary dominants (C7, G7) and borrowed minor/♭VII chords throughout, and never settle into that 4-chord shape.
 
 ## Why I like it
 -

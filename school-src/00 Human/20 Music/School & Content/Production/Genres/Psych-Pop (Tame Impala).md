@@ -18,7 +18,7 @@ swept: 2026-07-19
 ### 1. Drums — pumping, crushed, played soft
 - Parker: *"I spend 90% of my time on drums."* Bass first, drums second, everything else follows.
 - The sound: **play/program hits SOFT, then compress violently** — compression creates the energy, not the performance.
-  - His hardware move is a DBX 165A pumping
+  - His hardware move is a DBX 165A pumping.
   - Yours: [[UAD Teletronix LA-2A]] or [[Pro-C 2]] slammed (8+ dB GR, fast release so it audibly breathes), or [[Parallel Comp Send]] returned hot enough to *hear* the pump.
 - Lo-fi capture aesthetic: he tracked whole kits with 3 mics (condenser overhead + 57s on kick/snare). In the box: your drum packs → [[RC-20 Retro Color]]/[[Kramer Tape]] driven hard, or a distorted duplicate tucked under the clean kit ([[Saturation Send]]).
 - Fills: tom/snare rolls in **triplets**, played live and quantized loose ("Let It Happen" era).

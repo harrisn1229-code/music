@@ -103,12 +103,12 @@ One Juno-emulation instrument, five roles, each with a distinct small effects ch
 - **Pluck texture layer,** hook-second-half only: reverb → delay → EQ (heavy low cut, since the patch barely has low end to begin with) → auto-panned side to side for movement — a texture/ear-candy layer, not a melodic part.
 - **Bell counter-melody,** end-of-verse only: a **tape, eighth-note, ping-pong delay** (modulation down, drive low, mix pushed up) is effectively the entire processing chain — called a repeat go-to ("I like to use this delay a lot"). Owned lane: [[EchoBoy]].
 - **Drums:**
-  - Two Splice kits picked specifically for "80s pop kind of drums" character over a generic trap/hip-hop bank (**Oliver's Power Tools pack two**, **"Medicine Hyper Color"**)
+  - Two Splice kits picked specifically for "80s pop kind of drums" character over a generic trap/hip-hop bank (**Oliver's Power Tools pack two**, **"Medicine Hyper Color"**).
   - The now-familiar hi-hat recipe on this channel — shorten the tail, pitch down, then nudge off the kick — reappears here with the exact repeatable keyboard workflow named for the first time: **Select None → Ctrl+A → Shift-right arrow twice**.
   - → [[Pocket and Microtiming]], [[Genre Drum Patterns]]
 - **Priority statement:**
   - "the drums are pretty simple... but for me the main part is the bass, the bass gives it the rhythm and the swing"
-  - Bass over drum groove as the primary rhythmic driver, worth weighing against this genre's usual "16th-note bass engine as the groove" framing above (pillar 3) rather than treating as a contradiction
+  - Bass over drum groove as the primary rhythmic driver, worth weighing against this genre's usual "16th-note bass engine as the groove" framing above (pillar 3) rather than treating as a contradiction.
   - Here the bass is a chord-root-following part with bounce notes, not the driving 16th-note mono line.
 - **Arrangement:**
   - Quick two-part intro → panned descending toms (high/mid/low) → a plain riser from a Splice "BWB kit" → verse/chorus contrast built entirely from muting the main pad (chorus = pad + arp together; verse = pad OUT, bell fills the tail of each verse) rather than writing new parts per section.

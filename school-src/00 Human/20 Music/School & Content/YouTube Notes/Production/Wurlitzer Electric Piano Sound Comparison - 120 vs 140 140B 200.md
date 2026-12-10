@@ -29,7 +29,9 @@ A collaboration with Ben Bove (retrorentals.net — the Fender Rhodes/Wurlitzer 
 - **Parallel dry/wet signal preservation, borrowed from how guitarists reamp**: mult the line out BEFORE the effects loop so a clean, full-transient dry copy survives alongside the effected signal — once an effect is printed you can't remove it, so keeping the dry path is the same insurance as a guitarist's DI-for-later-reamping.
 - **Deliberate low-end control via mic'ing choice**: close-micing a Wurlitzer's small internal speakers (literally car-door-speaker sized) naturally rolls off deep low end compared to the line/DI signal — used deliberately to keep the part from conflicting with a bass part, rather than EQ'ing it out afterward. A kill switch on the internal speakers allows pure DI recording with no speaker bleed.
 - **The true tube-era Wurlitzers are the 120 and 145** (this video corrects the common assumption that the 140B is tube — it isn't).
-  - The 120 specifically carries the distinctive "Ray Charles 'What'd I Say'" character, but has noticeably less sustain than the solid-state models and is famously inconsistent unit-to-unit — individual reeds vary enough that a tech has to spot-check each one for quality; described half-jokingly as "a boat anchor" by one tech advising against buying one for reliable gigging use, despite having a raw, distinct early-rock character the later solid-state models don't fully replicate.
+  - The 120 specifically carries the distinctive "Ray Charles 'What'd I Say'" character, but has noticeably less sustain than the solid-state models and is famously inconsistent unit-to-unit
+    - Individual reeds vary enough that a tech has to spot-check each one for quality
+    - Described half-jokingly as "a boat anchor" by one tech advising against buying one for reliable gigging use, despite having a raw, distinct early-rock character the later solid-state models don't fully replicate.
 - **Overall verdict from the two players in the video**: a good non-A 200 (like the one demonstrated, ~early 1970s) is a strong all-purpose choice; both agreed on preferring it within seconds of playing it.
 
 ## Routed to

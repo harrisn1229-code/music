@@ -59,7 +59,8 @@ briefed: backlog
 
 ## Routed to
 
-- [[Learn Every Blues Song Ever in 12 Minutes]] — **sibling video, same channel, near-total re-teach of this exact lesson** (same key, same two L-shapes, same turnaround, same reference songs); only new details there (the "Ain't No Sunshine" wrong-turnaround example, the "James Brown chord" nickname for F9) were routed straight to [[L-Shape Root Map for Blues Chords]] rather than duplicating this page's extraction.
+- [[Learn Every Blues Song Ever in 12 Minutes]] — **sibling video, same channel, near-total re-teach of this exact lesson** (same key, same two L-shapes, same turnaround, same reference songs)
+  - Only new details there (the "Ain't No Sunshine" wrong-turnaround example, the "James Brown chord" nickname for F9) were routed straight to [[L-Shape Root Map for Blues Chords]] rather than duplicating this page's extraction.
 - [[L-Shape Root Map for Blues Chords]] — **new technique note**, built entirely from this video: both L-shape root maps (E-string-root and A-string-root versions) for the dominant blues, the extended 4-root chain for the minor blues turnaround, and a drill for running the shapes through all 12 keys. Registered on [[Techniques Index]] and linked from [[Guitar Positions]].
 - [[Blues Form and Harmony]] — added to `## From videos`: the dominant-vs-minor-blues terminology clarification, and the F7/F9 → E7/E7♯9 turnaround voicing detail (third worked instance of the ♭VI7-V7 minor turnaround).
 - [[Chord Voicings]] — cross-linked: this video's shell-voicing preference for both dominant-7 and minor-7 I/IV/V chords matches the existing Seriff shell-voicing shapes already documented there.

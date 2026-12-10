@@ -39,7 +39,8 @@ tags: [yt-note, music, bass, composition, beginner, daw-studio-one]
 - **Know the chords you're playing before writing the bass under them.**
   - If you don't know what chords you played (e.g. an improvised/random progression), you're guessing at the bass note too — sometimes that guess works out interestingly, but more often it lands "confusing" or merely okay when it could have been better with intent.
   - Know the chord, then place the matching root.
-- **Bass rhythm choices are provisional until the drums exist.** The rhythms chosen here were picked in isolation (no drum loop yet); the video flags that a real drum loop playing underneath would likely dictate different rhythmic choices for the bass — matches [[Bassline Writing]]'s "groove first, bass second" principle and [[Rhythm and Groove]]'s bass/kick-interlock content from the more advanced series.
+- **Bass rhythm choices are provisional until the drums exist.** The rhythms chosen here were picked in isolation (no drum loop yet)
+  - The video flags that a real drum loop playing underneath would likely dictate different rhythmic choices for the bass — matches [[Bassline Writing]]'s "groove first, bass second" principle and [[Rhythm and Groove]]'s bass/kick-interlock content from the more advanced series.
 - **Practice playing basslines live on a MIDI keyboard, not just drawing them in the piano roll.**
   - Real-time keyboard performance (once you know the chords and have practiced the target notes) builds keyboard fluency that compounds — faster composing, and access to ideas you wouldn't stumble onto by clicking in notes one at a time.
   - Explicitly not a "you must" — drawing everything in by hand is a completely valid, widely-used workflow too — but flagged as worth practicing specifically because of the speed and idea-generation payoff.

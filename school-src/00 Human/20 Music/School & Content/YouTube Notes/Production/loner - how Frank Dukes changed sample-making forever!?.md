@@ -27,7 +27,9 @@ briefed: backlog
 ## Techniques
 
 **Kingsway-era method (the throughline):**
-- **Sample longer than you'll flip — leave the whole progression in, not just the hook.** Frank's own samples run a full chord progression rather than the single short phrase most flippers (cited: Boy Wonder) would grab — the extra length is deliberate, giving whoever chops it later more options than a tight loop would, the same as a real vintage sample would offer. → [[Sampling and Sound Selection]] — loner, "how Frank Dukes changed sample-making forever!?"
+- **Sample longer than you'll flip — leave the whole progression in, not just the hook.** Frank's own samples run a full chord progression rather than the single short phrase most flippers (cited: Boy Wonder) would grab
+  - The extra length is deliberate, giving whoever chops it later more options than a tight loop would, the same as a real vintage sample would offer.
+  - → [[Sampling and Sound Selection]] — loner, "how Frank Dukes changed sample-making forever!?"
 - **Per-note pitch and attack automation on a sampled/played piano part, for a "super detuned," inconsistent character.**
   - Inspired by Kendrick Lamar's "Untitled 07" (its Frank Dukes-adjacent piano is described as "super detuned"): rather than a single global detune, pitch and attack are automated note-to-note so different notes carry different textures across the same phrase — a more granular move than one static detune amount on the whole part.
   - *(general starting point — no cent/ms values given)* → [[BED Slot]], [[Layering and Stacking]] — loner, "how Frank Dukes changed sample-making forever!?"
@@ -45,20 +47,27 @@ briefed: backlog
 
 **House of Balloons-era "wasted times"-style ambient flip:**
 - **Two layered pad one-shots as the harmonic bed, then a chopped/filtered vocal loop through a spring reverb + EQ to fill space.** Ambient/melodic Weeknd-collaboration-era Frank Dukes sound (post-Kingsway, described as more ambient and melodic while keeping his signature textures): stack two pad one-shots first, then add a vocal loop, chop it, and filter it through a spring reverb and EQ specifically to fill out the arrangement's empty space. → [[Reverb]], [[EQ]], [[Sound Selection Guide]] — loner, "how Frank Dukes changed sample-making forever!?"
-- **A washed-out distorted synth counter-melody, drowned in reverb and delay rather than sitting dry.** The counter-melody on "wasted times" is described as very washed-out and distorted; recreated by distorting a one-shot and then heavily saturating it in reverb and delay (not a subtle send level — "drown"). → [[Saturation and Distortion]], [[Reverb]], [[Delay]] — loner, "how Frank Dukes changed sample-making forever!?"
+- **A washed-out distorted synth counter-melody, drowned in reverb and delay rather than sitting dry.** The counter-melody on "wasted times" is described as very washed-out and distorted
+  - Recreated by distorting a one-shot and then heavily saturating it in reverb and delay (not a subtle send level — "drown").
+  - → [[Saturation and Distortion]], [[Reverb]], [[Delay]] — loner, "how Frank Dukes changed sample-making forever!?"
 - **A pitch-bending lead as a signature move, referenced from "Astro Thunder."** Called out explicitly as "such a Frank Dukes sound" — a lead line built around continuous pitch-bend movement rather than static notes, recreated for the R&B-style flip here. → [[Pitch and Formant]] — loner, "how Frank Dukes changed sample-making forever!?"
 - **Background texture as a near-constant layer across Frank Dukes' work, not an occasional accent.** Stated as present in "basically all of Frank's production" — a low-level texture bed under the melodic layers, here pulled from the sample pack's texture bank. → [[Sound Selection Guide]] — loner, "how Frank Dukes changed sample-making forever!?"
 - **Garage drums, credited alongside Skrillex — build from two hi-hats + a rim first, then percussion shifted well off the grid, then kick and bass last.**
-  - Frank is credited with the garage-style drum programming on "wasted times" (co-produced with Skrillex): start with two hi-hats and a rim, layer in a bunch of percussion, and the key move is shifting that percussion **"really far off grid"** rather than a light humanize — a deliberately loose, unquantized percussion layer under a comparatively tighter hat/rim foundation, finished with kick and bass. → [[Rhythm and Groove]], [[Genre Drum Patterns]] — loner, "how Frank Dukes changed sample-making forever!?"
+  - Frank is credited with the garage-style drum programming on "wasted times" (co-produced with Skrillex): start with two hi-hats and a rim, layer in a bunch of percussion, and the key move is shifting that percussion **"really far off grid"** rather than a light humanize
+    - A deliberately loose, unquantized percussion layer under a comparatively tighter hat/rim foundation, finished with kick and bass.
+    - → [[Rhythm and Groove]], [[Genre Drum Patterns]] — loner, "how Frank Dukes changed sample-making forever!?"
 
 **Current "ging" alias — acoustic indie-pop build:**
 - **Distorted electric guitar chain: guitar amp for distortion → EQ → delay → reverb, under melodic chords.**
   - Frank's current acoustic-indie-pop material (as ging, previously producing similar material for Post Malone) opens with melodic chords and a distorted electric guitar run through a guitar amp (for the distortion itself) plus EQ, delay, and reverb to fill it out.
   - *(general starting point — no specific amp model, EQ curve, or delay/reverb settings given)* → [[Sound Selection Guide]], [[Saturation and Distortion]] — loner, "how Frank Dukes changed sample-making forever!?"
 - **Ambient vocal-loop treatment: two reverbs + a compressor placed AFTER the reverbs, plus panning, for a huge soundscape.**
-  - Inspired by Frank Ocean's "Ivy": a vocal loop run through two stacked reverbs, with the compressor placed *after* both reverb stages specifically because compressing post-reverb "really brings out the texture" of the reverb tails (compressing before would just control the dry input, not the wash) — finished with a pan effect ([[PanMan]] is the owned Soundtoys lane for this move).
+  - Inspired by Frank Ocean's "Ivy": a vocal loop run through two stacked reverbs, with the compressor placed *after* both reverb stages specifically because compressing post-reverb "really brings out the texture" of the reverb tails (compressing before would just control the dry input, not the wash)
+    - Finished with a pan effect ([[PanMan]] is the owned Soundtoys lane for this move).
   - A drone-like layer was also added for extra dimension. → [[Reverb]], [[Compression]], [[PanMan]], [[Stereo Field]] — loner, "how Frank Dukes changed sample-making forever!?"
-- **Percussion layered in for texture ahead of the main drum pattern, plus piano purely as a guitar-backing layer (not a lead part).** Inspired by "fake love": added percussion specifically for the textural lift it gives once fuller drums land on top later; a piano part was added purely to back up the guitar, not to carry melody on its own. → [[Sound Selection Guide]] — loner, "how Frank Dukes changed sample-making forever!?"
+- **Percussion layered in for texture ahead of the main drum pattern, plus piano purely as a guitar-backing layer (not a lead part).** Inspired by "fake love": added percussion specifically for the textural lift it gives once fuller drums land on top later
+  - A piano part was added purely to back up the guitar, not to carry melody on its own.
+  - → [[Sound Selection Guide]] — loner, "how Frank Dukes changed sample-making forever!?"
 - **Simple, punchy pop drums: kick + snare first, then hi-hat, then a bass guitar — deliberately plain, not a chopped/layered kit.** Inspired by Post Malone's "Circles": a straightforward pop-drum build (kick+snare → hat → bass guitar) as the explicit contrast to the earlier Kingsway-era chopped/layered sample drums — proof the same producer dials complexity up or down by genre. → [[Genre Drum Patterns]] — loner, "how Frank Dukes changed sample-making forever!?"
 
 ## Routed to

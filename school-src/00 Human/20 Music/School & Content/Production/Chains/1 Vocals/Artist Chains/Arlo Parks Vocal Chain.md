@@ -48,7 +48,7 @@ A small saved preset used as a starting point on most vocals:
 
 - **The goal stated explicitly is embedding, not front-and-center clarity:**
   - "I always enjoy when my vocal feels like it's kind of embedded into the tapestry of the music but also still having that definition"
-  - a deliberate move away from the drier, more up-front vocal treatment on Arlo's earlier records, part of this album's wider electronic/nocturnal palette shift.
+  - A deliberate move away from the drier, more up-front vocal treatment on Arlo's earlier records, part of this album's wider electronic/nocturnal palette shift.
 - **Vocal-as-percussion is a second, separate technique layered on top of this chain, not a replacement for it**
   - On Jetta and Heaven, short chopped slices of the SAME lead vocal are used rhythmically/percussively alongside the sung lead.
   - → [[Vocal Stacks and Ad-libs]], [[Sampling and Sound Selection]]

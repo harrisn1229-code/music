@@ -23,7 +23,8 @@ An introduction to bass-style slap-and-pop technique adapted for guitar, self-ta
 ## What's taught
 
 - Full technique breakdown extracted to the new [[Slap and Pop Guitar Technique]] note — see there for the complete three-motion mechanic, combination drills, riff-building devices, and safety notes.
-  - Video-specific details not generalized to the technique note: BERNTH mostly uses a clean tone for this technique specifically so the rhythmic detail is audible; developed the technique independently rather than through a teacher; the demonstrated composed riff builds from a slap-deadnote-slap-pop core pattern on the E string, then adds string-skipped pops (E to D, then up to G), triplet-grouped hammer-on extensions (slap for the low note, pop for the high note of each triplet), and one quick G power chord (open D and G strings plus one fretted note) for a harmonic break in the pattern.
+  - Video-specific details not generalized to the technique note: BERNTH mostly uses a clean tone for this technique specifically so the rhythmic detail is audible; developed the technique independently rather than through a teacher
+    - The demonstrated composed riff builds from a slap-deadnote-slap-pop core pattern on the E string, then adds string-skipped pops (E to D, then up to G), triplet-grouped hammer-on extensions (slap for the low note, pop for the high note of each triplet), and one quick G power chord (open D and G strings plus one fretted note) for a harmonic break in the pattern.
 
 ## Routed to
 

@@ -43,7 +43,8 @@ The verses sit on a single droning chord — E7 alternating with E7sus2, soundin
 
 The pre-chorus is where it finally moves: A – F#m – Bm – F#7 – B – E, sounding as C – Am – Dm – A7 – D – G → **IV – ii – v – V7/V – V – I**. The Bm/Dm is a borrowed minor v (not the diatonic major V), used as a passing chord into a proper secondary dominant (F#7/A7, "V7 of V") that resolves correctly to B/D (V) and on home to E/G (I).
 
-The chorus is the tightest cadence in the song: F#m – B7 – E, sounding as Am – D7 – G → **ii – V7 – I** — a clean, textbook two-five-one right under "But tonight I just wanna stay in / And be with you."
+- The chorus is the tightest cadence in the song: F#m – B7 – E, sounding as Am – D7 – G → **ii – V7 – I**
+- A clean, textbook two-five-one right under "But tonight I just wanna stay in / And be with you."
 
 progressions: [ii-V-I]
 

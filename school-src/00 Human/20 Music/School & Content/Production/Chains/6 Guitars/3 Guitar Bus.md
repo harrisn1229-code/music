@@ -44,11 +44,11 @@ Musical EQ → tape → density. All gentle: the bus should be almost removable 
 
 ## Variations
 - **Add an SSL-style bus compressor ahead of this chain's tone/tape/density stages when the section needs glue, not just color.**
-  - Philippe Zdar treats an SSL-style bus comp on the guitar return as capable enough alone to mix an entire record with
+  - Philippe Zdar treats an SSL-style bus comp on the guitar return as capable enough alone to mix an entire record with.
   - "if you have only this you can still mix lots of songs with only this, you don't need all of this, of course it's just a luxury." Pairs with a same-pan wet/dry double for warmth without added width.
   - → [[Compression]], [[Width and Stereo]] — Philippe Zdar (Mix with the Masters), [[Mixing Phoenix Guitars - Philippe Zdar]]
 - **Fold guitars into a single combined "All Music" bus instead of a dedicated guitar bus.**
-  - Marcella Araica routes guitars through the same bus as samples and transitional risers (no separate guitar bus in her signal flow) and adds one shared UA 33609 there, dialed light/breathing rather than heavy
+  - Marcella Araica routes guitars through the same bus as samples and transitional risers (no separate guitar bus in her signal flow) and adds one shared UA 33609 there, dialed light/breathing rather than heavy.
   - See [[3 Inst-Synth Bus|Inst-Synth Bus]] for the full settings and [[Committing and Printing]] for the printing step that precedes it.
   - Worth reaching for on a simpler session where a dedicated guitar bus (this note's default) is more separation than the arrangement needs.
   - → [[3 Inst-Synth Bus|Inst-Synth Bus]], [[Compression Staging]] — Mix with the Masters (Marcella Araica), [[Printing stems through analog equipment with Marcella Araica]]

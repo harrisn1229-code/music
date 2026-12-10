@@ -21,7 +21,8 @@ briefed: backlog
 
 - Alan Meyerson (score mixer — the video references pitching a scoring approach directly to Trent Reznor, Atticus Ross, and David Fincher, i.e. this is a *Mank*-era session) walks through the exact problem every dry-tracked orchestral score has: every section was recorded separately, close-miked, "in someone's bedroom" — no shared room, no shared acoustic identity.
   - His fix is Vienna Symphonic Library's **MIR Pro** convolution-acoustics software, used not as a normal reverb send but as a full **virtual scoring stage** that every instrument group is placed INTO together, so the whole orchestra reads as one consistent room instead of a pile of dry, individually-mic'd parts glued only by shared mic type (ribbons).
-  - The most valuable idea here isn't "add reverb" — it's that MIR repurposes each instrument's own pan control into a **position-in-the-room** control (narrow/wide, off-center, and even *rotation*, which changes the mic's implied distance and therefore its high-frequency content), and that a shared convolution engine with per-instrument EQ/reverb-time feeding into it is what makes disparate dry recordings sound like one performance in one hall.
+  - The most valuable idea here isn't "add reverb"
+    - It's that MIR repurposes each instrument's own pan control into a **position-in-the-room** control (narrow/wide, off-center, and even *rotation*, which changes the mic's implied distance and therefore its high-frequency content), and that a shared convolution engine with per-instrument EQ/reverb-time feeding into it is what makes disparate dry recordings sound like one performance in one hall.
   - Short video (under 6 minutes) but dense — a genuinely different mental model for "space" than a normal reverb-send workflow, even though the specific tool (MIR Pro) is unowned and specific to large-ensemble/film scoring rather than Nate's usual production context.
 
 ## Techniques

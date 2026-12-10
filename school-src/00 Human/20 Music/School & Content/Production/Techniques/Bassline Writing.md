@@ -48,7 +48,7 @@ swept: 2026-07-19
    - Demo: turn any known rhythm (e.g. "Express Yourself") into a totally different-feeling line just by swapping the notes over it.
 3. **Steal the notes, change the rhythm**
    - The riskiest of the seven when under-cooked (this is the Zeppelin "Stairway to Heaven" vs. Spirit "Taurus" lawsuit mechanism).
-   - On generic note sets (roots + fifths) it's nearly untraceable
+   - On generic note sets (roots + fifths) it's nearly untraceable.
    - On a distinctive note set (e.g. "Iron Man"'s riff) even a rhythm-only change still reads as a genuinely different riff — distinctiveness of the source, not just note count, sets how much rhythmic change is needed.
 4. **Steal notes AND rhythm, but rearrange them**
    - Reorder the notes, shift octave placement, or otherwise restructure, while keeping both pitch and rhythm content.
@@ -61,7 +61,7 @@ swept: 2026-07-19
    - **What works:** Jane's Addiction "Mountain Song" (Eric Avery) vs. Iron Maiden "Wrathchild" (Steve Harris) — same key/pattern/plucking, but 20+ BPM slower with a different beat = enough context shift to avoid the same fate.
    - *(general starting point: try any known riff faster or slower — the new tempo naturally pulls toward a different drum beat.)*
 6. **Steal from other instruments**
-   - Port a rhythmic idea from a non-bass part (guitar, vocal) onto bass rather than only borrowing from other bass lines
+   - Port a rhythmic idea from a non-bass part (guitar, vocal) onto bass rather than only borrowing from other bass lines.
    - Needs a genuinely rhythmic source part, since a smooth melody "isn't much of a bass line" ported unchanged.
    - Worked example: ABC "Poison Arrow" (Mark Lickley) borrows from the *guitar* part in Chic "Le Freak" (Nile Rodgers), not from Chic's own bass line.
    - *(general starting point: take a vocal hook, drop it an octave, add grit.)*
@@ -89,7 +89,11 @@ swept: 2026-07-19
   - The reversed second 808 is a texture add on top of the main sub, not a competing rhythmic line — Ozzy's (Drake/21 Savage "No BS") regular dark-trap recipe.
   - → [[SUB Slot]] — loner, [[the secrets behind OZ's 'her loss' production!?]]
 - **Audition-then-isolate 808-slide workflow: stretch the 808 across the whole beat first, THEN play it back and chop wherever a slide feels right by ear**
-  - Rather than writing slides in up front, loner stretches the 808 across the full beat, listens through, and at any point where "I want an 808 slide in here," uses the chop tool to cut the pattern there and right-clicks → **Make Unique** to detach that one segment into its own independent instance, so only that isolated hit gets slid/edited without touching the rest of the pattern.
+  - Rather than writing slides in up front, loner stretches the 808 across the full beat and listens through.
+  - At any point where "I want an 808 slide in here":
+    - Use the chop tool to cut the pattern there.
+    - Right-click → **Make Unique** to detach that segment into its own independent instance.
+  - Only that isolated hit gets slid or edited, without touching the rest of the pattern.
   - Pairs directly with this section's audio-808-slide mechanics above (warp OFF → Tones mode → clip transposition envelope) — same end result, different starting point (find-by-ear first, then isolate, vs. planning the slide in advance).
   - → [[Genre Drum Patterns]] (UK Drill build order) — loner, [how to make hard drill beats with synths from scratch (headie one, drake etc.)](https://www.youtube.com/watch?v=rcJ-j6X9bAU)
 
@@ -98,17 +102,17 @@ swept: 2026-07-19
 - **Treat the bass as a melodic counter-line rather than a root-note anchor, and free up a second, lower instrument to take over the harmonic-foundation role it vacated.**
   - "Good Vibrations" (Beach Boys/Brian Wilson): the bass guitar (played with a pick, high up the neck) weaves a genuine counter-melody around the lead vocal instead of just outlining the Andalusian-cadence chord progression underneath
   - Melodic enough that it's usually attributed to session player Carol Kaye's style even though it's disputed whose take made the final cut.
-  - Because the bass guitar vacated the low-anchoring role, the arrangement adds a **second bass instrument** (double bass, playing straight root notes) below it
+  - Because the bass guitar vacated the low-anchoring role, the arrangement adds a **second bass instrument** (double bass, playing straight root notes) below it.
   - Normally redundant to run two basses at once, but it works specifically because they're doing genuinely different jobs (melody vs. foundation) rather than doubling the same line an octave apart.
   - → [[Chord Progressions]] § *The Andalusian Cadence* (the underlying progression this bassline weaves around) — David Bennett Music Theory, [[Analysing The Beach Boys' most ambitious song]]
 - **Use space (dropping the bass out, then bringing it back) as a deliberate dramatic-impact tool, and choose 3rds/5ths based on what the vocal melody is doing.**
   - Since bass is a mix's harmonic/tonal foundation, its absence is immediately noticeable and its RETURN reads as a real impact moment — worked reference: "Eleven Ways" (Owen Beverly, bass by Les Hall) drops the bass out and back in for exactly this effect.
-  - Separately, a real voice-leading rule: if the vocal melody is singing a chord's 3rd, avoid ALSO playing the 3rd in the bass — doubling it (even an octave apart) weakens that voicing
+  - Separately, a real voice-leading rule: if the vocal melody is singing a chord's 3rd, avoid ALSO playing the 3rd in the bass — doubling it (even an octave apart) weakens that voicing.
   - Same logic, milder effect, for the 5th.
   - Reach for the 3rd/5th in the bass specifically when the melody sits on the root instead.
   - → [[Arrangement and Song Form]], [[Chord Progressions]] — Rick Beato, [5 Things EVERY Bass Player SHOULD Master](https://youtu.be/9Vhl5HBS8Nc)
 - **Substitute an understated bass sweep for the drum pattern's structural hit ("the one") on a repeated section, instead of playing the same hit every pass.**
-  - In place of hitting "the one" with the drums on every pass through a chorus repeat, Finneas swapped in a bass sweep instead
+  - In place of hitting "the one" with the drums on every pass through a chorus repeat, Finneas swapped in a bass sweep instead.
   - Deliberately "pretty understated," "not a lot made of it." A subtle rhythmic-substitution device for keeping a repeated section from reading as an identical copy of its first pass, without adding a new layer.
   - → [[Arrangement and Song Form]] — Mix with the Masters (Finneas), [[Vocal production for Billie Eilish by Finneas]]
 - **A cheap, repeatable "funk it up" move: relocate a note off the beat onto a weak 16th-note subdivision, demoed as a two-step escalation on a plain example line — full syncopation mechanics on [[Syncopation and Metric Displacement]].**
@@ -120,29 +124,31 @@ swept: 2026-07-19
 - **A third data point for "match distinct basslines to each arrangement section's energy" (see the bullet below on that exact principle): an arena-rock chorus-vs-chorus contrast, plus the pedal-point and target-note run devices that generate the busyness being tracked.**
   - Bon Jovi's "Livin' on a Prayer" bassline is framed directly as "following the song's intensity"
   - Busyness (how many fills, how complex they get) escalates from intro to outro, and specifically from the first chorus (mostly scripted eighth notes, one small fill) to the last chorus (a slide, an extended run, and a bar of 16th notes, after the song has modulated up a key).
-  - **General rule of thumb stated directly:** listen to a song's felt intensity arc first, then decide how much space to fill at the beginning vs. the end (or verse vs. chorus)
+  - **General rule of thumb stated directly:** listen to a song's felt intensity arc first, then decide how much space to fill at the beginning vs. the end (or verse vs. chorus).
   - Save runs/fills/fast notes for the more intense sections, without going overboard (an explicit "don't overdo it" guardrail, demoed audibly).
   - The riff's own held-note-against-changing-chords opening move is a real pedal point → [[Loop-Based Harmony#Pedal point]]
   - Its target-note chorus run (spanning three chords across a bar line) is the source worked example for → [[Bass Runs and Target Notes]].
   - → [[🎵 BON JOVI - Livin' on a Prayer]] — BassBuzz, [[3 Reasons This Bon Jovi Bass Line Kicks Ass (+Full Song Tab)]]
 - **A second worked example of step 7's repetition-based restraint mechanism, this time from a real-instrument playing lesson rather than a production breakdown — repeating the rhythm and note-relationships in the first half of every bar is what keeps an active, melodic bassline from reading as a distracting solo.**
-  - Learned as a corrective, on a song whose bassist is credited by first name only in captions ("Nikolai" — plausibly Nikolai Fraiture of The Strokes, given the early-2000s indie-rock context, though not confirmed): after developing a taste for active melodic playing from "Something" and "I'll Take You There," the presenter's teenage basslines "degenerated into extreme overplaying." The fix on this song: the first two beats of every bar repeat the identical rhythm and note-relationships every time
+  - Learned as a corrective, on a song whose bassist is credited by first name only in captions ("Nikolai"; plausibly Nikolai Fraiture of The Strokes given the early-2000s indie-rock context, not confirmed).
+  - After developing a taste for active melodic playing from "Something" and "I'll Take You There," the presenter's teenage basslines "degenerated into extreme overplaying."
+  - The fix on this song: the first two beats of every bar repeat the identical rhythm and note relationships every time.
   - Even across a chord change — while only the last two beats vary, and even the fixed portion of bars 1 and 3 share the same actual notes.
-  - The line still functions as a genuine counter-melody supporting the song, but reads as supportive rather than showcase-y purely because of that repeated skeleton
+  - The line still functions as a genuine counter-melody supporting the song, but reads as supportive rather than showcase-y purely because of that repeated skeleton.
   - The same "use repetition to push the bass into the background" mechanism as the Thundercat/"After Last Night" case study below, this time driving the *composition* itself rather than a performance choice layered on top of an already-written line. → BassBuzz, [[10 Songs that Taught Me Bass (Easy to Effin’ Hard)]]
 - **A real-recording worked example of step 1's "lock to the pocket, not the kick map" — Chris Squire (Yes) deliberately breaking his own channel's safer default rule.**
   - BassBuzz's own baseline advice elsewhere is to start a bassline by sticking with the kick drum's rhythm as a safe default.
-  - Yes's "Roundabout" (*Fragile*, 1971) breaks that rule on purpose in its chorus-ish section: bass and drums share the same 8th-note grid but bounce/ping-pong off each other rather than locking, and drummer Bill Bruford swaps the **snare** in for spots the **kick** would normally hold
+  - Yes's "Roundabout" (*Fragile*, 1971) breaks that rule on purpose in its chorus-ish section: bass and drums share the same 8th-note grid but bounce/ping-pong off each other rather than locking, and drummer Bill Bruford swaps the **snare** in for spots the **kick** would normally hold.
   - So bass, kick, and snare sometimes line up and sometimes deliberately don't.
   - The stated payoff: that disagreement pulls more listener attention, and there's room for it here because the hi-hat plays plain quarter notes and the vocal has big gaps.
   - A direct A/B demo shows the section reads noticeably flatter with the bass locked 100% to the drums instead.
-  - **Explicit guardrail, worth keeping attached to step 1 generally:** this isn't a rule to reach for by default
+  - **Explicit guardrail, worth keeping attached to step 1 generally:** this isn't a rule to reach for by default.
   - Test a genuinely conversational, non-kick-locked bass/drum relationship with a real drummer before trusting it, and don't default to a busy counter-kick-drum part on a simple pop song where the arrangement hasn't earned it.
   - → [[🎵 YES - Roundabout]], [[Syncopation and Metric Displacement]] — BassBuzz, [[Why This Bass Line Effin’ Kills It → Roundabout by Yes (+Tab)]]
 - **Whole-song use of space as an arrangement-level bassline tool, worked on Yes's "Roundabout."**
   - Zoomed out across a full song, the first-order contrast device is presence/absence itself — long blank stretches where the bass isn't playing at all.
   - Within the sections where it IS playing, density should still swing hard: "Roundabout"'s main riff is dense (heavy even with ghost notes thinning it) → its chorus riff is much sparser → the closing guitar solos invert that completely, hitting every 16th note in the bass.
-  - General lesson, complementary to step 8's "two chords = the riffs ARE the line": view a song from a bird's-eye verse/chorus/bridge level and check whether the bassline's density actually tracks the song's felt energy shifts
+  - General lesson, complementary to step 8's "two chords = the riffs ARE the line": view a song from a bird's-eye verse/chorus/bridge level and check whether the bassline's density actually tracks the song's felt energy shifts.
   - When it's changing and the bass part isn't, the two cheapest levers are fewer notes ↔ more notes, or short notes ↔ long sustained notes.
   - → [[🎵 YES - Roundabout]] — BassBuzz, [[Why This Bass Line Effin’ Kills It → Roundabout by Yes (+Tab)]]
 - **A second worked example of writing the bassline as a genuine second melody (extends the 70s/80s-soul bullet below) — Chris Squire (Yes) doubling a buried keyboard/organ melody on bass, simultaneously with the song's main bass part, in the bridge of "Roundabout."**
@@ -151,116 +157,126 @@ swept: 2026-07-19
   - A second, non-soul-genre data point for the same "bass carries real independent melody, not just root support" idea the Marvin Gaye bullet below makes.
   - → [[🎵 YES - Roundabout]] — BassBuzz, [[Why This Bass Line Effin’ Kills It → Roundabout by Yes (+Tab)]]
 - **The concrete restraint mechanism behind step 7's "don't get in the way" (which already name-drops Thundercat's chord-explosion busyness as the thing NOT to default to): listen first, then use repetition to push the bass into the background.**
-  - Two trainable steps for switching from shred mode to supportive "bed" mode on purpose: (1) play fewer notes by deliberately listening to bandmates more than to yourself — framed as a practiced skill, not an innate one
+  - Two trainable steps for switching from shred mode to supportive "bed" mode on purpose: (1) play fewer notes by deliberately listening to bandmates more than to yourself — framed as a practiced skill, not an innate one.
   - (2) use repetition — a simple, heavily-repeated riff with almost no fills keeps listener attention on the vocal/lead, and the repetition itself makes an eventual fill land harder by contrast (worked example: Thundercat's line on Silk Sonic's "After Last Night," simple and repetitive until a fill at the very end).
   - Companion worked example of the discipline this enables: Thundercat's Mac Miller collab "What's the Use"
   - Mostly verbatim riff repetition in service of the song, a few tasty shreds, not overplaying despite being fully capable of it (see [[Playing Fast on Bass — Efficient Technique, Setup, and Bridge Plucking]] for the speed side of that same capability).
   - → [[Bass Chords and Double Stops]] — BassBuzz, [[7 Reasons Thundercat is Funkin' Awesome (+Lesson Tips)]]
 - **Think about a bassline melodically by singing/humming the idea before playing it, and use call-and-response with a lead vocal the same way a blues guitarist trades with a singer.**
-  - Two-part mechanism for why a simple line can still read as melodic rather than merely functional: (1) sing or hum the idea first — even just internally, not necessarily out loud — rather than generating a line from thoughtless finger-pattern noodling inside a scale
+  - Two-part mechanism for why a simple line can still read as melodic rather than merely functional: (1) sing or hum the idea first — even just internally, not necessarily out loud — rather than generating a line from thoughtless finger-pattern noodling inside a scale.
   - BassBuzz's own before/after demo rates the sung-first version as obviously more singable and catchy, and sometimes the bass ends up copying the vocal melody outright as a direct result (worked example: "Captain Stupido").
-  - (2) Call-and-response: treat a singer or any other lead-melody voice as "the call" and wait for the gap to give the bass's "response," the same blues singer-guitarist device named directly via B.B. King as the reference point
+  - (2) Call-and-response: treat a singer or any other lead-melody voice as "the call" and wait for the gap to give the bass's "response," the same blues singer-guitarist device named directly via B.B. King as the reference point.
   - Singing while playing forces this naturally, since it's too hard to fill *while* singing, so the habit of waiting for space transfers even when not singing.
   - Extends step 9's "bass and keys should talk" conversational-arrangement principle to bass-and-*vocal* specifically, same call-and-response instinct at the phrase level rather than the arrangement level. → BassBuzz, [[7 Reasons Thundercat is Funkin' Awesome (+Lesson Tips)]]
 - **James Jamerson's named three-ingredient version of the chromatic-walk device below: root-fifth-octave as the harmonic skeleton, a three-fret chromatic approach walk into the fifth/octave as connective tissue, and syncopation as the rhythmic engine — plus the tone recipe behind his lines.**
   - Extends the "Chromatic walk-up/walk-down" bullet below (same underlying device — step chromatically toward a target regardless of scale) with a named source, a worked three-ingredient formula, and real Motown worked examples ("Bernadette," "For Once in My Life," "Darling Dear").
-  - Tone recipe named directly: **one-finger plucking, on a P-bass, with flatwound strings and high action.** Full formula, worked examples, and a from-scratch writing demo (over a G major7–B minor7–A minor7–D7 progression)
+  - Tone recipe named directly: **one-finger plucking, on a P-bass, with flatwound strings and high action.** Full formula, worked examples, and a from-scratch writing demo (over a G major7–B minor7–A minor7–D7 progression).
   - → [[Jamerson's Root-Fifth-Octave Exercise]]. → [[Chromatic Bass Lines]], [[Syncopation and Metric Displacement]], [[Sound Selection Guide]] — BassBuzz, [[Jamerson's Stupidly Simple Exercise (for Killer Bass Lines)]]
-- **Seven named methods for turning an existing bass line into a new one — steal half, steal the rhythm/change the notes, steal the notes/change the rhythm, steal both but rearrange them, change the feel, steal from other instruments, and steal from a different genre — each demonstrated on real song pairs and shown stacking together on one source riff.**
+- **Seven named methods for turning an existing bass line into a new one**, each demonstrated on real song pairs and shown stacking together on one source riff:
+  - Steal half.
+  - Steal the rhythm, change the notes.
+  - Steal the notes, change the rhythm.
+  - Steal both but rearrange them.
+  - Change the feel.
+  - Steal from other instruments.
+  - Steal from a different genre.
   - Full framework above (new section).
   - → [[Motivic Development]] — BassBuzz, [[7 Stupidly Simple Methods for Killer Bass Lines]]
 - **A real-recording example of step 7 above ("don't get in the way"): I Love Rock and Roll (Joan Jett, bass by Gary Ryan) — a chorus riff built almost entirely from big root notes with lots of space around them, deliberately simplified down from the guitar part rather than adding independent flash.**
   - Stated reasoning applies to any support-role bassline: playing all the "fancy guitar stuff" on bass would distract from the song's actual focal instrument/vocal. → BassBuzz, [[5 Beginner Bass Riffs (You Can’t F*** Up)]]
 - **Write the bassline by literally following the chord progression's root notes, then layer extra licks on top — and pitch-shift the WHOLE take down after tracking rather than re-recording lower.**
-  - On an afrobeats build (Kontakt Scarbee Rickenbacker, see [[Kontakt 7]]), the core bassline is the chords' own root notes played back on bass, with additional licks/melodic fills layered in beyond the plain root line
+  - On an afrobeats build (Kontakt Scarbee Rickenbacker, see [[Kontakt 7]]), the core bassline is the chords' own root notes played back on bass, with additional licks/melodic fills layered in beyond the plain root line.
   - Once the register read too high, the entire recorded sample was pitch-shifted down as a fix rather than replayed an octave lower.
   - → [[Kontakt 7]], [[Sound Selection Guide]] — loner, [making a soulful afrobeats beat for rema & wizkid from scratch (use voice notes to start ideas!?)](https://www.youtube.com/watch?v=e-KvnLXHAy4)
 - **A hybrid bassline: write the whole part on real bass guitar first, then swap select sections to synth bass for a darker vibe, keeping some of the original bass-guitar parts.**
-  - For a "Seek and Destroy"-inspired darker beat, loner played a full real-bass-guitar line first, decided a synth bass would read darker, then rebuilt only some sections in synth bass while keeping others on the original bass guitar
-  - a composite bassline mixing both sources within one part rather than a full swap.
+  - For a "Seek and Destroy"-inspired darker beat, loner played a full real-bass-guitar line first, decided a synth bass would read darker, then rebuilt only some sections in synth bass while keeping others on the original bass guitar.
+  - A composite bassline mixing both sources within one part rather than a full swap.
   - → [[Bass Design]] — loner, [the secrets behind sza's 'sos' production!?](https://www.youtube.com/watch?v=qbkFwpExtVQ)
 - **Match a sampled record's chord bounce, since the bounce then dictates the 808 pattern that follows it.**
-  - Rebuilding the Webster Lewis "Open Up Your Eyes" sample under SZA's *SOS*: an ascending chord progression was written to match not just the notes but the same rhythmic bounce as the original
+  - Rebuilding the Webster Lewis "Open Up Your Eyes" sample under SZA's *SOS*: an ascending chord progression was written to match not just the notes but the same rhythmic bounce as the original.
   - Called out specifically because the 808 was then programmed AFTER, following directly from that chord bounce rather than being written independently.
   - → [[Rhythm and Groove]], [[Sampling and Sound Selection]] — loner, [the secrets behind sza's 'sos' production!?](https://www.youtube.com/watch?v=qbkFwpExtVQ)
 - **Write the bassline as a genuine second melody, not root-note/rhythmic support — the 70s/80s soul convention, inverted from most modern bass writing.**
-  - Called out directly against Marvin Gaye's "Your Precious Love": most modern songs use the bass to make a song hit hard (a low-end/rhythm role)
+  - Called out directly against Marvin Gaye's "Your Precious Love": most modern songs use the bass to make a song hit hard (a low-end/rhythm role).
   - 70s/80s soul instead gave the bass real melodic movement, second only to a vibraphone top-line in "catchiness." Doubled note-for-note by electric guitar as a deliberate fullness move (two different-timbre instruments carrying one melody).
   - → [[Bass Design]], [[Layering and Stacking]], [[Sound Selection Guide]] — loner, [these 1970's soul secrets will change how you make melodies!?](https://www.youtube.com/watch?v=oRLzsshf6yg)
 - **Arpeggiate the bassline EDM-style instead of writing a normal (sustained/held) trap bass, when the goal is felt energy over pocket.**
-  - Reasoning given directly: "the bass is what people feel," so borrowing EDM's arpeggiated low-end treatment — rather than a held/simple bass part — is a deliberate energy transfer from EDM's instrumental-crowd-energy tradition into a hip-hop context
+  - Reasoning given directly: "the bass is what people feel," so borrowing EDM's arpeggiated low-end treatment — rather than a held/simple bass part — is a deliberate energy transfer from EDM's instrumental-crowd-energy tradition into a hip-hop context.
   - Cited as one of the levers behind Travis Scott's live-energy reputation translating onto record.
   - → [[Arrangement and Song Form]] — loner, [Travis Scott's 'OWL PHARAOH' techniques are CRAZY!?](https://www.youtube.com/watch?v=16Uuczs3wKw)
 - **A second punch/clarity pass after the mute-down, with room to cut further.**
-  - After recording busy and muting down to the keepers, run one more pass specifically for punch and clarity ("let's make these really punchy and clear sounding"), staying open to simplifying even more than the first pass did ("I'm actually feeling like this is too busy still... we could even simplify even more")
+  - After recording busy and muting down to the keepers, run one more pass specifically for punch and clarity ("let's make these really punchy and clear sounding"), staying open to simplifying even more than the first pass did ("I'm actually feeling like this is too busy still... we could even simplify even more").
   - Treat the mute-down as the first cut, not the last.
-  - — Lophiile (Sol State), [New 8 Step Method for GRAMMY-LEVEL Bass Lines](https://www.youtube.com/watch?v=oYZecKE8a4U)
+  - *Source:* Lophiile (Sol State), [New 8 Step Method for GRAMMY-LEVEL Bass Lines](https://www.youtube.com/watch?v=oYZecKE8a4U)
 - **Two house-bassline archetypes: "stupidly simple" (near-childish, the bass functioning as the melody, reads aggressive/heavy — a straight-ahead, almost metal-like intensity) vs. syncopated/funky (16th-note patterns with swing, more harmonically complex)**
-  - a fast two-bucket decision to make before writing a house bassline, depending on whether the goal is raw aggression or groove-forward funk.
+  - A fast two-bucket decision to make before writing a house bassline, depending on whether the goal is raw aggression or groove-forward funk.
   - Chord extensions layered on top of the aggressive type noticeably soften its intensity; straight triads (or no chords at all) preserve the harder feel.
   - → [[House - EDM]] — Max Konyi, [House Music Tutorial in Studio One in 15 Minutes | Weekly Challenge #04](https://www.youtube.com/watch?v=CIO3Z_a0gaA)
 - **Write the entire bassline as one continuous, never-repeating MIDI region instead of looping a pattern.**
-  - Disclosure went through the whole bass part "meticulously," writing a genuinely different fill almost every time it plays rather than copy-pasting a loop, pushed with heavy swing and deliberately "sloppy and late" timing
+  - Disclosure went through the whole bass part "meticulously," writing a genuinely different fill almost every time it plays rather than copy-pasting a loop, pushed with heavy swing and deliberately "sloppy and late" timing.
   - The goal is a performed, jam-like feel rather than a repeating pattern.
   - → [[Rhythm and Groove]], [[Automation]] — Disclosure (analyzed by Sol State), [How To Make Disclosure's BEST Bass Sound!!](https://www.youtube.com/watch?v=wqb2o8fj4-E)
 - **State the idea fully in bar 1 of a 4-bar phrase, "tail" it (a shorter response) in the rest**
   - Rather than restating the same figure — keeps a simple loop from reading as flatly repetitive.
   - → [[Arrangement and Song Form]] — Max Konyi, [House Music Tutorial in Studio One in 15 Minutes | Weekly Challenge #04](https://www.youtube.com/watch?v=CIO3Z_a0gaA)
 - **A bass fill instead of a drum fill at a section transition**
-  - Rather than a busy drum fill, pull the bass out of its normal register for a short run/lick
+  - Rather than a busy drum fill, pull the bass out of its normal register for a short run/lick.
   - Because the sub frequencies briefly disappear, the low end "gets to breathe" for a moment and the bass reads with a fresh, higher tone right as the section descends into what comes next.
   - → [[Arrangement and Song Form]] — Max Konyi, [[Beat Breakdown - Groovy Electro Funk-Hop (one of my favourites!)|Beat Breakdown - Groovy Electro Funk-Hop]]
 - **A polyphonic bass patch playing its own harmony line above the root, in contrary motion**
-  - Instead of a monophonic bass, a patch that plays two notes at once: a lower bass line (root motion) and an upper harmony voice a 3rd/5th above it, with the upper line descending while the lower line ascends (and vice versa)
+  - Instead of a monophonic bass, a patch that plays two notes at once: a lower bass line (root motion) and an upper harmony voice a 3rd/5th above it, with the upper line descending while the lower line ascends (and vice versa).
   - Genuine two-voice bass writing rather than a single melodic line.
   - → [[Serum 2]] — Max Konyi, [[Beat Breakdown - Groovy Electro Funk-Hop (one of my favourites!)|Beat Breakdown - Groovy Electro Funk-Hop]]
-- **Octave-jump muted short notes as a rhythmic, drum-like bass part** — very short, palm-muted-style octave jumps that function almost as a percussion layer rather than a melodic bassline, deliberately emulating both the tone AND the physical playing technique of a real electric bassist's muted pops. → Max Konyi, [[Beat Breakdown - Groovy Electro Funk-Hop (one of my favourites!)|Beat Breakdown - Groovy Electro Funk-Hop]]
+- **Octave-jump muted short notes as a rhythmic, drum-like bass part.**
+  - Very short, palm-muted-style octave jumps that function almost as a percussion layer rather than a melodic bassline.
+  - Deliberately emulates both the tone AND the physical technique of a real electric bassist's muted pops.
+  - → Max Konyi, [[Beat Breakdown - Groovy Electro Funk-Hop (one of my favourites!)|Beat Breakdown - Groovy Electro Funk-Hop]]
 - **Deliberately strip a bass patch's front-end punch/attack for a lofi context**
-  - a reversal of the usual instinct toward a punchy attack: soften/remove the transient character, shelve off extreme sub-lows, and address one resonant "throaty" frequency by ear rather than a fixed EQ curve, since punch reads as too clean/aggressive for the genre.
+  - A reversal of the usual instinct toward a punchy attack: soften/remove the transient character, shelve off extreme sub-lows, and address one resonant "throaty" frequency by ear rather than a fixed EQ curve, since punch reads as too clean/aggressive for the genre.
   - → [[Neo-Soul - Lo-fi]] — Max Konyi, [[Jazzy LoFi Hip-Hop - Beat Breakdown]]
 - **Beginner-tier version of "roots first": one root note per bar, in time with each chord change, before anything else.**
   - With a simple progression (his example: C–Am–F–G), the simplest usable bassline is just each chord's root landing once per bar — chord *quality* (major/minor) doesn't matter yet at this stage since only the root is playing.
   - Register matters: the identical root-note line dropped an octave too low goes from fine to "terrible"/undefined — if a bass note sounds bad/muddy like that, it's simply too low, move it up rather than trying to fix it with processing.
-  - Once the root-per-bar version works, layer in rhythmic variation (subdivide instead of one-note-per-bar) and then the octave of the root as a second note
+  - Once the root-per-bar version works, layer in rhythmic variation (subdivide instead of one-note-per-bar) and then the octave of the root as a second note.
   - Direct beginner precursor to this page's "octaves are the default vocabulary" step and the low/high-melody-split idea from the Advanced MIDI Bass series below.
-  - Also flagged: bassline rhythm choices made without drums playing are provisional
-  - a real drum loop underneath will likely dictate different rhythmic choices (reinforces "groove first, bass second" above), and real-time keyboard practice (once you know the chords) compounds into faster composing and ideas you wouldn't reach by clicking notes in one at a time.
+  - Also flagged: bassline rhythm choices made without drums playing are provisional.
+  - A real drum loop underneath will likely dictate different rhythmic choices (reinforces "groove first, bass second" above), and real-time keyboard practice (once you know the chords) compounds into faster composing and ideas you wouldn't reach by clicking notes in one at a time.
   - → [[Bass Design]] — Max Konyi, [Studio One - Basslines for Beginners (Matching Bass to Chord)](https://www.youtube.com/watch?v=ow-H35O63Hs)
 - **Diagnose and fix a bass/loop key mismatch with Tuner + Transpose, not by ear alone**
-  - When a rhythmically-locked bass part still sounds wrong against an existing loop, mute the drums and solo bass + the loop's dominant tonal part together to confirm it's a key clash, not a mix problem
-  - Add Ableton's **[[Tuner]]** device to the loop's track and read the exact note it displays on the phrase's first downbeat (the loop's practical root note), then add Tuner to the bass part to read what note IT is actually hitting
+  - When a rhythmically-locked bass part still sounds wrong against an existing loop, mute the drums and solo bass + the loop's dominant tonal part together to confirm it's a key clash, not a mix problem.
+  - Add Ableton's **[[Tuner]]** device to the loop's track and read the exact note it displays on the phrase's first downbeat (the loop's practical root note), then add Tuner to the bass part to read what note IT is actually hitting.
   - The mismatch between the two readouts is the bug.
   - Retune the bass to the confirmed root using its instrument's **Transpose** knob (see [[Simpler]]) rather than rewriting the part.
   - A quick octave-up jump on one repeated note afterward doubles as an easy fill once the roots are locked.
   - Reinforces the "roots first, by ear" method step above with a concrete, un-guessable Ableton workflow.
   - → [[Tuner]], [[Simpler]] — You Suck at Producing, [How to Drop the Bass](https://www.youtube.com/watch?v=RWWmu8Hw5zU)
 - **Extract a kick's rhythm AND a chord stem's root notes with Ableton's audio-to-MIDI "Convert" tools, to build a matched 808**
-  - Right-click an existing drum stem and **Convert Drums to New MIDI Track** to pull out its rhythm as MIDI (clean up by deleting unneeded hi-hat/snare lanes, boosting kick velocities to max)
+  - Right-click an existing drum stem and **Convert Drums to New MIDI Track** to pull out its rhythm as MIDI (clean up by deleting unneeded hi-hat/snare lanes, boosting kick velocities to max).
   - Paste that pattern onto a Simpler-loaded 808 track so the bass rhythmically locks to the kick without hand-programming it.
-  - Separately, **Convert Harmony to New MIDI Track** on a chords stem (see [[Chord]]/[[Scale]] for the general accuracy caveats) purely to read off each chord's **lowest note = the root**
+  - Separately, **Convert Harmony to New MIDI Track** on a chords stem (see [[Chord]]/[[Scale]] for the general accuracy caveats) purely to read off each chord's **lowest note = the root**.
   - Paste the extracted chord MIDI onto the 808 track as a deactivated reference layer, then manually nudge the 808's actual notes to match each root by eye/ear rather than trusting the raw conversion.
   - → [[Chord]], [[Scale]], [[Bass Design]] — You Suck at Producing, [How to write instrumentals for vocalists with Splice!](https://www.youtube.com/watch?v=NnIgCEn3f08)
 - **808 cleanup after a MIDI conversion: Legato to close gaps, octave-shift out of sub-mud, then Attack/Decay/Sustain for punch**
-  - Short/choppy notes pulled from a drum-to-MIDI conversion can be extended edge-to-edge with the piano roll's **Legato** function instead of manually dragging each note's end
-  - If the pasted pattern reads as an inaudible "wet fart" rumble, shift the whole pattern up an octave or two (Shift+Up Arrow) until it's in an audible/usable register
+  - Short/choppy notes pulled from a drum-to-MIDI conversion can be extended edge-to-edge with the piano roll's **Legato** function instead of manually dragging each note's end.
+  - If the pasted pattern reads as an inaudible "wet fart" rumble, shift the whole pattern up an octave or two (Shift+Up Arrow) until it's in an audible/usable register.
   - Then shape the amp envelope — Sustain down, Decay up, a touch more Attack — for a punchier hit that leaves room for the kick rather than smearing under it.
   - → [[Kick Design]] — You Suck at Producing, [How to write instrumentals for vocalists with Splice!](https://www.youtube.com/watch?v=NnIgCEn3f08)
 - **Start a lo-fi track from an instrument, not a sample loop, for escape-the-4-bar-loop flexibility**
-  - Writing bass/keys as MIDI into a real instrument (rather than looping a sampled riff) means the part can be extended, varied, and rewritten for a B section later without the physical limits of a fixed sample
+  - Writing bass/keys as MIDI into a real instrument (rather than looping a sampled riff) means the part can be extended, varied, and rewritten for a B section later without the physical limits of a fixed sample.
   - The sample-flip approach locks you into whatever bars were captured.
   - On Ableton's own Bass instrument pack specifically: very-low-velocity notes trigger a distinct plucky/harmonic articulation layer — reactivate any deactivated low-velocity notes (select, press **0**) and raise that articulation's level in the instrument to bring out natural-harmonic-like texture most players skip past.
   - → [[Bass Design]] — You Suck at Producing (Underbelly ft. Arbor), [how to turn simple lofi beats into FULL SONGS ft. @prodarbour](https://www.youtube.com/watch?v=VOMJUqx_rm0)
 - **Bass's three simultaneous jobs (rhythm/harmony/melody) make it "the glue" of the band**
-  - Rhythmic because it locks with the kick to form the groove/low end, harmonic because it plays the root of whatever chord is sounding, melodic because it can carry the hook or fill gaps between chords
+  - Rhythmic because it locks with the kick to form the groove/low end, harmonic because it plays the root of whatever chord is sounding, melodic because it can carry the hook or fill gaps between chords.
   - Sitting at the intersection of all three is what makes bass different from a purely rhythmic or purely harmonic instrument.
   - Starter workflow: paste the kick pattern onto the bass track, crop to a 1-bar loop, then edit down rather than writing from a blank clip.
   - → [[Rhythm and Groove]] — You Suck at Producing, [How to Write Funky Disco Basslines like Daft Punk, Dua Lipa, SG Lewis](https://www.youtube.com/watch?v=Fjz3epEjKOU)
 - **Funk vocabulary: syncopate off the kick, then add octave "uppers and downers"**
-  - Switch to a 16th-note grid and deliberately move some bass notes off the kick's strong beats (1, 2, 3, 4) onto the weaker in-between spots
-  - This single move is "the key to making a bassline funky fresh." Layer octave jumps on top (shift some notes up or down an octave) to mimic how a real funk bassist physically moves around the neck
+  - Switch to a 16th-note grid and deliberately move some bass notes off the kick's strong beats (1, 2, 3, 4) onto the weaker in-between spots.
+  - This single move is "the key to making a bassline funky fresh." Layer octave jumps on top (shift some notes up or down an octave) to mimic how a real funk bassist physically moves around the neck.
   - That up/down octave motion is the main source of a disco/funk line's bounce. → You Suck at Producing, [How to Write Funky Disco Basslines like Daft Punk, Dua Lipa, SG Lewis](https://www.youtube.com/watch?v=Fjz3epEjKOU)
 - **Chromatic walk-up/walk-down connects one phrase to the next, regardless of scale**
-  - Instead of jumping straight to a new section's starting note, step chromatically (including out-of-scale passing tones) up or down toward it
+  - Instead of jumping straight to a new section's starting note, step chromatically (including out-of-scale passing tones) up or down toward it.
   - Works as a connective device independent of whatever scale the rest of the line is in.
   - → [[Scale]] — You Suck at Producing, [How to Write Funky Disco Basslines like Daft Punk, Dua Lipa, SG Lewis](https://www.youtube.com/watch?v=Fjz3epEjKOU)
 - **A "no theory required" beginner formula for the same walk-up/walk-down device above: two frets, a named rhythm placement, and a fix-it hack for when it clashes.**
@@ -272,23 +288,24 @@ swept: 2026-07-19
   - Full method → [[Bass Walkup and Walkdown Fills]].
   - → [[Chromatic Bass Lines]], [[Jamerson's Root-Fifth-Octave Exercise]] — BassBuzz, [[Boring Bass Lines Fixed (With 1 Simple Walkup Trick)]]
 - **Match distinct basslines to each arrangement section's energy, anchored on the same tonal center**
-  - Across sections with rising energy, peak energy, a new B-section idea, and a wind-down, write a genuinely new rhythm/register/contour for each rather than reusing the same pattern louder or busier
+  - Across sections with rising energy, peak energy, a new B-section idea, and a wind-down, write a genuinely new rhythm/register/contour for each rather than reusing the same pattern louder or busier.
   - While every line keeps returning to the same root note as "home," which is what keeps four different basslines reading as one coherent song.
   - → [[Arrangement and Song Form]] — You Suck at Producing, [How to Write Funky Disco Basslines like Daft Punk, Dua Lipa, SG Lewis](https://www.youtube.com/watch?v=Fjz3epEjKOU)
 - **Groove from note length/octave motion, slap as its own patch, ghost notes from the chord track, and cross-instrument groove theft**
-  - Start simple, then shorten note lengths and add octave jumps to the root for motion
+  - Start simple, then shorten note lengths and add octave jumps to the root for motion.
   - Slap is a distinct articulation from a plain bass note at the same pitch, worth a dedicated slap preset rather than approximating it.
   - Alt+V reveals ghost notes implied by the chord progression — pull bassline ideas straight from there.
   - Land on the root at the start of each bar as a default, then borrow groove from whatever instrument is already playing it well (piano rhythm, or even the lead melody as a bassline starting point) rather than inventing from scratch.
   - Finish with velocity/timing humanization for feel.
   - → [[Rhythm and Groove]] — Synthet, [how to BASS](https://www.youtube.com/watch?v=FVoDtyZzO8s)
 - **Scale-locked randomizer + cherry-pick, then reinforce with a sine sub**
-  - When stuck for a bassline idea, run a randomizer (scale locked to the song's key) over a MIDI fragment and scan the results for the one usable moment rather than expecting a finished idea
+  - When stuck for a bassline idea, run a randomizer (scale locked to the song's key) over a MIDI fragment and scan the results for the one usable moment rather than expecting a finished idea.
   - Most passes won't work, but it's faster than writing from zero.
   - Once something usable turns up, duplicate it onto a plain sine-wave sub-bass underneath to reinforce the low end.
   - → [[Randomized Rack Design]] — Synthet, [how to randomize a song..](https://www.youtube.com/watch?v=Jn-7yqOFQS8)
 - **The whole method above** — Lophiile, [All About Basslines stream](https://www.youtube.com/watch?v=Tnruvmw_OWc); reinforced by the one-fill-perfect-place move in [Maria Isabel breakdown](https://www.youtube.com/watch?v=RXrF27xqogg), the click+sub two-layer bass in [Paradise breakdown](https://www.youtube.com/watch?v=L968H6x2sBY), and the bass/keys-conversation formula in the [Help Me Devvon interview](https://www.youtube.com/watch?v=-v7NEBcX830).
 - **Write the bass line to be genuinely singable on its own, not just a support part underneath the vocal — a direct lesson credited to writing "bad guy."**
-  - "That's pretty singable, right there — you can sing along to the bass line — which is sort of a lesson I learned from 'bad guy': how fun it is to make an instrumental part that's really hooky, and you can sort of sing it in your own right, as opposed to only thinking of the vocal line as the thing that you'd sing along to." Paired with a pocket mechanism on the same song: the bass sits primarily on the eighth note, locked together with an eighth-note hi-hat pattern (his on-screen name for it: "zipper")
-  - a drum-and-bass lock he frames as the actual source of the groove's pocket.
+  - "That's pretty singable, right there — you can sing along to the bass line — which is sort of a lesson I learned from 'bad guy': how fun it is to make an instrumental part that's really hooky, and you can sort of sing it in your own right, as opposed to only thinking of the vocal line as the thing that you'd sing along to."
+  - Paired with a pocket mechanism on the same song: the bass sits primarily on the eighth note, locked with an eighth-note hi-hat pattern (his on-screen name for it: "zipper")
+  - A drum-and-bass lock he frames as the actual source of the groove's pocket.
   - → [[Pocket and Microtiming]], [[Rhythm and Groove]] — Finneas (Mix with the Masters), [[Creative drum sampling with Finneas]]

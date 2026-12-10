@@ -29,7 +29,9 @@ briefed: backlog
 ### Piano — open/drop-2 voicings for space (~0:20)
 - Start from a standard close-position chord (demoed on G♯m7 in its original voicing), then **close the voicing further first** — stack every note as tight together as possible.
 - **Drop 2:** take the 2nd-highest note of that closed voicing and move it down an octave. Spreads the chord across a wider frequency range, which (1) makes the chord feel bigger/more ambient, and (2) creates separation between the top note and the rest of the stack.
-- **Why it matters musically:** the top note of a voiced chord (the "soprano") is the note the ear tracks as the melody — drop 2 isolates that note more than a close voicing does, so the chord *reads* a melody even when it's just a block chord. → [[Chord Voicings]] (the drop-2 family's full worked shapes/inversions — guitar-fretted there; this is the same voicing principle applied at the piano), [[BED Slot]]
+- **Why it matters musically:** the top note of a voiced chord (the "soprano") is the note the ear tracks as the melody
+  - Drop 2 isolates that note more than a close voicing does, so the chord *reads* a melody even when it's just a block chord.
+  - → [[Chord Voicings]] (the drop-2 family's full worked shapes/inversions — guitar-fretted there; this is the same voicing principle applied at the piano), [[BED Slot]]
 
 ### Piano — the "discordant edge" (detuning without sounding broken) (~1:15)
 - Framed as the trick "most people are flat out scared to do": push a sound toward genuine discord (harsh/jarring by definition) without crossing into actually sounding bad — walking that edge on purpose rather than avoiding it.
@@ -46,12 +48,15 @@ briefed: backlog
 
 ### Drums — auto-slice a self-made loop for a unique bounce (~3:35)
 - Referenced from a James Blake interview: Blake keeps a folder of drum loops from other tracks and re-chops them to the current tempo rather than starting from scratch every time.
-- Recreated with stock tools: build a drum loop from **short, tight, low-sustain sounds** (called out as a real staple of Blake's drum sound), drop it into an auto-slicer (**FL Studio's Fruity Slicer**, "dull auto slicing" mode — Ableton-equivalent path is **Simpler/Sampler's "Slice to New MIDI Track"** already documented on [[Sampling and Sound Selection]]), and slice it automatically rather than on-beat by hand — automatic slicing lands on **less predictable, more unique** chop points than manual onbeat slicing.
+- Recreated with stock tools: build a drum loop from **short, tight, low-sustain sounds** (called out as a real staple of Blake's drum sound), drop it into an auto-slicer (**FL Studio's Fruity Slicer**, "dull auto slicing" mode — Ableton-equivalent path is **Simpler/Sampler's "Slice to New MIDI Track"** already documented on [[Sampling and Sound Selection]]), and slice it automatically rather than on-beat by hand
+  - Automatic slicing lands on **less predictable, more unique** chop points than manual onbeat slicing.
 - Build a new percussion loop by re-triggering/reordering those auto-generated chops, then build the rest of the drum bounce around that new perc pattern. → [[Sampling and Sound Selection]], [[Genre Drum Patterns]]
 
 ### Synths — the "journey" arrangement approach (~4:10)
 - **Foundation is deliberately thin, not rich.** Where "typically people use big, rich sounds," the demo synth is kept very thin and simple — both the bass and the synth key are run in **mono** — specifically to leave more frequency/stereo room for the vocal. → [[BASS Slot]], [[MIDS Slot]]
-- **Stagger new elements in a bar early, each panned to a different side.** Two different synths each enter a bar ahead of their section and are panned to opposite sides — introduces a new frequency range AND opens up stereo width at the same moment, without the new element feeling like it "took you out of the song" (the entry lands just ahead of the downbeat, so it reads as anticipation rather than an interruption). → [[Width and Stereo]], [[Stereo Field]]
+- **Stagger new elements in a bar early, each panned to a different side.** Two different synths each enter a bar ahead of their section and are panned to opposite sides
+  - Introduces a new frequency range AND opens up stereo width at the same moment, without the new element feeling like it "took you out of the song" (the entry lands just ahead of the downbeat, so it reads as anticipation rather than an interruption).
+  - → [[Width and Stereo]], [[Stereo Field]]
 - **Reuse a sound in a new form instead of introducing a new one, for cohesion.**
   - A third section brings in a choir (also a bar early) and turns a basic synth pad into an arpeggiated version of the SAME patch — "it went from pad to up[arp]" — rather than writing a brand-new synth part, on the reasoning that "using the same sound, but in a different form, gives the track so much more cohesion."
   - Attributed as a trick Blake used on "Radio Silence."
@@ -60,7 +65,9 @@ briefed: backlog
 ### Modular synths — "curate, not compose" (~5:45)
 - Quoting Blake from a podcast appearance: a modular synth is "more of a sense of curating something coming in, rather than actually composing like you would the piano" — with a modular rig you're forced to curate what the patch hands you rather than write from a blank page.
 - **Challenge format (not modular-specific — works with any found audio):** go into Splice or your own old files, grab random unrelated audio fragments, and force yourself to build them into whatever you're currently working on rather than reaching for a fresh, purpose-made sound.
-- **Worked example (3 "modular synth" loops sourced this way):** one fragment was chopped, **time-stretched to run longer**, and re-pitched to different notes to build a bassline; the other two fragments were placed on the same mixer channel and **intricately chopped together to compose a new melody** out of unrelated source material ("putting the pieces together"). → [[Sampling and Sound Selection]]
+- **Worked example (3 "modular synth" loops sourced this way):** one fragment was chopped, **time-stretched to run longer**, and re-pitched to different notes to build a bassline
+  - The other two fragments were placed on the same mixer channel and **intricately chopped together to compose a new melody** out of unrelated source material ("putting the pieces together").
+  - → [[Sampling and Sound Selection]]
 
 ## Routed to
 

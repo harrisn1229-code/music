@@ -92,35 +92,41 @@ That's the print → mangle → reprint loop, and it connects directly to the re
   - An earlier, broader overview of the same Simpler warp-mode territory the two entries below cover in Texture-only depth.
   - **Tones mode** is Texture without the flux parameter, but its grain size is **signal-dependent** rather than Texture's static user-set value — the two modes sound distinct on the same source for that reason alone, not just the missing flux.
   - **Beats mode**
-    - Is a different flavor of grain-adjacent processing built on transients/beat-divisions rather than a grain-size knob: its **Preserve** param loops each detected transient in place (or loops against a BPM-relative beat division instead — quarter/8th/16th/32nd, finer = denser/more granular-sounding), its **Loop** param sets the per-segment repeat behavior (Back and Forth *[default]* = play-to-end/reverse-to-a-mid-zero-crossing/forward-again repeating; Forward = same segments, no reverse; Off = play once then silence for any remaining time), and its **Envelope** slider fades each segment's volume (100 = no fade, 0 = near-instant decay)
+    - A different flavour of grain-adjacent processing, built on transients and beat divisions rather than a grain-size knob.
+    - **Preserve:** loops each detected transient in place, or loops against a BPM-relative beat division (quarter/8th/16th/32nd; finer = denser, more granular-sounding).
+    - **Loop:** sets per-segment repeat behaviour.
+      - Back and Forth *(default)*: play to end, reverse to a mid zero-crossing, forward again, repeating.
+      - Forward: same segments, no reverse.
+      - Off: play once, then silence for any remaining time.
+    - **Envelope:** fades each segment's volume (100 = no fade, 0 = near-instant decay).
   - Combining a low Envelope value with a fine beat division produces short, percussive stutters.
-  - **Complex/Complex Pro** sit outside the grain-based family entirely (phase-vocoder-style character, qualitatively different from Texture/Tones/Beats) and pair well with Simpler's pitch envelope
+  - **Complex/Complex Pro** sit outside the grain-based family entirely (phase-vocoder-style character, qualitatively different from Texture/Tones/Beats) and pair well with Simpler's pitch envelope.
   - Complex Pro's extra **Formant**/**Envelope** sliders (normally for transposition-intelligibility) can be pushed for effect instead — see [[Pitch and Formant]].
   - **Re-Pitch mode** is the non-decoupled outlier — it raises/lowers pitch by whatever amount produces the target time-stretch, i.e. old-school locked-together sampler behavior, useful specifically when that character is wanted rather than avoided.
   - → [[Simpler]] (Warp mode ③) — asd (ableton sound design), [Granular Warping Techniques in Simpler](https://www.youtube.com/watch?v=sfIH55dm8NQ)
 - **Region-based slicing at the max 64 regions as a granular-pad seed source, distinct from transient slicing**
-  - Simpler's **Region** slicing algorithm (vs. Transient) divides a sample into equal-length regions
-  - Setting **Regions to its maximum of 64** gives the finest equal-length slicing available, useful for auditioning small fragments of a musical/vocal source for one worth Texture-warping into a pad
+  - Simpler's **Region** slicing algorithm (vs. Transient) divides a sample into equal-length regions.
+  - Setting **Regions to its maximum of 64** gives the finest equal-length slicing available, useful for auditioning small fragments of a musical/vocal source for one worth Texture-warping into a pad.
   - Reverb on top of the stretched result made a real audible difference over the dry version.
   - → [[Simpler]], [[Ambient Texture and Field Recording]] — asd (ableton sound design), [Granular Warping Techniques in Simpler](https://www.youtube.com/watch?v=sfIH55dm8NQ)
 - **Simpler's own Length/Start/Loop/Fade params as a device-native, non-warp-mode route into audio-rate/granular-adjacent looping**
-  - No clip warping needed: load a one-shot into [[Simpler]], enable **Loop**, disable Zero Crossing Snap, set Start = 0 and Loop/Length to 100%, then automate **Length** on a sustained note
+  - No clip warping needed: load a one-shot into [[Simpler]], enable **Loop**, disable Zero Crossing Snap, set Start = 0 and Loop/Length to 100%, then automate **Length** on a sustained note.
   - Because Length is a **percentage of the sample's own length, not a time value**, shrinking it drives the loop continuously into audio-rate territory (heard as pitch/tone, not discrete rhythm).
   - Since it's real audio looping, loop rate is pitch-coupled — **Transpose** modulation is a second lever, smoothed into a glissando via Voices=1 + Glide.
   - The **Start/Loop/Fade** region params interact for granular/textural results distinct from a clean loop, and a **Warp mode** applied afterward severs the pitch/loop-length coupling entirely, mangling content directly instead (the part-3 Texture-mode route below).
   - Scales to a whole kit via [[Drum Rack]]'s copy/map-to-all-siblings workflow, where the same Length-is-relative-to-each-sample-length fact produces genuine polyrhythm across pads from one shared macro.
   - → [[Simpler]], [[Drum Rack]], [[Rhythm and Groove]] — asd (ableton sound design), [EXPONENTIAL RHYTHMS \[2/5\] Sample Looping in Simpler](https://www.youtube.com/watch?v=QRj6sxdimkQ)
 - **Ableton's Texture warp mode as a device-free, clip-level route into granular-style design**
-  - Texture is one of Live's six audio-warp modes
-  - Pushing an audio clip's segment BPM far past the project BPM (drag/type/BPM-doubling button) while set to Texture forces drastic time-stretching, and the mode responds by breaking the clip into grains
+  - Texture is one of Live's six audio-warp modes.
+  - Pushing an audio clip's segment BPM far past the project BPM (drag/type/BPM-doubling button) while set to Texture forces drastic time-stretching, and the mode responds by breaking the clip into grains.
   - **grain size** sets grain length (and therefore the resulting rhythm's rate: audio-rate-short up to long/distinguishable), and **flux** adds random per-grain length jitter (Texture mode's version of spray/jitter — low = subtle variation, high = rhythmic chaos).
   - Both are pitch-dependent, so transposing the clip is itself a rhythm-design lever.
-  - Small grain + high flux = noisy timbre that still preserves the source's transient contour
+  - Small grain + high flux = noisy timbre that still preserves the source's transient contour.
   - Large grain + high flux + pitched-up = smoothed, spread textural drone — the same "grain size is the character control" spectrum this note already documents for Granulator, reached here with zero extra devices, purely through clip warp settings.
   - Also worth trying: reversing the source clip before texture-warping it.
   - → [[Simpler]] (Warp mode ③), [[Ambient Texture and Field Recording]] — asd (ableton sound design), [EXPONENTIAL RHYTHMS \[3/5\] Texture Mode](https://www.youtube.com/watch?v=HTLPQgNkXyc)
 - **Warp-parameter automation lives in the clip's Envelopes tab, not a track automation lane, and it's percentage-based**
-  - Sample-warp parameters (grain size, flux, transpose, etc.) can't be automated from track automation lanes
-  - They're automated per-clip via the sample editor's **Envelopes tab**, and that automation drives a *percentage of the current Audio-tab value*, not an absolute target
+  - Sample-warp parameters (grain size, flux, transpose, etc.) can't be automated from track automation lanes.
+  - They're automated per-clip via the sample editor's **Envelopes tab**, and that automation drives a *percentage of the current Audio-tab value*, not an absolute target.
   - So set grain size/flux to their **maximum** first, then shape the working range down inside the Envelopes tab, to keep full modulation headroom available.
   - → [[Sample Browser and Clips Workflow]] — asd (ableton sound design), [EXPONENTIAL RHYTHMS \[3/5\] Texture Mode](https://www.youtube.com/watch?v=HTLPQgNkXyc)

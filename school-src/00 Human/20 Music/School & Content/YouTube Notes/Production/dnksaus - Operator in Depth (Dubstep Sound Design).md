@@ -36,7 +36,10 @@ briefed: 2026-W31
 - **The LFO as a "5th oscillator"** — Operator's built-in LFO defaults to modulating pitch on all oscillators (vibrato), but can be re-routed to the filter or any other parameter including volume; in **High** mode its rate reaches audio range (Ableton's own description calls it a fifth oscillator), its rate can be key-tracked, and the **Sample & Hold** shape gives glitchy, "computery" noise textures. It can fade in via its own ADSR or sync to tempo. → [[Operator]]
 - **Unlink a delay's left/right sides for Haas-style width — check mono** — running different delay times on the left vs. right channel after a distorted FM bass widens it noticeably, but the result should always be checked in mono since it can fall apart there. → [[Echo]], [[Width and Stereo]]
 - **High/low splitter to protect the sub while processing the highs** — split the signal into a high band and low band, apply distortion/effects only to the high band, and recombine, so processing never touches the clean sub underneath. → [[Multiband Dynamics]], [[SUB Slot]]
-- **Big reverb swells for drop teases and buildups** — click a single note on an FM patch and turn up a big reverb's time (with the filter switched back on) for a huge, held wash — useful for teasing a drop or automating other elements underneath during a buildup; a brighter algorithm (band-pass/OSR-adjacent) reads more "prism," a darker one reads more "hall." Turn off the modulation LFO's re-trigger so it doesn't restart every note. → [[Hybrid Reverb]]
+- **Big reverb swells for drop teases and buildups** — click a single note on an FM patch and turn up a big reverb's time (with the filter switched back on) for a huge, held wash
+  - Useful for teasing a drop or automating other elements underneath during a buildup
+  - A brighter algorithm (band-pass/OSR-adjacent) reads more "prism," a darker one reads more "hall." Turn off the modulation LFO's re-trigger so it doesn't restart every note.
+  - → [[Hybrid Reverb]]
 
 ## Routed to
 

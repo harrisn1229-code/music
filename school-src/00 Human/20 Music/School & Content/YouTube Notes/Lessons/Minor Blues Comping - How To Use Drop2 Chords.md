@@ -20,9 +20,11 @@ briefed: backlog
 ## Synopsis
 
 - Jazz guitarist Jens Larsen works through a full 12-bar minor blues in C minor twice, using **Drop 2 voicings on the top string set** as the fixed vocabulary and varying only *which scale each chord is drawn from*.
-  - The video's real teaching point isn't the voicings themselves (he explicitly skips the "what is Drop 2" explanation, pointing to an earlier series) — it's a **scale-first framework for choosing chord extensions on a minor blues**: attach every chord to a scale first, and the scale tells you what extensions are available and which ones fit together, rather than picking colour tones ad hoc.
+  - The video's real teaching point isn't the voicings themselves (he explicitly skips the "what is Drop 2" explanation, pointing to an earlier series)
+    - It's a **scale-first framework for choosing chord extensions on a minor blues**: attach every chord to a scale first, and the scale tells you what extensions are available and which ones fit together, rather than picking colour tones ad hoc.
   - He runs the identical 12-bar form through two contrasting scale systems — a **melodic minor system** (C minor 6/maj7 tonic sound, giving altered and Lydian-dominant colours on the V chords "for free" because they're modes of the same scale family) and a **Dorian system** (C minor 9/11 tonic sound, i.e. the notes of B♭ major, giving a different, less "inside" set of colours on the same dominants since the tonic scale itself is different).
-  - The most valuable structural insight, repeated multiple times, is that **because the whole chord scale for a section comes from one parent scale, a single physical Drop 2 grip can be slid to a new root and reused note-for-note across chords that are a half step or whole step apart** — the C minor voicing becomes the C7 altered voicing by sliding up a half step, and the A♭7/G7alt voicings reuse the exact same shapes because both are drawn from A♭ melodic minor.
+  - The most valuable structural insight, repeated multiple times, is that **because the whole chord scale for a section comes from one parent scale, a single physical Drop 2 grip can be slid to a new root and reused note-for-note across chords that are a half step or whole step apart**
+    - The C minor voicing becomes the C7 altered voicing by sliding up a half step, and the A♭7/G7alt voicings reuse the exact same shapes because both are drawn from A♭ melodic minor.
   - A short third pass at the end shows the two systems mixed within one chorus rather than used in isolation, plus one small "counter-movement" voicing trick on the final G7.
   - This is a comping/voicing lesson, not a soloing lesson, and it assumes drop-2-shape familiarity already in place.
 

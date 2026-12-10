@@ -56,7 +56,9 @@ The most useful *vocal-editing* stream in the batch: Ian tunes and times a one-t
 
 ## Philosophy — "set the scene / responsible panning"
 
-- **Define the frequency + stereo scene, then blow it open** — keep the high end attenuated and everything **panned ~50%** through the verse; the listener's ear sets its "this is how wide/bright this song is" baseline. In the hook, **introduce higher frequencies and pan to 100%** and it feels huge *because you waited*. → [[Width and Stereo]], [[Depth and Space]], [[Stereo Field]]
+- **Define the frequency + stereo scene, then blow it open** — keep the high end attenuated and everything **panned ~50%** through the verse
+  - The listener's ear sets its "this is how wide/bright this song is" baseline. In the hook, **introduce higher frequencies and pan to 100%** and it feels huge *because you waited*.
+  - → [[Width and Stereo]], [[Depth and Space]], [[Stereo Field]]
 - **Don't "blow your load" up front** — demos with vocals panned 100% L/R from bar one have already spent an important dynamic tool. "#responsible panning." → [[Width and Stereo]]
 - **One take, written weird** — Claudia read the written lines, then freestyled melodies over many takes, spliced into a "Frankenstein" comp. The song was written for fun in ~20 minutes. → [[Arrangement and Song Form]]
 

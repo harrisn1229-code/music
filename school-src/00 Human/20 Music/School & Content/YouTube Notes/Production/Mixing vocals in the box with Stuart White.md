@@ -32,7 +32,9 @@ briefed: backlog
 - **Staged, gradual processing philosophy — many plugins each doing "a little thing," not one drastic move.**
   - "All these things that I do, when I do multiple plugins like this, every little thing is doing a little thing... sometimes I might be doing drastic EQ if I need to, but ultimately, sometimes I just like to do things in little stages and just gradually mold it into the mix."
   - Framed as his default approach, with occasional drastic EQ as the exception rather than the rule. → [[Compression Staging]]
-- **Stated chain goals, named up front before any processing starts: address the recording's proximity effect, add compression "for some energy," de-ess, and add "a little warmth."** A goals-first framing rather than a fixed device order — proximity effect (bass buildup from close mic placement) is simply acknowledged as present in the source, not corrected for; the other three (energy, de-ess, warmth) become the actual processing moves that follow. → [[Vocal Mic Technique]] (proximity effect, already fully documented there — no new content beyond the namedrop here)
+- **Stated chain goals, named up front before any processing starts: address the recording's proximity effect, add compression "for some energy," de-ess, and add "a little warmth."** A goals-first framing rather than a fixed device order — proximity effect (bass buildup from close mic placement) is simply acknowledged as present in the source, not corrected for
+  - The other three (energy, de-ess, warmth) become the actual processing moves that follow.
+  - → [[Vocal Mic Technique]] (proximity effect, already fully documented there — no new content beyond the namedrop here)
 - **An unnamed "warmth" plugin used first/early in the chain, subtle, pushes the vocal forward.**
   - "Starting out, just using this for some warmth... so you feel it? It kind of got forward a little bit, and it gave it a little bit of warmth. It's subtle, but it's nice."
   - No product named on-screen (auto-captions give no usable clue) and no settings given — logged qualitatively.

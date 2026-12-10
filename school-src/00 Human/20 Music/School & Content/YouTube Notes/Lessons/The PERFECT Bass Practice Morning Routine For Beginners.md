@@ -52,7 +52,8 @@ briefed: backlog
 **Routine structure and framing:**
 - **10 minutes/day** is the target dose; **morning** is a consistency recommendation (practice before the day's distractions arrive), not a claim the exercises work differently at other times.
 - Early on, one exercise may fill the whole session; as each becomes comfortable, rotate through all three in one session for a rounded routine.
-- Points to a separate **full 10-minute play-along workout video** (linked in the original video's description, not captured here) for a guided version of all three exercises together, and to a **"5 beginner bass riffs"** video for applying the built technique to real songs — signals the routine is meant as a stepping stone to song-learning, not an end in itself.
+- Points to a separate **full 10-minute play-along workout video** (linked in the original video's description, not captured here) for a guided version of all three exercises together, and to a **"5 beginner bass riffs"** video for applying the built technique to real songs
+  - Signals the routine is meant as a stepping stone to song-learning, not an end in itself.
 - Claimed 30-day outcomes from BassBuzz's own student testers: stronger fingers (including the pinky), more accurate note-hitting, less "flailing and flying fingers," fewer wrong-string hits, and better muting with less unwanted ringing/rumbling.
 
 ## Routed to

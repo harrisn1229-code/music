@@ -105,7 +105,7 @@ Names used across this school: **authentic** (V–I), **plagal** (IV–I), **hal
   - Real all-minor songs collapse to one or two static chords: "505" (Arctic Monkeys), "Get the Party Started" (Pink, one chord), "Run Through the Jungle" (CCR), "Political World" (Dylan).
   - Genres that embrace the stasis: **funk** (groove carries it), **rap** (sample loops), **modal jazz** (1–2 chord key centres) — "So What" (Miles Davis), "Impressions" (Coltrane, purer all-minor) → [[Modal Jazz]].
   - One major chord matters: "The Imperial March" (Williams) is near all-minor except one **E♭ major** resolution — a moment of "opening up."
-  - — David Bennett Music Theory, [[Why are Minor Chord Songs so rare?]]
+  - *Source:* David Bennett Music Theory, [[Why are Minor Chord Songs so rare?]]
 - **The minor plagal cadence (iv → I in a major key; see [[Modal Interchange]]) — why it hits harder than IV → I**
   - **Examples**: "Bohemian Rhapsody" (**A♭m → E♭**, key of E♭, the closing "nothing really matters"), "Nowhere Man" (Beatles, key of E).
   - **Extended form IV → iv → I** (major IV, darkened to minor iv, then home) is the most common real-world pattern: "Wake Me Up When September Ends" (Green Day), "Don't Look Back in Anger" (Oasis), "Show Me Love," "Who Do You Think You Are."
@@ -138,4 +138,7 @@ Names used across this school: **authentic** (V–I), **plagal** (IV–I), **hal
   - Key signature reads **B♭**; the final chord **B♭maj7** confirms the key.
   - Extends the "confirm key from the ending, not the opening" method (from the All The Things You Are video, [[Musical Form]]) to the case where even the ending is ambiguous by ear.
   - → [[Keys]], [[🎵 VICTOR YOUNG - Stella By Starlight]] — Jens Larsen, [[Analyzing a Standard - Stella By Starlight - Functional Harmony in Jazz -  Jazz Guitar Lesson]]
-- **Four cadence types and their "perfect" criteria** — full table above. A cadence is "perfect authentic" or "perfect plagal" only if it meets every criterion; otherwise it's downgraded to imperfect but keeps its type. — Toby W. Rush, [[Music Theory for Musicians and Normal People - Enrichment|Music Theory for Musicians and Normal People]], p.27
+- **Four cadence types and their "perfect" criteria**
+  - Full table above.
+  - A cadence is "perfect authentic" or "perfect plagal" only if it meets every criterion
+  - Otherwise it's downgraded to imperfect but keeps its type. — Toby W. Rush, [[Music Theory for Musicians and Normal People - Enrichment|Music Theory for Musicians and Normal People]], p.27

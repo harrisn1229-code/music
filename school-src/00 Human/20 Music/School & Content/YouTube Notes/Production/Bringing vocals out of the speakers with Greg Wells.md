@@ -57,7 +57,8 @@ briefed: backlog
   - "I think I was guilty of under-mixing vocals for a long time when I was younger, because I was so obsessed with what the hi-hat was doing."
   - Framed as a byproduct of being an instrumentalist himself and genuinely loving the sound of the band, not a technical mistake — a bias worth watching for in anyone who mixes from the instrumental side first. → [[Depth and Space]]
 - **Mix-balance philosophy: vocal and band on "the same stage," explicitly against a Sinatra-style vocal-forward/band-way-back balance.**
-  - "I want the vocal to not be lost, but I want the vocal to not get in the way of the accompaniment either... I want everyone to kind of be on the same stage" — contrasted directly with "a Frank Sinatra record where it's all vocal and Nelson Riddle or Count Basie are way in the background conducting the band."
+  - "I want the vocal to not be lost, but I want the vocal to not get in the way of the accompaniment either... I want everyone to kind of be on the same stage"
+    - Contrasted directly with "a Frank Sinatra record where it's all vocal and Nelson Riddle or Count Basie are way in the background conducting the band."
   - Subtle vocal effects (not fader level) are named as the actual mechanism for achieving vocal presence within that balance — see the doubling/delay/reverb bullets above. → [[Depth and Space]]
 - **A ping-pong, rolled-off delay, doubled up with a second independent mono delay running behind it, purely for a "weird depth perception" effect the listener isn't meant to consciously register.**
   - "The right sort of spatial stuff that you might not even notice in the mix — like a ping-pong kind of rolled-off delay, or sometimes I'll do that with another mono delay behind it, just to add some sort of weird depth perception thing."

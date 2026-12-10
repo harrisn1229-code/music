@@ -20,7 +20,8 @@ briefed: backlog
 ## Synopsis
 
 - loner remakes three beats inspired by three different songs off Travis Scott's *Rodeo* (2015), reverse-engineering Mike Dean's (and Metro Boomin's, and Southside/Sonny Digital's) production choices track by track: the intro ("Pornography"-style guitar-led beat produced by Mike Dean, Metro Boomin, and Sonny Digital), a moodier ambient beat inspired by "Impossible," and a melodic ambient beat inspired by the second half of "Oh My Dis Side."
-  - The throughline across all three is the *Rodeo* sound formula — a dry element (guitar, pad, bass) pushed through a stack of coloration effects (detuning, saturation, tape, distortion) until it's woozy and psychedelic, classic Atlanta trap drum programming laid under it, and Mike Dean-style synth "ear candy" and outro sections layered on top once the main song's job is done.
+  - The throughline across all three is the *Rodeo* sound formula
+    - A dry element (guitar, pad, bass) pushed through a stack of coloration effects (detuning, saturation, tape, distortion) until it's woozy and psychedelic, classic Atlanta trap drum programming laid under it, and Mike Dean-style synth "ear candy" and outro sections layered on top once the main song's job is done.
   - Most valuable here: the specific multi-stage effects chain on the guitar (autotune → tape/cassette → EQ → delay → radiator/trash → half-time automation), the "hybrid" boom-bap/trap drum programming Travis's records use (kick layering, toms doubling as snares), the named Travis Scott two-chord progression (v–VI in a minor scale), and the repeated principle that Mike Dean's outro/ear-candy synth sections deliberately fill the space vocals aren't using.
 
 ## Techniques

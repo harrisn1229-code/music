@@ -18,7 +18,8 @@ tags: [yt-note, music, theory, modes, guitar]
 
 ## Synopsis
 
-- A from-scratch modes lesson built around a genuinely useful framing not stated this explicitly in the vault's existing modes material: modes are taught two different, both-valid ways — a **scalar methodology** (mode = a scale shape starting on a different fretboard position) and a **tonal center methodology** (mode = which note the underlying chord progression makes feel like "home"), and most of the internet's mode confusion comes from mixing the two without saying so.
+- A from-scratch modes lesson built around a genuinely useful framing not stated this explicitly in the vault's existing modes material: modes are taught two different, both-valid ways
+  - A **scalar methodology** (mode = a scale shape starting on a different fretboard position) and a **tonal center methodology** (mode = which note the underlying chord progression makes feel like "home"), and most of the internet's mode confusion comes from mixing the two without saying so.
   - The mechanical scale-building content (major-scale-starting-on-different-degrees, the intervallic-difference table) duplicates ground the vault's [[Diatonic Modes]] page already covers thoroughly — the routing below adds only the net-new framing and the worked audio-demonstration example.
 
 ## Techniques

@@ -96,12 +96,21 @@ Sweep the subs → smooth opto → soothe the low mids → tune tight-ish → br
 - Stated approach throughout: build off the existing mix rather than replace it, keep the producer's engineer's sends/plugins where they already work, and split every vocal onto its own track for individual (not blanket-bus) treatment.
 - Newest-first:
 
-- **Per-track vocal chain, in order: [[Pro-Q 4]] (filtering) → an SSL-style channel EQ (broad, unowned — [[Plugin Wishlist]]) → an SSL-style channel comp's "Z" default preset (very light, barely audible, no EQ — owned stand-in [[Glue Compressor]]) → [[Soothe2]] (Mix 38%, never run a resonance-suppressor plugin at 100% on vocals) → [[Pro-Q 4]] again (~2–2.5 dB broad) → narrow multiband problem-frequency cuts at 2.5–4.5 kHz → [[UAD Teletronix LA-2A]] (Peak Reduction 3–7, Gain to taste) → a subtractive-only multiband EQ + de-esser (McDSP C6, unowned — owned stand-in [[Pro-MB]]) for low/high shelving and problem-frequency notches.**
+- **Per-track vocal chain, in order:**
+  - [[Pro-Q 4]] (filtering).
+  - → an SSL-style channel EQ (broad, unowned; [[Plugin Wishlist]]).
+  - → an SSL-style channel comp's "Z" default preset (very light, barely audible, no EQ; owned stand-in [[Glue Compressor]]).
+  - → [[Soothe2]] (Mix 38%; never run a resonance-suppressor plugin at 100% on vocals).
+  - → [[Pro-Q 4]] again (~2–2.5 dB, broad).
+  - → narrow multiband problem-frequency cuts at 2.5–4.5 kHz.
+  - → [[UAD Teletronix LA-2A]] (Peak Reduction 3–7, Gain to taste).
+  - → a subtractive-only multiband EQ + de-esser (McDSP C6, unowned; owned stand-in [[Pro-MB]]) for low/high shelving and problem-frequency notches.
   - Every vocal performance is on its own track and gets its own version of this chain, tailored — "some need a little bit more compression, some need less compression" — never copy-pasted wholesale.
   - The C6-style stage is deliberately all-subtractive (no boosts); the only boost anywhere in the chain is the small SSL EQ move upstream.
   - → [[Pro-Q 4]], [[Soothe2]], [[UAD Teletronix LA-2A]], [[Pro-MB]], [[Glue Compressor]], [[Compression]], [[Multiband Compression]], [[De-essing]], [[Plugin Wishlist]] — Mix with the Masters, [[Mixing Dua Lipa's vocals with Josh Gudwin]]
 - **A parallel "girth" aux for a fuller/louder vocal revision without raising the fader: duplicate the vocal's master aux, EQ it with a default filter pass (cut a little low and high), hit it with an 1176-style compressor ("smashing" but not fully), and blend the duplicate back in at roughly −33 dB.**
-  - "That's a quick little trick if you need to get a little change in your vocal and you can't figure out what you're doing, just duplicate your aux and put some different plug-ins on there. Filter out frequencies that you don't need, and accentuate those that you do or take out the ones that are bothering you, and hit it with some compression, and turn it up or down to taste." The 1176 stage is captioned as "CLA-76" — mapped to owned [[UAD UA 1176LN]].
+  - "That's a quick little trick if you need to get a little change in your vocal and you can't figure out what you're doing, just duplicate your aux and put some different plug-ins on there. Filter out frequencies that you don't need, and accentuate those that you do or take out the ones that are bothering you, and hit it with some compression, and turn it up or down to taste."
+  - The 1176 stage is captioned as "CLA-76"; mapped to owned [[UAD UA 1176LN]].
   - → [[Pro-Q 4]], [[UAD UA 1176LN]], [[Parallel Processing]] — Mix with the Masters, [[Mixing Dua Lipa's vocals with Josh Gudwin]]
 - **A personal default OPTO compressor recipe for background/other vocal parts: mid Attack, mid Release, ~3.5 dB GR, make-up gain set to roughly three-quarters of the GR amount.**
   - Read as Waves R-Comp (unowned — [[Plugin Wishlist]]); owned-lane stand-in [[UAD Teletronix LA-2A]].

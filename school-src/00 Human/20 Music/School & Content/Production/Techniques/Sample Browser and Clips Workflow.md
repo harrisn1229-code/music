@@ -19,12 +19,12 @@ tags: [technique, ableton, browser, samples, workflow]
 
 ## Saved searches
 - **Preset + custom tags, including key/groove/creator/device-type, grouped your own way**
-  - The improved Live 12 browser ships preset tags to filter and organize by (including **key**, **groove**, who made a sample, and what kind of device it is), plus the ability to make your own tags and your own custom **tag groups** on top of the presets
-  - a much deeper organization system than plain folder sorting for a large personal library.
-  - — dnksaus, [Live 12 has more features than you think...](https://www.youtube.com/watch?v=TwkIhzIqho8)
+  - The improved Live 12 browser ships preset tags to filter and organize by (including **key**, **groove**, who made a sample, and what kind of device it is), plus the ability to make your own tags and your own custom **tag groups** on top of the presets.
+  - A much deeper organization system than plain folder sorting for a large personal library.
+  - *Source:* dnksaus, [Live 12 has more features than you think...](https://www.youtube.com/watch?v=TwkIhzIqho8)
 - **The saved-search "+" button — one click to pin a filtered term to the sidebar**
   - Type a search term (e.g. "water"), press the **+** button next to it, and that exact search appears as a standing shortcut in the sidebar — click it any time to instantly re-run the same filtered search rather than retyping it.
-  - — dnksaus, [Live 12 has more features than you think...](https://www.youtube.com/watch?v=TwkIhzIqho8)
+  - *Source:* dnksaus, [Live 12 has more features than you think...](https://www.youtube.com/watch?v=TwkIhzIqho8)
 - **Filter, then save the search itself.**
   - In the Samples tab, filter by tags (e.g. **One-Shot** + **Hi-Hat** + **Closed Hi-Hat** — auto-detected across your whole library if auto-tagging is on) and click the save-search button to keep that filtered view permanently in the sidebar (name it something findable, like "hi-hat one-shot").
   - Live 12.2 lets you customize the saved search's icon.
@@ -35,12 +35,12 @@ tags: [technique, ableton, browser, samples, workflow]
 - **Filter by "drum clip" and sort by genre** (e.g. trap) for full, ready-made drum *patterns*, not just one-shots — these come with an entire MIDI pattern, and sometimes multiple takes are worth auditioning before one clicks.
 - **Filter by "percussion clip" and sort by "Place"** (region/origin, e.g. Latin percussion) when browsing percussion-specific clip patterns rather than plain one-shot hits.
 - **Drag onto an existing Drum Rack track vs. a blank track — different result.**
-  - Dropping a Clips-tab drum pattern onto a *blank* track brings its own kit along
+  - Dropping a Clips-tab drum pattern onto a *blank* track brings its own kit along.
   - Dropping the same clip onto a track that **already has a Drum Rack loaded** gives you just the MIDI pattern, mapped onto your existing kit — the way to grab a pattern's rhythm without disturbing a kit you've already built.
 
 ## Similar Samples (Live 12)
 - **Find-similar search, browser-wide and inside racks**
-  - Select any sample and press the **Similar Samples** button to surface other files in your whole library the browser judges sonically close to it
+  - Select any sample and press the **Similar Samples** button to surface other files in your whole library the browser judges sonically close to it.
   - Not just a sidebar convenience: the same button (with a **rotate arrow**) appears on every pad of a loaded [[Drum Rack]], so a kick/snare/hat pad can be cycled through library-wide similar matches one press at a time, independent of whatever selector/rotation rig is already built into the rack.
   - Works on **any** kit — one you built, or a stock kit dragged in from the Packs tab (filter **drum clip** to preview ready-made drum MIDI patterns; dropping one onto a blank track brings its own kit along, fully rotatable the same way).
   - **Lock** a pad's sample to exclude it from rotation while cycling everything else (e.g. keep a kick you like, roll the rest).
@@ -57,7 +57,7 @@ tags: [technique, ableton, browser, samples, workflow]
 ## Reusing clips across projects
 - **Pull a clip from an old project's session**
   - (e.g. a saved automation pattern with a distinctive rhythmic/random character) into a new one, take just the useful bars, retranspose the part, and bounce (Command+B) — old sessions are a searchable personal sample/pattern library, not just finished songs.
-  - → [[Committing and Printing]] (the same graveyard-mining move applied specifically to unblocking a stuck, unfinished song — "harvest a part from an abandoned project")
+  - → [[Committing and Printing]] (the same graveyard-mining move applied specifically to unblocking a stuck, unfinished song — "harvest a part from an abandoned project").
 - **Clips get the idea down; slicing/tweaking makes it fit.** The overall philosophy: use clips to sketch fast, then adjust which slices play (or re-slice) to fit the actual arrangement rather than treating the first drag-in as final.
 
 ## See also
@@ -76,6 +76,6 @@ tags: [technique, ableton, browser, samples, workflow]
   - The full mechanics documented above: personal reusable-clips folders, saving a filtered search with a custom icon (Live 12.2), drum-clip/percussion-clip filtering sorted by genre or region, the drag-onto-existing-rack-track MIDI-only behavior, Pitch-to-all-siblings as a MIDI (not audio) transpose, and Sustain/Decay/Random Pan macro-mapping across a whole kit.
   - → [[Drum Rack]], [[Drum Sampler]] — dnksaus, [don't sleep on the CLIPS tab](https://www.youtube.com/watch?v=6CI_iC8fyic)
 - **Index a huge sample library and use star ratings for instant recall (Cubase MediaBay).**
-  - Rather than manually organizing folders, search within selected folders (e.g. "percussion") across the whole indexed library, filter by your own star ratings (e.g. "show me all my rated kicks") to resurface proven favorites fast, and sort by duration to pull the right length on the spot
+  - Rather than manually organizing folders, search within selected folders (e.g. "percussion") across the whole indexed library, filter by your own star ratings (e.g. "show me all my rated kicks") to resurface proven favorites fast, and sort by duration to pull the right length on the spot.
   - Indexed search + personal ratings beats manual folder-diving at scale (~1.5 TB in his case).
   - → [[Sampling and Sound Selection]] — Ian Kirkpatrick (Sol State), [Music Production Q&A with Dua Lipa producer Ian Kirkpatrick](https://www.youtube.com/watch?v=jELfbaiWEG4)

@@ -18,7 +18,8 @@ tags: [yt-note, music, production, synclavier, fm-synthesis, film-scoring, histo
 
 ## Synopsis
 
-- The origin story of Marinelli's film-scoring career: in 1981, at ~20 years old, he and Brian Banks were brought in by composer Arthur B. Rubinstein to create Synclavier FM "sketch" tracks for the film *Blue Thunder* — one of the first documented uses of digital synthesis on an orchestral Hollywood score (covered at the time by The Hollywood Reporter and Variety), and a genuinely contentious one among orchestral musicians.
+- The origin story of Marinelli's film-scoring career: in 1981, at ~20 years old, he and Brian Banks were brought in by composer Arthur B. Rubinstein to create Synclavier FM "sketch" tracks for the film *Blue Thunder*
+  - One of the first documented uses of digital synthesis on an orchestral Hollywood score (covered at the time by The Hollywood Reporter and Variety), and a genuinely contentious one among orchestral musicians.
   - Covers the actual sketch-to-orchestra workflow, a Roland System 100 filter/flanger/phase-shifter processing chain automated live to follow the written orchestral score's dynamics, and a clear conceptual framing of FM (additive) vs. analog (subtractive) synthesis as complementary rather than competing approaches.
 
 ## Techniques

@@ -28,12 +28,12 @@ swept: 2026-07-19
 ## From videos
 
 - **Centering the loudest/most-important elements can beat spreading them, when the source was never designed for stereo — plus a caution that repositioning a buried element makes it read as newly added.**
-  - Giles Martin's remix philosophy for the Beatles catalogue: because these records were engineered and creatively decided for mono (stereo was barely a format in 1965 UK, and the familiar hard-left/hard-right Beatles stereo mixes were Capitol Records' American commercial afterthought, not the band's intent), his own remixing rule is to put **drums and lead vocal in the center**
+  - Giles Martin's remix philosophy for the Beatles catalogue: because these records were engineered and creatively decided for mono (stereo was barely a format in 1965 UK, and the familiar hard-left/hard-right Beatles stereo mixes were Capitol Records' American commercial afterthought, not the band's intent), his own remixing rule is to put **drums and lead vocal in the center**.
   - "respecting the mono" — and spread only the surrounding instruments to the sides, rather than the old hard-panned split.
   - Two stated reasons: (1) power — "if you want more power from something like a drum kit, it coming out of two speakers as opposed to one is a better option"
   - (2) headphones — most listening today is on headphones, where a hard-panned mono-era mix (a whole instrument jammed in one ear) reads as distracting/dated rather than characterful.
   - Separately, a direct confirmation of this note's own panning-reads-as-loudness principle from the opposite direction: demixing recovered isolated finger-snaps buried in a backing-vocal track on "Here, There and Everywhere"
-  - Once given their own channel and repositioned, listeners (Giles included) perceived them as "new," despite being present in the original mix all along
+  - Once given their own channel and repositioned, listeners (Giles included) perceived them as "new," despite being present in the original mix all along.
   - **panning something far left or right makes it read as louder even at unchanged gain**, worth remembering whenever a newly-separated/isolated element gets a wider pan than it had buried in a stem.
   - → [[Depth and Space]], [[Masking and Carving]] — Tape Notes (Giles Martin), [[TN 190 The Beatles (Giles Martin) - Full Video Episode]]
 - **Keep an arrangement dead-center/mono through a verse, then hard-pan a specific layer wide for a short, deliberately jarring contrast moment before returning to mono.**
@@ -45,13 +45,13 @@ swept: 2026-07-19
   - A general technique worth trying whenever a patch/bus feels flat in stereo despite already having reverb/delay on it: two different mono treatments, panned apart, instead of one wide stereo treatment. → Anthony Marinelli Music (feat. Stephan Schmidt & Tim Sund), [[Hands-On FM Synthesis Companion - Tim Sund's C15 Patches]]
 - **The foundational mid-side mechanism, spelled out explicitly for the first time here, plus three techniques this note hasn't covered yet: mid-side compression widening, mid-side expansion/saturation isolation, and a new EQ target.**
   - Mechanism: duplicate a signal to both channels, then phase-invert one copy — an identical signal reads centered (0°), phase-inverting one copy spreads it to the full 180° field, the same underlying phase-cancellation principle behind this note's existing delay-based widening entries above.
-  - **Mid-side compression:** compress mid/side as separate channels and the mid
+  - **Mid-side compression:** compress mid/side as separate channels and the mid.
   - Which usually carries more signal energy — gets hit with more gain reduction automatically, so the master ends up with a relatively quieter mid and louder side (more width) as a side effect of ordinary compression.
   - **Mid-side expansion/saturation:** same isolate-one-image logic applied to expansion and saturation, e.g. saturating only the side image adds width/character without coloring the mono-compatible mid core.
   - **New EQ target: ~700 Hz on the side image carries a lot of guitar body** — boost it there to make guitars read bigger/wider, filling a guitar-specific gap alongside this note's existing 7 kHz side-shelf and 80 Hz/2–2.5 kHz mid/side vocal-and-low-end recipes.
   - → [[Phase Alignment]], [[Compression]], [[Saturation and Distortion]], [[EQ]] — Sage Audio, [What is Mid Side Processing?](https://www.youtube.com/watch?v=z2zGgchC3bM)
 - **An unintended-Haas-effect caution specific to per-channel EQ.**
-  - Zero-latency EQ applied to only one side of an otherwise-identical hard-panned stereo pair (e.g. a doubled guitar, hard left/right) shifts that channel's phase relative to the other
+  - Zero-latency EQ applied to only one side of an otherwise-identical hard-panned stereo pair (e.g. a doubled guitar, hard left/right) shifts that channel's phase relative to the other.
   - Effectively a slight delay — which can trigger the precedence effect and pull the perceived image toward the unprocessed side.
   - Full mechanism (FFT/Nyquist, why minimum-phase EQ shifts phase at all) on [[Phase Alignment]].
   - → [[Phase Alignment]], [[EQ]] — Sage Audio, [How EQ Changes Phase](https://www.youtube.com/watch?v=2_v4VrPkzec)
@@ -60,28 +60,28 @@ swept: 2026-07-19
   - Reaching the outer zones needs delay-based phase cancellation instead.
   - Width = position within the field; depth = amplitude + temporal processing (reverb/delay), a genuinely separate axis.
   - Delay-based panning mimics real inter-aural time difference: delay just the right channel and the source reads as coming from the left (left ear hears it first), and vice versa.
-  - **Spectral panning** does the equivalent with frequency instead of time: attenuate just one channel's HIGH frequencies (mimicking how a real head shadows highs on the way to the far ear) for another naturally-directional cue
+  - **Spectral panning** does the equivalent with frequency instead of time: attenuate just one channel's HIGH frequencies (mimicking how a real head shadows highs on the way to the far ear) for another naturally-directional cue.
   - Combine both with traditional panning for placement anywhere across the full 180°.
   - Mastering-stage width control should stay mostly mid/side gain balance, NOT delay-based widening — delaying whole instrument groups risks severe phase issues, over-widening costs a master its impact, and heavy 180°-field content translates poorly to mono.
-  - **More widening is not better at the mastering stage.**
+  - **More widening is not better at the mastering stage.**.
   - → [[Depth and Space]], [[Referencing and Translation]] — Sage Audio, [What is Stereo Imaging?](https://www.youtube.com/watch?v=h1aNrMEi5XA)
 - **Four delay-based widening methods, from subtle to maximal, all working via phase cancellation between near-identical signals.**
   - (1) Sample delay on just one channel (L or R) — alters L/R phase relationship directly.
   - (2) Mid/side EQ boosting the side channel — similar widening via a different mechanism.
   - (3) Full hard-panned duplicate-and-invert: duplicate a mono signal, phase-invert one copy (confirm true inversion — summed, they should produce silence), pan hard L/R — takes a mono signal from dead-center to the full 180° field.
-  - (4) Directional placement via SHORT delay (up to ~35 ms) on one channel only
+  - (4) Directional placement via SHORT delay (up to ~35 ms) on one channel only.
   - Delaying the right channel makes the left ear hear it first, so the brain perceives the source as coming from the left (Haas-effect-style), distinct from the symmetric-widening methods above since it shifts apparent SOURCE DIRECTION rather than just spreading width.
   - → [[Phase Alignment]], [[Delay]] — Sage Audio, [How to Create Depth and Width with Reverb and Delay](https://www.youtube.com/watch?v=XGSytDiGJl0)
 - **Side-image compression + makeup gain — the INVERSE of compressing the mid image to widen by contrast, and a dense, detailed side image most mixes never try.**
   - With a mid/side compressor UNLINKED for independent processing, lower the threshold on the **side** image only until roughly **1–2 dB of attenuation** (more on an instrument bus than the mix bus) — this narrows/centers the image on its own.
-  - The payoff is adding MAKEUP GAIN back to the compressed side image: since compressing then amplifying reduces dynamic range and boosts every quieter part of the signal, the result is a dense, detailed side image
+  - The payoff is adding MAKEUP GAIN back to the compressed side image: since compressing then amplifying reduces dynamic range and boosts every quieter part of the signal, the result is a dense, detailed side image.
   - An aspect of a mix that rarely gets compressed, and often what's actually missing.
   - Demoed on a drum bus and the full mix bus.
   - Distinct from this page's existing mid-image-compression-for-width entries (which attenuate the CENTER so the sides read louder by comparison) — here the side itself is directly compressed and pushed.
   - → [[Compression]] — Sage Audio, [Mix Polishing: Advanced Techniques to Finalize Your Mix](https://www.youtube.com/watch?v=7AfSb6uMJhs)
 - **Decorrelated stereo highs generate worse lossy-codec (MP3/AAC) artifacts than correlated ones — a real cost of aggressive high-frequency stereo widening.**
   - Lossy encoding relies heavily on attenuating high frequencies to shrink file size.
-  - When high-frequency artifacts land identically on left and right (correlated), other high-energy centered content masks them
+  - When high-frequency artifacts land identically on left and right (correlated), other high-energy centered content masks them.
   - When they land only on the SIDE image (decorrelated — e.g. after a stereo expander widens the highs), there's much less to mask them, and the side image's own spatial/directional cues make the artifacts stand out more.
   - Stereo expansion is fine within reason, but the more high frequencies get decorrelated, the more aggressive lossy-encoding artifacts become on release — worth checking a widened master against an MP3/streaming bounce, not just the WAV.
   - → [[Mix Handoff]] — Sage Audio, [5 Advanced Compression Techniques (Simple to Complex)](https://www.youtube.com/watch?v=V1lZaf8NWd0)
@@ -98,8 +98,8 @@ swept: 2026-07-19
   - **Practical use: apply distinct localization cues (not just pan position) to deliberately separate two similar-sounding layers** — e.g. two guitars playing the same melody an octave apart, which would otherwise read as one grouped source (see [[Artificial Double Tracking (ADT)]] for why).
   - → [[Depth and Space]], [[Artificial Double Tracking (ADT)]] — Sage Audio, [Psychoacoustics: The Least Talked About, Most Important Part of Music Production Pt.1](https://www.youtube.com/watch?v=SZ_2yIPp4g4)
 - **A dedicated pair of H3000 harmonizers on a guitar solo, split into two different jobs: one purely for a micro pitch-shift widener (±4 cents L/R), the other running a subtle custom flange for character.**
-  - Chris Lord-Alge: "we have our two H3000s — one set up for micro pitch shift... four cents up on each side, as a widener... and also we use this program called Death Flange, subtly, to add a supernatural guitar solo effect." Direct real-hardware confirmation of the "H3000 micro-pitch trick" this vault's own [[Width Send]]/[[MicroShift]] chain already emulates
-  - The widener half maps straight onto that owned lane
+  - Chris Lord-Alge: "we have our two H3000s — one set up for micro pitch shift... four cents up on each side, as a widener... and also we use this program called Death Flange, subtly, to add a supernatural guitar solo effect." Direct real-hardware confirmation of the "H3000 micro-pitch trick" this vault's own [[Width Send]]/[[MicroShift]] chain already emulates.
+  - The widener half maps straight onto that owned lane.
   - The flange half is a separate character move, not part of the width job.
   - → [[MicroShift]], [[Width Send]], [[Modulation]] (effect) — Mix with the Masters (Chris Lord-Alge), [[Mixing Muse Guitars - Chris Lord-Alge]]
 - **Pan as the primary source of "air," used deliberately in the middle of the field rather than pushed to the extremes.**
@@ -116,27 +116,33 @@ swept: 2026-07-19
   - Rafa Sardina: "my power compression, going through my LA-2As, is really giving me that extra dimensional element in the stereo field — it's actually widening the stereo field a tiny bit." Because it also affects the center image, kick/snare/vocal levels needed re-checking afterward.
   - → [[Parallel Processing]], [[Compression Staging]] — Mix with the Masters (Rafa Sardina), [[Rafa Sardina's mixing workflow]]
 - **Width automated by song section on a real record: a mono/narrower demo acoustic guitar runs verse-through-first-pre-chorus, then the recording switches to a deliberately WIDER re-tracked acoustic guitar from the pre-chorus onward — a binaural head supplying the added width.**
-  - Paul Epworth, Adele's "Rolling in the Deep": "we've got the original... acoustic from the Logic demo on the front up to the first pre-chorus, and from then on it switches to... a new acoustic performance which we recorded to make it a bit wider... this nice change of width of image." Muting the close mic on the wide take "scoops a lot of room-y-ness out," confirming the binaural signal carries most of the width, with the close mic filling in detail.
+  - Paul Epworth, Adele's "Rolling in the Deep": "we've got the original... acoustic from the Logic demo on the front up to the first pre-chorus, and from then on it switches to... a new acoustic performance which we recorded to make it a bit wider... this nice change of width of image."
+  - Muting the close mic on the wide take "scoops a lot of room-y-ness out."
+  - That confirms the binaural signal carries most of the width, with the close mic filling in detail.
   - A binaural head was also used to capture the whole drum kit's stereo image earlier in the same session.
   - Concrete real-record confirmation of this page's own "width is relative... automate width per section" rule — narrower verse, wider chorus-arrival.
   - → [[1 Acoustic Guitar Track|Acoustic Guitar Track]], [[Drum Mic Technique]], [[Arrangement and Song Form]] — Mix with the Masters (Paul Epworth), [[Paul Epworth opens up the session for Adele's "Rolling In The Deep"]]
 - **Run compression UNLINKED (dual-mono, independent L/R detectors) as a corrective fix for a right-heavy recorded guitar signal — the compressor engages more on the loud side and evens the channels out, instead of the usual linked-stereo default reacting equally on both.**
-  - "So hitting it with mono, which means you know, the left and right channel operate with their own brand through this threshold, and this was a right-heavy signal, so I'm hitting the right side with a little more compression, this is evening them out ever so slightly." A reusable move any time a stereo source is imbalanced left-to-right: switch the compressor to unlinked/dual-mono rather than manually gain-riding one channel.
+  - "So hitting it with mono, which means you know, the left and right channel operate with their own brand through this threshold, and this was a right-heavy signal, so I'm hitting the right side with a little more compression, this is evening them out ever so slightly."
+  - Reusable any time a stereo source is imbalanced left to right: switch the compressor to unlinked/dual-mono rather than manually gain-riding one channel.
   - Separately, light kick-sidechain compression was used on a piano specifically to pull certain frequencies more toward mono during kick hits, rather than the usual ducking-for-volume job — see [[Sidechaining]].
   - → [[Compression]], [[Sidechaining]], [[1 Electric Guitar DI Track]] — Mix with the Masters (Josh Gudwin), [[Mixing Dua Lipa's vocals with Josh Gudwin]]
 - **Check mono compatibility WHILE tracking a stack, not just at the mix stage — pan the first take hard the instant it's recorded and listen for tightness in mono before anything else.**
-  - Kuk Harrell: "I'll start panning left and right away so I can tell if it's tight in mono — it's definitely there, so it's so tight." The wide image only comes after the mono check confirms the take is genuinely tight to the lead
-  - a tracking-stage version of this page's own "mono-check everything" rule (above), catching looseness before it ever gets buried under a wide pan.
+  - Kuk Harrell: "I'll start panning left and right away so I can tell if it's tight in mono — it's definitely there, so it's so tight." The wide image only comes after the mono check confirms the take is genuinely tight to the lead.
+  - A tracking-stage version of this page's own "mono-check everything" rule (above), catching looseness before it ever gets buried under a wide pan.
   - → [[1 Double Vocal Track]], [[Latency-Free Tracking]] — Kuk Harrell (Mix with the Masters), [[Creating vocal stacks with Kuk Harrell]]
 - **A per-source panner repurposed as a position-in-the-room control inside a shared convolution space — width, off-center placement, and even rotation are all independently controllable per instrument within one shared acoustic image.**
-  - Inside Vienna MIR Pro (a scoring-stage convolution engine), "your panner is not a panner for your left and right image — your panner is now a panner for the left and right of the image that's in this particular shell." On a violin section: concert master panned to the center of his own placement, second violinist panned mostly right
+  - Inside Vienna MIR Pro (a scoring-stage convolution engine), "your panner is not a panner for your left and right image — your panner is now a panner for the left and right of the image that's in this particular shell." On a violin section: concert master panned to the center of his own placement, second violinist panned mostly right.
   - Different desks positioned at different spots inside one shared room rather than one wide stereo bus.
   - Each source's width can also be pushed narrow or wide independently, and can be **rotated**, which changes its implied mic distance and therefore brightness (farther-rotated = less high end) — a distance/brightness control disguised as an orientation control.
   - Owned-lane equivalent: pan/width each source *before* a shared [[Hybrid Reverb]] send loaded with one impulse response, rather than after, so each source's position inside the shared space stays independently adjustable.
   - → [[Depth and Space]], [[Hybrid Reverb]], [[Reverb]] (effect) — Alan Meyerson (Mix with the Masters), [[Using reverb to create space with Alan Meyerson]]
 - **A drum-bus M/S pocket-carve for the vocal, plus a matched cut-center/boost-sides recovery move at the same frequency — distinct from every M/S entry below, none of which target "clearing space for the vocal" via a center-image dip on a NON-vocal bus.**
-  - Framed as a mastering technique newly accessible to mixers: "you can EQ the center alone and find pockets for other instruments… nine times out of ten I'm using it to sit a place for my vocal." Applied to a drum bus (not the vocal itself): dip the bus's **center/mid image** where it's carrying excess weight (the drums live mostly in the mid image once the low end is centered — see the Mono Maker entry just below), opening literal room for the vocal to sit there instead.
-  - Paired with a recovery move: cut a frequency in the center image, then boost that **exact same frequency** on the **side/outside** image
+  - Framed as a mastering technique newly accessible to mixers: "you can EQ the center alone and find pockets for other instruments… nine times out of ten I'm using it to sit a place for my vocal."
+  - Applied to a drum bus, not the vocal itself.
+    - Dip the bus's **centre/mid image** where it carries excess weight (drums live mostly in the mid image once the low end is centred; see the Mono Maker entry just below).
+    - That opens room for the vocal to sit there.
+  - Paired with a recovery move: cut a frequency in the center image, then boost that **exact same frequency** on the **side/outside** image.
   - "you didn't lose the excitement because you added it back on the outside, away from the vocal"
   - Demoed at **~112 Hz**, extremely light ("kissed it, barely feel it").
   - → [[Pro-Q 4]], [[Masking and Carving]], [[3 Drums Bus|Drums Bus]] — Jaycen Joshua (Mix with the Masters), [Jaycen Joshua's drum bus](https://www.youtube.com/watch?v=LY-vU5MwBvs)
@@ -145,7 +151,7 @@ swept: 2026-07-19
   - Matches [[Ozone 9 Imager]]'s own Mono Maker/Band Width crossover control directly.
   - → [[Ozone 9 Imager]], [[3 Drums Bus|Drums Bus]] — Jaycen Joshua (Mix with the Masters), [Jaycen Joshua's drum bus](https://www.youtube.com/watch?v=LY-vU5MwBvs)
 - **Spreading a mid-heavy element wide is what stops it competing with the vocal for the same frequencies — width used as a masking fix, not just an aesthetic one.**
-  - Describing an unnamed stereo-widening/exciter effect (auto-captioned "tesla" — likely mis-transcribed, no confident product match, compared directly to a vintage **SRS**-style enhancer: lifts low-mids, adds a soft "dullness"/warmth, see [[Plugin Wishlist]]) applied to a keyboard part sharing frequency space with the vocal: before widening it reads as "overloaded" ("there's something my brain is taking in the vocal and the other stuff that's in the center")
+  - Describing an unnamed stereo-widening/exciter effect (auto-captioned "tesla" — likely mis-transcribed, no confident product match, compared directly to a vintage **SRS**-style enhancer: lifts low-mids, adds a soft "dullness"/warmth, see [[Plugin Wishlist]]) applied to a keyboard part sharing frequency space with the vocal: before widening it reads as "overloaded" ("there's something my brain is taking in the vocal and the other stuff that's in the center").
   - The moment it's spread wide, "my brain sees that apart from the vocal and everything else — it becomes like it's out, it's here, framing the vocal, not competing with it at all... that's pretty major to me in the mix." Named directly "the winner in the intelligibility contest" for exactly that reason.
   - The same effect is reapplied later to a guitar "energy ramp" element for the identical result — "really puts it out to the sides... soft and warm sounding" — confirming this is a general spreading/de-masking move, not a synth-specific trick.
   - *(qualitative — no width % or plugin confirmed, auto-caption transcript)*
@@ -163,25 +169,25 @@ swept: 2026-07-19
   - Width added at the arrangement level via one moving element rather than a wide processing chain across the whole kit.
   - → [[Modulation]], [[Sound Selection Guide]], [[Brent Faiyaz Ambient Synth Chain]] — loner, [how to make ambient synth beats for brent faiyaz (r&b music theory trick!?)](https://www.youtube.com/watch?v=ugup5iVzGYY)
 - **Force a stereo sampled instrument almost fully into mono, then pan it hard to one side, specifically to carve it its own pocket rather than let it fill the whole stereo field.**
-  - A free Pianobook violin bank playing a simple counter-melody was read as "filling too much space" while stereo, so it was collapsed almost to mono and panned hard right
+  - A free Pianobook violin bank playing a simple counter-melody was read as "filling too much space" while stereo, so it was collapsed almost to mono and panned hard right.
   - "I wanted to have its own little pocket." A clean, minimal move for any wide-by-default sampled instrument competing with other melodic layers for room.
   - → [[Kontakt 7]], [[Melody Writing]], [[Frank Ocean Chill Ambient Chain]] — loner, [how to make chill ambient beats for frank ocean (sad/melodic chord technique)](https://www.youtube.com/watch?v=whI75NJcom8)
 - **"Fill both sides with different things" — the headline closing lesson from a dedicated study of 60s/70s psych-rock panning.**
-  - Stated directly as the video's #1 takeaway from studying the era: dramatic hard-panning of individual instruments to opposite sides, not stereo-widening any one of them, is what makes a mix feel full
+  - Stated directly as the video's #1 takeaway from studying the era: dramatic hard-panning of individual instruments to opposite sides, not stereo-widening any one of them, is what makes a mix feel full.
   - "as long as you fill both sides with different things it creates a full mix." Demonstrated concretely on a from-scratch recreation: guitar hard-panned right and collapsed almost to mono, flute hard-panned left and collapsed almost to mono
   - Same width-collapse-plus-hard-pan move applied to two different instruments on opposite sides rather than either one widened in place.
   - → [[EQ]], [[Beatles Psych-Rock Sample Chain]], [[60s - Beatles]] — loner, [these 1960's production secrets will change the way you make samples!?](https://www.youtube.com/watch?v=Ngz_fZraTP4)
 - **Mono synth chords panned hard right, piano panned hard left, as the whole stereo picture for a chord/melody pairing.**
-  - For a "Seek and Destroy"-inspired darker beat, one harmonic part (synth chords) is deliberately kept mono and thrown to one side while a second part (piano) occupies the other
-  - a cheap way to fit two harmonic layers without them fighting for the same center-stage space, rather than centering both.
+  - For a "Seek and Destroy"-inspired darker beat, one harmonic part (synth chords) is deliberately kept mono and thrown to one side while a second part (piano) occupies the other.
+  - A cheap way to fit two harmonic layers without them fighting for the same center-stage space, rather than centering both.
   - *(general starting point — no exact pan values given)*
   - → [[PanMan]] — loner, [the secrets behind sza's 'sos' production!?](https://www.youtube.com/watch?v=qbkFwpExtVQ)
 - **Mono + individual panning as a layer-count multiplier: narrow each texture layer to mono, then pan it to its own spot, so many layers fit without crowding.**
-  - On Dez Wright's "7 a.m. on Bridal Path," multiple synth texture/accent layers stacked over a chord progression are each set to mono and given their own pan position rather than staying full-stereo
-  - a mono-plus-pan layer reads as narrower and more separated, which is what lets a dense stack coexist instead of every layer washing across the full stereo field and masking the others.
+  - On Dez Wright's "7 a.m. on Bridal Path," multiple synth texture/accent layers stacked over a chord progression are each set to mono and given their own pan position rather than staying full-stereo.
+  - A mono-plus-pan layer reads as narrower and more separated, which is what lets a dense stack coexist instead of every layer washing across the full stereo field and masking the others.
   - → [[Layering and Stacking]] — loner, [dez wright's synth secrets will elevate your melodies!?](https://www.youtube.com/watch?v=_8vOz54DTiY)
 - **Stagger new synth entrances a bar early AND pan them to opposite sides, so the new frequency content and the new width arrive at the same moment rather than as two separate reveals.**
-  - Building an arrangement as a "journey": when a new synth part enters, bring it in **one bar ahead of its actual section** and hard-pan it to one side (a second new synth entering later goes to the opposite side)
+  - Building an arrangement as a "journey": when a new synth part enters, bring it in **one bar ahead of its actual section** and hard-pan it to one side (a second new synth entering later goes to the opposite side).
   - Landing the entrance ahead of the downbeat reads as anticipation rather than an interruption, and pairing the entrance with a pan move means the listener registers a widening stereo field and a new frequency range in the same instant instead of noticing two separate changes.
   - Sits on top of a deliberately **thin, mono** synth/bass foundation (see [[1 Synth Bed Track]] / [[1 Synth Lead Track]]) specifically so there's real headroom in both frequency and stereo space for the new elements to open into.
   - → [[Stereo Field]], [[Arrangement and Song Form]] — loner, [James Blake's production tricks are GAMECHANGING!?](https://www.youtube.com/watch?v=9FX7p23hSlc)
@@ -191,29 +197,29 @@ swept: 2026-07-19
   - → [[Grain Delay]], [[Stereo Field]] — asd, [ableton sound design | GRAIN DELAY [2/2] Applications](https://www.youtube.com/watch?v=xUpbxrxkJiQ)
 - **Too-centered has its own failure mode, not just too-wide: a master that's too centered reads closed-in and lacking a natural sense of space.**
   - This note's existing "rules that keep width safe" section above is mostly written from the too-wide side (mono-check, keep the low end mono, width is relative) — worth stating the opposite failure explicitly too.
-  - Mechanism recap from the source: identical L/R signal reads centered, differing L/R signal creates the perception of width
+  - Mechanism recap from the source: identical L/R signal reads centered, differing L/R signal creates the perception of width.
   - Mastering typically shapes this with mid-side EQ/compression/saturation and stereo imagers (which also layer in psychoacoustic width tricks on top of straight M/S routing).
   - Also a genre/context caution worth pairing with the club-mono convention already logged in [[Referencing and Translation]]: wanting a wide stereo image on an EDM track headed for clubs (often multispeaker mono playback) is worth reconsidering before committing to it, since the venue caps how much of that width actually translates.
   - → [[Critical Listening for Mastering]], [[Depth and Space]], [[Referencing and Translation]] — Sage Audio, [Before You Master Music, Watch This](https://www.youtube.com/watch?v=tEqcGkgHgqc)
 - **Dynamic (rather than static) stereo widening: an expanding shelf on the side image that only triggers with high-frequency content, plus a mid-vs-side dynamic-power distinction.**
-  - Shelf on the **side image**, ~**7 kHz and up**, range ~**2 dB**, threshold lowered/automatic until the band audibly triggers and expands
+  - Shelf on the **side image**, ~**7 kHz and up**, range ~**2 dB**, threshold lowered/automatic until the band audibly triggers and expands.
   - Because it's dynamic, the widening isn't constant, it tracks how much high-frequency instrumentation is actually present, reading as a musical effect rather than a flat width bump.
-  - Distinct companion technique on the same source: a **dynamic band on the mid frequencies** for power/impact reads completely differently depending on which image it's placed on — mid image → drums/vocal read more dynamic/impressive
+  - Distinct companion technique on the same source: a **dynamic band on the mid frequencies** for power/impact reads completely differently depending on which image it's placed on — mid image → drums/vocal read more dynamic/impressive.
   - Side image → guitar body and temporal processing (reverb) read more dynamic — worth balancing both rather than defaulting to one.
   - → [[Pro-Q 4]], [[EQ]], [[Masking and Carving]] — Sage Audio, [How to Use Dynamic Eq During Mastering](https://www.youtube.com/watch?v=tvuBplNrYMs)
 - **A matched-boost/matched-attenuate mid/side EQ width recipe — distinct from this note's existing mid/side EQ entry below, which pairs a side HPF + mid boost with no matching side attenuation.**
   - Boost the **mid** image at **~80 Hz** (kick) and **~2 kHz** (vocal), then **attenuate the side image at those same two frequencies** to reduce phase cancellation between the mid and side content — a matched-pair move rather than boosting the sides alone.
-  - Separately: a **high shelf on the side image** widens perceived top end "more times than not." Framed as a common, safe mastering practice for width without introducing unwanted phase changes
+  - Separately: a **high shelf on the side image** widens perceived top end "more times than not." Framed as a common, safe mastering practice for width without introducing unwanted phase changes.
   - The source channel points to its own earlier dedicated stereo-width video for more depth (not yet in this vault).
   - → [[EQ]], [[Master Chain]] — Sage Audio, [How to EQ Your Master](https://www.youtube.com/watch?v=GF-XMVa3lW8)
 - **A mid-side limiter as a stereo-expansion tool: attenuate the mid image more than the side, at the master's very last stage.**
   - A limiter-specific variant of the mid-image-*compression* width trick below (attenuating the center makes the sides read louder by comparison) — here it's the mastering limiter itself doing the attenuating, not a dedicated mid/side bus compressor upstream of it.
-  - Named alongside channel-unlinking (see the dual-mono/Channel Link entries on [[Pro-L 2]], [[Limiting]], [[Master Chain]]) as the other of two ways to get stereo expansion from a limiter
+  - Named alongside channel-unlinking (see the dual-mono/Channel Link entries on [[Pro-L 2]], [[Limiting]], [[Master Chain]]) as the other of two ways to get stereo expansion from a limiter.
   - Unlinking won't widen every master, but can make L/R read as more unique/distinct.
   - → [[Pro-L 2]], [[Limiting]] — Sage Audio, [How to Limit Your Master](https://www.youtube.com/watch?v=SrFwQqDMJQM)
 - **Combine a per-band dynamic duck with per-band mid/side placement, rather than treating imaging and dynamic ducking as separate passes.**
   - In a dynamic-EQ vocal-vs-instrumental duck (build bands on the instrumental, key each Dynamic band's threshold off an external vocal sidechain — see [[Masking and Carving]]), assign each band's **Stereo Placement** independently: one dynamic band ducking only the **mid** image, another ducking only the **side** image.
-  - The result is a single move that clears the vocal's specific frequencies AND shapes where in the stereo field that clearing happens
+  - The result is a single move that clears the vocal's specific frequencies AND shapes where in the stereo field that clearing happens.
   - Distinct from every other mid/side entry on this note, which pairs a *static* processing choice (compression, saturation, EQ) with mid/side routing rather than a *dynamic, externally-triggered* one.
   - → [[Pro-Q 4]], [[2 Inst-Synth Group]], [[Sidechaining]] — Sage Audio, [EQ Masterclass](https://www.youtube.com/watch?v=iPBnL6mx9c0)
 - **The manual mid/side routing trick, stated as an explicit workflow: duplicate the channel, encode/decode each copy separately, process each in isolation.**
@@ -222,24 +228,24 @@ swept: 2026-07-19
   - This is the mechanism behind every other mid/side technique below that names a plugin without native M/S support.
   - → [[S1 MS Matrix]], [[Ghz Midside Matrix 3]] — Sage Audio, [Mid Side Masterclass](https://www.youtube.com/watch?v=SHxih1xc5yM)
 - **A three-move mid/side EQ recipe, simpler than the mastering-chain version already logged below.**
-  - High-pass the **side** image to lock the lows mono (the single most common M/S EQ move)
-  - Boost **~2.5 kHz on the mid** image specifically to help a vocal cut through in a master, without brightening or widening the side
-  - a **high shelf on the side** image expands perceived highs/brightness without touching the center.
+  - High-pass the **side** image to lock the lows mono (the single most common M/S EQ move).
+  - Boost **~2.5 kHz on the mid** image specifically to help a vocal cut through in a master, without brightening or widening the side.
+  - A **high shelf on the side** image expands perceived highs/brightness without touching the center.
   - → [[Ghz Midside 3]], [[EQ]] — Sage Audio, [Mid Side Masterclass](https://www.youtube.com/watch?v=SHxih1xc5yM)
 - **Mid/side saturation as its own technique, not just a routing curiosity: saturate the mid image's lows for a more centered low end, saturate the side image's highs for expanded stereo highs.**
-  - Owned: [[Saturn 2]] natively supports M/S routing for this
+  - Owned: [[Saturn 2]] natively supports M/S routing for this.
   - [[Roar]]'s mid/side routing mode is Ableton's own native equivalent
   - [[Stereo Tool]]'s independent Mid Sat/Side Sat controls map onto the same two-part recipe without needing the duplicate-channel trick.
   - The setup plus the harmonics saturation generates becomes a stereo-imaging tool in its own right, distinct from saturation's usual coloration role.
   - → [[Saturn 2]], [[Roar]], [[Stereo Tool]], [[Saturation and Distortion]] — Sage Audio, [Mid Side Masterclass](https://www.youtube.com/watch?v=SHxih1xc5yM)
 - **Mid-image compression's applicability is broader than a mastering-only trick — works on drums, vocals, and full mixes/masters (subtly on the latter two).**
-  - Whenever the mid image is compressed more than the side, the mix reads wider, because attenuating the (usually louder, more transient-heavy) center makes the side read louder by comparison
+  - Whenever the mid image is compressed more than the side, the mix reads wider, because attenuating the (usually louder, more transient-heavy) center makes the side read louder by comparison.
   - And this is often the natural outcome anyway, since the mid image typically triggers a compressor more than the side does.
   - Same mechanism as the mastering-specific version already logged below on [[Pro-MB]], stated here as usable on individual drum busses and vocals too, not just a whole master.
   - → [[Pro-MB]], [[Compression]] — Sage Audio, [Mid Side Masterclass](https://www.youtube.com/watch?v=SHxih1xc5yM)
 - **Creative temporal mid/side: run a genuinely different delay or reverb type on the mid image than on the side, not just the same send at a different level.**
-  - Worked examples: a harmonizer on a vocal's mid image paired with reverb on the side
-  - a different delay/reverb on drum overheads' mid vs. side, to give the sides their own distinct stereo imaging separate from the center.
+  - Worked examples: a harmonizer on a vocal's mid image paired with reverb on the side.
+  - A different delay/reverb on drum overheads' mid vs. side, to give the sides their own distinct stereo imaging separate from the center.
   - → [[Delay]], [[Reverb]] — Sage Audio, [Mid Side Masterclass](https://www.youtube.com/watch?v=SHxih1xc5yM)
 - **Transient expansion on the side image specifically — favorite move on drums, where the sides often lack a percussive quality the mid image already has.**
   - Isolate the side image (duplicate-channel routing above), insert a transient expander, and blend it in carefully so it doesn't overdo the effect.
@@ -258,32 +264,32 @@ swept: 2026-07-19
   - Preferred move: automate **different, dynamically-changing saturation levels on the mid and the side independently**, so both timbre and width evolve together over a song rather than sitting at one static setting — see the saturation recipe above for what to automate toward.
   - → [[Automation]] — Sage Audio, [Mid Side Masterclass](https://www.youtube.com/watch?v=SHxih1xc5yM)
 - **De-linked mid-side bus compression as a stereo-width move, plus a "dual phase rotation" feature for a fuller low end — two distinct mechanisms on the same master-bus compressor.**
-  - Unlike the mid-image-*only* compression trick below, this move keeps both images compressing but **de-links the triggering** so the mid image (which usually drives the detector more) compresses more than the side
+  - Unlike the mid-image-*only* compression trick below, this move keeps both images compressing but **de-links the triggering** so the mid image (which usually drives the detector more) compresses more than the side.
   - Same net "sides read louder relative to the center" width result, reached a different way.
   - Bus compressor unclear from captions (a vari-mu-style unit named as one option — see [[Plugin Wishlist]]); use whichever mid-side-capable compressor's sound is preferred.
   - Second, unrelated feature on the same unit: "dual phase rotation," which introduces mild phase cancellation at higher frequencies and nets a fuller-sounding low end as a side effect — worth trying on any owned M/S-capable bus compressor even without a name match.
   - → [[Master Chain]], [[Plugin Wishlist]] — Sage Audio, [How to Master a Song Start to Finish](https://www.youtube.com/watch?v=aUygMNRx2yE)
 - **Mid-image-only compression as a stereo-width move — a mechanism distinct from every EQ-based imaging trick above.**
-  - With a mid/side-capable compressor, compress **only the mid (center) image** by **0.5–1.5 dB** and skip makeup gain entirely (makeup gain cancels the relative-loudness shift the trick depends on)
+  - With a mid/side-capable compressor, compress **only the mid (center) image** by **0.5–1.5 dB** and skip makeup gain entirely (makeup gain cancels the relative-loudness shift the trick depends on).
   - Attenuating the center makes the sides sound louder *relative* to it, reading as genuine stereo expansion without ever boosting the sides directly.
   - Frequency-specific version: a multiband/mid-side tool so only certain bands widen (owned: [[Pro-MB]], Stereo Placement set to Mid on the target band).
   - Free option: Melda M Compressor with its routing switched from Stereo to Mid.
   - Described as one of the source video's favorite mastering-width moves for how natural the result sounds.
   - → [[Pro-MB]], [[Master Chain]] — Sage Audio, [Mastering Compression Settings](https://www.youtube.com/watch?v=YUn31aE9X_8)
 - **Side-image-only high-pass placement rule + a side/mid air-frequency choice, both from a mastering EQ pass.**
-  - The HPF: attenuate the **side image only** (not the full signal) with a high-pass filter placed **between the source's fundamental range and its 2nd-order harmonic range**
+  - The HPF: attenuate the **side image only** (not the full signal) with a high-pass filter placed **between the source's fundamental range and its 2nd-order harmonic range**.
   - This makes everything below that filter identical L/R (mono) without touching the fundamental itself, run at each of a mastering chain's two EQ passes (corrective before dynamics, tonal after — dynamics processing reintroduces side-image lows, so the HPF gets reapplied).
-  - The air-frequency choice, on the second (tonal) EQ pass: boost the air band on the **side** image alone to expand the stereo image, on the **mid** alone to focus it centrally, or identically on both
+  - The air-frequency choice, on the second (tonal) EQ pass: boost the air band on the **side** image alone to expand the stereo image, on the **mid** alone to focus it centrally, or identically on both.
   - Presented as a genuine creative choice with no fixed answer, though "a great starting point more often than not." Also: a **side-image bell in the mid-range** widens the stereo image without unbalancing overall tone.
   - → [[Pro-Q 4]], [[EQ]], [[Master Chain]] — Sage Audio, [The Only Music Mastering Video You'll Ever Need](https://www.youtube.com/watch?v=M88T8jFL2uU)
 - **Measured stereo-width research: L/R channel RMS deviates by at most 0.8 dB in commercially successful masters, and mono-compatible mixing has been the dominant convention for roughly 40 years**
   - (some early stereo records tried unconventional instrument panning; it died out quickly).
   - Not a width ban — a mix can stay RMS-matched while still being wide, since width mostly lives in the *side* image rather than a level imbalance between the two channels.
-  - Practices that follow from the finding, specifically at the mastering stage: keep the four foundational/power elements centered (lead vocal, bass, kick, snare — pan only for a deliberate creative effect)
-  - Never run L/R-differential EQ (same frequency, different amount, per channel)
-  - Keep a mastering limiter's channels linked or mostly linked so gain reduction doesn't land unevenly on one side
+  - Practices that follow from the finding, specifically at the mastering stage: keep the four foundational/power elements centered (lead vocal, bass, kick, snare — pan only for a deliberate creative effect).
+  - Never run L/R-differential EQ (same frequency, different amount, per channel).
+  - Keep a mastering limiter's channels linked or mostly linked so gain reduction doesn't land unevenly on one side.
   - Expansion above 200 Hz is fine but should be small and done via M/S-balance/EQ rather than a delay-based expander.
-  - A demonstrated A/B backs the last point: widening the side image with EQ vs. the same section widened with a delay-based stereo expander
+  - A demonstrated A/B backs the last point: widening the side image with EQ vs. the same section widened with a delay-based stereo expander.
   - The delay-based version audibly loses focus on the centered elements, because amplifying the side image only accentuates stereo information already present in the mix, while a delay-based expander manufactures new inter-channel differences that can smear the centered elements instead.
   - → [[EQ]], [[Limiting]], [[Master Chain]] — Sage Audio, [Audio Mastering Science: Using Research to Make Informed Decisions](https://www.youtube.com/watch?v=21dpmumO4So)
 - **Widen a hard-center "brutal" vocal without touching the low end: a widener applied to mid+high only (lows left mono/untouched), plus a slow continuous left-to-right pan automation layered on top purely for movement.**
@@ -298,21 +304,21 @@ swept: 2026-07-19
   - Kit convention that pairs with it: hats center, kick center, snare/clap wide.
   - → [[EDM Subgenres]] (House) — Max Konyi, [House Music Tutorial in Studio One in 15 Minutes | Weekly Challenge #04](https://www.youtube.com/watch?v=CIO3Z_a0gaA)
 - **Panning reads as a volume increase — expect (and budget time for) a second level pass after panning, not just before it**
-  - With every element dead center, everything is competing for the exact same position
+  - With every element dead center, everything is competing for the exact same position.
   - The moment something moves even partially off-center it suddenly reads as louder/clearer purely because it's no longer sharing that position with everything else.
   - A follow-up trim pass on panned elements' individual levels is a normal, expected step after panning, not a sign the earlier balance pass was wrong.
-  - — Max Konyi, [Creating a Solid First Mix (Specific Process)](https://www.youtube.com/watch?v=dXBNtKHt2r0)
+  - *Source:* Max Konyi, [Creating a Solid First Mix (Specific Process)](https://www.youtube.com/watch?v=dXBNtKHt2r0)
 - **A thick, full-spectrum harmonic element (chords/pads) panned hard to one side can make the OPPOSITE side of the mix feel hollow — keep it closer to center than a thin part would need to be**
-  - a large, wide-sounding chordal/pad part occupies enough perceptual space on its own that panning it fully to one side leaves the other side of the stereo field feeling empty by comparison, distinct from thinner single-note parts which don't create the same lopsided effect when hard-panned.
+  - A large, wide-sounding chordal/pad part occupies enough perceptual space on its own that panning it fully to one side leaves the other side of the stereo field feeling empty by comparison, distinct from thinner single-note parts which don't create the same lopsided effect when hard-panned.
   - Keep wide/thick harmonic elements nearer center so they fill both sides roughly evenly, and reserve hard panning for thinner, less space-filling parts.
   - The lead melody, kick, snare, and bass stay centered regardless, per the existing convention above.
   - → [[Masking and Carving]] (the M/S carve achieves a similar "keep it filling both sides" goal from the EQ side rather than the pan side) — Max Konyi, [Creating a Solid First Mix (Specific Process)](https://www.youtube.com/watch?v=dXBNtKHt2r0)
 - **Pan automation is just as immune to a manual knob move as volume automation is — edit the automation lane, not the Pan knob**
-  - a track whose pan is already being automated (moving side to side across a section) will snap right back to its automated position on the next playback pass if you try to recenter it with the Pan knob directly, the same silent-override behavior volume automation exhibits.
+  - A track whose pan is already being automated (moving side to side across a section) will snap right back to its automated position on the next playback pass if you try to recenter it with the Pan knob directly, the same silent-override behavior volume automation exhibits.
   - The fix is the same too: go into the automation itself and change the curve there, rather than fighting the knob.
   - → [[Automation]] — Max Konyi, [Creating a Solid First Mix (Specific Process)](https://www.youtube.com/watch?v=dXBNtKHt2r0)
 - **Wet sends read wider, dry signal reads more mono — use that pairing as a free stereo-width contrast in a transition, not just a distance cue.**
-  - Automating a delay/reverb send progressively wetter approaching a section change (the "wet/dry drop" transition technique — see [[Depth and Space]]) widens the stereo image as a built-in side effect of the wet increase, while the dry "landed" state afterward narrows back toward mono
+  - Automating a delay/reverb send progressively wetter approaching a section change (the "wet/dry drop" transition technique — see [[Depth and Space]]) widens the stereo image as a built-in side effect of the wet increase, while the dry "landed" state afterward narrows back toward mono.
   - Push the effect further by adding unison/chorus stereo-widening to the source itself and broadening the send return's own stereo field.
   - → [[Depth and Space]], [[Grain Delay]], [[Hybrid Reverb]] — Pick Yourself, [3 transition techniques pros use instead of risers](https://youtu.be/05A0Ez0IWAE)
 - **Duplicate a sound L/R, then let the two copies diverge partway through the song instead of staying identical**
@@ -323,17 +329,17 @@ swept: 2026-07-19
   - On vocal chops, hard-pan alternating chops left/right for width, and add a dedicated stereo-imaging plugin (Ozone Imager, free) with its Stereo Eyes correlation meter on and Width cranked to widen the chops further while confirming the result stays mono-safe.
   - → [[Stereo Field]], [[Plugin Wishlist]] — You Suck at Producing (Underbelly), [How To Make EDM (Emo Dance Music)](https://www.youtube.com/watch?v=skrcNjB4NIc)
 - **Panning is a hard L/R crossfade, and foundational hits stay centered while detail layers spread**
-  - a first-principles mechanic worth knowing before any width trick: panning fully to one side sends literally zero signal to the opposite channel (no bleed/crossover) — every fancier stereo trick (Haas, M/S, etc.) is built on top of that simple crossfade.
+  - A first-principles mechanic worth knowing before any width trick: panning fully to one side sends literally zero signal to the opposite channel (no bleed/crossover) — every fancier stereo trick (Haas, M/S, etc.) is built on top of that simple crossfade.
   - Applied at the arrangement level: keep an element's foundational/rhythmic core (its kick-and-snare-equivalent) dead center, and only pan the *surrounding* detail/texture layers of that same element outward — width comes from spreading the ancillary parts, not the anchor.
   - → [[Stereo Field]] — You Suck at Producing, [You Suck at Producing: Panning](https://www.youtube.com/watch?v=kLdn7WrGGPk)
 - **Duplicate + hard-pan alone doesn't widen — the two copies need to actually differ**
   - Two identical copies panned hard L/R sound virtually the same as the mono original, because both still reach both ears at the same instant; real width needs the copies offset in time or pitch.
-  - Ableton's per-track **Track Delay** (the "T" preference, distinct from inserting a delay device) shifting one panned copy by a small amount is one way to create that offset
+  - Ableton's per-track **Track Delay** (the "T" preference, distinct from inserting a delay device) shifting one panned copy by a small amount is one way to create that offset.
   - Detuning one copy ~15 cents is the pitch-based equivalent, and starts to read as a built-in chorus/phaser for the same reason — those effects are the same "altered copy" trick at different settings.
   - Mapping an LFO to a delay device's time on one side (instead of a fixed offset) keeps re-randomizing the Haas offset for an evolving, "phasey" width rather than a static one.
   - → [[Modulation]], [[Delay]] — You Suck at Producing, [Stereo Width](https://www.youtube.com/watch?v=zjRTE41iu7s)
 - **Utility's Stereo→Left (or →Right) mode collapses a panned element to mono-center by copying one channel onto both.**
-  - When a source sample has a distinct element living mostly in one channel (e.g. a wah guitar panned left within a stereo drum/guitar loop), a Utility set to copy Left→both (or Right→both) pulls that element out to dead-center instead of leaving it off to one side
+  - When a source sample has a distinct element living mostly in one channel (e.g. a wah guitar panned left within a stereo drum/guitar loop), a Utility set to copy Left→both (or Right→both) pulls that element out to dead-center instead of leaving it off to one side.
   - Useful for isolating/re-centering an element buried in a stereo sample rather than panning or EQing around it.
   - → [[Sampling and Sound Selection]] — You Suck at Producing, [Chopping Samples](https://www.youtube.com/watch?v=H07OJpKqSV0)
 - **Diagnose a track's mid/side content with Utility before touching a mid/side EQ**
@@ -344,20 +350,20 @@ swept: 2026-07-19
   - Placing elements at different points across the field does separation work volume can't; A/B against mono makes this audible (a backing track summed to mono is narrower and forces more into the center).
   - A dedicated stereo-width wheel/knob (visible via the mixer's view setting if hidden) gives an instant mono-check and center point, and doubles as an automation target: narrow the width progressively heading into a chorus so the full-width image at the chorus reads as a reveal/payoff rather than a static width throughout.
   - Personal default worth keeping regardless of how hard everything else gets panned: low bass and kick stay centered.
-  - — Synthet, [crucial mixing trick](https://www.youtube.com/watch?v=kpwA4NDRyjA)
+  - *Source:* Synthet, [crucial mixing trick](https://www.youtube.com/watch?v=kpwA4NDRyjA)
 - **A per-channel splitter runs genuinely different effects L vs. R, not just a time offset**
-  - a rack lets the left and right channels each run a completely different effect chain (demoed with a bloopy delay on the right channel only and a squash/character effect on the left)
+  - A rack lets the left and right channels each run a completely different effect chain (demoed with a bloopy delay on the right channel only and a squash/character effect on the left).
   - Haas-adjacent width through actually different processing per side rather than an unlinked delay time.
   - → [[Plugin Wishlist]] — dnksaus, [Dank Sauces Rack Pack - Demoing Every Rack!](https://www.youtube.com/watch?v=xuKc_a6xxjk)
 - **Width racks narrow just as often as they widen — check after any frequency split**
-  - After isolating an effect to one band with a phase-safe multiband splitter, a mid/side width rack got reached for to *narrow* the isolated band (it read "a little too wide"), not to widen it
-  - a reminder that a width tool's job is matching a band's spread to the mix, in either direction.
+  - After isolating an effect to one band with a phase-safe multiband splitter, a mid/side width rack got reached for to *narrow* the isolated band (it read "a little too wide"), not to widen it.
+  - A reminder that a width tool's job is matching a band's spread to the mix, in either direction.
   - → [[Plugin Wishlist]] — dnksaus, [Dank Sauces Rack Pack - Demoing Every Rack!](https://www.youtube.com/watch?v=xuKc_a6xxjk)
 - **A one-knob Haas-style stereo riser**
-  - a simple rack move producing an "easy kind of Haas kind of stereo riser" from a single control — a fast go-to when a build-up needs width without hand-building an unlinked-delay Haas pair from scratch.
+  - A simple rack move producing an "easy kind of Haas kind of stereo riser" from a single control — a fast go-to when a build-up needs width without hand-building an unlinked-delay Haas pair from scratch.
   - → [[Plugin Wishlist]] — dnksaus, [Instrument Racks + Dank Sauces Updates](https://www.youtube.com/watch?v=Kd16qh8_h4g)
 - **Unlink a delay's L/R time for cheap Haas width on a bass/lead — check mono**
-  - a distorted FM bass widened by giving [[Echo]]'s left and right delay lines different times, on a dubstep FM-bass patch
+  - A distorted FM bass widened by giving [[Echo]]'s left and right delay lines different times, on a dubstep FM-bass patch.
   - Always verify in mono afterward since this kind of unlinked-L/R trick can collapse or thin out there.
   - → [[Echo]], [[Operator]] — dnksaus, [Operator in Depth (Dubstep Sound Design)](https://www.youtube.com/watch?v=0tFb6vqzuHo)
 - **"The producer sets the scene" — establish a reference, then exceed it**
@@ -371,12 +377,12 @@ swept: 2026-07-19
 - **Automate a section to mono right before the chorus** — snap the ear-candy/reverb to mono just before the hook so the stereo chorus "explodes" open. → [[Automation]] — Ian Kirkpatrick, [Ear Candy Adventures](https://www.youtube.com/watch?v=ZLgI56ZONJo)
 - **The two-808 wide/mono split**
   - One 808 layer with NO bass + chorus + widening (the wide top), one with ALL the bass + distortion kept MONO (the anchor): wide-sounding 808, mono-safe low end.
-  - His verdict: a SoundCloud-era move he might not repeat, but the split-by-band width principle is sound — owned: [[kHs Stereo]]/[[Doubler4]] on the top layer, [[Utility]] mono on the sub
-  - — Lophiile, [Maria Isabel breakdown](https://www.youtube.com/watch?v=RXrF27xqogg)
+  - His verdict: a SoundCloud-era move he might not repeat, but the split-by-band width principle is sound — owned: [[kHs Stereo]]/[[Doubler4]] on the top layer, [[Utility]] mono on the sub.
+  - *Source:* Lophiile, [Maria Isabel breakdown](https://www.youtube.com/watch?v=RXrF27xqogg)
 - **Snares are dope mono**
   - Mono the snare (and fix off-center samples) by default; stereo/offset snares only as a deliberate special.
-  - Related tell: Waves SoundShifter on drums occasionally throws a super-wide snare (Drake "Ratchet Happy Birthday")
-  - — Lophiile, [All About Basslines stream](https://www.youtube.com/watch?v=Tnruvmw_OWc) & [Help Me Devvon interview](https://www.youtube.com/watch?v=-v7NEBcX830)
+  - Related tell: Waves SoundShifter on drums occasionally throws a super-wide snare (Drake "Ratchet Happy Birthday").
+  - *Source:* Lophiile, [All About Basslines stream](https://www.youtube.com/watch?v=Tnruvmw_OWc) & [Help Me Devvon interview](https://www.youtube.com/watch?v=-v7NEBcX830)
 - **Haas-delay the aux percussion** — pan separation by delaying one channel (~680 samples on a cabasa for "super left and right"); small = separation, big = the sound splits — keep it off anything mono-critical — Disclosure, [Prince Edit stream](https://youtu.be/hOvLf9nX500)
 - **Pan the aux percussion, anchor the core** — trap kick/snare/808 stay center; extra hat rolls, open hats and percussion go off-center — most amateur drums are 100% mono-center — Kenny Beats, [Trap Drums More Interesting](https://youtu.be/fo-E8dY81Nw)
 - **Pan the layers, keep the low center** — duplicate/octave-layer guitars and pan them opposite sides; kick/808/lead stay center. Clears the frequency fight AND the stereo-field fight — most amateur beats have everything dead center — Kenny Beats, [808 & Kick + Subtractive EQ](https://youtu.be/4iAKvWWlCvY)

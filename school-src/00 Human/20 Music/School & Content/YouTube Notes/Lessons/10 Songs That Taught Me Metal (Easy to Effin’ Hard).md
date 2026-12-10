@@ -20,9 +20,22 @@ briefed: backlog
 ## Synopsis
 
 - BassBuzz's Josh runs the metal entry in his "Songs That Taught Me X" countdown series (sibling to [[10 Songs That Taught Me Punk (Easy to Effin’ Hard)]]) — ten metal bass riffs, easy to brutally hard, each picked because it taught him one specific real skill, not because it's a canonical genre landmark.
-  - Unlike the punk video's clean linear countdown, this one is structurally looped around a running anxiety thread: song 10 (a Racer X piece, "Scarified") is teased as "I currently can't play this at all" within the first minute, referenced again mid-video as a 60-day, then a "one week left," deadline, and only actually attempted at the very end — an explicit, candid impostor-syndrome digression sits right in the middle of the countdown ("I struggle with impostor syndrome... I've been playing for 20 years and I still struggle with this constantly"), framing the whole video as Josh confronting a genre he'd specifically avoided teaching.
-  - The songs themselves trace a real skill progression: solid root-note discipline (Ozzy/Bob Daisley) → finger control under speed (a System of a Down riff) → knowing when *not* to hammer-on (Black Sabbath/Geezer Butler on "Paranoid") → pick vs. fingers for cutting tone (Megadeth/Dave Ellefson) → scale-based speed practice (Iron Maiden's "Aces High," Steve Harris) → simple/restrained playing under a busy guitar part (Slayer's "Raining Blood," Tom Araya) → advanced string-crossing/altered tuning (Dream Theater, John Myung) → Bach-influenced melodic arpeggios (Metallica, Cliff Burton) → gallop-rhythm stamina (a second Iron Maiden/Steve Harris riff) → the Racer X "Scarified" attempt, which he genuinely nails on camera ("yes I did it, I did it... I'm going to call it a B").
-  - **Confidence flag:** this is an **auto-generated** caption track with **no on-screen text captured** — the video's numbered title cards aren't spoken aloud for several songs, and a handful of proper nouns are visibly mis-transcribed (Dave Ellefson → "Dave Ellison," Tom Araya → "Tom Mariah," John Myung → "John Meang," and the digit "eight" is dropped from the caption entirely before the Cliff Burton segment).
+  - Unlike the punk video's clean linear countdown, this one is structurally looped around a running anxiety thread: song 10 (a Racer X piece, "Scarified") is teased as "I currently can't play this at all" within the first minute, referenced again mid-video as a 60-day, then a "one week left," deadline, and only actually attempted at the very end
+    - An explicit, candid impostor-syndrome digression sits right in the middle of the countdown ("I struggle with impostor syndrome... I've been playing for 20 years and I still struggle with this constantly"), framing the whole video as Josh confronting a genre he'd specifically avoided teaching.
+  - The songs themselves trace a real skill progression:
+    - solid root-note discipline (Ozzy/Bob Daisley)
+    - finger control under speed (a System of a Down riff)
+    - knowing when *not* to hammer-on (Black Sabbath/Geezer Butler on "Paranoid")
+    - pick vs. fingers for cutting tone (Megadeth/Dave Ellefson)
+    - scale-based speed practice (Iron Maiden's "Aces High," Steve Harris)
+    - simple/restrained playing under a busy guitar part (Slayer's "Raining Blood," Tom Araya)
+    - advanced string-crossing/altered tuning (Dream Theater, John Myung)
+    - Bach-influenced melodic arpeggios (Metallica, Cliff Burton)
+    - gallop-rhythm stamina (a second Iron Maiden/Steve Harris riff)
+    - the Racer X "Scarified" attempt
+    - Which he genuinely nails on camera ("yes I did it, I did it... I'm going to call it a B").
+  - **Confidence flag:** this is an **auto-generated** caption track with **no on-screen text captured**
+    - The video's numbered title cards aren't spoken aloud for several songs, and a handful of proper nouns are visibly mis-transcribed (Dave Ellefson → "Dave Ellison," Tom Araya → "Tom Mariah," John Myung → "John Meang," and the digit "eight" is dropped from the caption entirely before the Cliff Burton segment).
   - Song identities below were cross-checked against the video's own YouTube description (a bulleted "what you'll learn" list, which names Bob Daisley, Geezer Butler, Steve Harris, John Myung, Cliff Burton, Dave Ellefson, and Slayer's "Raining Blood" directly) rather than guessed from audio alone; two songs (2 and 9) still have no confirmed on-screen title and are flagged individually below.
   - Rough timestamps are **proportional estimates** (caption-text position ÷ total length × runtime) since no per-cue timing survived the caption pull — treat them as approximate, not exact.
 
@@ -30,7 +43,9 @@ briefed: backlog
 
 - **[~0:00–1:00] Song 1 — Ozzy Osbourne, almost certainly "Crazy Train" (title not stated aloud; inferred from Bob Daisley on bass, Randy Rhoads on guitar, Ozzy's vocal, and this exact song's prior use as a BassBuzz teaching riff — see below).**
   - The video's headline lesson, delivered first and hardest: **laying down solid root notes is "the single most important skill you'll ever learn as a bassist"** — if you can hold down a simple, solid root-note foundation, you'll be a bassist people want to play with even without flash; if you can't, no one will.
-  - Bob Daisley is credited with plenty of "great riffage" elsewhere in the song but **deliberately choosing when to sit on simple roots** to support the vocal and guitar rather than compete with them. → [[Jamerson's Root-Fifth-Octave Exercise]] (the "root-note-only bassline is a real, sufficient baseline — not just a stepping stone" point, reinforced with a second worked example below) and [[Bass Scale Shapes — Major, Minor, Pentatonic & Blues]] (this same song's guitar riff is that note's existing minor-scale internalization example, from a different BassBuzz video — cross-referenced there).
+  - Bob Daisley is credited with plenty of "great riffage" elsewhere in the song but **deliberately choosing when to sit on simple roots** to support the vocal and guitar rather than compete with them.
+    - → [[Jamerson's Root-Fifth-Octave Exercise]] (the "root-note-only bassline is a real, sufficient baseline — not just a stepping stone" point, reinforced with a second worked example below)
+    - → [[Bass Scale Shapes — Major, Minor, Pentatonic & Blues]] (this same song's guitar riff is that note's existing minor-scale internalization example, from a different BassBuzz video — cross-referenced there).
 
 - **[~1:00–1:44] Song 2 — a System of a Down riff (title not stated aloud or confirmed in the description beyond "a System of a Down riff to test your clumsy fretting fingers"; the caption track transcribes a word that sounds like "Mother" at this point, but that isn't confirmed as the actual title).**
   - A full-on "notey" riff — more fretting-hand movement than song 1's root-note discipline — pitched as the test every beginner fails first: uncoordinated, "clumsy" fretting fingers that haven't yet learned to move cleanly under speed.
@@ -39,7 +54,9 @@ briefed: backlog
 - **[~1:44–3:45] Song 3 — Black Sabbath, "Paranoid" (title stated explicitly in the transcript).**
   - The technique payoff: **most bassists play this riff wrong**, assuming from watching Tony Iommi's guitar part that the 9th-fret notes should be **hammered on**.
   - Geezer Butler doesn't — **he plucks every single note**, because a hammered-on note sits quieter/less driving in the mix than a fully plucked one, and this riff needs the drive.
-  - This is a direct **counter-example to hammer-on/pull-off technique**: the general rule (hammer-ons save picking-hand work and add tonal variety, per [[Hammer-Ons and Pull-Offs (Bass)]]'s punk-sourced content) doesn't apply here — sometimes full, deliberate plucking *is* the technique, specifically because of how much presence it holds in a busy mix. → [[Hammer-Ons and Pull-Offs (Bass)]] (added as a "when not to" counter-example alongside that note's existing "when to" content).
+  - This is a direct **counter-example to hammer-on/pull-off technique**: the general rule (hammer-ons save picking-hand work and add tonal variety, per [[Hammer-Ons and Pull-Offs (Bass)]]'s punk-sourced content) doesn't apply here
+    - Sometimes full, deliberate plucking *is* the technique, specifically because of how much presence it holds in a busy mix.
+    - → [[Hammer-Ons and Pull-Offs (Bass)]] (added as a "when not to" counter-example alongside that note's existing "when to" content).
   - Also the pivot into the video's impostor-syndrome digression (kept page-only — a mindset/motivation point rather than a technique, mirrors how the punk sibling kept its own theory-philosophy aside page-only).
 
 - **[~3:45–5:11] Song 4 — Megadeth, bassist Dave Ellefson (title not stated aloud; the "sharp cutting tone" + "quick changing notes" description points most strongly at "Peace Sells," Ellefson's signature pick-driven bass showcase, but this is inferred, not confirmed).**
@@ -49,7 +66,10 @@ briefed: backlog
 - **[~5:11–6:00] Song 5 — Iron Maiden, "Aces High," bassist Steve Harris (title stated explicitly in the transcript).**
   - A fast, dense, seemingly overwhelming riff that turned out to be **fully explainable by one scale**: once you know the **E scale**, every note in "Aces High" is a note you've already drilled in order — so the riff isn't "learned from scratch," it's a recombination of material a scale-practice routine already covers.
   - What actually saved the presenter on this riff was **grinding boring scale practice up to speed**, not a riff-specific trick.
-  - Paired with a real-world credibility anecdote: **Steve Harris says he doesn't know formal theory and plays by ear, yet basically every Maiden riff (The Trooper, Wrathchild, Rime of the Ancient Mariner cited by name, alongside Aces High) runs on the minor scale** — theory-by-ear still produces theory-shaped results. → [[Bass Scale Shapes — Major, Minor, Pentatonic & Blues]] (new named-song citation under the minor-scale section, plus the Steve-Harris-plays-by-ear anecdote as a real-world instance of that note's "theory isn't mandatory but you're still using its patterns" framing).
+  - Paired with a real-world credibility anecdote.
+    - **Steve Harris says he doesn't know formal theory and plays by ear, yet basically every Maiden riff (The Trooper, Wrathchild, Rime of the Ancient Mariner cited by name, alongside Aces High) runs on the minor scale**
+    - Theory-by-ear still produces theory-shaped results.
+    - → [[Bass Scale Shapes — Major, Minor, Pentatonic & Blues]] (new named-song citation under the minor-scale section, plus the Steve-Harris-plays-by-ear anecdote as a real-world instance of that note's "theory isn't mandatory but you're still using its patterns" framing).
 
 - **[~6:00–7:46] Song 6 — Slayer, "Raining Blood" (title confirmed via the video's own description — "tips from Slayer on writing heartwarming song titles like 'Raining Blood'" — not stated aloud in the audio itself).**
   - A restraint lesson, not a chops lesson: the presenter originally assumed the bass (Tom Araya) mirrored the guitar's wild, fast lead riff, but it doesn't — **Araya just plays a simple, repeated pattern** (compared directly to the two-note "Jaws theme") **under** the guitar's complexity, not chasing it note-for-note.
@@ -62,13 +82,25 @@ briefed: backlog
 
 - **[~9:29–10:55] Song 8 — Metallica, almost certainly "(Anesthesia) – Pulling Teeth" (title not stated aloud; the description credits "how Cliff Burton proved that bassists could shred," and the D-minor-arpeggio-to-C-major intro described matches this song's famous distorted bass-solo intro closely enough to be a high-confidence inference).**
   - The clearest music-theory-grounded technique in the video: Cliff Burton was heavily influenced by **J.S. Bach**, and this intro — with the distortion dropped out — is a **simple D minor arpeggio (the 1st, 3rd, and 5th notes of the D minor scale: D–F–A) leading into a C major arpeggio (1-3-5 of C major: C–E–G)**.
-  - Burton's general recipe, as stated: **draw on scales and arpeggios the way Bach does, use major and minor arpeggios (not just scale runs) as melodic material, and add distortion** for the tone — described as still sounding "super badass" today even though it was a genuine innovation for metal bass when Burton did it. → [[Bass Scale Shapes — Major, Minor, Pentatonic & Blues]] (new addendum bridging the note's existing minor-scale shape into arpeggios — the D minor arpeggio here is literally the 1-3-5 of that shape's root-position notes, so it's a direct extension rather than a forced fit; not enough standalone arpeggio content from this one video to justify a new dedicated note per the ≥3-tips bar).
+  - Burton's general recipe, as stated: **draw on scales and arpeggios the way Bach does, use major and minor arpeggios (not just scale runs) as melodic material, and add distortion** for the tone
+    - Described as still sounding "super badass" today even though it was a genuine innovation for metal bass when Burton did it.
+      - → [[Bass Scale Shapes — Major, Minor, Pentatonic & Blues]] (new addendum bridging the note's existing minor-scale shape into arpeggios — the D minor arpeggio here is literally the 1-3-5 of that shape's root-position notes, so it's a direct extension rather than a forced fit; not enough standalone arpeggio content from this one video to justify a new dedicated note per the ≥3-tips bar).
 
 - **[~10:55–11:27] Song 9 — a second Iron Maiden riff, bassist Steve Harris (title not stated aloud or in the description; identifiable by ear as a fast "galloping" 16th-note pattern over just three notes — G, F, and C — but not confirmed as a specific song title here).**
-  - Named the "most deceptively hard" riff in the video *because* the notes themselves are trivial — the difficulty is **sustaining the gallop rhythm at speed for the full length of the riff**, both a stamina and a relaxation problem: staying physically relaxed even as the song's intensity ramps up is called out explicitly as the actual skill, separate from raw finger speed. → [[Fretting-Hand Strength, Stretch, Stamina, and Finger Control]] (Exercise 3, the "stamina pumper," is the existing note's closest match — added as a real-world high-speed-sustain example).
+  - Named the "most deceptively hard" riff in the video *because* the notes themselves are trivial
+    - The difficulty is **sustaining the gallop rhythm at speed for the full length of the riff**, both a stamina and a relaxation problem: staying physically relaxed even as the song's intensity ramps up is called out explicitly as the actual skill, separate from raw finger speed.
+    - → [[Fretting-Hand Strength, Stretch, Stamina, and Finger Control]] (Exercise 3, the "stamina pumper," is the existing note's closest match — added as a real-world high-speed-sustain example).
 
 - **[~11:27–end] Song 10 — Racer X, "Scarified" (band confirmed directly in the video's description — "the Racer X song that actually almost destroyed my self confidence"; the song title is inferred from the caption track's garbled "scar ified," which reads cleanly as "Scarified" once the Racer X context is known — a real, well-known Street Lethal-era Racer X shred showcase).**
-  - Less a technique bullet than the video's emotional payoff: teased from minute one as unplayable, revisited multiple times with an escalating deadline (60 days, then "a week until I shoot this video," with "no backup plan" if it doesn't come together), and finally attempted live on camera with visible nerves ("my palms are literally sweating") — and landed: "yes, I did it, I did it... I'm going to call it a B." The reusable lesson isn't a riff mechanic, it's the **practice-under-a-real-deadline arc itself** — naming a goal you currently can't do, committing to a fixed timeframe, and showing up scared anyway. → [[Goal-Tiered Practice and the Self-Taught Bass Commandments]] (a second, independent worked example of that note's existing "work through the burn" theme, alongside the punk video's Ramones/Rancid case).
+  - Less a technique bullet than the video's emotional payoff.
+    - Teased from minute one as unplayable, revisited multiple times with an escalating deadline (60 days, then "a week until I shoot this video," with "no backup plan" if it doesn't come together)
+    - Finally attempted live on camera with visible nerves ("my palms are literally sweating")
+    - And landed.
+    - "yes, I did it, I did it... I'm going to call it a B." The reusable lesson isn't a riff mechanic.
+    - It's the **practice-under-a-real-deadline arc itself**
+    - Naming a goal you currently can't do, committing to a fixed timeframe.
+    - Showing up scared anyway.
+    - → [[Goal-Tiered Practice and the Self-Taught Bass Commandments]] (a second, independent worked example of that note's existing "work through the burn" theme, alongside the punk video's Ramones/Rancid case).
 
 ## Routed to
 

@@ -40,7 +40,9 @@ briefed: backlog
   - The bare-minimum version: right root notes, no ornamentation, but still musical because of a "consistent walking rhythm that carries the groove on its own."
   - **The actual technique content is the fingering, not the notes:** metal(fret)-pinky, metal-index, shift, middle, pinky, ring, middle — shift back — middle, pinky, middle, index, pinky, middle, index, middle.
   - Framed explicitly as a great beginner drill because it **exercises all four fretting fingers** in one short riff.
-  - **The stated payoff of good fingering:** efficient finger choice keeps notes ringing long and lets them flow into each other; sloppy/arbitrary fingering ("crap fingering") introduces extra string noise and cuts notes off early — a direct sound-quality consequence of fingering choice, not just a technicality. → [[Fretting-Hand Finger Independence Drill]] (a second concrete real-song instance of "efficient fretting-hand fingering choice = fewer cut-off notes and less noise," alongside that note's B-minor "Finger Fixer" exercise).
+  - **The stated payoff of good fingering:** efficient finger choice keeps notes ringing long and lets them flow into each other; sloppy/arbitrary fingering ("crap fingering") introduces extra string noise and cuts notes off early
+    - A direct sound-quality consequence of fingering choice, not just a technicality.
+    - → [[Fretting-Hand Finger Independence Drill]] (a second concrete real-song instance of "efficient fretting-hand fingering choice = fewer cut-off notes and less noise," alongside that note's B-minor "Finger Fixer" exercise).
   - **The "caveman method" for arranging your own simplified version of a song above your level:** imagine hearing the song for the first time with a "little eggshell smooth cave brain" and playing only the most standout notes/rhythms you'd naturally latch onto — a generalizable technique for building your own Level-1-style skeleton of any riff that's currently too hard to play in full, kept on this page only (a mindset/practice-methodology tip, not a settings-level technique with an obvious note home).
 
 - **[~1:50–3:50] Level 2 — swing-eighth filler notes, with an explicit definition of the rhythm.**
@@ -71,7 +73,9 @@ briefed: backlog
   - "Maximum dirt mode": on the last few strums, let the **open D string ring** while playing higher melodic notes on another string — a chord-like, harmonically fuller sound without losing low end, versus a single melodic line that would leave "the track feel empty on the bottom."
   - Named sibling examples of songs using the same open-string-pedal device: "All Right Now" (Free), "Lopsy Lue," "Love Will Tear Us Apart" (Joy Division/Peter Hook).
   - **Mechanical notes:** the fretting fingering is unchanged from earlier levels — only the D string needs to be left open/unmuted on the final bar; **all strokes on the last measure should be downstrokes**, specifically so every note in that closing phrase lands with even strength (echoes the Level 3 downstroke-for-consistency logic, applied to a full bar instead of per-beat).
-  - **The generalizable rule stated directly:** this technique only works when the chord/passage's root note is one of the bass's open strings (E, A, D, or G in standard tuning) — you let that root ring open, then layer higher melodic notes from the related scale on top. → [[Bass Chords and Double Stops]] (new open-string-pedal-tone variant of the existing register-based bass-chord technique — a third mechanism for getting a chord-like bass sound, alongside the existing "play the shape higher up the neck" rule).
+  - **The generalizable rule stated directly:** this technique only works when the chord/passage's root note is one of the bass's open strings (E, A, D, or G in standard tuning)
+    - You let that root ring open, then layer higher melodic notes from the related scale on top.
+    - → [[Bass Chords and Double Stops]] (new open-string-pedal-tone variant of the existing register-based bass-chord technique — a third mechanism for getting a chord-like bass sound, alongside the existing "play the shape higher up the neck" rule).
 
 ## Routed to
 

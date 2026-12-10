@@ -26,7 +26,8 @@ briefed: backlog
 
 ## What's taught
 
-- **Core concept — voice leading as independent melodic lines:** treat each note of a chord as its own "voice"/singer in a melody, not as an indivisible chord shape — "there's multiple Melodies happening at once and when those Melodies are stacked on top of each other it happens to make chords... that's kind of how Harmony and chords were first realized in music history."
+- **Core concept — voice leading as independent melodic lines:** treat each note of a chord as its own "voice"/singer in a melody, not as an indivisible chord shape
+  - "there's multiple Melodies happening at once and when those Melodies are stacked on top of each other it happens to make chords... that's kind of how Harmony and chords were first realized in music history."
   - Good voice leading = for each note, find the closest note it can move to (by step — half or whole step) to become part of the next chord; the smaller the individual moves, the more "singable" the line and the smoother the progression sounds.
   - Because most chord changes require a chord tone other than the root in the bass to make the shortest moves work, **voice leading requires inversions** — hence the pairing with [[Chord Inversions]].
 
@@ -35,8 +36,11 @@ briefed: backlog
 **Three-note voice-led version of the G progression (115 BPM), move-by-move:**
 - **G major** (root voicing) — root, 5th, 3rd top to bottom.
 - **G → D (1st inversion, 3rd in bass):** bottom note stays the same (a held common tone — "excellent voice leading"), one note moves down a half step, the top note moves down a whole step.
-- **D → G7 (3rd inversion, ♭7 in bass):** bottom note moves down another half step to become the ♭7 of G7; middle note moves down a minor third; top note moves down a whole step. Result voices the ♭7, 3rd and root — **the 5th is deliberately omitted**, which Jared calls totally fine on a dominant/seventh chord ("if we need to get rid of the five that's okay" — points to his own shell-voicings video for more).
-- **G7 → C (1st inversion, 3rd in bass) — "a beautiful voice leading moment":** the bottom and top notes of the G7 voicing are a **tritone** apart; each resolves a half step in the *opposite* direction from the other (bottom down a half step, top up a half step) while the middle note holds — the classic tritone-resolution engine (dominant 7th → tonic) demonstrated at the single-note level rather than as chord theory. Lands on 3rd-root-5th of C major.
+- **D → G7 (3rd inversion, ♭7 in bass):** bottom note moves down another half step to become the ♭7 of G7; middle note moves down a minor third
+  - Top note moves down a whole step. Result voices the ♭7, 3rd and root
+  - **the 5th is deliberately omitted**, which Jared calls totally fine on a dominant/seventh chord ("if we need to get rid of the five that's okay" — points to his own shell-voicings video for more).
+- **G7 → C (1st inversion, 3rd in bass) — "a beautiful voice leading moment":** the bottom and top notes of the G7 voicing are a **tritone** apart; each resolves a half step in the *opposite* direction from the other (bottom down a half step, top up a half step) while the middle note holds
+  - The classic tritone-resolution engine (dominant 7th → tonic) demonstrated at the single-note level rather than as chord theory. Lands on 3rd-root-5th of C major.
 - **C → C minor:** only the bottom note (the 3rd) moves down a half step (major 3rd → minor 3rd); the other two notes are held common tones. Smallest possible move for a major→minor color shift.
 - **C minor → Dsus4:** "notice how the bass notes are all moving down by step... very cool to have a progression where all of the bass notes on the bottom are moving down chromatically" — bottom note moves down to the root of D, middle note moves down a minor third to the 5th of D, top note holds.
 - **Dsus4 → D:** just the top note resolves down to the 3rd of D; everything else sticks (the textbook sus4→3rd resolution, voice-led).
@@ -45,7 +49,8 @@ briefed: backlog
   - In practice Jared strums the full bar chord rather than sticking to exactly 3 voices — the voice-leading logic still holds underneath the fuller strum.
 - **Full recap chain:** G major → D 1st inv. → G7 3rd inv. (♭7 in bass) → C 1st inv. → C minor 1st inv. → Dsus4 → D → D7 → G.
 
-- **"The coolest part" — filling the gaps with passing chromatic tones (a second, separate pass on top of voice leading):** once a progression is already voice-led (every note moved to the closest position in the next chord), any voice whose move is a **whole step or a minor third** (not just a half step) has room for a **passing tone** filling that gap — "you can even connect everything by never moving more than a half step."
+- **"The coolest part" — filling the gaps with passing chromatic tones (a second, separate pass on top of voice leading):** once a progression is already voice-led (every note moved to the closest position in the next chord), any voice whose move is a **whole step or a minor third** (not just a half step) has room for a **passing tone** filling that gap
+  - "you can even connect everything by never moving more than a half step."
   - Demonstrated live and unplanned ("I don't have this planned out or anything, I'm just going to add notes in between movements") — Jared explicitly does **not** name each resulting chord as he plays, framing that as the point: **you don't need to know the theory to use this.**
   - Full resulting chord list when he does analyze it afterward (illustrating how far one pass of gap-filling can push the harmony): G major → G minor → D major → F♯ minor → F♯ diminished → G7 → C major → C minor → B augmented → E♭ major → G minor → Dsus → D → G. Flagged by Jared himself as "kind of overdoing it" as a demo of the ceiling — in practice he recommends filling in "a couple here and there," not maxing out every gap.
 
@@ -62,7 +67,8 @@ briefed: backlog
   - Explicitly called out sounding **"very classical"** with the arpeggiated accompaniment — Jared connects this directly to classical voice-leading practice: "that's exactly what classical music is doing, it is finding those extra little voice leading spots."
   - One specific shape named: what functions as a **B♭ major** shape gets its bottom, middle, and top notes moved **individually, one at a time**, rather than jumping as a block straight to the next sus shape — called out as carrying more harmonic impact than moving multiple notes at once when the harmony changes.
 
-- **Composition philosophy (the throughline):** "Harmony... was kind of created as a byproduct of doing that with melody" — historically, melody moved first and harmony emerged as a side effect; the modern songwriter can **reverse-engineer** that process: start with a chord progression, voice-lead it (connect chord to chord by moving individual notes the shortest distance, via inversions), then fill the remaining gaps with passing tones for more harmonic color and "impact."
+- **Composition philosophy (the throughline):** "Harmony... was kind of created as a byproduct of doing that with melody" — historically, melody moved first and harmony emerged as a side effect
+  - The modern songwriter can **reverse-engineer** that process: start with a chord progression, voice-lead it (connect chord to chord by moving individual notes the shortest distance, via inversions), then fill the remaining gaps with passing tones for more harmonic color and "impact."
   - Explicitly framed as one of Jared's favorite composition concepts in general, not guitar-specific, though he applies it to the fretboard here.
   - **Practice takeaway, stated directly and generally applicable to any known chord:** take any chord shape you already know, find where two voice-led notes are a whole step or more apart, fill in an extra passing note, and listen to what it creates — no need to identify the resulting chord theoretically first.
 

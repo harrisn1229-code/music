@@ -29,7 +29,8 @@ tags: [yt-note, music, theory, intervals, chords, reharmonization, extended-chor
 
 **Interval-number theory (basics, ~0:50–2:00)**
 - An interval = pitch difference between two notes; its **number** comes from counting scale degrees on the major scale of the bottom note (C→E = 3 notes counted = "third"), its **quality** (major/minor) is layered on top of the number.
-- Upper extensions (9, 11, 13) are literally the **2, 4, 6** an octave higher — same note, different name, used when there's already a root/3rd/5th/7th below it to stack onto. Concrete voicing moves: replacing the 3rd of a chord with the 2 gives a sus2/add2 (C2/Csus2) rather than a 9-chord; replacing the 3rd with the 4 gives a sus4; keeping the 3rd and adding the 4/11 on top of an already-complete chord gives an 11-chord (dominant 11, minor 11).
+- Upper extensions (9, 11, 13) are literally the **2, 4, 6** an octave higher
+  - Same note, different name, used when there's already a root/3rd/5th/7th below it to stack onto. Concrete voicing moves: replacing the 3rd of a chord with the 2 gives a sus2/add2 (C2/Csus2) rather than a 9-chord; replacing the 3rd with the 4 gives a sus4; keeping the 3rd and adding the 4/11 on top of an already-complete chord gives an 11-chord (dominant 11, minor 11).
 
 **Every interval against a fixed root, and the chord family it opens up (~2:00–8:30)** — root held at C, moving chromatically down from the octave through all 12 intervals:
 - **Major 7th (B)** → major 7th chords, major 9 chords.

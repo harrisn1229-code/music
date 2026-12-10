@@ -55,14 +55,14 @@ tags: [production, arrangement, frequency, reference]
 ## From videos
 
 - **A guitar-specific instance of "give each layer its own space" decided at the instrument, before tracking: separate three stacked rhythm-guitar parts by pickup selection + effect rather than by writing different material.**
-  - Bed/arpeggiated part on the middle pickup (both pickups blended) with light tremolo
+  - Bed/arpeggiated part on the middle pickup (both pickups blended) with light tremolo.
   - Backbeat-accent part switched to the bridge pickup with tremolo off "to give our second part its own sonic space"
   - Melodic double-stop part switched again to the neck pickup for the same stated reason.
   - All three parts share the same underlying triad chords — the separation is entirely tone/pickup, decided at the amp, not carved afterward with EQ ([[Masking and Carving]] is the repair-shop version of this same problem).
   - Full three-part system → [[Layering Rhythm Guitar Parts with Triads]]. — Jack Ruch, [[Make Your Rhythm Guitar Sound Like A Record]]
 - **Pre-highlight patches before the session** — Disclosure starred their favorite [[Roland D-50]] sounds the afternoon before streaming "so there's less messing about" mid-write; choose sounds while browsing, write while writing (the palette-slot philosophy, from the source) — Disclosure, [Making Beats + Talk stream](https://youtu.be/1GhqAf9lc3A)
 - **Build a palette by deciding what to say no to, not by collecting more samples**
-  - Pick a specific reference feel (KSHMR's example: a "Peru meets psy-trance" hybrid), then actively reject anything outside it
-  - a clean snare loses out to ethnic percussion that fits the Peru side, and only the hardest psy-trance sounds get used rather than the genre's whole palette
+  - Pick a specific reference feel (KSHMR's example: a "Peru meets psy-trance" hybrid), then actively reject anything outside it.
+  - A clean snare loses out to ethnic percussion that fits the Peru side, and only the hardest psy-trance sounds get used rather than the genre's whole palette.
   - Constraint is what produces a recognizable, personal sound — producers with a distinctive signature are reliably using fewer, more deliberately-chosen sources, not pulling from everything available.
-  - — KSHMR (Sol State), [KSHMR MUSIC PRODUCTION Q&A](https://www.youtube.com/watch?v=ZdipHMBxPlA)
+  - *Source:* KSHMR (Sol State), [KSHMR MUSIC PRODUCTION Q&A](https://www.youtube.com/watch?v=ZdipHMBxPlA)

@@ -37,7 +37,8 @@ Brandon D'Eon walks through seven commonly-contradicted pieces of guitar advice 
   - **Sweep picking** is named as better learned through dedicated exercises — its failure modes (notes ringing together, pick-angle consistency, muting, note-spacing evenness, hand-sync) are numerous and specific enough that isolated, repeatable drilling outperforms picking it up incidentally from songs.
 - **Debate 5 — Is the CAGED system a useful learning tool or a crutch?**
   - His own resolved position: leans toward "crutch," though he flags it as useful for beginners specifically.
-  - The critique: CAGED teaches memorized shapes, not the underlying notes that make up a chord or scale, which breaks down the moment you need a voicing or scale position outside the five CAGED shapes — worked example: identifying which CAGED shape a given Phrygian scale position belongs to is genuinely ambiguous (two different CAGED shapes both technically "fit" the same notes), which undercuts CAGED's claimed clarity.
+  - The critique: CAGED teaches memorized shapes, not the underlying notes that make up a chord or scale, which breaks down the moment you need a voicing or scale position outside the five CAGED shapes
+    - Worked example: identifying which CAGED shape a given Phrygian scale position belongs to is genuinely ambiguous (two different CAGED shapes both technically "fit" the same notes), which undercuts CAGED's claimed clarity.
   - His alternative: learn the actual notes/scale-degree construction directly rather than routing everything through five memorized shapes.
   - *(Contrast with this vault's own CAGED-based material — [[CAGE System Scale Shapes]], [[Positional CAGED Soloing with Matched Modes and Arpeggios]] — which treats CAGED as a practical organizing tool rather than a crutch; flagged as a genuine pedagogical disagreement worth being aware of, not a vault error.)*
 - **Debate 6 — Does music theory help or hurt musicianship/creativity?**

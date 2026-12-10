@@ -20,7 +20,8 @@ briefed: 2026-W31
 
 ## Synopsis
 
-- Despite the title, this isn't about a dedicated "auto transpose" MIDI device — it's a Live 12.3-beta Splice-browser trick (clicking a loop's Key field auto-transposes the whole filtered batch to the song's key) used as the seed for a full loop-collage workflow. dnksaus filters Splice for melodic loops in a target mode, key-matches them all in one click, then uses Session View's Follow Action (Any + Unlinked + Legato) to randomly shuffle between them into an ADHD-style collage, smooths the hard cuts with a crossfade, and layers in a basic drum pattern.
+- Despite the title, this isn't about a dedicated "auto transpose" MIDI device
+  - It's a Live 12.3-beta Splice-browser trick (clicking a loop's Key field auto-transposes the whole filtered batch to the song's key) used as the seed for a full loop-collage workflow. dnksaus filters Splice for melodic loops in a target mode, key-matches them all in one click, then uses Session View's Follow Action (Any + Unlinked + Legato) to randomly shuffle between them into an ADHD-style collage, smooths the hard cuts with a crossfade, and layers in a basic drum pattern.
   - The back half turns the bounced collage into raw material for further sound design: a Granulator 3 in Cloud mode ties the loops into one atmospheric blanket, an Auto Filter with a phase-offset LFO widens it, a Binary-LFO volume macro adds a "sometimes mute" effect, and — for a second, texture-focused pass — the whole thing gets consolidated and sliced to a new MIDI track with warp timing preservation off for playable pseudo-granular chunks.
 
 ## Techniques

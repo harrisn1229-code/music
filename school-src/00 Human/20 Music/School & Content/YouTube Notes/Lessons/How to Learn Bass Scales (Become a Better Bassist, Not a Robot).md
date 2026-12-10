@@ -50,7 +50,8 @@ briefed: backlog
 - **[~7:30–9:00] Scale-degree-first melody analysis — the "don't learn from tabs" method.**
   - Central instruction: whatever melody you learn, analyze how its notes map onto **scale-degree numbers**, not raw fret positions from a tab — that's what makes a learned melody transposable to any key later.
   - Worked twice: **"Deck the Halls"** in E major — starts on the 5th scale degree, then walks down 5-4-3-2-1-2-3-1.
-  - Second example (garbled by caption auto-transcription mid-phrase, low confidence on exact wording but pattern is clear) — a G-major melody starting on the root, moving root→5th→4th→3rd→2nd→up to the octave→back down to the 5th→repeat→then 4-3-4; content and phrase shape strongly suggest the *Star Wars* main title, referenced explicitly by name in the very next sentence ("so if I want something to sound like Deck the Halls or [Star Wars]...").
+  - Second example (garbled by caption auto-transcription mid-phrase, low confidence on exact wording but pattern is clear) — a G-major melody starting on the root, moving root→5th→4th→3rd→2nd→up to the octave→back down to the 5th→repeat→then 4-3-4
+    - Content and phrase shape strongly suggest the *Star Wars* main title, referenced explicitly by name in the very next sentence ("so if I want something to sound like Deck the Halls or [Star Wars]...").
   - This scale-degree-number approach to melody-learning is a direct sibling of [[Steal Like a Bassist — Ear-Training from Known Melodies]]'s by-ear method — same goal (transposable melody vocabulary), different route in (read/derive the degree numbers analytically vs. sing-and-search by ear).
 - **[~9:00–9:45] The foundation-then-flavor bass-line-construction principle.**
   - Stated as the key to actually using scale notes in a bass line without stepping on the band: **start from the foundation** — root notes on beat 1 or wherever the chord changes land — and only **then** add scale-derived flavor notes around that foundation.
@@ -87,7 +88,9 @@ briefed: backlog
 ## Not routed (and why)
 
 - Pure instrument/theory lesson — no plugins, processing, mixing, or production content anywhere in the video, so Steps 4 (plugin notes), 6 (wishlist), and 7 (chains) of the enrichment workflow have nothing to do here.
-  - No full song was taught (no chords/structure/arrangement walkthrough) — "Deck the Halls," the Star Wars theme, and the three bass-line examples are all brief excerpts used to teach the scale-degree method and the foundation-plus-flavor principle, not song lessons in their own right, so no new `20 Music/Library/` notes were created; the excerpts are captured instead inline on [[Bass Scale Shapes — Major, Minor, Pentatonic & Blues]] and [[Steal Like a Bassist — Ear-Training from Known Melodies]].
+  - No full song was taught (no chords/structure/arrangement walkthrough)
+    - "Deck the Halls," the Star Wars theme, and the three bass-line examples are all brief excerpts used to teach the scale-degree method and the foundation-plus-flavor principle, not song lessons in their own right, so no new `20 Music/Library/` notes were created
+    - The excerpts are captured instead inline on [[Bass Scale Shapes — Major, Minor, Pentatonic & Blues]] and [[Steal Like a Bassist — Ear-Training from Known Melodies]].
   - [[Song Practice]] is an auto-generated dashboard maintained by `/song-status`/`/assign-songs`/`/closeday` and wasn't hand-edited, per the workflow's note that it's machine-managed.
 
 ## Source

@@ -26,7 +26,14 @@ tags: [chain, keys, track]
   - *Clavinet C* for funk comping · *Pianet* for the "I Am the Walrus" tine sound → [[Keyscape — Clavinet C]] / [[Keyscape — Pianet]]
 - **[[Operator]]** for DX7-style FM e-piano (80s glass; modern trap loves it pitched dark). → [[Operator — DX7 FM E-Piano]]
 - **[[Nexus]]** EP patches when it needs to be produced-and-done in 10 seconds.
-- 🎬 **A vintage/ambient Rhodes chain built around a found a cappella, plus a doubling piano layer for body.** Rhodes chords (freestyled in C minor, the personal home key, then transposed back to the source's pitch when done) → **J37 tape** ("my favorite preset," a "metallic drum loop" character) → **ShaperBox filter preset** (rolls off the highs, turns the part into more of a pad) → **spring reverb**, "to give it more of a vintage sound." A doubling piano (Teletone Audio "Postcard Piano," unowned — third confirmed use, see [[Plugin Wishlist]]) copies the exact same chords for body, then gets its own **"Reels" "Excited Tape" preset** (harshness + flutter both up) + a few original licks/riffs + a **Portal** instance for extra character.
+- 🎬 **A vintage/ambient Rhodes chain built around a found a cappella, plus a doubling piano layer for body.**
+  - Rhodes chords: freestyled in C minor (the personal home key), then transposed back to the source's pitch.
+  - → **J37 tape** ("my favorite preset," a "metallic drum loop" character).
+  - → **ShaperBox filter preset**: rolls off the highs and turns the part into more of a pad.
+  - → **spring reverb**, "to give it more of a vintage sound."
+  - A doubling piano (Teletone Audio "Postcard Piano," unowned; third confirmed use, see [[Plugin Wishlist]]) copies the exact same chords for body.
+    - It gets its own **"Reels" "Excited Tape" preset** (harshness + flutter both up).
+    - Plus a few original licks/riffs and a **Portal** instance for extra character.
   - Owned-lane mapping: J37 → [[Kramer Tape]]; ShaperBox filter → [[Shaper]]; spring reverb → [[Ghz DC19 3]].
   - → [[Kramer Tape]], [[Shaper]], [[Ghz DC19 3]], [[Portal]], [[Plugin Wishlist]], [[Melody Writing]] — loner, [we made a crazy r&b trapsoul song!? (making a beat from scratch around an acapella)](https://www.youtube.com/watch?v=39aHjEJ5-FU)
 - 🎬 **Voice-memo-to-DAW chord workflow + a named go-to Wurlitzer patch.** Chord progressions found away from the studio get voice-memo'd on the phone first "so I could remember it," then rebuilt in the DAW
@@ -42,8 +49,8 @@ tags: [chain, keys, track]
 
 - **The behind-the-beat feel can be printed, not quantized**
   - 🎬 Kenny runs the Rhodes through a Strymon Deco "for some lag": tape-slew as a feel artifact.
-  - Owned lane: [[Cassette]] or [[EchoBoy]] tape mode (single subtle repeat), or a small positive track delay
-  - — [R&B Vibes Beat](https://youtu.be/XJEEE7q2oEA).
+  - Owned lane: [[Cassette]] or [[EchoBoy]] tape mode (single subtle repeat), or a small positive track delay.
+  - *Source:* [R&B Vibes Beat](https://youtu.be/XJEEE7q2oEA).
 - **Ninth chords nearly always** (Howard Lawrence's default color) — EPs love extensions; voice them mid-register so the mud zone stays clear.
 - Commit to audio when the patch is dialed ([[FX Chain System]] bounce-in-place).
 
@@ -92,7 +99,8 @@ Routing: **Electric Piano → [[2 Inst-Synth Group|Inst-Synth Group]] → [[3 In
 ## From videos
 
 - **Deliberately minor, sub-2 dB piano processing on an already-good mix stem: mid/side narrowing on the sides, a light kick-sidechain to pull certain frequencies more mono during kick hits, and an overall light EQ pass purely for thickness.**
-  - "This is all minor stuff, right? Taking out some sides, doing some really soft moves on here, a little bit of mid/side work on this piano, hitting it with a little bit of side chain off the kick, making it a little more mono in certain frequencies, and then doing some overall light EQ. Nothing over... nothing over 2 dB. For me it just kind of thickened him up a little bit." A useful reminder that a piano's stereo width can be narrowed dynamically (via sidechain) rather than only with a static M/S EQ move.
+  - "This is all minor stuff, right? Taking out some sides, doing some really soft moves on here, a little bit of mid/side work on this piano, hitting it with a little bit of side chain off the kick, making it a little more mono in certain frequencies, and then doing some overall light EQ. Nothing over... nothing over 2 dB. For me it just kind of thickened him up a little bit."
+  - A reminder that a piano's stereo width can be narrowed dynamically (via sidechain), not only with a static M/S EQ move.
   - → [[Width and Stereo]], [[Sidechaining]], [[EQ]], [[Dua Lipa Vocal Chain]] — Mix with the Masters (Josh Gudwin), [[Mixing Dua Lipa's vocals with Josh Gudwin]]
 - **A vintage/ambient Rhodes chain (J37 tape → ShaperBox filter/pad → spring reverb) plus a doubling Teletone Audio "Postcard Piano" layer (Reels "Excited Tape" preset → licks/riffs → Portal), built around a found a cappella**
   - See the inline 🎬 note in §1 above.

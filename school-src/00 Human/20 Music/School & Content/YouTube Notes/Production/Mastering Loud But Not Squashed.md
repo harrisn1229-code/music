@@ -43,7 +43,9 @@ briefed: backlog
   - Oversampling reduces aliasing distortion; aliasing distortion causes **phase cancellation in the highs**, which quietly costs loudness two ways at once — attenuating important high-frequency content directly, and lowering overall level through destructive interference. → [[Phase Alignment]]
 - **Normalization strategy: don't master TO −14 LUFS — master a little above it.**
   - Streaming platforms (YouTube, Spotify, etc.) normalize to roughly −14 LUFS; mastering directly to that number is a common mistake (self-admitted).
-  - A master pulled up to roughly **−10 to −9 LUFS** using upward processing plus thoughtful limiting still sounds louder than a −14 LUFS master *even after* normalization, because the quiet detail pushed forward stays audible post-normalization — but only if dynamics weren't destroyed getting there; a smashed master doesn't get this benefit regardless of its pre-normalization LUFS number. → [[Clipping and Loudness]]
+  - A master pulled up to roughly **−10 to −9 LUFS** using upward processing plus thoughtful limiting still sounds louder than a −14 LUFS master *even after* normalization, because the quiet detail pushed forward stays audible post-normalization — but only if dynamics weren't destroyed getting there
+    - A smashed master doesn't get this benefit regardless of its pre-normalization LUFS number.
+    - → [[Clipping and Loudness]]
 - **Dual-mono (unlinked L/R) limiting — separate the signal into left and right channels, insert identical limiters on each, unlinked.**
   - Each limiter then only attenuates when *its own* channel crosses threshold, rather than both channels ducking together (similar to running channel link low/off) — this lets the signal push to a noticeably higher level while still avoiding aggressive attenuation, since a loud moment on one side no longer forces gain reduction on the quieter side too.
   - Named specifically effective with the **Sonnox Oxford Limiter**, using its **Enhance function** to amplify quieter details alongside the peak-down limiting itself.
@@ -52,7 +54,9 @@ briefed: backlog
   - Look-ahead lets a limiter capture peaks early, which attenuates transients and reduces important dynamic high-frequency content, the same way it costs loudness on a compressor.
   - Separately: true-peak limiting mode *also* reduces transient impact and reads as quieter, so instead of enabling TP mode on the limiter itself, **monitor true peaks with a separate meter and pull the output down manually** to stay clear of overs.
   - *(Note: this is a genuinely contrarian stance — most other Sage Audio mastering content on this vault, and the owned [[Ozone 9 Maximizer]]/[[Pro-L 2]] chain settings, explicitly recommend TP-mode limiting with a −1.0 dBTP ceiling as the safe default. Worth A/B-testing rather than adopting outright.)* → [[Limiting]]
-- **Clipping mechanism, explained: adds high-frequency noise that functions like an exciter, which is why it helps rather than hurts transient perception.** Whenever a clipper's threshold is crossed, it introduces a form of high-frequency noise/harmonic content — this brightens the master overall and, somewhat counter-intuitively, *helps retain the sense of transients* because the added high-frequency noise makes the transient easier for the ear to identify against the rest of the mix, even though the clip itself is technically shaving the peak. → [[Clipping and Loudness]], [[kHs Clipper]]
+- **Clipping mechanism, explained: adds high-frequency noise that functions like an exciter, which is why it helps rather than hurts transient perception.** Whenever a clipper's threshold is crossed, it introduces a form of high-frequency noise/harmonic content
+  - This brightens the master overall and, somewhat counter-intuitively, *helps retain the sense of transients* because the added high-frequency noise makes the transient easier for the ear to identify against the rest of the mix, even though the clip itself is technically shaving the peak.
+  - → [[Clipping and Loudness]], [[kHs Clipper]]
 
 ## Routed to
 

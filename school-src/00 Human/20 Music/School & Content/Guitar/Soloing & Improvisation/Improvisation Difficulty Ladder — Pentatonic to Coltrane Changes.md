@@ -8,7 +8,9 @@ music_enriched: true
 
 # Improvisation Difficulty Ladder — Pentatonic to Coltrane Changes
 
-A practice-sequencing framework: six stages of soloing harmony, each isolating exactly one new harmonic tool over a deliberately simple vamp before moving on. The ladder is organized by *which harmonic tool unlocks the level*, not by tempo or technical difficulty — a genuinely different axis from [[Positional CAGED Soloing with Matched Modes and Arpeggios]] (which is about neck coverage within one harmonic context) or [[10 Hidden Soloing Mistakes and Constraint-Based Fixes]] (about phrasing constraints).
+- A practice-sequencing framework: six stages of soloing harmony, each isolating exactly one new harmonic tool over a deliberately simple vamp before moving on.
+- The ladder is organized by *which harmonic tool unlocks the level*, not by tempo or technical difficulty
+- A genuinely different axis from [[Positional CAGED Soloing with Matched Modes and Arpeggios]] (which is about neck coverage within one harmonic context) or [[10 Hidden Soloing Mistakes and Constraint-Based Fixes]] (about phrasing constraints).
 
 ## The ladder
 
@@ -23,7 +25,10 @@ A practice-sequencing framework: six stages of soloing harmony, each isolating e
 
 ## How to use it
 
-Each level should be practiced as its own isolated vamp before combining — the point is that levels 1–3 deliberately hold the harmony still (via substitute-chord vamps) so the only variable changing is the scale/mode being applied, then levels 4–6 introduce actual harmonic motion on top of an already-comfortable scale toolkit. Skipping straight to level 5 or 6 without having drilled the scale vocabulary in isolation first (levels 1–3) is the likely failure mode — same principle as [[Positional CAGED Soloing with Matched Modes and Arpeggios]]'s point that new positions don't fix a chord-tone-targeting gap, more scales alone don't fix an unfamiliarity with functional harmony.
+- Each level should be practiced as its own isolated vamp before combining
+- The point is that levels 1–3 deliberately hold the harmony still (via substitute-chord vamps) so the only variable changing is the scale/mode being applied, then levels 4–6 introduce actual harmonic motion on top of an already-comfortable scale toolkit.
+- Skipping straight to level 5 or 6 without having drilled the scale vocabulary in isolation first (levels 1–3) is the likely failure mode
+- Same principle as [[Positional CAGED Soloing with Matched Modes and Arpeggios]]'s point that new positions don't fix a chord-tone-targeting gap, more scales alone don't fix an unfamiliarity with functional harmony.
 
 ## Related
 

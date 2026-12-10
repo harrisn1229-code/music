@@ -30,9 +30,12 @@ Opens the "You Suck at Mixing" series with the prep pass that happens before any
 - **Extract chains from a drum rack before bouncing, so each hit gets its own stem** — exporting a drum rack as one track bakes every hit together into a single audio file with no way to separate them afterward.
   - Right-click a drum sound inside the rack and hit Extract Chains: it becomes its own track with its own MIDI, its own drum rack, and any audio effects that were on that specific hit.
   - Label each resulting track clearly.
-- **Export settings that matter for a mixdown bounce** — select individual tracks (note: exporting a selected group bounces both a combined group file AND each track individually — redundant but sometimes useful); extend the render length a bit past the end of the track to catch reverb/delay tails; leave Normalize ON even though it maximizes each stem's level and destroys the relative volumes you'd set — see why below; leave dither OFF (that's a master-track-only step); convert tracks to mono where it makes sense.
+- **Export settings that matter for a mixdown bounce** — select individual tracks (note: exporting a selected group bounces both a combined group file AND each track individually — redundant but sometimes useful); extend the render length a bit past the end of the track to catch reverb/delay tails; leave Normalize ON even though it maximizes each stem's level and destroys the relative volumes you'd set — see why below; leave dither OFF (that's a master-track-only step)
+  - Convert tracks to mono where it makes sense.
 - **Normalize on export is deliberate, not a mistake** — normalizing turns every stem up to be as loud as possible without clipping, which wrecks whatever relative-volume balance existed in the writing phase.
-  - That's the point: redoing the relative volumes a second time (in the next video) produces a better result than the first pass, and it forces you to reckon with any elements that were buried or hidden in the original mix — they'll come back in loud and force a real decision about whether they're needed at all. → [[Gain Staging]]
+  - That's the point: redoing the relative volumes a second time (in the next video) produces a better result than the first pass, and it forces you to reckon with any elements that were buried or hidden in the original mix
+    - They'll come back in loud and force a real decision about whether they're needed at all.
+    - → [[Gain Staging]]
 - **Organize the fresh mixdown project before touching a single fader** — drag every bounced file into a new empty Live set, holding Cmd/Ctrl so each one lands on its own track.
   - Color-code tracks by instrument group (all snares one color, all hi-hats another, etc.), and within each group order the elements top-to-bottom by when they occur in the track — a "downward staircase" layout.
   - This groundwork is what makes the relative-volumes pass fast and organized.

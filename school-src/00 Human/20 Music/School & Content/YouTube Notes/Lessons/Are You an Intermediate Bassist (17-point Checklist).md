@@ -64,7 +64,9 @@ The full 17-point checklist, grouped into the video's own three chunks (basics, 
 12. **Play with a drummer.**
     - Framed as particularly important because bass and drums form the rhythm section's core and "communicate in a special way."
     - Two concrete sub-skills named: know the names of the pieces of a drum kit, and know how to build a bass rhythm that gels with a drum beat — either by **following the kick drum**, or by falling back on a simple supportive rhythm like **chugging quarter or eighth notes**. → [[Locking In With the Drummer]]
-13. **Jam with other instruments.** Two named sub-skills: (a) if you're the one starting a jam for a guitarist/keys player to join, can you create a **one-chord vamp** as opposed to a full chord progression; (b) if someone else already started the jam, can you **find the root note(s)** and play from there. → [[Root-Fifth Bass Lines and the 3-Step Style Rhythm Formula]]
+13. **Jam with other instruments.**Two named sub-skills: (a) if you're the one starting a jam for a guitarist/keys player to join, can you create a **one-chord vamp** as opposed to a full chord progression
+   - (b) if someone else already started the jam, can you **find the root note(s)** and play from there.
+   - → [[Root-Fifth Bass Lines and the 3-Step Style Rhythm Formula]]
 14. **Listen to who you're playing with — real people or a recording — and train your ear.**
     - Framed as opening your attention outward to the band rather than staying locked on your own playing; stated payoff is both social (nobody wants to play with someone who isn't listening) and musical (listening generates better ideas for what/how to play).
     - Two concrete sub-skills: play with **dynamics** (loud/quiet, responsive to what you're hearing), and **ear-train enough to tell major from minor chords apart by ear**. → [[Steal Like a Bassist — Ear-Training from Known Melodies]]
@@ -102,7 +104,8 @@ The full 17-point checklist, grouped into the video's own three chunks (basics, 
 
 - No production/mixing/plugin content — this is a pure instrument self-assessment checklist, so Steps 4 (plugin notes), 6 (wishlist), and 7 (chains) of the enrichment workflow have nothing to do here.
   - No song is taught start-to-finish (each named song is a short pass/fail test clip, not a breakdown), so no Library note was created or touched.
-  - Bass chords/triads content (Point 16) is folded into the [[Root-Fifth Bass Lines and the 3-Step Style Rhythm Formula]] bullet rather than getting its own [[Bass Chords and Double Stops]] addition — the video's worked example never leaves root/fifth territory in practice (it names triads as a category but the on-camera demo only builds roots then fifths), so the triads mention is noted inline on the routed bullet rather than manufacturing a separate double-stops tip that isn't actually in the transcript.
+  - Bass chords/triads content (Point 16) is folded into the [[Root-Fifth Bass Lines and the 3-Step Style Rhythm Formula]] bullet rather than getting its own [[Bass Chords and Double Stops]] addition
+    - The video's worked example never leaves root/fifth territory in practice (it names triads as a category but the on-camera demo only builds roots then fifths), so the triads mention is noted inline on the routed bullet rather than manufacturing a separate double-stops tip that isn't actually in the transcript.
   - No vintage gear or sound/sample-selection content.
   - [[Song Practice]] is machine-maintained and wasn't hand-edited.
 

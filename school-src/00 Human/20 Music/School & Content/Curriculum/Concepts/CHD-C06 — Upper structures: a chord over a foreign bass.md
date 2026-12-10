@@ -18,11 +18,17 @@ lesson: 2
 >
 > **Bass note isn't** → a new composite chord with its own name, function and resolution.
 >
-> Reliable home position: the upper structure's root on the **♭6 of a major key** (natural 7 of a minor key).
+> Reliable home position: the **bass on the ♭6 of a major key** (natural 7 of a minor key), the minor triad a major 3rd above it — **Em over C** in E major.
 
 ## Why it matters
 
-- One triad gives six chords depending on the bass note: ♭6 major (maj7♯11), ♭7 dominant 13, iv minor 6/9, altered dominant, and two rarer suspended-dominant readings.
+- One triad, six chords — Em (E G B) in E major, set by the bass:
+  - **Cmaj7** over C (♭6)
+  - **D6/9sus4** over D (♭7)
+  - **A9 with no 3rd** over A (4)
+  - **G♯m(maj7)♭13** over G♯ (3)
+  - **F♯7sus4♭9** over F♯ (2)
+  - **Fmaj7(9, ♯11)** over F (♭2)
 - It's a slash chord pushed further — the bass needn't be a chord tone. The real skill is the bass motion connecting two readings.
 
 ## Drill

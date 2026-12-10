@@ -24,7 +24,9 @@ A workflow tip built around FL's "Sequence" articulator tool: instead of hand-dr
 
 ## Techniques
 
-- **Use the Sequence articulator to generate non-obvious automation placements** — create a quick volume automation clip on a sample (the automation button on the sample), then open its Articulator tools and run Sequence — a fast way to try out a range of creative automation-curve placements rather than manually drawing each variant by hand. Works with swing settings on the sequenced automation too. → [[Automation]]
+- **Use the Sequence articulator to generate non-obvious automation placements** — create a quick volume automation clip on a sample (the automation button on the sample), then open its Articulator tools and run Sequence
+  - A fast way to try out a range of creative automation-curve placements rather than manually drawing each variant by hand. Works with swing settings on the sequenced automation too.
+  - → [[Automation]]
 - **Not limited to volume** — the same Sequence-generated automation approach applies to filters and EQ bands, not just volume fades; described specifically as "really cool on synths."
 - **Standard structural move: cut the bass pre-chorus, then restore it** — automate the master channel (or the bass bus) to remove low end just before the chorus hits, then bring it back at the drop for a harder-hitting impact — cited as the standard automation move for this, worth knowing even outside the Sequence-tool trick.
 - **Automate effect on/off states, not just knob values** — toggling an entire effect (or effector-plugin slot) on and off via automation was called out alongside volume/reverb/filter automation as a legitimate target.

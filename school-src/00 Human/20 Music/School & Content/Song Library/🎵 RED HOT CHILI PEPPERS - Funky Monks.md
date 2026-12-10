@@ -39,7 +39,9 @@ swept: 2026-07-19
 ## Chords
 **Key:** E · 92 BPM
 
-The verse/intro is genuinely a one-chord funk vamp, not a progression — Frusciante's signature lick is a hammer-on/pull-off riff (A♯ and D hammered together on the G and B strings) worked around a single center, colored with the E blues scale and E minor pentatonic's ♭3 (the riff sits melodically on G, the ♭3 of E). No chord changes happen under it — it's rhythm and scale-tone bending doing all the work, the classic funk move of never resolving because there's nothing to resolve *from*.
+- The verse/intro is genuinely a one-chord funk vamp, not a progression
+- Frusciante's signature lick is a hammer-on/pull-off riff (A♯ and D hammered together on the G and B strings) worked around a single center, colored with the E blues scale and E minor pentatonic's ♭3 (the riff sits melodically on G, the ♭3 of E).
+- No chord changes happen under it — it's rhythm and scale-tone bending doing all the work, the classic funk move of never resolving because there's nothing to resolve *from*.
 
 The hook/chorus is where actual chord motion shows up: A5 – C5 – D♯5 – D5 – F7 – E → **IV – ♭VI – vii – ♭VII – ♭II7 – I**, a chromatic, non-diatonic power-chord slide (not a functional cadence — ♭II7 sliding into I is a tritone-flavored rock move, not a real Neapolitan resolution) that finally lands the riff back on the tonic E before the vamp resumes.
 

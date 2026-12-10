@@ -59,7 +59,8 @@ briefed: backlog
 - **[~7:47–9:26] Level 4.5 (secret) — a ghost note that makes the picking easier, not just texture.**
   - A ghost note (marked `X`) is a pluck/pick with the strings muted instead of fretted.
   - Novoselic plays one **on beat 3**.
-  - The video's real point isn't the percussive sound — it's that the ghost note **solves a picking-mechanics problem**: down-strokes feel more natural on the beat and up-strokes off the beat, so the ghost note on beat 3 supplies a "free" down-stroke that isn't tied to a real pitch, which then lets the next (off-beat, real) note fall naturally on an up-stroke, landing back on a down-stroke for beat 4.
+  - The video's real point isn't the percussive sound
+    - It's that the ghost note **solves a picking-mechanics problem**: down-strokes feel more natural on the beat and up-strokes off the beat, so the ghost note on beat 3 supplies a "free" down-stroke that isn't tied to a real pitch, which then lets the next (off-beat, real) note fall naturally on an up-stroke, landing back on a down-stroke for beat 4.
   - **Full picking pattern given, down/up marked:** `down up down down up down up down down down down up down down`. → [[Ghost Notes (Slap Bass)]], [[Pick Grip, Attack Mechanics, and Picking Patterns]]
 
 - **[~9:26–end] Level 5 — the monster slide, and two deliberately-quirky timing details.**

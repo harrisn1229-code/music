@@ -32,7 +32,7 @@ Roland's analog flagship — eight voices, two VCOs each, and the luxury polysyn
   - A deliberately opposite role to the Mike Dean layered-pad use below — here the Jupiter-8 does the least musical work (one note) but gets the most extreme processing, because its job is a single attention-grabbing hit, not a sustained texture.
   - → [[Cassette]], [[Reverb]], [[Soulful Sample Stacking Chain]], [[Sound Selection Guide]] — loner, [use this easy technique to take your samples to the next level!? (making a soulful sample)](https://www.youtube.com/watch?v=vN0fgGDxp6E)
 - Mike Dean — CS-80 + Jupiter-8 layered pads are "the core of the Mike Dean sound," heard across Travis Scott's *Astroworld*, "Pick Up the Phone," and the "Goosebumps" remix
-  - Digital-emulation recipe (Arturia Jup-8 V default patch: sawtooth + rectangle wave, wide Fine Tune, chorus/reverb/overdrive, modulated chorus + cutoff, layered with CS-80 V4 "Classic Strings")
+  - Digital-emulation recipe (Arturia Jup-8 V default patch: sawtooth + rectangle wave, wide Fine Tune, chorus/reverb/overdrive, modulated chorus + cutoff, layered with CS-80 V4 "Classic Strings").
   - → [[Sound Selection Guide]], [[Layering and Stacking]] — loner, [mike dean's secret 'astroworld' synth techniques!?](https://www.youtube.com/watch?v=2bJGXDlSFdY)
 - Duran Duran — *Rio* era: Nick Rhodes' Jupiter-8 arps and stabs ("Hungry Like the Wolf", "Rio") are the canonical documented showcase.
 - Genre/era: early-80s new wave/synthpop luxury lane, Italo, and the [[Synthwave]] revival's "expensive pad" register → [[BED Slot]], [[LEAD Slot]].

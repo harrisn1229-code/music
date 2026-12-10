@@ -26,7 +26,9 @@ briefed: backlog
 ## Techniques
 
 ### Songwriting (Howard segment)
-- **Write a simple "Motown" song, then remix the acapella and beef the chords up.** Their repeat strategy (Holding On, others): sit at a piano with Jimmy Napes, write a classic major/minor-chord song, then take the vocal and remix it — **melodies written over simple chords sound more interesting once you re-harmonize underneath them.** → songwriting; see [[Disclosure - Holding On ft. Gregory Porter Twitch Breakdown]].
+- **Write a simple "Motown" song, then remix the acapella and beef the chords up.** Their repeat strategy (Holding On, others): sit at a piano with Jimmy Napes, write a classic major/minor-chord song, then take the vocal and remix it
+  - **melodies written over simple chords sound more interesting once you re-harmonize underneath them.** → songwriting
+  - See [[Disclosure - Holding On ft. Gregory Porter Twitch Breakdown]].
 - **Sample your *own* song** — "Boss" sampled the chorus of another (slower, unpitched) song Guy had written; lifting an acapella and re-scoring under it is a recurring move. → [[Sampling and Sound Selection]].
 - **Chords are the root** — Howard won't change chords late ("a whole new flavor"); the mood and even the lyric flow from the chord. Latch is a 6/8 triplet-feel dance record (rare — chasing the Tears for Fears "Everybody Wants to Rule the World" lineage). → songwriting.
 

@@ -27,11 +27,14 @@ Each is defined by **one note**, and that note produces one chord you couldn't o
 
 **The single most common non-diatonic chord in rock and pop.**
 
-`I – ♭VII – IV` (C–B♭–F in C) is everywhere. The B♭ isn't in C major — it comes from **C Mixolydian**, which is major with a ♭7. You can equally describe it as borrowed from the parallel minor; both readings are valid and produce the same chord.
+- `I – ♭VII – IV` (C–B♭–F in C) is everywhere.
+- The B♭ isn't in C major — it comes from **C Mixolydian**, which is major with a ♭7.
+- You can equally describe it as borrowed from the parallel minor; both readings are valid and produce the same chord.
 
 **Why it sounds the way it does:** ♭VII has **no leading tone**. There's no B natural pulling up to C, so the progression lifts and drifts rather than pulling home. That's the "modal" quality — motion without the dominant's gravity.
 
-This is also a Beatles signature. Along with descending chromatic bass lines under a held chord ("Michelle," "Something" — see [[Chromatic Bass Lines]]), the borrowed ♭VII is the device that shows up across their catalogue and is a large part of why the harmony sounds like it does.
+- This is also a Beatles signature.
+- Along with descending chromatic bass lines under a held chord ("Michelle," "Something" — see [[Chromatic Bass Lines]]), the borrowed ♭VII is the device that shows up across their catalogue and is a large part of why the harmony sounds like it does.
 
 ## Dorian and the major IV
 
@@ -52,7 +55,8 @@ Dorian vamps are all over neo-soul, house, lo-fi and modern R&B precisely becaus
 
 `♭VI – ♭VII – i` — **F – G – Am** in A minor.
 
-All three chords are diatonic to natural minor. It's everywhere in trap, metal and film scoring, and it works because it climbs stepwise into the tonic with no dominant at all — the ♭VII moves up a whole step to i, which is a completely different feel to V–i.
+- All three chords are diatonic to natural minor.
+- It's everywhere in trap, metal and film scoring, and it works because it climbs stepwise into the tonic with no dominant at all — the ♭VII moves up a whole step to i, which is a completely different feel to V–i.
 
 Related and equally common: `i – ♭VI – ♭III – ♭VII` (Am–F–C–G), already listed in [[Chord Progressions]] under minor keys. That's the minor-key equivalent of the axis loop, and it's the default harmonic bed for a large amount of trap and drill.
 
@@ -75,7 +79,8 @@ Think **parallel, not derivative**: "D minor with a raised 6th," not "the white 
   - **Voicing trick:** skip the full chord vocabulary and just stack the characteristic 6th onto a plain tonic minor triad/power chord (A-C + F♯) for an instant Dorian-colored sound.
   - Worked comparison: the same i–♭VI–♭III–♭VII progression voiced in plain triads (natural minor) vs. full 7th chords with the raised 6th where it applies (Dorian), played back to back. — BERNTH, [MODAL CHORDS - Learn Them To Sound AMAZING! (Music Theory Lesson)](https://www.youtube.com/watch?v=SDFw7SAD-4E)
 - **Put the mode's characteristic note into the bass under EVERY chord in the loop, not just the chords that naturally contain it**
-  - Direct demonstration of the "emphasize the characteristic note" rule above: in a pure D Mixolydian I–v–ii–IV progression (D–Am–Em–G, minor v instead of major because of the ♭7), pedaling the ♭7 (C) in the bass under all four chords — D/C, Am/C, Em/C, Gmaj7sus2/C — recolors the whole loop around that one note and makes the mode audible even under chords that don't naturally carry it.
+  - Direct demonstration of the "emphasize the characteristic note" rule above: in a pure D Mixolydian I–v–ii–IV progression (D–Am–Em–G, minor v instead of major because of the ♭7), pedaling the ♭7 (C) in the bass under all four chords
+    - D/C, Am/C, Em/C, Gmaj7sus2/C — recolors the whole loop around that one note and makes the mode audible even under chords that don't naturally carry it.
   - Also demonstrates polarity-flipping a diatonic chord within the mode for extra color (flip the minor v to major, in 1st inversion for a stepwise bass) — see [[Borrowed Chords]].
   - → [[Loop-Based Harmony]] (pedal point), [[Extended Chords]] — Max Konyi, [Beautiful Mixolydian Chord Progression | Modal Harmony Tutorial](https://www.youtube.com/watch?v=N2fxXcpVU8M)
 - **Composing IN a mode (not soloing over it): hold the arrangement fixed and change only the note choices**

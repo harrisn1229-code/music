@@ -45,7 +45,8 @@ progressions: [ii-V-I]
 - **A7** then turns that arrival into a bluesy passing chord, pulling on into **IV (D)** before the cell loops.
 - A real cadence used as a launchpad, not a place to rest.
 
-The bridge darkens the same shape with a chromatic ii–V7–I (Bm – E7 – A instead of plain E), and the outro closes it out on Dm – A – E – A — a borrowed iv (D minor in place of the major IV used everywhere else), a brief flash of modal-mixture melancholy resolving up into the dominant before the fade.
+- The bridge darkens the same shape with a chromatic ii–V7–I (Bm – E7 – A instead of plain E), and the outro closes it out on Dm – A – E – A
+- A borrowed iv (D minor in place of the major IV used everywhere else), a brief flash of modal-mixture melancholy resolving up into the dominant before the fade.
 
 progressions: [ii-V-I]
 

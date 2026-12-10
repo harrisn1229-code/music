@@ -23,10 +23,13 @@ Part of [[Guitar Positions]].
 
 ## 1 — Butterfly fills (fast hammer-on/pull-off licks)
 
-Named for the style's gospel/early-R&B origin — cited players **Curtis Mayfield and Bobby Womack**. Fast hammer-on/pull-off licks pulled from the **A major pentatonic scale**, played *around* the current chord voicing rather than as a standalone lead line — worked directly into the chord shape you're already fretting.
+- Named for the style's gospel/early-R&B origin — cited players **Curtis Mayfield and Bobby Womack**.
+- Fast hammer-on/pull-off licks pulled from the **A major pentatonic scale**, played *around* the current chord voicing rather than as a standalone lead line — worked directly into the chord shape you're already fretting.
 - Over **A major:** hammer from the **5th degree up to the 6th** while letting the open high **A** ring; separately, hammer from the **9th degree up to the major 3rd** with the **5th** ringing underneath.
 - Over **B minor** and **F♯ minor:** the same hammer-on/pull-off device applied around each chord's own voicing shape — same technique, relocated to the new chord grip, still pulling only from the shared A major pentatonic pool.
-- **Drill:** loop one chord at a time (A only, then Bm, then F♯m) against a static drone/backing track; find the hammer-on/pull-off inside that one chord shape first (don't chase new fingerings — the notes are already under your fretting hand in the chord grip) before switching chords.
+- **Drill:**
+  - Loop one chord at a time (A only, then Bm, then F♯m) against a static drone/backing track
+  - Find the hammer-on/pull-off inside that one chord shape first (don't chase new fingerings — the notes are already under your fretting hand in the chord grip) before switching chords.
 
 ## 2 — Triad-grouping fills
 
@@ -55,7 +58,9 @@ Two notes separated by a **4th** (E up to A is a 4th in this key). Also a defini
 Two notes a **3rd** apart (A up to C♯), moved diatonically through A major and across string sets.
 - **General idea** — any scale that fits a progression can be harmonised in 3rds to make fills and counter-melodies.
 - Jazz-side cousin → [[Pentatonic Scale Harmonized in Thirds]] (pentatonic "3rds" instead of diatonic 3rds).
-- **Drill:** pick one string-set for the 3rds shape and run it straight through the A major scale (root to root) before trying to place any of it rhythmically as a fill; then try the same shape on a second string set to compare the fingering.
+- **Drill:**
+  - Pick one string-set for the 3rds shape and run it straight through the A major scale (root to root) before trying to place any of it rhythmically as a fill
+  - Then try the same shape on a second string set to compare the fingering.
 
 ## 6 — Single-note pentatonic lines
 

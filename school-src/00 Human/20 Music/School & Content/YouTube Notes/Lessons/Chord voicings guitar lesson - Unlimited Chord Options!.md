@@ -30,7 +30,9 @@ briefed: backlog
 - **Chord vs. voicing vs. shape — the three-way distinction, stated explicitly.**
   - A **chord** is the abstract pitch content (e.g. "C major" = C-E-G, any order, any octave).
   - A **voicing** is the specific order and interval spacing those notes are arranged in — e.g. root-3rd-5th stacked close together is a different voicing from 3rd-5th-root-up-an-octave, even though both are "C major."
-  - A **shape** is the specific physical fretboard fingering used to realize a given voicing — the same voicing (say, 1-5-3 bottom to top) can be fingered as an open-position shape, a 5th-fret shape, or a 6th-string-rooted shape, all genuinely different shapes playing the identical voicing; a piano player can play that same voicing with no shape-relationship to the guitar at all.
+  - A **shape** is the specific physical fretboard fingering used to realize a given voicing
+    - The same voicing (say, 1-5-3 bottom to top) can be fingered as an open-position shape, a 5th-fret shape, or a 6th-string-rooted shape, all genuinely different shapes playing the identical voicing
+    - A piano player can play that same voicing with no shape-relationship to the guitar at all.
   - Moving a whole shape up or down the neck by a fret keeps the voicing identical while changing which chord it is.
   - This is the vocabulary this whole lesson (and most of [[Chord Voicings]]) runs on, named directly rather than left implicit.
 - **Close position vs. open position, defined.**
@@ -54,7 +56,8 @@ briefed: backlog
 - **Worked example 2 — A major, open chord.**
   - Starting complete triad: 5th-root-3rd (open A shape stripped to one each of 5th/root/3rd, no doubles).
   - Move the 5th up an octave (collision resolved as it comes up), then move the 3rd down an octave, then relocate the root using a "find the 5th below" fretboard move (from the prior episode) → lands on **3rd-root-5th, first inversion, no open strings — fully movable to any major chord.**
-  - Named song ties for this exact voicing/progression: it's the **I → V(1st inversion) → vi** voice-leading move (I chord, then the V chord voiced in first inversion, resolving smoothly into vi) used in **"Tears in Heaven" (Eric Clapton)**, **"Don't Think Twice, It's All Right" (Bob Dylan)**, and **"Somebody to Love" (Queen)** — the first-inversion V chord is what makes the connection to vi sound smooth rather than a plain I-V-vi jump.
+  - Named song ties for this exact voicing/progression: it's the **I → V(1st inversion) → vi** voice-leading move (I chord, then the V chord voiced in first inversion, resolving smoothly into vi) used in **"Tears in Heaven" (Eric Clapton)**, **"Don't Think Twice, It's All Right" (Bob Dylan)**, and **"Somebody to Love" (Queen)**
+    - The first-inversion V chord is what makes the connection to vi sound smooth rather than a plain I-V-vi jump.
   - A thicker variant is also shown: doubling the 3rd an octave up (3-1-5-3) for a fuller strum, demonstrated on the Queen example.
 - **Worked example 3 — B7, dominant 7th.**
   - Starting complete four-note chord: root-3rd-♭7-5th (open-B-string open chord stripped to one each).
@@ -65,11 +68,14 @@ briefed: backlog
     - (4) one further shift (root up an octave, 3rd up an octave) → **3-♭7-5-root** — the shape used (fingered as B7, functioning as G7 in the demo) for the intro to **"Wave" (Antônio Carlos Jobim, famous Frank Sinatra recording)** — another bossa nova standard.
 - **Worked example 4 — D minor 7, the companion chord from the "Wave" example.**
   - Starting shape: root-5th-♭7-♭3 (open D shape).
-  - One pass (♭3 down an octave, open D moved to resolve, top note down an octave to resolve again) turns up an initially unplayable shape that's discarded as impractical — flagged directly in the video as a normal outcome of this exploratory method ("sometimes it will be unplayable... you have to keep moving"), not every octave-shift attempt lands on something usable.
+  - One pass (♭3 down an octave, open D moved to resolve, top note down an octave to resolve again) turns up an initially unplayable shape that's discarded as impractical
+    - Flagged directly in the video as a normal outcome of this exploratory method ("sometimes it will be unplayable... you have to keep moving"), not every octave-shift attempt lands on something usable.
   - A further shift from there → **root-♭3-5-♭7, third inversion, ♭7 on the bottom** — the functional partner to the B7 third-inversion voicing found above (♭7-on-bottom Dm7 → ♭7-on-bottom-style B7/dominant → resolves to C, matching the "Wave" progression).
-  - A second, separate voicing found by shifting the bottom note up an octave (with a cascading collision-resolution move) → **♭3-♭7-root-5, first inversion, 3rd in the bass** — noted to sound like a major 6 chord because the pitch collection of a minor-7 first inversion (3-5-7-1... reordered) overlaps with a major-6 chord's notes (deferred to a future video on 6th chords rather than explained fully here).
+  - A second, separate voicing found by shifting the bottom note up an octave (with a cascading collision-resolution move) → **♭3-♭7-root-5, first inversion, 3rd in the bass**
+    - Noted to sound like a major 6 chord because the pitch collection of a minor-7 first inversion (3-5-7-1... reordered) overlaps with a major-6 chord's notes (deferred to a future video on 6th chords rather than explained fully here).
   - Stated as a general-purpose substitution: this shape can replace essentially any plain Dm(7) voicing when a more colorful sound is wanted, and it resolves functionally the same way (to the same dominant-7 third-inversion shape found above, then to C).
-- **Meta-point about the lesson's own approach:** explicitly contrasted with some of Jared's more "systematic and heavy duty" prior lessons (fixed chord-shape drilling in a set order) — this method is deliberately loose, playful, and puzzle-like, with no guaranteed outcome each time you try it. Framed as "teaching you how to fish" rather than handing over a fixed shape diagram (a "fish").
+- **Meta-point about the lesson's own approach:** explicitly contrasted with some of Jared's more "systematic and heavy duty" prior lessons (fixed chord-shape drilling in a set order)
+  - This method is deliberately loose, playful, and puzzle-like, with no guaranteed outcome each time you try it. Framed as "teaching you how to fish" rather than handing over a fixed shape diagram (a "fish").
 - **Resource plug:** his free "Chords with Color" chart (soundguitarlessons.com/chordswithcolor) supplies root-position starting voicings — described as colorful but deliberately limited to one fixed position each — meant to be fed into this exact octave-shift method to multiply into many more usable voicings and shapes.
 
 ## Routed to

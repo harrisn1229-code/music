@@ -22,7 +22,8 @@ Four progressive string-skipping alternate-picking exercises, built as a direct 
 
 ## What's taught
 
-- **Exercise 1 — moving octave interval ("disco workout").** Builds on a simpler fixed-position octave-interval exercise (alternate-pick between two strings a string apart, e.g. D on the A string and D on the G string, skipping the string between) by moving the octave shape around the neck instead of holding one position — same alternating-string picking demand, now combined with left-hand position changes, and deliberately given a rhythmic ("disco") feel to enforce even note spacing rather than random string-hop timing.
+- **Exercise 1 — moving octave interval ("disco workout").** Builds on a simpler fixed-position octave-interval exercise (alternate-pick between two strings a string apart, e.g. D on the A string and D on the G string, skipping the string between) by moving the octave shape around the neck instead of holding one position
+  - Same alternating-string picking demand, now combined with left-hand position changes, and deliberately given a rhythmic ("disco") feel to enforce even note spacing rather than random string-hop timing.
 - **Exercise 2 — pentatonic string-skipping (B minor pentatonic).**
   - Ascending pattern skips one string per repetition (E→D, skipping A; A→G, skipping D, etc.), same idea reversed for the descending version.
   - Named coordination trap: it's harder to sync the picking hand's skip with the fretting hand's shape change than it looks — a suggested diagnostic is blocking the strings with the fretting hand alone and running just the picking pattern, to isolate whether unwanted string noise comes from the picking hand touching skipped strings.

@@ -23,7 +23,10 @@ A deep, ear-focused A/B comparison between Anthony's own vintage ARP 2600 Tonus 
 
 ## Techniques
 
-- **Waveform character differences**: raw sawtooth reads fuller/lower-content on the Korg (less inherent high-end sizzle — compensated by driving the preamp for saturation to bring back "crispiness"); sine wave is purer/more accurate on the Korg vs. a more character-distorted vintage sine; triangle wave is brighter/more harmonically buzzy on the vintage unit vs. a purer, lower-harmonic Korg triangle — a real programming consideration, since it means filtering more aggressively on the vintage unit to compensate; pulse wave gets subtly "skinnier" on the Korg at the 10% pulse-width extreme.
+- **Waveform character differences**: raw sawtooth reads fuller/lower-content on the Korg (less inherent high-end sizzle — compensated by driving the preamp for saturation to bring back "crispiness"); sine wave is purer/more accurate on the Korg vs. a more character-distorted vintage sine
+  - Triangle wave is brighter/more harmonically buzzy on the vintage unit vs. a purer, lower-harmonic Korg triangle
+  - A real programming consideration, since it means filtering more aggressively on the vintage unit to compensate
+  - Pulse wave gets subtly "skinnier" on the Korg at the 10% pulse-width extreme.
 - **Filter sweep character**: the vintage unit's cutoff sweep is smoother/more linear low-to-high; the Korg's sweep concentrates more action near the top of its range, requiring a faster manual sweep to feel linear. Vintage unit has more resonance headroom in the high range.
 - **Preamp-as-compensation move**: patching the filter output through the internal preamp and driving it (even lightly — roughly 100x gain rather than 1000x) restores high-end "crispiness"/edge the cleaner Korg lacks natively straight out of the box.
 - **Envelope generator character is the single biggest functional difference between the two**: on the VCA's LINEAR input, the Korg produces very short, clean, percussive decay times, while the vintage unit reads scratchier/anomalous and "squishes" rather than cutting cleanly. On the EXPONENTIAL input, the Korg gives a crisp, near-click transient vs. a "pebbly" vintage attack — the Korg is the clear pick when a clean, percussive synth-drum-style attack is needed.

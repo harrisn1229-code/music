@@ -55,7 +55,10 @@ Play A minor pentatonic through **all five box shapes**, up the neck, starting f
 2. On the **G string**: take only the notes box 1 has on G, then box 2's, then box 3's, and so on up the neck.
 3. Joined, they climb the entire scale on one string.
 
-**Why it matters** — the source's top takeaway ("the one that really separates an intermediate guitar player from the next level"). Keep it even if you skip the other two. Only pitch distance is left to navigate, so the ear must lead.
+- **Why it matters**
+  - The source's top takeaway ("the one that really separates an intermediate guitar player from the next level").
+  - Keep it even if you skip the other two.
+  - Only pitch distance is left to navigate, so the ear must lead.
 
 ## Related
 
@@ -70,4 +73,6 @@ Play A minor pentatonic through **all five box shapes**, up the neck, starting f
 
 ## From videos
 
-- **The whole page — the five-position pentatonic map as prerequisite, the two-strings-swept-across-five-positions exercise (over an A7–D7 loop), the grouped-note sequencing device in 4s/6s/8s (credited to Eric Johnson, Joe Bonamasa, Eric Gales), and the single-string pentatonic exercise.** A short "5-minute Monday" practice-routine format; captions transcribe cleanly (spoken lesson, not a garbled music-heavy auto-transcript). → [[Learn this SIMPLE pentatonic mastery practice routine in under 5 minutes]] — Jesse Glick, [Learn this SIMPLE pentatonic mastery practice routine in under 5 minutes](https://www.youtube.com/watch?v=iMFio0LEfjQ)
+- **The whole page — the five-position pentatonic map as prerequisite, the two-strings-swept-across-five-positions exercise (over an A7–D7 loop), the grouped-note sequencing device in 4s/6s/8s (credited to Eric Johnson, Joe Bonamasa, Eric Gales), and the single-string pentatonic exercise.**
+  - A short "5-minute Monday" practice-routine format; captions transcribe cleanly (spoken lesson, not a garbled music-heavy auto-transcript).
+  - → [[Learn this SIMPLE pentatonic mastery practice routine in under 5 minutes]] — Jesse Glick, [Learn this SIMPLE pentatonic mastery practice routine in under 5 minutes](https://www.youtube.com/watch?v=iMFio0LEfjQ)

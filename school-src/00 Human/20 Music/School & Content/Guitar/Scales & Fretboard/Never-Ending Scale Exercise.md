@@ -45,7 +45,17 @@ Rosenwinkel's *Nefertiti* solo (Mark Turner, *Ballad Session*):
 Full breakdown: [[🎵 KURT ROSENWINKEL - Nefertiti (Ballad Session)]], from [[Kurt Rosenwinkel - This Is What Makes His Style Unique]].
 
 ## Related
-[[Continuous Scale Exercise]] (the reactive, harmony-synced sibling drill) · [[Harmonized Scale Triads for Soloing]] · [[Arpeggio Shapes for Playing Over Changes]] · [[Solo Dynamics and Arc]] · [[Solo Analysis and Concept Extraction]] · [[Modulation (Key Change)]] · [[Jazz Harmony]] · [[Song Practice]] · [[Circle-of-Fourths One-Position Scale Drill]] (a different-purpose sibling — no chord progression at all, a pure one-scale/one-key-at-a-time-through-all-12-keys mastery gate rather than a harmony-tracking drill)
+- [[Continuous Scale Exercise]] (the reactive, harmony-synced sibling drill)
+- [[Harmonized Scale Triads for Soloing]]
+- [[Arpeggio Shapes for Playing Over Changes]]
+- [[Solo Dynamics and Arc]]
+- [[Solo Analysis and Concept Extraction]]
+- [[Modulation (Key Change)]]
+- [[Jazz Harmony]]
+- [[Song Practice]]
+- [[Circle-of-Fourths One-Position Scale Drill]] (a different-purpose sibling — no chord progression at all, a pure one-scale/one-key-at-a-time-through-all-12-keys mastery gate rather than a harmony-tracking drill)
 
 ## From videos
-- **The never-ending scale approach — keep a scale (or diatonic triad/seventh-chord unit) running continuously as if the progression were static, swap unit roughly every 8 notes rather than at the exact chord boundary, and use it to train pre-planning ahead of the harmony instead of reacting to it.** Relayed by Jens Larsen from Kurt Rosenwinkel's own master-class teaching, illustrated live in the opening phrase of Rosenwinkel's Nefertiti solo (Mark Turner, *Ballad Session*), where an ascending D major scale run carries straight through a chord change instead of resetting. → [[🎵 KURT ROSENWINKEL - Nefertiti (Ballad Session)]], [[Solo Dynamics and Arc]] — Kurt Rosenwinkel via Jens Larsen, [[Kurt Rosenwinkel - This Is What Makes His Style Unique]]
+- **The never-ending scale approach — keep a scale (or diatonic triad/seventh-chord unit) running continuously as if the progression were static, swap unit roughly every 8 notes rather than at the exact chord boundary, and use it to train pre-planning ahead of the harmony instead of reacting to it.**
+  - Relayed by Jens Larsen from Kurt Rosenwinkel's own master-class teaching, illustrated live in the opening phrase of Rosenwinkel's Nefertiti solo (Mark Turner, *Ballad Session*), where an ascending D major scale run carries straight through a chord change instead of resetting.
+  - → [[🎵 KURT ROSENWINKEL - Nefertiti (Ballad Session)]], [[Solo Dynamics and Arc]] — Kurt Rosenwinkel via Jens Larsen, [[Kurt Rosenwinkel - This Is What Makes His Style Unique]]

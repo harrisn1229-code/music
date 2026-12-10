@@ -33,24 +33,37 @@ A simpler, pre-dwarves method for a basic 3–4-knob amp EQ (bass/mid/treble, no
 3. **Skip mid as a beginner** (see below).
 
 It is the on-ramp to the zone framework, not a replacement once mid territory (Honky/Growly) is worth tackling.
-- **Bass knob:** pluck an open **E** string as the reference note. Roll **all the way counterclockwise** first and listen — thin, "where did the bass go" (this note's own Tubby-adjacent failure territory, from the other direction). Roll **all the way clockwise** and listen — boomy, "earthquake in your house" (straight into Tubby). *Then* roll back to roughly the middle, nudging by ear for the room/gear.
-- **Treble knob:** switch to an open **D** string as the reference — treble's effect is easier to hear here than on the low E. Roll **all the way counterclockwise** — muffled, dull, "like a blanket" over the tone. Roll **all the way clockwise** — nasty, overly bright/zingy (Edgy territory). Roll back to roughly the middle.
-- **Why skip mid:** mids have too many "right answers," and different amps' mid controls behave differently from one another — a beginner is safer leaving mid at noon and mastering bass/treble first, rather than fighting a control that doesn't have one obvious correct direction. Once bass/treble are solid, the Honky/Growly zone above is the natural next step.
+- **Bass knob:**
+  - Pluck an open **E** string as the reference note.
+  - Roll **all the way counterclockwise** first and listen — thin, "where did the bass go" (this note's own Tubby-adjacent failure territory, from the other direction).
+  - Roll **all the way clockwise** and listen — boomy, "earthquake in your house" (straight into Tubby).
+  - *Then* roll back to roughly the middle, nudging by ear for the room/gear.
+- **Treble knob:**
+  - Switch to an open **D** string as the reference — treble's effect is easier to hear here than on the low E. Roll **all the way counterclockwise** — muffled, dull, "like a blanket" over the tone.
+  - Roll **all the way clockwise** — nasty, overly bright/zingy (Edgy territory).
+  - Roll back to roughly the middle.
+- **Why skip mid:**
+  - Mids have too many "right answers," and different amps' mid controls behave differently from one another — a beginner is safer leaving mid at noon and mastering bass/treble first, rather than fighting a control that doesn't have one obvious correct direction.
+  - Once bass/treble are solid, the Honky/Growly zone above is the natural next step.
 → BassBuzz, [[6 Bass Tone Fixes (Beginners, Stop Sounding Like a Newb)]]
 
 ## Tubby — ~80 Hz (rumble / boom)
 
 **Symptom:** flick the amp on, pluck one note, feel a "godawful rumble shaking the stage," drowning out the kick drum.
 **Fix:** counterintuitively, **cut the bass knob** on a basic 3–4-knob amp EQ — it removes rumble and opens space for the kick without gutting the low end. On a graphic EQ (Darkglass Microtubes 900 V2 used as the demo unit), pull the **leftmost slider** down.
-**Boost for — the Jamerson lane:** James Jamerson's Motown tone (reference: Marvin Gaye's "What's Goin' On," 80–120 Hz dominant) — roll the bass's passive tone knob all the way down, boost the amp's bass knob, reduce everything else to taste. Gets close to that girthy Motown low end with no special gear. **Genre-dependent, not universal** — the same super-Tubby setting on an aggressive rock tune (Tool cited by name) reads as far too much.
+- **Boost for — the Jamerson lane:** James Jamerson's Motown tone (reference: Marvin Gaye's "What's Goin' On," 80–120 Hz dominant) — roll the bass's passive tone knob all the way down, boost the amp's bass knob, reduce everything else to taste.
+- Gets close to that girthy Motown low end with no special gear.
+- **Genre-dependent, not universal** — the same super-Tubby setting on an aggressive rock tune (Tool cited by name) reads as far too much.
 → [[BASS Slot]] (60–250 Hz, bottom edge, bordering [[SUB Slot]])
 
 ## Muddy — ~250 Hz (boomy mush, lost note definition)
 
 **Symptom:** low end is already tamed but individual notes still mush together into "a big boomy mess of bassy-somethingness" — you can't tell what's being played.
-**Fix:** roll down whatever control sits around 250 Hz (Darkglass: slider at 250). The listed number is only the center — it affects the whole zone, so any nearby control works, and **if there's no dedicated low-mid control, the same bass knob used for Tubby helps with Muddy too, in a pinch.**
+- **Fix:** roll down whatever control sits around 250 Hz (Darkglass: slider at 250).
+- The listed number is only the center — it affects the whole zone, so any nearby control works, and **if there's no dedicated low-mid control, the same bass knob used for Tubby helps with Muddy too, in a pinch.**
 **Two-way control:** a tone that reads thin/lacking fullness can take *more* mud added deliberately for a fuller-feeling line — this isn't purely a cut zone.
-**Balance point, not elimination — the McVie lane:** John McVie's tone on Fleetwood Mac's "Rhiannon" lives on the knife-edge here — too much 250 Hz muddies the whole song; pull too much out and the bass goes "weirdly hollow," not filling the space it's supposed to fill.
+- **Balance point, not elimination — the McVie lane:** John McVie's tone on Fleetwood Mac's "Rhiannon" lives on the knife-edge here — too much 250 Hz muddies the whole song
+- Pull too much out and the bass goes "weirdly hollow," not filling the space it's supposed to fill.
 → boundary of [[BASS Slot]] (top, ~250 Hz) and [[BED Slot]] (bottom, 250–800 Hz)
 
 ## Honky — ~500 Hz (nasal)
@@ -59,7 +72,10 @@ It is the on-ramp to the zone framework, not a replacement once mid territory (H
 **Fix** — push the ~**500 Hz** slider or knob down.
 
 - **No 500 Hz control?** Don't assume you need new gear. Improvise with what is near it.
-- **Demo** — a bass with only a 280 Hz low-mid (Muddy's zone) and a 1200 Hz high-mid (Bitey's zone, too high). The fix was the bass's own **contour switch** (cuts ~670 Hz plus a little low-mid). "Not a perfect fix, but enough to probably de-honk you in whatever room or situation you're dealing with."
+- **Demo**
+  - A bass with only a 280 Hz low-mid (Muddy's zone) and a 1200 Hz high-mid (Bitey's zone, too high).
+  - The fix was the bass's own **contour switch** (cuts ~670 Hz plus a little low-mid).
+  - "Not a perfect fix, but enough to probably de-honk you in whatever room or situation you're dealing with."
 - **Myth-bust** — "sub-$800 basses honk and need replacing" is rejected. "Almost never a reason you actually need to buy more bass stuff."
 **Boost for — Honky's alter-ego is Growly.** Used on purpose, this zone is tasty, snarly, growly.
 
@@ -72,9 +88,11 @@ It is the on-ramp to the zone framework, not a replacement once mid territory (H
 ## Bitey — ~1.5 kHz (harsh edge)
 
 **Symptom:** a mellow slow number calls for round/warm tone, but an overly aggressive tone "bites horrifically" through the song when the bass enters.
-**Fix:** the **high-mids knob** is the right tool — on a Fender Rumble it's centered at 1.2 kHz, close enough to help; on a Darkglass, a slider sits right at 1.5 kHz. **No dedicated control** → roll the passive tone knob down ~20% as a fallback.
+- **Fix:** the **high-mids knob** is the right tool — on a Fender Rumble it's centered at 1.2 kHz, close enough to help
+- On a Darkglass, a slider sits right at 1.5 kHz. **No dedicated control** → roll the passive tone knob down ~20% as a fallback.
 **Judge in context, not solo:** don't overcorrect while soloed — a tone that reads too bitey alone can sit fine once the rest of the band is playing.
-**Boost for — the Geddy lane:** Rush's "Closer to the Heart" carries heavy activity around 1.5 kHz vs. the same riff played flat. Recipe = **fresh strings** (dead strings can't supply the high-frequency content this boost needs) + **clacky plucking technique** + **boost Bitey** — EQ alone isn't enough without the upstream chain also being right.
+- **Boost for — the Geddy lane:** Rush's "Closer to the Heart" carries heavy activity around 1.5 kHz vs. the same riff played flat.
+- Recipe = **fresh strings** (dead strings can't supply the high-frequency content this boost needs) + **clacky plucking technique** + **boost Bitey** — EQ alone isn't enough without the upstream chain also being right.
 → [[MIDS Slot]] (800 Hz–2.5 kHz)
 
 ## Edgy — ~3 kHz, extending to ~5 kHz+ (unlistenable top end: clank + hiss)
@@ -93,7 +111,15 @@ It is the on-ramp to the zone framework, not a replacement once mid territory (H
 
 ## Bonus — thinning the whole tone for lead visibility (Victor Wooten)
 
-A distinct move from every zone above: rather than shaping one named frequency band, this is a **cross-zone shift of the whole tonal balance**, and it directly contradicts the note's own opening framing that a bass needs enough bottom end to fill its role. Standard rule (per a "rules of bass" breakdown): bass tone should carry lots of low end, whether a teacher or a sound engineer is judging it. **The break — Victor Wooten deliberately runs a thinner, more guitar-like tone as a lead bassist**, specifically so intricate, fast lines stay pickable-out even for listeners without a trained bass ear. **The move, concretely: roll off the bass knob, roll up treble and high-mids** — effectively pulling energy out of the Tubby/Muddy territory and pushing it toward Bitey/Edgy. Worked demo on "Me and My Bass Guitar": with a full, solid bass tone, individual notes in a fast passage are hard to pick out; with the bass rolled off and treble/high-mids up, the same passage becomes dramatically easier to follow note-by-note. **Verdict: situational, not a replacement for the default.** For the average bassist supporting a band, bring the properly bassy tone the "Quick reference" table above is built around — but when a specific line or solo needs to **cut through and be heard as distinct notes** rather than blend into the low end, this cross-zone thinning move is the tool, same "cut through the mix" goal as the Bitey/Edgy boost-for lanes above, reached by subtraction (cut lows) rather than addition (boost mids/highs) alone. → [[Bass Tone Chain Priority]] (Link 5, the tone-knob lever this move uses directly) — BassBuzz, [[The 10 Rules of Bass Playing (That Pros Break)]]
+- A distinct move from every zone above: rather than shaping one named frequency band, this is a **cross-zone shift of the whole tonal balance**, and it directly contradicts the note's own opening framing that a bass needs enough bottom end to fill its role.
+- Standard rule (per a "rules of bass" breakdown): bass tone should carry lots of low end, whether a teacher or a sound engineer is judging it.
+- **The break — Victor Wooten deliberately runs a thinner, more guitar-like tone as a lead bassist**, specifically so intricate, fast lines stay pickable-out even for listeners without a trained bass ear.
+- **The move, concretely: roll off the bass knob, roll up treble and high-mids** — effectively pulling energy out of the Tubby/Muddy territory and pushing it toward Bitey/Edgy.
+- Worked demo on "Me and My Bass Guitar": with a full, solid bass tone, individual notes in a fast passage are hard to pick out
+- With the bass rolled off and treble/high-mids up, the same passage becomes dramatically easier to follow note-by-note.
+- **Verdict: situational, not a replacement for the default.** For the average bassist supporting a band, bring the properly bassy tone the "Quick reference" table above is built around
+- But when a specific line or solo needs to **cut through and be heard as distinct notes** rather than blend into the low end, this cross-zone thinning move is the tool, same "cut through the mix" goal as the Bitey/Edgy boost-for lanes above, reached by subtraction (cut lows) rather than addition (boost mids/highs) alone.
+- → [[Bass Tone Chain Priority]] (Link 5, the tone-knob lever this move uses directly) — BassBuzz, [[The 10 Rules of Bass Playing (That Pros Break)]]
 
 ## Quick reference
 
@@ -107,10 +133,22 @@ A distinct move from every zone above: rather than shaping one named frequency b
 
 ## Related
 
-[[Bass Tone Chain Priority]] (the full 10-link signal-chain priority order this note's EQ layer plugs into — Link 5 there names the tone knob as important without this frequency breakdown) · [[Pick vs. Fingers on Bass — Tone and Technique Tradeoffs]] (the pick-vs-fingers choice directly affects how much natural energy lands in the Bitey/Edgy zones before EQ even touches it) · [[1 Electric Bass DI Track]] (where these zones apply against the actual owned recording chain's EQ stages) · [[EQ]] (general effect-type page) · [[Sound Palette]] (index) · [[The 10 Rules of Bass Playing (That Pros Break)]] (Victor Wooten's cross-zone thinning-for-lead-visibility move, above) · [[6 Bass Tone Fixes (Beginners, Stop Sounding Like a Newb)]] (the beginner walk-to-extremes bass/treble method above, and the deliberate skip-mid guidance)
+- [[Bass Tone Chain Priority]] (the full 10-link signal-chain priority order this note's EQ layer plugs into — Link 5 there names the tone knob as important without this frequency breakdown)
+- [[Pick vs. Fingers on Bass — Tone and Technique Tradeoffs]] (the pick-vs-fingers choice directly affects how much natural energy lands in the Bitey/Edgy zones before EQ even touches it)
+- [[1 Electric Bass DI Track]] (where these zones apply against the actual owned recording chain's EQ stages)
+- [[EQ]] (general effect-type page)
+- [[Sound Palette]] (index)
+- [[The 10 Rules of Bass Playing (That Pros Break)]] (Victor Wooten's cross-zone thinning-for-lead-visibility move, above)
+- [[6 Bass Tone Fixes (Beginners, Stop Sounding Like a Newb)]] (the beginner walk-to-extremes bass/treble method above, and the deliberate skip-mid guidance)
 
 ## From videos
 
-- **A beginner walk-each-knob-to-its-extreme method for a basic bass/treble/mid amp EQ, full detail above** — a pedagogical *method* (hear both failure extremes before settling in the middle) rather than a named-frequency framework, positioned as the on-ramp to this note's dwarves framework. Also: deliberately skip the mid knob as a beginner. → BassBuzz, [[6 Bass Tone Fixes (Beginners, Stop Sounding Like a Newb)]]
-- **A sixth artist recipe, but cross-zone rather than one named band — Victor Wooten's thin-tone-for-lead-visibility move, full detail above.** → BassBuzz, [[The 10 Rules of Bass Playing (That Pros Break)]]
-- **Full five-zone framework above** — cut-to-fix / boost-to-chase-a-tone for each zone, plus the "EQ comes last in the chain" framing and five artist recipes (Jamerson, McVie, Harris, Lee, Commerford, plus a Nolly/Periphery nod). → BassBuzz, [[How to Get the PERFECT Bass Tone]]
+- **A beginner walk-each-knob-to-its-extreme method for a basic bass/treble/mid amp EQ, full detail above**
+  - A pedagogical *method* (hear both failure extremes before settling in the middle) rather than a named-frequency framework, positioned as the on-ramp to this note's dwarves framework.
+  - Also: deliberately skip the mid knob as a beginner.
+  - → BassBuzz, [[6 Bass Tone Fixes (Beginners, Stop Sounding Like a Newb)]]
+- **A sixth artist recipe, but cross-zone rather than one named band**
+  - Victor Wooten's thin-tone-for-lead-visibility move, full detail above.
+  - → BassBuzz, [[The 10 Rules of Bass Playing (That Pros Break)]]
+- **Full five-zone framework above** — cut-to-fix / boost-to-chase-a-tone for each zone, plus the "EQ comes last in the chain" framing and five artist recipes (Jamerson, McVie, Harris, Lee, Commerford, plus a Nolly/Periphery nod).
+  - → BassBuzz, [[How to Get the PERFECT Bass Tone]]

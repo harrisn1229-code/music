@@ -44,7 +44,8 @@ briefed: backlog
 - **Full-band demonstrations of both progressions** — the dominant blues played with a straightforward backing groove, the minor blues played over a "funky backbeat" groove explicitly likened to the feel of "Thrill Is Gone," used to illustrate that the minor form reads as "more chill, more cool sounding" than the brighter dominant form. *(~5:45–6:00, ~8:15–8:45)*
 - **Free resources offered but not extracted:** backing tracks for both progressions plus printable scale-shape neck diagrams, available via a link in the video description — flagged for context only, not transcript content. *(~9:40–10:15)*
 - **No plugin, effect, mixing, or production content** — a pure guitar instrument/theory lesson, so production-side routing (Steps 4/6/7 of the enrichment workflow) has nothing to do here.
-- **Both reference songs (Sweet Home Chicago, Thrill Is Gone) are name-dropped as listening examples only** — no chords/voicings/arrangement detail is taught for either song in this video, so neither gets a `Library` entry from this pass; "Thrill Is Gone" already has its exact minor-blues turnaround documented in more depth (in C minor, from a different source video) on [[Blues Form and Harmony]].
+- **Both reference songs (Sweet Home Chicago, Thrill Is Gone) are name-dropped as listening examples only** — no chords/voicings/arrangement detail is taught for either song in this video, so neither gets a `Library` entry from this pass
+  - "Thrill Is Gone" already has its exact minor-blues turnaround documented in more depth (in C minor, from a different source video) on [[Blues Form and Harmony]].
 
 ## Routed to
 

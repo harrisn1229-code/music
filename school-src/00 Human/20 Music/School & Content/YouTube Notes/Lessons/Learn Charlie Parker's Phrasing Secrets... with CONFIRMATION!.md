@@ -31,18 +31,25 @@ briefed: backlog
 
 - **Opening phrase — a 6th-interval leap right off the top of the melody.**
   - Borton calls the 6th "a very important interval in bebop" and a good interval to train the ear on generally, not just here.
-  - **Practice recipe given directly:** (1) practice scales in 6ths; (2) once that's comfortable, start a line with a 6th leap, or place one at the end of a line; (3) as a generative drill, play a major scale straight up or down and randomly jump a 6th somewhere inside it — sometimes a usable line falls out of the random jump itself. → [[Bebop Vocabulary]] §*From videos*, [[Intervals]]
+  - **Practice recipe given directly:** (1) practice scales in 6ths; (2) once that's comfortable, start a line with a 6th leap, or place one at the end of a line
+    - (3) as a generative drill, play a major scale straight up or down and randomly jump a 6th somewhere inside it — sometimes a usable line falls out of the random jump itself.
+    - → [[Bebop Vocabulary]] §*From videos*, [[Intervals]]
 - **A minor ii–V lick combining the 6th with a triad.**
   - Over a minor ii–V (**E half-diminished (Em7♭5) → A7**, resolving toward D minor): the line walks up the **root of the ii chord**, then the **3rd of the ii chord**, then descends a **G minor triad** — G, B♭, D are the ♭3, ♭5, and ♭7 of Em7♭5 respectively, so the "triad" is really the chord's own upper structure spelled as a minor triad off the ♭3.
   - From there the line jumps from the **root of the dominant (A7) up a 6th to its 3rd** — the same 6th-leap device as the opener, now landing specifically on a guide tone.
   - Borton calls this "a good two-five phrase to learn in as many different keys as possible." → [[The ii-V-I]], [[Guide Tones]], [[Bebop Vocabulary]]
-- **Blues mixed directly into a bebop line over B♭7.** Parker plays around the **F blues scale** over B♭7 — F is the **5th of B♭7**, so the device generalizes as: *over any dominant chord, you can play the blues scale rooted on the 5th of that dominant* (not the blues scale rooted on the chord's own root). → [[Blues Scales and Blue Notes]] §*From videos*, [[Blues Form and Harmony]]
-- **A dominant line resolved two ways — plain 5–1, or stretched into a full ii–V–I.** Borton takes one dominant-chord line and shows it can simply resolve as a **5–1 phrase**, or the same idea can become a **full ii–V–I** by prepending a short line before it — the same lick, two different harmonic scopes depending how much of the progression you want to outline. → [[The ii-V-I]], [[Turnarounds]]
+- **Blues mixed directly into a bebop line over B♭7.** Parker plays around the **F blues scale** over B♭7
+  - F is the **5th of B♭7**, so the device generalizes as: *over any dominant chord, you can play the blues scale rooted on the 5th of that dominant* (not the blues scale rooted on the chord's own root).
+  - → [[Blues Scales and Blue Notes]] §*From videos*, [[Blues Form and Harmony]]
+- **A dominant line resolved two ways — plain 5–1, or stretched into a full ii–V–I.** Borton takes one dominant-chord line and shows it can simply resolve as a **5–1 phrase**, or the same idea can become a **full ii–V–I** by prepending a short line before it
+  - The same lick, two different harmonic scopes depending how much of the progression you want to outline.
+  - → [[The ii-V-I]], [[Turnarounds]]
 - **A 5–1 phrase built from guide-tone connective lines plus the 6th.**
   - This one layers three devices at once: the 6th interval (again), a short line from the **♭9 of the dominant down to the root**, and a short line from the **4th of the dominant resolving to the 3rd**.
   - Both of the short connective runs are explicitly named **guide tone lines** in the transcript. → [[Guide Tones]] §*From videos*
 - **The 4th→3rd resolution device, extended into landing on an altered tone.**
-  - Two-part device: (1) start on the **4th of the chord** (major or dominant) and resolve it down to the **3rd** — Borton flags this is "kind of a bad thing to do" on paper (the 4th is an avoid tone against a major/dominant 3rd) but says Parker does it constantly, and the resolution itself creates the tension-and-release; (2) from there, **jump to an altered tone of the dominant chord being played over** — named options given: **♯9, ♭9, ♭5, or ♯5**.
+  - Two-part device: (1) start on the **4th of the chord** (major or dominant) and resolve it down to the **3rd** — Borton flags this is "kind of a bad thing to do" on paper (the 4th is an avoid tone against a major/dominant 3rd) but says Parker does it constantly, and the resolution itself creates the tension-and-release
+    - (2) from there, **jump to an altered tone of the dominant chord being played over** — named options given: **♯9, ♭9, ♭5, or ♯5**.
   - Worked example: over **A7**, the line lands specifically on the **♭5**.
   - Confirms the identical device already logged from a different Borton video (see [[Bebop Vocabulary]] §*From videos*, the "THIS Song Turns Students Into BEBOP Pros" bullet) — a second, independent instance of the same 4th-to-3rd-then-altered-tone move. → [[Altered Chords]], [[Bebop Vocabulary]]
 - **More blues-over-dominant variation, then an A-section closer.**

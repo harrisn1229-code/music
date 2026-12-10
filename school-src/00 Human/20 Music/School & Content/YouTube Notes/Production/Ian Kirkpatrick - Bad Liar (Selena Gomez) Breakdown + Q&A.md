@@ -28,7 +28,9 @@ briefed: backlog
 ## Techniques — production
 
 - **Bassline = "Psycho Killer" (Talking Heads), recreated in Trilian, super-chopped, pitched down→up** — Julia Michaels played the Psycho Killer bass; they wrote to it, he **re-recorded it in Trilian** (not the sample) and chopped/pitched it. (David Byrne graciously took a 33% split.) → [[Bassline Writing]], [[Sampling and Sound Selection]], [[Sound Selection Guide]]
-- **Two-layer bass: Trilian (low end removed) + a sub in the *same octave* that doesn't overlap** — same principle as Don't Start Now; he shows a channel-compare confirming they don't occupy the same space, and notes he'd **sidechain the sub to the pulsing bass** today to avoid interference (2018 Ian didn't; the mixer likely did). → [[Layering and Stacking]], [[Bassline Writing]], [[SUB Slot]], [[Sidechaining]]
+- **Two-layer bass: Trilian (low end removed) + a sub in the *same octave* that doesn't overlap** — same principle as Don't Start Now
+  - He shows a channel-compare confirming they don't occupy the same space, and notes he'd **sidechain the sub to the pulsing bass** today to avoid interference (2018 Ian didn't; the mixer likely did).
+  - → [[Layering and Stacking]], [[Bassline Writing]], [[SUB Slot]], [[Sidechaining]]
 - **A drone/noise bed rides the whole song and drops out right before the hook** — a tone + noise printed so that **taking it out is noticed** ("something happened"). → [[Ambient Texture and Field Recording]], [[TEXTURE Slot]], [[Arrangement and Song Form]]
 - **Brick-wall-EQ harmonic kick (split kick)** — two copies of the same kick; one gets a **brick-wall EQ at ~41 Hz**, which produces a weird added harmonic. "First time I realized you can get a harmonic effect from a brick-wall cutoff" (uses Q3 for it now). → [[Kick Design]], [[EQ]], [[Pro-Q 4]], [[Layering and Stacking]]
 - **All harmonies + doubles built in Melodyne from the lead** — Selena couldn't track harmonies, so he **generated every harmony and double in Melodyne** off her lead, and chopped the "ninnin" background rhythmically for intensity. → [[Melodyne]], [[Pitch and Formant]], [[2 Backup Vocals Group]]

@@ -13,7 +13,8 @@ swept: 2026-08-30
 
 # Picardy Third
 
-Part of [[Music Theory]] → [[Cadences]] / [[Modal Interchange]]. A **Picardy third** is when a passage or piece in a minor key resolves onto the MAJOR version of the tonic chord instead of the expected minor i — the mirror-image move of borrowing a minor chord into a major key ([[Modal Interchange]]/[[Borrowed Chords]]).
+- Part of [[Music Theory]] → [[Cadences]] / [[Modal Interchange]].
+- A **Picardy third** is when a passage or piece in a minor key resolves onto the MAJOR version of the tonic chord instead of the expected minor i — the mirror-image move of borrowing a minor chord into a major key ([[Modal Interchange]]/[[Borrowed Chords]]).
 
 ## Why it works
 

@@ -21,7 +21,8 @@ briefed: backlog
 
 - The dedicated tuning walkthrough that [[Beginner Bass Lesson No. 1 (Your Very First Lesson)]] explicitly deferred to — that first-lesson video covers the concept of tuning (tuner types exist, string names are E A D G) but stops short of an actual tuning session, calling it "too slow/boring" for that format and pointing to a separate resource instead. This is that resource.
   - Josh (BassBuzz) opens with a genuinely reusable piece of theory — the 12-note musical alphabet and how sharps/flats work on a piano keyboard — then immediately weaponizes it for the practical problem beginners actually hit: reading a tuner display that shows the "wrong" note and knowing instantly which direction to turn the peg.
-  - The back half is a real, unedited tuning session on a clip-on tuner (his second-favorite method, chosen deliberately for demo purposes over his preferred plug-in tuner), including two mid-tuning misreads he talks through in real time rather than cutting around — genuinely useful because it shows the *messy* version of tuning (wrong string reads, uncertainty about direction) rather than a clean idealized one.
+  - The back half is a real, unedited tuning session on a clip-on tuner (his second-favorite method, chosen deliberately for demo purposes over his preferred plug-in tuner), including two mid-tuning misreads he talks through in real time rather than cutting around
+    - Genuinely useful because it shows the *messy* version of tuning (wrong string reads, uncertainty about direction) rather than a clean idealized one.
 
 ## What's taught
 
@@ -52,8 +53,10 @@ briefed: backlog
 - **Pluck firmly** for a clean, stable reading — called out specifically as important for getting a reliable clip-on read.
 - **G string:** tuned cleanly first, confirmed centered/green — used to demonstrate what drifting flat vs. sharp looks like on the display (including deliberately overshooting to A♭/G♯ to show the wraparound).
 - **D string, misread #1 (clip-on octave/string confusion):** the tuner briefly reads "A" instead of D even though it's definitely the D string being played. **Fix demonstrated: pluck the 12th-fret harmonic instead of the open string** when a clip-on gives an ambiguous or clearly-wrong read — a harmonic produces a cleaner overtone for the tuner to lock onto, avoiding the misread.
-- **D string, worked alphabet-navigation example:** tuner reads B on the D string → B to D is two letters forward in the alphabet → turn toward higher pitch. Mid-turn readings pass through B → C → D♭ before landing on plain D — called out explicitly as normal (you'll pass through "correct-looking" intermediate notes like C being in tune on its own, that aren't the target) rather than a sign something's wrong.
-- **A string, worked "which direction is closer" example:** tuner reads a flat-leaning B (not B♭, just B read slightly flat) → two valid paths to A (forward around the full 12-note loop, or backward/down directly) → **rule of thumb: take whichever direction is closer** — down to A from B is a short hop, up and around is the long way.
+- **D string, worked alphabet-navigation example:** tuner reads B on the D string → B to D is two letters forward in the alphabet → turn toward higher pitch. Mid-turn readings pass through B → C → D♭ before landing on plain D
+  - Called out explicitly as normal (you'll pass through "correct-looking" intermediate notes like C being in tune on its own, that aren't the target) rather than a sign something's wrong.
+- **A string, worked "which direction is closer" example:** tuner reads a flat-leaning B (not B♭, just B read slightly flat) → two valid paths to A (forward around the full 12-note loop, or backward/down directly) → **rule of thumb: take whichever direction is closer**
+  - Down to A from B is a short hop, up and around is the long way.
 - **The critical safety rule — always err toward flat/loose when uncertain, never sharp/tight.**
   - Explicit reasoning: an over-loose string is just floppy (annoying, safe); an over-tight string can actually **break**, which is a real cost, not just a wrong sound.
   - So when direction is genuinely unclear, deliberately detune low first, then creep the pitch up slowly rather than guessing a starting point that might already be too sharp — demonstrated live on the A string (intentionally dropped to a floppy F, then crept upward to A).

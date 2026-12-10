@@ -8,7 +8,9 @@ music_enriched: true
 
 # Angular Reach Exercise
 
-**What it is** — a daily "always item" from Jared's (Sound Guitar Lessons) Warm-up & Technique category. Part of the system in [[The Practice Priority Pyramid]], shown in [[How I Organize My Guitar Practice (So I Never Want to Stop)]].
+- **What it is**
+  - A daily "always item" from Jared's (Sound Guitar Lessons) Warm-up & Technique category.
+  - Part of the system in [[The Practice Priority Pyramid]], shown in [[How I Organize My Guitar Practice (So I Never Want to Stop)]].
 **Type** — a **reach and relaxation-under-tension drill** on alternate picking. Angular (jumps between string groups on a fixed fret pattern), not a straight scale run.
 
 ## The base pattern
@@ -59,4 +61,5 @@ Little detail in the source, so tracked here, not as its own note.
 
 ## From videos
 
-- **The full base pattern, chord and sweep variations, the zero-mistake milestone gate, and the worked 80 BPM/16th-note demonstration pass — everything on this page, plus the thinner "snake exercise" sibling note above.** — Jared, [[How I Organize My Guitar Practice (So I Never Want to Stop)]]
+- **The full base pattern, chord and sweep variations, the zero-mistake milestone gate, and the worked 80 BPM/16th-note demonstration pass — everything on this page, plus the thinner "snake exercise" sibling note above.**
+  - Jared, [[How I Organize My Guitar Practice (So I Never Want to Stop)]]

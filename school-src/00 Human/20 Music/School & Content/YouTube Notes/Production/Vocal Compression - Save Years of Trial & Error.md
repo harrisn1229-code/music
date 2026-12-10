@@ -23,7 +23,9 @@ Sage Audio gives a concrete, ready-to-dial recipe for an upfront modern vocal co
 ## Techniques
 
 - **Attack/release don't work like a switch — attenuation ramps continuously to its maximum over the attack time, and continues ramping back down over the release time even after the signal drops below threshold.**
-  - A 20 ms attack doesn't mean "wait 20 ms then snap to full gain reduction" — the compressor starts attenuating the instant the signal crosses threshold and reaches maximum attenuation at the 20 ms mark; the ramp curve (linear vs. non-linear) varies by compressor/algorithm, so "10 ms into a 20 ms attack" could mean anywhere from a few dB to nearly the full attenuation depending on the unit.
+  - A 20 ms attack doesn't mean "wait 20 ms then snap to full gain reduction"
+    - The compressor starts attenuating the instant the signal crosses threshold and reaches maximum attenuation at the 20 ms mark
+    - The ramp curve (linear vs. non-linear) varies by compressor/algorithm, so "10 ms into a 20 ms attack" could mean anywhere from a few dB to nearly the full attenuation depending on the unit.
   - Same logic in reverse for release: falling below threshold *starts* the release countdown, but the signal is still being compressed throughout that release window, not instantly restored. → [[Compression]]
 - **A concrete 5-part recipe for an upfront, detailed modern vocal sound.**
   - **Soft knee + 4:1 ratio** (more compression on lower-amplitude content while staying transparent) + **quick attack with 1–4 ms of look-ahead** (attenuation lands right at the vocal's onset because the compressor measures ahead of the signal) + **5–8 dB of gain reduction** (enough to tame aggressive peaks without a "compressed" sound when combined with the above) + **automatic makeup gain** (brings quiet details forward since the initial transient survives the smooth compression curve).

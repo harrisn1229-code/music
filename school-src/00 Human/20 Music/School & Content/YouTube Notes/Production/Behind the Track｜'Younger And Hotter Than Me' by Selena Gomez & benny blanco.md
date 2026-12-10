@@ -21,7 +21,8 @@ briefed: backlog
 
 - A **Mix with the Masters** "Behind the Track" piece with Benny Blanco and Selena Gomez walking through "Younger and Hotter Than Me."
   - Like the channel's "Elephant" episode, it's mostly a process/philosophy piece rather than a plugin-by-plugin walkthrough, but it's denser on concrete production moves than that one — there's a real vocal-chain decision (deliberately un-tuning the first verse), a real vocal-arrangement device (octave placement per section), a genuinely reusable mixdown workflow trick (muted alternate "passes" as ear candy), and a short but specific effects chain for building a dense bridge (distortion → CLA/Altiverb/Lair reverbs → delay → vocoder).
-  - The song's origin is a nice bit of songwriting lore: the chord progression came from a piano tag Benny improvised on a cover years earlier, which went viral on TikTok on its own — Selena recognized the sound and asked to build a song around it, and the two of them re-derived the progression together (6/8 waltz time, starting around B-flat major).
+  - The song's origin is a nice bit of songwriting lore: the chord progression came from a piano tag Benny improvised on a cover years earlier, which went viral on TikTok on its own
+    - Selena recognized the sound and asked to build a song around it, and the two of them re-derived the progression together (6/8 waltz time, starting around B-flat major).
   - The lyric theme (the passing of time, self-consciousness) grew out of Benny simply asking Selena how she was feeling that day, tied to her real biography as a child star (working since age 7 on *Barney*).
   - Selena is candid that she isn't a technical engineer — "I'm not a perfect wizard of Pro Tools" — and frames the whole video around a permission-giving message: know what sounds good to your own ear and don't let technical gaps stop you from finishing an idea.
 
@@ -37,7 +38,8 @@ briefed: backlog
   - Backgrounds on the song include "a little bit of Phineas in the background" plus choir-style harmonies contributed by a friend (Lucy) — vocal stacking sourced from whoever's around and willing, not a planned session.
   - *(no processing chain given — logged as a workflow/culture note, not a technique with settings)*
 - **Invite friends over to overdub live instruments organically, rather than booking session players.**
-  - "I always have people coming in and out of my house, and if a friend comes in I say, 'Hey man, you want to play guitar on this?'" — the guitar part from friend Dylan Day is singled out for its expressive, almost vocal-like ("sounds like a person crying") quality, specifically because Dylan's own playing style, not a pedal/processing chain, is what makes it distinctive.
+  - "I always have people coming in and out of my house, and if a friend comes in I say, 'Hey man, you want to play guitar on this?'"
+    - The guitar part from friend Dylan Day is singled out for its expressive, almost vocal-like ("sounds like a person crying") quality, specifically because Dylan's own playing style, not a pedal/processing chain, is what makes it distinctive.
   - *(a player-quality mention, not a settable technique — logged here only)*
 - **Build several alternate "passes" of a section, mute them, then unmute for a moment whenever the mix needs a hit of ear candy — an explicit fix for listener fatigue.**
   - "One of the things that unifies us is we'll do several passes of something — often weird passes, like a slightly distorted synth, a slightly distorted bass, vocal throws. You do a full pass of the song, then you mute it, and you just listen to the song, and every time your brain wants a little bit of candy, you unmute a little moment of it — because if something's always present in a production, you forget about it a minute in."
@@ -52,7 +54,8 @@ briefed: backlog
 - **Start a co-write by simply asking the artist how they're feeling that day.**
   - Benny: "a lot of these songs started because I just asked her — I said, 'how are you feeling today?'" — used directly as the lyric-writing spark for this song's theme (the passing of time, self-consciousness), tied to Selena's own life story (working since age 7 on *Barney*, growing up as "this shiny toy" in the industry).
   - A simple, repeatable session-opener for lyric direction rather than a music-production technique.
-- **The fashion-designer framing for building a vocal to an artist, not a generic beat-first workflow.** "Imagine you're a fashion designer... here's your design, and if they go 'I like that one,' you take measurements, cut it all out, and make it fit the person's essence in the perfect way" — a metaphor for tailoring a demo/production specifically to the artist's voice and delivery once a vocal idea has landed, rather than building a beat and hoping a vocal fits it.
+- **The fashion-designer framing for building a vocal to an artist, not a generic beat-first workflow.** "Imagine you're a fashion designer... here's your design, and if they go 'I like that one,' you take measurements, cut it all out, and make it fit the person's essence in the perfect way"
+  - A metaphor for tailoring a demo/production specifically to the artist's voice and delivery once a vocal idea has landed, rather than building a beat and hoping a vocal fits it.
 - **Permission-giving creative philosophy: technical mastery isn't the bar, taste is.**
   - "I'm not a typically great player, I'm not a perfect wizard of Pro Tools and knowing exactly what to do — I just know what I think sounds good. Nothing should stop you from getting your creativity out... just do it, and keep doing it till it sounds good to you."
   - Framed as encouragement to record and release ideas despite technical gaps, rather than a production technique.

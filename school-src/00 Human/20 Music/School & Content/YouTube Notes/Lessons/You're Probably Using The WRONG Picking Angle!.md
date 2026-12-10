@@ -29,7 +29,9 @@ A pick-slanting deep dive built around two of the presenter's own solo licks: th
 - **Backing-track practice method (DAW-based).**
   - Program a MIDI drum/bass backing track (EZdrummer/EZbass in Cubase) with the hi-hat accenting the first note of each string-change group — turns note-spacing practice into a concrete, audible target (lock every pick stroke to the grid, match hi-hat accents to string-change notes) rather than an abstract "play evenly" instruction.
   - Because the drum/bass parts are MIDI, tempo can be freely rescaled (half-speed for learning, full speed for testing) without re-recording anything — export a slow, mid, and fast version of the same backing track from one file.
-- **Progression through backing-track "difficulty":** starts with hi-hat accents marking every string-change note explicitly (maximum scaffolding); moves to a plainer beat that still hits the important accents but leaves more of the 16th-note spacing to the player's own internal timing (less scaffolding, more musical); can also use a loud, unambiguous double-bass-drum pattern (one kick per note) as an alternative rhythmic anchor for very fast 16th-note or 16th-note-triplet runs, both for rhythm playing and for lead lines.
+- **Progression through backing-track "difficulty":** starts with hi-hat accents marking every string-change note explicitly (maximum scaffolding)
+  - Moves to a plainer beat that still hits the important accents but leaves more of the 16th-note spacing to the player's own internal timing (less scaffolding, more musical)
+  - Can also use a loud, unambiguous double-bass-drum pattern (one kick per note) as an alternative rhythmic anchor for very fast 16th-note or 16th-note-triplet runs, both for rhythm playing and for lead lines.
 - **Note-spacing as a distinct problem from "clean playing."** Uneven note values within a supposedly steady run is called out as a common, often-unnoticed cause of a line sounding unprofessional even when the notes themselves are technically correct — worth deliberately drilling as its own skill, not assumed to come free with clean execution.
 
 ## Routed to

@@ -29,7 +29,9 @@ briefed: backlog
 ## Techniques
 
 - **String/brass arrangement decided in the edit, not on paper — comp the best bits out of a full through-played orchestral take, "almost like sampling."**
-  - Sessions were cut at **AIR Studios London**, "a very famous string room," with the strings/brass often "played all the way through" as a complete performance; Haynie then edits it down, going "almost like sampling and find[ing] the bits and pieces that I want to use and what make the most sense" — a stated inability to fully explain the process beyond "you just kind of go off feeling."
+  - Sessions were cut at **AIR Studios London**, "a very famous string room," with the strings/brass often "played all the way through" as a complete performance
+    - Haynie then edits it down, going "almost like sampling and find[ing] the bits and pieces that I want to use and what make the most sense"
+    - A stated inability to fully explain the process beyond "you just kind of go off feeling."
   - Arrangement here is a post-performance editing decision, not a pre-written chart.
   - AIR Studios is a physical room, not a purchasable unit — no [[Vintage Gear Worklist]] entry, same treatment as Capitol Chambers elsewhere in this vault. → [[Arrangement and Song Form]]
 - **Build the whole arrangement to accompany and show off a big lead vocal, not compete with it — stated as the guiding principle on a Florence + the Machine-style session.**

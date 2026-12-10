@@ -23,7 +23,7 @@ created: 2026-08-13
 
 1. Duplicate the audio you want to flange onto a second, identical track — the effect requires two copies of the *same* signal, not two different sounds.
 2. Insert a delay-compensation-style plugin on one of the two tracks — one that can push delay in **either direction around zero** (both positive delay and negative/pre-delay), not just add positive delay.
-   - TLA names the Eventide Precision Time Align specifically for this
+   - TLA names the Eventide Precision Time Align specifically for this.
    - The owned lane is [[Align Delay]] (Max for Live) — verify it can express negative delay before relying on it for the full pre/post-delay range the named unit covers.
 3. Set the delay to **zero** as the starting point — the two copies are now identical and in phase.
 4. **Automate the delay value sweeping back and forth by a couple of milliseconds around zero.** The flange sweep is produced entirely by that automated near-zero modulation between two otherwise-identical signals — no dedicated flanger plugin required.
@@ -37,7 +37,7 @@ created: 2026-08-13
 ## From videos
 
 - **The full technique, source and demo:**
-  - Duplicate audio to two tracks → delay-compensation plugin (Eventide Precision Time Align) on one, set to zero → automate the delay sweeping a couple of ms around zero
+  - Duplicate audio to two tracks → delay-compensation plugin (Eventide Precision Time Align) on one, set to zero → automate the delay sweeping a couple of ms around zero.
   - "you just automate the movement... tape flange in a DAW, solved." Demonstrated live against the original hardware method (printing to half-inch tape, then varispeeding it back in) for direct A/B comparison.
   - → [[Align Delay]], [[Modulation]], [[Automation]], [[Plugin Wishlist]] — Mix with the Masters (Tom Lord-Alge), [[Tom Lord-Alge's secret mixing techniques]]
 

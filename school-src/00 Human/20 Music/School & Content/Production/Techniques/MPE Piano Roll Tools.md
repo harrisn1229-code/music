@@ -36,12 +36,12 @@ tags: [technique, ableton, midi, mpe, workflow]
 ## From videos
 
 - **"Pressure glide" — portamento triggered by relative finger pressure between two notes, not a wheel or a switch — plus dual sustenuto pedals for layered textures.**
-  - Set a minimum interval threshold
+  - Set a minimum interval threshold.
   - Any two notes played at or below that interval automatically glide between each other based on the relative pressure difference the player applies, reading as natural phrasing rather than a triggered effect.
-  - Separately: instead of one continuous (0–127) sustain pedal, running TWO independent sustenuto pedals lets each capture whatever notes are held when it engages while the keyboard stays free for new, unpedaled notes on top
-  - a held pad plus fresh runs at once, which a single sustain pedal can't produce. → Anthony Marinelli Music (feat. Josh Mattoff), [[Osmose - Ultimate Synth Expression]]
+  - Separately: instead of one continuous (0–127) sustain pedal, running TWO independent sustenuto pedals lets each capture whatever notes are held when it engages while the keyboard stays free for new, unpedaled notes on top.
+  - A held pad plus fresh runs at once, which a single sustain pedal can't produce. → Anthony Marinelli Music (feat. Josh Mattoff), [[Osmose - Ultimate Synth Expression]]
 - **MPE controlling real analog hardware, not a software instrument**
-  - a Haken Continuum and an Osmose driving four ARP 2600s and a Moog Modular 3C directly via a CV converter, one per-note MIDI channel per voice.
+  - A Haken Continuum and an Osmose driving four ARP 2600s and a Moog Modular 3C directly via a CV converter, one per-note MIDI channel per voice.
   - Full patch template (the W/X/Y/Z signal scheme, the voltage-threshold soft-attack trick, CV-gate declicking via a lag processor, and the "different physical unit per chord note" ensemble effect) documented on its own page.
   - → [[Expressive Controllers and CV Conversion]] — Anthony Marinelli Music (feat. Josh Mattoff), [[The future of EXPRESSIVE analog synths is HERE]]
 - **Glissando (chord-to-chord pitch glide) and the MPE LFO (auto-generating per-note modulation) — Live 12.1's new piano-roll MPE mini-tools**

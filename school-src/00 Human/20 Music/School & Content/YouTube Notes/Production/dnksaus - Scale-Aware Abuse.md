@@ -54,7 +54,9 @@ briefed: 2026-W31
 - [[Plugin Wishlist]] — new entry: Bass Lock (dnksaus's sub-octave auto-transpose device); extended the existing Multi-Shaper entry with its Auto Pan/Spectral Resonator automation use
 - Vocoder, Expressive Chords — deliberately NOT given plugin notes this pass; each has its own dedicated video later in this queue and gets full treatment there instead
 - **Update (batch 4):** [[Spectral Resonator]] got its own plugin note from its dedicated video ([The Underrated Spectral Stock Plugins in Ableton](https://www.youtube.com/watch?v=AoYHYsrnjYo)); the "candy rain" scale-aware technique from this video was ported over to it. "Hologram Microcosm" also turned out to be a misidentification — the dedicated video ([This is Hologram](https://www.youtube.com/watch?v=IuoJVaia2J0)) confirmed the real device is dnksaus's own Max for Live spectral gate, simply named **Hologram** (a paid device, not a hardware pedal) — see [[Plugin Wishlist]]
-- **Update (batch 6):** [[Vocoder]] got its own plugin note from its dedicated video ([Why Vocoder is Ableton's Most Versatile Device!!](https://www.youtube.com/watch?v=v6tJJ2Y8Eos)); this video's "bandwidth down, depth down, level up, range explored" watery-texture pass was ported over to it as the scale-aware-chain variant of that same technique. Expressive Chords still has no dedicated plugin note — its own upcoming video (from a later batch in this same queue) hasn't been reached yet as of this update.
+- **Update (batch 6):** [[Vocoder]] got its own plugin note from its dedicated video ([Why Vocoder is Ableton's Most Versatile Device!!](https://www.youtube.com/watch?v=v6tJJ2Y8Eos))
+  - This video's "bandwidth down, depth down, level up, range explored" watery-texture pass was ported over to it as the scale-aware-chain variant of that same technique. Expressive Chords still has no dedicated plugin note
+  - Its own upcoming video (from a later batch in this same queue) hasn't been reached yet as of this update.
 
 ## Source
 

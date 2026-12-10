@@ -19,7 +19,8 @@ briefed: backlog
 
 ## Synopsis
 - Nathan Borton lays out a complete, self-contained method for soloing directly over the SOUND of a diminished chord itself — deliberately scoped apart from the more common "diminished as a dominant substitute/passing chord" use he already has a separate video on (linked from this one, not yet in the vault).
-  - The lesson builds three tools in sequence — the diminished arpeggio, the (whole-half/"tonic") diminished scale, and a family of four triads a minor third apart — and then gives one clean decision rule for switching between them mid-line: land on a chord tone of the diminished chord → use the arpeggio or scale; land on a non-chord tone → grab the triad built on that note instead.
+  - The lesson builds three tools in sequence — the diminished arpeggio, the (whole-half/"tonic") diminished scale, and a family of four triads a minor third apart — and then gives one clean decision rule for switching between them mid-line: land on a chord tone of the diminished chord → use the arpeggio or scale
+    - Land on a non-chord tone → grab the triad built on that note instead.
   - Each tool gets the same two-part practice method: small one-octave shapes worked off every chord tone around the neck, and larger horizontal patterns that run the full length of the neck off the low-E or low-A string.
   - Because a fully-diminished chord is symmetric, everything taught here — the arpeggio shapes, the scale shapes, the triad set, and any original lick built from them — automatically works over all four minor-third-related roots (C, E♭, G♭, A for the C-diminished worked example) without any extra work, which Borton states explicitly as the payoff of practicing this way.
   - The most valuable single idea is the arpeggio/scale-vs-triad switching rule itself — it's a portable, chord-tone-driven decision framework for building diminished lines on the fly, not just a shape inventory.

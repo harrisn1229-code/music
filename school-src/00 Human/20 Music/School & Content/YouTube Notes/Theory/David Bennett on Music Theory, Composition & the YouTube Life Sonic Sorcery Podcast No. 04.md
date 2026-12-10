@@ -26,7 +26,8 @@ briefed: backlog
 ## What's taught
 
 - **The "Wall-E sound" — 7th scale degree over the IV chord, a specific favorite harmonic sound**: in the key of C major, an F chord (IV) with a B natural (the leading tone, the key's 7) sounding on top — a tritone against the chord's own root that's still fully diatonic.
-  - Reads as a strong Lydian-flavored, "longing" sound whether it resolves the B up (toward C, more Lydian-feeling) or down (toward A, back toward the F chord) — David Bennett cites this as one of the harmonic sounds that "gives him goosebumps without fail," and traces his own harmony obsession back to first hearing it (unknowingly) in a Wall-E cue as a kid.
+  - Reads as a strong Lydian-flavored, "longing" sound whether it resolves the B up (toward C, more Lydian-feeling) or down (toward A, back toward the F chord)
+    - David Bennett cites this as one of the harmonic sounds that "gives him goosebumps without fail," and traces his own harmony obsession back to first hearing it (unknowingly) in a Wall-E cue as a kid.
   - A concrete, learnable "ear candy" move: hold the 7th degree over the predominant chord as a suspension-like color tone, independent of which way it eventually resolves.
 - **Songwriting/production workflow — compose away from the DAW, then build a full home demo before ever booking a studio**: David Bennett never writes IN a DAW — composition happens only at piano or guitar, and a song is considered "written" once melody + lyric + chords (the full "pure composition," possibly with a motif/riff) exists as a standalone unit, independent of arrangement or production.
   - Only after that does he move to a DAW to build a completely fleshed-out, near-release-quality demo arrangement — every layer, on his own, with total freedom to scrap and restart since there's no session cost yet.

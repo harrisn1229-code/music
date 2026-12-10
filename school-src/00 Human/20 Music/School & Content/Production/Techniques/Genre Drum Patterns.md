@@ -85,7 +85,7 @@ The DJ Mustard/modern-LA-bounce build order (see [[Rap Subgenres]] West Coast/G-
 - **Add a tom as a section-transition device**, not a rhythmic element — its job is to signal an upcoming change (e.g. into the hook), so it's placed at transition points rather than woven through the groove.
 - **Hook: layer the snap with a clap** (doubling the backbeat hit, not replacing the snap), **add a hi-hat specifically for movement**, **add a spaced-out kick** (kick sits in the gaps rather than driving a dense pattern), and **finish with a long, deep synth bass or 808** carrying the low end.
 - **Darker/uptempo variant:**
-  - Same ~100 BPM pocket, but the hi-hats are played at **double speed** — doubling only the hat rate (not the BPM) is what reads as "more energy/uptempo" while keeping the same tempo feel
+  - Same ~100 BPM pocket, but the hi-hats are played at **double speed** — doubling only the hat rate (not the BPM) is what reads as "more energy/uptempo" while keeping the same tempo feel.
   - Closes with a **simple 808** instead of a synth bass.
 - **Pop-hit variant (for outside artists, e.g. Rihanna/Post Malone-style Mustard productions):** the kit strips down to **very spaced out** — a reverbed rim, jittery/irregular hi-hats, a basic kick, and a distorted/tinny bass carrying the hook — deliberately sparse to leave maximum room for the vocal.
 
@@ -99,17 +99,20 @@ loner's from-scratch drill build order (see [[Rap Subgenres]] Drill section for 
 - **Hi-hat second, treated as the single most important sound-selection call in the whole kit**
   - "if you're making a drill bit you're going to want to make sure your hi-hat is super fire," both the sample AND the pattern, because it's carrying most of the bounce.
   - Two knob moves on the chosen hat: one pushed up (a character/tone control) and a second pushed up that pitches the hat down.
-  - Its timing is shifted back off-grid, but by **less than his normal amount**
-  - a busy, already-layered hi-hat part reads as "off" if the microtiming shift is pushed as far as he'd use on a sparser part, so the more elements already stacked on the hat, the smaller the off-grid nudge should be.
+  - Its timing is shifted back off-grid, but by **less than his normal amount**.
+  - A busy, already-layered hi-hat part reads as "off" if the microtiming shift is pushed as far as he'd use on a sparser part, so the more elements already stacked on the hat, the smaller the off-grid nudge should be.
   - *(general starting point — exact ms/tick shift not given)*
 - **A basic rim shot**, then **a roll built from a "counter snare" plus a triangle hit** — a small percussion cluster added purely for extra texture, not a rhythmic centerpiece.
 - **A granular percussion layer for a deliberate switch-up in texture**
-  - Rather than another straight one-shot, a perc sample is dragged into a granular device (owned lane: [[Granulator II]] / [[Granulator 3]]), the grain settings tweaked, and a preset used
+  - Rather than another straight one-shot, a perc sample is dragged into a granular device (owned lane: [[Granulator II]] / [[Granulator 3]]), the grain settings tweaked, and a preset used.
   - Reached for specifically "to switch up and do something a little bit different" from the rest of the kit.
 - **Kick LAST, picked purely for maximum hit ("a super hard hitting one") and left on a deliberately spaced-out pattern** — because the percussion layers already built above it are filling the rhythmic space, the kick doesn't need density, just impact where it lands.
 - **808 slides added in a separate audition pass, after the beat already exists.**
-  - Stretch the 808 across the whole beat first, then play it back and listen
-  - Wherever a slide feels right by ear, use the chop tool to cut the 808 pattern at that point, then right-click → **Make Unique** to detach that one segment into its own independent instance (Ableton-equivalent: consolidate/duplicate the clip, or isolate the MIDI note) so only THAT slide can be edited without touching the rest of the pattern.
+  - Stretch the 808 across the whole beat first, then play it back and listen.
+  - Wherever a slide feels right by ear, use the chop tool to cut the 808 pattern at that point.
+  - Right-click → **Make Unique** to detach that segment into its own independent instance.
+    - Ableton equivalent: consolidate/duplicate the clip, or isolate the MIDI note.
+  - Only THAT slide can then be edited without touching the rest of the pattern.
   - Full pitch-slide mechanics (warp mode, clip transposition envelope) are on [[Bassline Writing]].
 
 → [[Rap Subgenres]], [[Bassline Writing]], [[Sound Selection Guide]], [[Granulator II]] — loner, [how to make hard drill beats with synths from scratch (headie one, drake etc.)](https://www.youtube.com/watch?v=rcJ-j6X9bAU)
@@ -123,8 +126,8 @@ Included because it's the clean contrast case and the [[You Suck at Drums No. 5:
 Clap or snare on 2 and 4, layered with the kick rather than replacing it. **Everything tight** — this is a genre where machine precision is the aesthetic, so the feel lives in the swing setting, not in microtiming.
 
 - **Extra low-velocity ghost notes layered onto a straight four-on-the-floor kick add swing beyond the DAW's own groove/swing setting**
-  - a Drake-*Honestly, Nevermind*-inspired remake programmed additional low-velocity kick hits alongside the main four-on-the-floor pattern specifically for bounce, rather than relying on swing quantization alone.
-  - Paired with a delay on the main hi-hat (traced by ear to "Texts Go Green") and a THIRD hi-hat part used only as an end-of-loop fill, plus a vocal-chop delay deliberately set to a DIFFERENT time value than the hi-hat delay
+  - A Drake-*Honestly, Nevermind*-inspired remake programmed additional low-velocity kick hits alongside the main four-on-the-floor pattern specifically for bounce, rather than relying on swing quantization alone.
+  - Paired with a delay on the main hi-hat (traced by ear to "Texts Go Green") and a THIRD hi-hat part used only as an end-of-loop fill, plus a vocal-chop delay deliberately set to a DIFFERENT time value than the hi-hat delay.
   - That time mismatch called out as "a massive key to creating swing."
   - → [[Kick Design]], [[Delay]], [[House - EDM|House / EDM]] — loner, [how to make authentic house beats for drake's 'honestly, nevermind'!?](https://www.youtube.com/watch?v=E63Q8-gXoMU)
 
@@ -176,9 +179,9 @@ All four share a rim/snare hit anchoring beat 3 and closed hats on the off-8ths 
 - **The clicks are deliberately ordinary — sourced from the same online percussion libraries every other reggaeton producer draws from — and expected to sound the same as everyone else's in isolation.**
   - The individuality comes entirely from how they're stacked and processed together, not from finding rarer samples.
 - **A worked four-layer dembow click stack:**
-  - (1) a "12-beat" layer pitched/EQ'd up for extra top-end air
-  - (2) the "classic" dembow pattern on four beats, phase-inverted to resolve a clash with the other layers and low-cut to leave room for them
-  - (3) a layer carrying some distortion that pushes the kick's punch forward, more overtly "reggaeton" in character than the others
+  - (1) a "12-beat" layer pitched/EQ'd up for extra top-end air.
+  - (2) the "classic" dembow pattern on four beats, phase-inverted to resolve a clash with the other layers and low-cut to leave room for them.
+  - (3) a layer carrying some distortion that pushes the kick's punch forward, more overtly "reggaeton" in character than the others.
   - (4) a layer emphasizing the kick's own fundamental note, pitched low, reinforcing weight under the click texture.
   - None of the four read as distinctive soloed — the composite pattern is the point.
 - **Grid-locked by default; swing loosens it.** The dembow pattern as typically programmed reads as fairly mechanical/grid-locked; applying the DAW's swing function to it (FL Studio in the source) softens that locked feel without changing the underlying pattern. *(no swing percentage given)*
@@ -216,44 +219,61 @@ All four share a rim/snare hit anchoring beat 3 and closed hats on the off-8ths 
 - **Reggaeton/dembow's identity comes from stacking generic, everyone-has-them percussion samples into a unique combination, not from sourcing rarer sounds — full four-layer breakdown above under [[#Reggaeton / Dembow: a texture built from stacked generic percussion, not a single pattern|Reggaeton / Dembow]].**
   - → [[Layering and Stacking]], [[Phase Alignment]], [[Rhythm and Groove]] — Mosty (Mix with the Masters), [[Mosty mixing a reggaeton track]]
 - **Genre-matched kit choice over a generic trap/hip-hop bank, for an 80s synthwave/pop beat: two Splice kits picked specifically for "unique," "80s pop kind of drums" character (Oliver's Power Tools pack two, and a kit auto-captioned "Medicine Hyper Color").**
-  - Build: simple kick + snare (velocity manually varied on individual snare hits) → hi-hat (shortened, pitched down, nudged off the kick with the shorten/pitch-down/off-grid recipe — see [[Pocket and Microtiming]] for the named keyboard shortcut) → several small percussion layers, plus one further percussion layer sourced from the same Juno-emulation instrument used for the melodic parts, placed only at the very end.
+  - Build order:
+    - Simple kick + snare, with velocity manually varied on individual snare hits.
+    - Hi-hat: shortened, pitched down and nudged off the kick (see [[Pocket and Microtiming]] for the named keyboard shortcut).
+    - Several small percussion layers.
+    - One further percussion layer from the same Juno-emulation instrument used for the melodic parts, placed only at the very end.
   - Explicit priority call: "the drums are pretty simple... but for me the main part is the bass, the bass gives it the rhythm and the swing" — the bassline, not the drum groove, is named as this build's primary rhythmic driver.
   - → [[Pocket and Microtiming]], [[2 Drums/1 Drums Hat Track|Drums Hat Track]], [[Sound Selection Guide]], [[Synthwave]] — loner, [how to make an 80's synthwave/pop beat for the weeknd.](https://www.youtube.com/watch?v=dWhh27UFWhY)
 - **Hi-hat bounce recipe: shorten the tail drastically, pitch it down, THEN nudge its timing off-grid — the combination is the bounce, not any single move.**
-  - The source hi-hat one-shot rang too long/loose, so (1) its decay/tail control was pushed nearly to max shortening it, (2) it was pitched down, and (3) its note timing was shifted off-grid roughly halfway through the available range
-  - Described as giving "a cool bounce." Paired in the same build with **percussion doing most of the actual bounce work** (4 stacked layers, called out directly as "where I'm getting most of the bounce from," ahead of the hi-hat itself) and a **kick deliberately spaced out/sparse** specifically because the hats + perc already supply the bounce/energy, so the kick doesn't need to compete for it.
+  - The source hi-hat one-shot rang too long/loose, so (1) its decay/tail control was pushed nearly to max shortening it, (2) it was pitched down, and (3) its note timing was shifted off-grid roughly halfway through the available range.
+  - Described as giving "a cool bounce."
+  - Paired in the same build with:
+    - **Percussion doing most of the bounce work:** 4 stacked layers, "where I'm getting most of the bounce from," ahead of the hi-hat itself.
+    - **A deliberately sparse kick:** the hats and perc already supply the bounce and energy, so the kick doesn't need to compete.
   - → [[Pocket and Microtiming]], [[Layering and Stacking]], [[TRANSIENT Slot]], [[Bryson Tiller Fake-Sample Chord Bed Chain]] — loner, [how to make smooth rnb beats for bryson tiller from scratch (no samples)](https://www.youtube.com/watch?v=ZMB_sqF_Y3Q)
 - **6/8 R&B drum build: the snare stays in its 4/4 grid position — the genre's whole feel comes from re-counting the bar in threes around it, not from repositioning any hit.**
-  - Full pattern: **snare** in the same spot a 4/4 beat would use it, reinterpreted by counting "one-two-three, one-two-three" (metronome kept audible to demonstrate), plus a reverbed percussion layer underneath it
-  - **hi-hat 1** pitched down and shifted further off-grid than a 4/4 pattern would tolerate, licensed specifically by the slower 6/8 pulse and lower hit density
-  - **hi-hat 2** intermittent ("every now and then") with a closing roll for variety
+  - Full pattern: **snare** in the same spot a 4/4 beat would use it, reinterpreted by counting "one-two-three, one-two-three" (metronome kept audible to demonstrate), plus a reverbed percussion layer underneath it.
+  - **hi-hat 1** pitched down and shifted further off-grid than a 4/4 pattern would tolerate, licensed specifically by the slower 6/8 pulse and lower hit density.
+  - **hi-hat 2** intermittent ("every now and then") with a closing roll for variety.
   - **kick** deliberately minimal/spaced through the whole pattern, landing on the downbeat each pass, breaking into a 3-hit flourish only at the very end of the phrase.
   - Time signature itself is the production lever — Options → Project → General Settings → Signature → 6/8 (3/4 named as the alternative), set before writing anything.
   - Full build: [[Smooth R&B 6-8 Chain]].
   - → [[Rhythm and Groove]], [[Pocket and Microtiming]], [[Kick Design]], [[Arrangement and Song Form]] — loner, [making a smooth/sexy rnb beat in 6/8 time signature](https://www.youtube.com/watch?v=mMZaktspUAA)
 - **A deliberately minimal Uzi/Carti-style plugg drum pass — clap + a basic hi-hat with a few rolls + velocity variation + low notes following the chord's root notes/bounce, and NO kick at all — because "Uzi's beats are normally very open."**
-  - Stated philosophy: "the sample's doing most of the work in terms of the bounce, so you don't want to go too crazy on the drums... there's no point trying to do some extra stuff you don't need to do." The kick is skipped specifically because the sample's own embedded 808 already has a heavy attack that a separate kick would fight rather than complement (see [[Bass Design]]).
+  - Stated philosophy: "the sample's doing most of the work in terms of the bounce, so you don't want to go too crazy on the drums... there's no point trying to do some extra stuff you don't need to do."
+  - The kick is skipped because the sample's own embedded 808 already has a heavy attack that a separate kick would fight (see [[Bass Design]]).
   - A genre-convention restraint call, not a general rule — the direct opposite of the busier rim/snare/hat/perc build orders logged elsewhere on this page.
   - → [[Bass Design]], [[Layering and Stacking]], [[Jetsonmade Bouncy Melodic Sample Chain]] — loner, [how jetsonmade makes bouncy/melodic beats for playboi carti & lil keed (from scratch)](https://www.youtube.com/watch?v=OQZbvASWIQE)
-- **A rim-first, kick-last R&B drum build order, closing with a NEW 808 pattern layered alongside (not over) an existing hard bass: rim shot → a second snare/rim layered underneath it → hi-hat MIDI → a perc under one of the snares, then a second perc "just to create a little bit more bounce" → one more snare → a "textured" kick (tempo dropped mid-build to settle at ~134 BPM, felt too fast before) → an 808, added as a separate pattern (Make Unique) and picked deliberately subby specifically to counteract the sample's existing hard guitar bass.**
+- **A rim-first, kick-last R&B drum build order.**
+  - Closes with a NEW 808 pattern layered alongside (not over) an existing hard bass.
+  - Order:
+    - Rim shot.
+    - A second snare/rim layered underneath.
+    - Hi-hat MIDI.
+    - A perc under one of the snares, then a second perc "just to create a little bit more bounce."
+    - One more snare.
+    - A "textured" kick (tempo dropped mid-build to settle at ~134 BPM; it felt too fast before).
+    - An 808 as a separate pattern (Make Unique), picked deliberately subby to counteract the sample's existing hard guitar bass.
   - From the launch video for loner's own **Layers Volume One** kit (full contents on [[Plugin Wishlist]]) — every element pulled from the kit's 200+ sound drum bank.
   - Notable for placing the kick near the END of the build (after rim/snares/hats/percs) rather than kick-first, and for treating the 808 as an ADDITIONAL bass layer rather than a replacement.
   - *(general starting point — tempo settled "maybe 134," no exact semitone/level detail past "subby")*
   - → [[Bass Design]], [[Layering and Stacking]], [[Sound Selection Guide]] — loner, [my step by step process for making crazy r&b beats from scratch (using the best r&b sound kit ever!)](https://www.youtube.com/watch?v=NPn4Jj8kA04)
 - **A snap/rim-shot/hi-hat-roll/switch-up-bass build order for a 2000s-sample-to-modern-beat flip.**
-  - Building order, in sequence: (1) a **snap**, trimmed down to hit only twice
-  - (2) a **rim shot** placed in between the two snap hits
+  - Building order, in sequence: (1) a **snap**, trimmed down to hit only twice.
+  - (2) a **rim shot** placed in between the two snap hits.
   - (3) a **hi-hat** with one small roll added, "nothing crazy"
   - (4) a **second bass layer**, deliberately "short and stabby," added purely so the pattern "switches up" against the main bass.
   - A compact, snap-and-rimshot-led alternative to a kick-first drum build, aimed at a 2000s-R&B-into-trap flip feel.
   - → [[Bass Design]], [[2000s R&B Piano Sample Chain]] — loner, [how to make a 2000's r&b sample & flip it into a beat for tory lanez/bryson tiller](https://www.youtube.com/watch?v=sPqBmZLaDM4)
 - **The concrete garage "bounce" recipe: start from an on-grid snare, add extra bounce snares 4 ticks off-grid, then build the rest of the kit around them without stepping on the space they open up.**
-  - Full build order: (1) a normal on-grid snare pattern
-  - (2) extra "bounce" snares added in between the normal hits, selected as a group and nudged **4 ticks right** off the grid (Select None → select just those hits → nudge-right ×4) — the single move credited with the garage bounce and the natural feel
-  - (3) a clap layered so some hits land on the snare and some just before it, adding more bounce
-  - (4) a click-percussion layer
-  - (5) hi-hat 1, deliberately click-like rather than a real hat, for subtle extra bounce
-  - (6) hi-hat 2 — "where the bounce really comes in" — shifted back off-grid AND tightened via the device's Out knob (shortens the tail)
+  - Full build order: (1) a normal on-grid snare pattern.
+  - (2) extra "bounce" snares added in between the normal hits, selected as a group and nudged **4 ticks right** off the grid (Select None → select just those hits → nudge-right ×4) — the single move credited with the garage bounce and the natural feel.
+  - (3) a clap layered so some hits land on the snare and some just before it, adding more bounce.
+  - (4) a click-percussion layer.
+  - (5) hi-hat 1, deliberately click-like rather than a real hat, for subtle extra bounce.
+  - (6) hi-hat 2 — "where the bounce really comes in" — shifted back off-grid AND tightened via the device's Out knob (shortens the tail).
   - (7) a deliberately minimal, spaced-out kick, kept simple specifically because the percussion above it is already doing a lot of rhythmic work.
   - Recommended source: Splice's Oliver's Power Tools kits for "unique sounding" garage drums.
   - → [[Pocket and Microtiming]], [[EQ Eight]] — loner, [i combined r&b melodies with uk garage drums to make an insane beat (crazy bounce!?)](https://www.youtube.com/watch?v=I4-jcoCVdC0)
@@ -285,10 +305,14 @@ All four share a rim/snare hit anchoring beat 3 and closed hats on the off-8ths 
 *Seeded 2026-08-03 — consolidated from the six "You Suck at Drums" notes and [[Kenny Beats - Making Trap Drums More Interesting]]. Awaiting further `/music-enrich`.*
 
 - **The *Rodeo*/Travis Scott hybrid: trap programming layered with boom-bap elements, worked example.**
-  - A two-layer trap kick (hard layer + light top layer, see [[Kick Design]]), a hi-hat programmed to follow the bassline's own rhythm rather than a stock 16th-note pattern, a Tom hit standing in for a snare at certain points in the groove (two Toms used together to build a small fill/drum groove, directly inspired by "Impossible"), and the pattern finished off with a straight boom-bap snare + open hat.
+  - Drum build:
+    - A two-layer trap kick (hard layer + light top layer; see [[Kick Design]]).
+    - A hi-hat programmed to follow the bassline's own rhythm rather than a stock 16th-note pattern.
+    - A Tom hit standing in for a snare at certain points; two Toms together build a small fill/groove, directly inspired by "Impossible."
+    - Finished with a straight boom-bap snare + open hat.
   - The reusable idea: don't pick "trap drums" OR "boom-bap drums" — layer/alternate elements from both kits within the same beat.
   - → [[Kick Design]] — loner, [the secrets behind mike dean's 'rodeo' production!?](https://www.youtube.com/watch?v=V9FhndW8t74)
 - **Drum-bus reverb only during build-ups (otherwise dry), and reuse one settled channel-strip chain across an entire album for cross-track glue.**
-  - On a UK-garage two-step drum bus, bring reverb in specifically for build-up sections rather than running it as a constant send
+  - On a UK-garage two-step drum bus, bring reverb in specifically for build-up sections rather than running it as a constant send.
   - Separately, stick to one finished chain (glue comp → tape → saturation → EQ → limiter barely touching) across every song on a record so the whole album feels consistent, accepting that as a trade-off against trying something new per track.
   - → [[Reverb]] — Disclosure (Sol State), [Disclosure makes a classic UKG drum beat](https://www.youtube.com/watch?v=e50an_umecA)

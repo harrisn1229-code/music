@@ -15,7 +15,10 @@ BassBuzz's "crash course on drum kit basics": plain-English kit vocabulary, not 
 1. Talk to a drummer without embarrassing yourself.
 2. Know *which piece of the kit to listen for* when locking in.
 
-**Why this note exists** — [[Locking In With the Drummer]] flagged the gap via [[Are You an Intermediate Bassist (17-point Checklist)]] ("know the names of the pieces of a drum kit"). That video's brief mention was too thin for its own note. This dedicated video clears the bar.
+- **Why this note exists**
+  - [[Locking In With the Drummer]] flagged the gap via [[Are You an Intermediate Bassist (17-point Checklist)]] ("know the names of the pieces of a drum kit").
+  - That video's brief mention was too thin for its own note.
+  - This dedicated video clears the bar.
 
 ## Why this matters for a bassist specifically
 
@@ -39,7 +42,11 @@ Most pro musicians know the parts of the kit even if they don't play drums. It i
 ## Applying it: isolating the kick by ear
 
 The video's own worked drill for building this listening skill, meant to be practiced with a bass in hand (or just clapping/slapping along if you don't have one):
-1. **Play an open E string (or clap) exactly matching the kick drum's rhythm** — not the whole beat, just the kick — across a few different drum patterns of increasing complexity: a plain quarter-note kick (1‑2‑3‑4), a simpler syncopated pattern described as "an easy start for a bass line," and a busier syncopated pattern (**1, 2-&, 3, 1, &, 3, 1, &, 3**).
+1. **Play an open E string (or clap) matching only the kick drum's rhythm**, not the whole beat.
+   - Do it across drum patterns of increasing complexity:
+   - A plain quarter-note kick (1‑2‑3‑4).
+   - A simpler syncopated pattern, "an easy start for a bass line".
+   - A busier syncopated pattern (**1, 2-&, 3, 1, &, 3, 1, &, 3**).
 2. Once isolating the kick is comfortable, apply it in musical context — play a full rock groove built on that syncopated kick pattern, sticking with the kick throughout.
 3. **When the rhythm feels shaky, listen more to the drums and less to yourself** — specifically, use the hi-hat's steady quarter-note pulse as a metronome-like anchor *and* the kick drum for the actual rhythm to play; between the two, "you're getting all the info you need to play along."
 
@@ -47,8 +54,13 @@ Full method (the "stick with the kick" blueprint itself, the low-end-foundation 
 
 ## Related
 
-[[Locking In With the Drummer]] — the technique this vocabulary is prerequisite to; its "How to build the skill" section now includes this video's play-along drill · [[Drum Notation]] — the written/notation side of the kit (staff position, notehead shapes) for reading a chart, as opposed to this note's by-ear/conversational vocabulary · [[Bass Note Muting Technique]] — "cutting for the snare" uses the snare-drum role documented here · [[Rhythm and Groove]] · [[Are You an Intermediate Bassist (17-point Checklist)]] — the checklist item that first flagged this gap
+- [[Locking In With the Drummer]] — the technique this vocabulary is prerequisite to; its "How to build the skill" section now includes this video's play-along drill
+- [[Drum Notation]] — the written/notation side of the kit (staff position, notehead shapes) for reading a chart, as opposed to this note's by-ear/conversational vocabulary
+- [[Bass Note Muting Technique]] — "cutting for the snare" uses the snare-drum role documented here
+- [[Rhythm and Groove]]
+- [[Are You an Intermediate Bassist (17-point Checklist)]] — the checklist item that first flagged this gap
 
 ## From videos
 
-- **Full crash course above** — the five kit pieces, their roles, why the kick specifically is a bassist's lock-in target, and the isolate-the-kick play-along drill (three kick patterns + the rock-groove application). → BassBuzz, [[How to Play Bass with a Drummer (Foolproof Beginner Blueprint)]]
+- **Full crash course above** — the five kit pieces, their roles, why the kick specifically is a bassist's lock-in target, and the isolate-the-kick play-along drill (three kick patterns + the rock-groove application).
+  - → BassBuzz, [[How to Play Bass with a Drummer (Foolproof Beginner Blueprint)]]

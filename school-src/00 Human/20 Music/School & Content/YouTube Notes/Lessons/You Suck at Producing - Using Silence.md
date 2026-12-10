@@ -24,7 +24,9 @@ A genuinely useful, concrete lesson on using true silence (not just low mix leve
 ## Techniques
 
 - **Clear true silence across all tracks with the Loop Bracket, then soften it with a small "breath" swell** — select the region to silence, Cmd/Ctrl+L to jump the loop bracket there, click the bracket to select that range on every track, Delete to clear it — real silence, not just a quiet passage, maximizes the contrast into a drop. Total dead air reads as a mistake though, so drop in a short reversed-synth swell (an "inhale before speaking") plus one extra hit to make the pause feel deliberate. → [[Depth and Space]]
-- **Delete small gaps between individual hits, not just around whole sections, to break up a "wall of noise"** — a drop or chord progression where every hit runs directly into the next reads as one undifferentiated stream; small gaps between individual chords increase each hit's perceived impact through contrast, and double as free space for ear-candy plucks/details that would otherwise have nowhere to sit. → [[Depth and Space]], [[Ear Candy and Hiding Synths]]
+- **Delete small gaps between individual hits, not just around whole sections, to break up a "wall of noise"** — a drop or chord progression where every hit runs directly into the next reads as one undifferentiated stream
+  - Small gaps between individual chords increase each hit's perceived impact through contrast, and double as free space for ear-candy plucks/details that would otherwise have nowhere to sit.
+  - → [[Depth and Space]], [[Ear Candy and Hiding Synths]]
 
 ## Routed to
 

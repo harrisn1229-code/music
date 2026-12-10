@@ -39,7 +39,9 @@ briefed: backlog
 
 - **[~3:01–4:34] Song 3 — Sex Pistols; Rolling Stone's "56th greatest song of all time" (song title not stated aloud).**
   - The bassline everyone assumes is Sid Vicious (who "sucked at bass," per the video) is actually **Glen Matlock**, the original Pistols bassist — guitarist Steve Jones played bass on the rest of that album, not Sid.
-  - Matlock's fingerstyle playing is called out as carrying real blues/Motown vocabulary into punk, not raw unschooled playing: the fill at the end of a verse is compared directly to Duck Dunn's fill on Otis Redding's "I Can't Turn You Loose" — described as "basically the same thing," a classic blues walk-up. → [[Pick vs. Fingers on Bass — Tone and Technique Tradeoffs]] (the fingers/Motown-vocabulary side of that note).
+  - Matlock's fingerstyle playing is called out as carrying real blues/Motown vocabulary into punk, not raw unschooled playing: the fill at the end of a verse is compared directly to Duck Dunn's fill on Otis Redding's "I Can't Turn You Loose"
+    - Described as "basically the same thing," a classic blues walk-up.
+    - → [[Pick vs. Fingers on Bass — Tone and Technique Tradeoffs]] (the fingers/Motown-vocabulary side of that note).
 
 - **[~4:34–6:19] Song 4 — Green Day; Mike Dirnt, "recorded an hour from where I grew up in the San Francisco Bay Area" (song not stated aloud — the East Bay reference and the technique described point strongly to "Longview," Dirnt's signature hammer-on/pull-off bassline).**
   - Josh names **hammer-ons and pull-offs** directly as the technique this riff taught him: use the fretting hand to sound notes by smacking down (hammer-on) or plucking-as-you-lift (pull-off), without re-striking with the picking hand.

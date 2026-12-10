@@ -19,7 +19,8 @@ briefed: backlog
 
 ## Synopsis
 
-- This is BassBuzz's 68-second **channel trailer**, not a lesson — it plays as a mock movie-trailer parody ("In a world where too many bass lessons suck..."), opening with a deliberately bad joke (Josh shredding way too fast with zero explanation, mocking lessons that lose beginners in the dust) before pivoting into a straight pitch for the channel's "foolproof, step-by-step, play-along method."
+- This is BassBuzz's 68-second **channel trailer**, not a lesson
+  - It plays as a mock movie-trailer parody ("In a world where too many bass lessons suck..."), opening with a deliberately bad joke (Josh shredding way too fast with zero explanation, mocking lessons that lose beginners in the dust) before pivoting into a straight pitch for the channel's "foolproof, step-by-step, play-along method."
   - There is no instrument technique, gear recommendation, plugin, theory point, or song being taught anywhere in the 106-word script — it is pure channel branding/marketing copy, functionally an ad for BassBuzz itself rather than instructional content.
   - Filed per the workflow's "every source gets its own page" rule (Step 2), but there is nothing here to route.
 

@@ -22,7 +22,8 @@ Names hand desynchronization (right-hand picking strokes not perfectly aligned w
 
 ## What's taught
 
-- **Hand synchronization named directly as guitar's #1 shred-technique failure mode** — even a technically "impressive"-sounding fast take can be exposed as sloppy once you listen critically for whether every picking stroke lines up exactly with its fretted note; the demo track is deliberately played at a moderate 180 BPM 16th notes rather than an extreme tempo, specifically to isolate synchronization quality from raw speed as separate variables.
+- **Hand synchronization named directly as guitar's #1 shred-technique failure mode** — even a technically "impressive"-sounding fast take can be exposed as sloppy once you listen critically for whether every picking stroke lines up exactly with its fretted note
+  - The demo track is deliberately played at a moderate 180 BPM 16th notes rather than an extreme tempo, specifically to isolate synchronization quality from raw speed as separate variables.
 - **The exercise: a 14-sixteenth-note pattern, arranged as one 4/4 measure followed by one 3/4 measure (rather than forced into an even 16-note 4/4-only cycle).**
   - Because 14 doesn't divide evenly into 4/4, the pattern's starting scale-position shifts to a new, less-rehearsed spot in the measure every repetition — deliberately harder than a pattern that resets predictably every bar.
   - An alternative 7/8-meter notation of the identical pattern is also shown (same notes, no shifting accent) specifically to demonstrate that the 4/4-plus-3/4 arrangement's added difficulty comes from the accent shift itself, not from the note content.

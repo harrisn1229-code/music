@@ -43,7 +43,12 @@ briefed: backlog
   - **Slide mechanic #1 — fret-and-hold:** fret the **2nd fret**, keep pressure down, and slide the same finger up to the **7th fret** (the destination) — in slow motion it's audibly one fret at a time, but at tempo it reads as one smooth glide. Pluck happens once, at the start.
   - **Slide mechanic #2 — look-ahead tracking:** once the starting note (2nd fret) is fretted, move your **eyes** to the 7th-fret destination *before* the slide starts, then move the finger to where the eyes are already looking, and pluck on the beat — "play the note, move your eyes, then move your finger to where your eyes are."
     - This is the same core look-ahead principle [[Bass Slide Technique]] already documents from a different riff ("Feel Good Inc."), now with a second, bigger worked example (5 frets of travel vs. that riff's shorter slide) and its own specific fingering.
-  - **Full fingering for the riff:** index on the 2nd fret of the A string, slide to 7th fret (index); pinky on the 10th fret of the A string while the index stays down on the 7th fret (sets up a fast position change); back to 7th (index), back to 10th (pinky), roll the pinky over to the 10th fret of the D string; then back down — index 2nd fret slides to index 7th fret again, same pinky/index/pinky pattern, then middle finger on the 8th fret of the E string to close the phrase.
+  - **Full fingering for the riff:** index on the 2nd fret of the A string, slide to 7th fret (index)
+    - Pinky on the 10th fret of the A string while the index stays down on the 7th fret (sets up a fast position change)
+    - Back to 7th (index), back to 10th (pinky), roll the pinky over to the 10th fret of the D string.
+    - Then back down.
+    - Index 2nd fret slides to index 7th fret again, same pinky/index/pinky pattern.
+    - Then middle finger on the 8th fret of the E string to close the phrase.
   - **Generalizing it — slides as a free character add:** demoed on a plain example line — adding slides "without even having to change the notes" gives a bland line noticeably more character and makes the playing read as more confident/committed. → new worked example added to [[Bass Slide Technique]].
 
 - **[~8:02–11:59] Riff 3 — "Seven Nation Army" (The White Stripes; originally a pitch-shifted guitar riff, not bass) — the quarter-note triplet.**
@@ -51,7 +56,8 @@ briefed: backlog
   - **The math, worked step by step:** take the two beats in question (beats 3–4), divide *each* beat into three even parts (counted "3 and a, 4 and a" — six slots total), then play only the **1st, 3rd, and 5th** of those six slots (i.e. skip the 2nd, 4th, and 6th) — giving three evenly-spaced hits across the two-beat span instead of the six you'd get if every slot were played.
     - Full first-bar count: **"One, Two and Three and A, Four and A"** — the first two beats divide in twos (straight eighths), the second two divide in threes (the triplet).
   - **Fingering:** pinky on the 7th fret of the A string (played twice), index on the 5th fret of the D string, pinky on 7th fret of A again, index on 5th fret of A, shift to middle on the 3rd fret of A, index on the 2nd fret of A — full sequence **pinky, pinky, index, pinky, index, middle, index**.
-    - Explicitly flagged as one of several valid fingerings people use for this riff (alternatives given: move the G up a string, or move the C/B to the E string to eliminate the position shift) — the one thing flagged as a genuine mistake is playing the whole riff in open position on the thin strings, which reads "wimpy" rather than driving.
+    - Explicitly flagged as one of several valid fingerings people use for this riff (alternatives given: move the G up a string, or move the C/B to the E string to eliminate the position shift)
+      - The one thing flagged as a genuine mistake is playing the whole riff in open position on the thin strings, which reads "wimpy" rather than driving.
   - **Generalizing it — triplets as a quirk generator:** demoed on a plain straight-eighths example line — adding a triplet in gives it something "catchier" than dividing every beat in twos, described as making an otherwise-square line "quirkier." → new worked example added to [[Time Signatures & Note Values]] (Tuplets section — this is a real-song super-triplet, a triplet's duration stretched across two beats rather than confined to one).
 
 - **[~11:59–14:58] Riff 4 — "Walking on the Moon" (The Police, bassist Sting) — note length (short/long/long).**
@@ -66,10 +72,21 @@ briefed: backlog
 - **[~14:58–18:09] Riff 5 — "Killing in the Name" (Rage Against the Machine, bassist Tim Commerford) — hammer-ons, and closing.**
   - **The diagnosis (two distinct failure modes):** hammer-ons played so weakly they're barely audible, or skipped entirely in favor of plucking every note — the second option is called out as sounding "really weird" on this specific riff, since the line is built around the hammer-on's tonal contrast.
   - **Hammer-on definition (general mechanics):** sound a note by striking the fret firmly with the fretting hand alone, without a matching pluck.
-  - **The fix for weak hammer-ons — fret harder than normal, and don't lose the anchor note:** press hard enough to actually sound the string (described as "as hard as you can" until strength builds with practice), *and* keep the previous fretting finger held down on its note so the note before the hammer-on doesn't die early — losing that anchor finger is a second, separate way a hammer-on reads as weak, beyond just insufficient hammer force. Explicitly framed as physically tiring at first, with strength building through repetition.
+  - **The fix for weak hammer-ons — fret harder than normal, and don't lose the anchor note:** press hard enough to actually sound the string (described as "as hard as you can" until strength builds with practice), *and* keep the previous fretting finger held down on its note so the note before the hammer-on doesn't die early.
+    - Losing that anchor finger is a second, separate way a hammer-on reads as weak, beyond just insufficient hammer force. Explicitly framed as physically tiring at first.
+    - With strength building through repetition.
   - **Tuning note:** the riff is played with the **E string tuned down a whole step to D** (full tuning **D-A-D-G** low to high) — called out as a common tuning choice across Rage Against the Machine's catalog generally, not unique to this one song.
-  - **Full fingering:** open low D → index on 3rd fret of A, hammer-on to pinky on 5th fret of A (first hammer-on: pluck the 3rd-fret note, then hammer the 5th fret as hard as possible) → open low D again → index on 3rd fret of D, hammer-on to middle finger on 4th fret of D → pinky on 5th fret of A (plucked) → open D string → index on 2nd fret of E, hammer-on with middle finger to 3rd fret of E → pluck the 2nd fret of E again → loop back to the top.
-  - **Generalizing it — three reasons hammer-ons matter beyond this one riff:** (1) a second articulation option beyond constant plucking, so a line doesn't have to be "pluck, pluck, pluck" the whole way through; (2) notes glide into each other more smoothly than an all-plucked line; (3) it's easier to play fast, since the picking hand doesn't have to strike every single note. → new worked example added to [[Hammer-Ons and Pull-Offs (Bass)]].
+  - **Full fingering:** open low D.
+    - → index on 3rd fret of A, hammer-on to pinky on 5th fret of A (first hammer-on: pluck the 3rd-fret note, then hammer the 5th fret as hard as possible)
+    - → open low D again.
+    - → index on 3rd fret of D, hammer-on to middle finger on 4th fret of D.
+    - → pinky on 5th fret of A (plucked)
+    - → open D string.
+    - → index on 2nd fret of E, hammer-on with middle finger to 3rd fret of E.
+    - → pluck the 2nd fret of E again.
+    - → loop back to the top.
+  - **Generalizing it — three reasons hammer-ons matter beyond this one riff:** (1) a second articulation option beyond constant plucking, so a line doesn't have to be "pluck, pluck, pluck" the whole way through; (2) notes glide into each other more smoothly than an all-plucked line
+    - (3) it's easier to play fast, since the picking hand doesn't have to strike every single note. → new worked example added to [[Hammer-Ons and Pull-Offs (Bass)]].
   - **[~17:30–18:09] Closing.** A recurring "Noob Josh" comment-bait gag about subscribing/liking/notification-bell, closing on a nonsense hammer-ons tongue-twister callback ("some of those who work hammer-ons are the same who play hammer-ons...").
 
 ## Routed to

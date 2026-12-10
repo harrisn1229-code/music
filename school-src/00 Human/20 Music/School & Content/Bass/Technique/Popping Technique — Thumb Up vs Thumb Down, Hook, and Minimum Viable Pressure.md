@@ -62,7 +62,8 @@ Two explicitly **not recommended** ways to generate the pop:
 - Popping with an **isolated finger motion** (no forearm rotation behind it).
 - **Flexing the wrist upward** to produce the pop.
 
-Both **tire the forearm out**, **create muting issues**, and — critically — **break the [[Teeter-Totter Slap-Pop Technique]] cycle**, since that technique depends on the forearm's down/up rotation doing double duty for both the slap and the pop; taking the pop out of the forearm's rotation removes the mechanical link the teeter-totter relies on.
+- Both **tire the forearm out**, **create muting issues**, and — critically — **break the [[Teeter-Totter Slap-Pop Technique]] cycle**, since that technique depends on the forearm's down/up rotation doing double duty for both the slap and the pop
+- Taking the pop out of the forearm's rotation removes the mechanical link the teeter-totter relies on.
 
 ## Minimum viable pressure (MVP)
 
@@ -75,12 +76,23 @@ A beginner learning to slap **will get blisters** — the fix isn't toughing it 
 **Action height changes how much pressure MVP takes.** If action is too high, the same pop needs more finger pressure and wears the pop finger out faster.
 
 - **Quick check from the video** — more than ~**5 mm** between the E string and the 12th fret wire → **get a setup**.
-- **Not a target** — [[Bass Setup — Truss Rod, Action, Intonation, and Pickup Height]] Step 2 uses the same measurement and aims for ~2–3 mm on the E string for general playability. The 5 mm figure is a looser "you are now damaging your pop finger" ceiling.
+- **Not a target**
+  - [[Bass Setup — Truss Rod, Action, Intonation, and Pickup Height]] Step 2 uses the same measurement and aims for ~2–3 mm on the E string for general playability.
+  - The 5 mm figure is a looser "you are now damaging your pop finger" ceiling.
 
 ## Related
 
-[[Teeter-Totter Slap-Pop Technique]] (the motion that connects this pop mechanic to the slap into one continuous cycle — this note assumes that motion, doesn't re-teach it) · [[Slap Thumb Technique — Angle, Anchoring, and Muting]] (the slap-hand half of the same right-hand system; also carries Flea's original middle-finger-pop quote) · [[Slap Bass Dynamics — Contrast, Force, and Restraint]] (Louis Johnson's hit-force-as-tone-control lesson — a sibling but distinct technique from his arm-assisted pop documented above) · [[Ghost Notes (Slap Bass)]] (the muted-pop application of this same hook-and-pull mechanic) · [[Bass Setup — Truss Rod, Action, Intonation, and Pickup Height]] (the general action-height procedure behind the ~5 mm quick-check above) · [[Bass Note Muting Technique]] · [[Slap Bass 5-Level Daily Drill]] · [[🎵 JAMIROQUAI - Emergency on Planet Earth]] (a real riff that puts thumb-up popping — including the trickier D-string pop — into a song) · [[Song Practice]]
+- [[Teeter-Totter Slap-Pop Technique]] (the motion that connects this pop mechanic to the slap into one continuous cycle — this note assumes that motion, doesn't re-teach it)
+- [[Slap Thumb Technique — Angle, Anchoring, and Muting]] (the slap-hand half of the same right-hand system; also carries Flea's original middle-finger-pop quote)
+- [[Slap Bass Dynamics — Contrast, Force, and Restraint]] (Louis Johnson's hit-force-as-tone-control lesson — a sibling but distinct technique from his arm-assisted pop documented above)
+- [[Ghost Notes (Slap Bass)]] (the muted-pop application of this same hook-and-pull mechanic)
+- [[Bass Setup — Truss Rod, Action, Intonation, and Pickup Height]] (the general action-height procedure behind the ~5 mm quick-check above)
+- [[Bass Note Muting Technique]]
+- [[Slap Bass 5-Level Daily Drill]]
+- [[🎵 JAMIROQUAI - Emergency on Planet Earth]] (a real riff that puts thumb-up popping — including the trickier D-string pop — into a song)
+- [[Song Practice]]
 
 ## From videos
 
-- **Full technique above** — thumb-up vs. thumb-down popping hand shape, the Flea middle-finger and Louis Johnson arm-assisted variations, the isolated-finger/wrist-flex anti-pattern, minimum viable pressure, and the ~5 mm action quick-check. → BassBuzz, [[Slap & Pop Bass - Bad vs Good Technique (Beginner - Intermediate)]]
+- **Full technique above** — thumb-up vs. thumb-down popping hand shape, the Flea middle-finger and Louis Johnson arm-assisted variations, the isolated-finger/wrist-flex anti-pattern, minimum viable pressure, and the ~5 mm action quick-check.
+  - → BassBuzz, [[Slap & Pop Bass - Bad vs Good Technique (Beginner - Intermediate)]]

@@ -86,8 +86,8 @@ Pillar 5 already says arrangement *is* energy management. This is the shape it t
 
 - **A full house-beat rebuild tracing Drake's *Honestly, Nevermind* back to its genuine 80s Chicago-house lineage, not a surface impression.**
   - Drums: thumpy kick + real acoustic hi-hat samples (feel of the [[Roland TR-909]] without pulling literal 909 samples), four-on-the-floor kick with extra low-velocity ghost notes for swing, and a delay on the main hi-hat (learned by ear from "Texts Go Green") with a THIRD hi-hat part used purely as an end-of-loop fill.
-  - Melodic percussion: a repeating soft synth-bell one-shot, inspired by "Massive." Vocal chops: a small chopped fragment (not a full phrase) run through reverb → a delay set to a DIFFERENT time value than the hi-hat's delay
-  - The mismatch is named explicitly as "a massive key to creating swing" — → Pan effect
+  - Melodic percussion: a repeating soft synth-bell one-shot, inspired by "Massive." Vocal chops: a small chopped fragment (not a full phrase) run through reverb → a delay set to a DIFFERENT time value than the hi-hat's delay.
+  - The mismatch is named explicitly as "a massive key to creating swing" — → Pan effect.
   - Traced to house's own origin story, Loleatta Holloway's 1980 "Love Sensation" acapella, sampled/remixed 300+ times by Chicago DJs (heard on Black Box's "Ride on Time," another flip of the same acapella).
   - Chords: a deliberately "cheap"/non-vintage piano sound (not a realistic vintage patch) → reverb → EQ (heavily filtered) → delay → heavy compression — bouncy house piano again traced to the same Black Box/Holloway lineage.
   - Bass: the album varies its bass *source* track to track — a guitar bass on one, an 80s-style DX7 synth-bass patch (Arturia DX7 V, "Rebound Bass" preset + micro pitch-shift) on another — rather than one bass formula throughout.
@@ -98,7 +98,7 @@ Pillar 5 already says arrangement *is* energy management. This is the shape it t
   - Full breakdown per technique: [[Kick Design]] (attack/body compression), [[Rhythm and Groove]] (16th swing, layer humanization), [[Width and Stereo]] (panning + stereo-informed layer selection), [[Compression]] (glue-as-sidechain framing), [[Sound Selection Guide]] (organ pad), [[Reverb]] (serial reverb chain).
   - → [[House Music Tutorial in Studio One in 15 Minutes - Weekly Challenge No. 04|House Music Tutorial in Studio One in 15 Minutes]] — Max Konyi, [House Music Tutorial in Studio One in 15 Minutes | Weekly Challenge #04](https://www.youtube.com/watch?v=CIO3Z_a0gaA)
 - **Strict 16-bar section lengths, cross-checked across multiple house tracks**
-  - Comparing intro/build/drop lengths across several house records (Valentino Khan, AC Slater, Shiba San among them) shows the genre sticking tightly to **16-bar sections**, with a fill consistently landing halfway through a section (bar 8) and another right before the drop
+  - Comparing intro/build/drop lengths across several house records (Valentino Khan, AC Slater, Shiba San among them) shows the genre sticking tightly to **16-bar sections**, with a fill consistently landing halfway through a section (bar 8) and another right before the drop.
   - Not a loose guideline but a near-universal convention, driven by DJ-mixing/dance-floor friendliness (a section that's "almost" 16 bars is a much harder beatmatch than one that's exactly 16).
   - Practical upshot: with section length effectively fixed, the real creative decision per section is just whether the NEXT one steps energy up or down.
   - → [[Arrangement and Song Form]] — You Suck at Producing, [Balancing Section Lengths](https://www.youtube.com/watch?v=c8hVrrPLF7c)

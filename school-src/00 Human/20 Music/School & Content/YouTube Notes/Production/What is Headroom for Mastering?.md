@@ -30,7 +30,8 @@ briefed: 2026-W33
 ## Techniques
 
 - **Use dB true peak (dBTP), not RMS, to measure headroom — they answer different questions.**
-  - Headroom itself is the distance between a signal's loudest peak (a negative dB number, e.g. −4.2 dB) and 0 dB, the absolute ceiling in a digital system. dBTP is the right measurement type for that because it accounts for **inter-sample peaks** — the reconstructed waveform's amplitude *between* digital samples — giving the most accurate read of a track's actual peak amplitude; inter-sample clipping distortion can occur even when a regular sample-peak meter shows no clipping at all.
+  - Headroom itself is the distance between a signal's loudest peak (a negative dB number, e.g. −4.2 dB) and 0 dB, the absolute ceiling in a digital system. dBTP is the right measurement type for that because it accounts for **inter-sample peaks** — the reconstructed waveform's amplitude *between* digital samples — giving the most accurate read of a track's actual peak amplitude
+    - Inter-sample clipping distortion can occur even when a regular sample-peak meter shows no clipping at all.
   - RMS, by contrast, measures *average* loudness and is well suited to judging dynamic range (compare RMS against peak) but reads much lower than dBTP and doesn't represent peaking — it's the wrong tool for sizing headroom specifically. *(00:35–02:15)*
 - **0 dBFS is not enough headroom for a mastering send, even if nothing is visibly clipping.**
   - The claim "as long as there's no clipping, 0 dB headroom is fine because the engineer can just turn it down" doesn't hold up in practice: a mix peaking at exactly 0 dB is very likely already carrying inter-sample-peak clipping distortion the sample-peak meter isn't showing.

@@ -39,7 +39,7 @@ There is **no fixed take count.** Build from these roles; a sparse verse might b
 - **Build order:** Core → Doubles (width) → Octave-down (weight) → Octave-up / Harmonies / Whisper / Gang as wanted.
 - **Panning principle:** the stereo field is a *stage* — keep the Core and Octave-down anchor **centered** and get width from the doubles/harmonies/air.
 - Don't hard-pan *everything* or you carve a hole in the middle and the stack disconnects from the mix
-- — [Synchro Arts](https://www.synchroarts.com/posts/vocal-layering).
+- *Source:* [Synchro Arts](https://www.synchroarts.com/posts/vocal-layering).
 
 ### This song's config (worked example — 5 layers, expandable)
 - Two approaches sung different ways = **Core A + Core B** ▸ **each doubled** (A + A-double L/R pair, B + B-double L/R pair) ▸ **+ Octave-down anchor, centered**.
@@ -116,20 +116,20 @@ Same principle as reverb: **cohesion lives on the group, moments live on a throw
 
 - **A — Thick & Centered** *(Bon Iver "Holocene"; intimate lead-stack)* — one big voice: tightest [[VocAlign Project 5 AU]] alignment; core + doubles near center (±0–15%); octave-down anchor doing the weight; [[Little MicroShift]] off/low; short, mono-leaning [[ValhallaVintageVerb]]; glue comp a touch firmer.
 - **B — Wide Ensemble / Choir**
-  - *(Imogen Heap, HAIM, gospel)* — a choir-of-yourself: looser alignment (keep the natural timing spread)
-  - Pan the double/harmony pairs across the field (e.g. ±100 / ±60 / ±25%)
+  - *(Imogen Heap, HAIM, gospel)* — a choir-of-yourself: looser alignment (keep the natural timing spread).
+  - Pan the double/harmony pairs across the field (e.g. ±100 / ±60 / ±25%).
   - [[Little MicroShift]] for extra spread
   - Wider/stereo verb
   - Slightly *less* glue so they breathe.
   - Core + octave-down still centered.
-  - 🎬 *From video:* a minimal from-scratch version of this exact variation
-    - 4 layers (main/low/high/mid-different-tone) instead of a full role menu, with [[Little AlterBoy]] doing the pitch/formant differentiation per layer (main formant-down-slightly; a second layer octave-up + formant-down, paired to the main's reverb; a third layer same pitch/formant setting but a longer, heavier reverb since it reads more exposed) and the low layer getting [[Decapitator]] crunch instead of pitch shifting
+  - 🎬 *From video:* a minimal from-scratch version of this exact variation.
+    - 4 layers (main/low/high/mid-different-tone) instead of a full role menu, with [[Little AlterBoy]] doing the pitch/formant differentiation per layer (main formant-down-slightly; a second layer octave-up + formant-down, paired to the main's reverb; a third layer same pitch/formant setting but a longer, heavier reverb since it reads more exposed) and the low layer getting [[Decapitator]] crunch instead of pitch shifting.
     - See [[Vocal Stacks and Ad-libs]] § From videos for the full breakdown.
 - **C — Hybrid: Center Core + Wide Halo**
-  - *(modern produced pop)* — focused center in a big bloom: the Core layers + octave-down anchor tight-center
-  - The doubles/harmonies/air spread wide with [[Little MicroShift]] as the halo
+  - *(modern produced pop)* — focused center in a big bloom: the Core layers + octave-down anchor tight-center.
+  - The doubles/harmonies/air spread wide with [[Little MicroShift]] as the halo.
   - Center marginally louder but no single "lead"
-  - HPF the halo a little higher so it sits *under* the core
+  - HPF the halo a little higher so it sits *under* the core.
   - Big surrounding bloom.
   - 🎬 Optional moving element: one halo layer on [[PanMan]] drifting between the wide pair (static width + one moving voice) — the trick [[1 Backup Vocal Track|Backup Vocal Track]] §2 cites for ad-libs.
 

@@ -25,7 +25,8 @@ briefed: backlog
   - This is the master reference for the whole feeling-state ear-training method that the three "Answering Your Ear Training Questions" videos build on — the most valuable video in this batch for anyone starting the method from zero, since it's the only one that actually walks through and demonstrates all 12 degrees rather than just discussing the training process abstractly.
 
 ## Techniques
-- **The core method: scale degrees are feelings, not pitches** — the same scale degree produces the same subjective quality regardless of octave, key, or instrument, because the quality comes from the *relationship* to the tonic, not the absolute frequency. Explicitly NOT a physical sensation ("look for it in your body") — a subtle emotional/qualitative tone, closer to a mood than a sound.
+- **The core method: scale degrees are feelings, not pitches** — the same scale degree produces the same subjective quality regardless of octave, key, or instrument, because the quality comes from the *relationship* to the tonic, not the absolute frequency. Explicitly NOT a physical sensation ("look for it in your body")
+  - A subtle emotional/qualitative tone, closer to a mood than a sound.
 - **Train against a sustained drone** — the tonic held underneath is the explicit reference point while learning; in real listening this collapses into an internal "virtual drone" the mind holds automatically once it knows a piece's key, so the drone is a training scaffold, not a permanent requirement.
 - **Degree 1 (tonic)** — perfect, complete, whole, resolved, stable; the minimum-energy state. Easiest to bootstrap: play a descending major scale and focus purely on the felt sense of landing on the last note.
 - **Degree 5** — pure, stable, consonant, smooth, but *active* (not minimum-energy like 1); "open," "expansive," "outward." Defines its own axis/family of feeling shared with 1, 4, 2.

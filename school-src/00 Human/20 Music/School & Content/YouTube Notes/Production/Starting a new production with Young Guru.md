@@ -38,7 +38,9 @@ briefed: backlog
 - **Tool-fluency over gear-chasing: grab the tool you know fastest once it's time to actually work, rather than exploring new plugins.**
   - Direct quote reasoning: "us as engineers, we love the latest greatest, we love new plugins, we love to explore new things, but when it's time to really get to work you need to grab that tool that will allow you to do exactly what you want to do the fastest... you don't want to waste the inspiration time saying, how do I do this specific thing."
   - For him that tool is the MPC (MPC 3000-rooted workflow, now carried everywhere via MPC Studio). → [[Career & Release]], [[Akai MPC3000]]
-- **A large toolbox creates a paradox of choice at the start of a session — having many genres available (reggae/rock/hip-hop) makes it HARDER, not easier, to know what to make today.** Stated directly as the reason he needs an external anchor (the record dig) before he can commit to a direction — otherwise "it's kind of hard to figure out okay well what am I going to do today." → [[Career & Release]]
+- **A large toolbox creates a paradox of choice at the start of a session — having many genres available (reggae/rock/hip-hop) makes it HARDER, not easier, to know what to make today.** Stated directly as the reason he needs an external anchor (the record dig) before he can commit to a direction
+  - Otherwise "it's kind of hard to figure out okay well what am I going to do today."
+  - → [[Career & Release]]
 - **Pre-production is a conversation with the artist, not a solo sonic decision — understand where they are in their life, their catalog, and where they want to go vs. where you think they should go, before creating anything.**
   - Explicitly contrasts this with what he frames as the current default (making beats alone and figuring out later who they're for) — his own process is built around creating FOR a specific person he already understands, arrived at through ongoing conversation and hanging out, not a brief.
   - States this understanding informs "what tones to give that person" and "what sort of ideas you can suggest to them."

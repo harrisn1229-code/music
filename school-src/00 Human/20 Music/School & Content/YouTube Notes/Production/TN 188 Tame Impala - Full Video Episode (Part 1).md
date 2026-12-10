@@ -32,7 +32,8 @@ briefed: backlog
 - **Re-record the demo take in the same physical space**, not just the same performance — for "My Old Ways" he went back to the exact living room (with the piano) where the original voice-memo idea was captured, specifically to preserve the room's character, then upgraded only the recording method (mono phone → stereo field recorder) rather than the performance.
 - **Reference-track calibration in-session.** Keeps a reference track (e.g. "Levitating" by Dua Lipa) at the tail end of the Ableton session and plays it periodically while working, specifically to "get my mind back into the real world" — a deliberate check against losing perspective on what's actually a well-balanced, listenable mix while deep in a solo session.
 - **"Think less and do more."** States his most creatively fruitful periods are when he isn't second-guessing ideas before trying them — write more songs rather than polish/deliberate over fewer. Explicitly: don't pre-judge a melody as bad before recording it; the judgment is frequently wrong in both directions.
-- **Album-level sonic-personality strategy via deliberate constraint.** States he wanted *Deadbeat* to be recognizable "a block away" the way the first Strokes album is — achieved not through a new sound per song but by picking a small, consistent sonic palette (one dominant drum signature, one dominant synth — see below) and reusing it across the album, as a deliberate reaction against his prior album (*The Slow Rush*)'s more varied drum-sound approach.
+- **Album-level sonic-personality strategy via deliberate constraint.** States he wanted *Deadbeat* to be recognizable "a block away" the way the first Strokes album is
+  - Achieved not through a new sound per song but by picking a small, consistent sonic palette (one dominant drum signature, one dominant synth — see below) and reusing it across the album, as a deliberate reaction against his prior album (*The Slow Rush*)'s more varied drum-sound approach.
 
 **Piano recording ("My Old Ways")**
 - Re-recorded the piano with a **stereo field recorder using an XY stereo mic pair**, placed close to the piano in the room (not spot-miked/close-miked for isolation) — deliberately chasing a "roomy, standing-next-to-the-piano" sound rather than a pristine, isolated piano tone.
@@ -46,7 +47,8 @@ briefed: backlog
 - **Deliberately "unlearning" acoustic-drummer instincts when programming electronic beats** — Parker is a trained drummer and says the habit of "the hi-hat always plays," specifically constant 8th-note hi-hats, is a rule to actively break when programming; electronic beats don't need to obey acoustic-kit conventions.
 
 **Arrangement / density discipline**
-- **Deliberate minimalism as a production choice, not a limitation.** States it would be "easy" for him to layer dense synth parts quickly, but chose restraint on this album so the track reads as just drums + piano riff (with synths present but subordinate) — ties this explicitly to a "brushstrokes" aesthetic (cites Frank Ocean, Serge Gainsbourg) where the idea is felt rather than over-polished/over-thought.
+- **Deliberate minimalism as a production choice, not a limitation.** States it would be "easy" for him to layer dense synth parts quickly, but chose restraint on this album so the track reads as just drums + piano riff (with synths present but subordinate)
+  - Ties this explicitly to a "brushstrokes" aesthetic (cites Frank Ocean, Serge Gainsbourg) where the idea is felt rather than over-polished/over-thought.
 
 **Vocal recording & chain**
 - **Mic choice driven by performability, not just tone.** Tried a U47 clone (described as sounding "incredible") but couldn't hold it while performing, which mattered more than he expected — settled back on a **Shure SM7(B)**, held in hand while singing, specifically because being able to physically hold and move with the mic changes the performance.

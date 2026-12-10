@@ -21,7 +21,9 @@ briefed: backlog
 ## Synopsis
 
 - Nathan Borton teaches the head melody of Charlie Parker's bebop contrafact "Donna Lee," then takes it apart to extract the four devices Parker leans on throughout: arpeggios (sometimes decorated with extensions), chromaticism, the major bebop scale, and **line closers** — a device with no prior home in the vault.
-  - This is a companion piece to an earlier-enriched Borton video on the same tune ([[THIS Song Turns Students Into BEBOP Pros...]]), which broke down Donna Lee's own harmony (the non-diatonic B♭7, the backdoor G♭7→D♭maj7 move); this one stays on the melodic-line-construction side instead — how Parker actually builds phrases out of the harmony, not what the harmony itself is doing.
+  - This is a companion piece to an earlier-enriched Borton video on the same tune ([[THIS Song Turns Students Into BEBOP Pros...]]), which broke down Donna Lee's own harmony (the non-diatonic B♭7, the backdoor G♭7→D♭maj7 move)
+    - This one stays on the melodic-line-construction side instead
+    - How Parker actually builds phrases out of the harmony, not what the harmony itself is doing.
   - The most valuable new material is the line-closer concept itself: a short, largely memorized cadential tail that either ends a phrase (paired with an ascending arpeggio, the textbook 5–1 bebop shape) or — flipped — opens one, turning the same fixed phrase into a way to generate tonic-dominant (non-resolving) language instead.
   - Both the melody-teaching and the line-building material are consolidated onto a new song-ref page, [[🎵 CHARLIE PARKER - Donna Lee]], alongside the harmonic analysis already logged from the companion video.
 
@@ -54,7 +56,8 @@ briefed: backlog
   - Explicit shortcut given: if you already know short 2–5 vocabulary starting from the root, "plug and chug" it in directly at that point rather than composing fresh.
   - The demonstrated line then finishes over the final 2-5-1 by pulling material straight from Donna Lee's own melody. → [[Bebop Vocabulary]] §1, [[The ii-V-I]]
 - **Closing etude — a short original solo over the first half of "Donna Lee,"** deliberately mixing licks lifted straight from the melody with the new vocabulary built during the lesson, as a demonstration of blending memorized material with generated lines in real time.
-- **Practice recommendation, stated directly and not tied to this tune specifically:** take a well-known transcription (this melody, or any other everybody already knows) further than a first listen — go line by line, extract the licks you personally like, and move each one through all 12 keys. Framed as a resource-mining approach to a familiar melody rather than a one-time study.
+- **Practice recommendation, stated directly and not tied to this tune specifically:** take a well-known transcription (this melody, or any other everybody already knows) further than a first listen
+  - Go line by line, extract the licks you personally like, and move each one through all 12 keys. Framed as a resource-mining approach to a familiar melody rather than a one-time study.
 
 No plugin, effect, mixing, or sound/tone-selection content — pure instrument/theory pedagogy (a Charlie Parker melody transcription used to teach bebop line-construction devices).
 

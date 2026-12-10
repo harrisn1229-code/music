@@ -43,7 +43,9 @@ briefed: backlog
      - Purpose: shave off top-end "Hi-Fi" quality so the vocal doesn't read too clean/digital against the track — a single-purpose move, not general tone shaping.
      - No owned equivalent with a comparable passive LPF section; general lesson (a light top-end LPF, used surgically rather than as tone EQ, to de-hi-fi a vocal) logged qualitatively. → [[EQ]], [[Plugin Wishlist]]
 - **Treatment philosophy: keep the processing itself un-dynamic even though the singer is very dynamic.** "As dynamic as he is as a singer, the actual treatment of his vocal doesn't need to be super dynamic" — he has a natural softness but always needs to cut through, so the chain's job is consistency (the leveling CL 1B, the surgical LPF), not chasing his performance.
-- **The song starts completely bone dry — no reverb, no delay, nothing — just the two blended channels into the main chain.** Effects are then introduced gradually as the song progresses, section by section, to build the sense of intensity growing — explicitly **not** about getting louder: "it should just feel like it's slightly leaning in a bit more on itself." → [[Arrangement and Song Form]], [[Automation]]
+- **The song starts completely bone dry — no reverb, no delay, nothing — just the two blended channels into the main chain.** Effects are then introduced gradually as the song progresses, section by section, to build the sense of intensity growing
+  - Explicitly **not** about getting louder: "it should just feel like it's slightly leaning in a bit more on itself."
+  - → [[Arrangement and Song Form]], [[Automation]]
 - **The only vocal effect used across the whole song: a single slap delay — deliberately no reverb at all.**
   - Against tightly-picked rhythm guitar parts, the slap's repeat creates "a second rhythm to his voice" that syncopates against the guitar picking — vocal and guitar start "bouncing off of each other."
   - Combined with drums and bass already being rhythmically locked, this turns the whole arrangement into something that "basically becomes like a dance song."

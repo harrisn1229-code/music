@@ -23,7 +23,8 @@ Five metronome-specific practice techniques, none of them "just turn it on": tra
 ## What's taught
 
 - **Reference-note tracking for staying in time on fast passages.**
-  - The brain can't consciously track every individual note in a fast run (analogy: focusing on every letter of a word instead of the word itself) — instead, pick out the notes that land ON the metronome's click (or on a drum accent, in a band context) as reference points, and listen specifically for whether THOSE notes are ahead of or behind the click.
+  - The brain can't consciously track every individual note in a fast run (analogy: focusing on every letter of a word instead of the word itself)
+    - Instead, pick out the notes that land ON the metronome's click (or on a drum accent, in a band context) as reference points, and listen specifically for whether THOSE notes are ahead of or behind the click.
   - If the reference points line up, the whole fast passage is very likely in time; drifting reference points signal the actual timing problem without needing to consciously track every note.
 - **Backbeat-only click for groove development.**
   - Instead of a metronome counting straight quarters (1-2-3-4), set it (or program a DAW click) to sound ONLY beats 2 and 4 — matching where a drummer's snare typically falls and where an audience claps — and practice making that sparse "2 - 4 - 2 - 4" click feel like it's grooving, rather than counting a stiff 1-2-3-4 in your head.

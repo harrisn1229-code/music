@@ -39,8 +39,13 @@ briefed: backlog
 - Extra pluck = **[[Omnisphere]] "kalimba plucked with a coin"** patch (+ Roto Cab + delay, bounced to audio). A **Poly6** "garage string" counter-melody you only notice at the very end ("take it out and the mix feels empty").
 
 ### Bass — felt *and* heard (four layers)
-- **Self-made bit-crushed sub sample that *moves with the note*** — make one nice sub note (with a little noise), bounce to audio, and load it on a sampler so the bit-crusher's character shifts as you pitch the note around (a static bit-crusher on a live synth wouldn't move). Trick from Mount Kimbie / James Blake; great for noise/vinyl/dink tones that need movement. → [[Sampling and Sound Selection]], [[1 Digital Bass Track|Digital Bass Track]].
-- **Make a sub *audible*, not just felt, with octave-up + bass-guitar layers** — a low-C sub (very low; normally wouldn't go below E♭, considered a key change) sits *low* in the mix; a Juno at +1 octave, a ~100 Hz "tel-juno" harmonic layer, and a self-made bass-guitar sampler note (all low-level, low-cut) let the ear reconstruct the fundamental. "Howard says: I like the part but can't hear it" → add the octave-up. → [[BASS Slot]] / [[SUB Slot]].
+- **Self-made bit-crushed sub sample that *moves with the note***
+  - Make one nice sub note (with a little noise), bounce to audio, and load it on a sampler so the bit-crusher's character shifts as you pitch the note around (a static bit-crusher on a live synth wouldn't move). Trick from Mount Kimbie / James Blake; great for noise/vinyl/dink tones that need movement.
+  - → [[Sampling and Sound Selection]], [[1 Digital Bass Track|Digital Bass Track]].
+- **Make a sub *audible*, not just felt, with octave-up + bass-guitar layers**
+  - A low-C sub (very low; normally wouldn't go below E♭, considered a key change) sits *low* in the mix
+  - A Juno at +1 octave, a ~100 Hz "tel-juno" harmonic layer, and a self-made bass-guitar sampler note (all low-level, low-cut) let the ear reconstruct the fundamental. "Howard says: I like the part but can't hear it" → add the octave-up.
+  - → [[BASS Slot]] / [[SUB Slot]].
 - **Velocity = volume** (not automation) — red notes loud, blue quiet, so the low C doesn't jump out.
 - **Glue the four basses** with a Waves Blue-Stripe / CLA-76 (barely compressing — a *perceptual* "make them one"), plus a bit-crusher + Decapitator; chorus + Roto Cab. → [[Compression]].
 - **Multiband sidechain the *sub only*** to the kick (let mids/highs through) so kick and sub never clash — reinforces the same move in [Never Enough](https://youtu.be/lGopQwQo9Ag). → [[Sidechaining]], [[Multiband Compression]].

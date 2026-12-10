@@ -49,7 +49,9 @@ BassBuzz's foundational "lowdown on left-hand technique" lesson. It is the begin
 
 - **Why** — the nearer the fingertip is to the wire, the stronger the contact angle on it, so the note is clean and non-buzzing.
 - **Limit** — you can fret almost against the wire. Don't cross it, or a different note sounds.
-- **Third independent BassBuzz source for the same rule**, so treat it as bedrock. Same fix as [[Fretting-Hand Strength, Stretch, Stamina, and Finger Control#Exercise 1 — Strength builder (rattle elimination)|Exercise 1 (rattle elimination)]] and [[Fretting-Hand Coordination 5-Level Daily Drill#Level 1 — Basic pattern and fret placement|Level 1 of the Coordination drill]].
+- **Third independent BassBuzz source for the same rule**
+  - So treat it as bedrock.
+  - Same fix as [[Fretting-Hand Strength, Stretch, Stamina, and Finger Control#Exercise 1 — Strength builder (rattle elimination)|Exercise 1 (rattle elimination)]] and [[Fretting-Hand Coordination 5-Level Daily Drill#Level 1 — Basic pattern and fret placement|Level 1 of the Coordination drill]].
 
 ## Overall relaxed hand shape
 
@@ -76,12 +78,17 @@ BassBuzz's foundational "lowdown on left-hand technique" lesson. It is the begin
 
 Bass terminology for direction is based on **pitch, not physical/gravitational direction** — worth knowing explicitly so instructions ("go up a string," "shift down the neck") aren't misread literally.
 
-- **Up/down a *string*:** strings are ranked low to high by pitch — **E < A < D < G**. "Up a string" from the E string means moving to the A string (a higher-pitched string), even though on a standard bass orientation that string sits physically *below* the E string on the fretboard. "Down a string" is the reverse (A→E, etc.).
+- **Up/down a *string*:**
+  - Strings are ranked low to high by pitch
+  - **E < A < D < G**. "Up a string" from the E string means moving to the A string (a higher-pitched string), even though on a standard bass orientation that string sits physically *below* the E string on the fretboard.
+  - "Down a string" is the reverse (A→E, etc.).
 - **Up/down a *fret* / "up the neck" vs. "down the neck".**
   - **Up** — toward higher-numbered frets (toward the body, higher pitch).
   - **Down** — toward lower-numbered frets (toward the headstock, lower pitch).
   - **Rule that matters** — both string and fret terms are about the direction of **pitch**, never gravity or hand position. (The physical orientation is reversed between the two conventions.)
-- **Practical payoff:** every fret/position instruction elsewhere in this vault (e.g. [[Look-Ahead Position Shifting]], the Simandl/OFPF shifting language in [[Simandl vs. One Finger Per Fret — Choosing a Bass Fretting Technique]]) uses "up the neck"/"down the neck" assuming this pitch-based convention — this note is the explicit definition those other notes were built on top of without stating.
+- **Practical payoff:**
+  - Every fret/position instruction elsewhere in this vault (e.g. [[Look-Ahead Position Shifting]], the Simandl/OFPF shifting language in [[Simandl vs. One Finger Per Fret — Choosing a Bass Fretting Technique]]) uses "up the neck"/"down the neck" assuming this pitch-based convention
+  - This note is the explicit definition those other notes were built on top of without stating.
 
 ## Practice groove — 9-10-11-12 across the E and A strings (all four fingers, half notes)
 
@@ -104,8 +111,16 @@ The video's worked example, designed to drill all four fundamentals above in mus
 
 ## Related
 
-[[Basic Bass Plucking Technique (Beginner Bass Basics)]] (the plucking-hand twin of this note's source video, same channel "Beginner Bass Basics" pairing) · [[Beginner Bass Lesson No. 1 (Your Very First Lesson)]] (the very-first-contact version of hand shape and thumb placement this note builds on) · [[Fretting-Hand Strength, Stretch, Stamina, and Finger Control]] (the exercise layer built on top of these same fundamentals — Exercise 1 shares this note's exact fret-wire-placement rule) · [[Fretting-Hand Coordination 5-Level Daily Drill]] (Level 1 teaches the identical fret-placement rule and runs the same 9-12 four-finger shape, on the G string) · [[Simandl vs. One Finger Per Fret — Choosing a Bass Fretting Technique]] (this note's practice groove is itself an OFPF-style fingering; that note covers when to reach for OFPF vs. Simandl on real basslines) · [[Look-Ahead Position Shifting]] (uses this note's up-the-neck/down-the-neck terminology throughout) · [[String Crossing and Plucking Patterns]] (the plucking-hand side of technique; this video's alternation aside points there) · [[Song Practice]]
+- [[Basic Bass Plucking Technique (Beginner Bass Basics)]] (the plucking-hand twin of this note's source video, same channel "Beginner Bass Basics" pairing)
+- [[Beginner Bass Lesson No. 1 (Your Very First Lesson)]] (the very-first-contact version of hand shape and thumb placement this note builds on)
+- [[Fretting-Hand Strength, Stretch, Stamina, and Finger Control]] (the exercise layer built on top of these same fundamentals — Exercise 1 shares this note's exact fret-wire-placement rule)
+- [[Fretting-Hand Coordination 5-Level Daily Drill]] (Level 1 teaches the identical fret-placement rule and runs the same 9-12 four-finger shape, on the G string)
+- [[Simandl vs. One Finger Per Fret — Choosing a Bass Fretting Technique]] (this note's practice groove is itself an OFPF-style fingering; that note covers when to reach for OFPF vs. Simandl on real basslines)
+- [[Look-Ahead Position Shifting]] (uses this note's up-the-neck/down-the-neck terminology throughout)
+- [[String Crossing and Plucking Patterns]] (the plucking-hand side of technique; this video's alternation aside points there)
+- [[Song Practice]]
 
 ## From videos
 
-- **Full lesson above** — four-finger use, thumb placement (mid-back-of-neck, touching not pressing), perpendicular finger angle, fret placement near the wire, the relaxed-hand-shape goal, the no-palm-contact rule and its causal chain, the pitch-based up/down direction terminology for strings and frets, and the 9-10-11-12 E/A-string practice groove at three speeds. → BassBuzz, [[Basic Bass Fretting Technique (Beginner Bass Basics)]]
+- **Full lesson above** — four-finger use, thumb placement (mid-back-of-neck, touching not pressing), perpendicular finger angle, fret placement near the wire, the relaxed-hand-shape goal, the no-palm-contact rule and its causal chain, the pitch-based up/down direction terminology for strings and frets, and the 9-10-11-12 E/A-string practice groove at three speeds.
+  - → BassBuzz, [[Basic Bass Fretting Technique (Beginner Bass Basics)]]

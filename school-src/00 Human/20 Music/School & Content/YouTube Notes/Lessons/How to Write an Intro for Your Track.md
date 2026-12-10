@@ -25,7 +25,9 @@ tags: [yt-note, music, arrangement, composition, intro]
 ## Techniques
 
 - **Write the intro from the calmest, least-intense elements first, test-and-swap what doesn't fit** — reserve ~16 bars for low-intensity "getting to know you" material built from the mellowest parts of the track's palette (not the heaviest ones, which belong later); try an element, listen honestly, and swap it out if it doesn't actually work rather than keeping it because it's already placed. → [[Ear Candy and Hiding Synths]]
-- **Ease elements in gradually and build intensity steadily toward the drop, then add one unfamiliar texture right before the payoff** — an element introduced too abruptly should be pulled back and faded in more casually instead; increase intensity/processing steadily as the intro progresses; right before the drop, a single unexpected texture that appears nowhere else in the track adds a last beat of intrigue immediately before the release. → [[Arrangement and Song Form]]
+- **Ease elements in gradually and build intensity steadily toward the drop, then add one unfamiliar texture right before the payoff** — an element introduced too abruptly should be pulled back and faded in more casually instead; increase intensity/processing steadily as the intro progresses
+  - Right before the drop, a single unexpected texture that appears nowhere else in the track adds a last beat of intrigue immediately before the release.
+  - → [[Arrangement and Song Form]]
 
 ## Routed to
 

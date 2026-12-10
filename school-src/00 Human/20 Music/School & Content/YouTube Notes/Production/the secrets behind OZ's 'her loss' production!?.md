@@ -26,7 +26,8 @@ briefed: backlog
 ## Techniques
 
 ### Dark synth trap beat (No BS-style)
-- **Core melody = two layered synth elements, both from the Technicolor sample/preset pack** — a synth brass preset (source unclear — captions read "mine until September's new upcoming analog live," likely a synth plugin/preset browser name, too garbled to identify with confidence) layered with a textural synth pad from Technicolor; these two are the beat's melodic foundation before any chopping. *(low confidence on the synth source name — qualitative only, per transcript garbling)*
+- **Core melody = two layered synth elements, both from the Technicolor sample/preset pack** — a synth brass preset (source unclear — captions read "mine until September's new upcoming analog live," likely a synth plugin/preset browser name, too garbled to identify with confidence) layered with a textural synth pad from Technicolor
+  - These two are the beat's melodic foundation before any chopping. *(low confidence on the synth source name — qualitative only, per transcript garbling)*
 - **Reverse-and-chop the core melody for variety, the way Ozzy does on "pop star" and the "2C slide"** — reverse the brass layer and pitch it, then separately stretch out the pad and reverse just its second chord — a signature reversed-synth texture running through the beat rather than the melody playing straight. → [[Sampling and Sound Selection]]
 - **Descending counter-melody for a darker vibe** — a counter line with the notes stepping down the scale, layered against the main melody specifically to deepen the dark trap mood.
 - **A real-instrument texture layer breaks up an all-synth stack** — a piano arc texture (also from Technicolor) is the one non-synth element among otherwise synth-based layers, deliberately added for variety/contrast against everything else.

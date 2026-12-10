@@ -20,7 +20,8 @@ briefed: backlog
 
 ## Synopsis
 - A tight, single-idea lesson from Jack Ruch: two movable diminished-7th chord grips used as substitutions for a functioning dominant chord inside a 2-5-1.
-  - Ruch's derivation method is the standard one (build a dim7 off the **3rd** of the dominant chord to get a rootless dominant-♭9 sound) but the value here is entirely practical — two named, fretted guitar shapes (a 4-lower-string grip and a top-4-string grip), each with four usable positions thanks to the chord's minor-third symmetry, worked live through a full major 2-5-1 (Fm7-B♭7-E♭maj7) and a full minor 2-5-1 (Dm7♭5-G7-Cm7), then combined as the opening changes of the standard "I Fall in Love Too Easily."
+  - Ruch's derivation method is the standard one (build a dim7 off the **3rd** of the dominant chord to get a rootless dominant-♭9 sound) but the value here is entirely practical
+    - Two named, fretted guitar shapes (a 4-lower-string grip and a top-4-string grip), each with four usable positions thanks to the chord's minor-third symmetry, worked live through a full major 2-5-1 (Fm7-B♭7-E♭maj7) and a full minor 2-5-1 (Dm7♭5-G7-Cm7), then combined as the opening changes of the standard "I Fall in Love Too Easily."
   - The closing point is the most useful framing in the video: because the same D-F-A♭-B dim7 shape substitutes over both B♭7 (V7 of E♭ major) and G7 (V7 of C minor) — the two dominants share the identical set of altered upper-structure notes off their 3rds — one small vocabulary of four physical grips covers the V chord of *any* major or minor 2-5-1 you land on, and the close, minor-third-apart voicings naturally avoid the "jump down to a low bar chord" habit Ruch calls out as the thing this approach breaks you away from.
 
 ## What's taught

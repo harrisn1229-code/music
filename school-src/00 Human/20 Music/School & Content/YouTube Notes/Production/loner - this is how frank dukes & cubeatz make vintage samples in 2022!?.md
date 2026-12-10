@@ -19,8 +19,17 @@ briefed: backlog
 
 ## Synopsis
 
-- Despite the clickbait title, this is loner's own from-scratch build of a vintage-style sample (not an actual Frank Dukes/CUBEATZ breakdown) — "flipped into a super hard dark beat for Future" — walking through nine layered elements: a Rhodes-style electric-piano chord bed, a doubled vintage upright piano, a Rickenbacker-style bass, a one-shot accent, an Embertone Joshua Bell violin melody, a subtle texture layer, two Splice perc loops, a two-vocal-loop stack (each with its own distinct processing chain), and a reversed/granular-chopped guitar — before the whole sample gets bounced into Fruity Slicer, pitched down 9 semitones, and chopped into a beat with programmed drums.
-  - The most valuable ideas are process-level rather than plugin-specific: **voice a chord progression so the top line moves in tight (semitone) intervals for tension** (all three chords in this build are the same D♯m/G♯m shape, just re-voiced), **use room-style reverb presets (not hall/plate) on real-instrument samples** for a "someone's actually playing it in a room" realism, **stretch a vocal loop to double its length in a beat-slicer** for an instant warped/vintage read (credited to fellow producer Hicks), and **give each vocal layer in a stack a genuinely different processing chain** rather than copying one chain across all of them (credited to Corbinian's Nami/CUBEATZ analysis videos).
+- Despite the clickbait title.
+  - This is loner's own from-scratch build of a vintage-style sample (not an actual Frank Dukes/CUBEATZ breakdown)
+  - "flipped into a super hard dark beat for Future"
+  - Walking through nine layered elements.
+  - A Rhodes-style electric-piano chord bed, a doubled vintage upright piano, a Rickenbacker-style bass, a one-shot accent, an Embertone Joshua Bell violin melody, a subtle texture layer, two Splice perc loops, a two-vocal-loop stack (each with its own distinct processing chain), and a reversed/granular-chopped guitar.
+  - Before the whole sample gets bounced into Fruity Slicer, pitched down 9 semitones, and chopped into a beat with programmed drums.
+  - The most valuable ideas are process-level rather than plugin-specific.
+    - **voice a chord progression so the top line moves in tight (semitone) intervals for tension** (all three chords in this build are the same D♯m/G♯m shape, just re-voiced)
+    - **use room-style reverb presets (not hall/plate) on real-instrument samples** for a "someone's actually playing it in a room" realism.
+    - **stretch a vocal loop to double its length in a beat-slicer** for an instant warped/vintage read (credited to fellow producer Hicks)
+    - **give each vocal layer in a stack a genuinely different processing chain** rather than copying one chain across all of them (credited to Corbinian's Nami/CUBEATZ analysis videos).
   - The guitar layer's "random chop + nudge back by two clicks, generic crossfade mode" granular-blur trick is credited to Simbo of Split Mind.
   - Auto-captions are reasonably clean for a spoken breakdown but garble several plugin/preset names — flagged inline below and cross-referenced against prior loner-video name resolutions already logged in [[Plugin Wishlist]] and [[Sound Selection Guide]] where the same products recur.
 
@@ -28,7 +37,9 @@ briefed: backlog
 
 **1. Chords — Arturia Wurli V2 ("funky cat" preset)**
 - **Voice a repeating chord shape with the top note moving in semitone steps for a "creepy, eerie, mysterious" vibe.**
-  - All three chords in the progression are voicings of the same D♯m chord (with the final chord a G♯m) — chord 1 has the D♯ on top, chord 2 re-voices the SAME chord with the F♯ on top instead, walking the top line up over the first four bars then back down over the second four; the closing G♯m again puts adjacent chord tones (a semitone apart) on top.
+  - All three chords in the progression are voicings of the same D♯m chord (with the final chord a G♯m)
+    - Chord 1 has the D♯ on top, chord 2 re-voices the SAME chord with the F♯ on top instead, walking the top line up over the first four bars then back down over the second four
+    - The closing G♯m again puts adjacent chord tones (a semitone apart) on top.
   - The tension comes entirely from **how close together the top-line notes sit**, not from the underlying harmony changing. → [[Chord Inversions]], [[Chord Progressions]] — mapped instrument: **Arturia Wurli V2** (heard/captioned "Whirly V2" — same auto-caption garble already resolved to **Arturia Wurli V** in [[Plugin Wishlist]] from a separate loner video; this is a second confirmed use of the same instrument/preset family).
 - **Room-preset reverb (not hall/plate) for real-instrument samples, high wet, small decay.**
   - "That's a tip I'd give you guys — use room presets when you're picking a reverb, especially if you're using a sample with real instruments like a piano or Rhodes: you wanted to have that real feeling like someone's actually playing it in a room somewhere."
@@ -42,7 +53,9 @@ briefed: backlog
   - Same chords as the Wurli layer, an octave higher, played by the "SSS Vintage Upright" instrument — chosen specifically because "it doesn't sound too perfect, it has some imperfections, it sounds really old and vintage."
   - Processing: velocities brought down significantly; stereo width pushed toward mono but not collapsed all the way; panned to the right. → [[Sound Selection Guide]], [[Width and Stereo]] — same "SSS Vintage Upright" piano already logged in [[Plugin Wishlist]] from a different loner video (a Marvin Gaye-style soul recreation); this is a second confirmed use of the same instrument.
 - **ValhallaVintageVerb, ambient-style room preset, short decay, high mix; a speaker/mic-emulation plugin for lo-fi color; a tape plugin's "excited"/wow-flutter-heavy preset for detune; a Pro-Q high-cut; then a delay.**
-  - Full chain on the doubled piano: [[ValhallaVintageVerb]] (ambient room preset, kept short, mix pushed high) → **"Speakers from Audio Thing"** — an AudioThing speaker/mic-emulation plugin that runs sounds through different speaker/mic emulations, "like a radio, certain microphones, pretend like it's in a bathroom" (already tracked unowned in [[Plugin Wishlist]] — this is a second confirmed use) → **Reels** (AudioThing tape plugin, "excited tape" preset, wow/flutter pushed up deliberately for detune — already tracked unowned in [[Plugin Wishlist]] under the same near-certain name resolution, third+ confirmed reuse across loner videos) → [[Pro-Q 4]] (cutting high end) → a delay. → [[EQ]], [[Delay]], [[Modulation]]
+  - Full chain on the doubled piano: [[ValhallaVintageVerb]] (ambient room preset, kept short, mix pushed high) → **"Speakers from Audio Thing"**
+    - An AudioThing speaker/mic-emulation plugin that runs sounds through different speaker/mic emulations, "like a radio, certain microphones, pretend like it's in a bathroom" (already tracked unowned in [[Plugin Wishlist]] — this is a second confirmed use) → **Reels** (AudioThing tape plugin, "excited tape" preset, wow/flutter pushed up deliberately for detune — already tracked unowned in [[Plugin Wishlist]] under the same near-certain name resolution, third+ confirmed reuse across loner videos)
+    - → [[Pro-Q 4]] (cutting high end) → a delay. → [[EQ]], [[Delay]], [[Modulation]]
 - **Automate the reverb's wet/dry mix up for a sparser section, so the space matches the arrangement density.**
   - "I automated the delay of the wet/dry signal on the piano, because for the last four bars we only have one chord hitting and it doesn't feel too much of the space — so I wanted to make sure the reverb hits more in this section."
   - Subtle but audible increase in reverb wetness specifically where the chord density drops. → [[Automation]], [[Reverb]], [[Depth and Space]]
@@ -54,7 +67,9 @@ briefed: backlog
 
 **4. Accent hit — "Layers Volume 2"**
 - **A single one-shot hit landed on the bass note's "one," then half-timed so it doesn't sit too high/busy in the arrangement.**
-  - A one-shot from the (then-unreleased) "Layers Volume 2" pack, played as a single accent hit on the bass note's downbeat; applying half-time to the hit brings it down from an overly-bright/busy read to something that sits in the mix. → [[Rhythm and Groove]], [[Sound Selection Guide]] — "Leia's Volume 2" in auto-captions, resolved against the many prior "Layers Volume 2" mentions already tracked under the Arturia Analog Lab entry in [[Plugin Wishlist]] (now an 11th+ confirmed reuse of that content pack).
+  - A one-shot from the (then-unreleased) "Layers Volume 2" pack, played as a single accent hit on the bass note's downbeat.
+    - Applying half-time to the hit brings it down from an overly-bright/busy read to something that sits in the mix.
+    - → [[Rhythm and Groove]], [[Sound Selection Guide]] — "Leia's Volume 2" in auto-captions, resolved against the many prior "Layers Volume 2" mentions already tracked under the Arturia Analog Lab entry in [[Plugin Wishlist]] (now an 11th+ confirmed reuse of that content pack).
 
 **5. Violin — Embertone Joshua Bell**
 - **A "harmonic" articulation preset on a solo-violin library reads closer to a flute than a violin — soft, airy, minimal attack — good for a simple melodic topline that needs to sit back, not lead.**

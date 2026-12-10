@@ -33,7 +33,8 @@ tags: [yt-note, music, theory, bass, key-matching, scales]
   - Run the same check on the bass part to find what note it's actually hitting (D here) and confirm the mismatch. → [[Tuner]], [[Bassline Writing]]
 - **Retune the bass to the loop's confirmed root note using the instrument's Transpose knob**, rather than rewriting the part or re-recording — shift semitone-by-semitone until the bass lands on the same note the Tuner read off the loop (D → B♭ in this example); once matched, the same rhythmic part reads as "hitting hard" instead of clashing. → [[Simpler]], [[Bassline Writing]]
 - **An octave-up jump on a repeated bass note as a quick fill/variation**, once the root is correctly matched — same note, doubled in pitch, dropped onto one repetition of an otherwise-static bass pattern for extra movement without writing a new part. → [[Bassline Writing]]
-- *(Theory recap, not newly routed — already covered in depth elsewhere in the vault):* 12 notes repeat across octaves (spot the boundary by the keyboard's 2-black-key groups); most music uses a 7-note subset (a scale); C major = all white keys from C; the same seven notes starting from A instead is A minor (the relative minor). See `20 Music/Theory/Scales.md`, `Keys.md`, and the channel's own already-enriched "You Suck at Music Theory" series for the fuller treatment.
+- *(Theory recap, not newly routed — already covered in depth elsewhere in the vault):* 12 notes repeat across octaves (spot the boundary by the keyboard's 2-black-key groups); most music uses a 7-note subset (a scale); C major = all white keys from C
+  - The same seven notes starting from A instead is A minor (the relative minor). See `20 Music/Theory/Scales.md`, `Keys.md`, and the channel's own already-enriched "You Suck at Music Theory" series for the fuller treatment.
 
 ## Routed to
 

@@ -90,7 +90,7 @@ Routing: **Drums Hat → [[2 Drums Hats Group|Drums Hats Group]] → [[3 Drums B
 ## From books
 
 - **Hat EQ starting points, agreeing with this chain but from the gentler end.**
-  - Low cut **200–300 Hz "or more, use ears"** (this chain's 300–500 Hz sits at the aggressive end of that same instruction) · sizzle via a high **shelf 7–10 kHz+** rather than a peak (vs. this chain's "crisp +1–2 dB @ 8–12 kHz") · high cut **18–20 kHz** for "harsh freq" — headroom hygiene at best
+  - Low cut **200–300 Hz "or more, use ears"** (this chain's 300–500 Hz sits at the aggressive end of that same instruction) · sizzle via a high **shelf 7–10 kHz+** rather than a peak (vs. this chain's "crisp +1–2 dB @ 8–12 kHz") · high cut **18–20 kHz** for "harsh freq" — headroom hygiene at best.
   - Actual hat harshness is the 5–12 kHz band [[Soothe2]] already covers in §4.
   - See the inline 📖 line in §4 above.
   - → [[EQ]], [[Masking and Carving]], [[AIR Slot]] — Whipped Cream Sounds, [[Drum Mixing EQ Guide - Enrichment|Drum Mixing EQ Guide]]
@@ -98,7 +98,7 @@ Routing: **Drums Hat → [[2 Drums Hats Group|Drums Hats Group]] → [[3 Drums B
 ## From videos
 
 - **Hi-hat mic proximity-effect fix, solved by moving the mic rather than EQ-ing it out.**
-  - Tracking live drums, CLA diagnosed a hi-hat mic's excess low end as proximity effect (a directional mic's bass response rising as it gets closer to the source) and fixed it by having the mic physically pulled back a foot rather than reaching for a high-pass filter afterward
+  - Tracking live drums, CLA diagnosed a hi-hat mic's excess low end as proximity effect (a directional mic's bass response rising as it gets closer to the source) and fixed it by having the mic physically pulled back a foot rather than reaching for a high-pass filter afterward.
   - "I really hear... the low end, like, just really killing... pull the hi-hat back a foot." The general discipline: a mic-position problem gets a mic-position fix, not an EQ patch after the take is committed.
   - Full context on [[Drum Mic Technique]] (same mechanism already documented for vocals on [[Vocal Mic Technique]]).
   - → [[Drum Mic Technique]], [[Vocal Mic Technique]] — Chris Lord-Alge (Mix with the Masters), [[Tracking live drums with Chris Lord-Alge]]
@@ -107,14 +107,14 @@ Routing: **Drums Hat → [[2 Drums Hats Group|Drums Hats Group]] → [[3 Drums B
   - → [[Pocket and Microtiming]], [[Genre Drum Patterns]] — loner, [i combined r&b melodies with uk garage drums to make an insane beat (crazy bounce!?)](https://www.youtube.com/watch?v=I4-jcoCVdC0)
 - **Shorten/pitch-down/off-grid hi-hat recipe, third sighting — this time with the exact repeatable keyboard shortcut named** — see the inline 🎬 note in §2 above. → [[Pocket and Microtiming]], [[Genre Drum Patterns]], [[Synthwave]] — loner, [how to make an 80's synthwave/pop beat for the weeknd.](https://www.youtube.com/watch?v=dWhh27UFWhY)
 - **Raise the global swing amount as the LAST step of the hat/kick programming pass, after every layer is already placed — a finishing humanization move, not a starting parameter.**
-  - Layered hats (a simple bounce pattern + a second copy-pasted layer + a third 4-step hat offset behind the kick's own 4-step fill) were all placed first
+  - Layered hats (a simple bounce pattern + a second copy-pasted layer + a third 4-step hat offset behind the kick's own 4-step fill) were all placed first.
   - Swing went up only once every layer existed, explicitly "to create a very natural feel."
   - → [[Rhythm and Groove]], [[Pocket and Microtiming]] — loner, [making a billboard number 1 pop beat for post malone's next album from scratch!?](https://www.youtube.com/watch?v=WX_IB6K-xIo)
 - **Placement/velocity/tail-choice checklist + choke groups** — see §2 above for the full breakdown → [[Rhythm and Groove]] — Synthet, [the inarguably best drum sound..](https://www.youtube.com/watch?v=nJwgwn_jYQ0) · [it hits hard on the feel of your music](https://www.youtube.com/watch?v=IyVWtRToKsY)
 - **[[LFOTool]] half-note duck on shaker/perc loops**
   - Gentle volume shape to make static loops groove (also lands as a fake snare-duck); prefer fixed note values over random.
-  - And park the shaker where the hat isn't: his lo-fi hat left the high-highs empty, so the shaker got boosted exactly there
-  - — Lophiile, [All About Basslines stream](https://www.youtube.com/watch?v=Tnruvmw_OWc)
+  - And park the shaker where the hat isn't: his lo-fi hat left the high-highs empty, so the shaker got boosted exactly there.
+  - *Source:* Lophiile, [All About Basslines stream](https://www.youtube.com/watch?v=Tnruvmw_OWc)
 ## Sources
 
 Disclosure — [Never Enough](https://youtu.be/lGopQwQo9Ag) · [Remix Stems](https://youtu.be/IOSPhXcXT_8) · [Prince Edit](https://youtu.be/hOvLf9nX500) · Kenny Beats — [Trap Drums More Interesting](https://youtu.be/fo-E8dY81Nw)

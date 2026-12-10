@@ -24,8 +24,8 @@ A three-zone setup, each zone doing a distinct job rather than one pair trying t
 - **Hammer mics (closest, most-featured pair)** — two [[Gefell UMT70S|Gefell]] UM92s positioned near the hammers. This is the pair that carries the most detail and the most risk (see the choke story below) — it's also the pair that gets compressed.
 - **Room mics** — a pair of Gefell UM300s for the room/ambient picture, mirroring the [[Drum Mic Technique|drum room-mic discipline]] of letting a good room pair do its job with minimal processing rather than close-mic-and-fix.
 - **Low-end mic**
-  - a Violet Amethyst positioned at the foot of the piano, but **about nine feet back**
-  - a deliberately distant placement to capture the instrument's low-frequency body as its own signal, EQ'd separately ("we're gonna probably add some low EQ to that, just for extra tone if we need it") rather than relying on the hammer/room pairs for low end.
+  - A Violet Amethyst positioned at the foot of the piano, but **about nine feet back**.
+  - A deliberately distant placement to capture the instrument's low-frequency body as its own signal, EQ'd separately ("we're gonna probably add some low EQ to that, just for extra tone if we need it") rather than relying on the hammer/room pairs for low end.
   - → [[BASS Slot]], [[BED Slot]]
 
 - **Gefell's lineage explains the "big, gorgeous, musical" mic sound:** Gefell and Neumann were the same company before splintering, and both lines descend from the same M7 capsule design
@@ -51,7 +51,10 @@ A three-zone setup, each zone doing a distinct job rather than one pair trying t
 - Directly illustrates [[Committing and Printing]]'s central tension — commit to a tracked sound, but stay willing to backpedal and re-print when a later part of the performance reveals the first pass was wrong, rather than trying to fix a choking compressor in the mix.
 - → [[Committing and Printing]], [[Compression Staging]]
 
-- **Mistakes as part of the process, not a failure of the "commit" philosophy.** "Some of the best things I've ever come up with in my life were completely embarrassing mistakes that I would have thrown in the trash bin, but somebody else in the room said, 'what was that, we should use that.'" Framed as the necessary flip side of committing early: committing sometimes means committing to the wrong thing, and catching/fixing it (or occasionally keeping it) is the job, not a sign the discipline failed.
+- **Mistakes as part of the process, not a failure of the "commit" philosophy.**
+  - "Some of the best things I've ever come up with in my life were completely embarrassing mistakes that I would have thrown in the trash bin, but somebody else in the room said, 'what was that, we should use that.'"
+  - The flip side of committing early: committing sometimes means committing to the wrong thing.
+  - Catching and fixing it (or occasionally keeping it) is the job, not a sign the discipline failed.
 - → [[Committing and Printing]]
 
 ## Related

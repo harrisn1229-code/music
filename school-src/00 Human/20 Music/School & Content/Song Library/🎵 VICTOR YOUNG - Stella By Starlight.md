@@ -35,7 +35,8 @@ swept: 2026-08-11
 ## The opening — reharmonized diminished, not a broken cadence
 
 - The tune's famous opening (Em7♭5–A7 resolving into Cm7–F7) *looks* non-functional — there's no real dominant-to-target relationship between A7 and Cm7 on paper.
-- It's actually a **reharmonization of a ♯4° diminished chord** (E° in the key of B♭), the same "♯4°/subdominant diminished, reharmonized as a ii-V" device documented at length on [[Diminished Chords]] — Larsen names this exact tune there as one of the standards sharing the device, alongside "I Remember You" (identical cadence, identical melody-scale-degree: the leading tone of the key sitting in the melody).
+- It's actually a **reharmonization of a ♯4° diminished chord** (E° in the key of B♭), the same "♯4°/subdominant diminished, reharmonized as a ii-V" device documented at length on [[Diminished Chords]]
+  - Larsen names this exact tune there as one of the standards sharing the device, alongside "I Remember You" (identical cadence, identical melody-scale-degree: the leading tone of the key sitting in the melody).
 - Practical improvising fix: don't chase the theory while soloing — target the notes A7 naturally resolves to (D or F; F also happens to be the tune's own melody note over the following Cm7).
 
 ## Chords
@@ -66,11 +67,20 @@ swept: 2026-08-11
 
 ## Steal this
 
-- **When the melody's own final note doesn't confirm the key, fall back on the key signature + final chord** — Stella is one of the rare standards whose melody doesn't end on the tonic note, so the key has to be confirmed from the last chord (B♭maj7) and the key signature instead. Extends the "confirm key from the ending" method already on [[🎵 JEROME KERN - All The Things You Are]] one step further. → [[Keys]], [[Cadences]]
-- **A tune can sound harmonically "busy" and mysterious purely from stacked secondary/auxiliary dominants, without ever actually leaving its home key.** Before concluding a tune "has no key," check whether an unfamiliar chord is a real modulation or just a decorated approach to a diatonic chord you already know. → [[Secondary Dominants]], [[Chord Progressions]]
-- **The sharp-4 diminished device isn't just a passing chord here — it also works as a genuine modulation tool, cadencing up a major 3rd into a new key.** Cited elsewhere doing exactly that: "I'm Old Fashioned," "I Love You" (Cole Porter). → [[Modulation (Key Change)]], [[Diminished Chords]]
+- **When the melody's own final note doesn't confirm the key, fall back on the key signature + final chord**
+  - Stella is one of the rare standards whose melody doesn't end on the tonic note, so the key has to be confirmed from the last chord (B♭maj7) and the key signature instead.
+  - Extends the "confirm key from the ending" method already on [[🎵 JEROME KERN - All The Things You Are]] one step further.
+  - → [[Keys]], [[Cadences]]
+- **A tune can sound harmonically "busy" and mysterious purely from stacked secondary/auxiliary dominants, without ever actually leaving its home key.**
+  - Before concluding a tune "has no key," check whether an unfamiliar chord is a real modulation or just a decorated approach to a diatonic chord you already know.
+  - → [[Secondary Dominants]], [[Chord Progressions]]
+- **The sharp-4 diminished device isn't just a passing chord here — it also works as a genuine modulation tool, cadencing up a major 3rd into a new key.**
+  - Cited elsewhere doing exactly that: "I'm Old Fashioned," "I Love You" (Cole Porter).
+  - → [[Modulation (Key Change)]], [[Diminished Chords]]
 - **A iv-minor chord can pivot a brief modulation up to the fifth degree** — an unusual but real device (B♭ → F major here), also used in "My Foolish Heart." → [[Modulation (Key Change)]]
-- **Don't trust an "augmented"-looking chord symbol on sight — check the melody before reaching for whole-tone.** The bridge's G7 looks written for a whole-tone/altered treatment, but the melody's plain natural 5th confirms it's just a secondary dominant into a minor ii chord, soloed with harmonic minor instead. → [[Scale Modes Reference]], [[Secondary Dominants]]
+- **Don't trust an "augmented"-looking chord symbol on sight — check the melody before reaching for whole-tone.**
+  - The bridge's G7 looks written for a whole-tone/altered treatment, but the melody's plain natural 5th confirms it's just a secondary dominant into a minor ii chord, soloed with harmonic minor instead.
+  - → [[Scale Modes Reference]], [[Secondary Dominants]]
 - **Turn a single ii-V into a descending sequence to prolong the arrival before resolving** — reusable in original writing/reharmonization. → [[Chord Progressions]]
 
 ## Why I like it
@@ -79,7 +89,8 @@ swept: 2026-08-11
 
 ## Learning
 
-Full chord-by-chord and bar-by-bar breakdown (the opening's reharmonized-diminished device, the auxiliary-cadence chain, the one true modulation, the bridge's disguised secondary dominant, the closing sequence, and the full chord-scale map) → [[Analyzing a Standard - Stella By Starlight - Functional Harmony in Jazz -  Jazz Guitar Lesson]]. Tie into [[Song Practice]] if/when queued for active learning (not auto-queued by this enrichment pass).
+- Full chord-by-chord and bar-by-bar breakdown (the opening's reharmonized-diminished device, the auxiliary-cadence chain, the one true modulation, the bridge's disguised secondary dominant, the closing sequence, and the full chord-scale map)
+- → [[Analyzing a Standard - Stella By Starlight - Functional Harmony in Jazz -  Jazz Guitar Lesson]]. Tie into [[Song Practice]] if/when queued for active learning (not auto-queued by this enrichment pass).
 
 ## See also
 

@@ -19,8 +19,10 @@ briefed: backlog
 📺 [Watch on YouTube](https://www.youtube.com/watch?v=7FOUGbs8X-8)
 
 ## Synopsis
-- Nathan Borton reverse-engineers a fast, fluid line from Barney Kessel's solo on "Mean to Me," from the Poll Winners' debut record, and shows that the speed doesn't come from an exotic picking system — it comes from **sweep picking a small set of arpeggio shapes** (a minor 9 and a minor 7 shape, each playable both ascending and descending, plus two one-direction shapes) and, critically, from treating those shapes as **flexible, movable visual patterns on the neck rather than fixed to the one chord they were first learned over**.
-  - The lesson works bottom-up: first get the four shapes and their single-note-per-string sweep motion comfortable in isolation, then apply them — moved chromatically through a ii-V-I, led into from a scale, combined with each other for guide-tone-style top-note motion, and deliberately reharmonized over chords other than the ones Kessel originally played them over (including landing a shape's start note on the altered ♭9 of a dominant chord for an "altered" sound).
+- Nathan Borton reverse-engineers a fast, fluid line from Barney Kessel's solo on "Mean to Me," from the Poll Winners' debut record, and shows that the speed doesn't come from an exotic picking system
+  - It comes from **sweep picking a small set of arpeggio shapes** (a minor 9 and a minor 7 shape, each playable both ascending and descending, plus two one-direction shapes) and, critically, from treating those shapes as **flexible, movable visual patterns on the neck rather than fixed to the one chord they were first learned over**.
+  - The lesson works bottom-up: first get the four shapes and their single-note-per-string sweep motion comfortable in isolation, then apply them
+    - Moved chromatically through a ii-V-I, led into from a scale, combined with each other for guide-tone-style top-note motion, and deliberately reharmonized over chords other than the ones Kessel originally played them over (including landing a shape's start note on the altered ♭9 of a dominant chord for an "altered" sound).
   - The channel offers guitar-pro profiles and a bonus etude on Patreon (external, not something to route further into the vault).
 
 ## What's taught

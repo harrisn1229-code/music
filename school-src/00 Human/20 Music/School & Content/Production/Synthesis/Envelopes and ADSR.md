@@ -101,12 +101,12 @@ Load [[Analog]] on a saw wave and build all four shapes above from scratch, amp 
   - Two oscillators (mid pulse wave, octave below; skinny pulse wave, octave above, at lower mixer volume) with resonance added specifically for a thinning, highpass-like "plunk" character that clears space in a dense track rather than just adding emphasis.
   - → [[Filters and Resonance]], [[Bass Design]] — Anthony Marinelli, [[MJ's Thriller Minimoog Marimba Synth Breakdown]]
 - **Let the envelope generator control ONLY the attack portion of a filter's modulation, and leave the sustain stage parked at a fixed formant frequency (no EG amount there at all).**
-  - This gives a bass or lead patch a brief "bite" transient at the start of each note without disturbing an otherwise-static, vowel-like tone underneath
+  - This gives a bass or lead patch a brief "bite" transient at the start of each note without disturbing an otherwise-static, vowel-like tone underneath.
   - Avoids the "robotic" sameness of a patch where every note follows the exact same full envelope shape, while keeping a stable, recognizable tonal core across notes.
   - Pairs with using resonance to build that fixed formant in the first place (park cutoff+resonance manually, no filter-envelope modulation on the sustain portion).
   - → [[Filters and Resonance]], [[Bass Design]] — Anthony Marinelli, [[The Most Misunderstood Knob On Your Synth]]
 - **A more precise variant of "VCA as gate": set VCA decay slightly LONGER than the filter envelope's decay (not equal, not zero), specifically so the filter's own decay shape stays audible rather than getting cut short by the amp stage — and phrasing can be controlled purely via legato vs. staccato note timing on a keyboard with no velocity/aftertouch at all.**
-  - From the Minimoog "Baby Be Mine" (Thriller) warble lead: resonance set almost to self-oscillation is extremely sensitive (a tiny nudge is the difference between clean and a "squirt" artifact)
+  - From the Minimoog "Baby Be Mine" (Thriller) warble lead: resonance set almost to self-oscillation is extremely sensitive (a tiny nudge is the difference between clean and a "squirt" artifact).
   - Explicit numeric settings get you to about 85%, ear does the rest — same discipline as [[Synth Patching and Editing Method]]'s 80% rule, just quantified higher here since real numbers were given.
   - → [[Bass Design]] — Anthony Marinelli, [[How I Programmed the Baby Be Mine Warble Mini Moog Lead on Thriller]]
 - **The VCA envelope can be set to act purely as a gate (no attack, full decay, full sustain) so that ALL the tonal shaping happens at the filter envelope instead — a clean division of labor between the two envelopes on a subtractive patch.**
@@ -114,11 +114,11 @@ Load [[Analog]] on a saw wave and build all four shapes above from scratch, amp 
   - Worth trying deliberately when a patch's shaping feels muddled between two envelopes fighting each other.
   - → [[Bass Design]] — Anthony Marinelli, [[Burn Rubber on Me - Legendary Synth Bass REVEALED]]
 - **A small amount of sustain and release is what lets a bass patch be PLAYED expressively, not just triggered — a direct nuance on this page's own "short release" bass preset above.**
-  - This page's bass preset (attack 0, sustain moderate, short release) is the right default for a clean, controlled low end
-  - But "short"/"moderate" isn't zero, and this is the reasoning why: with sustain at (or near) zero, a held note just decays away no matter how long you hold the key, so there's no way to *choose* to sustain a note versus let it decay
-  - a little sustain gives you that choice back without materially changing the pluck.
-  - Release matters even more for anything triggered repeatedly (a fast repeated-note bass line, or MIDI-programmed 16th-note stabs): with release at zero the sound is clipped/percussive on every hit regardless of note length
-  - a short-but-nonzero release restores a natural tail between repeated triggers so the part doesn't sound gated.
+  - This page's bass preset (attack 0, sustain moderate, short release) is the right default for a clean, controlled low end.
+  - But "short"/"moderate" isn't zero, and this is the reasoning why: with sustain at (or near) zero, a held note just decays away no matter how long you hold the key, so there's no way to *choose* to sustain a note versus let it decay.
+  - A little sustain gives you that choice back without materially changing the pluck.
+  - Release matters even more for anything triggered repeatedly (a fast repeated-note bass line, or MIDI-programmed 16th-note stabs): with release at zero the sound is clipped/percussive on every hit regardless of note length.
+  - A short-but-nonzero release restores a natural tail between repeated triggers so the part doesn't sound gated.
   - Net: treat "short release" as "short, not off" — dial in the smallest amount that stops the part sounding clipped, don't default to zero for a punchy bass.
   - → [[Bass Design]], [[Voice Architecture]] (single/multi-trigger articulation is the companion half of this) — Anthony Marinelli, [[10 Tips For Synth Bass]]
 - **"Envelope squeeze" — collapse all four ADSR stages toward each other on the time axis at once, rather than shortening one stage in isolation.**

@@ -46,7 +46,8 @@ This is a jazz-inflected 12-bar-family slow blues in E♭ with a 1–6-ish move 
 ### Level 1 — Pentatonic blues foundation (phrasing over theory)
 - **Two E♭ major pentatonic patterns** anchor the solo: one built around a **C-shape** fingering for E♭, one around an **A-shape** fingering for E♭ — both rooted on the **6th fret of the A string**, plus a further pattern up the neck from the same root.
 - **Two E♭ minor pentatonic patterns** in the same general area, used for a **bluesier**, darker color where the major pentatonic would sound too bright.
-- **Ear over theory at this level** — Ruch is explicit that he's not consciously chord-tone-targeting here; some notes land on chord tones by ear, but the actual practice focus is phrasing, dynamics, leaving space, and tone, not harmonic precision. *(Matches the philosophy already on [[Chord-Tone Soloing]]'s Step 1 — play the "home" scale through the changes before chasing every chord.)*
+- **Ear over theory at this level** — Ruch is explicit that he's not consciously chord-tone-targeting here
+  - Some notes land on chord tones by ear, but the actual practice focus is phrasing, dynamics, leaving space, and tone, not harmonic precision. *(Matches the philosophy already on [[Chord-Tone Soloing]]'s Step 1 — play the "home" scale through the changes before chasing every chord.)*
 - **Switch to minor pentatonic specifically at the walk-down (C→B→B♭) over the passing/diminished chord** — the one spot in the form Ruch calls out by name as where the bluesy minor sound is deliberately leaned into, rather than staying major-pentatonic-bright throughout.
 
 ### Level 2 — Chord-tone / arpeggio soloing (CAGED-position based)

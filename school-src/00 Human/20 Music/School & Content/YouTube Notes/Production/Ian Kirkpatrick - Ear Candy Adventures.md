@@ -28,7 +28,9 @@ briefed: backlog
 ## Techniques
 
 - **Ear candy = fills/knickknacks that hold attention or distract for a beat — but it's a slippery slope** to over-producing and distracting from the top line. Add candy only where the song has space. → [[Ear Candy and Hiding Synths]], [[Arrangement and Song Form]]
-- **The PadShop "explosion" cymbal** — his favorite effect ever, a crash/cymbal replacement made in **PadShop** (granular): it grabs a ~**32 ms** grain; **0% random** = it loops that spot; **duration** stacks 2/3/4 loops in sequence; turn **random up** and after each loop it jumps to a new position — so it fans out into a **stereo cloud / "explosion of all the vocals in the song."** Turn it up loud as an impact. → [[PadShop]], [[Ear Candy and Hiding Synths]], [[Stereo Field]]
+- **The PadShop "explosion" cymbal** — his favorite effect ever, a crash/cymbal replacement made in **PadShop** (granular): it grabs a ~**32 ms** grain; **0% random** = it loops that spot; **duration** stacks 2/3/4 loops in sequence
+  - Turn **random up** and after each loop it jumps to a new position — so it fans out into a **stereo cloud / "explosion of all the vocals in the song."** Turn it up loud as an impact.
+  - → [[PadShop]], [[Ear Candy and Hiding Synths]], [[Stereo Field]]
 - **Cut a cymbal off abruptly ("violate it")** — chop the cymbal tail instead of letting it ring, "like opening a hi-hat really fast" (inspired by a Skrillex cymbal cutoff). Sudden absence as an accent. → [[Ear Candy and Hiding Synths]], [[Arrangement and Song Form]]
 - **"Use chaos to find order"** — randomly scroll/slide through a sample's waveform (Cubase's slide, now in Ableton too) until your ear catches a rhythm, then build a phrase from that fragment. → [[Sampling and Sound Selection]], [[Ear Candy and Hiding Synths]]
 - **Imager automation to MONO right before the chorus** — Look At Her Now's ear-candy group snaps to mono just before the hook so the stereo chorus "explodes" open by contrast. Width as a dynamic. → [[Width and Stereo]], [[Stereo Field]], [[Automation]], [[Ian Kirkpatrick - Look At Her Now Breakdown]]

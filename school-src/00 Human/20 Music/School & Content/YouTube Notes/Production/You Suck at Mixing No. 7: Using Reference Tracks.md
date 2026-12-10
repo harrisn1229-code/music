@@ -23,7 +23,9 @@ Makes the case for reference tracks as a way to establish an objective target, r
 
 ## Techniques
 - **Reference tracks don't need to match genre — they need to frame a target range** — pick a handful of tracks where each one represents an edge you don't want to cross: the brightest you'd ever want to be, the most sub, the punchiest, the darkest/warmest. If your mix ever exceeds any one of those edges, you've strayed too far from the target, which sits somewhere in the middle of the bracket.
-- **Loudness-match references with a free loudness meter before comparing anything** — a free plugin (Youlean Loudness Meter) shows a track's Integrated LUFS reading over time. Read your own mix's Integrated LUFS, then for each reference track, add a Utility before the loudness meter and pull its gain down until it reads the same LUFS-I value as your mix — never use the track's own volume fader for this, since that skews the reading. → [[Gain Staging]]
+- **Loudness-match references with a free loudness meter before comparing anything** — a free plugin (Youlean Loudness Meter) shows a track's Integrated LUFS reading over time. Read your own mix's Integrated LUFS, then for each reference track, add a Utility before the loudness meter and pull its gain down until it reads the same LUFS-I value as your mix
+  - Never use the track's own volume fader for this, since that skews the reading.
+  - → [[Gain Staging]]
 - **Take loudness completely out of the comparison before judging tone** — an un-level-matched A/B is rigged; louder always sounds better regardless of actual mix quality. Once every reference is gain-matched to your mix's loudness, what's left to compare is the real thing that matters: tonal balance.
 - **Flag anything you're consistently missing across ALL of your references, not just one** — go through each reference one at a time and compare a specific property (treble, bass weight, midrange).
   - If your mix is a little different from just one reference, that might be a style choice — but if it's consistently short on the same thing compared to every single reference, that's a real, fixable problem, not a stylistic difference.

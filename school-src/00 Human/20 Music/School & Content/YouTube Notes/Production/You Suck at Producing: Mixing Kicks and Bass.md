@@ -25,7 +25,8 @@ briefed: backlog
 ## Techniques
 - **Find each element's actual resonant frequency with an EQ's analyzer/spectrum view before touching any knobs** — add an EQ Eight to both the kick and the bass, open the frequency-spectrum display on each, play them together, and visually + audibly identify where each one's energy is actually concentrated rather than guessing. In the video's example, both the kick and the bass turn out to peak at the same ~55 Hz, with the kick carrying a secondary overtone bump around ~120 Hz.
 - **Decide who "owns" the sub, then high-pass the loser — don't EQ both to compromise.** Once the clashing frequency is identified, pick ONE element to hold that frequency range (here: the bass, since it's already carrying more of the low-end weight) and introduce a low-cut filter on the OTHER element (the kick), raising the cutoff while listening until the clash resolves — rather than notching both elements and hoping they coexist.
-- **If high-passing guts the kick's punch, swap the sample instead of continuing to EQ it** — a kick with all its sub removed can become a "one-trick pony" that no longer holds its own in the mix; when that happens, don't keep processing the same sample — audition a different kick with more inherent high-end/character, then apply the same low-cut treatment to the NEW sample so it locks in with the bass the same way.
+- **If high-passing guts the kick's punch, swap the sample instead of continuing to EQ it** — a kick with all its sub removed can become a "one-trick pony" that no longer holds its own in the mix; when that happens, don't keep processing the same sample
+  - Audition a different kick with more inherent high-end/character, then apply the same low-cut treatment to the NEW sample so it locks in with the bass the same way.
 
 ## Routed to
 - [[Kick Design]] — the full frequency-clash-resolution + kick-swap-if-neutered technique (new bullet added this pass).

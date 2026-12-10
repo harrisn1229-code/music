@@ -30,7 +30,8 @@ briefed: backlog
 - **Attack adds a fade-in** to soften the convolved result's entrance.
 - **Size doubles as a pitch control on the convolved result** — changing Size pitches the output up or down, not just the perceived room size.
 - **Attack, Decay, and Size can't be automated directly on the device itself** — a real, stated device limitation.
-- **Workaround: group into a rack, duplicate the chain with a different impulse response** — Cmd/Ctrl+G to group the device into an Audio Effect Rack, open the Chain list, duplicate the chain, and load a *different* impulse-response sample into the duplicate (ideally in the same musical key as the first) — the same source loop now yields two distinct convolved "instruments" that can be worked with independently.
+- **Workaround: group into a rack, duplicate the chain with a different impulse response** — Cmd/Ctrl+G to group the device into an Audio Effect Rack, open the Chain list, duplicate the chain, and load a *different* impulse-response sample into the duplicate (ideally in the same musical key as the first)
+  - The same source loop now yields two distinct convolved "instruments" that can be worked with independently.
 - **Turn the rack's Chain Selector into a manual blend control** — drag each chain's small volume slider fully toward its own end (one fully left, one fully right) so the Chain Selector crossfades between the two convolved instruments rather than switching hard between them.
 - **Map an LFO to the Chain Selector for a hands-off, continuously drifting crossfade** between the two impulse-response "instruments," rather than a static blend.
 - **Narrow the LFO's mapped range so the crossfade never fully loses either sound** — restricting the range keeps both convolved textures present throughout instead of the sweep hard-cutting to one extreme.

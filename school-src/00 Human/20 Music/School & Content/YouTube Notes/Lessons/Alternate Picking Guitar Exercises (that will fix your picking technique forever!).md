@@ -46,12 +46,14 @@ The full rule system and all seven exercises are extracted in detail on the new 
 ## Routed to
 
 - **[[Directional Alternate Picking System]]** — new technique note; the full picking-direction rule and all seven exercises with D/U/rest patterns, tempos, and the milestone.
-- Checked **[[Angular Reach Exercise]]** for overlap (same channel, also a picking-technique exercise) — genuinely distinct material, not a merge: that note is a reach/relaxation drill on a fixed angular fret pattern from Jared's Practice Priority Pyramid "always item" rotation; this video is a separate, standalone picking-direction rulebook with its own exercise ladder and its own milestone shape (clean-streak count vs. single perfect pass). Cross-linked both ways in their Related sections instead.
+- Checked **[[Angular Reach Exercise]]** for overlap (same channel, also a picking-technique exercise) — genuinely distinct material, not a merge: that note is a reach/relaxation drill on a fixed angular fret pattern from Jared's Practice Priority Pyramid "always item" rotation
+  - This video is a separate, standalone picking-direction rulebook with its own exercise ladder and its own milestone shape (clean-streak count vs. single perfect pass). Cross-linked both ways in their Related sections instead.
 - Cross-linked into the **Related** section of [[Legato and Picking Technique Mixing]] (the slur-vs-pick rationale in exercises 6–7 directly complements that note's mechanical/musical case for slurring).
 
 ## Source
 
 - Channel: Sound Guitar Lessons With Jared
 - Duration: 12:38
-- Transcript: **captions** — note this was the manually-provided/translated English caption track, not the auto-generated one (yt-dlp pulled both; the auto track is much larger/word-timed but the manual `en` track was used for extraction). High confidence — clean spoken talking-head/demo lesson, transcribes cleanly; scattered `[Music]`/`[Laughter]` tags mark the brief count-off/playing demo segments (no technique content lost there — all pattern descriptions are spoken before/after each demo).
+- Transcript: **captions** — note this was the manually-provided/translated English caption track, not the auto-generated one (yt-dlp pulled both; the auto track is much larger/word-timed but the manual `en` track was used for extraction). High confidence — clean spoken talking-head/demo lesson, transcribes cleanly
+  - Scattered `[Music]`/`[Laughter]` tags mark the brief count-off/playing demo segments (no technique content lost there — all pattern descriptions are spoken before/after each demo).
 - Full transcript: [[Alternate Picking Guitar Exercises (that will fix your picking technique forever!) (transcript)]]

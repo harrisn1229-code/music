@@ -22,7 +22,8 @@ King Gizzard & the Lizard Wizard's 2022 album *Ice, Death, Planets, Lungs, Mushr
 
 ## Techniques
 
-- **Ionian (Melium, E♭)** — the "obvious" mode was reportedly the hardest to write, per frontman Stu Mackenzie: finding an Ionian sound that didn't feel "too happy, too Disney." Built on the three main chords of the key (I–IV–V), but the bass line deliberately doesn't follow the chord roots straightforwardly — kept the harmony from sounding as plain/generic as root-position I–IV–V normally would.
+- **Ionian (Melium, E♭)** — the "obvious" mode was reportedly the hardest to write, per frontman Stu Mackenzie: finding an Ionian sound that didn't feel "too happy, too Disney." Built on the three main chords of the key (I–IV–V), but the bass line deliberately doesn't follow the chord roots straightforwardly
+  - Kept the harmony from sounding as plain/generic as root-position I–IV–V normally would.
 - **Dorian (Ice V, G)** — established via a vamp between the tonic minor chord (Gm) and the ii chord (Am). Between just those two chords you get almost every scale degree, and crucially the ii chord supplies Dorian's defining note: the **raised 6th** (E natural, vs. E♭ in a plain minor scale) — hearing that note inside the ii chord is what locks the ear into Dorian rather than plain natural minor.
 - **Phrygian (Magma, D)** — no real chord progression at all: the track largely drones on the tonic note D, with occasional turnarounds from the bass.
   - **Droning on the tonic is the standard way to present modal (as opposed to tonal) music** — tonal music navigates between different chords/keys, modal music instead sits still and lets the mode's color emerge from a fixed center.

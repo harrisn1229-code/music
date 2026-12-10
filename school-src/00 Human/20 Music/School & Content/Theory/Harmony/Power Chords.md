@@ -16,15 +16,19 @@ Part of [[Music Theory]] → [[Chords]]. A **power chord** ("5 chord," e.g. C5) 
 
 ## Why it exists
 
-Playing a full major or minor triad through guitar distortion produces a muddy, dissonant result — the distortion's added harmonics clash badly with the 3rd. Dropping the 3rd and keeping only root+5th is what makes an overdriven guitar sound clean and powerful; this is the actual mechanism behind the convention, not an arbitrary stylistic choice.
+- Playing a full major or minor triad through guitar distortion produces a muddy, dissonant result — the distortion's added harmonics clash badly with the 3rd.
+- Dropping the 3rd and keeping only root+5th is what makes an overdriven guitar sound clean and powerful; this is the actual mechanism behind the convention, not an arbitrary stylistic choice.
 
 ## Chord vs. interval
 
-Strictly, a "chord" requires 3+ distinct notes — a power chord (2 unique pitches) technically fails that test and is really a bare interval (a perfect 5th). Whether "chord" or "interval/harmony" is the more useful label depends on context: a power chord functioning as the harmonic backbone of a song (e.g. the opening of "Yesterday") reads naturally as a chord; a power-chord-harmonized melodic line (e.g. "Seven Nation Army"'s riff, restated in parallel 5ths/octaves rather than moving through different chords) reads more like a harmonized melody than a chord progression.
+- Strictly, a "chord" requires 3+ distinct notes — a power chord (2 unique pitches) technically fails that test and is really a bare interval (a perfect 5th).
+- Whether "chord" or "interval/harmony" is the more useful label depends on context: a power chord functioning as the harmonic backbone of a song (e.g. the opening of "Yesterday") reads naturally as a chord
+- A power-chord-harmonized melodic line (e.g. "Seven Nation Army"'s riff, restated in parallel 5ths/octaves rather than moving through different chords) reads more like a harmonized melody than a chord progression.
 
 ## Vocal/instrumental completion
 
-A power-chord-only guitar part is neither major nor minor on its own — but the overall song often still reads as one or the other once another instrument (typically the vocal melody) adds the missing 3rd on top. This lets an overdriven guitar stay clean and powerful while another voice supplies the major/minor color.
+- A power-chord-only guitar part is neither major nor minor on its own — but the overall song often still reads as one or the other once another instrument (typically the vocal melody) adds the missing 3rd on top.
+- This lets an overdriven guitar stay clean and powerful while another voice supplies the major/minor color.
 
 ## Off the guitar: "bare fifth"
 

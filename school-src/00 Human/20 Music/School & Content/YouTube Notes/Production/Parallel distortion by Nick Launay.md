@@ -38,7 +38,9 @@ briefed: backlog
   - *(general starting point — no exact routing/automation mechanism shown on screen)* → [[2 Drums Group|Drums Group]]
 
 **Parallel-distorted kick via a guitar distortion pedal (SansAmp) — 1:20**
-- Direct/close-mic kick blended under a **second kick signal run through a guitar distortion pedal (SansAmp)**, purely for thickness — Launay calls this "that trick I've explained before on other Mix with the Masters sessions," i.e. a repeatable go-to, not a one-off. No drive/blend amount given (auto-caption/qualitative only), but the mechanics are explicit: a full parallel channel, not an insert on the direct mic. → [[Parallel Processing]], [[Drum Mic Technique]], [[Saturation and Distortion]], [[2 Drums/1 Drums Kick Track|Drums Kick Track]], [[Plugin Wishlist]]
+- Direct/close-mic kick blended under a **second kick signal run through a guitar distortion pedal (SansAmp)**, purely for thickness
+  - Launay calls this "that trick I've explained before on other Mix with the Masters sessions," i.e. a repeatable go-to, not a one-off. No drive/blend amount given (auto-caption/qualitative only), but the mechanics are explicit: a full parallel channel, not an insert on the direct mic.
+  - → [[Parallel Processing]], [[Drum Mic Technique]], [[Saturation and Distortion]], [[2 Drums/1 Drums Kick Track|Drums Kick Track]], [[Plugin Wishlist]]
 
 **Parallel low-end-only distorted snare via a Distressor, driven hard — 1:35**
 - A **direct snare mic (an SM57)** blended under a **second snare channel run through a Distressor compressor "hitting it hard,"** used specifically for the **low end** of the snare, not the whole signal.
@@ -46,7 +48,9 @@ briefed: backlog
   - Same parallel-blend shape as the kick trick above, different tool (compressor driven into distortion/character rather than a guitar pedal) and a narrower frequency target (low end only, via EQ on the parallel channel, not the whole distorted signal). → [[Parallel Processing]], [[Compression]], [[Drum Mic Technique]], [[2 Drums/1 Drums Snare-Clap Track|Drums Snare-Clap Track]], [[Vintage Gear Worklist]]
 
 **Room mics + overdub brushes layered on top — 2:05**
-- Beyond the direct+distorted close-mic pair on kick/snare, the second verse also carries the drum kit's **room mics** plus **overdub brushes** added afterward — a third and fourth texture layer stacked on top of the direct/parallel-distorted foundation, demonstrated by soloing each layer in turn (direct+distorted close mics → + room mics → + brushes) before hearing them all together. → [[Drum Mic Technique]], [[Layering and Stacking]]
+- Beyond the direct+distorted close-mic pair on kick/snare, the second verse also carries the drum kit's **room mics** plus **overdub brushes** added afterward
+  - A third and fourth texture layer stacked on top of the direct/parallel-distorted foundation, demonstrated by soloing each layer in turn (direct+distorted close mics → + room mics → + brushes) before hearing them all together.
+  - → [[Drum Mic Technique]], [[Layering and Stacking]]
 
 **Print individual stems post-mix for later flexibility, even though sources share output channels — 2:20**
 - Once the mix is finished and approved, everything gets **printed as individual stems** (kick, snare, rooms, etc.) specifically so those elements stay adjustable afterward without reopening the full mix — "if I want the snare louder, I can use the snare stem... or I can put the rooms up."
@@ -65,7 +69,8 @@ briefed: backlog
   - When a band has done a few takes of a song, Launay picks the keeper based on the mood/feeling it creates — and notes that the *most accurately played* take is often NOT the one with the best feeling; a tempo shift from verse to chorus, or a bit of sloppiness, can be exactly what makes a take work emotionally.
   - Contrasted against his own earlier career, tracking in a pre-Pro-Tools/pre-time-editing era, when getting a take maximally *in time* was the whole goal — a philosophy he says he's moved away from with experience. → [[Vocal Comping and Takes]]
 - **The Rolling Stones' "Satisfaction" as the textbook case for mistakes-as-charm.**
-  - The Stones were reportedly unhappy with the take at the time, but the record endured — Launay points to an audible guitar-pedal switch flub on the chorus transition (a late click into the new tone, then missing the first riff of the second verse) as something you can still hear on the record today, and argues it's now part of the song's charm.
+  - The Stones were reportedly unhappy with the take at the time, but the record endured
+    - Launay points to an audible guitar-pedal switch flub on the chorus transition (a late click into the new tone, then missing the first riff of the second verse) as something you can still hear on the record today, and argues it's now part of the song's charm.
   - Explicit warning about modern practice: **"a lot of people would fix that... and then the charm's gone"** — an easy digital fix (comping around it, time-editing it out) would remove exactly the thing that makes the take special.
   - Directly reinforces the take-selection point above with a specific, famous example.
 

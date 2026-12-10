@@ -88,8 +88,12 @@ The video's own generalized method for applying the box live, e.g. jamming with 
 
 1. **Find the key.** Ask the guitarist rather than guess — "it's better than playing the wrong notes."
 2. **Find your 1-4-5** using the [[Blues Bass Survival Shapes and Vocabulary Ladder|survival shapes]] (high or low shape, either works).
-3. **Pick a rhythm that fits the drums/groove** — straight or shuffle, matched to what the band is actually playing (see [[Blues Bass Survival Shapes and Vocabulary Ladder]] § *The shuffle feel* for the "listen for the limp" ear check). Gets easier with more experience in a given style.
-4. **Pick an order of box notes** — reuse one of the seven formulas above, or invent your own ordering. **The one hard rule: always start on the root** (the box's lowest note) so the bassline stays anchored to the low end on each chord's downbeat — every single one of the seven formulas follows this rule.
+3. **Pick a rhythm that fits the drums/groove**
+   - Straight or shuffle, matched to what the band is actually playing (see [[Blues Bass Survival Shapes and Vocabulary Ladder]] § *The shuffle feel* for the "listen for the limp" ear check).
+   - Gets easier with more experience in a given style.
+4. **Pick an order of box notes**
+   - Reuse one of the seven formulas above, or invent your own ordering.
+   - **The one hard rule: always start on the root** (the box's lowest note) so the bassline stays anchored to the low end on each chord's downbeat — every single one of the seven formulas follows this rule.
 5. **Optional — combine formulas within a song.**
    - Small rhythmic swaps (e.g. Box Shuffle ↔ Tasty Triplet Shuffle) can happen "whenever you feel like it". The difference is subtle.
    - **Big changes in how busy the line is belong at the top of the 12-bar form** (e.g. a new solo section building excitement), not mid-phrase. Otherwise it "breaks the flow of the groove" and, per the video, "upsets your bandleader."
@@ -105,8 +109,19 @@ Same "even vs. lumpy" ear training as [[Blues Bass Survival Shapes and Vocabular
 
 ## Related
 
-[[Blues Bass Survival Shapes and Vocabulary Ladder]] (the prerequisite video — 12-bar form, both survival shapes, the shuffle-feel primer this note reuses, and the Level 2 Blues Box mention this note gives exact fretting to) · [[Bass Scale Shapes — Major, Minor, Pentatonic & Blues]] (the larger, full pentatonic/blues-scale shape this note's smaller four-note box is a simplified relative of, not identical to) · [[Bass Pentatonic Riff-Writing Recipe]] (sibling BassBuzz shape-into-riff composition method) · [[Root-Fifth Bass Lines and the 3-Step Style Rhythm Formula]] (sibling "steal the rhythm, plug in notes" method, applied there to a plain root-fifth interval instead of this note's four-note box) · [[Locking In With the Drummer]] (the ensemble-discipline principle behind "big changes land at the top of the form") · [[Blues Form and Harmony]] (full 12-bar theory) · [[The BassBuzz 55-Step Bass Learning Roadmap]] (steps 31/41 — 12-bar form and blues/pentatonic scales, the prerequisite ladder this box formula sits on top of)
+- [[Blues Bass Survival Shapes and Vocabulary Ladder]] (the prerequisite video — 12-bar form, both survival shapes, the shuffle-feel primer this note reuses, and the Level 2 Blues Box mention this note gives exact fretting to)
+- [[Bass Scale Shapes — Major, Minor, Pentatonic & Blues]] (the larger, full pentatonic/blues-scale shape this note's smaller four-note box is a simplified relative of, not identical to)
+- [[Bass Pentatonic Riff-Writing Recipe]] (sibling BassBuzz shape-into-riff composition method)
+- [[Root-Fifth Bass Lines and the 3-Step Style Rhythm Formula]] (sibling "steal the rhythm, plug in notes" method, applied there to a plain root-fifth interval instead of this note's four-note box)
+- [[Locking In With the Drummer]] (the ensemble-discipline principle behind "big changes land at the top of the form")
+- [[Blues Form and Harmony]] (full 12-bar theory)
+- [[The BassBuzz 55-Step Bass Learning Roadmap]] (steps 31/41 — 12-bar form and blues/pentatonic scales, the prerequisite ladder this box formula sits on top of)
 
 ## From videos
 
-- **Full method above** — the Blues Box's exact fretting and note-degree makeup (root, 5, ♭7, octave), the movable-shape application over a chord progression, all seven named formulas with their song sources, and the 4(+1)-step process for building an original bassline with the box, including the "big changes at the top of the form" ensemble-discipline rule. → BassBuzz, [[7 Easy Blues Bass Line Formulas (The Blues Box)]]
+- **Full method above**
+  - The Blues Box's exact fretting and degrees (root, 5, ♭7, octave).
+  - The movable-shape application over a chord progression.
+  - All seven named formulas with their song sources.
+  - The 4(+1)-step process for building an original bassline with the box, including the "big changes at the top of the form" ensemble rule.
+  - → BassBuzz, [[7 Easy Blues Bass Line Formulas (The Blues Box)]]

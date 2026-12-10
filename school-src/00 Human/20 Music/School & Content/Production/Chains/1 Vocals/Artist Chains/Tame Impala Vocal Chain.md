@@ -67,7 +67,7 @@ Thin it → level it → color it → smear it. His voice reads *thin on purpose
   - **Doubling is a per-song call, not the 4–8-layer default:** on "My Old Ways" the main hook is deliberately left **single/undoubled** (to read as a sampled vocal), verses are the usual double-track.
   - **Hard-panned whisper layer:** an extra whispery pass, panned hard L/R, heavily filtered (little bass or treble, midrange only) and heavily compressed — a near-inaudible "ASMR-y" width element distinct from the doubles (4 vocal elements total: 2 center doubles + 2 hard-panned whispers).
   - Effects: [[EchoBoy]] (switched to from stock Ableton delay specifically for its stereo image, replacing *Currents*/*Slow Rush*-era stock echo), [[ValhallaRoom]] + Ableton's stock convolution Spring reverb on most tracks, [[Decapitator]] for light grit on some songs (e.g. "Dracula").
-  - → [[TN 188 Tame Impala - Full Video Episode (Part 1)]] (Tape Notes)
+  - → [[TN 188 Tame Impala - Full Video Episode (Part 1)]] (Tape Notes).
 - **Justice collab (Neverender, Hyperdrama, 2024) — the opposite of this chain's default: simple, live, single-take, minimally processed.**
   - "The vocals are very simple. We recorded them in Conway in Los Angeles. And as soon as we were all together back in the room, and he was in the couch holding the mic like this, he sounded like an angel — he was singing everything perfectly." No 4–8 unison layers, no described phaser/echo/verb wash
   - Justice frame the whole session around being in one room and "rebounding on each other's musical proposition," not around the usual dissolve-into-the-track treatment.

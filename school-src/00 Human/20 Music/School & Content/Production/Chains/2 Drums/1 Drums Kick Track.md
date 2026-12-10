@@ -124,13 +124,13 @@ Routing: **Drums Kick → [[2 Drums Group|Drums Group]] → [[3 Drums Bus|Drums 
   - Genre-appropriate kit choice named as the reason for reaching for it, ahead of any processing.
   - → [[Sound Selection Guide]], [[Rhythm and Groove]] — loner, [making a billboard number 1 pop beat for post malone's next album from scratch!?](https://www.youtube.com/watch?v=WX_IB6K-xIo)
 - **"My Hi" kick is two full layers plus a clicky top-end layer, stacked over an already kick-heavy garage loop:**
-  - One kick tuned for punch/attack (low end mostly rolled off), a separate sub kick underneath for the felt weight and low-end "collapse," and a third short/clicky layer riding on top purely for transient click
+  - One kick tuned for punch/attack (low end mostly rolled off), a separate sub kick underneath for the felt weight and low-end "collapse," and a third short/clicky layer riding on top purely for transient click.
   - Three lanes doing three different jobs rather than one kick doing everything.
   - → [[Layering and Stacking]] — Disclosure (Sol State), [In The Studio: Disclosure "My High" breakdown [Twitch]](https://www.youtube.com/watch?v=hOJafQO-LyY)
 
 - **The "car EQ" kick curve + 1k dip**
-  - Shelf (don't filter) the lower-highs, filter only the extreme top, ~1 kHz dip for boxy kicks; mono the sample; shorten the low tail for punch
-  - — Lophiile, [All About Basslines stream](https://www.youtube.com/watch?v=Tnruvmw_OWc) & [Make Your Drums Slap](https://www.youtube.com/watch?v=v4ZhwlhF5yE)
+  - Shelf (don't filter) the lower-highs, filter only the extreme top, ~1 kHz dip for boxy kicks; mono the sample; shorten the low tail for punch.
+  - *Source:* Lophiile, [All About Basslines stream](https://www.youtube.com/watch?v=Tnruvmw_OWc) & [Make Your Drums Slap](https://www.youtube.com/watch?v=v4ZhwlhF5yE)
 ## Sources
 
 Disclosure — [Latch](https://youtu.be/u-0Q41XB7U4) · [NO CAP](https://youtu.be/kz5dmb3QdI8) · [Making Beats + Talk](https://youtu.be/1GhqAf9lc3A) · Kenny Beats — [808 & Kick + Subtractive EQ](https://youtu.be/4iAKvWWlCvY) · [[Kick Design]] for synthesis

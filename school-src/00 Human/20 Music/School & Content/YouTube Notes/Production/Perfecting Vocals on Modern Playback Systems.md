@@ -20,7 +20,8 @@ tags: [yt-note, music, production, vocal, mono, de-essing, saturation, eq, refer
 ## Synopsis
 
 - A translation-focused vocal video: why vocals sound worse on earbuds/portable speakers, and four concrete fixes.
-  - The throughline is that modern playback hardware REMOVES things a vocal used to get for free from older, less-precise systems — mono fold-down loses stereo vocal FX, earbuds bypass the outer ear's natural diffusion (making sibilance land raw), and low-distortion drivers (a marketed positive) mean the pleasant in-key harmonic coloration a vintage tube amp used to add automatically now has to be put there deliberately.
+  - The throughline is that modern playback hardware REMOVES things a vocal used to get for free from older, less-precise systems
+    - Mono fold-down loses stereo vocal FX, earbuds bypass the outer ear's natural diffusion (making sibilance land raw), and low-distortion drivers (a marketed positive) mean the pleasant in-key harmonic coloration a vintage tube amp used to add automatically now has to be put there deliberately.
   - The most actionable finding is the AirPods air-frequency measurement: Adaptive EQ dips 11 kHz+ by roughly 10 dB, so boosting vocal air above 10 kHz is worth doing for earbuds translation — but ONLY with an exciter (Fresh Air specifically named and owned) rather than a plain EQ boost, since EQ would also raise the noise floor an exciter's added harmonics mask instead.
 
 ## Techniques

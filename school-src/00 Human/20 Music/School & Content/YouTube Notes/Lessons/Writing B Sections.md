@@ -24,7 +24,9 @@ tags: [yt-note, music, composition, arrangement, theory, harmony]
 
 ## Techniques
 
-- **Write a B-section progression in the RELATIVE key of the A section** — identify A's key (e.g. A minor), find the relative major by counting up 3 semitones from the root (A → C), then write a new chord progression centered on that new root using the identical set of scale notes — the B section gets a genuinely different tonal color (a different chord as "home") while staying guaranteed-compatible with A, since nothing outside the shared scale is introduced. → [[Arrangement and Song Form]], [[Scale]]
+- **Write a B-section progression in the RELATIVE key of the A section** — identify A's key (e.g. A minor), find the relative major by counting up 3 semitones from the root (A → C), then write a new chord progression centered on that new root using the identical set of scale notes
+  - The B section gets a genuinely different tonal color (a different chord as "home") while staying guaranteed-compatible with A, since nothing outside the shared scale is introduced.
+  - → [[Arrangement and Song Form]], [[Scale]]
 
 ## Routed to
 

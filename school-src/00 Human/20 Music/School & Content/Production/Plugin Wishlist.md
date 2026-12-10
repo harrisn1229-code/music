@@ -15,9 +15,9 @@ tags: [plugins, wishlist, reference]
    - The one genuine hole.
    - Manual, note-level pitch/timing editing is the documented method for the natural lanes ([[Frank Ocean Vocal Chain]], Finneas comping) and for fixing stack notes Auto-Tune can't isolate.
    - Auto-Tune Pro is a *style*; Melodyne is *surgery*. → Used in: every vocal chain's prep step.
-   - Reinforced by an instrumental use-case, not just vocals: Melodyning a bounced-and-pitched-down sample to extract its own bass notes (found B♭–C–B♭–C–A♭) before writing a new bass part against it, pitching the whole sample up 2–3 semitones first when the extracted notes read too low
+   - Reinforced by an instrumental use-case, not just vocals: Melodyning a bounced-and-pitched-down sample to extract its own bass notes (found B♭–C–B♭–C–A♭) before writing a new bass part against it, pitching the whole sample up 2–3 semitones first when the extracted notes read too low.
    - See [[Sampling and Sound Selection]], [[PARTYNEXTDOOR Jazz Sample Chain]]
-   - — loner, [how to make moody vintage r&b samples for partynextdoor (sounds like a real jazz sample)](https://www.youtube.com/watch?v=wD4RzEKo7vU)
+   - *Source:* loner, [how to make moody vintage r&b samples for partynextdoor (sounds like a real jazz sample)](https://www.youtube.com/watch?v=wD4RzEKo7vU)
 2. **VocAlign (Synchro Arts, Standard is enough)**
    - Automatic time (+pitch in Pro) alignment of doubles/stacks to the lead.
    - The research was unanimous that alignment beats all stack processing ([[1 Double Vocal Track|Double Vocal Track]]); doing it by hand works but costs 20 min/song. → Used in: every hook stack.
@@ -29,24 +29,24 @@ tags: [plugins, wishlist, reference]
    - You own [[Kickstart 2]] (fine for 90%); VolumeShaper adds drawable curves, **multiband ducking** (the invisible sidechain in [[Sidechaining]]), and MIDI triggering.
    - Worth it when the EDM/dance lane deepens.
    - Reused again as a "shaper box" processing stage layered under filtered synth-brass chords for rhythmic bounce on *UTOPIA*'s trap-switch beat — loner, [the secrets behind Travis Scott's 'UTOPIA' production!?](https://www.youtube.com/watch?v=9vHZnAAegfw).
-   - Reused a third and fourth time as the closing stage of BOTH layers of a two-layer R&B guitar chain
-   - a dry chain (EQ → compressor → spring reverb → slap delay → flanger → **shaper box**) and a reamped ambient-texture layer (Montreal Assembly Count to 5 pedal → **shaper box** → EQ → reverb → pan)
+   - Reused a third and fourth time as the closing stage of BOTH layers of a two-layer R&B guitar chain.
+   - A dry chain (EQ → compressor → spring reverb → slap delay → flanger → **shaper box**) and a reamped ambient-texture layer (Montreal Assembly Count to 5 pedal → **shaper box** → EQ → reverb → pan).
    - See [[SZA R&B Guitar Chain]] — loner, [the secrets behind sza's 'sos' production!?](https://www.youtube.com/watch?v=qbkFwpExtVQ).
    - Fifth reuse: one stage of a synth texture layer's finishing chain (EQ → short heavy reverb → delay → **shaper box**) on a Kendrick Lamar-inspired sample — loner, [how to make the most realistic vintage soul samples for kendrick lamar!?](https://www.youtube.com/watch?v=oMbeATqXOww).
    - Sixth reuse: its **filter preset set to "Half"** applied to a real-choir Augmented Voices vocal to make the sustained sample pulse rhythmically — owned-lane technique now logged on [[Shaper]] — loner, [is this the best new vst for adding vocals to your melodies!?](https://www.youtube.com/watch?v=uQyDT0NEfTE).
    - Seventh reuse: the stock **one-bar sidechain preset**, used as-is with no custom curve drawing, to duck a dark synth bass under a piano breakdown — see [[Sidechaining]] — loner, [making a billboard number 1 pop beat for post malone's next album from scratch!?](https://www.youtube.com/watch?v=WX_IB6K-xIo).
-   - Eighth and ninth reuses, both in one video: the **filter preset "Half"** on a filtered ambient chord bed (cutoff dragged down further after), and a **volume shaper** stage on a sustained "respace" bass layer for rhythmic movement
+   - Eighth and ninth reuses, both in one video: the **filter preset "Half"** on a filtered ambient chord bed (cutoff dragged down further after), and a **volume shaper** stage on a sustained "respace" bass layer for rhythmic movement.
    - Owned-lane technique logged on [[Shaper]] — loner, [easy ambient sound design technique!? | making a melodic r&b synth beat for drake from scratch](https://www.youtube.com/watch?v=I5nYK1mCmW4).
    - Tenth reuse: a pulse stage closing out a reversed/granular-chopped guitar layer, ahead of a short full-mix reverb and a panning tremolo — owned-lane technique logged on [[Shaper]] — loner, [this is how frank dukes & cubeatz make vintage samples in 2022!?](https://www.youtube.com/watch?v=Nak-TAIPQ-c).
-   - Eleventh reuse: Mix pulled to ~50% and used purely as a high-frequency filter (not a full effect) to keep a reversed-one-shot ambient synth pad sounding underwater, as the closing stage of a low-cut EQ → reverb → [[Ghz Loh1 3]] HI-cut chain
+   - Eleventh reuse: Mix pulled to ~50% and used purely as a high-frequency filter (not a full effect) to keep a reversed-one-shot ambient synth pad sounding underwater, as the closing stage of a low-cut EQ → reverb → [[Ghz Loh1 3]] HI-cut chain.
    - Owned-lane technique logged on [[Shaper]] — loner, [how to make melodic r&b beats for tory lanez & chris brown (underwater synth/vocal sample)](https://www.youtube.com/watch?v=7JCup6FVW5o).
-   - Twelfth reuse, twice in one dark-drill build: the **"Time & Pitch" category, 4th preset along**, on a dark-chord pad
-   - Described as "almost acts like a half time," pitching the pad down and slowing it
-   - And separately a **gating "basic" preset** (pulses in and out, stop-start) plus a **"basic" pulse preset** on a hook synth layer
+   - Twelfth reuse, twice in one dark-drill build: the **"Time & Pitch" category, 4th preset along**, on a dark-chord pad.
+   - Described as "almost acts like a half time," pitching the pad down and slowing it.
+   - And separately a **gating "basic" preset** (pulses in and out, stop-start) plus a **"basic" pulse preset** on a hook synth layer.
    - Owned-lane technique logged on [[Shaper]] — loner, [how to make hard drill beats with synths from scratch (headie one, drake etc.)](https://www.youtube.com/watch?v=rcJ-j6X9bAU).
-   - Thirteenth reuse: **Mix at 22%, pumping at half-beat**, one stage in a dense Weeknd vocal "backgrounds" reverse-reverb texture chain (octave-layer + dry-layer + OTT'd layer, then this plugin, then an unowned Sinevibes Blend multi-chorus and MondoMod, closing on a ~19-second reverb)
+   - Thirteenth reuse: **Mix at 22%, pumping at half-beat**, one stage in a dense Weeknd vocal "backgrounds" reverse-reverb texture chain (octave-layer + dry-layer + OTT'd layer, then this plugin, then an unowned Sinevibes Blend multi-chorus and MondoMod, closing on a ~19-second reverb).
    - See [[The Weeknd Vocal Chain]] — Illangelo (Mix with the Masters), [[Producing The Weeknd's vocals with Illangelo]].
-   - Fourteenth reuse: run on a chopped guitar snippet (the exact same sample separately fed into an unowned Kilohearts Phase Plant as a rhythmic pad) blended with a crash-cymbal sample to become a track's persistent hi-hat texture
+   - Fourteenth reuse: run on a chopped guitar snippet (the exact same sample separately fed into an unowned Kilohearts Phase Plant as a rhythmic pad) blended with a crash-cymbal sample to become a track's persistent hi-hat texture.
    - Owned-lane technique logged on [[Shaper]] — Charli XCX / A.G. Cook / Finn Keane (Tape Notes), [[TN 185 Charli XCX, A. G. Cook, Finn Keane - Full Video Episode]]
 5. **UAD Neve 1073 Unison** (if not already in the Apollo bundle) — the Step 1 chains assume it; the 610-B covers you meanwhile. Same check for **UAD Pultec EQP-1A** (often bundled free).
 6. **Room correction (Sonarworks SoundID or ARC)** — not a plugin for the music, a plugin for the *room*. If mixes translate inconsistently ([[Referencing and Translation]]) despite good referencing, this is the actual fix for a bedroom control room.
@@ -70,46 +70,46 @@ tags: [plugins, wishlist, reference]
 - **Bassment (UnitedPlugins)**
   - One-screen all-in-one bass-guitar effects processor: "Smart Input" auto-gain-staging, vast cabinet simulations, and a comprehensive built-in effects chain (compression, EQ, drive by band).
   - No specific technique given at gear-list stage. → [[Bass Design]]
-  - Arlo Parks & Baird (Tape Notes), [[TN 183 Arlo Parks & Baird - Gear List]] **Second sighting, full technique**
+  - Arlo Parks & Baird (Tape Notes), [[TN 183 Arlo Parks & Baird - Gear List]] **Second sighting, full technique**.
   - Used to split one bass performance into two different-feeling parts: the exact same live take (Squier Jazz Bass through an amp sim) is duplicated, then this plugin is loaded on the drop/instrumental-section copy specifically to add low end back in (the verse copy has lows trimmed to leave room for the kick), making the identical part read bigger and more present without re-recording anything.
   - → [[Arlo Parks Vocal Chain]] — [[TN 183 Arlo Parks & Baird - Full Video Episode]]
 - **Kilohearts Phase Plant**
   - Semi-modular softsynth: single-page interface, drag-and-drop sound generators (Analog, Wavetable, Sampler, Noise, Granular), unlimited modulators (LFOs, Envelopes) and effects.
-  - May already be covered by the owned individual kHs Snapins if Nate's Kilohearts license includes it
+  - May already be covered by the owned individual kHs Snapins if Nate's Kilohearts license includes it.
   - Vet before treating as a real gap. → [[Sound Selection Guide]]
-  - Charli XCX / A.G. Cook / Finn Keane (Tape Notes), [[TN 185 Charli XCX, A.G. Cook, Finn Keane - Gear List]] **Second sighting, full technique**
+  - Charli XCX / A.G. Cook / Finn Keane (Tape Notes), [[TN 185 Charli XCX, A.G. Cook, Finn Keane - Gear List]] **Second sighting, full technique**.
   - Used purely as a sampler (not a synth): a short chopped guitar snippet loaded in, hit with an aggressive LFO plus an arpeggiator run through the same patch, turning one power chord into a bouncy, rhythmically alive pad.
   - → [[Layering and Stacking]] — [[TN 185 Charli XCX, A. G. Cook, Finn Keane - Full Video Episode]]
 - **Kilohearts Multipass**
   - Modular multiband effects host: splits audio into up to 5 frequency bands, each an independent lane for stacked kHs Snapins, for multiband processors/modulation routing beyond what a single-band chain gives.
-  - Same license-overlap caveat as Phase Plant above
+  - Same license-overlap caveat as Phase Plant above.
   - Vet against the owned individual kHs Snapins before adding as a real gap. → [[Multiband Dynamics]]
-  - Charli XCX / A.G. Cook / Finn Keane (Tape Notes), [[TN 185 Charli XCX, A.G. Cook, Finn Keane - Gear List]] **Second sighting, full technique**
+  - Charli XCX / A.G. Cook / Finn Keane (Tape Notes), [[TN 185 Charli XCX, A.G. Cook, Finn Keane - Gear List]] **Second sighting, full technique**.
   - Used to "milk" pitched content out of a resonator effect accidentally applied to a snare from an unrelated drum recording, isolating two of the resonated pitches so they fade in and out independently at a song's ending. → [[Sampling and Sound Selection]]
   - [[TN 185 Charli XCX, A. G. Cook, Finn Keane - Full Video Episode]] **Third sighting, technique**
-  - The same Multipass instance also runs a PPG Wave patch through an unusual filter for a "chewing," dissolving morph at the same song's ending. → **Waldorf PPG Synth**
+  - The same Multipass instance also runs a PPG Wave patch through an unusual filter for a "chewing," dissolving morph at the same song's ending. → **Waldorf PPG Synth**.
   - [[TN 185 Charli XCX, A. G. Cook, Finn Keane - Full Video Episode]]
 - **Waves Butch Vig Vocals**
   - Signature vocal channel strip (Butch Vig — Nirvana, Garbage, Foo Fighters): filters, EQ, compression, de-essing, and parallel harmonic saturation combined into one interface. → [[Vocal Mic Technique]]
-  - Charli XCX / A.G. Cook / Finn Keane (Tape Notes), [[TN 185 Charli XCX, A.G. Cook, Finn Keane - Gear List]] **Second sighting, full technique**
-  - Run on heavily crunched, hard-panned backing vocals that get promoted to the lead role at a song's end
+  - Charli XCX / A.G. Cook / Finn Keane (Tape Notes), [[TN 185 Charli XCX, A.G. Cook, Finn Keane - Gear List]] **Second sighting, full technique**.
+  - Run on heavily crunched, hard-panned backing vocals that get promoted to the lead role at a song's end.
   - Extra digital artifacts at that setting are deliberately left in rather than cleaned up (jokingly called "this strange steampunk plugin").
   - → [[Little AlterBoy]], [[Charli XCX Vocal Chain]] — [[TN 185 Charli XCX, A. G. Cook, Finn Keane - Full Video Episode]]
 - **Waldorf PPG Synth (PPG Wave 3.V)**
-  - Software reincarnation of Wolfgang Palm's 1980s digital-analog hybrid wavetable synths
+  - Software reincarnation of Wolfgang Palm's 1980s digital-analog hybrid wavetable synths.
   - Combines wavetable synthesis with analog-style filters for bell-like leads and complex digital textures. → [[Sound Selection Guide]]
-  - Charli XCX / A.G. Cook / Finn Keane (Tape Notes), [[TN 185 Charli XCX, A.G. Cook, Finn Keane - Gear List]] **Second sighting, full technique**
+  - Charli XCX / A.G. Cook / Finn Keane (Tape Notes), [[TN 185 Charli XCX, A.G. Cook, Finn Keane - Gear List]] **Second sighting, full technique**.
   - Deliberately mis-played into its own pitch instability ("it's sort of drifting in sound but kind of in pitch") for an unusual chord progression, then run through an unspecified filter + **Kilohearts Multipass** at a song's end for a "chewing," dissolving morph.
   - → [[TN 185 Charli XCX, A. G. Cook, Finn Keane - Full Video Episode]]
 - **DataMind Audio Concatenator**
   - AI-powered audio mosaicing/concatenative synthesis plugin: analyzes real-time input (mic, instrument, track) and dynamically reconstructs it by triggering and layering fragments from the user's own sample libraries. → [[Sampling and Sound Selection]]
-  - Charli XCX / A.G. Cook / Finn Keane (Tape Notes), [[TN 185 Charli XCX, A.G. Cook, Finn Keane - Gear List]] **Second sighting, full technique**
-  - Fed an entire unrelated studio jam session (MS-20, a phased MS-20, Vermona hits, guitar)
+  - Charli XCX / A.G. Cook / Finn Keane (Tape Notes), [[TN 185 Charli XCX, A.G. Cook, Finn Keane - Gear List]] **Second sighting, full technique**.
+  - Fed an entire unrelated studio jam session (MS-20, a phased MS-20, Vermona hits, guitar).
   - Dropping a target audio file underneath makes it search the loaded samples for pitch-similar fragments and stitch together a new drum loop entirely out of the jam's unrelated recordings — "that radio dial feeling."
   - → [[TN 185 Charli XCX, A. G. Cook, Finn Keane - Full Video Episode]]
 - **Excite Audio Bloom Bass** — virtual bass instrument line: white keys trigger tempo-matched bass samples/loops/one-shots, black keys modify playback in real time. No specific technique given. → [[Bass Design]] — Joy Anonymous (Tape Notes), [[TN 186 Joy Anonymous - Gear List]]
 - **Forever 89 Visco**
-  - Hybrid sample-modeling drum machine/polysynth **Second sighting, full technique**
+  - Hybrid sample-modeling drum machine/polysynth **Second sighting, full technique**.
   - Used across three layers for an entire drum kit on "Like You Used To": long, loose takes recorded then mined for the usable bit (same philosophy as their vocal-sampling workflow), leaning on its filter, time-stretching, and a full-randomize function deliberately reached for to generate "happy accidents."
     - → [[Compression Staging]]
   - [[TN 186 Joy Anonymous - Full Video Episode]]
@@ -117,7 +117,7 @@ tags: [plugins, wishlist, reference]
   - No specific technique given.
   - → [[Sound Selection Guide]] — Joy Anonymous (Tape Notes), [[TN 186 Joy Anonymous - Gear List]]
 - **Safari Pedals — Dirty Dog Reverb**
-  - **Second sighting, technique** — the distortion half used lightly on an otherwise untreated lead vocal alongside [[Decapitator]], for character/width rather than heavy processing
+  - **Second sighting, technique** — the distortion half used lightly on an otherwise untreated lead vocal alongside [[Decapitator]], for character/width rather than heavy processing.
   - Also part of the "Hentai-cizer" voice-to-horn chain (see [[MicroShift]]). → [[TN 186 Joy Anonymous - Full Video Episode]] — dual overdrive stages + flexible gating + a lush-to-lo-fi reverb engine, developed with Grammy-winning engineer Joe Chiccarelli, for raw/aggressive drum-vocal-synth character.
   - No specific technique given.
   - → [[Reverb]], [[Saturation and Distortion]] — Joy Anonymous (Tape Notes), [[TN 186 Joy Anonymous - Gear List]]
@@ -131,19 +131,19 @@ tags: [plugins, wishlist, reference]
   - **Second sighting, technique** — run on a live-played modular synth bass/chord part (Moog Matriarch into a larger modular rig) specifically to "chop everything up nicely."
   - → [[TN 186 Joy Anonymous - Full Video Episode]] — input-level-reactive saturation/modulation plugin. No specific technique given. → [[Saturation and Distortion]] — Joy Anonymous (Tape Notes), [[TN 186 Joy Anonymous - Gear List]]
 - **Acustica Audio Ruby 3**
-  - CPU-intensive tube EQ modeling a D.W. Fearn VT-5 hardware unit, modeled directly from a hand-built original unit
-  - Explicitly captioned "one of their favourite plugins." No specific technique given. → [[EQ]] — Overmono (Tape Notes), [[TN 187 Overmono - Gear List]] **Second sighting, full technique** — called "without a doubt our most used plugin and probably the most important" to their sound
+  - CPU-intensive tube EQ modeling a D.W. Fearn VT-5 hardware unit, modeled directly from a hand-built original unit.
+  - Explicitly captioned "one of their favourite plugins." No specific technique given. → [[EQ]] — Overmono (Tape Notes), [[TN 187 Overmono - Gear List]] **Second sighting, full technique** — called "without a doubt our most used plugin and probably the most important" to their sound.
   - Pultec-style move on a mix bus: small cut+boost ~40Hz, a scoop ~200Hz, small cut+boost at the top, dialed in fast "by feel."
   - → [[Master Chain]] — [[TN 187 Overmono - Full Video Episode]]
 - **PSP VintageWarmer 2**
   - Analog-style single/multiband compression + saturation/loudness tool.
   - No specific technique given. → [[Compression]], [[Saturation and Distortion]]
-  - Overmono (Tape Notes), [[TN 187 Overmono - Gear List]] **Second sighting**
+  - Overmono (Tape Notes), [[TN 187 Overmono - Gear List]] **Second sighting**.
   - One stage of a four-limiter layered mastering chain (see [[Compression Staging]]), used here for its EQ section (high shelf) plus light compression, ~1-2dB reduction.
   - → [[TN 187 Overmono - Full Video Episode]]
 - **LiquidSonics Cinematic Rooms**
   - High-end reverb, transparent/realistic space simulation up to 9.1.6 immersive/Atmos formats, constant-density reverb tech.
-  - No specific technique given. → [[Reverb]] — Overmono (Tape Notes), [[TN 187 Overmono - Gear List]] **Second sighting**
+  - No specific technique given. → [[Reverb]] — Overmono (Tape Notes), [[TN 187 Overmono - Gear List]] **Second sighting**.
   - Used extremely subtly on a layered synth chord, specifically to avoid an audible reverb tail: "I don't want something to sound like it's got reverb on it, but it should sound like it's in a sense of space."
   - → [[TN 187 Overmono - Full Video Episode]]
 - **Audiopunks Great British Spring** — spring reverb modeling 1980s Bandive hardware (Accutronics tanks housed in a drainpipe), with modern controls added (pre-delay, adjustable spring length/decay, gain-compensated filters). No specific technique given. → [[Reverb]] — Overmono (Tape Notes), [[TN 187 Overmono - Gear List]]
@@ -152,7 +152,7 @@ tags: [plugins, wishlist, reference]
   - No specific technique given. → Overmono (Tape Notes), [[TN 187 Overmono - Gear List]] **Second sighting** — used for a small top-end lift after a synth-doubling mono-sum trick: "you only need a tiny amount... it adds a huge amount."
   - → [[TN 187 Overmono - Full Video Episode]]
 - **Eventide Discord4**
-  - a widening/doubling effect similar to [[MicroShift]] but with more control over how much pitch is spread and the delay time between the split signals; used on a lead vocal bus for stereo width.
+  - A widening/doubling effect similar to [[MicroShift]] but with more control over how much pitch is spread and the delay time between the split signals; used on a lead vocal bus for stereo width.
   - No settings given.
   - → [[MicroShift]], [[1 Main Vocal Track]] — Overmono (Tape Notes), [[TN 187 Overmono - Full Video Episode]]
 - **Access Virus TI (software)** — free VST/AU/CLAP/LV2 full low-level emulation of the Virus TI/TI2/Snow hardware synths' Motorola DSP56300 chip, no hardware required. No specific technique given. → [[Sound Selection Guide]] — Overmono (Tape Notes), [[TN 187 Overmono - Gear List]]
@@ -162,7 +162,7 @@ tags: [plugins, wishlist, reference]
   - Tested (with limited success) on guitar, drums, strings, and piano; only guitar and drums produced usable results.
   - → [[Vocal Stacks and Ad-libs]] — Sage Audio, [What is the Prismizer Effect and Can it Be Used on Instruments](https://www.youtube.com/watch?v=6uQIHGJ9AhE)
 - **Seventh Heaven Professional (Liquid Sonics) — a convolution reverb built from the Bricasti M7's own captured impulse responses, Sage Audio's explicit pick as the best-sounding of a free/cheap/expensive comparison.**
-  - Multiple IRs compose each preset rather than a real-time algorithm approximating the hardware
+  - Multiple IRs compose each preset rather than a real-time algorithm approximating the hardware.
   - Adds a 5-band master EQ for the tail (not on the original M7), frequency-dependent decay (two bands, each independently adjustable), pre-delay/delay BPM-sync, and adjustable reflection pattern/balance beyond what the hardware offers.
   - Used (unowned) in the [[Clean Vocal Chain]] video for room reverb on a vocal bus.
   - → [[Reverb]] — Sage Audio, [Free vs Cheap vs Expensive Reverb Plugins](https://www.youtube.com/watch?v=wkBSKgSDkhs)
@@ -172,8 +172,8 @@ tags: [plugins, wishlist, reference]
   - No owned digital compressor currently supports this "great-sounding compressor engaged with zero GR" use case.
   - → [[Compression]], [[Compression Staging]] — Sage Audio, [5 Advanced Compression Techniques (Simple to Complex)](https://www.youtube.com/watch?v=V1lZaf8NWd0)
 - **MSED (free) — a dedicated mid/side mute utility used specifically to preview how a stereo vocal effect (reverb, delay, micro-pitch, chorus) will translate once a phone/portable speaker folds it down to mono.**
-  - Send the stereo effect via an aux, insert MSED on the return, mute the side image, and listen to what survives
-  - a fast mono-compatibility check distinct from a generic mono-sum utility since it isolates just the side content on a send rather than the whole mix.
+  - Send the stereo effect via an aux, insert MSED on the return, mute the side image, and listen to what survives.
+  - A fast mono-compatibility check distinct from a generic mono-sum utility since it isolates just the side content on a send rather than the whole mix.
   - Applies to any stereo instrument, not only vocals.
   - → [[Width and Stereo]], [[Referencing and Translation]] — Sage Audio, [Perfecting Vocals on Modern Playback Systems](https://www.youtube.com/watch?v=pzEG3HxI3WE)
 - **Melda Audio Saturate — confirmed ASYMMETRICAL saturation (even + odd harmonics), a useful contrast case against owned [[Saturn 2]] (confirmed SYMMETRICAL, odd-only).**
@@ -182,12 +182,12 @@ tags: [plugins, wishlist, reference]
   - → [[Saturation and Distortion]], [[Saturn 2]] — Sage Audio, [Distortion: The Definitive Guide](https://www.youtube.com/watch?v=lnoMqI8Hodo)
 - **Air Windows plugins (free) — use BIT SHIFTING instead of word-length extension for gain/pan changes, in fixed 6 dB increments with zero rounding-error risk.**
   - Normal gain/pan changes extend a signal's word length to represent fine amplitude changes, which can introduce quantization/rounding error on lower-bit-depth material (mostly inaudible on modern 32/64-bit DAW processing, but the mechanism is real).
-  - Bit shifting instead moves the entire bit series left (+6 dB) or right (−6 dB) — word length never changes, so no rounding error, but every change locks to 6 dB steps
+  - Bit shifting instead moves the entire bit series left (+6 dB) or right (−6 dB) — word length never changes, so no rounding error, but every change locks to 6 dB steps.
   - The same mechanic applies to panning.
   - Worth trying specifically when "closer to the original recorded signal" character matters more than fine gain resolution.
   - → [[Saturation and Distortion]] — Sage Audio, [3 Advanced Audio Concepts You've (Probably) Never Heard Of](https://www.youtube.com/watch?v=cjwBvTtE5-I)
 - **A dynamic EQ with envelope-follower/envelope-generator routing to a filter band's gain (name garbled by auto-captions, likely "Shade EQ" by UVI) — used to hit BPM-accurate, envelope-driven attenuation/expansion timing that a normal dynamic EQ's attack/release controls can't reliably achieve.**
-  - Workflow: create an envelope, attach it to a band's gain, set a positive depth to expand or negative to compress
+  - Workflow: create an envelope, attach it to a band's gain, set a positive depth to expand or negative to compress.
   - Decay controls transient length, curve controls when peak attenuation/amplification lands, delay/attack/hold control when the effect fires and for how long.
   - Same underlying mechanism as [[Saturn 2]]'s envelope generator (owned, does the equivalent job for saturation) — no owned equivalent found for this specific envelope-to-EQ-gain routing.
   - → [[EQ]], [[Saturn 2]] — Sage Audio, [How to Time Every Audio Effect to the BPM](https://www.youtube.com/watch?v=MXz2hPL36PQ)
@@ -204,7 +204,7 @@ tags: [plugins, wishlist, reference]
   - Tuned pitch + gated length rather than just density.
   - → [[Saturation and Distortion]] (effect), [[Gate]], [[SUB Slot]], [[1 Drums Kick Track|Drums Kick Track]] — Mix with the Masters (Nick Launay), [[Mixing Nick Cave & The bad seeds - Nick Launay]]
 - **Radial X-Amp (reamp box) — the physical unit behind a reamp send/return path: mix bus → X-Amp → DI → mic preamp → hardware effect → back to the board.**
-  - Russell Elevado, feeding a compressed drum bus out to a hardware tape echo and back: "I'm a big fan of the Radial X-Amps... feeding the signal from the board, going into whatever effect I choose, and the output feeds a DI which comes back to the board." No owned hardware reamp box currently tracked
+  - Russell Elevado, feeding a compressed drum bus out to a hardware tape echo and back: "I'm a big fan of the Radial X-Amps... feeding the signal from the board, going into whatever effect I choose, and the output feeds a DI which comes back to the board." No owned hardware reamp box currently tracked.
   - This is the enabling piece of hardware behind any bus-out-to-outboard-and-back workflow, not tied to one specific effect.
   - → [[Delay]] (effect), [[EchoBoy]] — Mix with the Masters (Russell Elevado), [[Tape Echo on D'Angelo's Drums - Russell Elevado]]
 - **Electro-Harmonix Micro Synth — an analog guitar synth/octave/fuzz pedal, reamped with a bass DI as a quick creative-overdub experiment.**
@@ -218,11 +218,11 @@ tags: [plugins, wishlist, reference]
   - Jack Antonoff: "I love the CM7, Wunder Audio... it's just like a wonderful jumping-off point." Owned lane for the same U47-descended large-diaphragm-condenser role: [[Neumann TLM 102]] — vet whether a CM7-style plugin emulation is worth adding for a warmer, more tube-forward option specifically for vocals.
   - → [[Vocal Mic Technique]] — Mix with the Masters (Jack Antonoff), [[Sonically enhancing the meaning of songs with Jack Antonoff]]
 - **Q10 (Waves) — a visual/graphic EQ used specifically for broad, by-eye roll-offs (e.g., rolling the low end off a hi-hat) rather than surgical moves.**
-  - Leslie Brathwaite: "I like visual EQ sometimes when you're rolling things off, just because you can kind of see and pick your spot and roll." Owned lane already covers surgical/parametric EQ ([[EQ Eight]], [[Pro-Q 4]]) but not a dedicated graphic/visual-band interface
+  - Leslie Brathwaite: "I like visual EQ sometimes when you're rolling things off, just because you can kind of see and pick your spot and roll." Owned lane already covers surgical/parametric EQ ([[EQ Eight]], [[Pro-Q 4]]) but not a dedicated graphic/visual-band interface.
   - Low priority, mostly a workflow-feel preference rather than a sonic gap.
   - → [[EQ]] (effect) — Mix with the Masters (Leslie Brathwaite), [[Being efficient - Leslie Brathwaite]]
 - **The Lang EQ — same passive Pultec-style equalizer topology as the [[UAD Pultec EQP-1A]], but a solid-state (rather than tube) makeup amplifier, reportedly tighter/less ringy on the low end than a Pultec.**
-  - Andrew Scheps, on why he prefers Pultec plugin emulations over Pultec hardware: "Pultecs seem to ring a little bit down on the low end especially... and no one's bothered to model the Lang yet — hint, hint, get on it." No plugin emulation of this circuit currently exists/known
+  - Andrew Scheps, on why he prefers Pultec plugin emulations over Pultec hardware: "Pultecs seem to ring a little bit down on the low end especially... and no one's bothered to model the Lang yet — hint, hint, get on it." No plugin emulation of this circuit currently exists/known.
   - Flagged here so it gets picked up if/when one ships.
   - → [[UAD Pultec EQP-1A]], [[EQ]] (effect) — Mix with the Masters (Andrew Scheps), [[Mix buss & drum processing with Andrew Scheps]]
 - **MV2 (Waves) — a low-level enhancer used as an aux-send "attention" effect on a drum loop, described more as a front-to-back panner than a volume trick.**
@@ -230,13 +230,13 @@ tags: [plugins, wishlist, reference]
   - No owned plugin does the specific up-the-floor/down-the-top mechanism named.
   - → [[Parallel Processing]], [[3 Drums Bus]] — Mix with the Masters (Jaycen Joshua), [[Jaycen Joshua on creative drum mixing]]
 - **Slate VerbSuite Classic — specifically its "CLA Snare" algorithm, an emulation of the Sony/MCI DRE-2000 ("FG-2000") hardware plate reverb, used as extra "spank" on verse vocals.**
-  - Tom Lord-Alge: "the Slate VerbSuite Classic, with the CLA Snare drum sound, which is actually just an emulation of the Sony DRE-2000, or as they call it, the FG-2000." No owned plate reverb currently tracks that specific hardware unit
+  - Tom Lord-Alge: "the Slate VerbSuite Classic, with the CLA Snare drum sound, which is actually just an emulation of the Sony DRE-2000, or as they call it, the FG-2000." No owned plate reverb currently tracks that specific hardware unit.
   - See [[Reverb]] (effect) for owned plate-reverb stand-ins in the meantime.
   - → [[Reverb]] (effect), [[Vintage Gear Worklist]] — Mix with the Masters (Tom Lord-Alge), [[Tom Lord-Alge's secret mixing techniques]]
 - **Eventide Precision Time Align — a delay-compensation plugin used off-label to recreate analog tape flanging, chosen specifically because it can push delay in either direction around zero (both positive delay and pre-delay), not just add positive delay.**
-  - Tom Lord-Alge's full method: duplicate the audio to two tracks, insert this plugin on one set to zero, then automate the delay sweeping a couple of ms either side of zero for the flange sweep
+  - Tom Lord-Alge's full method: duplicate the audio to two tracks, insert this plugin on one set to zero, then automate the delay sweeping a couple of ms either side of zero for the flange sweep.
   - "tape flange in a DAW, solved." Owned partial stand-in: [[Align Delay]]
-  - Vet whether it can express negative/pre-delay for the full range this unit covers
+  - Vet whether it can express negative/pre-delay for the full range this unit covers.
   - Full method on [[Tape Flanging Emulation]].
   - → [[Align Delay]], [[Tape Flanging Emulation]], [[Modulation]] (effect) — Mix with the Masters (Tom Lord-Alge), [[Tom Lord-Alge's secret mixing techniques]]
 - **iZotope VocalSynth — used for its formant-shift-down control specifically, to build a low-vocal "double" that's really a thickening layer under a lead vocal rather than a true second take.**
@@ -252,26 +252,29 @@ tags: [plugins, wishlist, reference]
   - But no owned tool combines a personal captured-room library with a gated-plate preset in one unit.
   - → [[Reverb]] (effect), [[Delay]] (effect) — Mix with the Masters (Bob Clearmountain), [[Bob Clearmountain's mixing techniques]]
 - **Chandler TG-1 — hardware limiter/compressor with a stated Limit-mode-over-Compression-mode preference from the engineer using it, tracking piano.**
-  - Greg Wells: "there's a Chandler TG-1 here — limit mode is the way to use that thing. I don't really get the compression mode in it, but limit is like magic. I don't want to do it too much because you can overcook it." Used on the close hammer mics of a grand piano, run through a Neve 88R console
+  - Greg Wells: "there's a Chandler TG-1 here — limit mode is the way to use that thing. I don't really get the compression mode in it, but limit is like magic. I don't want to do it too much because you can overcook it." Used on the close hammer mics of a grand piano, run through a Neve 88R console.
   - Backed off mid-session after choking on a large chord.
   - No plugin emulation currently tracked for this specific unit — owned-lane stand-in for the same Comp/Limit mode-switching idea: [[UAD Teletronix LA-2A]].
   - → [[UAD Teletronix LA-2A]], [[Piano Recording]], [[Compression]] (effect) — Mix with the Masters (Greg Wells), [[Producing and recording piano with Greg Wells]]
 - **Waves HLS — built specifically to model an overdriven Helios console mic pre + tape machine + Pi/Pye limiter as one bundle, endorsed by the very engineer whose console it's modeled on.**
-  - Eddie Kramer, on recreating the crunchy guitar tone from "All Along The Watchtower": "definitely use the Waves HLS. What we did was we tried to recreate the three elements: the tape machine, the Helios mic pre, and the Pi limiter... the plug-in is actually very nice, I use it myself quite often. Certainly in the EQ world — you can't get it as a mic pre, although I've heard some rumors that somebody's trying to make a digital mic pre that sounds somewhat similar." His own fallback without it: drive a normal mic pre's input into gradual distortion, then use a plugin's EQ stage.
-  - Owned-lane stand-in for the fallback path: [[UAD Neve 1073]] (driven preamp)
+  - Eddie Kramer, on recreating the crunchy guitar tone from "All Along The Watchtower": "definitely use the Waves HLS. What we did was we tried to recreate the three elements: the tape machine, the Helios mic pre, and the Pi limiter... the plug-in is actually very nice, I use it myself quite often. Certainly in the EQ world — you can't get it as a mic pre, although I've heard some rumors that somebody's trying to make a digital mic pre that sounds somewhat similar."
+  - His own fallback without it: drive a normal mic pre's input into gradual distortion, then use a plugin's EQ stage.
+  - Owned-lane stand-in for the fallback path: [[UAD Neve 1073]] (driven preamp).
   - → [[Kramer Tape]] (hot tape level). → [[UAD Neve 1073]], [[Kramer Tape]], [[Saturation and Distortion]], [[1 Acoustic Guitar Track|Acoustic Guitar Track]] — Mix with the Masters (Eddie Kramer), [[Eddie Kramer's story behind "All Along The Watchtower" by Jimi Hendrix]]
 - **A Logic drum-replacement/sample-trigger plugin — drag-and-drop grooves/samples under a live kick pass, either to fix a bad-sounding recording or to layer in drum-machine character.**
-  - Paul Epworth: "we use app trigger a lot, which I find... an amazing plug-in to be able to do drum replacement within Logic... drag and drop samples... on a live kit pass with a recording that wasn't very good... essentially sound-replace the drums or get interesting grooves with drum machine sounds." **Plugin name is caption-garbled and not fully certain**
-  - Almost certainly **Steven Slate Trigger** (a well-known Logic-era drum-replacement/trigger plugin matching this exact drag-and-drop workflow), but not confirmed from the transcript alone
+  - Paul Epworth: "we use app trigger a lot, which I find... an amazing plug-in to be able to do drum replacement within Logic... drag and drop samples... on a live kit pass with a recording that wasn't very good... essentially sound-replace the drums or get interesting grooves with drum machine sounds." **Plugin name is caption-garbled and not fully certain**.
+  - Almost certainly **Steven Slate Trigger** (a well-known Logic-era drum-replacement/trigger plugin matching this exact drag-and-drop workflow), but not confirmed from the transcript alone.
   - Vet the name before buying.
   - Used on this session's kick for a subtle "nice tight kick" reinforcement layer under a subby live kick.
   - → [[1 Drums Kick Track|Drums Kick Track]], [[Drum Mic Technique]], [[Sound Selection Guide]] — Mix with the Masters (Paul Epworth), [[Paul Epworth opens up the session for Adele's "Rolling In The Deep"]]
 - **IK Multimedia AmpliTube — a personal saved bass-distortion preset used as a starting point, blended in parallel with a clean bass DI for a "nasty and gritty" tone.**
-  - Tom Lord-Alge: "this is IK Multimedia's AmpliTube and I love it, I think it sounds great, and I have a couple of my own presets that I have in my rig that I use, and one of them is for bass distortion — I use that preset as my starting point and then I dialed in the sound that I was looking for." Deliberately added on a remix, not present on the original mix of the same song.
+  - Tom Lord-Alge: "this is IK Multimedia's AmpliTube and I love it, I think it sounds great, and I have a couple of my own presets that I have in my rig that I use, and one of them is for bass distortion — I use that preset as my starting point and then I dialed in the sound that I was looking for."
+  - Deliberately added on a remix; not present on the original mix of the same song.
   - Another AmpliTube sighting logged elsewhere in this section (guitar-amp-sim role) — this is the first bass-distortion-specific use tracked.
   - → [[Saturation and Distortion]], [[1 Electric Bass DI Track]] — Mix with the Masters (Tom Lord-Alge), [[Bass and Guitar sound with Tom Lord-Alge]]
 - **McDSP C6 Multiband EQ — the closing stage of a real lead-vocal chain doing ALL-subtractive multiband shaping AND de-essing in one plugin, run right after the LA-2A.**
-  - "After the LA-2A I like using the C6 to shape my vocal EQ-wise, and I use it very lightly, hitting problem areas in my low frequencies and my high frequencies... I'll do some light de-essing work with this right here... if there's too much low end, I'll shelve it down and same thing for the mid... I'm not doing any boosting with this multiband, I'm doing all subtractive work." Owned equivalent: [[Pro-MB]].
+  - "After the LA-2A I like using the C6 to shape my vocal EQ-wise, and I use it very lightly, hitting problem areas in my low frequencies and my high frequencies... I'll do some light de-essing work with this right here... if there's too much low end, I'll shelve it down and same thing for the mid... I'm not doing any boosting with this multiband, I'm doing all subtractive work."
+  - Owned equivalent: [[Pro-MB]].
   - → [[Pro-MB]], [[Multiband Compression]], [[De-essing]], [[Dua Lipa Vocal Chain]] — Mix with the Masters (Josh Gudwin), [[Mixing Dua Lipa's vocals with Josh Gudwin]]
 - **Waves SSL 4000 E-Channel (or equivalent SSL-style channel strip) — a named default preset habit worth vetting: a "Z" preset (sorted to the bottom of the list) run as an always-on default on nearly every vocal — very light compression, barely audible, no EQ — plus a separate broad EQ move (8 kHz, ~+0.3 dB) from the same strip.**
   - "Basically my ZZZZ setting... it drops down to the bottom of the list, so I use Z as my default... very light compression, barely hearing it, and it just kind of lifts up the signal a little bit. No EQ going on, but yeah, that's my SSL preset." Positioned between [[Pro-Q 4]] (filtering) and [[Soothe2]] in the chain.
@@ -298,7 +301,7 @@ tags: [plugins, wishlist, reference]
   - "I did put the spring on this guy... it's automated... Kind of doing some reverb swells with this bridge to make it like... just to give it a little bit more life... And then it drops out completely in the hook... I like to use a Spring for those kinds of little moments." No owned dedicated spring-reverb plugin currently tracked.
   - → [[Reverb]], [[Automation]], [[Dua Lipa Vocal Chain]] — Mix with the Masters (Josh Gudwin), [[Mixing Dua Lipa's vocals with Josh Gudwin]]
 - **SansAmp (Tech 21, hardware guitar distortion pedal) — run as a parallel duplicate channel on a KICK drum for thickness, a named repeatable go-to rather than a one-off.**
-  - Nick Launay: direct/close-mic kick blended under a second kick signal routed through a SansAmp
+  - Nick Launay: direct/close-mic kick blended under a second kick signal routed through a SansAmp.
   - "that trick I've explained before on other Mix with the Masters sessions." No owned guitar-amp/pedal distortion plugin currently tracked for this exact drum-parallel role (see also the unowned AmpliTube entry above, a different guitar-processing gap)
   - Nearest owned-lane stand-ins for a parallel drum-distortion duplicate are [[Decapitator]] or [[Devil-Loc Deluxe]].
   - → [[Saturation and Distortion]], [[Parallel Processing]], [[2 Drums/1 Drums Kick Track|Drums Kick Track]] — Mix with the Masters (Nick Launay), [[Parallel distortion by Nick Launay]]
@@ -308,7 +311,7 @@ tags: [plugins, wishlist, reference]
   - → [[De-essing]], [[Pro-DS]], [[The Weeknd Vocal Chain]] — Illangelo (Mix with the Masters), [[Producing The Weeknd's vocals with Illangelo]]
 - **Waves Vocal Rider — real-time gain-riding run BEFORE any hard compression on a lead vocal, specifically because tracking stays clean/uncompressed.**
   - Illangelo (The Weeknd): "the great thing that Vocal Rider does is it allows the computer to, in real time, adjust the volume of the incoming audio and keeps it within a certain range... it's not introducing any compression artifacts." Settings named: Range maxed **12 dB up / 12 dB down**, Center **0**, Sensitivity **maxed**, Speed **Fast**.
-  - Framed as the foundation the rest of the chain depends on
+  - Framed as the foundation the rest of the chain depends on.
   - "if we don't get the lead vocal super dialed in from the jump... you're going to have more trouble." Illangelo explicitly contrasts this against owned [[RVox]] elsewhere in the same video (a different, dedicated plugin for a related job — see [[RVox]]'s own techniques).
   - Owned stand-in: [[RVox]]'s Comp knob, or manual clip-gain riding.
   - → [[RVox]], [[The Weeknd Vocal Chain]], [[1 Main Vocal Track]] — Illangelo (Mix with the Masters), [[Producing The Weeknd's vocals with Illangelo]]
@@ -330,7 +333,7 @@ tags: [plugins, wishlist, reference]
   - → [[The Weeknd Vocal Chain]], [[Modulation]] (effect), [[Width and Stereo]] — Illangelo (Mix with the Masters), [[Producing The Weeknd's vocals with Illangelo]]
 - **UA 33609 (Universal Audio) — a bus compressor added to BOTH the drum bus and the "All Music" bus (samples/risers/guitars) in the same session, but driven to two very different intensities.**
   - "On both of these buses I'm going to add a 33609 from UA — this really brings extra sauce on the drums that really make him hit... [on the music bus] I don't want it compressing too much, I want it to breathe... just allowing it to give it more presence." Named directly on-screen.
-  - No owned equivalent replicates the specific 33609 circuit (a classic UA transistor bus/mastering compressor, distinct from the SSL-style glue already covered by [[Solid Bus Comp]]/[[Glue Compressor]] or this system's own [[API-2500]])
+  - No owned equivalent replicates the specific 33609 circuit (a classic UA transistor bus/mastering compressor, distinct from the SSL-style glue already covered by [[Solid Bus Comp]]/[[Glue Compressor]] or this system's own [[API-2500]]).
   - Nearest owned stand-ins are [[API-2500]] (pushed harder, for the drum-bus role) and [[Solid Bus Comp]] barely engaged (for the light music-bus role).
   - → [[3 Drums Bus|Drums Bus]], [[3 Inst-Synth Bus|Inst-Synth Bus]], [[Compression Staging]] — Mix with the Masters (Marcella Araica), [[Printing stems through analog equipment with Marcella Araica]]
 - **SPL Transient Designer (hardware) — a dedicated attack/sustain hardware shaper used on kick and snare via an analog board, alongside EQ, before printing each drum back as its own individual stem.**
@@ -339,7 +342,7 @@ tags: [plugins, wishlist, reference]
   - Owned best-match: [[Transient Master]] (or [[kHs Transient Shaper]]).
   - → [[Transient Master]], [[Committing and Printing]] — Mix with the Masters (Marcella Araica), [[Printing stems through analog equipment with Marcella Araica]]
 - **Waves L2 Ultramaximizer**
-  - Named as one of two go-to Stereo Bus (2-bus) plugins, run FIRST (before Ozone 9's EQ + Maximizer) in a deliberately light, reactive-only stereo-bus routine
+  - Named as one of two go-to Stereo Bus (2-bus) plugins, run FIRST (before Ozone 9's EQ + Maximizer) in a deliberately light, reactive-only stereo-bus routine.
   - "I always add my L2 first... it's just very light, but it opens it up a little bit more." Worked setting: Threshold **−2.6**.
   - Engaged only when listening first confirms the bus needs it, not by default.
   - Owned-lane stand-in for the same slot: [[Ozone 9 Maximizer]] run light, or [[Pro-L 2]] at a low threshold. → [[Master Chain]], [[Ozone 9 Maximizer]], [[Critical Listening for Mastering]]
@@ -348,11 +351,13 @@ tags: [plugins, wishlist, reference]
   - Deliberately pulls up noise/detail rather than cleanly catching peaks.
   - → [[TN 187 Overmono - Full Video Episode]]
 - **Output Analog Strings (Output)**
-  - a string-instrument plugin praised specifically for its onboard Dirt, Delay, and Pitch faders ("one of the coolest plugins Output's ever made... so satisfying, and they add such a good image to the whole thing"), used as the SOURCE of a deliberately "crazy kind of messed up old sounding" cinematic string layer that then gets pushed through sample delay → clip distortion → [[ValhallaRoom]] → a channel EQ → [[Little AlterBoy]].
+  - A string-instrument plugin praised for its onboard Dirt, Delay and Pitch faders ("one of the coolest plugins Output's ever made... so satisfying, and they add such a good image to the whole thing").
+  - Used as the SOURCE of a deliberately "crazy kind of messed up old sounding" cinematic string layer.
+  - That layer is then pushed through: sample delay → clip distortion → [[ValhallaRoom]] → a channel EQ → [[Little AlterBoy]].
   - No owned equivalent tracked for a dedicated strings-with-built-in-character-faders instrument (closest owned lane for orchestral strings is [[Omnisphere]]/[[Kontakt 7]] patches, neither with the same dedicated Dirt/Delay/Pitch front panel).
   - → [[ValhallaRoom]], [[Little AlterBoy]], [[Sound Selection Guide]], [[Finneas Drum Sampling Chain]] — Finneas (Mix with the Masters), [[Creative drum sampling with Finneas]]
 - **808 Studio / 808 Studio 2 (vendor unconfirmed on-screen)**
-  - a deep parametric 808-synthesis plug-in ("a million different parameters... I tweaked all the envelopes on this, the sub box") reached for specifically over the more common "find an 808 sample and pitch it on the keyboard" approach
+  - A deep parametric 808-synthesis plug-in ("a million different parameters... I tweaked all the envelopes on this, the sub box") reached for specifically over the more common "find an 808 sample and pitch it on the keyboard" approach.
   - Song predates 808 Studio 2's release so only the original was used here.
   - No owned equivalent gives the same dedicated multi-envelope 808 front panel — closest owned lanes are [[Operator]] (sine + pitch-envelope 808 from scratch) or [[Ramzoid 808 Cooker]] (saturating/tuning existing 808 samples rather than synthesizing from zero).
   - → [[Roland TR-808]], [[Bass Design]], [[Sound Selection Guide]] — Finneas (Mix with the Masters), [[Creative drum sampling with Finneas]]
@@ -367,14 +372,14 @@ tags: [plugins, wishlist, reference]
   - Owned-lane stand-in already logged: [[Kramer Tape]], dialed toward thin/bright.
   - → [[Kramer Tape]], [[De-essing]], [[Tony Maserati Vocal Chain]] — Tony Maserati (Mix with the Masters), [[Vocal chain with Tony Maserati]]
 - **A Neve/SSL-style channel EQ (named on-screen only as "1081") as the FIRST stage of a full three-unit analog vocal chain on a hit record — 1081 → 1176 → Tube-Tech CL1B — a different, fuller-chain sighting of the same "1081" unit already logged below from a separate engineer/video.**
-  - Tom Elmhirst, on Adele's "Rolling in the Deep": "as we know it's a 1081, going into a Yuri, and a Tube-Tech CL1B." No EQ settings shown
+  - Tom Elmhirst, on Adele's "Rolling in the Deep": "as we know it's a 1081, going into a Yuri, and a Tube-Tech CL1B." No EQ settings shown.
   - The video demonstrates routing, not dial-in — but the chain-position confirmation (channel EQ leads a two-compressor series, not an LPF-only utility move as in the other logged 1081 sighting) is itself useful: it's the front door of the whole analog chain, not a corrective afterthought.
   - Same non-owned-equivalent situation as the entry further below: nearest owned lane for general console-EQ-then-compression character is [[UAD Neve 1073]]
     - → [[UAD UA 1176LN]] → [[UAD Tube-Tech CL 1B mkII]] (the two compressors ARE owned and confirmed; only the specific 1081 EQ circuit itself is the gap).
   - Low priority to actually vet/buy given how much of the chain is already covered.
   - → [[UAD UA 1176LN]], [[UAD Tube-Tech CL 1B mkII]], [[UAD Neve 1073]], [[Compression Staging]], [[1 Main Vocal Track]] — Mix with the Masters (Tom Elmhirst), [[Tom Elmhirst breaks down his mix of 'Rolling in the Deep' by Adele]]
 - **Vienna Symphonic Library MIR Pro**
-  - a convolution-acoustics engine built for scoring, not a normal reverb: multiple instrument groups run as separate inserts into the SAME shared impulse response (a real modeled hall — Vienna Concert House, Synchron Stage Vienna), each with its own pre-convolution EQ, independent reverb time, and a panner repurposed to control position/rotation *inside* the shared room rather than raw stereo balance.
+  - A convolution-acoustics engine built for scoring, not a normal reverb: multiple instrument groups run as separate inserts into the SAME shared impulse response (a real modeled hall — Vienna Concert House, Synchron Stage Vienna), each with its own pre-convolution EQ, independent reverb time, and a panner repurposed to control position/rotation *inside* the shared room rather than raw stereo balance.
   - Named directly on-screen ("Vienna Symphonic has this software called MIR Pro"), demoed placing a dry film-score orchestra into a consistent shared space.
   - Niche/large-ensemble use case (scoring, not typical track production) so low priority to actually buy, but the underlying technique is stealable now with [[Hybrid Reverb]] — see the note there.
   - → [[Hybrid Reverb]], [[Reverb]] (effect), [[Depth and Space]] — Alan Meyerson (Mix with the Masters), [[Using reverb to create space with Alan Meyerson]]
@@ -398,8 +403,10 @@ tags: [plugins, wishlist, reference]
   - → [[Compression]] (effect) — Mix with the Masters (Stuart White), [[Mixing vocals in the box with Stuart White]]
 
 - **Waves CLA Epic — Chris Lord-Alge's own combined reverb+delay plugin, used as the whole vocal space chain in one instance instead of separate reverb and delay sends.**
-  - "This is probably a job for Epic because it's all in one... my CLA Epic plug-in is a combination of reverbs and delay, it's kind of made for this whole purpose, so it gives you everything on one palette — rather than trying to build something from scratch, I'm going to show you how this one plugin will really help." Demoed with a short delay tap + a quarter-note tap layered inside it, reverb wet pulled down to ~5% to stay inaudible ("not a zombie").
-  - No owned plugin combines reverb+delay in one unit the way this does
+  - "This is probably a job for Epic because it's all in one... my CLA Epic plug-in is a combination of reverbs and delay, it's kind of made for this whole purpose, so it gives you everything on one palette — rather than trying to build something from scratch, I'm going to show you how this one plugin will really help."
+  - Demoed with a short delay tap plus a quarter-note tap layered inside it.
+  - Reverb wet pulled down to ~5% to stay inaudible ("not a zombie").
+  - No owned plugin combines reverb+delay in one unit the way this does.
   - The closest owned-lane approximation is running [[Reverb Send Room]] alongside [[Delay Send Other]] (set to 1/4) + [[Delay Send Slap]] as two separate sends, or leaning on [[EchoBoy]]'s built-in chorus/reverb style presets (it "contains a chorus and a reverb" per the note already on [[Delay Send Other]]) for a one-plugin stand-in.
   - → [[Reverb]] (effect), [[Delay]] (effect), [[Reverb Send Room]], [[Delay Send Other]], [[1 Main Vocal Track]] — Chris Lord-Alge (Mix with the Masters), [[Chris Lord-Alge processing vocals]]
 - **Scheps Omni Channel (Waves, name unconfirmed) — a channel-strip character stage on a background vocal texture layer, run alongside SSL bus compression and a sidechain "pumper," purely for vibe.**
@@ -429,7 +436,7 @@ tags: [plugins, wishlist, reference]
   - Owned-lane stand-in for a simple low-end-control compression pass: [[Pro-MB]] or [[API-2500]].
   - → [[Parallel Processing]], [[UAD UA 1176LN]] — Mix with the Masters (Ben Baptie), [[Julian Casablancas' vocal sound with Ben Baptie]]
 - **A Neve/API-style channel-strip EQ (captioned "1081," on the line input) used for exactly one job: only its low-pass filter section, to shave top-end "Hi-Fi" quality off a lead vocal.**
-  - Not the Neve 1073 already owned in UAD form ([[UAD Neve 1073]]) — the 1081 is a different, later Neve channel EQ with its own filter section
+  - Not the Neve 1073 already owned in UAD form ([[UAD Neve 1073]]) — the 1081 is a different, later Neve channel EQ with its own filter section.
   - No owned unit has a directly comparable passive-style LPF-only move (Nate's nearest owned lane is a digital LPF on [[Pro-Q 4]]/[[EQ Eight]], which does the same job with no analog color).
   - Low priority — the general lesson (a light, surgical top-end LPF used alone rather than for tone shaping) is already logged qualitatively on [[EQ]] (effect).
   - → [[EQ]] (effect), [[UAD Neve 1073]] — Mix with the Masters (Ben Baptie), [[Julian Casablancas' vocal sound with Ben Baptie]]
@@ -437,13 +444,13 @@ tags: [plugins, wishlist, reference]
   - "The UAD one to me is the best one by far, but you can choose the one you love best" — run with input gain calibrated so the bus hits it at roughly −1 dB, a gain-structure checkpoint (see [[Gain Staging]]).
   - Owned equivalents in the same role: [[Glue Compressor]] or [[Solid Bus Comp]] for the SSL-style glue mechanism, though neither carries the Shadow Hills' specific "stick shift" tube/opto character called out by name.
   - → [[Gain Staging]], [[Compression]] — Jaycen Joshua (Mix with the Masters), [Mixing Summits with Jaycen Joshua](https://www.youtube.com/watch?v=L6xx7DWKzng)
-  - **Second confirmed sighting, same engineer, dedicated drum-bus clip — reinforces the plugin-over-hardware preference and adds a usage detail: barely engaged, "I just kiss it."**
+  - **Second confirmed sighting, same engineer, dedicated drum-bus clip — reinforces the plugin-over-hardware preference and adds a usage detail: barely engaged, "I just kiss it."**.
     - A/B'd directly against the hardware unit ("we beat it, we did the test") and the plugin won nine times out of ten for its automation flexibility, sounding close enough to hardware that workflow decided it.
     - On the bus, driven for tone/character with minimal actual gain reduction — see [[Compression]] for the general "rely on character, not GR" lesson this reinforces.
     - → [[Compression]], [[3 Drums Bus|Drums Bus]] — Jaycen Joshua (Mix with the Masters), [Jaycen Joshua's drum bus](https://www.youtube.com/watch?v=LY-vU5MwBvs)
 - **Waves NLS (Non-Linear Summer) — an analog-console-summing emulation, run as a SEPARATE instance per low-end source (drums, bass) rather than one shared instance across a whole bus.**
-  - The stated mechanism/reasoning: a real analog console gives each channel its own harmonic flavor as it sums through the desk, which one shared bus compressor can't replicate
-  - Running multiple NLS instances (one per source) instead of lumping kick/snare/808/bass through one processor is credited with making the whole record read "bigger, thicker, deeper." No owned per-channel console-summing emulation tracked
+  - The stated mechanism/reasoning: a real analog console gives each channel its own harmonic flavor as it sums through the desk, which one shared bus compressor can't replicate.
+  - Running multiple NLS instances (one per source) instead of lumping kick/snare/808/bass through one processor is credited with making the whole record read "bigger, thicker, deeper." No owned per-channel console-summing emulation tracked.
   - Closest owned lane for the same "each source gets its own analog color" idea is a dedicated [[UAD Century Tube Channel Strip]] or [[Decapitator]] instance per bus rather than one shared saturator.
   - → [[Saturation and Distortion]], [[Master Chain]] — Jaycen Joshua (Mix with the Masters), [Mixing Summits with Jaycen Joshua](https://www.youtube.com/watch?v=L6xx7DWKzng)
 - **Waves True Verb — used purely for its "front-to-back panner" early-reflections-only mode, reverb tail switched off entirely.**
@@ -451,7 +458,7 @@ tags: [plugins, wishlist, reference]
   - No owned reverb currently confirmed to isolate early reflections this cleanly from the main decay/tail as a standalone "panner" workflow, though [[Pro-R 2]] and Ableton's [[Reverb]] both expose early-reflection controls separately from decay and are worth auditioning for the same effect before buying.
   - → [[Reverb]] (effect), [[Depth and Space]] — Jaycen Joshua (Mix with the Masters), [Mixing Summits with Jaycen Joshua](https://www.youtube.com/watch?v=L6xx7DWKzng)
 - **God-Particle — an "adaptive" limiter plus a pre-compressor "pushpull" EQ stage, run per-stem/per-section before the 2-bus, not on the master alone.**
-  - Framed explicitly as NOT threshold-hunting like a normal limiter
+  - Framed explicitly as NOT threshold-hunting like a normal limiter.
   - "it adapts to whatever energy you're sending it and then it corrects it"
   - Paired with EQ bands positioned before the compressor that push/pull a signal toward a target level indicator rather than shaping tone (a "Big Knee" mode softens the curve).
   - Used on every section of a mix individually (drums, hats, instrumental, vocals) so each is nearly mastered before summing to the 2-bus.
@@ -467,13 +474,13 @@ tags: [plugins, wishlist, reference]
   - No convolution reverb currently owned (owned reverbs are all algorithmic: [[ValhallaVintageVerb]] family, [[Reverb]] (Ableton), [[Hybrid Reverb]]).
   - → [[Reverb]], [[1 Main Vocal Track]] — Mix with the Masters (Benny Blanco & Selena Gomez), [Behind the Track｜'Younger And Hotter Than Me' by Selena Gomez & benny blanco](https://www.youtube.com/watch?v=rkJ-LaoArUY)
 - **An unnamed FREE Juno-style emulation, run "quite heavy" on a from-scratch Rhodes chord layer — "this is actually a free plugin, so definitely go get that."**
-  - No product name given on-screen
+  - No product name given on-screen.
   - The described free/Juno-60-style character most plausibly points to **TAL-U-NO-62** (a well-known free Juno-60 emulation from the same vendor as owned [[TAL-Chorus-LX]]), distinct from the already-tracked *paid* Arturia Analog Lab "Juno" logged elsewhere on this page/[[Sound Selection Guide]]
   - Flag for confirmation before treating the ID as settled.
   - Owned stand-in in the meantime: [[Model 84 Polyphonic Synthesizer]] (the Juno-106 emulation already in the collection).
   - Chain context: Lounge Lizard Rhodes → [[Cassette]] → chorus ([[TAL-Chorus-LX]]) → heavy reverb → heavy delay → EQ (cut lows + mids) → **this Juno emulation, heavy**.
   - → [[Model 84 Polyphonic Synthesizer]], [[Cassette]], [[TAL-Chorus-LX]], [[Sound Selection Guide]], [[Bryson Tiller Fake-Sample Chord Bed Chain]] — loner, [how to make smooth rnb beats for bryson tiller from scratch (no samples)](https://www.youtube.com/watch?v=ZMB_sqF_Y3Q)
-  - **Third confirmed sighting — the SAME "Juno emulation" (still just that generic term, no product name) run across FIVE roles in one build (main pad, bass, second pad, pluck, bell) on an 80s synthwave/pop beat.**
+  - **Third confirmed sighting — the SAME "Juno emulation" (still just that generic term, no product name) run across FIVE roles in one build (main pad, bass, second pad, pluck, bell) on an 80s synthwave/pop beat.**.
     - Strengthens rather than resolves the TAL-U-NO-62 guess above — still no on-screen product name to confirm against.
     - Full per-layer breakdown: [[Model 84 Polyphonic Synthesizer]], [[Synthwave]].
     - → [[Model 84 Polyphonic Synthesizer]], [[Synthwave]] — loner, [how to make an 80's synthwave/pop beat for the weeknd.](https://www.youtube.com/watch?v=dWhh27UFWhY)
@@ -483,19 +490,19 @@ tags: [plugins, wishlist, reference]
   - No owned free-violin-bank equivalent tracked.
   - → [[Kontakt 7]], [[Sound Selection Guide]], [[Width and Stereo]], [[Frank Ocean Chill Ambient Chain]] — loner, [how to make chill ambient beats for frank ocean (sad/melodic chord technique)](https://www.youtube.com/watch?v=whI75NJcom8)
 - **Ventus Ethnic Winds (world/ethnic winds sample library, exact vendor unconfirmed — likely Sonuscore/Native Instruments via [[Kontakt 7]])**
-  - Used for melodic-but-textural flute chops on a soulful afrobeats build
+  - Used for melodic-but-textural flute chops on a soulful afrobeats build.
   - Notable feature: its articulation actually changes depending on which note/octave is played (e.g. D♯3 reads differently from other notes in the same octave), so pitch/register choice doubles as an articulation-variation tool rather than only a melodic one.
   - No ethnic-winds/world-flute library currently owned.
   - → [[Sound Selection Guide]], [[Kontakt 7]] — loner, [making a soulful afrobeats beat for rema & wizkid from scratch (use voice notes to start ideas!?)](https://www.youtube.com/watch?v=e-KvnLXHAy4)
 - **"Intensity" reverb, "Infinity" preset (exact vendor/product unconfirmed — heavy auto-caption garble, "an intensity reverb… the infinity preset")**
-  - a long, always-active reverb ("comes on as soon as you open it up") used on a reversed-one-shot ambient synth pad to push it toward an "underwater" character, ahead of an HI-cut ([[Ghz Loh1 3]]) and a mix-reduced [[Shaper]] filter stage.
+  - A long, always-active reverb ("comes on as soon as you open it up") used on a reversed-one-shot ambient synth pad to push it toward an "underwater" character, ahead of an HI-cut ([[Ghz Loh1 3]]) and a mix-reduced [[Shaper]] filter stage.
   - Low priority to vet until the name is confirmed from a clearer source — the general lesson (long, ever-on reverb tail for submerged-pad character) is logged qualitatively on [[Reverb]] in the meantime.
   - → [[Reverb]], [[Sound Selection Guide]], [[Tory Lanez Underwater Synth Chain]] — loner, [how to make melodic r&b beats for tory lanez & chris brown (underwater synth/vocal sample)](https://www.youtube.com/watch?v=7JCup6FVW5o)
-  - **Second confirmed sighting ("an infinity reverb," same clean auto-caption spelling) — raises confidence this is a real product/preset name, not a one-off garble.**
-    - Used the opposite way from the first sighting: instead of a long always-on wash, size/decay/wet are all deliberately pulled DOWN together for a barely-there, subtle reverb on an electric-piano chord bed
+  - **Second confirmed sighting ("an infinity reverb," same clean auto-caption spelling) — raises confidence this is a real product/preset name, not a one-off garble.**.
+    - Used the opposite way from the first sighting: instead of a long always-on wash, size/decay/wet are all deliberately pulled DOWN together for a barely-there, subtle reverb on an electric-piano chord bed.
     - Same named tool, opposite setting extreme, suggesting a flexible reverb rather than one fixed to a long-tail character.
     - → [[Reverb]], [[Sound Selection Guide]] — loner, [making a soulful afrobeats beat for rema & wizkid from scratch (use voice notes to start ideas!?)](https://www.youtube.com/watch?v=e-KvnLXHAy4)
-  - **Third confirmed sighting, auto-captioned "an intensity reverb," on a lead vocal this time (not a synth/pad) — "vocal distance sci-fi" preset, run almost all the way wet.**
+  - **Third confirmed sighting, auto-captioned "an intensity reverb," on a lead vocal this time (not a synth/pad) — "vocal distance sci-fi" preset, run almost all the way wet.**.
     - Closing stage of a 2000s R&B lead-vocal chain (octave-up → AlterBoy → EQ → Decapitator-if-needed → **Intensity reverb** → light delay).
     - A third independent sighting of the same "Intensity" naming raises confidence further that this is a real, consistently-named product rather than a one-off caption garble — worth prioritizing identification.
     - → [[Reverb]], [[Little AlterBoy]], [[Sound Selection Guide]], [[2000s R&B Piano Sample Chain]] — loner, [how to make a 2000's r&b sample & flip it into a beat for tory lanez/bryson tiller](https://www.youtube.com/watch?v=sPqBmZLaDM4)
@@ -508,12 +515,12 @@ tags: [plugins, wishlist, reference]
   - No confident owned-lane match found; the general automation-as-arrangement lesson is logged on [[Arrangement and Song Form]] and [[Automation]] instead of guessing a plugin match.
   - → [[Automation]], [[Arrangement and Song Form]], [[Tory Lanez Underwater Synth Chain]] — loner, [how to make melodic r&b beats for tory lanez & chris brown (underwater synth/vocal sample)](https://www.youtube.com/watch?v=7JCup6FVW5o)
 - **Fink – Signatures (Spitfire Audio, £49)**
-  - a standalone (no Kontakt needed) acoustic-guitar performance-instrument, built from real recorded chord/strum/percussion/vocal takes by songwriter Fink on three guitars (2004 Mal Brady Bouchier nylon, 2010 Martin D28, 1984 Martin D35).
+  - A standalone (no Kontakt needed) acoustic-guitar performance-instrument, built from real recorded chord/strum/percussion/vocal takes by songwriter Fink on three guitars (2004 Mal Brady Bouchier nylon, 2010 Martin D28, 1984 Martin D35).
   - One-note-per-chord triggering (real recorded chords, not synthesized note-stacking) plus a built-in percussion and small vocal/keys preset bank made it the sole instrument for an entire from-scratch sample build in the source video.
   - No owned equivalent tracked.
   - → [[Sound Selection Guide]], [[Chord Progressions]] — loner, [i found the best acoustic guitar vst for making samples!? (hidden gem)](https://www.youtube.com/watch?v=bCrmhzATbiM)
 - **Teletone Audio "Scarborough"**
-  - a synth plugin ("just bought this... really cool synth sounds"), used here for a single-chord pad layer run through heavy delay + reverb + half-time.
+  - A synth plugin ("just bought this... really cool synth sounds"), used here for a single-chord pad layer run through heavy delay + reverb + half-time.
   - No owned equivalent tracked.
   - → [[Sound Selection Guide]] — loner, [i found the best acoustic guitar vst for making samples!? (hidden gem)](https://www.youtube.com/watch?v=bCrmhzATbiM)
 - **GoodHertz Tremolo Control**
@@ -521,7 +528,7 @@ tags: [plugins, wishlist, reference]
   - Owned equivalent covering the same auto-pan mechanic: Panomatic (unowned, see above) or Ableton's stock Auto Pan.
   - → [[Modulation]] — loner, [i found the best acoustic guitar vst for making samples!? (hidden gem)](https://www.youtube.com/watch?v=bCrmhzATbiM)
 - **Output Arcade**
-  - a loop/one-shot playback plugin, used as the source of a vocal hook sample in 2019
+  - A loop/one-shot playback plugin, used as the source of a vocal hook sample in 2019.
   - The producer now prefers Splice or his own recorded vocals for the same role, so treat this as a lower-priority legacy mention rather than a current workflow gap.
   - No owned equivalent tracked.
   - → [[Sound Selection Guide]], [[Prof Jam Trouble Now Sample Chain]] — loner, [how i made the sample that got me a platinum song!?](https://www.youtube.com/watch?v=6aHjhniTOnk)
@@ -534,43 +541,43 @@ tags: [plugins, wishlist, reference]
   - Owned equivalent already covers the same mechanic: [[Doubler2]] / [[MicroShift]], see [[Artificial Double Tracking (ADT)]] for settings — low priority to vet given the owned coverage.
   - → [[Beatles Psych-Rock Sample Chain]], [[Fender Stratocaster]] — loner, [these 1960's production secrets will change the way you make samples!?](https://www.youtube.com/watch?v=Ngz_fZraTP4)
 - **Waves Abbey Road Chambers**
-  - a reverb plugin modeling the Abbey Road Studios echo chambers, chosen specifically because the Beatles/psych-rock reference records were tracked there — used on both the guitar and the vocal in a from-scratch period recreation.
+  - A reverb plugin modeling the Abbey Road Studios echo chambers, chosen specifically because the Beatles/psych-rock reference records were tracked there — used on both the guitar and the vocal in a from-scratch period recreation.
   - Owned equivalent: [[ValhallaVintageVerb]] (1970s Color, chamber-family mode) or [[ValhallaPlate]] — the historical-chamber character itself would be the reason to vet this directly.
   - → [[Reverb]], [[Beatles Psych-Rock Sample Chain]] — loner, [these 1960's production secrets will change the way you make samples!?](https://www.youtube.com/watch?v=Ngz_fZraTP4)
 - **Arturia tape delay (exact product unconfirmed — likely the Delay TAPE-201 emulation within Arturia's FX Collection)**
-  - a tape-echo-style delay placed after the reverb stage on a vintage guitar chain, ahead of a compressor.
+  - A tape-echo-style delay placed after the reverb stage on a vintage guitar chain, ahead of a compressor.
   - Owned equivalent: [[EchoBoy]] or [[Kramer Tape]] feeding [[Echo]].
   - → [[Delay]], [[Beatles Psych-Rock Sample Chain]] — loner, [these 1960's production secrets will change the way you make samples!?](https://www.youtube.com/watch?v=Ngz_fZraTP4)
 - **Waves King's Microphones**
-  - a vintage-microphone-emulation plugin, used explicitly to compensate for period mic quality ("the microphones weren't of the quality that they are today") rather than for character alone.
+  - A vintage-microphone-emulation plugin, used explicitly to compensate for period mic quality ("the microphones weren't of the quality that they are today") rather than for character alone.
   - "King George V" model, 3rd preset, applied to guitar
   - Also named (unconfirmed spelling, "King's Microphone") on a separate piano/vocal breakdown from the same channel as part of a repeatable "go-to piano chain" and a vintage-vocal-sample finishing touch — three independent uses across different sessions from this channel.
   - No owned direct equivalent; closest is driving [[UAD Century Tube Channel Strip]] / [[UAD Neve 1073]] ahead of an EQ roll-off.
   - → [[Sound Selection Guide]], [[Beatles Psych-Rock Sample Chain]] — loner, [these 1960's production secrets will change the way you make samples!?](https://www.youtube.com/watch?v=Ngz_fZraTP4) & [instantly make your melodies sound like vintage samples with this secret trick!?](https://www.youtube.com/watch?v=amvSl5ACFeo) & [these 1970's soul secrets will change how you make melodies!?](https://www.youtube.com/watch?v=oRLzsshf6yg)
 - **Waves CLA-76**
-  - a 1176-style FET compressor, run heavy on a Höfner-violin-bass replica for a from-scratch psych-rock recreation, alongside the guitar's own processing.
+  - A 1176-style FET compressor, run heavy on a Höfner-violin-bass replica for a from-scratch psych-rock recreation, alongside the guitar's own processing.
   - Owned equivalents already cover the same 1176 character: [[UAD UA 1176LN]] / [[UAD Tube-Tech CL 1B mkII]] — low priority to vet given the owned coverage.
   - → [[Compression]], [[Hofner B-Bass H-Series]], [[Beatles Psych-Rock Sample Chain]] — loner, [these 1960's production secrets will change the way you make samples!?](https://www.youtube.com/watch?v=Ngz_fZraTP4)
 - **IK Multimedia MODO Bass**
   - (heard/captioned as "Moto Bass" — near-certain auto-caption garble of MODO Bass) — a physically-modeled bass instrument plugin, used to recreate a Höfner 500/1 "violin bass" (finger-picking play style, muted 100%) since a hardware Höfner wasn't tracked live for this build.
   - Nate owns the real instrument this is standing in for: [[Hofner B-Bass H-Series]] — low priority to vet given the owned real-instrument coverage, though MODO Bass's play-style/articulation modeling (finger-pick, mute amount) is a genuine capability gap vs. a sampled bass library.
   - → [[Sound Selection Guide]], [[Beatles Psych-Rock Sample Chain]] — loner, [these 1960's production secrets will change the way you make samples!?](https://www.youtube.com/watch?v=Ngz_fZraTP4)
-  - **Reuse — a muted, finger-plucked bass patch run through AmpliTube's "underwater" preset for a chill/ambient Frank Ocean-style beat, the amp-sim preset itself supplying the bass's reverb character.**
+  - **Reuse — a muted, finger-plucked bass patch run through AmpliTube's "underwater" preset for a chill/ambient Frank Ocean-style beat, the amp-sim preset itself supplying the bass's reverb character.**.
     - → [[Sound Selection Guide]], [[Bass Design]], [[Frank Ocean Chill Ambient Chain]]
-    - — loner, [how to make chill ambient beats for frank ocean (sad/melodic chord technique)](https://www.youtube.com/watch?v=whI75NJcom8)
+    - *Source:* loner, [how to make chill ambient beats for frank ocean (sad/melodic chord technique)](https://www.youtube.com/watch?v=whI75NJcom8)
 - **"Passion Flutes" Kontakt bank (Orange Tree Samples)**
-  - a concert-flute sample library for owned [[Kontakt 7]], sourced after researching Jethro Tull's flute-led psych-rock sound specifically.
+  - A concert-flute sample library for owned [[Kontakt 7]], sourced after researching Jethro Tull's flute-led psych-rock sound specifically.
   - No flute source currently owned/tracked on [[Sound Selection Guide]].
   - → [[Kontakt 7]], [[Beatles Psych-Rock Sample Chain]] — loner, [these 1960's production secrets will change the way you make samples!?](https://www.youtube.com/watch?v=Ngz_fZraTP4)
 - **AudioThing Speakers**
   - (heard/captioned simply as "Speakers") — a microphone/speaker-simulation plugin used as a finishing vintage-color stage on a vocal, alongside reverb and compression.
   - No owned direct equivalent for a dedicated mic/speaker-emulation stage.
   - → [[Sound Selection Guide]], [[Beatles Psych-Rock Sample Chain]] — loner, [these 1960's production secrets will change the way you make samples!?](https://www.youtube.com/watch?v=Ngz_fZraTP4)
-  - **Second confirmed use, name resolved ("Speakers from Audio Thing"):**
-    - a mid-chain vintage-color stage on a doubled electric-piano layer, described directly: "this basically allows you to run your sounds through different emulations — so like a radio, certain microphones, pretend like it's in a bathroom, stuff like this." Positioned between [[ValhallaVintageVerb]] and a tape/detune plugin ("Reels") in a 5-stage chain.
+  - **Second confirmed use, name resolved ("Speakers from Audio Thing"):**.
+    - A mid-chain vintage-color stage on a doubled electric-piano layer, described directly: "this basically allows you to run your sounds through different emulations — so like a radio, certain microphones, pretend like it's in a bathroom, stuff like this." Positioned between [[ValhallaVintageVerb]] and a tape/detune plugin ("Reels") in a 5-stage chain.
     - → [[Sound Selection Guide]], [[Future-Style Vintage Sample Chain]] — loner, [this is how frank dukes & cubeatz make vintage samples in 2022!?](https://www.youtube.com/watch?v=Nak-TAIPQ-c)
 - **Embertone Joshua Bell violin**
-  - a realistic solo-violin sample library, "lots of different articulations and different versions of it." Its **harmonic** articulation preset was chosen specifically because it reads closer to a flute than a violin (soft, airy, minimal attack) for a simple, back-sitting melodic topline, closed out with a short reverb.
+  - A realistic solo-violin sample library, "lots of different articulations and different versions of it." Its **harmonic** articulation preset was chosen specifically because it reads closer to a flute than a violin (soft, airy, minimal attack) for a simple, back-sitting melodic topline, closed out with a short reverb.
   - No owned solo-violin/strings source currently tracked.
   - → [[Sound Selection Guide]], [[Melody Writing]], [[Future-Style Vintage Sample Chain]] — loner, [this is how frank dukes & cubeatz make vintage samples in 2022!?](https://www.youtube.com/watch?v=Nak-TAIPQ-c)
 
@@ -582,53 +589,53 @@ tags: [plugins, wishlist, reference]
   - An amp sim run on a Kontakt "Evolution Strawberry" guitar-hit sample specifically for a washed-out, degraded texture (a key element of a Webster Lewis "Open Up Your Eyes" sample flip).
   - Owned equivalent for the same amp-sim role: [[Guitar Rig 7 FX]] (also unowned/demo-only, see its own entry above — either would need purchasing for a confirmed owned amp-sim path).
   - → [[Kontakt 7]], [[Guitar Rig 7 FX]] — loner, [the secrets behind sza's 'sos' production!?](https://www.youtube.com/watch?v=qbkFwpExtVQ)
-  - **Second confirmed use, same bank, different preset/role:**
+  - **Second confirmed use, same bank, different preset/role:**.
     - Evolution Strawberry's own "wire" preset used directly as a guitar counter-melody source (not a hit sample run through a separate amp sim) on a placed sample — the bank itself is now confirmed to supply playable melodic guitar tones, not just percussive one-shots.
     - → [[Kontakt 7]], [[Sound Selection Guide]], [[Afro Sample Chain]] — loner, [how i made the sample that got a 1 million stream placement (it's easier than you think!?)](https://www.youtube.com/watch?v=atjGOpxBzag)
 - **Bias FX (Positive Grid)**
-  - a guitar-amp-sim plugin, used for its "between us" preset as the opening stage of a 5-device counter-melody guitar chain (amp → EQ → chorus ×2 → ping-pong delay → room reverb) on a placed sample.
+  - A guitar-amp-sim plugin, used for its "between us" preset as the opening stage of a 5-device counter-melody guitar chain (amp → EQ → chorus ×2 → ping-pong delay → room reverb) on a placed sample.
   - Same amp-sim role already tracked twice above (Guitar Rig 7 FX / AmpliTube) — no owned amp sim confirmed yet; either existing candidate would cover this role too.
   - → [[Kontakt 7]], [[Guitar Rig 7 FX]], [[Sound Selection Guide]], [[Afro Sample Chain]] — loner, [how i made the sample that got a 1 million stream placement (it's easier than you think!?)](https://www.youtube.com/watch?v=atjGOpxBzag)
-  - **Third confirmed use — the opening stage of a much deeper 9-device guitar chain**
+  - **Third confirmed use — the opening stage of a much deeper 9-device guitar chain**.
     - (this time no named preset) on a 6/8 "smooth/sexy R&B" build: amp → reverb → chorus → EQ → [[TAL-Chorus-LX]] "Juno chorus" → [[Compressor]]
-    - → [[Kramer Tape]] "Reels" (hiss up)
+    - → [[Kramer Tape]] "Reels" (hiss up).
       - → [[Kickstart 2]] (pulled back) → reverb, heavy/final. A third independent confirmation this is loner's default amp-sim reach, not a one-off. → [[Kontakt 7]], [[Smooth R&B 6-8 Chain]] — loner, [making a smooth/sexy rnb beat in 6/8 time signature](https://www.youtube.com/watch?v=mMZaktspUAA)
 - **Spitfire Studio Strings**
-  - Orchestral string library, run in the DEMO (~15-minute session limit) specifically because that's enough runway to lay one pattern and bounce it to audio before the demo cuts off
+  - Orchestral string library, run in the DEMO (~15-minute session limit) specifically because that's enough runway to lay one pattern and bounce it to audio before the demo cuts off.
   - Violins chosen from several available articulations for a hook-section string layer on a 6/8 R&B beat.
   - No owned string library with this specific articulation depth tracked (see [[Kontakt 7]] factory strings / 8Dio as the nearest owned/wishlisted alternatives elsewhere on this page).
   - → [[Sound Selection Guide]], [[Smooth R&B 6-8 Chain]] — loner, [making a smooth/sexy rnb beat in 6/8 time signature](https://www.youtube.com/watch?v=mMZaktspUAA)
 - **"SSS Vintage Upright" piano plugin (name as heard in captions, vendor unconfirmed — possibly XLN Audio's Addictive Keys "Vintage Upright" instrument, since Addictive Drums was already the drum source in the same session/vendor)**
-  - a vintage/warm upright piano tone reached for specifically for its character, then compensated with a compressor (brings the level back up) and an EQ cut on the low end (source runs boomy) — recreating a Marvin Gaye "Ain't No Mountain High Enough"-style chord bed.
+  - A vintage/warm upright piano tone reached for specifically for its character, then compensated with a compressor (brings the level back up) and an EQ cut on the low end (source runs boomy) — recreating a Marvin Gaye "Ain't No Mountain High Enough"-style chord bed.
   - No owned vintage-upright-specific piano instrument tracked.
   - → [[Sound Selection Guide]], [[EQ]], [[Compression]] — loner, [these 1970's soul secrets will change how you make melodies!?](https://www.youtube.com/watch?v=oRLzsshf6yg)
-  - **Second confirmed use, same exact name ("SSS Vintage Upright"):**
-    - Doubling an electric-piano chord part an octave up, chosen again explicitly for its imperfect/old character ("it doesn't sound too perfect, it has some imperfections, it sounds really old and vintage"), velocities pulled down, pushed toward mono, panned right
+  - **Second confirmed use, same exact name ("SSS Vintage Upright"):**.
+    - Doubling an electric-piano chord part an octave up, chosen again explicitly for its imperfect/old character ("it doesn't sound too perfect, it has some imperfections, it sounds really old and vintage"), velocities pulled down, pushed toward mono, panned right.
     - Into a room-reverb → speaker-sim → tape → EQ → delay chain.
     - Confirms this is a repeat go-to, not a one-off.
     - → [[Sound Selection Guide]], [[Width and Stereo]], [[Future-Style Vintage Sample Chain]] — loner, [this is how frank dukes & cubeatz make vintage samples in 2022!?](https://www.youtube.com/watch?v=Nak-TAIPQ-c)
 - **A vintage-character mic-emulation plugin (name captioned "King's Microphone" — auto-caption garble, vendor/exact name unconfirmed, flag before vetting)**
   - Run on Splice-sourced soul vocal samples specifically for "a bit more of a vintage sound," the only processing added to otherwise-unprocessed vocal one-shots.
   - → [[Vocal Mic Technique]], [[Sound Selection Guide]] — loner, [these 1970's soul secrets will change how you make melodies!?](https://www.youtube.com/watch?v=oRLzsshf6yg)
-  - **New use case, name resolved:**
+  - **New use case, name resolved:**.
     - The real product is near-certainly **Waves King's Microphones** — used as the first stage of a named "go-to piano chain" (this plugin → a Waves EQ cutting low/boosting high → a second Waves EQ → a short, light reverb), not just a vocal-flavoring pass.
     - No owned equivalent tracked for mic-character emulation specifically.
     - → [[Sound Selection Guide]], [[Sampling and Sound Selection]] — loner, [instantly make your melodies sound like vintage samples with this secret trick!?](https://www.youtube.com/watch?v=amvSl5ACFeo)
-  - **Fifth confirmed use, same "go-to piano chain" pattern:**
-    - King's Microphones → a Waves EQ (a "snare" preset auditioned by ear, brings out high end for vintage character) → a second EQ (cut low, boost high) on a Kendrick Lamar-inspired piano bed
+  - **Fifth confirmed use, same "go-to piano chain" pattern:**.
+    - King's Microphones → a Waves EQ (a "snare" preset auditioned by ear, brings out high end for vintage character) → a second EQ (cut low, boost high) on a Kendrick Lamar-inspired piano bed.
     - An almost exact repeat of the "go-to piano chain" logged above, four videos deep now on this channel.
     - → [[Sound Selection Guide]], [[EQ]], [[Kendrick Lamar Soul Sample Chain]] — loner, [how to make the most realistic vintage soul samples for kendrick lamar!?](https://www.youtube.com/watch?v=oMbeATqXOww)
-  - **Third use case:**
+  - **Third use case:**.
     - Stage 3 of a 4-stage vintage vocal chain (**Little AlterBoy → reverb → King's Microphone → EQ**) on a Webster Lewis "Open Up Your Eyes" sample-flip's vocals, again reached for specifically to add a "more vintage sound"
     - Consistent with both prior uses (a vocal-flavoring pass, and a piano-chain mic-character stage).
     - → [[Little AlterBoy]], [[Sampling and Sound Selection]] — loner, [the secrets behind sza's 'sos' production!?](https://www.youtube.com/watch?v=qbkFwpExtVQ)
 - **Synth Diaries Volume 1 (loner, sponsor-plugged one-shot kit)**
-  - a synth-focused one-shot library (300 one-shots, 100 accents/phrases, 32 perc loops/textures, a bonus Portal preset kit) supplying most of the pluck/brass/accent/texture sounds demonstrated across a Dez Wright breakdown — a free version exists alongside the paid full kit.
-  - Sponsor-plug caveat applies (same as other loner sample-kit mentions on this page)
+  - A synth-focused one-shot library (300 one-shots, 100 accents/phrases, 32 perc loops/textures, a bonus Portal preset kit) supplying most of the pluck/brass/accent/texture sounds demonstrated across a Dez Wright breakdown — a free version exists alongside the paid full kit.
+  - Sponsor-plug caveat applies (same as other loner sample-kit mentions on this page).
   - The individual techniques (semitone-dissonant plucks, one-chord-inversion brass beds, small accent layers for perceived depth) are real and reusable regardless of whether the specific kit is bought — owned Sampler/Simpler covers the playback mechanism for any equivalent one-shot library.
   - → [[Sound Selection Guide]], [[Melody Writing]] — loner, [dez wright's synth secrets will elevate your melodies!?](https://www.youtube.com/watch?v=_8vOz54DTiY)
 - **An unidentified "free sampler" with a built-in per-one-shot delay + pitch-shift (name not given)**
-  - Loner calls it "the free sampler" without confirming the vendor/name on screen
+  - Loner calls it "the free sampler" without confirming the vendor/name on screen.
   - The feature worth vetting if identified is a delay effect that's baked into one-shot playback with its own pitch-shift on the repeats, which owned [[Simpler]]/[[Sampler]] don't offer natively.
   - → [[Delay]] — loner, [these sampling secrets will instantly elevate your beats!?](https://www.youtube.com/watch?v=_97dAWKhLv0)
 - **A free ukulele instrument (name not given)**
@@ -636,105 +643,110 @@ tags: [plugins, wishlist, reference]
   - Free/unknown vendor, low-effort to identify and grab once named — no ukulele/mandolin source currently owned or tracked.
   - → [[Sound Selection Guide]] — loner, [the secrets behind Travis Scott's 'UTOPIA' production!?](https://www.youtube.com/watch?v=9vHZnAAegfw)
 - **A harmonizer (name/vendor not given)**
-  - One stage of *UTOPIA*'s SIRENS/HYENA guitar-melody chain (compressor → guitar amp → **harmonizer** → half-time → EQ)
+  - One stage of *UTOPIA*'s SIRENS/HYENA guitar-melody chain (compressor → guitar amp → **harmonizer** → half-time → EQ).
   - No owned equivalent tracked specifically as a "harmonizer" (closest owned pitch-shift tools are [[Shifter]] / [[Pitch Loop 89]] / [[Little AlterBoy]] — none confirmed to cover true multi-voice harmonization from a single input).
   - Flagged for identification before vetting further.
   - → [[Saturation and Distortion]] — loner, [the secrets behind Travis Scott's 'UTOPIA' production!?](https://www.youtube.com/watch?v=9vHZnAAegfw)
 - **Audimee (sponsor-plugged AI vocal/instrument-conversion plugin)**
-  - Used three different ways in one video: (1) run a vocal one-shot through it selecting two different voice models plus its pitch-editor to alter the melody on one, faking an "authentic group" vocal sound from a single source take
-  - (2) drag a clicked-in piano melody into it and select a flute preset — full instrument-timbre transfer, not just a vocal effect
+  - Used three different ways in one video: (1) run a vocal one-shot through it selecting two different voice models plus its pitch-editor to alter the melody on one, faking an "authentic group" vocal sound from a single source take.
+  - (2) drag a clicked-in piano melody into it and select a flute preset — full instrument-timbre transfer, not just a vocal effect.
   - (3) same instrument-transfer move on a clicked-in guitar melody, converted to sax.
   - Closest owned tool ([[Little AlterBoy]]) covers pitch/formant shifting but not voice-model conversion or cross-instrument timbre transfer — no owned equivalent for the instrument-transfer use case specifically.
   - → [[Sound Selection Guide]], [[Sampling and Sound Selection]], [[Layering and Stacking]], [[Rap Vocal Production]] — loner, [the secrets behind DJ Mustard's ICONIC beats!?](https://www.youtube.com/watch?v=bID1-whdYB0)
 - **Arturia Analog Lab**
-  - a preset-browser/multi-instrument front end, used three times now for three different jobs: (1) "Cage Beast" preset for an aggressive outro synth bass ([[Sound Selection Guide]], Mike Dean/*Rodeo* breakdown), (2) browsing sound-effects preset banks specifically for **deliberately weird/"skip-past" texture presets**, standing in for the glitchy character of a real modular synth rig, and (3) the "Technicolor" preset bank for a pad part
+  - A preset-browser/multi-instrument front end, used three times now for three different jobs: (1) "Cage Beast" preset for an aggressive outro synth bass ([[Sound Selection Guide]], Mike Dean/*Rodeo* breakdown), (2) browsing sound-effects preset banks specifically for **deliberately weird/"skip-past" texture presets**, standing in for the glitchy character of a real modular synth rig, and (3) the "Technicolor" preset bank for a pad part.
   - Notably the single VST used across an entire 10-sound/no-VST-instruments constraint-challenge week, spent deliberately on this bank. → [[Ear Candy and Hiding Synths]], [[Sound Selection Guide]]
   - Loner, [the secrets behind Mk.gee's HYPNOTIC production!?](https://www.youtube.com/watch?v=969p5Q4JSZU) & [mike dean's secret 'astroworld' synth techniques!?](https://www.youtube.com/watch?v=2bJGXDlSFdY) & [i made beats WITHOUT VSTs for an entire week!?](https://www.youtube.com/watch?v=gZMSr8CjqOc).
-  - Fourth reuse: the **Technicolor** bank again, this time for glitchy "reflection"-style synth textures directly lifted from a *different producer's* livestream breakdown (Dahi's *Used* breakdown, on SZA's *SOS*) and pitched down an octave after chopping
+  - Fourth reuse: the **Technicolor** bank again, this time for glitchy "reflection"-style synth textures directly lifted from a *different producer's* livestream breakdown (Dahi's *Used* breakdown, on SZA's *SOS*) and pitched down an octave after chopping.
   - See [[Dahi - SZA Used Beat Breakdown]] — loner, [the secrets behind sza's 'sos' production!?](https://www.youtube.com/watch?v=qbkFwpExtVQ).
-  - Fifth reuse: the **Impulse bank, credited on-screen to "Louis and XY" (Louis of Loophole) — "definitely my favorite Analog Lab bank right now"**
+  - Fifth reuse: the **Impulse bank, credited on-screen to "Louis and XY" (Louis of Loophole) — "definitely my favorite Analog Lab bank right now"**.
   - Used for a minimal glittery high-end texture (just the last three notes of a chord progression), a second confirmed use of this specific Louis-of-Loophole Impulse bank after the earlier "dirty lead" mirror-arpeggio video below.
   - Chain: heavy reverb (low end cut from the return) → [[Ghz Loh1 3]] high-cut. → [[Ghz Loh1 3]], [[Sound Selection Guide]] — loner, [we made a crazy r&b trapsoul song!? (making a beat from scratch around an acapella)](https://www.youtube.com/watch?v=39aHjEJ5-FU).
-  - Sixth reuse: the **Aperture** bank, twice in one build
-  - The **"Pluck Heaven"** preset ("a mix of a pluck and a pad") for a strummed chord-doubling layer, and an unnamed Aperture perc loop for texture
+  - Sixth reuse: the **Aperture** bank, twice in one build.
+  - The **"Pluck Heaven"** preset ("a mix of a pluck and a pad") for a strummed chord-doubling layer, and an unnamed Aperture perc loop for texture.
   - See [[Brent Faiyaz Ambient Synth Chain]]. → [[Sound Selection Guide]]
   - Loner, [how to make ambient synth beats for brent faiyaz (r&b music theory trick!?)](https://www.youtube.com/watch?v=ugup5iVzGYY).
-  - Seventh reuse: the **Solina engine (captioned "Selena"/"Celina" — likely Arturia's Solina V string-ensemble emulation, medium confidence)**, used twice in one build
-  - a dark minor-chord string pad (see [[Rap Subgenres]] Drill section for the voicing trick) and, later, an "air string" preset reusing the exact same chords for a half-timed hook layer. → [[Sound Selection Guide]], [[Rap Subgenres]], [[Genre Drum Patterns]]
+  - Seventh reuse: the **Solina engine (captioned "Selena"/"Celina" — likely Arturia's Solina V string-ensemble emulation, medium confidence)**, used twice in one build.
+  - A dark minor-chord string pad (see [[Rap Subgenres]] Drill section for the voicing trick) and, later, an "air string" preset reusing the exact same chords for a half-timed hook layer. → [[Sound Selection Guide]], [[Rap Subgenres]], [[Genre Drum Patterns]]
   - Loner, [how to make hard drill beats with synths from scratch (headie one, drake etc.)](https://www.youtube.com/watch?v=rcJ-j6X9bAU).
   - Eighth reuse: a combined **shaker + bowl preset**, found by clicking through presets by ear until one had "a really cool cool sound, a cool texture"
-  - a percussion/texture-layer job rather than a melodic one, on a bouncy/melodic Playboi Carti/Lil Keed-style sample flip. → [[Sound Selection Guide]], [[Jetsonmade Bouncy Melodic Sample Chain]]
+  - A percussion/texture-layer job rather than a melodic one, on a bouncy/melodic Playboi Carti/Lil Keed-style sample flip. → [[Sound Selection Guide]], [[Jetsonmade Bouncy Melodic Sample Chain]]
   - Loner, [how jetsonmade makes bouncy/melodic beats for playboi carti & lil keed (from scratch)](https://www.youtube.com/watch?v=OQZbvASWIQE).
   - Ninth reuse: a **triangle-wave lead patch**, cutoff brought down specifically because the raw patch "had way too many high frequencies" — a darkened, "very classic R&B" lead tone over a from-scratch '90s chord bed.
   - → [[Sound Selection Guide]], [[LEAD Slot]], [[Bryson Tiller Fake-Sample Chord Bed Chain]] — loner, [how to make smooth rnb beats for bryson tiller from scratch (no samples)](https://www.youtube.com/watch?v=ZMB_sqF_Y3Q)
-  - **Reuse — a "warm keys" Analog Lab preset, layered on top of an already-processed piano chord bed purely to add depth.**
+  - **Reuse — a "warm keys" Analog Lab preset, layered on top of an already-processed piano chord bed purely to add depth.**.
     - On a from-scratch '90s R&B sample: after the main chord chain (EQ → plate reverb → clean chorus), a "warm keys" layer is stacked over the same chords, described only as adding "a bit more depth" — no further chain detail given.
     - → [[Little Plate]], [[Chorus-Ensemble]], [[Sound Selection Guide]], [[90s R&B Sample Chain]] — loner, [how to make your own 90's rnb samples](https://www.youtube.com/watch?v=PQjIBDgJehQ)
-  - **New use case:**
+  - **New use case:**.
     - The Impulse bank's "dirty lead" preset, played arpeggiated with the SAME notes as an accompanying piano's chords but run in the opposite (descending) direction — a mirror-image arpeggiation move credited on screen to Louis of Loophole.
     - Processed through a crush → EQ → two-layered-delay chain (see [[Cassette]] / [[ValhallaDelay]]).
     - → [[Sound Selection Guide]], [[Sampling and Sound Selection]] — loner, [instantly make your melodies sound like vintage samples with this secret trick!?](https://www.youtube.com/watch?v=amvSl5ACFeo)
   - **Fifth reuse:**
     - "Layers Volume 2" preset bank, "Marathon Not Sprint" preset, plus a second Analog Lab pad preset layered on top — the sound source for a dark, hard finale sample in a community-stem flip video.
     - → [[Sound Selection Guide]] — loner, [turning your melodies into crazy full samples!?](https://www.youtube.com/watch?v=M8saMeKUdTE)
-  - **Sixth reuse: "Providence" bank, "Selena" preset**
-    - a dark, unusual-sounding texture ("sounds a bit mad" completely dry) picked specifically for its raw character, then flipped into a dark-synth-trap main pad via reverb + half-time 1/8 delay + low-end EQ cut + a triple-role Shaper stack (volume/filter/width — see [[Shaper]]).
+  - **Sixth reuse: "Providence" bank, "Selena" preset**.
+    - A dark, unusual-sounding texture ("sounds a bit mad" completely dry) picked specifically for its raw character, then flipped into a dark-synth-trap main pad via reverb + half-time 1/8 delay + low-end EQ cut + a triple-role Shaper stack (volume/filter/width — see [[Shaper]]).
     - Layered under a SECOND Analog Lab pad, the **"Lost" preset from the "Loophole" bank** (Louis of Loophole — same credited source as the Impulse bank above), release brought up and filter brought down slightly from its default, added specifically to cover the low end the first pad's texture doesn't reach.
     - → [[Sound Selection Guide]], [[Shaper]], [[Southside Dark Synth Trap Chain]] — loner, [how southside makes dark synth trap beats for future from scratch (dark melody music theory)](https://www.youtube.com/watch?v=TVjyuF5-xUo)
   - **Sixth reuse:**
-    - The SOLE instrument loaded for an entire 10-minute speed-challenge beat (no preset named — fast, low-detail pass)
+    - The SOLE instrument loaded for an entire 10-minute speed-challenge beat (no preset named — fast, low-detail pass).
     - Melody, counter-melody, and bass all built from this one instrument under a hard time constraint, similar to the earlier "single VST for a whole constraint-challenge week" reuse above but compressed into one video instead of a week.
     - → [[Melody Writing]] — loner, [i made a crazy beat for futures next album in 10 minutes!? (insane reversed melody)](https://www.youtube.com/watch?v=A65eldijUX4)
-  - **Sixth/seventh reuse, back on the Impulse bank:**
-    - a "chiclets" preset and a "the Machinist"/"Dying" preset (exact name unconfirmed) as two separate synth counter-melody layers on a Kendrick Lamar-inspired build — processed through [[ValhallaDelay]]
+  - **Sixth/seventh reuse, back on the Impulse bank:**.
+    - A "chiclets" preset and a "the Machinist"/"Dying" preset (exact name unconfirmed) as two separate synth counter-melody layers on a Kendrick Lamar-inspired build — processed through [[ValhallaDelay]]
     - → [[Decapitator]] on one layer, and EQ → short heavy reverb → delay → shaper on the other. → [[Sound Selection Guide]], [[ValhallaDelay]], [[Decapitator]], [[Kendrick Lamar Soul Sample Chain]] — loner, [how to make the most realistic vintage soul samples for kendrick lamar!?](https://www.youtube.com/watch?v=oMbeATqXOww)
   - **Eighth/ninth reuse:**
-    - a plain piano preset, playing the same chord progression as a doubling nylon-guitar layer; and the Prophet model's "Bass Bass" preset for a late-arrangement synth bass entrance.
+    - A plain piano preset, playing the same chord progression as a doubling nylon-guitar layer; and the Prophet model's "Bass Bass" preset for a late-arrangement synth bass entrance.
     - → [[Sound Selection Guide]], [[Bass Design]], [[Prof Jam Trouble Now Sample Chain]] — loner, [how i made the sample that got me a platinum song!?](https://www.youtube.com/watch?v=6aHjhniTOnk)
-  - **Tenth reuse — three named "Layers" bank presets in one build:**
+  - **Tenth reuse — three named "Layers" bank presets in one build:**.
     - "Burning Desire" (Layers Volume 2, an airy ambient synth pad, later swapped mid-build to "Night Sky" for a more Post Malone-ish character), a plucked bass sound (Layers Volume 2) used only to fill gaps between chords, and "Pray for Love" (Layers Volume 1) for a dark, deep synth bass under a piano breakdown, sidechained with ShaperBox.
     - Confirms Layers Volume 1 alongside the already-tracked Volume 2.
     - → [[Sound Selection Guide]], [[Bass Design]] — loner, [making a billboard number 1 pop beat for post malone's next album from scratch!?](https://www.youtube.com/watch?v=WX_IB6K-xIo)
-  - **Eleventh reuse (heard/captioned "Leia's Volume 2" — same auto-caption garble family as prior "L volume 3"/"Les volume 3" mentions):**
-    - a single one-shot accent hit landed on the bass note's downbeat, then half-timed so it sits lower/less busy in the mix.
+  - **Eleventh reuse (heard/captioned "Leia's Volume 2" — same auto-caption garble family as prior "L volume 3"/"Les volume 3" mentions):**.
+    - A single one-shot accent hit landed on the bass note's downbeat, then half-timed so it sits lower/less busy in the mix.
     - → [[Rhythm and Groove]], [[Sound Selection Guide]], [[Future-Style Vintage Sample Chain]] — loner, [this is how frank dukes & cubeatz make vintage samples in 2022!?](https://www.youtube.com/watch?v=Nak-TAIPQ-c)
-  - **Twelfth reuse — "softy lead," Layers bank, for a super simple counter-melody on a 2000s R&B piano sample.**
-    - Chain: EQ (low cut)
+  - **Twelfth reuse — "softy lead," Layers bank, for a super simple counter-melody on a 2000s R&B piano sample.**.
+    - Chain: EQ (low cut).
     - → [[Cassette]] "Crushed" preset → light reverb. → [[Sound Selection Guide]], [[Cassette]], [[2000s R&B Piano Sample Chain]] — loner, [how to make a 2000's r&b sample & flip it into a beat for tory lanez/bryson tiller](https://www.youtube.com/watch?v=sPqBmZLaDM4)
 - **Arturia Piano V2**
-  - a piano-instrument VST (part of Arturia's V Collection, distinct from the already-tracked Analog Lab multi-instrument front end) used for a bridge/breakdown section on a pop beat, chords copied in from the main synth pad and the region manually "strummed" by hand for a played feel.
+  - A piano-instrument VST (part of Arturia's V Collection, distinct from the already-tracked Analog Lab multi-instrument front end) used for a bridge/breakdown section on a pop beat, chords copied in from the main synth pad and the region manually "strummed" by hand for a played feel.
   - No owned Arturia acoustic-piano source tracked — closest owned equivalents are [[Keyscape]] (the default piano lane on [[1 Acoustic Piano Track]]) or [[Kontakt 7]] libraries.
   - → [[Sound Selection Guide]], [[Arrangement and Song Form]], [[1 Acoustic Piano Track]] — loner, [making a billboard number 1 pop beat for post malone's next album from scratch!?](https://www.youtube.com/watch?v=WX_IB6K-xIo)
 - **Spitfire Audio Augmented Strings**
   - Layered two presets ("Space Granules" + a second, different preset) for a string texture on a vintage-sample-style flip.
   - No owned granular/augmented string instrument tracked. → [[Sound Selection Guide]] — loner, [instantly make your melodies sound like vintage samples with this secret trick!?](https://www.youtube.com/watch?v=amvSl5ACFeo).
-  - Third reuse, in a dedicated tool-demo video (named on-screen as "Arturia's V Collection 9" but this is the same Spitfire instrument): "Soft" preset for the base chord progression with a harmonic-minor diminished ending chord, plus a second instance's "City of Demons" pad preset (LFO-modulated filter cutoff — see [[Modulation]]), the "Impetuous" plucky-violin preset for a triplet-requantized bounce line (see [[Rhythm and Groove]]), and its own morph/macro/textures/arpeggiator feature set given a fuller rundown than prior mentions.
+  - Third reuse, in a dedicated tool-demo video (named on-screen as "Arturia's V Collection 9", but the same Spitfire instrument).
+  - Presets used:
+    - "Soft" for the base chord progression, with a harmonic-minor diminished ending chord.
+    - A second instance's "City of Demons" pad (LFO-modulated filter cutoff; see [[Modulation]]).
+    - "Impetuous" plucky violin for a triplet-requantized bounce line (see [[Rhythm and Groove]]).
+  - Its morph/macro/textures/arpeggiator feature set gets a fuller rundown than prior mentions.
   - → [[Modulation]], [[Rhythm and Groove]], [[Chord Progressions]], [[Sound Selection Guide]] — loner, [is this the best new vst for adding vocals to your melodies!?](https://www.youtube.com/watch?v=uQyDT0NEfTE)
-  - **Second reuse — three separate presets across one video: "Del Mar" for a chord bed under a vocal, "Impetuous" (a violin-type sound) for a melody, and a third pass for a counter-melody/texture layer.**
+  - **Second reuse — three separate presets across one video: "Del Mar" for a chord bed under a vocal, "Impetuous" (a violin-type sound) for a melody, and a third pass for a counter-melody/texture layer.**.
     - → [[Sound Selection Guide]], [[Melody Writing]]
-    - — loner, [turning your melodies into crazy full samples!?](https://www.youtube.com/watch?v=M8saMeKUdTE)
+    - *Source:* loner, [turning your melodies into crazy full samples!?](https://www.youtube.com/watch?v=M8saMeKUdTE)
 - **Spitfire Audio Augmented Voices**
   - Augmented Strings' voices-specific sibling instrument, layered on top of a piano part copying its chords, for a texture/pad role rather than an actual vocal sample.
   - No owned equivalent tracked. → [[Sound Selection Guide]], [[Layering and Stacking]] — loner, [turning your melodies into crazy full samples!?](https://www.youtube.com/watch?v=M8saMeKUdTE).
-  - Third reuse, this time as an ACTUAL vocal-sample substitute (the video's explicit premise): a "real choirs" preset for a big, realistic topline melody, pulsed via [[Shaper]] (owned ShaperBox-equivalent, filter preset "Half")
-  - a separate layered textural companion sound used as an accent, run through an unconfirmed "Eternity" delay for a detuned/distorted character (see below)
+  - Third reuse, this time as an ACTUAL vocal-sample substitute (the video's explicit premise): a "real choirs" preset for a big, realistic topline melody, pulsed via [[Shaper]] (owned ShaperBox-equivalent, filter preset "Half").
+  - A separate layered textural companion sound used as an accent, run through an unconfirmed "Eternity" delay for a detuned/distorted character (see below).
   - And a Lead-section preset for a counter-melody finished with a long, high-feedback ping-pong [[Delay]].
   - → [[Shaper]], [[Delay]], [[Sound Selection Guide]] — loner, [is this the best new vst for adding vocals to your melodies!?](https://www.youtube.com/watch?v=uQyDT0NEfTE)
 - **AAS Lounge Lizard EP-3**
   - Electric-piano VST, layered under a strings chord bed copying the same chords with a few extra notes added.
   - No owned electric-piano VST equivalent tracked.
   - → [[Sound Selection Guide]], [[Layering and Stacking]] — loner, [turning your melodies into crazy full samples!?](https://www.youtube.com/watch?v=M8saMeKUdTE)
-  - **Reuse — the very first factory preset, completely unedited, as the entire chord source for a chill/ambient Frank Ocean-style beat.**
+  - **Reuse — the very first factory preset, completely unedited, as the entire chord source for a chill/ambient Frank Ocean-style beat.**.
     - "I literally opened up Lounge Lizard, this is the very first preset, I didn't change anything, I just went straight in and laid down the chords."
     - → [[Sound Selection Guide]], [[Chord Progressions]], [[Frank Ocean Chill Ambient Chain]] — loner, [how to make chill ambient beats for frank ocean (sad/melodic chord technique)](https://www.youtube.com/watch?v=whI75NJcom8)
-  - **Reuse — layered under a piano (not a strings bed this time) for a gospel/choir sample's Rhodes part.**
+  - **Reuse — layered under a piano (not a strings bed this time) for a gospel/choir sample's Rhodes part.**.
     - Piano's top notes brought down, Lounge Lizard (Rhodes) transposed up a few semitones (settled on +4) so the two sit in separate registers rather than colliding — then a [[Kramer Tape]]-equivalent (J37) stage added to the Rhodes specifically.
     - → [[Kramer Tape]], [[Layering and Stacking]] — loner, [making a soulful/emotional gospel sample for lil durk & lil baby (turning my vocals into a choir)](https://www.youtube.com/watch?v=nHBEE-uvq4M)
-  - **Reuse — the entire foundation of a from-scratch soulful sample, reached for directly after watching a "K1" breakdown that used a real Rhodes.**
-    - Chain: short mono spring reverb → [[Ghz Vulf Compressor 3]] (tight) → EQ (cut lows, boost highs)
+  - **Reuse — the entire foundation of a from-scratch soulful sample, reached for directly after watching a "K1" breakdown that used a real Rhodes.**.
+    - Chain: short mono spring reverb → [[Ghz Vulf Compressor 3]] (tight) → EQ (cut lows, boost highs).
     - → [[ValhallaDelay]] (short, high feedback, chorus-like). → [[Ghz Vulf Compressor 3]], [[ValhallaDelay]], [[EQ]], [[Sound Selection Guide]], [[Soulful Sample Stacking Chain]] — loner, [use this easy technique to take your samples to the next level!? (making a soulful sample)](https://www.youtube.com/watch?v=vN0fgGDxp6E)
-  - **Reuse — TWO separate Lounge Lizard instances in one build, each independently processed, as two of a 3-layer "fake sample" chord bed.**
-    - Building a Bryson Tiller-style '90s R&B progression: instance 1 (main Rhodes) runs [[Cassette]] → chorus → heavy reverb → heavy delay → EQ → a heavy Juno emulation
+  - **Reuse — TWO separate Lounge Lizard instances in one build, each independently processed, as two of a 3-layer "fake sample" chord bed.**.
+    - Building a Bryson Tiller-style '90s R&B progression: instance 1 (main Rhodes) runs [[Cassette]] → chorus → heavy reverb → heavy delay → EQ → a heavy Juno emulation.
     - Instance 2, added later "for more depth," runs the same chord pattern transposed per-key through EQ → [[Ghz Midside 3]] mid-sides for width.
     - Confirms the earlier "layered under a piano" reuse pattern above generalizes to layering Lounge Lizard against ITSELF, not just against a different instrument.
     - → [[Cassette]], [[Ghz Midside 3]], [[Sound Selection Guide]], [[Bryson Tiller Fake-Sample Chord Bed Chain]] — loner, [how to make smooth rnb beats for bryson tiller from scratch (no samples)](https://www.youtube.com/watch?v=ZMB_sqF_Y3Q)
@@ -743,27 +755,27 @@ tags: [plugins, wishlist, reference]
   - No owned equivalent tracked.
   - → [[Sound Selection Guide]], [[Arrangement and Song Form]] — loner, [turning your melodies into crazy full samples!?](https://www.youtube.com/watch?v=M8saMeKUdTE)
 - **Teletone Audio "Postcard Piano"**
-  - a sample-library electric-piano/keys instrument, chords auditioned directly from its own preset progressions as the harmonic base of an R&B community-stem flip.
+  - A sample-library electric-piano/keys instrument, chords auditioned directly from its own preset progressions as the harmonic base of an R&B community-stem flip.
   - No owned equivalent tracked. → [[Sound Selection Guide]], [[Sampling and Sound Selection]] — loner, [turning your melodies into crazy full samples!?](https://www.youtube.com/watch?v=M8saMeKUdTE).
   - Third confirmed use ("the Postcard piano" auto-captioned): a doubling piano layer copying the exact same chords as a lead Rhodes part "to give it a bit more body," then processed with a Reels "Excited Tape" preset, a few original licks/riffs, and finished with [[Portal]] for extra character.
   - → [[Portal]], [[Kramer Tape]], [[Chains/5 Inst & Synth/1 Electric Piano Track|Electric Piano Track]] — loner, [we made a crazy r&b trapsoul song!? (making a beat from scratch around an acapella)](https://www.youtube.com/watch?v=39aHjEJ5-FU)
-  - **Reuse — fourth confirmed use, sourced from an Instagram ad ("this actually came up as an ad on my Instagram and I thought, oh, this sounds really fire").**
+  - **Reuse — fourth confirmed use, sourced from an Instagram ad ("this actually came up as an ad on my Instagram and I thought, oh, this sounds really fire").**.
     - EQ'd low+high to separate it from a Lounge Lizard/Rhodes chord bed, then valve compressor → vintage verb → delay, on a chill/ambient Frank Ocean-style beat.
     - → [[Sound Selection Guide]], [[EQ]], [[UAD Tube-Tech CL 1B mkII]], [[Frank Ocean Chill Ambient Chain]] — loner, [how to make chill ambient beats for frank ocean (sad/melodic chord technique)](https://www.youtube.com/watch?v=whI75NJcom8)
-  - **Second confirmed use**
+  - **Second confirmed use**.
     - Chosen again specifically for vintage character/imperfection (not a super clean piano) as the harmonic base of a jazzy PARTYNEXTDOOR-inspired R&B sample, voicing a Bm9–C♯m7–Amaj9 vamp in 6/8.
     - → [[Sound Selection Guide]], [[Chord Progressions]], [[PARTYNEXTDOOR Jazz Sample Chain]] — loner, [how to make moody vintage r&b samples for partynextdoor (sounds like a real jazz sample)](https://www.youtube.com/watch?v=wD4RzEKo7vU)
 - **Waves J37** — tape-machine emulation added to an electric-piano layer, alongside "a little reverb from Waves," as a warmth/color finishing stage. Owned equivalent already covers the same tape-coloration mechanic: [[Kramer Tape]]. → [[Kramer Tape]], [[Reverb]] — loner, [turning your melodies into crazy full samples!?](https://www.youtube.com/watch?v=M8saMeKUdTE)
 - **A CZ-emulation VST pair — "Virtual CZ" (freeware, exact dev unconfirmed) + a second, different CZ emulation from Arturia**
   - Layered to approximate a Casio CZ-5000's vintage phase-distortion character (Mk.gee's "CZ").
-  - Preset used: "Sharp Angle." Even stacked, the two emulations don't reach the real synth's richness on their own — most of the payoff comes from the processing chain after them (flanger/chorus/tape/plate/distortion/heavy compression), which is fully coverable with owned tools
+  - Preset used: "Sharp Angle." Even stacked, the two emulations don't reach the real synth's richness on their own — most of the payoff comes from the processing chain after them (flanger/chorus/tape/plate/distortion/heavy compression), which is fully coverable with owned tools.
   - The gap is specifically the CZ phase-distortion source character itself.
   - → [[Layering and Stacking]], [[Sound Selection Guide]], [[Vintage Gear Worklist]] — loner, [the secrets behind Mk.gee's HYPNOTIC production!?](https://www.youtube.com/watch?v=969p5Q4JSZU)
 - **"Reels" tape-emulation plugin**
-  - Used specifically for a noise-knob **envelope mode** (tape hiss only sounds while a note plays, instead of a constant noise bed)
-  - a real gap versus [[Kramer Tape]], which doesn't document the same envelope-linked noise behavior. → [[Kramer Tape]] — loner, [the secrets behind Mk.gee's HYPNOTIC production!?](https://www.youtube.com/watch?v=969p5Q4JSZU).
+  - Used specifically for a noise-knob **envelope mode** (tape hiss only sounds while a note plays, instead of a constant noise bed).
+  - A real gap versus [[Kramer Tape]], which doesn't document the same envelope-linked noise behavior. → [[Kramer Tape]] — loner, [the secrets behind Mk.gee's HYPNOTIC production!?](https://www.youtube.com/watch?v=969p5Q4JSZU).
   - Reused via its **tape presets bank, "Excited Tape" preset**, as a detune pass on a strings/pad chord layer, right after a triplet-timed [[ValhallaDelay]] — loner, [is this the best new vst for adding vocals to your melodies!?](https://www.youtube.com/watch?v=uQyDT0NEfTE).
-  - Further reuse, same exact preset name ("the Excited Tape preset," harshness + flutter both pushed up)
+  - Further reuse, same exact preset name ("the Excited Tape preset," harshness + flutter both pushed up).
   - This time on a doubling piano layer copying a Rhodes part's chords, working around a found a cappella. → [[Kramer Tape]], [[Portal]]
   - Loner, [we made a crazy r&b trapsoul song!? (making a beat from scratch around an acapella)](https://www.youtube.com/watch?v=39aHjEJ5-FU).
   - Yet another reuse of the **"Excited Tape" preset** (harshness + wow/flutter pushed up) — closing detune stage on a Kontakt "Tape Synths" dark-trap counter melody, after [[ValhallaDelay]] and a heavy vintage reverb.
@@ -772,70 +784,80 @@ tags: [plugins, wishlist, reference]
   - Used for its **"broken tape player" preset** on a textural Augmented Voices accent layer, for a deliberately detuned/distorted character.
   - No confident match to any owned or already-tracked plugin; closest owned lane in the meantime is [[ValhallaDelay]]'s Tape/BBD mode.
   - → [[ValhallaDelay]], [[Sound Selection Guide]] — loner, [is this the best new vst for adding vocals to your melodies!?](https://www.youtube.com/watch?v=uQyDT0NEfTE)
-  - **New use case — mic-bleed simulation:**
+  - **New use case — mic-bleed simulation:**.
     - On the master bus with its mic-noise/hiss circuit turned up, bounced to audio, then pitched up an octave and buried quietly under the mix, to fake the cross-mic bleed of a whole band tracked live together in one room (heard on every stem of the reference Marvin Gaye songs).
     - Run a SECOND time, straight, over the finished mix afterward purely as a vintage-tape color pass — two distinct uses of the same plugin in one build.
     - → [[Ambient Texture and Field Recording]], [[Sound Selection Guide]] — loner, [these 1970's soul secrets will change how you make melodies!?](https://www.youtube.com/watch?v=oRLzsshf6yg)
 - **Layers Volume One (loner, own sample kit — official launch video)**
   - The direct product-announcement source for a kit already referenced piecemeal across several other breakdowns (the "Pray for Love" Analog Lab bass preset, above).
   - Five kits bundled ~$50: **151 one-shots** processed through vintage effects/guitar pedals, **50 Arturia Analog Lab presets** built specifically for R&B sounds/textures, **50 MIDI chord progressions + counter-melodies** (key-labeled), **10 flippable full samples**, and a **200+ sound original drum kit** ("no recycled stuff").
-  - Demoed live: pitch one-shots down for texture, layer an Analog Lab pad under a Rhodes/roads one-shot, a second Analog Lab lead filling the melodic gaps between chords, a key-matched vocal loop chopped to sit only in those same gaps, and a full drum build (rim → layered snare → hats → percs → kick → a new subby 808 pattern kept alongside the sample's existing hard bass)
-  - a full sample built in "10, 15 minutes" from the kit's pre-processed sounds.
+  - Demoed live: pitch one-shots down for texture, layer an Analog Lab pad under a Rhodes/roads one-shot, a second Analog Lab lead filling the melodic gaps between chords, a key-matched vocal loop chopped to sit only in those same gaps, and a full drum build (rim → layered snare → hats → percs → kick → a new subby 808 pattern kept alongside the sample's existing hard bass).
+  - A full sample built in "10, 15 minutes" from the kit's pre-processed sounds.
   - Sponsor-plug caveat applies same as Layers Legacy/other loner kits below; the demonstrated moves (pitch-down-for-texture, gap-filling layering, dual-bass 808) are real and reusable regardless of the kit purchase.
   - → [[Sampling and Sound Selection]], [[Layering and Stacking]], [[Bass Design]], [[Genre Drum Patterns]], [[Sound Selection Guide]] — loner, [my step by step process for making crazy r&b beats from scratch (using the best r&b sound kit ever!)](https://www.youtube.com/watch?v=NPn4Jj8kA04)
 - **Layers Legacy (loner, sponsor-plugged vintage sound kit/sample bundle)**
-  - a vintage-soul-flip toolkit built around a Roads-style electric piano and other vintage-instrument VSTs, plus one-shot kits spanning bass, vocal riffs, string accents/phrases, an organ, and a vintage drum kit's percussion.
+  - A vintage-soul-flip toolkit built around a Roads-style electric piano and other vintage-instrument VSTs, plus one-shot kits spanning bass, vocal riffs, string accents/phrases, an organ, and a vintage drum kit's percussion.
   - Named consistently across two videos despite garbled auto-captions ("lers/Le's/Leia's/L's Legacy" here; "layer's/L's/Leia's Legacy" on the "100 GIGS" video already logged on [[Sound Selection Guide]]) — same product, spelling now resolved.
-  - Real techniques demonstrated across both videos (soul-chop piano/bass/vocal/string layering, Retro Roads Room vs. Warped presets, vintage drum-kit percussion loops) are captured on their own merits regardless of whether the plugin itself gets bought
+  - Real techniques demonstrated across both videos (soul-chop piano/bass/vocal/string layering, Retro Roads Room vs. Warped presets, vintage drum-kit percussion loops) are captured on their own merits regardless of whether the plugin itself gets bought.
   - Sponsor-plug caveat applies same as the Lander Sampler entry below.
   - No owned equivalent bundles the vintage-instrument-VST + matching one-shot-kit combination in one product, though the individual pieces (a Rhodes/Roads EP, one-shot sample layering, room reverb) are all coverable with owned tools piecemeal.
   - → [[Sampling and Sound Selection]], [[Sound Selection Guide]], [[Melody Writing]] — loner, [how Kanye West changed sampling FOREVER!?](https://www.youtube.com/watch?v=AwtJV33IWPA)
 - **Luma (loner/Louie/Nahum/Evan, indie VST instrument)**
-  - a texture-focused instrument built to fight "beatblock": a main melodic voice paired with a sidechained noise/texture layer (instant character), convolution reverb that accepts melodic sources as its IR, per-note randomized "variance" (pan + ADSR), an "envelope squeeze" control that collapses the ADSR stages together, dual lo-fi filters (sample-rate reduction + a separate MP3-lossy "spectral gate"), realistic pedal-style glitch emulation (benchmarked against Chase Bliss Thermae — already owned equivalent-wise via [[Shifter]]/[[Pitch Loop 89]] per the earlier Thermae entry above — Fairfield Circuitry Shallow Water, and a "Chrono Console," near-certainly the Providence Chrono Delay DLY-4, caption-garbled and not confidently identified), and a one-click infinite-randomized-presets generator.
+  - A texture-focused instrument built to fight "beatblock." Features:
+    - A main melodic voice paired with a sidechained noise/texture layer (instant character).
+    - Convolution reverb that accepts melodic sources as its IR.
+    - Per-note randomized "variance" (pan + ADSR).
+    - An "envelope squeeze" control that collapses the ADSR stages together.
+    - Dual lo-fi filters: sample-rate reduction plus a separate MP3-lossy "spectral gate."
+    - Pedal-style glitch emulation, benchmarked against:
+      - Chase Bliss Thermae (already covered by [[Shifter]]/[[Pitch Loop 89]] per the earlier Thermae entry above).
+      - Fairfield Circuitry Shallow Water.
+      - A "Chrono Console," near-certainly the Providence Chrono Delay DLY-4 (caption-garbled, not confidently identified).
+    - A one-click infinite randomized-presets generator.
   - No single owned device covers the whole texture-instrument bundle at once, though the individual mechanisms map onto owned tools piecemeal (sidechained noise layer, convolution reverb, per-voice randomization, envelope collapse, MP3-style lossy filter) — see the routed technique bullets.
   - Launched as a 7-day free trial specifically to crowd-validate it; strong community uptake reported.
   - → [[Sidechaining]], [[Reverb]], [[Voice Architecture]], [[Envelopes and ADSR]], [[Saturation and Distortion]], [[Randomized Rack Design]] — loner, [I Created The 'Perfect' Plugin For Producers](https://www.youtube.com/watch?v=kI2f9JNImGE)
 - **Lander Sampler (part of the Lander Studio subscription bundle)**
-  - a sponsor-featured multisample instrument: imports a full sample folder (an acoustic drum kit, in the demonstrated use) and maps random one-shots across the keyboard for playable, non-programmed-feeling instruments, and separately runs a slice mode for MPC-style transient chopping/rebounce of a drum loop.
+  - A sponsor-featured multisample instrument: imports a full sample folder (an acoustic drum kit, in the demonstrated use) and maps random one-shots across the keyboard for playable, non-programmed-feeling instruments, and separately runs a slice mode for MPC-style transient chopping/rebounce of a drum loop.
   - Sponsor-plug caveat noted, but the technique itself is real and reused twice in one video (drum-kit mapping + sample-library sitar phrases via "Lander Samples").
   - Owned equivalent already covers most of the ground: Ableton's Simpler/Sampler and Drum Rack support the same drag-a-folder-in random-one-shot mapping, and Ableton's transient-slice-to-MIDI flow covers the chop/rebounce move — low priority to vet given the owned coverage.
   - → [[Sampler]], [[Simpler]], [[Sampling and Sound Selection]] — loner, [Travis Scott's 'OWL PHARAOH' techniques are CRAZY!?](https://www.youtube.com/watch?v=16Uuczs3wKw)
 - **Arturia Jun-6 V**
   - Roland Juno-6/60 emulation, used to recreate Daft Punk's "melodic percussive plucky synth" on "Starboy" and "I Feel It Coming" (which The Weeknd's Starboy-era bassline draws inspiration from).
-  - Name as heard in captions ("arturia's Junior VST") — read as Jun-6 V based on the real product
+  - Name as heard in captions ("arturia's Junior VST") — read as Jun-6 V based on the real product.
   - Owned equivalent already covers the same Juno-106 territory: [[Model 84 Polyphonic Synthesizer]] (Juno bass patch recipe) — low priority to vet given the owned coverage, though Jun-6 V targets the Juno-6/60 specifically (single chorus mode, slightly different panel) rather than the 106.
   - → [[Roland Juno-106]], [[Model 84 Polyphonic Synthesizer]] — loner, [the production secrets behind the weeknd's evolving sound!?](https://www.youtube.com/watch?v=GMeZtNImaT0)
-  - **Likely reuse — "the Juno," preset "Girl in Africa," a small textural synth layer on a soulful sample.**
+  - **Likely reuse — "the Juno," preset "Girl in Africa," a small textural synth layer on a soulful sample.**.
     - Specific plugin not confirmed on-screen (referred to only as "the Juno"); most likely this same Arturia emulation via Analog Lab given the rest of the build's Arturia sourcing.
     - Filter cutoff brought down slightly for less high end.
     - → [[Roland Juno-106]], [[Sound Selection Guide]], [[Soulful Sample Stacking Chain]] — loner, [use this easy technique to take your samples to the next level!? (making a soulful sample)](https://www.youtube.com/watch?v=vN0fgGDxp6E)
 - **Sugar Bytes Effectrix**
-  - a multi-effect sequencer (filter + delay + modulation modules run in a step sequencer) used to give a whole bounced beat/sample a diffuse, weird "ambient" character in one pass
+  - A multi-effect sequencer (filter + delay + modulation modules run in a step sequencer) used to give a whole bounced beat/sample a diffuse, weird "ambient" character in one pass.
   - Matched to a described-but-unnamed multi-effect plugin ("has like a filter, it has delay, and it has like modulations").
   - → [[Sampling and Sound Selection]], [[Bryson Tiller Vocal Chain]] — loner, [the secrets behind bryson tiller's 'trapsoul' sound!?](https://www.youtube.com/watch?v=RVJ5fOlLy4w)
 - **Cableguys HalfTime**
-  - a half-time/pitch-time device used at a partial (~70%) mix to blend a track's dry low end with a half-time-shifted high end on a guitar or vocal layer, and elsewhere at full mix for a slower "chopped and screwed" vocal feel
+  - A half-time/pitch-time device used at a partial (~70%) mix to blend a track's dry low end with a half-time-shifted high end on a guitar or vocal layer, and elsewhere at full mix for a slower "chopped and screwed" vocal feel.
   - Reused three times across one breakdown alongside **Cableguys ShaperBox** (already tracked above as item 4) as the "shaper box" stage.
   - → [[Bryson Tiller Vocal Chain]] — loner, [the secrets behind bryson tiller's 'trapsoul' sound!?](https://www.youtube.com/watch?v=RVJ5fOlLy4w)
-  - **New use case:**
-    - On *UTOPIA*'s SIRENS/HYENA guitar-melody processing chain (compressor → guitar amp → harmonizer → **half-time** → EQ), the half-time stage is deliberately NOT meant to be heard directly
+  - **New use case:**.
+    - On *UTOPIA*'s SIRENS/HYENA guitar-melody processing chain (compressor → guitar amp → harmonizer → **half-time** → EQ), the half-time stage is deliberately NOT meant to be heard directly.
     - Its stated purpose is to carve out room for a separate layer stacked on top, i.e. used here as a spacing/texture-generating device rather than an audible time-effect.
     - → [[Compression]], [[Saturation and Distortion]] — loner, [the secrets behind Travis Scott's 'UTOPIA' production!?](https://www.youtube.com/watch?v=9vHZnAAegfw)
-  - **New use case:**
-    - Two spots in a Dez Wright pluck-sample chain
-    - (1) as the third stage of a wash-out chain (spring reverb → Portal → **half-time** → EQ) on Drake's *Wants and Needs*, with the half-time device's engagement itself automated to switch on only in the second half of the loop rather than running constantly (see [[Automation]])
+  - **New use case:**.
+    - Two spots in a Dez Wright pluck-sample chain.
+    - (1) as the third stage of a wash-out chain (spring reverb → Portal → **half-time** → EQ) on Drake's *Wants and Needs*, with the half-time device's engagement itself automated to switch on only in the second half of the loop rather than running constantly (see [[Automation]]).
     - (2) unlike the UTOPIA use above, this instance IS meant to be audibly heard as part of the washed-out texture, not hidden as a spacing device.
     - → [[Portal]], [[Ghz DC19 3]], [[Sound Selection Guide]] — loner, [dez wright's synth secrets will elevate your melodies!?](https://www.youtube.com/watch?v=_8vOz54DTiY)
-  - **New use case:**
-    - The closing macro on a "one/two knob pedal" build
-    - The second-to-last stage of a 6-stage fully-wet textural chain (tape-echo → octave pitch shift → Portal → chorus → **half-time** → low-pass EQ), with its own Mix parameter exposed as one of only two macros on the whole rack (named "Half Time" on the Patcher surface) so the end user dials between full half-time, off, or anywhere between
-    - a deliberate performable control, not a hidden spacing device.
+  - **New use case:**.
+    - The closing macro on a "one/two knob pedal" build.
+    - The second-to-last stage of a 6-stage fully-wet textural chain (tape-echo → octave pitch shift → Portal → chorus → **half-time** → low-pass EQ), with its own Mix parameter exposed as one of only two macros on the whole rack (named "Half Time" on the Patcher surface) so the end user dials between full half-time, off, or anywhere between.
+    - A deliberate performable control, not a hidden spacing device.
     - → [[Portal]], [[EQ Eight]], [[EffectRack]], [[Sparkle Texture Rack]] — loner, [this secret plugin will change the way you process your melodies!?](https://www.youtube.com/watch?v=xwuodd40bug)
 - **Arturia Jup-8 V**
   - Used (default patch) for Mike Dean's signature CS-80/Jupiter-8 layered pad: sawtooth + rectangle wave, wide Fine Tune, chorus + reverb + overdrive, chorus and cutoff modulated together.
   - Hardware original already documented at [[Roland Jupiter-8]] (Digital versions section already names this plugin as the paid option).
   - → [[Roland Jupiter-8]], [[Sound Selection Guide]] — loner, [mike dean's secret 'astroworld' synth techniques!?](https://www.youtube.com/watch?v=2bJGXDlSFdY)
-  - **Reuse via Analog Lab, "Give Me a Sign" preset from the "Layers" third-party preset bank — a single-note accent, not a layered pad this time.**
+  - **Reuse via Analog Lab, "Give Me a Sign" preset from the "Layers" third-party preset bank — a single-note accent, not a layered pad this time.**.
     - Only one note added across the whole track, then pushed hardest of any element in the build (heavy reverb, mix 81/heavy decay → [[Cassette]] Crushed) to make it stand out.
     - → [[Cassette]], [[Sound Selection Guide]], [[Soulful Sample Stacking Chain]] — loner, [use this easy technique to take your samples to the next level!? (making a soulful sample)](https://www.youtube.com/watch?v=vN0fgGDxp6E)
 - **Arturia CS-80 V4**
@@ -846,19 +868,19 @@ tags: [plugins, wishlist, reference]
 - **Arturia Wurli V**
   - (heard/captioned as "Whirly V2" — near-certain auto-caption garble of "Wurli V," Arturia's Wurlitzer-family electric piano, which ships a Rhodes-style preset alongside its Wurlitzer patches) — its Rhodes preset run through reverb, heavy compression, and tremolo for a "Stop Trying to Be God"-style outro.
   - → [[Sound Selection Guide]], [[Modulation]] — loner, [mike dean's secret 'astroworld' synth techniques!?](https://www.youtube.com/watch?v=2bJGXDlSFdY)
-  - **Reuse — captioned "Wurlitzer V2," an already "watery"/washed-out patch kept purely as light background texture underneath a Rhodes-heavy chord bed.**
+  - **Reuse — captioned "Wurlitzer V2," an already "watery"/washed-out patch kept purely as light background texture underneath a Rhodes-heavy chord bed.**.
     - Chain: reverb → delay → EQ — a much lighter touch than the build's main Rhodes layer, since the Wurlitzer source is soft/washed-out to begin with.
     - → [[Sound Selection Guide]], [[BED Slot]], [[Bryson Tiller Fake-Sample Chord Bed Chain]] — loner, [how to make smooth rnb beats for bryson tiller from scratch (no samples)](https://www.youtube.com/watch?v=ZMB_sqF_Y3Q)
-  - **Second confirmed use (again heard/captioned "Whirly V2"):**
-    - The "funky cat" preset as the foundational chord-bed instrument of a full vintage sample build
-    - a repeating D♯m/G♯m voicing with the top note walking in semitone steps for tension (see [[Chord Inversions]]), then run through a room reverb → EQ → dynamic EQ → valve compressor chain.
+  - **Second confirmed use (again heard/captioned "Whirly V2"):**.
+    - The "funky cat" preset as the foundational chord-bed instrument of a full vintage sample build.
+    - A repeating D♯m/G♯m voicing with the top note walking in semitone steps for tension (see [[Chord Inversions]]), then run through a room reverb → EQ → dynamic EQ → valve compressor chain.
     - → [[Sound Selection Guide]], [[Chord Inversions]], [[Future-Style Vintage Sample Chain]] — loner, [this is how frank dukes & cubeatz make vintage samples in 2022!?](https://www.youtube.com/watch?v=Nak-TAIPQ-c)
-  - **Third confirmed use (heard/captioned "Worley V2" this time):**
-    - The "Plain Roads" preset as the stated default/go-to electric-piano sound, used to rebuild a chord progression that started life as a phone voice-memo
+  - **Third confirmed use (heard/captioned "Worley V2" this time):**.
+    - The "Plain Roads" preset as the stated default/go-to electric-piano sound, used to rebuild a chord progression that started life as a phone voice-memo.
     - Chords played in freely, then quantized, then a tape stage → "Infinity" reverb (turned way down for subtlety) → dotted delay (wow/flutter-style character reduced) → low-cut EQ.
     - → [[Sound Selection Guide]], [[1 Electric Piano Track]] — loner, [making a soulful afrobeats beat for rema & wizkid from scratch (use voice notes to start ideas!?)](https://www.youtube.com/watch?v=e-KvnLXHAy4)
 - **Moog Sub 37 (hardware, no owned equivalent)**
-  - Used as the vocoder carrier for a spoken-word-vocal-driven lead in a Mike Dean session clip
+  - Used as the vocoder carrier for a spoken-word-vocal-driven lead in a Mike Dean session clip.
   - Own [[Vocoder]] already covers the vocoder side of the technique, but no owned synth specifically matches the Sub 37's semi-modular analog character.
   - → [[Vocoder]] — loner, [mike dean's secret 'astroworld' synth techniques!?](https://www.youtube.com/watch?v=2bJGXDlSFdY)
 - **Moog Matriarch (hardware, no VST exists)**
@@ -869,15 +891,15 @@ tags: [plugins, wishlist, reference]
   - Guitar amp/cab sim, used as the first stage of Mike Dean's *Rodeo* intro guitar-detuning chain (auto-tune → AmpliTube + Reels/tape → cassette-style saturation → EQ → delay → distortion).
   - No owned guitar-amp-sim equivalent currently in the collection ([[Guitar Rig 7 FX]] is installed but runs in DEMO, not owned) — worth vetting directly if this specific dry-guitar-processing chain gets reused.
   - → [[Cassette]], [[Radiator]], [[Saturation and Distortion]] — loner, [the secrets behind mike dean's 'rodeo' production!?](https://www.youtube.com/watch?v=V9FhndW8t74)
-  - **New use case:**
-    - a Fender Bassman amp replica specifically, run on a Höfner-violin-bass replica for a from-scratch 60s/70s psych-rock recreation — real-gear research (the Beatles' actual bass amp) drove the amp-model choice, not a generic bass-amp preset.
+  - **New use case:**.
+    - A Fender Bassman amp replica specifically, run on a Höfner-violin-bass replica for a from-scratch 60s/70s psych-rock recreation — real-gear research (the Beatles' actual bass amp) drove the amp-model choice, not a generic bass-amp preset.
     - → [[Hofner B-Bass H-Series]], [[Beatles Psych-Rock Sample Chain]] — loner, [these 1960's production secrets will change the way you make samples!?](https://www.youtube.com/watch?v=Ngz_fZraTP4)
-  - **New use case:**
-    - As a deliberately SINGLE, simple processing stage on both bass AND electric guitar
+  - **New use case:**.
+    - As a deliberately SINGLE, simple processing stage on both bass AND electric guitar.
     - Recreating a Marvin Gaye 70s soul flip, where the reasoning given is explicitly period-accurate ("back in the 70s there wasn't such a wide range of equipment so they often just ran things through amps") rather than a modern multi-processor chain.
     - → [[Saturation and Distortion]], [[Sound Selection Guide]] — loner, [these 1970's soul secrets will change how you make melodies!?](https://www.youtube.com/watch?v=oRLzsshf6yg)
-  - **New use case:**
-    - Browsed by CHARACTER TAG ("clean") and instrument type ("electric guitar") rather than by amp model — a preset-filtering workflow worth noting on its own, applied to a simple counter-melody guitar part
+  - **New use case:**.
+    - Browsed by CHARACTER TAG ("clean") and instrument type ("electric guitar") rather than by amp model — a preset-filtering workflow worth noting on its own, applied to a simple counter-melody guitar part.
     - Also layered a second time as an amp preset stacked on top of a Kontakt Scarbee Rickenbacker bass part for extra color.
     - → [[Kontakt 7]], [[1 Electric Guitar DI Track]], [[Sound Selection Guide]] — loner, [making a soulful afrobeats beat for rema & wizkid from scratch (use voice notes to start ideas!?)](https://www.youtube.com/watch?v=e-KvnLXHAy4)
 - **"Spin808" / "Spinz808" (name garbled in captions, vendor unclear)**
@@ -887,10 +909,10 @@ tags: [plugins, wishlist, reference]
   - → [[Bass Design]], [[Saturation and Distortion]] — loner, [the secrets behind mike dean's 'rodeo' production!?](https://www.youtube.com/watch?v=V9FhndW8t74) & [the secret samplemaker behind Southside's best beats!?](https://www.youtube.com/watch?v=WLOHe9CJChY)
 
 - **Outer Space (AudioThing)**
-  - a combined ambient reverb/delay used for creative one-shot texture: the ping-pong section's "Texture Pan" preset (short decay, reverb volume down, wow/flutter up, echo pulled back, a touch of noise), a "wet only" mode for ambient/pad results, and a built-in preamp for crunch/distortion.
+  - A combined ambient reverb/delay used for creative one-shot texture: the ping-pong section's "Texture Pan" preset (short decay, reverb volume down, wow/flutter up, echo pulled back, a touch of noise), a "wet only" mode for ambient/pad results, and a built-in preamp for crunch/distortion.
   - → [[Reverb]], [[Delay]], [[Sound Selection Guide]] — loner, [these one shot secrets will transform your melodies!?](https://www.youtube.com/watch?v=TNLIX3Z4Ohk)
 - **Chase Bliss Blooper (hardware pedal)**
-  - a looper pedal used to loop a melodic pattern then stretch and detune it via its **stability** knob for pitch-drift/wow character on the loop, rather than a locked static repeat.
+  - A looper pedal used to loop a melodic pattern then stretch and detune it via its **stability** knob for pitch-drift/wow character on the loop, rather than a locked static repeat.
   - Name inferred from behavior (a looper with a dedicated "stability"/detune-type control), not spelled out in captions — flag before buying.
   - → [[Modulation]], [[Sampling and Sound Selection]] — loner, [do you need pedals to make industry level melodies!?](https://www.youtube.com/watch?v=H-3SmPmGJOg)
 - **Chase Bliss Thermae (hardware pedal)**
@@ -898,29 +920,29 @@ tags: [plugins, wishlist, reference]
   - Owned equivalents that get partway there: [[Shifter]], [[Pitch Loop 89]].
   - → [[Delay]] — loner, [do you need pedals to make industry level melodies!?](https://www.youtube.com/watch?v=H-3SmPmGJOg)
 - **Chase Bliss Mood (hardware pedal)**
-  - a reverb/looper-type pedal
+  - A reverb/looper-type pedal.
   - Run with a fast delay time on a pad layer for evolving texture, and (paired with Microcosm) flagged as the cause of an over-cluttered melody when stacked on a full phrase rather than a one-shot.
   - → [[Reverb]], [[Ambient Texture and Field Recording]] — loner, [do you need pedals to make industry level melodies!?](https://www.youtube.com/watch?v=H-3SmPmGJOg)
 - **Hologram Electronics Microcosm (hardware pedal)**
-  - a granular texture pedal layered onto a pad and (see Mood above) blamed for over-cluttering a stacked melodic phrase
+  - A granular texture pedal layered onto a pad and (see Mood above) blamed for over-cluttering a stacked melodic phrase.
   - Same family as the already-logged Hologram Electronics Chroma Console (see [[Zach Scholz - This Pedal Turns Clean Guitars Into Vintage Records]]).
   - → [[Ambient Texture and Field Recording]], [[TEXTURE Slot]] — loner, [do you need pedals to make industry level melodies!?](https://www.youtube.com/watch?v=H-3SmPmGJOg)
 - **bx_masterdesk Classic (Brainworx/Plugin Alliance, free)**
   - Used as a mastering-maximization stage, near-default settings, one link in a 7-processor chain rather than the "master in a minute" all-in-one it's marketed as.
-  - What it does per the source: frequency response reads like classic hardware (distinctive boosts/cuts, notable high-end attenuation)
-  - Subtle L/R channel variation adds stereo character
-  - Harmonics include a modulating-noise element similar to dithering, reducing perceived quantization distortion
-  - **Tone** and **Foundation** controls do mild, broad tone shaping
+  - What it does per the source: frequency response reads like classic hardware (distinctive boosts/cuts, notable high-end attenuation).
+  - Subtle L/R channel variation adds stereo character.
+  - Harmonics include a modulating-noise element similar to dithering, reducing perceived quantization distortion.
+  - **Tone** and **Foundation** controls do mild, broad tone shaping.
   - Built-in maximizer plus a mid-side matrix for stereo-image alteration.
   - Free — worth grabbing to vet against owned [[Oxford Inflator]] for the same density-stage role.
   - → [[Oxford Inflator]], [[Master Chain]] — Sage Audio, [My Favorite Mastering Chain - Why Simple is Better](https://www.youtube.com/watch?v=bLVMsAwjRPw)
 - **Maag EQ4 (Maag Audio)**
-  - a boutique analog EQ demoed as the analog-emulation example in an analog-vs-digital EQ type comparison
+  - A boutique analog EQ demoed as the analog-emulation example in an analog-vs-digital EQ type comparison.
   - Its distinguishing trait (vs. digital EQs and vs. owned [[Ozone 9 Vintage EQ]]) is reaching into **supersonic frequencies**, otherwise its curves proved mostly reproducible on a typical digital EQ once viewed on a frequency/curve analyzer.
   - Best-match owned equivalent for the broad "analog-modeled tonal curve" role: [[Ozone 9 Vintage EQ]]
   - Worth vetting the Maag EQ4 directly only if the supersonic-frequency air behavior specifically is wanted. → [[EQ]], [[Ozone 9 Vintage EQ]], [[Master Chain]]
   - Sage Audio, [How to EQ Your Master](https://www.youtube.com/watch?v=GF-XMVa3lW8) Also confirmed as a favorite in Overmono's studio gear list. → [[TN 187 Overmono - Gear List]]
-  - Tape Notes **Second sighting, more technique** — used on a drum bus with the low-pass trimmed slightly plus a touch of distortion dialed in (a top-end tamer, not just an air-band boost)
+  - Tape Notes **Second sighting, more technique** — used on a drum bus with the low-pass trimmed slightly plus a touch of distortion dialed in (a top-end tamer, not just an air-band boost).
   - Also used between limiter stages in a mastering chain adding ~2dB at 15kHz for "sizzle and sparkle."
   - → [[TN 187 Overmono - Full Video Episode]]
 - **Limiter No. 6 (free)** — named "best free limiter" in a ranked picks list (free/introductory/versatile/detail-retaining/overall, opinion-framed): free, worth grabbing to vet directly against owned [[Pro-L 2]]/[[kHs Limiter]]/[[Limiter]]. → [[Limiting]] — Sage Audio, [How to Limit Your Master](https://www.youtube.com/watch?v=SrFwQqDMJQM)
@@ -929,7 +951,7 @@ tags: [plugins, wishlist, reference]
   - Name as heard in auto-captions ("newfangled audios"); read as Elevate based on the vendor's actual limiter product.
   - → [[Limiting]], [[Pro-L 2]] — Sage Audio, [How to Limit Your Master](https://www.youtube.com/watch?v=SrFwQqDMJQM)
 - **MSED (Voxengo, FREE)**
-  - a dedicated mid/side encode/decode utility: phase-inverting one channel of a stereo track manually derives a side image (everything different between L/R nulls out the identical "mid" content), but this plugin does it in one instance instead.
+  - A dedicated mid/side encode/decode utility: phase-inverting one channel of a stereo track manually derives a side image (everything different between L/R nulls out the identical "mid" content), but this plugin does it in one instance instead.
   - Free, zero-cost to grab, though owned [[Ghz Midside 3]] / [[Ghz Midside Matrix 3]] / [[S1 MS Matrix]] already cover the same job with more control (filtering, matrix routing) — low priority to vet given the owned coverage.
   - → [[Width and Stereo]] — Sage Audio, [Mid Side Masterclass](https://www.youtube.com/watch?v=SHxih1xc5yM)
 - **PSP Saturator**
@@ -938,36 +960,36 @@ tags: [plugins, wishlist, reference]
   - A third video demos the same unit's split-band mode (not the M/S mode) targeting specific elements rather than generic lows/highs: low section on a kick's fundamental, high section on vocal presence, paired with [[Oxford Inflator]] for overall density.
   - → [[Saturation and Distortion]], [[Width and Stereo]], [[Oxford Inflator]], [[Master Chain]] — Sage Audio, [Mid Side Masterclass](https://www.youtube.com/watch?v=SHxih1xc5yM) & [How to Master a Song Start to Finish](https://www.youtube.com/watch?v=aUygMNRx2yE)
 - **Invigorate (Newfangled Audio)**
-  - a parallel-processing plugin blending compression, limiting, and overdrive into one mix-dial control
+  - A parallel-processing plugin blending compression, limiting, and overdrive into one mix-dial control.
   - Demoed specifically on the **mid image** of a mid/side-routed signal, working well on drums and called out as a good fit for instrument buses generally.
   - No owned single-device equivalent for the exact three-in-one (compress+limit+overdrive) blend, though [[OTT]] and [[Oxford Inflator]] cover pieces of the same "upward/parallel density" role — worth vetting directly.
   - → [[Parallel Processing]], [[Width and Stereo]] — Sage Audio, [Mid Side Masterclass](https://www.youtube.com/watch?v=SHxih1xc5yM)
 - **Punctuate (transient expander, vendor unclear from audio)**
-  - a transient expander demoed on the **side image** of a mid/side-routed drum signal, restoring a percussive quality the sides often lack.
-  - Name as heard in captions ("insert Punctuate to expand the image") — not a product Nate has independently confirmed, flagged for verification before purchase
+  - A transient expander demoed on the **side image** of a mid/side-routed drum signal, restoring a percussive quality the sides often lack.
+  - Name as heard in captions ("insert Punctuate to expand the image") — not a product Nate has independently confirmed, flagged for verification before purchase.
   - Owned transient-shaping options ([[Transient Master]], [[kHs Transient Shaper]], [[Transient Shaper]]) may already cover the role once routed through the mid/side trick above — vet those first.
   - → [[Width and Stereo]] — Sage Audio, [Mid Side Masterclass](https://www.youtube.com/watch?v=SHxih1xc5yM)
 - **Split EQ (Eventide/Soundtheory) — a second, mid/side-specific use case for the entry already below.**
   - Insert a split EQ onto a mid/side-routed signal (duplicate-channel trick) so the mid and side images each further split into their own tonal and transient elements — four independently-adjustable zones (mid-tonal, mid-transient, side-tonal, side-transient) from one source.
   - Flagged as prone to phase issues if not dialed in carefully.
   - Same capability gap as the existing entry — nothing owned splits by ADSR/time-zone, let alone combined with mid/side.
-  - A third video (name heard in captions as "even tied," almost certainly this same plugin) shows a **native** mid-side mode instead of the manual duplicate-channel routing above: amplify lows/high-mids/highs independently on the transient (green) and tonal (blue) bands, then use the plugin's own **panning section to set mid-side width per band**
-  - Worked example: transients centered on the lows (mono/punch-safe), the high-mids' tonal band subtly widened, and on the highs both the transients re-centered *and* the tonal band widened a good amount
-  - a genuinely new capability gap beyond the four-zone EQ-only use case above (per-band panning, not just per-band gain), and reads as a strong reason to prioritize vetting this plugin over its "manual M/S routing" workaround.
+  - A third video (name heard in captions as "even tied," almost certainly this same plugin) shows a **native** mid-side mode instead of the manual duplicate-channel routing above: amplify lows/high-mids/highs independently on the transient (green) and tonal (blue) bands, then use the plugin's own **panning section to set mid-side width per band**.
+  - Worked example: transients centered on the lows (mono/punch-safe), the high-mids' tonal band subtly widened, and on the highs both the transients re-centered *and* the tonal band widened a good amount.
+  - A genuinely new capability gap beyond the four-zone EQ-only use case above (per-band panning, not just per-band gain), and reads as a strong reason to prioritize vetting this plugin over its "manual M/S routing" workaround.
   - → [[EQ]], [[Width and Stereo]], [[Master Chain]] — Sage Audio, [Mid Side Masterclass](https://www.youtube.com/watch?v=SHxih1xc5yM) & [Creating an EDM Mastering Chain in 10 Steps](https://www.youtube.com/watch?v=yOJ-EtjFD34)
 - **A mid-side master bus compressor with de-linked triggering + "dual phase rotation" (name garbled in captions, "press work" — a vari-mu-style unit is one option named).**
-  - Two named features worth vetting on any owned M/S-capable bus compressor even without a name match: de-linking the mid/side triggering (rather than isolating processing to the mid only) so the mid image compresses more than the side for a stereo-expansion effect
+  - Two named features worth vetting on any owned M/S-capable bus compressor even without a name match: de-linking the mid/side triggering (rather than isolating processing to the mid only) so the mid image compresses more than the side for a stereo-expansion effect.
   - And "dual phase rotation," which introduces mild phase cancellation at higher frequencies for a fuller-sounding low end.
   - Not confident enough in the captioned name to identify the specific plugin — flagged for verification before purchase.
   - → [[Width and Stereo]], [[Master Chain]] — Sage Audio, [How to Master a Song Start to Finish](https://www.youtube.com/watch?v=aUygMNRx2yE)
 - **Pulsar Audio Mu (vari-mu compressor)**
-  - a variable-mu character compressor demoed for glue compression: imparts tone via harmonics + subtle EQ on top of gain reduction, not just level control — the reason many engineers reach for a vari-mu specifically over a transparent compressor on a glue stage.
+  - A variable-mu character compressor demoed for glue compression: imparts tone via harmonics + subtle EQ on top of gain reduction, not just level control — the reason many engineers reach for a vari-mu specifically over a transparent compressor on a glue stage.
   - Free alternative named in the same breath: Klanghelm.
   - Owned stand-in for the mechanic (BPM-timed release) is [[Glue Compressor]]; neither owned tool adds the vari-mu's harmonic coloration.
   - → [[Glue Compressor]], [[Compression]] — Sage Audio, [Mastering Compression Settings](https://www.youtube.com/watch?v=YUn31aE9X_8)
 - **Klanghelm (free vari-mu compressor)** — the free alternative to Pulsar Audio Mu for the same glue-compression tone/character role; exact model not stated in captions (likely MJUC or IVGI). Free — worth grabbing directly to vet. → [[Glue Compressor]] — Sage Audio, [Mastering Compression Settings](https://www.youtube.com/watch?v=YUn31aE9X_8)
 - **TDR Nova (Tokyo Dawn Labs, free)**
-  - a free multiband EQ/dynamic-EQ hybrid named as the free alternative for two distinct multiband-mastering techniques in the same video: multiband-as-EQ (dynamically ducking a problem band like muddy 250 Hz or a reverb-masked 2–5 kHz side image) and ear-mimicking multiband compression (below 1 kHz, 40 ms attack/150 ms release).
+  - A free multiband EQ/dynamic-EQ hybrid named as the free alternative for two distinct multiband-mastering techniques in the same video: multiband-as-EQ (dynamically ducking a problem band like muddy 250 Hz or a reverb-masked 2–5 kHz side image) and ear-mimicking multiband compression (below 1 kHz, 40 ms attack/150 ms release).
   - Free, zero-cost to vet against owned [[Pro-MB]].
   - → [[Pro-MB]], [[Multiband Compression]] — Sage Audio, [Mastering Compression Settings](https://www.youtube.com/watch?v=YUn31aE9X_8)
 - **Analog Obsession SSL emulation (free)**
@@ -975,16 +997,20 @@ tags: [plugins, wishlist, reference]
   - Free — worth vetting directly against the character Pro-C2 already covers.
   - → [[Pro-C 2]], [[Parallel Processing]] — Sage Audio, [Mastering Compression Settings](https://www.youtube.com/watch?v=YUn31aE9X_8)
 - **Eventide Omnipressor**
-  - a compressor that runs compression above threshold and expansion below it *simultaneously* in one device, keeping loud parts quieter and quiet parts louder at once — a genuinely different mechanism from a parallel-compression blend.
+  - A compressor that runs compression above threshold and expansion below it *simultaneously* in one device, keeping loud parts quieter and quiet parts louder at once — a genuinely different mechanism from a parallel-compression blend.
   - Mastering-safe use: both ranges limited to ~1 dB, ratio/function near the middle, careful threshold — works especially well right before the final limiter for extra loudness without heavy peak attenuation.
   - No owned equivalent for the single-device routing; two instances of a compressor (one compressing, one expanding) can approximate it, see the Melda M Compressor entry below.
-  - A second, independent video runs it even simpler — **compression and expansion both left OFF entirely**
+  - A second, independent video runs it even simpler — **compression and expansion both left OFF entirely**.
   - Just inserting the plugin on a mix maximizes the overall signal by a few dB while imparting a strong 3rd-order harmonic, described as the majority of that chain's total maximization. → [[Compression]], [[Parallel Processing]], [[Master Chain]]
-  - Sage Audio, [Mastering Compression Settings](https://www.youtube.com/watch?v=YUn31aE9X_8) & [My Favorite Mastering Chain - Why Simple is Better](https://www.youtube.com/watch?v=bLVMsAwjRPw) **Third sighting, a different use — as a transient/sustain splitter, not a compressor.** On a synth chord layer, transient control turned way down and sustain turned way up to soften a plucky/organ-like attack and make the layer feel more "drawn out," paired with a second, more standard heavy compressor after it for extra glue
-  - a genuinely different application from the ratio/threshold compression-mastering uses logged above.
+  - Sage Audio, [Mastering Compression Settings](https://www.youtube.com/watch?v=YUn31aE9X_8) & [My Favorite Mastering Chain - Why Simple is Better](https://www.youtube.com/watch?v=bLVMsAwjRPw)
+  - **Third sighting, a different use: a transient/sustain splitter, not a compressor.**
+    - On a synth chord layer: transient control turned way down, sustain way up.
+    - Softens a plucky/organ-like attack and makes the layer feel more "drawn out."
+    - Paired with a second, more standard heavy compressor after it for extra glue.
+  - A genuinely different application from the ratio/threshold compression-mastering uses logged above.
   - → [[Layering and Stacking]] — Overmono (Tape Notes), [[TN 187 Overmono - Full Video Episode]]
 - **Melda M Compressor (free)**
-  - a free compressor doing double duty across two mastering techniques in the same video: two instances (one compressing, one expanding) as a routing-different-but-functional stand-in for the Eventide Omnipressor above
+  - A free compressor doing double duty across two mastering techniques in the same video: two instances (one compressing, one expanding) as a routing-different-but-functional stand-in for the Eventide Omnipressor above.
   - And, separately, its custom-shape mode as a free upward-compression option (alongside owned [[Oxford Inflator]] and [[OTT]]) plus a Stereo→Mid routing switch for mid-image-only stereo-expansion compression (see [[Width and Stereo]]).
   - Free, three genuine techniques from one plugin — worth grabbing to vet.
   - → [[Oxford Inflator]], [[Width and Stereo]], [[Compression]] — Sage Audio, [Mastering Compression Settings](https://www.youtube.com/watch?v=YUn31aE9X_8)
@@ -1006,27 +1032,27 @@ tags: [plugins, wishlist, reference]
   - The video's stated **personal favorite** upward-compression option: increases perceived detail and loudness without attenuating peaks at all.
   - A different Sonnox product from owned [[Oxford Inflator]] (which shares the vendor and general "upward processing" category but is a distinct plugin).
   - Name as heard in captions ("the sonics limiters enhanced function") — read as Sonnox Oxford Limiter's Enhance mode; confidence moderate.
-  - A second, independent video names the same Enhance function again, this time specifically paired with **dual-mono (unlinked L/R) limiting**
-  - Two instances of this limiter, one per channel, unlinked, each attenuating only when its own side crosses threshold
-  - As a way to push a master louder than a linked-channel setup allows
+  - A second, independent video names the same Enhance function again, this time specifically paired with **dual-mono (unlinked L/R) limiting**.
+  - Two instances of this limiter, one per channel, unlinked, each attenuating only when its own side crosses threshold.
+  - As a way to push a master louder than a linked-channel setup allows.
   - See [[Master Chain]]'s Variations and [[Limiting]] for the full technique and the tension it raises against the vault's existing linked-channel research target.
-  - A third, independent video names it again, this time run **first in a two-limiter series feeding [[Pro-L 2]]**
-  - The Oxford Limiter's Enhance-driven "thick and full" character followed by Pro-L 2's "modern" dynamic algorithm, combined described as full/aggressive/upfront
+  - A third, independent video names it again, this time run **first in a two-limiter series feeding [[Pro-L 2]]**.
+  - The Oxford Limiter's Enhance-driven "thick and full" character followed by Pro-L 2's "modern" dynamic algorithm, combined described as full/aggressive/upfront.
   - Alongside a preference for oversampling + very low lookahead over the limiter's own true-peak mode.
   - A fourth, independent video names it again as a **"recent go-to,"** used with the Enhance feature pushed to a **higher level**, at **~3–5 dB of attenuation** — the simplest of the four sourced mentions, just a straightforward limiter pick rather than a paired technique.
   - A fifth, independent video gives the sharpest technical answer yet to "what is Enhance, exactly"
-  - **it's the same processing as [[Oxford Inflator]] with Curve set to 50**, but the two differ in harmonic balance: Oxford Inflator's harmonics run higher in the lows and subtler in the highs, while Enhance reads more balanced, with extra high-frequency harmonic emphasis that ties the top end back to the song's root note
+  - **it's the same processing as [[Oxford Inflator]] with Curve set to 50**, but the two differ in harmonic balance: Oxford Inflator's harmonics run higher in the lows and subtler in the highs, while Enhance reads more balanced, with extra high-frequency harmonic emphasis that ties the top end back to the song's root note.
   - That same video runs it for maximization rather than limiting (as most of the entries above already do) as one stage of a 7-processor personal chain.
-  - A sixth, independent video runs it as a **first-stage peak limiter** (not the upward-processing/Enhance-only role most of the entries above cover) on an EDM master: **fast attack, fast release, no dithering, no auto gain compensation**, Enhance dialed to **~25%**
-  - Enhance's job here is specifically to bring up quiet detail *including the white noise a preceding hard-clip stage adds* (see [[kHs Clipper]]), reading fuller/more aggressive without needing more peak attenuation
-  - a second limiter runs after it for the loudness push (see [[Pro-L 2]]'s de-linked-channel EDM entry). → [[Oxford Inflator]], [[Clipping and Loudness]], [[Limiting]], [[Master Chain]], [[Pro-L 2]], [[kHs Clipper]]
+  - A sixth, independent video runs it as a **first-stage peak limiter** (not the upward-processing/Enhance-only role most of the entries above cover) on an EDM master: **fast attack, fast release, no dithering, no auto gain compensation**, Enhance dialed to **~25%**.
+  - Enhance's job here is specifically to bring up quiet detail *including the white noise a preceding hard-clip stage adds* (see [[kHs Clipper]]), reading fuller/more aggressive without needing more peak attenuation.
+  - A second limiter runs after it for the loudness push (see [[Pro-L 2]]'s de-linked-channel EDM entry). → [[Oxford Inflator]], [[Clipping and Loudness]], [[Limiting]], [[Master Chain]], [[Pro-L 2]], [[kHs Clipper]]
   - Sage Audio, [Mastering Compression Settings](https://www.youtube.com/watch?v=YUn31aE9X_8), [Mastering Loud But Not Squashed](https://www.youtube.com/watch?v=YJVE4_CQ9Ts), [How to Master a Song Start to Finish](https://www.youtube.com/watch?v=aUygMNRx2yE), [How to Make a Mastering Chain](https://www.youtube.com/watch?v=WNkkwWh7DJg), [My Favorite Mastering Chain - Why Simple is Better](https://www.youtube.com/watch?v=bLVMsAwjRPw) & [Creating an EDM Mastering Chain in 10 Steps](https://www.youtube.com/watch?v=yOJ-EtjFD34)
 - **A free limiter, name unclear from captions (heard as "CS DSP Factory Limiter 1")**
-  - Named as the video's stated **favorite free limiter option**, described as having a "really aggressive and detailed sound." Distinct from this list's already-vetted **Limiter No. 6** free pick below — don't conflate the two
+  - Named as the video's stated **favorite free limiter option**, described as having a "really aggressive and detailed sound." Distinct from this list's already-vetted **Limiter No. 6** free pick below — don't conflate the two.
   - This one's real identity is genuinely unclear and worth confirming by ear/credits before searching for it by this garbled name.
   - → [[Limiting]], [[Master Chain]] — Sage Audio, [How to Make a Mastering Chain](https://www.youtube.com/watch?v=WNkkwWh7DJg)
 - **Tone Boosters Sibilance 4**
-  - a de-esser praised for "a lot of control" and being "really affordable," named alongside a Weiss de-esser and the free TDR de-esser for mastering-stage de-essing (5–8 kHz sibilant range, careful threshold setting).
+  - A de-esser praised for "a lot of control" and being "really affordable," named alongside a Weiss de-esser and the free TDR de-esser for mastering-stage de-essing (5–8 kHz sibilant range, careful threshold setting).
   - Owned equivalent: [[Pro-DS]].
   - → [[Pro-DS]], [[De-essing]] — Sage Audio, [Mastering Compression Settings](https://www.youtube.com/watch?v=YUn31aE9X_8)
 - **Baby Audio Smooth Operator**
@@ -1034,7 +1060,7 @@ tags: [plugins, wishlist, reference]
   - Low priority to vet since [[Soothe2]] is already owned and enriched with the exact technique (Bounce to the Grammy Awards preset).
   - → [[Soothe2]] — Sage Audio, [Mastering Compression Settings](https://www.youtube.com/watch?v=YUn31aE9X_8)
 - **TDR Kotelnikov (Tokyo Dawn Labs, free)**
-  - An RMS/Peak-blend mastering compressor: a Peak/RMS detector blend switch lets you dial a mostly-RMS, small-Peak compression for an inaudible 1–2 dB mastering-glue pass, so a downstream limiter only has to catch a few dB. Free and zero-cost to grab
+  - An RMS/Peak-blend mastering compressor: a Peak/RMS detector blend switch lets you dial a mostly-RMS, small-Peak compression for an inaudible 1–2 dB mastering-glue pass, so a downstream limiter only has to catch a few dB. Free and zero-cost to grab.
   - Owned equivalent already covers the same mechanic — [[Glue Compressor]] has its own Peak/RMS switch and can be dialed the same way.
   - → [[Glue Compressor]], [[Compression]], [[Master Chain]] — Sage Audio, [The Only Music Mastering Video You'll Ever Need](https://www.youtube.com/watch?v=M88T8jFL2uU)
 - **A PSP-brand saturator (exact model unclear from captions, distinct from PSP Vintage Warmer 2 below)**
@@ -1044,12 +1070,12 @@ tags: [plugins, wishlist, reference]
   - → [[Saturator]], [[Saturn 2]], [[Saturation and Distortion]] — Sage Audio, [Mastering Loud But Not Squashed](https://www.youtube.com/watch?v=YJVE4_CQ9Ts)
 - **PSP Vintage Warmer 2**
   - An upward processor/saturator whose "knee function" is singled out as "a personal favorite" for the loudness-without-heavy-limiting stage of a mastering chain (reshapes the waveform from its quietest points up, distinct harmonic character from other upward processors).
-  - Second video's specific technique: the Knee control amplifies quieter details similarly to the Inflator, compression only begins at a higher amplitude and stays subtle even then, and
-  - Unlike most limiters — its brick-wall limiting function can be switched off entirely, letting you hand-balance maximization against peak monitoring instead of the plugin enforcing a hard ceiling
+  - Second video's specific technique: the Knee control amplifies quieter details similarly to the Inflator, compression only begins at a higher amplitude and stays subtle even then, and.
+  - Unlike most limiters — its brick-wall limiting function can be switched off entirely, letting you hand-balance maximization against peak monitoring instead of the plugin enforcing a hard ceiling.
   - Worked setting: pull input Drive down ~4 dB and increase the Knee for strong maximization with zero attenuation until about −12 dB and no significant attenuation until about −3 dB (Mix can bring in more dry signal for added transient detail on top of that).
   - Owned equivalent for the role: [[Oxford Inflator]] — vet whether the specific knee-function character is worth owning a second unit for variety.
-  - Third reuse: a mix-engineer (not just mastering) endorsement for its "snap" character on a **percussion parallel bus**
-  - Auditioned alongside a Chris Lord-Alge-style 1176 and a Puig Tec-style EQ on a film/game percussion stem, with an explicit latency caution raised before committing another device to the send
+  - Third reuse: a mix-engineer (not just mastering) endorsement for its "snap" character on a **percussion parallel bus**.
+  - Auditioned alongside a Chris Lord-Alge-style 1176 and a Puig Tec-style EQ on a film/game percussion stem, with an explicit latency caution raised before committing another device to the send.
   - Unlike the mastering uses above this one is qualitative only, no Knee/Drive numbers given. → [[Oxford Inflator]], [[Saturation and Distortion]], [[Clipping and Loudness]], [[Limiting]], [[UAD UA 1176LN]], [[Parallel Comp Send]], [[Parallel Processing]]
   - Sage Audio, [The Only Music Mastering Video You'll Ever Need](https://www.youtube.com/watch?v=M88T8jFL2uU) & [Stop Limiting Your Masters](https://www.youtube.com/watch?v=s_LDCzWx20g)
   - Mix with the Masters (Alan Meyerson), [[Adding impact to percussions with Alan Meyerson]]
@@ -1058,16 +1084,16 @@ tags: [plugins, wishlist, reference]
   - Owned equivalent for the role: [[Oxford Inflator]]; pricier unit, low priority to vet.
   - → [[Oxford Inflator]], [[Saturation and Distortion]] — Sage Audio, [The Only Music Mastering Video You'll Ever Need](https://www.youtube.com/watch?v=M88T8jFL2uU)
 - **Voxengo Elephant**
-  - a mastering limiter praised for exposing nearly every parameter (attack, release, shape, time, expansion into the limiter, channel link) rather than for being uniquely transparent
+  - A mastering limiter praised for exposing nearly every parameter (attack, release, shape, time, expansion into the limiter, channel link) rather than for being uniquely transparent.
   - "whichever limiter you use is fine" is the video's actual framing, so this is a workflow/control-surface endorsement more than a sonic one.
   - Owned equivalents already cover the settings demoed (release >100 ms, link 60–80%, max 3 dB GR): [[Pro-L 2]], [[Ozone 9 Maximizer]].
   - A second, independent Sage Audio ranked-picks video names it again as "best overall sounding limiter" (opinion-framed, alongside Limiter No. 6/Waves L1/[[Pro-L 2]]/Newfangled Audio Elevate — see those entries above).
-  - A third, independent video names it as the final stage of a 7-processor personal mastering chain, run **deliberately doing almost nothing**
+  - A third, independent video names it as the final stage of a 7-processor personal mastering chain, run **deliberately doing almost nothing**.
   - Because the chain's earlier stages already build loudness through upward maximization, ~2 dB GR or less on a worked example (integrated LUFS ≈ −8).
   - Settings: **channel linking kept high** for mono compatibility, **2x oversampling**, attack/release/shape only tweaked if a transient change is actually audible.
   - → [[Pro-L 2]], [[Ozone 9 Maximizer]], [[Limiting]], [[Master Chain]] — Sage Audio, [The Only Music Mastering Video You'll Ever Need](https://www.youtube.com/watch?v=M88T8jFL2uU), [How to Limit Your Master](https://www.youtube.com/watch?v=SrFwQqDMJQM) & [My Favorite Mastering Chain - Why Simple is Better](https://www.youtube.com/watch?v=bLVMsAwjRPw)
 - **Isolate (free)**
-  - a multiband splitter used purely as a measurement/diagnostic tool: split the spectrum into adjustable crossover bands, solo one band at a time, and measure its peak:RMS ratio against published crest-factor research to check a master's dynamic range by frequency range.
+  - A multiband splitter used purely as a measurement/diagnostic tool: split the spectrum into adjustable crossover bands, solo one band at a time, and measure its peak:RMS ratio against published crest-factor research to check a master's dynamic range by frequency range.
   - Zero cost, worth grabbing for the occasional research-driven QC pass.
   - → [[Multiband Compression]] — Sage Audio, [Audio Mastering Science: Using Research to Make Informed Decisions](https://www.youtube.com/watch?v=21dpmumO4So)
 - **Split EQ (Eventide)**
@@ -1077,11 +1103,11 @@ tags: [plugins, wishlist, reference]
   - → [[EQ]] — Sage Audio, [All Processing is Connected - Crucial Knowledge for Pro Mixes & Masters](https://www.youtube.com/watch?v=XV-0rdUrgHs)
 - **Big Kick** — a kick-synthesis plugin (synth-based, not sample-based) used as Disclosure's go-to starting point for from-scratch kick design: tuned to the song's key, shaped mainly via Attack and Decay/length. → [[Kick Design]] — Disclosure (Sol State), [Disclosure's Signature Kick](https://www.youtube.com/watch?v=N60Jcn9zfBo)
 - **Cableguys PanCake 2 (FREE)**
-  - a drawable-curve auto-panner explicitly pitched over Ableton's stock Auto Pan for complex panning (nonlinear hi-hat pan-narrowing, randomized drone-layer drift); zero-cost, genuine capability gap vs. the owned stock Auto Pan.
+  - A drawable-curve auto-panner explicitly pitched over Ableton's stock Auto Pan for complex panning (nonlinear hi-hat pan-narrowing, randomized drone-layer drift); zero-cost, genuine capability gap vs. the owned stock Auto Pan.
   - → [[Auto Pan]] — Sol State, [20 Best FREE VSTs/Plugins for EDM/House](https://www.youtube.com/watch?v=X7oHh7dyC28)
 - **TAL-Filter-2 (FREE)** — a filter plugin whose standout feature is a hand-drawable, tempo-synced modulation curve (not a fixed LFO), with toggleable depth/resonance/filter-mode; used to add movement to synths. → [[Auto Filter]] — Sol State, [20 Best FREE VSTs/Plugins for EDM/House](https://www.youtube.com/watch?v=X7oHh7dyC28)
 - **Spec Ops ($100)**
-  - a spectral bin-editor: splits audio into tiny frequency-domain "bins," then lets you rearrange/relocate/mute/change the volume of individual bins almost like a surgical, drawable EQ — draw patterns directly onto the bin display to carve out entirely new rhythmic glitch textures from any source.
+  - A spectral bin-editor: splits audio into tiny frequency-domain "bins," then lets you rearrange/relocate/mute/change the volume of individual bins almost like a surgical, drawable EQ — draw patterns directly onto the bin display to carve out entirely new rhythmic glitch textures from any source.
   - Pricey but the deepest option of the three glitch plugins in the same video.
   - → [[Sampling and Sound Selection]] — You Suck at Producing (Underbelly ft. Scroll), [5 Ways Of Adding INSANE Glitch Effects To Your Music](https://www.youtube.com/watch?v=8Q3nWNOFiXc)
 - **Polyverse Codec (FREE)**
@@ -1094,59 +1120,69 @@ tags: [plugins, wishlist, reference]
   - Vendor/exact product name unconfirmed from captions.
   - → [[Saturation and Distortion]] — You Suck at Producing (Underbelly ft. Scroll), [5 Ways Of Adding INSANE Glitch Effects To Your Music](https://www.youtube.com/watch?v=8Q3nWNOFiXc)
 - **BLEASS Granulizer**
-  - a granular plugin used to expand a shimmer/grain-delay pass on a vocal into a fuller wash
+  - A granular plugin used to expand a shimmer/grain-delay pass on a vocal into a fuller wash.
   - Its "Multi-Bus Dream" preset pitches grains both up AND down by octaves simultaneously for a denser texture than a single-direction grain delay.
   - Name as heard in captions ("blee ask granulizer").
   - → [[Grain Delay]] — You Suck at Producing, [The best FX for creating LUSH Soundscapes](https://www.youtube.com/watch?v=wysKsyJf7dg)
 - **Fragments** — a further granular-texture plugin option in the same family as BLEASS Granulizer, name-dropped as an alternative worth checking; exact vendor unconfirmed from the video. → [[Grain Delay]] — You Suck at Producing, [The best FX for creating LUSH Soundscapes](https://www.youtube.com/watch?v=wysKsyJf7dg)
 - **Sketch Cassette (tape emulation)**
-  - a bundle of tape/lo-fi effects in one plugin; the **Dropouts** feature (crank Depth, Width, and Intensity together) creates a randomized panning effect that adds fragility/movement to a sound, alongside a classic pitch-wobble control.
+  - A bundle of tape/lo-fi effects in one plugin; the **Dropouts** feature (crank Depth, Width, and Intensity together) creates a randomized panning effect that adds fragility/movement to a sound, alongside a classic pitch-wobble control.
   - A second video cranks the **Worn** knob for extra lo-fi degradation alongside the Dropouts Depth control for randomized auto-panning on a guitar layer.
   - Name as heard in captions. → [[Chorus-Ensemble]], [[Auto Pan]] — You Suck at Producing, [The best FX for creating LUSH Soundscapes](https://www.youtube.com/watch?v=wysKsyJf7dg) · [How To Make EDM (Emo Dance Music)](https://www.youtube.com/watch?v=skrcNjB4NIc).
-  - Reused a third time (captioned "sketch cassette 2"), its **"Gentle Modulation" preset** applied to a strings/pad chord layer purely for vintage character, before any EQ/reverb/delay processing runs
-  - — loner, [is this the best new vst for adding vocals to your melodies!?](https://www.youtube.com/watch?v=uQyDT0NEfTE)
+  - Reused a third time (captioned "sketch cassette 2"), its **"Gentle Modulation" preset** applied to a strings/pad chord layer purely for vintage character, before any EQ/reverb/delay processing runs.
+  - *Source:* loner, [is this the best new vst for adding vocals to your melodies!?](https://www.youtube.com/watch?v=uQyDT0NEfTE)
 - **Custom harmonic-reduction + time-wobble device (name heard as "Eli der")**
-  - An unowned Max for Live-style device (built by a friend of the channel) that reduces a sound down to a set/adjustable number of harmonics, with a "wobble" character created by modulating its time parameter
+  - An unowned Max for Live-style device (built by a friend of the channel) that reduces a sound down to a set/adjustable number of harmonics, with a "wobble" character created by modulating its time parameter.
   - Used on a sparse detail layer for extra motion/character on an otherwise plain sine-wave element.
   - Vendor/exact product unconfirmed from captions; name as heard.
   - → [[Modulation]] — You Suck at Producing, [How to get INSANELY loud mixes (ASMR Tutorial)](https://www.youtube.com/watch?v=lV_lpR2Wgv8)
 - **Chroma**
-  - Described as "Auto-Tune on steroids": run any sound through it, select a key, and it automatically harmonizes/plays chords in that scale on top of the source
+  - Described as "Auto-Tune on steroids": run any sound through it, select a key, and it automatically harmonizes/plays chords in that scale on top of the source.
   - Used to layer real harmony onto a riddim bassline so listeners get chords without consciously registering it as a harmony device.
   - Vendor/exact product unconfirmed from the video; name as heard in captions.
   - → [[Masking and Carving]] — You Suck at Producing (Underbelly ft. San Holo), [How To Make WHOLESOME RIDDIM with San Holo](https://www.youtube.com/watch?v=sVpQB8yh9xs)
-- **Fat Rack (El Groove / Eli derp)** — a bass-processing rack/preset chain stacked alongside a phase disperser and [[OTT]] on riddim bass patches for extra glue/character; specific vendor and purchase link not given, name as heard in captions ("El Groove's beautiful Fat Rack" / elsewhere "Eli der's fat rack"). Reused across multiple videos: as a final distortion stage on a from-scratch Serum kick; as a guitar-amp distortion stage with **Amount** and **Focus** both maxed, alongside **Bridge Mute** and **pinch-harmonics** modes; and repeatedly on bass layers as the go-to heavy-compression/distortion stage. Eli derp is a recurring collaborator/sound-designer credited across several of this channel's videos for gun-bass patches, this rack, and other custom devices below — and, in his own dedicated bass breakdown, describes chaining it deep into an already-long FX chain (EQ8 → Chorus-Ensemble → spectral dynamics → VintageVerb → low-cut → Auto Pan-as-LFO → saturation → mid-side EQ → Soothe 2 → more spectral dynamics → Pro-Q) rather than as a single quick finishing stage. → [[Serum 2]], [[Bass Design]] — You Suck at Producing (Underbelly ft. San Holo), [How To Make WHOLESOME RIDDIM with San Holo](https://www.youtube.com/watch?v=sVpQB8yh9xs) · [5 Ways To Make Any Genre Sound 'Hyper'](https://www.youtube.com/watch?v=MFCiyKwWjeQ) · [Ableton Tricks I Learned From Remixing Mr. Bill](https://www.youtube.com/watch?v=xk8HsgS9Gbc) · [How To Make EDM (Emo Dance Music)](https://www.youtube.com/watch?v=skrcNjB4NIc) · [How To Make Insanely Phat Basses with @eliderp_](https://www.youtube.com/watch?v=8a84OhMSfzM)
+- **Fat Rack (El Groove / Eli derp)**
+  - A bass-processing rack/preset chain stacked alongside a phase disperser and [[OTT]] on riddim bass patches for extra glue and character.
+  - Vendor and purchase link not given; name as heard in captions ("El Groove's beautiful Fat Rack" / "Eli der's fat rack").
+  - Reused across multiple videos:
+    - Final distortion stage on a from-scratch Serum kick.
+    - Guitar-amp distortion stage with **Amount** and **Focus** both maxed, alongside **Bridge Mute** and **pinch-harmonics** modes.
+    - Repeatedly on bass layers as the go-to heavy compression/distortion stage.
+  - Eli derp is a recurring collaborator/sound designer credited across several of this channel's videos (gun-bass patches, this rack, other custom devices below).
+  - In his own bass breakdown he chains it deep into an already-long FX chain, not as a quick finishing stage:
+    - EQ8 → Chorus-Ensemble → spectral dynamics → VintageVerb → low-cut → Auto Pan-as-LFO → saturation → mid-side EQ → Soothe 2 → more spectral dynamics → Pro-Q.
+  - → [[Serum 2]], [[Bass Design]]; You Suck at Producing (Underbelly ft. San Holo), [How To Make WHOLESOME RIDDIM with San Holo](https://www.youtube.com/watch?v=sVpQB8yh9xs) · [5 Ways To Make Any Genre Sound 'Hyper'](https://www.youtube.com/watch?v=MFCiyKwWjeQ) · [Ableton Tricks I Learned From Remixing Mr. Bill](https://www.youtube.com/watch?v=xk8HsgS9Gbc) · [How To Make EDM (Emo Dance Music)](https://www.youtube.com/watch?v=skrcNjB4NIc) · [How To Make Insanely Phat Basses with @eliderp_](https://www.youtube.com/watch?v=8a84OhMSfzM)
 - **Spitfire LABS (free) — Tape Orchestra pack**
-  - a free sample-instrument platform
+  - A free sample-instrument platform.
   - The Tape Orchestra pack specifically ships orchestral sounds with lo-fi character (flutter, vinyl-crackle-adjacent texture) already baked into the samples, used as an instant lo-fi orchestral bed without needing to add tape/vinyl plugins afterward.
   - → [[Ambient Texture and Field Recording]] — You Suck at Producing (Underbelly ft. Arbor), [how to turn simple lofi beats into FULL SONGS ft. @prodarbour](https://www.youtube.com/watch?v=VOMJUqx_rm0)
 - **Stark**
-  - a guitar amp/DI plugin used as the core signal chain for double-tracked (L/R) arp and chord guitar layers, each running the same chain: Stark → [[Hybrid Reverb]] (light space) → a Vibrato effect → Sketch Cassette (cassette emulation, see above) → a simple EQ.
+  - A guitar amp/DI plugin used as the core signal chain for double-tracked (L/R) arp and chord guitar layers, each running the same chain: Stark → [[Hybrid Reverb]] (light space) → a Vibrato effect → Sketch Cassette (cassette emulation, see above) → a simple EQ.
   - A later "high guitar" section uses a different, simpler chain instead — Amp + Cabinet on default settings into a heavy distortion stage (name heard as "Mega," vendor unconfirmed) with Drive pushed high and Wet at 100%.
   - → [[Bass Design]] — You Suck at Producing (Underbelly ft. Arbor), [how to turn simple lofi beats into FULL SONGS ft. @prodarbour](https://www.youtube.com/watch?v=VOMJUqx_rm0)
-  - **Vendor identified: Klevgrand**
+  - **Vendor identified: Klevgrand**.
     - ("Stark by Cleve Grand" in auto-captions — confirmed via the real product, Klevgrand's amp simulator with Amplifier/Cabinet/Room/Pedal Board modules).
-    - **New use case:** the core amp-sim stage of a from-scratch 60s/70s psych-rock guitar recreation — "British Guitar A1" amp model, Drive-voiced, "Wide Large" cabinet preset, built-in reverb turned OFF (a separate reverb stage handled that later in the chain)
+    - **New use case:** the core amp-sim stage of a from-scratch 60s/70s psych-rock guitar recreation — "British Guitar A1" amp model, Drive-voiced, "Wide Large" cabinet preset, built-in reverb turned OFF (a separate reverb stage handled that later in the chain).
     - Its built-in **vibrato pedal** was singled out as more important to the psychedelic character than the amp model itself.
     - → [[Modulation]], [[Beatles Psych-Rock Sample Chain]], [[Fender Stratocaster]] — loner, [these 1960's production secrets will change the way you make samples!?](https://www.youtube.com/watch?v=Ngz_fZraTP4)
-  - **Fourth reuse: run on a synth PAD, not a guitar, purely to re-tone a sound loner didn't like the character of**
+  - **Fourth reuse: run on a synth PAD, not a guitar, purely to re-tone a sound loner didn't like the character of**.
     - Followed by an EQ cut on the low end.
     - Owned amp-sim equivalent already covers this same non-guitar-reuse pattern: [[Morgan Amps Suite]].
     - → [[Morgan Amps Suite]], [[EQ]], [[Sound Selection Guide]] — loner, [turning your melodies into crazy full samples!?](https://www.youtube.com/watch?v=M8saMeKUdTE)
 - **Xfer Dimension Expander (free)**
-  - a standalone free stereo-widening plugin from Xfer (Serum's maker, Steve Duda), functionally the free/general-purpose version of Serum's own "Dimension" half of its Hyper/Dimension FX slot — a no-cost widener for any non-Serum bass/808.
+  - A standalone free stereo-widening plugin from Xfer (Serum's maker, Steve Duda), functionally the free/general-purpose version of Serum's own "Dimension" half of its Hyper/Dimension FX slot — a no-cost widener for any non-Serum bass/808.
   - → [[Serum 2]] — You Suck at Producing (Underbelly ft. Pixelwax), [Sound Design walkthrough of my new song with Pixelwax!](https://www.youtube.com/watch?v=IOc-lDT6_ZA)
 - **Loom (u-he)**
-  - a wavetable/resynthesis synth praised specifically for how easily it makes bell-like tones and for a built-in "spectral distortion" character
+  - A wavetable/resynthesis synth praised specifically for how easily it makes bell-like tones and for a built-in "spectral distortion" character.
   - Also has a wavetable-scanning resynthesis mode that analyzes an input sound and tries to reconstruct its harmonics as a scannable wavetable.
   - Used as the core of a melodic "gun bass" layer and a heavily-processed "squishy" texture layer.
   - → [[Layering and Stacking]], [[Bass Design]] — Eli derp, [How To Make Insanely Phat Basses with @eliderp_](https://www.youtube.com/watch?v=8a84OhMSfzM)
 - **MSpectralDynamics-type spectral dynamics processor (name heard as "Spectral Dynamics" / "DSM3", vendor unconfirmed — likely MeldaProduction)**
-  - a spectral-domain dynamics tool used twice in the same chain to flatten/brighten a sound's spectrum, and separately on a group/bus in a **Gate** mode specifically to clean up a bright layer's high end ("without the gate it's just high end, with the gate it's better high end") without changing the overall tonal balance.
+  - A spectral-domain dynamics tool used twice in the same chain to flatten/brighten a sound's spectrum, and separately on a group/bus in a **Gate** mode specifically to clean up a bright layer's high end ("without the gate it's just high end, with the gate it's better high end") without changing the overall tonal balance.
   - Name uncertain from garbled captions.
   - → [[EQ]], [[Bass Design]] — Eli derp, [How To Make Insanely Phat Basses with @eliderp_](https://www.youtube.com/watch?v=8a84OhMSfzM)
 - **Real 8**
-  - a "fake guitar" virtual-guitar instrument plugin used as the source for an entire song's guitar parts (and, doubled up with heavy processing, a bass layer) without recording a real instrument.
+  - A "fake guitar" virtual-guitar instrument plugin used as the source for an entire song's guitar parts (and, doubled up with heavy processing, a bass layer) without recording a real instrument.
   - → [[Bass Design]] — You Suck at Producing (Underbelly), [How To Make EDM (Emo Dance Music)](https://www.youtube.com/watch?v=skrcNjB4NIc)
 - **Emissary** — an amp-simulation plugin used on guitar and guitar-derived bass sources for extra crunch/character, A/B'd on and off to confirm the difference. → [[Bass Design]] — You Suck at Producing (Underbelly), [How To Make EDM (Emo Dance Music)](https://www.youtube.com/watch?v=skrcNjB4NIc)
 - **Color (free Max for Live)** — a lo-fi device with an "Age" control; cranking Age all the way up gives an exaggerated, degraded lo-fi character ("homework music" texture). — You Suck at Producing (Underbelly), [How To Make EDM (Emo Dance Music)](https://www.youtube.com/watch?v=skrcNjB4NIc)
@@ -1159,179 +1195,213 @@ tags: [plugins, wishlist, reference]
   - Vendor/exact product unconfirmed from captions; name as heard.
   - → [[Modulation]] — You Suck at Producing (Underbelly), [How To Make EDM (Emo Dance Music)](https://www.youtube.com/watch?v=skrcNjB4NIc)
 - **Digitalis**
-  - a lo-fi/downsample plugin for an exaggerated "downloading over dial-up on Limewire" digital-nostalgia character; positioned in the video as the paid option vs. stacking stock Ableton bitcrush/downsample effects for a similar (if less extreme) result.
+  - A lo-fi/downsample plugin for an exaggerated "downloading over dial-up on Limewire" digital-nostalgia character; positioned in the video as the paid option vs. stacking stock Ableton bitcrush/downsample effects for a similar (if less extreme) result.
   - Vendor unconfirmed from captions; name as heard.
   - → [[Saturation and Distortion]] — You Suck at Producing, [5 Ways To Make Any Genre Sound 'Hyper'](https://www.youtube.com/watch?v=MFCiyKwWjeQ)
 - **Duck Buddy (free Max for Live)**
-  - a MIDI-note-triggered sidechain: unlike a normal compressor it doesn't listen to the kick's audio at all, it reads the kick track's MIDI notes and applies a pre-built volume-duck curve to whatever track it's inserted on.
+  - A MIDI-note-triggered sidechain: unlike a normal compressor it doesn't listen to the kick's audio at all, it reads the kick track's MIDI notes and applies a pre-built volume-duck curve to whatever track it's inserted on.
   - Route: drag the kick's MIDI into the mix session as a muted "Sidechain Input" track, group everything else, and feed Duck Buddy on that group from the Sidechain Input track.
   - → [[Sidechaining]] — You Suck at Producing, [You Suck at Mixing: The Ultimate Guide](https://www.youtube.com/watch?v=YSR6P2G5GvY)
 - **New Fangled Saturate**
-  - a saturator/clipper used as an entire mastering chain in place of a limiter: clip shape switched Soft→Hard, an Auto toggle auto-gain-matches output so Drive can be judged by ear without the "louder = better" illusion, plus a meter showing exactly how much is being shaved off the peaks.
+  - A saturator/clipper used as an entire mastering chain in place of a limiter: clip shape switched Soft→Hard, an Auto toggle auto-gain-matches output so Drive can be judged by ear without the "louder = better" illusion, plus a meter showing exactly how much is being shaved off the peaks.
   - → [[Clipping and Loudness]] — You Suck at Producing, [You Suck at Mixing: The Ultimate Guide](https://www.youtube.com/watch?v=YSR6P2G5GvY)
 - **Polyverse Filterverse** — a multi-filter/EQ-boost plugin: stacks several filter shapes with built-in EQ boosts and tempo-synced modulation in one window, demoed making a filtered melody move with the tempo plus added distortion. → [[EQ]] — Synthet, [what is a filter in music production](https://www.youtube.com/watch?v=CN8ExY1s3r0)
 - **Panomatic** — a dedicated panning-modulation plugin for a cyclical pan-cycling effect, the pan-axis equivalent of tremolo (volume) and vibrato (pitch). → [[Modulation]] — Synthet, [everyone should learn this effect..](https://www.youtube.com/watch?v=U_lj3MTSaho)
 - **Hologram Electronics Chroma Console (hardware pedal, not a plugin)**
-  - a multi-effects pedal built around 4 freely-routable modules (reconfigurable signal flow rather than a fixed chain).
+  - A multi-effects pedal built around 4 freely-routable modules (reconfigurable signal flow rather than a fixed chain).
   - Notable modules: a "Sweden" knob praised heavily but of genuinely uncertain function even to its user (preamp-drive or compressor, described both ways), a cassette-style module, and swell/space modules with reactive/triggered routing — playing the guitar can trigger a compressed swell in the space module.
   - Used as a mid-song texture switch on a lead-guitar part (swapped in and out mid-take, not a whole-song effect), confirming it's a real, repeatable arrangement tool for its owner rather than just a demo curiosity.
   - No direct owned equivalent for the reactive-routing/swell behavior; the cassette module alone would vet against owned [[Cassette]] first.
-  - — Zach Scholz, [This Pedal Turns Clean Guitars Into Vintage Records](https://www.youtube.com/watch?v=S6vUXzjrRBk) & [I Tried Recording a Song Like It's 1976](https://www.youtube.com/watch?v=6kA1mWeTiZc)
+  - *Source:* Zach Scholz, [This Pedal Turns Clean Guitars Into Vintage Records](https://www.youtube.com/watch?v=S6vUXzjrRBk) & [I Tried Recording a Song Like It's 1976](https://www.youtube.com/watch?v=6kA1mWeTiZc)
 - **Kilohearts Disperser**
-  - An all-pass phase-disperser snap-in tuned to a specific frequency (here, ~1244 Hz — roughly an 8th-harmonic multiple of a ~156 Hz D♯ bass note) for extra metallic motion/smear stacked on top of a dense bass build
+  - An all-pass phase-disperser snap-in tuned to a specific frequency (here, ~1244 Hz — roughly an 8th-harmonic multiple of a ~156 Hz D♯ bass note) for extra metallic motion/smear stacked on top of a dense bass build.
   - Used here via a preset rack built by a friend of the channel's ("Harris").
   - Part of the [[Bass Design]] escalation ladder.
-  - — dnksaus, [Tighten Your Sub Bass with CORPUS (Not Clickbait) \[I Swear\]](https://www.youtube.com/watch?v=260MHJtu0pc)
+  - *Source:* dnksaus, [Tighten Your Sub Bass with CORPUS (Not Clickbait) \[I Swear\]](https://www.youtube.com/watch?v=260MHJtu0pc)
 - **iZotope Trash (2)**
-  - a lo-fi/distortion plugin stacked after a phase-disperser for extra grit on a dense bass build, right before duplicating the whole chain for even more density.
+  - A lo-fi/distortion plugin stacked after a phase-disperser for extra grit on a dense bass build, right before duplicating the whole chain for even more density.
   - Part of the [[Bass Design]] escalation ladder.
-  - — dnksaus, [Tighten Your Sub Bass with CORPUS (Not Clickbait) \[I Swear\]](https://www.youtube.com/watch?v=260MHJtu0pc)
+  - *Source:* dnksaus, [Tighten Your Sub Bass with CORPUS (Not Clickbait) \[I Swear\]](https://www.youtube.com/watch?v=260MHJtu0pc)
 - **Chain Selector pack (dnksaus, Gumroad, paid)**
-  - a whole product line built on Ableton's Instrument/Drum Rack chain-selector mechanism (a 0–127 macro-mappable value that decides which rack chain plays): drum/sample-selector racks (drag a folder of samples into a rack's Chain window, distribute their zones equally, macro-map the selector), per-effect preset-randomizer racks built in parallel Standard and Suite editions (every factory preset of a given stock effect becomes its own chain, so "randomize" picks a genuinely different preset), a "3-in-one" stacked version of the preset randomizer, MIDI-effect randomizer racks (arp/chord voicings, a "Bouncing Notes" rack, Echo and other MIDI-FX presets — named on camera without enough detail to describe the exact mapping), single-effect "Picker" racks (Reverb Picker, EQ Picker, Distortion Picker) for buying just one category, and a "starter kit" scaffold for building a fully custom randomized synth from stacked preset-randomizer chains.
-  - No stock-plugin equivalent for the pack as a whole
+  - A product line built on Ableton's Instrument/Drum Rack chain-selector mechanism (a 0–127 macro-mappable value that decides which rack chain plays):
+    - Drum/sample-selector racks: drag a folder of samples into a rack's Chain window, distribute their zones equally, macro-map the selector.
+    - Per-effect preset-randomizer racks, in parallel Standard and Suite editions: every factory preset of a stock effect becomes its own chain, so "randomize" picks a genuinely different preset.
+    - A "3-in-one" stacked version of the preset randomizer.
+    - MIDI-effect randomizer racks (arp/chord voicings, a "Bouncing Notes" rack, Echo and other MIDI-FX presets); named on camera without enough detail to describe the mapping.
+    - Single-effect "Picker" racks (Reverb Picker, EQ Picker, Distortion Picker) for buying just one category.
+    - A "starter kit" scaffold for building a fully custom randomized synth from stacked preset-randomizer chains.
+  - No stock-plugin equivalent for the pack as a whole.
   - The underlying devices/presets are all owned Ableton stock, and the general technique (chain-selector + Distribute Ranges Equally, capped at 127 chains) is fully documented on [[Randomized Rack Design]] regardless of whether the pack itself is bought.
   - → [[Randomized Rack Design]], [[Drum Rack]] — dnksaus, [Chain Selector should be illegal holy sh*t](https://www.youtube.com/watch?v=U-XT1kPp-Yg)
 - **Sidechain Reverb rack (dnksaus rack pack)**
-  - a reverb pre-wired to duck under its dry source (rather than a plain always-wet send), applied here across a set of leads for a "spacey push" that doesn't wash out their attack.
+  - A reverb pre-wired to duck under its dry source (rather than a plain always-wet send), applied here across a set of leads for a "spacey push" that doesn't wash out their attack.
   - → [[Reverb]] — dnksaus, [How to Sound Design G JONES Style](https://www.youtube.com/watch?v=d6d7VA0jAW0)
 - **dnksaus Instrument Rack Pack (Gumroad, paid)**
   - His first standalone instrument rack pack, built entirely on stock Ableton devices and explicitly designed so every preset is fully randomizable.
-  - Highlights with real technique behind them: a "Saucer Kick" used in all his own default projects for cutting through a mix
-  - a 128-preset bass ("Baba Buoy") selectable via a single knob, which he routes into his own **Bass Enhancer** (already wishlisted below) afterward
-  - a "sustain bass" starter kit with a documented build order
-  - Saturate/waveshape first, then a [[Hybrid Reverb]] for space, with explicit control over where high-end distortion sits and how much low end gets isolated from mud (or kept dry) before any of that touches the low end
-  - An "Aggro Face Bass" and an FM "Base Factory Builder" (factory-mod built in, both independently randomizable) for dubstep-adjacent bass variation
-  - Drum one-shots (kick, rim, a metallic snare with a transient control) alongside the "hot iron sizzle" and "water starter" texture starters (see [[Sound Selection Guide]])
+  - Highlights with real technique behind them: a "Saucer Kick" used in all his own default projects for cutting through a mix.
+  - A 128-preset bass ("Baba Buoy") selectable via a single knob, which he routes into his own **Bass Enhancer** (already wishlisted below) afterward.
+  - A "sustain bass" starter kit with a documented build order.
+  - Saturate/waveshape first, then a [[Hybrid Reverb]] for space, with explicit control over where high-end distortion sits and how much low end gets isolated from mud (or kept dry) before any of that touches the low end.
+  - An "Aggro Face Bass" and an FM "Base Factory Builder" (factory-mod built in, both independently randomizable) for dubstep-adjacent bass variation.
+  - Drum one-shots (kick, rim, a metallic snare with a transient control) alongside the "hot iron sizzle" and "water starter" texture starters (see [[Sound Selection Guide]]).
   - And hybrid trap leads.
   - Said to be an ongoing project he plans to roughly double in size.
   - No stock-plugin equivalent for the pack as a whole — the individual devices underneath are all owned Ableton stock.
-  - — dnksaus, [Instrument Racks + Dank Sauces Updates](https://www.youtube.com/watch?v=Kd16qh8_h4g)
+  - *Source:* dnksaus, [Instrument Racks + Dank Sauces Updates](https://www.youtube.com/watch?v=Kd16qh8_h4g)
 - **Dank Sauces Rack Pack ($10 at launch, Gumroad, paid — plus two free DLC updates adding 19 new racks; stock-Ableton-only)**
   - Full rack-by-rack detail now captured via the pack's dedicated demo video (a from-scratch track build using nothing but the pack's racks).
   - **Sends:** a basic Master-channel rack (better added late in a mix, not on the sends), a Compression Bus, two Wide Bus variants (individual-track width that survives mono), and a Sidechain Switcher for A/B'ing sidechain methods, with every send routed through a shared Sidechain Send 0.
   - **Drum design:**
-    - Artifactory (glitch-artifact generator from staccato notes with an extended tail — a second version bakes in its own time-based devices), Background Laser (background SFX layer), Snare Drum of Fire (metallic-snare rack used as a capture tool — build it, then swap in your own favorite snare sample and align it — ties directly to the dedicated metallic-snare technique on [[Grain Delay]]/[[Snare Design]]), a Dynamic EQ rack (knob 1 compression, knob 2 expansion, plus an envelope control — good for shaping individual drum hits), a Gate-style sidechain rack (suits short/quick-decay hits, not longer-ringing ones), and Ride Maker (turns hi-hats into rides, rebuilt entirely from stock devices — an earlier version was a free download).
+    - Artifactory: glitch-artifact generator from staccato notes with an extended tail (a second version bakes in its own time-based devices).
+    - Background Laser: background SFX layer.
+    - Snare Drum of Fire: metallic-snare rack used as a capture tool (build it, then swap in your own favourite snare sample and align it); ties to the metallic-snare technique on [[Grain Delay]]/[[Snare Design]].
+    - Dynamic EQ rack: knob 1 compression, knob 2 expansion, plus an envelope control; good for shaping individual drum hits.
+    - Gate-style sidechain rack: suits short, quick-decay hits, not longer-ringing ones.
+    - Ride Maker: turns hi-hats into rides, rebuilt entirely from stock devices (an earlier version was a free download).
   - **Bass:** Sub Bass + a tunable Bass Enhancer (tuned to the patch's note), and a Tilt EQ "high-end B" rack (content under a set frequency stays clean, everything above distorts).
-  - **Lead/laser sound design:**
-    - Big Growler on Operator (works best over a square oscillator, ships an "Automate Me" performance macro), a noisy Freeze-type laser rack voiced for already-noisy source material (reads like Space Laces-style noise), Home Base (a deliberate "you went too far" reset/safety rack), an OTT Multiband Compression rack (macro'd crossovers + per-band time-scaling, plus a **multiply** knob that chains progressively more OTT instances in series — ships a bass-focused multiband preset, a general one, and an OTT preset nicknamed "MSG"; "OTT ×10" just shows how far the multiply knob goes), RC22 (sequel to his RC21/Flume-video rack, "more goodies," built on Wavetable), Syncopation Webs (adds syncopated wobble/"wubby" movement), Squishy Virus (general squash/character rack), Good Time (a lead rack leaning on Live 11's per-rack randomize buttons), Search and Reverb (cycle reverb-preset numbers while keeping the dry signal cutting through), Record Buddy (general "seasoning" utility, mechanism unstated), Multi-Band Splitter (splits frequencies without phasing so one band can be processed in isolation — e.g. a pitch-shift confined to just the mids), and Mid/Side Width (useful for *narrowing* an isolated band, not just widening).
+  - **Lead/laser sound design:**.
+    - Big Growler on Operator: works best over a square oscillator; ships an "Automate Me" performance macro.
+    - A noisy Freeze-type laser rack voiced for already-noisy source material (reads like Space Laces-style noise).
+    - Home Base: a deliberate "you went too far" reset/safety rack.
+    - OTT Multiband Compression rack:
+      - Macro'd crossovers and per-band time-scaling.
+      - A **multiply** knob chaining progressively more OTT instances in series ("OTT ×10" shows how far it goes).
+      - Presets: bass-focused multiband, a general one, and one nicknamed "MSG."
+    - RC22: sequel to his RC21/Flume-video rack, "more goodies," built on Wavetable.
+    - Syncopation Webs: adds syncopated wobble/"wubby" movement.
+    - Squishy Virus: general squash/character rack.
+    - Good Time: a lead rack leaning on Live 11's per-rack randomize buttons.
+    - Search and Reverb: cycle reverb-preset numbers while keeping the dry signal cutting through.
+    - Record Buddy: general "seasoning" utility, mechanism unstated.
+    - Multi-Band Splitter: splits frequencies without phasing so one band can be processed in isolation (e.g. a pitch-shift confined to the mids).
+    - Mid/Side Width: useful for *narrowing* an isolated band, not just widening.
   - **Mix utilities:**
-    - Random LFOs (map several parameters to independent randomized LFOs at once, then resample the best pass — expect it to take a few tries), Digital Clipper (push Drive up + pull the ceiling down for perceived loudness with preserved headroom, plus separate DC-offset and "Color"/saturation toggles), a High/Low Splitter (either a clean high/low split, or "dry + added high" — his base recipe for a "sub beefer" low-end-reinforcement patch), and a Right/Left Splitter (runs genuinely different effects per channel — e.g. a bloopy delay on the right only — for Haas-adjacent width through different processing rather than a time offset).
-  - From the earlier DLC-update pass, still holding real technique: an **EQ Multiplier** rack (stacks/multiplies EQ boosts into a "magnifying glass" effect — flagged as dangerous without a limiter/compressor/clipper downstream, see [[EQ]]), a one-knob **Phase Out** rack (referenced against Billie Eilish's "Bad Guy," see [[Modulation]]), a **Stereo Green** one-knob Haas-style stereo riser (see [[Width and Stereo]]), a **Color Washer** rack that turns noisy/non-tonal sources into root/quality-selectable tonal chords (see [[Randomized Rack Design]]), a **Drum Buddy** technique for turning any hit into a new snare by killing Warp and tripling the pitch (see [[Snare Design]]), and a **Lo-Fi Drum Bus** glue rack used selectively lighter on non-drop sections (see [[Drum Bus]]).
+    - Random LFOs: map several parameters to independent randomized LFOs at once, then resample the best pass (expect a few tries).
+    - Digital Clipper: push Drive up and pull the ceiling down for perceived loudness with preserved headroom; separate DC-offset and "Color"/saturation toggles.
+    - High/Low Splitter: either a clean high/low split, or "dry + added high" (his base recipe for a "sub beefer" low-end-reinforcement patch).
+    - Right/Left Splitter: runs genuinely different effects per channel (e.g. a bloopy delay on the right only), for Haas-adjacent width through different processing rather than a time offset.
+  - From the earlier DLC-update pass, still holding real technique:
+    - **EQ Multiplier** rack: stacks/multiplies EQ boosts into a "magnifying glass" effect; dangerous without a limiter/compressor/clipper downstream (see [[EQ]]).
+    - One-knob **Phase Out** rack: referenced against Billie Eilish's "Bad Guy" (see [[Modulation]]).
+    - **Stereo Green:** a one-knob Haas-style stereo riser (see [[Width and Stereo]]).
+    - **Color Washer:** turns noisy/non-tonal sources into root/quality-selectable tonal chords (see [[Randomized Rack Design]]).
+    - **Drum Buddy:** a technique for turning any hit into a new snare by killing Warp and tripling the pitch (see [[Snare Design]]).
+    - **Lo-Fi Drum Bus:** a glue rack, used selectively lighter on non-drop sections (see [[Drum Bus]]).
   - Still just name-drops with no stated technique: Gazam, Retro Telephone, Shifter Multiplier, RC23, Base Garbage, a deliberately-unrefined "messed up" [[Vocoder]] rack (device itself documented via its own dedicated video — see [[Vocoder]] — but this specific rack preset was never expanded on camera), Little/Big Texturizer, Color Wind Generator, Dynamic Noise.
-  - — dnksaus, [Instrument Racks + Dank Sauces Updates](https://www.youtube.com/watch?v=Kd16qh8_h4g) & [Dank Sauces Rack Pack - Demoing Every Rack!](https://www.youtube.com/watch?v=xuKc_a6xxjk)
+  - *Source:* dnksaus, [Instrument Racks + Dank Sauces Updates](https://www.youtube.com/watch?v=Kd16qh8_h4g) & [Dank Sauces Rack Pack - Demoing Every Rack!](https://www.youtube.com/watch?v=xuKc_a6xxjk)
 - **Hologram (dnksaus, Patreon, Max for Live)**
-  - a spectral gate distinguished from a plain noise gate by working in the frequency domain: an **Amount** knob filters out the noisy content while preserving harmonic content, **FFT size** trades latency for a more spaced-out, higher-quality sound, and an **Advanced** tab shapes the enveloping of individual FFT bins for a grainier/more textured result.
+  - A spectral gate distinguished from a plain noise gate by working in the frequency domain: an **Amount** knob filters out the noisy content while preserving harmonic content, **FFT size** trades latency for a more spaced-out, higher-quality sound, and an **Advanced** tab shapes the enveloping of individual FFT bins for a grainier/more textured result.
   - **Dirty mode** wave-inverts the signal — described as more useful on bass, widening the sound and letting you invert *what's* being cut so only the texture remains (with the dry signal underneath).
   - Demoed on Operator.
   - Confirmed via its own dedicated video to be dnksaus's own device, simply named "Hologram" — not the "Hologram Microcosm" hardware pedal an earlier batch guessed at based on a vague "outboard" reference in [[dnksaus - Scale-Aware Abuse]].
   - Also ships alongside a free edit of Expression Control on the same Patreon; two further spectral devices ("Spectral Grain," "Acid Rain") are in progress but unreleased.
-  - No stock-plugin equivalent — vet against owned [[RX Spectral De-noise]]/[[RX Spectral Editor]] for the noise-vs-harmonic-content angle first
-  - — dnksaus, [This is Hologram](https://www.youtube.com/watch?v=IuoJVaia2J0) & [The Underrated Spectral Stock Plugins in Ableton](https://www.youtube.com/watch?v=AoYHYsrnjYo)
+  - No stock-plugin equivalent — vet against owned [[RX Spectral De-noise]]/[[RX Spectral Editor]] for the noise-vs-harmonic-content angle first.
+  - *Source:* dnksaus, [This is Hologram](https://www.youtube.com/watch?v=IuoJVaia2J0) & [The Underrated Spectral Stock Plugins in Ableton](https://www.youtube.com/watch?v=AoYHYsrnjYo)
 - **Liquid Mask (dnksaus, Patreon/Gumroad)** — draws custom "wet" filter shapes with a Shape control; a high FFT setting makes it sound squeaky, especially stacked with several [[OTT]] instances after it. No stock-plugin equivalent — dnksaus, [The Underrated Spectral Stock Plugins in Ableton](https://www.youtube.com/watch?v=AoYHYsrnjYo)
 - **Spectral Shift (dnksaus, Patreon/Gumroad)** — a "cloudy" pitch-shifter; a second shifter-type device was also name-dropped in the same breath but too garbled in the transcript to name reliably. Vet vs owned [[Spectral Resonator]]/[[Shifter]] first — dnksaus, [The Underrated Spectral Stock Plugins in Ableton](https://www.youtube.com/watch?v=AoYHYsrnjYo)
 - **Dank Instant Garage MIDI tool (dnksaus, Patreon, early beta)**
   - Generates a UK-garage-style drum MIDI pattern on the spot rather than programming one by hand; explicitly an early-version concept the creator is still playing with, not a finished tool.
-  - No stock-plugin equivalent
-  - — dnksaus, [Generating Drum Kits](https://www.youtube.com/watch?v=Beyps5u4DSg)
+  - No stock-plugin equivalent.
+  - *Source:* dnksaus, [Generating Drum Kits](https://www.youtube.com/watch?v=Beyps5u4DSg)
 - **Bass Lock (dnksaus, part of his instrument pack)**
-  - Auto-transposes any incoming note down to a defined sub-octave
+  - Auto-transposes any incoming note down to a defined sub-octave.
   - Has its own scale-aware toggle so the sub tracks the song's key, and recognizes a played chord to lock onto its root note (falls back to the lowest note played if it doesn't recognize a chord).
   - Used as the sub-layer under both a Meld harmony patch and a generative composition rack.
-  - No stock-plugin equivalent
-  - — dnksaus, [Scale-Aware Abuse](https://www.youtube.com/watch?v=NZyKN5Wn7A0) & [generating music using our BRAINS (+ controlled randomness)](https://www.youtube.com/watch?v=FykE1BOrcOg)
+  - No stock-plugin equivalent.
+  - *Source:* dnksaus, [Scale-Aware Abuse](https://www.youtube.com/watch?v=NZyKN5Wn7A0) & [generating music using our BRAINS (+ controlled randomness)](https://www.youtube.com/watch?v=FykE1BOrcOg)
 - **Insert Random Device (dnksaus, free Max for Live, Live 12.3-era)**
-  - Spawns a random *stock* Ableton device into a chain on a keymapped shortcut (built on Live 12.3's new M4L insert-stock-device API)
+  - Spawns a random *stock* Ableton device into a chain on a keymapped shortcut (built on Live 12.3's new M4L insert-stock-device API).
   - Configurable exclude-list, insert position (left/right of selection or always last), no-repeat-until-exhausted spawning, and per-device custom default presets.
-  - The dedicated subject of its own video — the fullest version of the "Randomizer" tool referenced earlier in this batch
-  - — dnksaus, [randomly insert plugins (live 12.3)](https://www.youtube.com/watch?v=9qzAiUUHveQ)
+  - The dedicated subject of its own video — the fullest version of the "Randomizer" tool referenced earlier in this batch.
+  - *Source:* dnksaus, [randomly insert plugins (live 12.3)](https://www.youtube.com/watch?v=9qzAiUUHveQ)
 - **Chord Sauce (dnksaus, free/beta)**
-  - a scale-aware chord/arp generator with a "drum" mode and a solo-bass section for keeping a bassline/808 always in key (pitch a macro selects which chord/note plays)
+  - A scale-aware chord/arp generator with a "drum" mode and a solo-bass section for keeping a bassline/808 always in key (pitch a macro selects which chord/note plays).
   - Also drives a "Bounce MIDI" workflow (records the current track, arms a new one automatically).
-  - No stock-plugin equivalent — vet against owned [[Chord Generator]] once out of beta
-  - — dnksaus, [the best knob in ableton's stock plugins](https://www.youtube.com/watch?v=dcP02dHWgu4) & [the last drum kit you'll build](https://www.youtube.com/watch?v=VfOPVl0tzCE)
+  - No stock-plugin equivalent — vet against owned [[Chord Generator]] once out of beta.
+  - *Source:* dnksaus, [the best knob in ableton's stock plugins](https://www.youtube.com/watch?v=dcP02dHWgu4) & [the last drum kit you'll build](https://www.youtube.com/watch?v=VfOPVl0tzCE)
 - **Multi-Shaper / Multi-Shaper MIDI (dnksaus, free Max for Live, his own "fix" for stock [[Shaper]])**
-  - a keymapped device-randomizer (press a key command and whatever device is currently selected gets randomized) plus the full **Multi-Shaper**: eight [[Shaper]]-style modulation curves stacked in one device.
-  - **Randomize** reshapes all eight at once (point count from 3 up to 64, each guaranteed at least one max + one min value; curves can be forced straight, forced curvy, or given a random curviness chance)
-  - a huge shortcut over hand-stacking eight stock Shapers on Manual mode for one expressive automation patch, which is genuinely slow the stock way.
-  - One control flips all eight between Mod/Remote or bipolar/unipolar at once, or leaves them independent
-  - **Rotate** shifts every shaper's mapping to the next shaper (1→2, 2→3…) for instant variation without re-mapping
-  - **Mono** mode forces all eight to share one shape
+  - A keymapped device-randomizer (press a key command and whatever device is currently selected gets randomized) plus the full **Multi-Shaper**: eight [[Shaper]]-style modulation curves stacked in one device.
+  - **Randomize** reshapes all eight at once (point count from 3 up to 64, each guaranteed at least one max + one min value; curves can be forced straight, forced curvy, or given a random curviness chance).
+  - A huge shortcut over hand-stacking eight stock Shapers on Manual mode for one expressive automation patch, which is genuinely slow the stock way.
+  - One control flips all eight between Mod/Remote or bipolar/unipolar at once, or leaves them independent.
+  - **Rotate** shifts every shaper's mapping to the next shaper (1→2, 2→3…) for instant variation without re-mapping.
+  - **Mono** mode forces all eight to share one shape.
   - Scrubbing Manual mode across all eight doubles as a preset browser.
   - **Multi-Shaper MIDI** is the same concept triggered per incoming MIDI note instead of per macro turn (trigger-once-then-sustain, or continuous-per-note).
   - Undo-safe (a full Randomize is one undo step; Cmd+Option+Z shows the undo history) and presets recall the actual shape data.
   - A Live 11-compatible build exists (minus the Live-12-only Mod-mode mappings) alongside the Live 12 version.
   - Also drives any parameter's shape/rate over time more generally (seen automating an Auto Pan's shape and a Spectral Resonator's formant/stretch/pitch-shift/decay), and gets a further standalone spin-off as "insert random stock device" in a later video in this same batch — see [[Randomized Rack Design]].
-  - Free, direct download from the channel
-  - — dnksaus, [I fixed ableton's Shaper](https://www.youtube.com/watch?v=45l00IhqVd4), [the best knob in ableton's stock plugins](https://www.youtube.com/watch?v=dcP02dHWgu4), [looper is actually a SOUND BLENDER](https://www.youtube.com/watch?v=fDTkW7H4FaE) & [Scale-Aware Abuse](https://www.youtube.com/watch?v=NZyKN5Wn7A0)
+  - Free, direct download from the channel.
+  - *Source:* dnksaus, [I fixed ableton's Shaper](https://www.youtube.com/watch?v=45l00IhqVd4), [the best knob in ableton's stock plugins](https://www.youtube.com/watch?v=dcP02dHWgu4), [looper is actually a SOUND BLENDER](https://www.youtube.com/watch?v=fDTkW7H4FaE) & [Scale-Aware Abuse](https://www.youtube.com/watch?v=NZyKN5Wn7A0)
 - **Wave LFO (dnksaus, Gumroad)**
   - An LFO that generates its modulation shape from a dropped-in audio sample's actual waveform instead of a stock sine/saw/square shape: **Scale** sets amplitude range, a scroll knob moves through the sample, **Zoom** isolates/loops just one stretch of it, **Offset** repositions, **Smooth** tames spiky results, and **Phase** behaves like a normal LFO phase control.
   - The differentiator from owned [[Envelope Follower]]: bipolar (real peaks and troughs around center, vs. Envelope Follower's unipolar rise-only) and readable straight from the file, with no live audio track needed to drive it.
   - → [[Envelope Follower]], [[LFO]] — dnksaus, [I Dropped a Max for Live Device...](https://www.youtube.com/watch?v=ySEqr3VW8wc)
 - **Big Reverbifier (dnksaus rack pack)**
-  - His own huge-reverb macro rack (built on [[Hybrid Reverb]] per the FX-chain-notes convention), used for massive held swells: click a single note on an FM patch and turn its time way up for a drop-tease/buildup wash
+  - His own huge-reverb macro rack (built on [[Hybrid Reverb]] per the FX-chain-notes convention), used for massive held swells: click a single note on an FM patch and turn its time way up for a drop-tease/buildup wash.
   - Named preset-style modes described as "Prism" (brighter) and "Dark Hall" (darker).
   - Function only partially explained on-camera; cross-referenced across three videos in this batch.
   - → [[Hybrid Reverb]], [[Operator]], [[Sampler]] — dnksaus, [Operator in Depth (Dubstep Sound Design)](https://www.youtube.com/watch?v=0tFb6vqzuHo) & [Sampler is more OP than you might think](https://www.youtube.com/watch?v=rW6pjAyYHcY)
 - **Bass Enhancer (dnksaus rack pack)**
-  - a low-end reinforcement utility he pairs directly with [[Operator]]/[[Wavetable]] FM/wavetable bass patches ("the peanut-butter-and-jelly" combo), placed early in the chain (before further distortion/multiband processing) to reinforce the fundamental.
+  - A low-end reinforcement utility he pairs directly with [[Operator]]/[[Wavetable]] FM/wavetable bass patches ("the peanut-butter-and-jelly" combo), placed early in the chain (before further distortion/multiband processing) to reinforce the fundamental.
   - Exact internal mechanism unstated/unclear in the source ("I could be talking out of my ass" — his words); low confidence on specifics, but recurring enough across three videos to be worth flagging.
   - → [[Operator]], [[Wavetable]] — dnksaus, [Operator in Depth (Dubstep Sound Design)](https://www.youtube.com/watch?v=0tFb6vqzuHo) & [Wavetable is Ableton's Prettiest Synth](https://www.youtube.com/watch?v=cCy2nW9E6V4)
 - **High Frequency Limiter (GM Audio, free Max for Live)**
-  - Pick a threshold to limit harsh high-frequency content while mostly preserving the body of the sound, with a Solo button to preview exactly what's being cut
+  - Pick a threshold to limit harsh high-frequency content while mostly preserving the body of the sound, with a Solo button to preview exactly what's being cut.
   - Pitched as a budget alternative to Soothe-style dynamic resonance suppression when the goal is a safety-net limiter rather than surgical resonance work.
   - Vet against owned [[Soothe2]] first.
-  - — dnksaus, [10 Devices You Should Know About (Max For Live)](https://www.youtube.com/watch?v=B0i_S4jbhso)
+  - *Source:* dnksaus, [10 Devices You Should Know About (Max For Live)](https://www.youtube.com/watch?v=B0i_S4jbhso)
 - **Palmas (free Max for Live)**
   - An instrument generating a different clap variation on every trigger (pitch, width, a "hand count" control spreading hits in time like a strumming effect, minimum-velocity knob) — worth resampling a good pass rather than leaving it live.
   - → [[Snare Design]] — dnksaus, [10 Devices You Should Know About (Max For Live)](https://www.youtube.com/watch?v=B0i_S4jbhso)
 - **Inverter (Nathan, free Max for Live)**
   - Flips a waveform inside-out for a genuinely different-sounding result; chaining invert → process → invert again later in the signal path is called out as a source of interesting new textures.
-  - — dnksaus, [10 Devices You Should Know About (Max For Live)](https://www.youtube.com/watch?v=B0i_S4jbhso)
+  - *Source:* dnksaus, [10 Devices You Should Know About (Max For Live)](https://www.youtube.com/watch?v=B0i_S4jbhso)
 - **MIDI to EQ Eight (free Max for Live)**
   - Reads the frequency of the MIDI note being played and outputs a mappable value that can drive an [[EQ Eight]] band's frequency directly, with a multiplier to track a harmonic/multiple of the played note rather than the note itself.
   - → [[EQ Eight]] — dnksaus, [10 Devices You Should Know About (Max For Live)](https://www.youtube.com/watch?v=B0i_S4jbhso)
 - **Granular Mirror Maze (free Max for Live)**
-  - a post-processing, granular-flavored delay demoed on [[Wavetable]]: randomizes delay time via a Max Delay control, with a Scrub knob setting how fast that randomization happens (conceptually parallel to a grain-size knob).
+  - A post-processing, granular-flavored delay demoed on [[Wavetable]]: randomizes delay time via a Max Delay control, with a Scrub knob setting how fast that randomization happens (conceptually parallel to a grain-size knob).
   - → [[Granulator 3]] — dnksaus, [10 Devices You Should Know About (Max For Live)](https://www.youtube.com/watch?v=B0i_S4jbhso)
 - **Chain Shaper (paid Max for Live)**
   - Draws a fully custom sidechain-ducking curve by hand (no numeric attack/threshold/release at all) applied to Ableton's own Compressor, with independent curve shapes per low/mid/high band — preferred over routing a plain Utility for sidechain shaping.
   - → [[Sidechaining]] — dnksaus, [10 Devices You Should Know About (Max For Live)](https://www.youtube.com/watch?v=B0i_S4jbhso)
 - **Gradient (Patches, paid Max for Live)**
-  - Stores two or more full device presets into "corners," then an XY pad morphs continuously between them (with specific parameters excludable from the morph, and any in-between blend saveable as a new corner)
-  - a **Mutate** button randomizes to an entirely new preset within that space.
+  - Stores two or more full device presets into "corners," then an XY pad morphs continuously between them (with specific parameters excludable from the morph, and any in-between blend saveable as a new corner).
+  - A **Mutate** button randomizes to an entirely new preset within that space.
   - → [[Randomized Rack Design]] — dnksaus, [10 Devices You Should Know About (Max For Live)](https://www.youtube.com/watch?v=B0i_S4jbhso)
 - **LFO Cluster (Kintaro, paid Max for Live)**
-  - a bundle of multiple independently rate/shape-set LFOs in one device, for automating a whole cluster of parameters (e.g. several delay controls) at once rather than one [[LFO]] per parameter.
+  - A bundle of multiple independently rate/shape-set LFOs in one device, for automating a whole cluster of parameters (e.g. several delay controls) at once rather than one [[LFO]] per parameter.
   - → [[LFO]] — dnksaus, [10 Devices You Should Know About (Max For Live)](https://www.youtube.com/watch?v=B0i_S4jbhso)
 - **Slink Filter (paid Max for Live)**
   - Sums a bank of band-pass filters into one continuous, spectrum-spanning sweeping wave, with region protection/slope control and built-in "physics" modulation (Gravity, Invert, Ripple, Multiply) driving the offset.
   - → [[Volcano 3]] — dnksaus, [10 Devices You Should Know About (Max For Live)](https://www.youtube.com/watch?v=B0i_S4jbhso)
 - **iZotope Vocal Doubler**
   - The doubler behind The Weeknd's *After Hours* "3D" vocal sound: inserted directly on the lead (not a fallback double), Dry/Wet automated ~50% → ~90% across the song.
-  - Vet vs owned [[Doubler2]] (mapped as the equivalent already enriched with this technique)
-  - — Illangelo, [How Illangelo mixes The Weeknd's vocals](https://youtube.com/shorts/fG2s168La_E?is=dN4ixQppvlexuZOz)
+  - Vet vs owned [[Doubler2]] (mapped as the equivalent already enriched with this technique).
+  - *Source:* Illangelo, [How Illangelo mixes The Weeknd's vocals](https://youtube.com/shorts/fG2s168La_E?is=dN4ixQppvlexuZOz)
 - **Zynaptiq Neptune**
   - MIDI-playable vocal synth: route a MIDI chord/melody track through a vocoder (vocal as modulator) into Neptune's "voice synth" mode to generate MIDI-controlled harmony layers instead of recording sung doubles.
   - Also has a straight autotune-algorithm mode.
   - Vet vs [[Melodyne]] + owned pitch tools; overlaps with iZotope VocalSynth 2 below but is MIDI-driven rather than sidechain-modulated.
-  - — Henry Saiz, [How Henry Saiz gets crazy vocal effects](https://youtu.be/tzS2ogFszuI)
+  - *Source:* Henry Saiz, [How Henry Saiz gets crazy vocal effects](https://youtu.be/tzS2ogFszuI)
 - **Zynaptiq Pitch Map**
   - Polyphonic MIDI-driven re-pitch (Melodyne-DNA-style) to force a found sample into your key/chords in real time; "the weirdest, coolest, most expensive" plugin.
-  - Second independent endorsement: used on a color-bass texture layer, though flagged as sounding somewhat generic/"basic" on its own — needs effects stacked after it (a Shaper-driven scale trick, retuning) to actually stand out
-  - a second, differently-algorithmed pitch-shift VST was also referenced in the same breath for the same role, too garbled in the transcript to name reliably.
-  - Third independent use-case: on a finished SOPHIE-style metallic snare, paired with an Envelope Follower, forcing the hit into a chosen key as an over-the-top extra layer ("how to disappoint your grandma")
+  - Second independent endorsement: used on a color-bass texture layer, though flagged as sounding somewhat generic/"basic" on its own — needs effects stacked after it (a Shaper-driven scale trick, retuning) to actually stand out.
+  - A second, differently-algorithmed pitch-shift VST was also referenced in the same breath for the same role, too garbled in the transcript to name reliably.
+  - Third independent use-case: on a finished SOPHIE-style metallic snare, paired with an Envelope Follower, forcing the hit into a chosen key as an over-the-top extra layer ("how to disappoint your grandma").
   - Two further Pitch Map parameters were mapped here but too garbled in the audio to name confidently (heard as "Purify"/"Electrify").
-  - Fourth use-case: drag individual note-points on its per-note pitch grid to completely rewrite an incoming vocal or instrumental melody (Shift-click a point to flip it into a relative up/down offset instead of an absolute target)
-  - Route a Vocoder's noise output into it first so it finds and re-pitches notes inside that noise for "super lush" harmonies that wouldn't exist from the dry source alone
+  - Fourth use-case: drag individual note-points on its per-note pitch grid to completely rewrite an incoming vocal or instrumental melody (Shift-click a point to flip it into a relative up/down offset instead of an absolute target).
+  - Route a Vocoder's noise output into it first so it finds and re-pitches notes inside that noise for "super lush" harmonies that wouldn't exist from the dry source alone.
   - Or route external MIDI directly into the plugin (Ableton In/Out routing) to control exactly which notes it re-pitches to rather than relying on its own detection — used this way to build a song's drop out of a simple bass loop.
   - Vet vs [[Melodyne]] + audio-to-MIDI. — Ian Kirkpatrick, [Making Music](https://www.youtube.com/watch?v=gHwc5Xrxm04)
   - Dnksaus, [Color Bass and Future Sound Design in 2023](https://www.youtube.com/watch?v=Izo8-oYXvOQ) & [How to Metallic Snares like SOPHIE](https://www.youtube.com/watch?v=MuD_Rq04tic)
   - You Suck at Producing, [The best FX for creating LUSH Soundscapes](https://www.youtube.com/watch?v=wysKsyJf7dg)
 - **Zynaptiq MORPH** — real-time two-sound morphing plugin: computes a continuous A→B and B→A transition simultaneously across an X/Y control, for hybrid/impossible sounds between two source patches (demoed morphing an Operator patch into another sound). — dnksaus, [Color Bass and Future Sound Design in 2023](https://www.youtube.com/watch?v=Izo8-oYXvOQ)
 - **Harmony Engine-type auto-chord VST (vendor unclear from audio)**
-  - Automatically generates chord/harmony content from an input
+  - Automatically generates chord/harmony content from an input.
   - Named in passing alongside Pitch Map and MORPH as a third color-bass VST method — vet against owned [[Chord]]/[[Chord Generator]] before considering, since the vendor/exact product wasn't confidently identifiable in the transcript.
-  - — dnksaus, [Color Bass and Future Sound Design in 2023](https://www.youtube.com/watch?v=Izo8-oYXvOQ)
+  - *Source:* dnksaus, [Color Bass and Future Sound Design in 2023](https://www.youtube.com/watch?v=Izo8-oYXvOQ)
 - **iZotope VocalSynth 2**
   - Vocal-modulation box: **sidechain mode** (a synth loop modulates the vocal), Compuvox/Polyvox/Biovox for octave layers.
   - Ableton **Vocoder** approximates the behavior. — Ian Kirkpatrick, [Creating Vocal FX](https://www.youtube.com/watch?v=S1P8MJy3hzI) & [Pitch Shifted Vocals](https://www.youtube.com/watch?v=v84pkXjv5To).
@@ -1348,40 +1418,40 @@ tags: [plugins, wishlist, reference]
 - **PadShop (Steinberg VST — CONFIRMED available in Ableton)**
   - Granular synth; drag a vocal word in to make a hidden-synth patch, or randomize grains for the "explosion" crash.
   - **Owned-path candidate** since it runs as a VST outside Cubase — this is central to Ian's method, prioritize testing it.
-  - — Ian Kirkpatrick, [Produce a Track pt2](https://www.youtube.com/watch?v=AjcENoa_TBk)
+  - *Source:* Ian Kirkpatrick, [Produce a Track pt2](https://www.youtube.com/watch?v=AjcENoa_TBk)
 - **MVibrato (MeldaProduction, FREE)** — Lophiile's "sound design sauce, I use it on everything" — vibrato/wow on synths, or on just a reverb/delay trail, custom LFO waveforms; his humanize-the-synth alternative to the RC-20 cliche — Lophiile, [Help Me Devvon interview](https://www.youtube.com/watch?v=-v7NEBcX830) & [NI Sound Design video](https://www.youtube.com/watch?v=spPaJzYPgzk)
 - **MAutoPitch (MeldaProduction, FREE)** — used with tuning OFF purely for the formant-shift knob to lo-fi keys/samples; vet vs [[Little AlterBoy]] formant — Lophiile, [NI Sound Design video](https://www.youtube.com/watch?v=spPaJzYPgzk)
 - **Blue Cat Chorus (FREE)** — one of his two favorite choruses (with the owned [[TAL-Chorus-LX]]); "great on everything from guitars to vocals" — Lophiile, [NI Sound Design video](https://www.youtube.com/watch?v=spPaJzYPgzk)
 - **Ampex ATR-102 (UAD)**
-  - The front half of his "FL bump" master chain (ATR default → Pro-L): kicks distort cleanly, thicker low end
-  - Vet whether [[Kramer Tape]]/[[Cassette]] → [[Pro-L 2]]/[[kHs Limiter]] already covers it
+  - The front half of his "FL bump" master chain (ATR default → Pro-L): kicks distort cleanly, thicker low end.
+  - Vet whether [[Kramer Tape]]/[[Cassette]] → [[Pro-L 2]]/[[kHs Limiter]] already covers it.
   - Lophiile, [All About Basslines stream](https://www.youtube.com/watch?v=Tnruvmw_OWc) Also confirmed in Overmono's studio gear list. → [[TN 187 Overmono - Gear List]]
-  - Tape Notes **Second sighting** — used as their default tape stage ahead of a limiter chain: ~10dB pre-attenuation to land at the right drive level, "Jazz Vision Master" preset
+  - Tape Notes **Second sighting** — used as their default tape stage ahead of a limiter chain: ~10dB pre-attenuation to land at the right drive level, "Jazz Vision Master" preset.
   - The repro-section top-end lift described as distinct in character from a plain EQ boost.
   - → [[TN 187 Overmono - Full Video Episode]]
 - **SoundShifter (Waves)** — the OVO pitch color (he hears its wide-snare artifact on Drake records); also his on-the-master key-audition tool; a distinct pitch "color" to mix with [[Little AlterBoy]]/[[kHs Pitch Shifter]] — Lophiile, [Help Me Devvon interview](https://www.youtube.com/watch?v=-v7NEBcX830)
-  - **Fourth use case (name inferred, medium confidence — captioned "sound shifter"):**
+  - **Fourth use case (name inferred, medium confidence — captioned "sound shifter"):**.
     - Octave-up (+12 semitone) pitch shift on a vocal sample, with the shift's on/off state automated so it only engages at certain points, then automated ON specifically for the hook section to pitch the vocal up a full octave there.
     - → [[Pitch and Formant]], [[Sound Selection Guide]] — loner, [how to make hard drill beats with synths from scratch (headie one, drake etc.)](https://www.youtube.com/watch?v=rcJ-j6X9bAU)
-  - **Third use case (name inferred, medium confidence — captioned "sound shifter"):**
-    - a final master-bus pitch-down of three semitones on a fully-finished sample bounce, applied as the very last processing step (after a vintage-color/hiss-boost pass) rather than during mixing.
+  - **Third use case (name inferred, medium confidence — captioned "sound shifter"):**.
+    - A final master-bus pitch-down of three semitones on a fully-finished sample bounce, applied as the very last processing step (after a vintage-color/hiss-boost pass) rather than during mixing.
     - → [[Pitch and Formant]], [[Prof Jam Trouble Now Sample Chain]] — loner, [how i made the sample that got me a platinum song!?](https://www.youtube.com/watch?v=6aHjhniTOnk)
-  - **Second use case (name inferred, medium confidence — captioned "Waves... Sound Shifter"):**
-    - An octave-up pitch shift, stage 2 of a 6-stage fully-wet textural macro chain (tape-echo → **pitch shift** → Portal → chorus → half-time → low-pass EQ) built to replicate hardware-pedal texture without owning the pedal
+  - **Second use case (name inferred, medium confidence — captioned "Waves... Sound Shifter"):**.
+    - An octave-up pitch shift, stage 2 of a 6-stage fully-wet textural macro chain (tape-echo → **pitch shift** → Portal → chorus → half-time → low-pass EQ) built to replicate hardware-pedal texture without owning the pedal.
     - Owned lane [[kHs Pitch Shifter]] covers the same ±12-semitone octave move.
     - → [[Portal]], [[Pitch and Formant]], [[Sparkle Texture Rack]] — loner, [this secret plugin will change the way you process your melodies!?](https://www.youtube.com/watch?v=xwuodd40bug)
 - **Fono Loop — "Tape Synths" (Kontakt library)**
-  - a Kontakt sample library for unique/awkward-sounding synth textures, used as a dark-trap counter melody and (copied verbatim) a hook-arrival stab.
+  - A Kontakt sample library for unique/awkward-sounding synth textures, used as a dark-trap counter melody and (copied verbatim) a hook-arrival stab.
   - No owned equivalent tracked — [[Kontakt 7]] is the owned playback engine.
   - → [[Kontakt 7]], [[Sound Selection Guide]], [[Southside Dark Synth Trap Chain]] — loner, [how southside makes dark synth trap beats for future from scratch (dark melody music theory)](https://www.youtube.com/watch?v=TVjyuF5-xUo)
 - **Reels (AudioThing)** — tape emu he rates alongside RC-20/J37 (used on the Alina Baraz pads, layered with [[Cassette]]) — Lophiile, [NI Sound Design video](https://www.youtube.com/watch?v=spPaJzYPgzk) & [Alina Baraz breakdown](https://www.youtube.com/watch?v=mdfdbKBmY_A)
-  - **Further reuse ("the Reels, the excited tape preset"):**
+  - **Further reuse ("the Reels, the excited tape preset"):**.
     - The "Excited Tape" preset with wow/flutter deliberately pushed up for detune, run as a mid-chain stage between AudioThing Speakers and a Pro-Q high-cut on a doubled electric-piano layer — consistent with the "Master Vintage"/"Excited Tape" presets already tracked from other loner videos.
     - → [[Sound Selection Guide]], [[Modulation]], [[Future-Style Vintage Sample Chain]] — loner, [this is how frank dukes & cubeatz make vintage samples in 2022!?](https://www.youtube.com/watch?v=Nak-TAIPQ-c)
-  - **Likely reuse (name inferred from auto-caption "Reels," medium confidence):**
+  - **Likely reuse (name inferred from auto-caption "Reels," medium confidence):**.
     - The "Master Vintage" preset, run as an early-chain color stage identically on a nylon-guitar melody, its doubling piano layer, AND the master bus (with the master instance's hiss level deliberately boosted for background texture) — three uses of the same preset across one build.
     - → [[Sound Selection Guide]], [[Prof Jam Trouble Now Sample Chain]] — loner, [how i made the sample that got me a platinum song!?](https://www.youtube.com/watch?v=6aHjhniTOnk)
-  - **Reuse across a full chord bed (not a single melody layer) purely to de-hiss/de-harshen for "a subtle tape effect."**
+  - **Reuse across a full chord bed (not a single melody layer) purely to de-hiss/de-harshen for "a subtle tape effect."**.
     - Building a gospel/choir sample: EQ → this device (hiss down, harshness down) → light spring reverb → Sketch Cassette, applied to the whole piano+Rhodes chord bed before the instruments were split out and individually processed.
     - Owned stand-in for the mechanic: [[Kramer Tape]].
     - → [[Kramer Tape]], [[Cassette]] — loner, [making a soulful/emotional gospel sample for lil durk & lil baby (turning my vocals into a choir)](https://www.youtube.com/watch?v=nHBEE-uvq4M)
@@ -1397,25 +1467,25 @@ tags: [plugins, wishlist, reference]
 - **CLA Guitars (Waves)** — first-aid for weak/thin DI guitar: instant boost/clean/body ("no one really knows exactly what it does") — kill its built-in delays; vet vs [[UAD Neve 1073]] drive + [[Saturn 2]] — Kenny Beats, [How to Make a Guitar Sample](https://youtu.be/i86bG2OsOSQ)
 - **R-Bass (Waves)** — generates the sub fundamental vintage passive basses can't produce (~69 Hz, low amount) while keeping the woody character; second independent endorsement (Kenny live-bass chain + Disclosure Al Green stems) — Kenny Beats, [Bass Mix & Effects Chain](https://youtu.be/ivvV0iiiCxQ)
 - **CLA Vocals (Waves)**
-  - Kenny's end-of-chain "sound-good-izer": bass module a touch + light compress (treble/verb/delay off), OFF until the song is done — makes the vocal loud while letting the beat come up
+  - Kenny's end-of-chain "sound-good-izer": bass module a touch + light compress (treble/verb/delay off), OFF until the song is done — makes the vocal loud while letting the beat come up.
   - Vet whether [[Oxford Inflator]] + [[Saturn 2]] already cover it — Kenny Beats, [Vocal Template](https://youtu.be/X_iDENABLmk).
-  - **Second sighting, generic "some CLA" (no specific CLA product named on-screen)**
-  - Layered into a dense, stacked bridge-vocal reverb chain alongside the Altiverb entry above and owned [[Lair]], rather than used as a single end-of-chain lift
+  - **Second sighting, generic "some CLA" (no specific CLA product named on-screen)**.
+  - Layered into a dense, stacked bridge-vocal reverb chain alongside the Altiverb entry above and owned [[Lair]], rather than used as a single end-of-chain lift.
   - Too vague to confirm which CLA plugin, logged here as the closest existing entry. → [[Reverb]], [[1 Main Vocal Track]]
-  - Mix with the Masters (Benny Blanco & Selena Gomez), [Behind the Track｜'Younger And Hotter Than Me' by Selena Gomez & benny blanco](https://www.youtube.com/watch?v=rkJ-LaoArUY) **Third sighting**
+  - Mix with the Masters (Benny Blanco & Selena Gomez), [Behind the Track｜'Younger And Hotter Than Me' by Selena Gomez & benny blanco](https://www.youtube.com/watch?v=rkJ-LaoArUY) **Third sighting**.
   - The Waves CLA Vocal Plugin specifically named as a studio favorite in Overmono's gear list, described as a 6-fader all-in-one vocal chain.
-  - → [[TN 187 Overmono - Gear List]] — Tape Notes
+  - → [[TN 187 Overmono - Gear List]] — Tape Notes.
 Mentions from production breakdowns (via `/music-enrich`) — mostly **synths** (outside the "another
 EQ/comp" rule) and one genuinely different EQ. Vet before buying; several may be covered already.
 
 - **Addictive Drums 2 (XLN Audio)**
-  - a full acoustic drum-kit sampler/sequencer, used as the hi-hat/fill layer against a sparser Battery layer for a more "realistic" composite kit; reused the same way in two separate breakdowns from the same channel.
+  - A full acoustic drum-kit sampler/sequencer, used as the hi-hat/fill layer against a sparser Battery layer for a more "realistic" composite kit; reused the same way in two separate breakdowns from the same channel.
   - Vet against owned samplers (Simpler/Drum Rack) and against the already-wishlisted [[Plugin Wishlist|Battery]] entry above before buying. — Max Konyi, [[Beat Breakdown - Groovy Electro Funk-Hop (one of my favourites!)|Beat Breakdown - Groovy Electro Funk-Hop]] & [[Jazzy LoFi Hip-Hop - Beat Breakdown]]
-  - **New use case:**
-    - a Ludwig Oyster Black Pearl kit replica specifically — the Beatles' actual drum kit — for a from-scratch 60s/70s psych-rock recreation
+  - **New use case:**.
+    - A Ludwig Oyster Black Pearl kit replica specifically — the Beatles' actual drum kit — for a from-scratch 60s/70s psych-rock recreation.
     - Simple pattern (snares normal, kicks spaced out), individual notes randomly pushed back off-grid for a natural feel.
     - → [[Pocket and Microtiming]], [[Beatles Psych-Rock Sample Chain]] — loner, [these 1960's production secrets will change the way you make samples!?](https://www.youtube.com/watch?v=Ngz_fZraTP4)
-  - **New use case:**
+  - **New use case:**.
     - As the WHOLE drum source (not just a fill/hi-hat layer) for a Marvin Gaye-style 70s soul recreation — "the gayest preset," a kit voiced to Marvin Gaye's specific sound, played in by hand and left unquantized for period-authentic swing.
     - → [[Pocket and Microtiming]], [[Sound Selection Guide]] — loner, [these 1970's soul secrets will change how you make melodies!?](https://www.youtube.com/watch?v=oRLzsshf6yg)
 
@@ -1423,19 +1493,19 @@ EQ/comp" rule) and one genuinely different EQ. Vet before buying; several may be
 - **Vital (FREE)** — free wavetable synth Guy endorses for crazy/bass sounds; zero-cost, just install and try — Disclosure, [Looking For Love](https://youtu.be/NlJt0pCptGk)
 - **Repro-1 (u-he)** — for its front-end attack on bass; "if you told me it was analog I'd believe you" (moog VSTs miss the first transient) — Disclosure, [Waterfall](https://youtu.be/sL5CG444qwQ)
 - **Trilian (Spectrasonics)** — best soft-synth bass *initial thump*; sibling to the Omnisphere/Keyscape you may already own — Disclosure, [Higher Than Ever Before](https://youtu.be/9XkHSronZck)
-  - **New use case: a single sparse Trilian patch introduced mid-song can reset a whole song's rhythmic identity, not just supply low end.**
-    - On a Billie Eilish song's stalled second verse, adding a "very sparse" Trilian synth-bass patch "completely turned the rhythmic components of the song on their head" and pulled a genuinely new vocal melody/rhythm out of the topline artist
+  - **New use case: a single sparse Trilian patch introduced mid-song can reset a whole song's rhythmic identity, not just supply low end.**.
+    - On a Billie Eilish song's stalled second verse, adding a "very sparse" Trilian synth-bass patch "completely turned the rhythmic components of the song on their head" and pulled a genuinely new vocal melody/rhythm out of the topline artist.
     - Used as a compositional reinspiration tool, not a sound-design choice.
     - → [[Bassline Writing]], [[Bass Design]], [[Arrangement and Song Form]] — Mix with the Masters (Finneas), [[Vocal production for Billie Eilish by Finneas]]
 - **Surfer EQ (Sonic Academy)** — a *pitch-tracking* EQ that follows the notes to change a bass's tone; a different capability from a static EQ, not "another EQ" — Disclosure, [Looking For Love](https://youtu.be/NlJt0pCptGk)
 - **Pigments (Arturia)** — wavetable synth used for the panning modulated pads — Disclosure, [Waterfall](https://youtu.be/sL5CG444qwQ)
-  - **New use case: run purely as a granular sampler, not a synth — the core "any sample + loop point + granular engine = instant pad" technique.**
-    - Loop the sample past its transient (any source, even a stock piano one-shot), turn on the granular engine, and it reads as "a completely different sound," pad-like instantly
+  - **New use case: run purely as a granular sampler, not a synth — the core "any sample + loop point + granular engine = instant pad" technique.**.
+    - Loop the sample past its transient (any source, even a stock piano one-shot), turn on the granular engine, and it reads as "a completely different sound," pad-like instantly.
     - Grain size trades choppiness (low, e.g. 80) for smoothness (high, e.g. 700).
     - Stacked with a plain sine Wavetable layer (Engine 2, slight Phase Distortion for extra high end) and a Utility-engine noise/texture layer ("fake rain" preset) for a 3-layer patch.
     - → [[Ambient Texture and Field Recording]], [[Sound Selection Guide]] — loner, [easy ambient sound design technique!? | making a melodic r&b synth beat for drake from scratch](https://www.youtube.com/watch?v=I5nYK1mCmW4)
 - **Mellotron V (Arturia)** — the sample-authentic-but-playable strings/flutes/choir box — Dahi, [SZA "Used" breakdown](https://youtu.be/SPyDimvPNb0)
-  - **New use case: dragging in your own one-shot (via Advanced → sampler) to reprocess a previously-used sound into something different, not just for the built-in tape-instrument presets.**
+  - **New use case: dragging in your own one-shot (via Advanced → sampler) to reprocess a previously-used sound into something different, not just for the built-in tape-instrument presets.**.
     - Loop it, move the start point, pitch down an octave, add flutter/detune and the instrument's own tape-mechanism saturation + noise, then run through its 4-effect-slot chain — here bit crusher → flanger → reverb → rotary speaker — for a repurposed counter-melody texture.
     - Explicit reuse workflow: "if it's a one shot you've used before but you want to use it again but in a different way, maybe throw it in the melotron."
     - → [[Ambient Texture and Field Recording]], [[Sampling and Sound Selection]], [[Saturation and Distortion]], [[Modulation]] — loner, [easy ambient sound design technique!? | making a melodic r&b synth beat for drake from scratch](https://www.youtube.com/watch?v=I5nYK1mCmW4)
@@ -1446,30 +1516,30 @@ EQ/comp" rule) and one genuinely different EQ. Vet before buying; several may be
 - **SSL Fusion (hardware)**
   - Analog master-bus box: Vintage Drive (fullness/density) → Violet non-linear EQ → sidechained HF compressor (+ LMC "trash-mic" mode for drums) → Space/Width imager → Transistor.
   - "Definitely has the glue factor"; ideally inserted on the desk (needs a D-sub cable).
-  - Guy dials it to match a software-EQ guide, then records the mix through it
-  - — Disclosure, [SSL SIX Mixing Al Green](https://youtu.be/ZCNX8U6oZmE) & [Never Enough](https://youtu.be/lGopQwQo9Ag)
+  - Guy dials it to match a software-EQ guide, then records the mix through it.
+  - *Source:* Disclosure, [SSL SIX Mixing Al Green](https://youtu.be/ZCNX8U6oZmE) & [Never Enough](https://youtu.be/lGopQwQo9Ag)
 - **SSL SIX (hardware desk)** — compact 12-in analog SSL (~$1,500) with 2 EQ+comp channels and the one-knob G-bus; the affordable route to a hybrid analog mix/pre-master + more interface inputs. (Owned.) — Disclosure, [SSL SIX Mixing Al Green](https://youtu.be/ZCNX8U6oZmE)
 - **Logic ChromaVerb** *(Logic-only)* — its reason-to-want is the **detailed EQ *inside* the reverb** (damping/filter automation on the tail Valhalla can't do); look for that feature in an owned verb before buying anything — Disclosure, [Never Enough](https://youtu.be/lGopQwQo9Ag)
 - **Monarch (u-he)** — a Moog-style mono synth described as a reliable go-to "I use it on nearly everything," used to sketch bass ideas fast before optionally re-recording on real hardware — Disclosure, [First Twitch Stream Ever (Production Tutorial)](https://youtu.be/IObzp3OugtY)
 - **Distressor (Empirical Labs, hardware)**
-  - Driven to full red as a signature heavy-distortion technique on both bass and lead vocal on the same track
-  - No owned hardware equivalent — vet a driven compressor/saturator (e.g. [[FETish]], [[Devil-Loc Deluxe]]) as a software stand-in first
-  - — Disclosure, [First Twitch Stream Ever (Production Tutorial)](https://youtu.be/IObzp3OugtY)
+  - Driven to full red as a signature heavy-distortion technique on both bass and lead vocal on the same track.
+  - No owned hardware equivalent — vet a driven compressor/saturator (e.g. [[FETish]], [[Devil-Loc Deluxe]]) as a software stand-in first.
+  - *Source:* Disclosure, [First Twitch Stream Ever (Production Tutorial)](https://youtu.be/IObzp3OugtY)
 - **Novation Peak (hardware)**
   - Digital oscillators through an analog filter/distortion stage, described as "a Juno and a Moog smashed together"
-  - a hardware synth, not a plugin gap, but flagged since the digital-osc-into-analog-filter architecture is a distinct sound from the owned all-analog or all-digital synths
-  - — Disclosure, [First Twitch Stream Ever (Production Tutorial)](https://youtu.be/IObzp3OugtY)
+  - A hardware synth, not a plugin gap, but flagged since the digital-osc-into-analog-filter architecture is a distinct sound from the owned all-analog or all-digital synths.
+  - *Source:* Disclosure, [First Twitch Stream Ever (Production Tutorial)](https://youtu.be/IObzp3OugtY)
 - **Battery (Native Instruments)**
   - Drum sampler used for hats/claps/808s in a J Dilla-style chopped-sample workflow; vet against owned samplers (Simpler/Drum Rack) before buying — Disclosure, [First Twitch Stream Ever (Production Tutorial)](https://youtu.be/IObzp3OugtY).
   - Reused as **Battery 4**, a basic pattern bounced/pitched-down/filtered purely for background texture (not a real drum part) on a from-scratch '90s R&B sample — see [[Sound Selection Guide]], [[90s R&B Sample Chain]] — loner, [how to make your own 90's rnb samples](https://www.youtube.com/watch?v=PQjIBDgJehQ).
-  - **Fourth confirmed sighting — Finneas names it his primary drum-sampling engine for one song, workflow described as pure library-browse-and-audition** ("I adore Battery as a plug-in, so I'll just go through my library and pick out a sound... this felt really cool"), notable because he's since fully replaced it with **Logic Pro's Drum Machine Designer + Quick Sampler** ("that's all I use now")
-  - a real example of a working producer's primary sampler migrating over time.
+  - **Fourth confirmed sighting — Finneas names it his primary drum-sampling engine for one song, workflow described as pure library-browse-and-audition** ("I adore Battery as a plug-in, so I'll just go through my library and pick out a sound... this felt really cool"), notable because he's since fully replaced it with **Logic Pro's Drum Machine Designer + Quick Sampler** ("that's all I use now").
+  - A real example of a working producer's primary sampler migrating over time.
   - Owned-lane stand-ins for the replacement tool are the same as above: [[Drum Rack]]/[[Simpler]].
   - → [[Sampling and Sound Selection]], [[Finneas Drum Sampling Chain]] — Finneas (Mix with the Masters), [[Creative drum sampling with Finneas]]
 - **Sonnox Oxford Limiter**
   - Go-to drum-bus and master limiter for "a few dB of natural-sounding overdrive" while keeping headroom; vet against [[Ozone 9 Maximizer]]/[[Gold Clip]] before buying — Disclosure, [First Twitch Stream Ever (Production Tutorial)](https://youtu.be/IObzp3OugtY).
-  - **Third sighting, a full always-on mix-bus recipe (not mastering-stage) run barely engaged for length/character:** input trim ~−0.25 dB, ceiling −0.1 dB, slowest attack/fastest release, auto gain OFF, auto comp OFF, Inflator circuit engaged
-  - Reveals 4–5 dB GR on kick/snare peaks despite reading as nearly inaudible
+  - **Third sighting, a full always-on mix-bus recipe (not mastering-stage) run barely engaged for length/character:** input trim ~−0.25 dB, ceiling −0.1 dB, slowest attack/fastest release, auto gain OFF, auto comp OFF, Inflator circuit engaged.
+  - Reveals 4–5 dB GR on kick/snare peaks despite reading as nearly inaudible.
   - Full breakdown on [[Limiting]] (effect) — Mix with the Masters (Andrew Scheps), [[Mix buss & drum processing with Andrew Scheps]]
 - **UAD EMT 140/plate reverb** — described as "a good go-to" subtle emergency send reverb for vocals/snare/percussion; vet against owned [[ValhallaPlate]] first — Disclosure, [First Twitch Stream Ever (Production Tutorial)](https://youtu.be/IObzp3OugtY)
 - *Vetted and skipped:* God Particle (Cradle), an all-in-one master finalizer — falls under "mastering suites" below, and the clipper + [[Oxford Inflator]] chain already covers the job.
@@ -1478,7 +1548,7 @@ EQ/comp" rule) and one genuinely different EQ. Vet before buying; several may be
   - → [[Master Chain]] — [[TN 184 Myles Smith & Peter Fenn - Full Video Episode]]
 - **An output-stage compressor/expander, name unclear from captions ("I'm the presser" / "the presser") — possibly related to the already-flagged "press work" garbled name below, possibly a different unit entirely; flagged for verification before purchase.**
   - Distinct behavior from any owned compressor: **compresses the signal above threshold and expands it below threshold in the same device**, run on the master's output stage.
-  - The narrator specifically expected it not to fit EDM ("seems more geared towards Rock") but found it worked well anyway
+  - The narrator specifically expected it not to fit EDM ("seems more geared towards Rock") but found it worked well anyway.
   - Subtle settings, a low ratio (mastering-appropriate), and still a noticeable jump in perceived loudness/punchiness plus a tighter overall dynamic range, with a specific boost to the kick's impact.
   - No owned plugin combines compression and expansion symmetrically around one threshold this way — closest owned mechanism is running two separate compressor instances (one compressing, one expanding), the same workaround already logged on the Eventide Omnipressor entry above.
   - → [[Compression]], [[Master Chain]] — Sage Audio, [Creating an EDM Mastering Chain in 10 Steps](https://www.youtube.com/watch?v=yOJ-EtjFD34)
@@ -1510,8 +1580,8 @@ EQ/comp" rule) and one genuinely different EQ. Vet before buying; several may be
 - **Leapwing DynOne**
   - 5-band parallel dynamics processor for mixing/mastering, transparent FIR filters + program-dependent ballistics + Center-Side processing.
   - No specific technique given. → [[Multiband Dynamics]] — Myles Smith / Peter Fenn (Tape Notes), [[TN 184 Myles Smith & Peter Fenn - Gear List]].
-  - **Second sighting, full technique** — a standing multiband-compressor stage across the ENTIRE vocal bus (every vocal element, not per-track) on both *Stargazing* ("a big time sauce," subtle, brings out transients) and *My Mess* (paired with a [[Soothe2]] "DS" preset for de-essing)
-  - a fixture of their vocal-bus chain, not a one-off.
+  - **Second sighting, full technique** — a standing multiband-compressor stage across the ENTIRE vocal bus (every vocal element, not per-track) on both *Stargazing* ("a big time sauce," subtle, brings out transients) and *My Mess* (paired with a [[Soothe2]] "DS" preset for de-essing).
+  - A fixture of their vocal-bus chain, not a one-off.
   - → [[TN 184 Myles Smith & Peter Fenn - Full Video Episode]]
 - **Neural DSP Archetype: Cory Wong X**
   - Guitar amp/effects suite tuned for clean, edge-of-breakup tones and funk rhythm work; adds mic modeling, a doubler, refined EQs, Quad Cortex compatibility over the base Archetype line.

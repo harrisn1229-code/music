@@ -20,35 +20,35 @@ Time/pitch-varying effects that widen, thicken, and animate — from subtle ster
 ## From videos
 - **Stage count (4/6/12) is a real, audible phaser variable — more stages means deeper, denser notch content — and a phaser's speed control can be INERTIAL (Leslie-style gradual ramp to a new rate) rather than an instant LFO-rate jump.**
   - From a 5-pedal hardware phaser roundup: Boss PH1R = 4-stage, Mu-Tron Phaser II = 6-stage, Moogerfooger = 12-stage — different "flavors," not better/worse.
-  - The Roland Jet Phaser's speed knob ramps up/down gradually rather than snapping to a new rate, giving the modulation its own "personality" independent of what's being played
+  - The Roland Jet Phaser's speed knob ramps up/down gradually rather than snapping to a new rate, giving the modulation its own "personality" independent of what's being played.
   - Worth seeking out specifically when a static-feeling phaser/tremolo/rotary effect needs more life than a standard rate control gives.
-  - Also: CV-jack-equipped phasers (e.g. Moogerfooger) can have their onboard LFO fully replaced by external modulation
-  - Layering noise under a phased signal adds a "talking wind" character beyond the phase alone
+  - Also: CV-jack-equipped phasers (e.g. Moogerfooger) can have their onboard LFO fully replaced by external modulation.
+  - Layering noise under a phased signal adds a "talking wind" character beyond the phase alone.
   - Running two identical mono phasers, one per channel, gives a true stereo phase effect.
   - → [[Saturation and Distortion]] — Anthony Marinelli, [[TOP 5 GUITAR PEDAL PHASERS I LOVE ON SYNTHS]]
 - **A specific pedal recommendation and matching method for running guitar pedals on synths, from a working synthesist's own rig — companion detail to the wet/dry-mult entry below.**
-  - Two go-to pedals named directly: the **Maestro Phase Shifter** ("it only does one thing but it does it really well") and the **Mu-Tron III**
+  - Two go-to pedals named directly: the **Maestro Phase Shifter** ("it only does one thing but it does it really well") and the **Mu-Tron III**.
   - Both cited as literally his first pedals when they were new, prized for versatility across synths, clavinet, and Rhodes (also usable to intentionally overdrive/fuzz an organ signal).
   - **Method**: keep the straight/dry signal running in parallel alongside the pedal path rather than committing fully wet — preserves the source's bite while adding the pedal's color as a layer on top, same wet/dry-mult logic as this page's other entries.
-  - **On impedance matching — deliberately skipped**: guitar pedals are designed for a guitar's signal level
-  - a synth's output is hotter, and running it straight in without attenuating first is described as producing a usable, characterful result rather than a broken one — "I wasn't matching the impedance or anything, I was just jamming signal."
+  - **On impedance matching — deliberately skipped**: guitar pedals are designed for a guitar's signal level.
+  - A synth's output is hotter, and running it straight in without attenuating first is described as producing a usable, characterful result rather than a broken one — "I wasn't matching the impedance or anything, I was just jamming signal."
   - → [[Saturation and Distortion]] (the deliberate-overdrive-via-pedal angle), [[Parallel Processing]] — Anthony Marinelli & Rob Rosen, [[Lightning Round w Super Synth Tech Rob Rosen - Clip]]
 - **Chorus, phaser and flanger on synth bass — three distinct roles, all mult'd wet/dry rather than committed fully wet.**
-  - Chorus (MXR-style stereo unit): adds subtle warble/movement that "rounds out" a flat-sounding straight bass — audible mainly once blended back with the dry signal, easy to miss in isolation
+  - Chorus (MXR-style stereo unit): adds subtle warble/movement that "rounds out" a flat-sounding straight bass — audible mainly once blended back with the dry signal, easy to miss in isolation.
   - Speeding the rate up makes the movement audible on its own.
-  - Phaser (Mu-Tron Phasor II-style): best on **repeated bass notes** — the dry path carries the rhythm/fundamental, the phaser path adds a sweep over the top
+  - Phaser (Mu-Tron Phasor II-style): best on **repeated bass notes** — the dry path carries the rhythm/fundamental, the phaser path adds a sweep over the top.
   - Needs only a little in the blend, more effective on brighter patches.
   - Flanger: reads as making a static bass "alive"/moving; without it a repeated bass pattern can sound comparatively dead.
   - All three follow the same wet/dry-mult logic as [[Saturation and Distortion]]'s fuzz entry and [[Delay]]'s tight-delay-thickening entry from the same source — see [[Parallel Processing]] for the mechanics.
   - Owned lane: [[Chorus-Ensemble]]/[[TAL-Chorus-LX]]/[[kHs Chorus]] for chorus, [[kHs Phaser]] for phaser, [[kHs Flanger]] for flanger, each on a parallel send rather than the insert.
   - → [[Bass Design]], [[Parallel Processing]] — Anthony Marinelli, [[Synth Bass on Steroids - The Power of EFX Pedals]]
 - **A custom "Death Flange" program on a dedicated harmonizer, blended in subtly on a guitar solo for a "supernatural" character rather than an obvious sweep.**
-  - Chris Lord-Alge runs it on a second H3000 (the first is dedicated to a micro-pitch widener — see [[MicroShift]], [[Width and Stereo]]): "we also use this program called Death Flange... we have that in subtly to add even more of a supernatural guitar solo effect." No exact rate/depth/mix given
+  - Chris Lord-Alge runs it on a second H3000 (the first is dedicated to a micro-pitch widener — see [[MicroShift]], [[Width and Stereo]]): "we also use this program called Death Flange... we have that in subtly to add even more of a supernatural guitar solo effect." No exact rate/depth/mix given.
   - The operative detail is restraint (kept low in the blend) rather than an obvious flange sweep.
   - No exact owned equivalent for the named custom program; closest lane for a subtle, character-not-obvious flange is [[kHs Flanger]] pushed low in a blend.
   - → [[kHs Flanger]], [[TEXTURE Slot]], [[Width and Stereo]] — Mix with the Masters (Chris Lord-Alge), [[Mixing Muse Guitars - Chris Lord-Alge]]
 - **Classic analog tape flanging recreated in a modern DAW: duplicate the audio to two tracks, insert a delay-compensation plugin on one set to zero delay, then automate the delay sweeping a couple of milliseconds around zero.**
-  - Tom Lord-Alge's full walkthrough of both the original hardware method (print to half-inch tape, fly it back in, manually varispeed the tape machine until the flange sweep lands where wanted) and the in-DAW recreation using the Eventide Precision Time Align
+  - Tom Lord-Alge's full walkthrough of both the original hardware method (print to half-inch tape, fly it back in, manually varispeed the tape machine until the flange sweep lands where wanted) and the in-DAW recreation using the Eventide Precision Time Align.
   - "you just automate the movement, tape flange in a DAW, solved." Owned lane: [[Align Delay]].
   - Full method documented on [[Tape Flanging Emulation]].
   - → [[Tape Flanging Emulation]], [[Align Delay]], [[Automation]], [[Plugin Wishlist]] — Mix with the Masters (Tom Lord-Alge), [[Tom Lord-Alge's secret mixing techniques]]
@@ -66,7 +66,7 @@ Time/pitch-varying effects that widen, thicken, and animate — from subtle ster
 - **Chorus BEFORE reverb, as a pure thickening move — sequenced first in the whole vocal FX chain, ahead of any reverb decision.**
   - On Sam Smith's lead vocal ("Dancing With A Stranger"), a custom [[ValhallaSpaceModulator]] setting goes on first, purely "to kind of thicken him up... making them sound a little thicker"
   - Chorus here is a body/density stage, not a width/movement effect, and it's chosen before the plate-reverb blend that follows it.
-  - Separately, the same breakdown pairs a [[Vocoder]] against an octave-up-plus-[[ValhallaRoom]] treatment as two different "chorus uplift" colors for two different lead vocalists on the same song
+  - Separately, the same breakdown pairs a [[Vocoder]] against an octave-up-plus-[[ValhallaRoom]] treatment as two different "chorus uplift" colors for two different lead vocalists on the same song.
   - Same job, deliberately different modulation/space choice per voice, framed as *why* their contrasting tones work together rather than clash.
   - → [[ValhallaSpaceModulator]], [[Vocoder]], [[ValhallaRoom]], [[Layering and Stacking]] — Kevin Davis (Mix with the Masters), [Mixing Vocals from 'Dancing With A Stranger' with Kevin Davis](https://www.youtube.com/watch?v=bQIZONdZvk8)
 - **A FOURTH sighting of the tremolo-as-side-to-side-panner mechanic — this time on a whole finished vocal-chop BUS, as the deliberate closing move of a "make it sound like I'm actually sampling a record" pass.**
@@ -78,16 +78,16 @@ Time/pitch-varying effects that widen, thicken, and animate — from subtle ster
   - Same physical-pan-via-tremolo mechanic as the drill-beat vocal-sample and reversed-guitar entries below — three independent sightings now, reinforcing this as a real recurring move rather than a one-off caption artifact.
   - → [[Ghz Trem Control 3]], [[Little AlterBoy]], [[Delay]] (effect), [[Vocal Stacks and Ad-libs]], [[Jetsonmade Bouncy Melodic Sample Chain]] — loner, [how jetsonmade makes bouncy/melodic beats for playboi carti & lil keed (from scratch)](https://www.youtube.com/watch?v=OQZbvASWIQE)
 - **A tremolo control panning a vocal sample side to side, as the closing stage of a dark-drill vocal-sample chain.**
-  - After a gating pulse preset, half-time pass, EQ, and an automated octave-up pitch shift, a tremolo control set to pan (not amplitude) pushes the processed Splice vocal sample from side to side as the last word in the chain
+  - After a gating pulse preset, half-time pass, EQ, and an automated octave-up pitch shift, a tremolo control set to pan (not amplitude) pushes the processed Splice vocal sample from side to side as the last word in the chain.
   - Same physical-pan-via-tremolo mechanic already logged below on the reversed-guitar entry, here applied to a melodic vocal-sample layer instead.
   - → [[Pitch and Formant]], [[Sound Selection Guide]] — loner, [how to make hard drill beats with synths from scratch (headie one, drake etc.)](https://www.youtube.com/watch?v=rcJ-j6X9bAU)
 - **A fruity phaser (FL Studio's stock phaser) as a small, low-effort finishing texture on a hi-hat roll deliberately set to an off-grid 1/3-step subdivision.**
-  - Closing move on a chill/ambient Frank Ocean-style beat's minimal drum kit
+  - Closing move on a chill/ambient Frank Ocean-style beat's minimal drum kit.
   - The roll is made to feel "a bit off and a bit weird" by the subdivision choice alone, with the phaser adding one more small layer of unique texture on top, not a deep sound-design pass.
   - Owned-lane equivalent: [[Phaser-Flanger]].
   - → [[Phaser-Flanger]], [[Rhythm and Groove]], [[Frank Ocean Chill Ambient Chain]] — loner, [how to make chill ambient beats for frank ocean (sad/melodic chord technique)](https://www.youtube.com/watch?v=whI75NJcom8)
 - **Layer a pad-patch's own built-in chorus for width, and reach for flanger + rotary speaker (a Leslie-style spinning-organ effect) as go-to reprocessing modulation on a reused one-shot.**
-  - Pigments' engine-level chorus widened a granular pad patch on an ambient beat build
+  - Pigments' engine-level chorus widened a granular pad patch on an ambient beat build.
   - Separately, a Mellotron V instrument's flanger and rotary-speaker effect slots (in a bit crusher → flanger → reverb → rotary speaker chain) turned a previously-used one-shot into an organ-like counter-melody texture.
   - → [[Ambient Texture and Field Recording]], [[Saturation and Distortion]], [[Reverb]] — loner, [easy ambient sound design technique!? | making a melodic r&b synth beat for drake from scratch](https://www.youtube.com/watch?v=I5nYK1mCmW4)
 - **Tremolo used for physical pan movement (side-to-side), as the FINAL stage on a reversed/granular-chopped guitar layer.**
@@ -97,13 +97,13 @@ Time/pitch-varying effects that widen, thicken, and animate — from subtle ster
   - Chorus effect demonstrated as an audible before/after while the wheel is twisted 0–100%, on a strummed/arpeggiated preset layered over a plucked-chord layer in the same guitar VST.
   - → [[EQ]], [[Sound Selection Guide]], [[Plugin Wishlist]] — loner, [i found the best acoustic guitar vst for making samples!? (hidden gem)](https://www.youtube.com/watch?v=bCrmhzATbiM)
 - **An LFO synced to tempo at 1/1 (once per bar), mapped to a pad's filter cutoff, as a fix for a "boring" static pad.**
-  - On a two-Augmented-Strings-instance build (chords + a separate "City of Demons" pad preset underneath), the pad read as flat until an otherwise-unused LFO was routed to Filter A's cutoff and synced at 1/1
-  - The effect brings the high end in slowly then filters back out once per bar, a slow tempo-locked pulse rather than a fast wobble
-  - Depth was then pulled back slightly once it read as "a little bit harsh." *(general starting point — exact depth value not given)*
+  - On a two-Augmented-Strings-instance build (chords + a separate "City of Demons" pad preset underneath), the pad read as flat until an otherwise-unused LFO was routed to Filter A's cutoff and synced at 1/1.
+  - The effect brings the high end in slowly then filters back out once per bar, a slow tempo-locked pulse rather than a fast wobble.
+  - Depth was then pulled back slightly once it read as "a little bit harsh." *(general starting point — exact depth value not given)*.
   - → [[BED Slot]], [[Sound Selection Guide]] — loner, [is this the best new vst for adding vocals to your melodies!?](https://www.youtube.com/watch?v=uQyDT0NEfTE)
 - **Chorus stacked immediately after a reverb, specifically to give an otherwise-generic reverb tail a personal signature.**
-  - A chorus set to a flanging preset chains right after a reverb (macro-mapped Mix + Decay) to replicate one feature of a KMA Cirrus hardware pedal ("a chorus modulated reverb setting")
-  - The reasoning given for a separate chorus device over the reverb's own internal modulation
+  - A chorus set to a flanging preset chains right after a reverb (macro-mapped Mix + Decay) to replicate one feature of a KMA Cirrus hardware pedal ("a chorus modulated reverb setting").
+  - The reasoning given for a separate chorus device over the reverb's own internal modulation.
   - "you can modulate the reverb inside Valhalla but that's not giving you a unique sound, everyone can do that." A second chorus (unconfirmed name, "vocal chorus" preset) appears later in the same video as one stage of a fully-wet textural chain (tape-echo → pitch shift → Portal → **chorus** → half-time → low-pass EQ).
   - → [[ValhallaVintageVerb]], [[TAL-Chorus-LX]], [[Reverb]], [[Sparkle Texture Rack]] — loner, [this secret plugin will change the way you process your melodies!?](https://www.youtube.com/watch?v=xwuodd40bug)
 
@@ -113,7 +113,7 @@ Time/pitch-varying effects that widen, thicken, and animate — from subtle ster
   - Owned substitute: a slow, shallow LFO-driven pitch wobble via [[Chorus-Ensemble]] or [[kHs Chorus]].
   - → [[Beatles Psych-Rock Sample Chain]], [[Plugin Wishlist]] — loner, [these 1960's production secrets will change the way you make samples!?](https://www.youtube.com/watch?v=Ngz_fZraTP4)
 - **Flanger placed near the end of a clean-guitar chain, after delay and just before a final shaper stage.**
-  - In a *Blind*-inspired ("SOS") R&B guitar recipe, order matters: EQ → compressor → spring reverb → slap delay → **flanger** → shaper box
+  - In a *Blind*-inspired ("SOS") R&B guitar recipe, order matters: EQ → compressor → spring reverb → slap delay → **flanger** → shaper box.
   - The flanger sits after the space effects (reverb/delay) rather than before them, adding movement to an already-spaced signal rather than being smeared by the reverb/delay that follows.
   - *(general starting point — no exact rate/depth given)*
   - → [[Phaser-Flanger]], [[Delay]] (effect), [[Reverb]] (effect), [[SZA R&B Guitar Chain]] — loner, [the secrets behind sza's 'sos' production!?](https://www.youtube.com/watch?v=qbkFwpExtVQ)
@@ -135,7 +135,7 @@ Time/pitch-varying effects that widen, thicken, and animate — from subtle ster
   - Full worked chain: [[Arca Piano]].
   - → [[Arca Piano]], [[Chorus-Ensemble]], [[Auto Filter]], [[Expression Control]], [[Randomized Rack Design]] — asd, [ableton sound design | DECONSTRUCTION STUDY [ver. 1] Arca Inspired Piano](https://www.youtube.com/watch?v=equNWJvGVio)
 - **A Rhodes-preset electric piano through reverb, heavy compression, and tremolo as a recognizable "vintage EP" outro recipe.**
-  - Modeled on the "Stop Trying to Be God" outro: chose a Rhodes preset within Arturia's Wurli V (captioned as "Whirly V2"), then stacked reverb, noticeably heavy compression, and tremolo clearly audible in the reference track
+  - Modeled on the "Stop Trying to Be God" outro: chose a Rhodes preset within Arturia's Wurli V (captioned as "Whirly V2"), then stacked reverb, noticeably heavy compression, and tremolo clearly audible in the reference track.
   - The tremolo is what reads as the vintage-EP signature on top of the compression/reverb bed.
   - No exact settings given.
   - → [[Sound Selection Guide]] — loner, [mike dean's secret 'astroworld' synth techniques!?](https://www.youtube.com/watch?v=2bJGXDlSFdY)
@@ -145,15 +145,15 @@ Time/pitch-varying effects that widen, thicken, and animate — from subtle ster
   - The takeaway: pick Single vs. Cycle deliberately per-destination — a per-note trigger shape (filter) wants Single, a continuous ambient-fill target (reverb wetness) wants Cycle — rather than defaulting every LFO to the same cycle mode.
   - → [[DUNE 3]], [[Reverb]], [[BED Slot]] — loner, [the production secrets behind the weeknd's evolving sound!?](https://www.youtube.com/watch?v=GMeZtNImaT0)
 - **A near-maxed "vibrato" chorus preset for a wide, deliberately-detuned one-shot**
-  - Turned close to fully up rather than kept subtle, for a noticeably wide, slightly detuned character on a bell/texture one-shot (compared to a Frank Dukes/Q-Beats-style bell tone)
+  - Turned close to fully up rather than kept subtle, for a noticeably wide, slightly detuned character on a bell/texture one-shot (compared to a Frank Dukes/Q-Beats-style bell tone).
   - Worth reaching for a stronger-than-default chorus setting specifically when the goal is an obviously "wide" character rather than gentle thickening.
   - → [[Chorus-Ensemble]], [[Serum 2]] — loner, [these one shot secrets will transform your melodies!?](https://www.youtube.com/watch?v=TNLIX3Z4Ohk)
 - **Loop + detune a melodic layer via a looper pedal's "stability" knob**
-  - Looped a melody pattern in a looper pedal (Chase Bliss Blooper), then stretched it out and dialed in detune with the pedal's stability control, giving the loop pitch drift/wow character rather than a locked, static repeat
+  - Looped a melody pattern in a looper pedal (Chase Bliss Blooper), then stretched it out and dialed in detune with the pedal's stability control, giving the loop pitch drift/wow character rather than a locked, static repeat.
   - The pedal equivalent of automating a slow vibrato/wow-and-flutter stage onto a loop. → `Chase Bliss Blooper` (wishlist), [[Sampling and Sound Selection]]
-  - — loner, [do you need pedals to make industry level melodies!?](https://www.youtube.com/watch?v=H-3SmPmGJOg)
+  - *Source:* loner, [do you need pedals to make industry level melodies!?](https://www.youtube.com/watch?v=H-3SmPmGJOg)
 - **Three modulation domains, not two — time-based modulation on a delay's repeats doesn't have its own common name the way vibrato/tremolo do**
-  - Frequency-based modulation is called vibrato, amplitude-based is called tremolo, and time-based modulation (shifting the delay time itself) is the third, usually-unnamed domain a delay plugin's modulation section can target
+  - Frequency-based modulation is called vibrato, amplitude-based is called tremolo, and time-based modulation (shifting the delay time itself) is the third, usually-unnamed domain a delay plugin's modulation section can target.
   - Which domain(s) a given plugin's LFO can actually hit depends entirely on that plugin's design — some only shift time, some can hit all three.
   - → [[Delay]], [[Echo]] — Sage Audio, [Delay Masterclass](https://www.youtube.com/watch?v=wjzowK7iurc)
 - **Chorus on a bass, as a deliberate house-genre exception to "don't chorus your bass"**
@@ -163,42 +163,42 @@ Time/pitch-varying effects that widen, thicken, and animate — from subtle ster
   - Route one LFO to both oscillators' pitch, then gate the LFO's audible effect with the mod wheel (down = no wobble, up = the wobble kicks in) so the wobble becomes a live-performable gesture rather than an always-on setting baked into the patch.
   - → [[Wavetable]] — Max Konyi, [How I Make Chill-Hop in Studio One](https://www.youtube.com/watch?v=C9hcFfEOLhI)
 - **Tremolo modulates volume, vibrato modulates pitch — the distinction that's easy to blur**
-  - Tremolo gives rapid, rhythmic volume changes (tempo-syncable, or hand-automated)
-  - Vibrato gives pitch changes via an LFO on a pitch knob
+  - Tremolo gives rapid, rhythmic volume changes (tempo-syncable, or hand-automated).
+  - Vibrato gives pitch changes via an LFO on a pitch knob.
   - Gentle settings read as emotional, exaggerated settings as deliberately "wonky." A slow, subtle vibrato applied as constant pitch drift (not a fast obvious wobble) is the mechanism behind lo-fi's "slightly out of tune" character.
   - Panomatic (not owned) does the pan-axis equivalent of the same cyclical-modulation family.
   - Try non-default LFO/automation shapes rather than only a plain sine.
   - → [[Plugin Wishlist]] — Synthet, [everyone should learn this effect..](https://www.youtube.com/watch?v=U_lj3MTSaho)
 - **One-knob phase-out effect, referenced against Billie Eilish's "Bad Guy"**
-  - a single-knob rack move for the classic phasing-out transition, name-checking "Bad Guy" as the reference for the sound — a quick way to get that specific phaser-sweep-into-silence character rather than hand-automating a phaser's rate/depth.
+  - A single-knob rack move for the classic phasing-out transition, name-checking "Bad Guy" as the reference for the sound — a quick way to get that specific phaser-sweep-into-silence character rather than hand-automating a phaser's rate/depth.
   - → [[Plugin Wishlist]] — dnksaus, [Instrument Racks + Dank Sauces Updates](https://www.youtube.com/watch?v=Kd16qh8_h4g)
 - **A resonator that's "a robotic vocoder that isn't a vocoder," MIDI-drivable from another track**
   - [[Spectral Resonator]] resonates the signal at a tuned frequency/note with stretch and pitch-shift on top
   - Routing MIDI in from a chord-playing track (Poly mode) makes an external progression drive what it resonates, without any vocoder carrier/modulator routing.
   - → [[Spectral Resonator]] — dnksaus, [The Underrated Spectral Stock Plugins in Ableton](https://www.youtube.com/watch?v=AoYHYsrnjYo)
 - **Vibrato as the humanizer (better than fake tape)**
-  - Synthesis is "perfect," real instruments aren't
+  - Synthesis is "perfect," real instruments aren't.
   - Put a subtle vibrato/wow stage (Melda MVibrato — free, he uses it "on everything," even ONLY on a reverb or delay trail, drawing custom LFO waveforms) to make patches breathe.
   - He's tired of the RC-20/J37 cliche ("lo-fi beats to study to") — pure vibrato is more random and human.
   - Owned: [[kHs Chorus]] depth-low, [[Ghz Wow Control 3]], [[ValhallaSpaceModulator]]
-  - — Lophiile, [Help Me Devvon interview](https://www.youtube.com/watch?v=-v7NEBcX830) & [NI Sound Design video](https://www.youtube.com/watch?v=spPaJzYPgzk)
+  - *Source:* Lophiile, [Help Me Devvon interview](https://www.youtube.com/watch?v=-v7NEBcX830) & [NI Sound Design video](https://www.youtube.com/watch?v=spPaJzYPgzk)
 - **Free chorus picks: [[TAL-Chorus-LX]] (Juno) + Blue Cat Chorus** — his two favorite choruses are both free; TAL on keys/beds, Blue Cat on "everything from guitars to vocals" — Lophiile, [NI Sound Design video](https://www.youtube.com/watch?v=spPaJzYPgzk)
 - **Auto-wah + chorus as a guitar hook color** — nylon-string chorus-section guitar through an auto filter doing "the W" + Brigade-style chorus ([[TAL-Chorus-LX]]/[[Chorus-Ensemble]]); same recipe fakes a jazz-archtop lead into the mix (flanger + chorus + auto filter) — Lophiile, [Alina Baraz Beat Breakdown](https://www.youtube.com/watch?v=mdfdbKBmY_A)
 - **Logic Tremolo at 180° phase = an auto-panner** (like SoundToys PanMan); at non-180° it's a volume tremolo. Automate it for movement on a sampled part, then bus it through H-delay + a plate. → [[Stereo Field]] — Disclosure, [Where Angels Fear To Tread](https://youtu.be/8nMXSU_K_IM)
 - **Run a *whole* vocal through a vintage vocoder + play the chords**
-  - a Roland VP-330 (noisy/lush) vocoding the lead against the dry vocal is a whole hook; chain it top-boost → Maag air → [[Gem Dopamine]] → distorting ping-pong delay → plate (sidechained).
+  - A Roland VP-330 (noisy/lush) vocoding the lead against the dry vocal is a whole hook; chain it top-boost → Maag air → [[Gem Dopamine]] → distorting ping-pong delay → plate (sidechained).
   - → [[Pitch and Formant]] — Disclosure, [Ultimatum](https://youtu.be/uWe3UvI4KlU)
 - **Send *drums/claps* through the vocoder to give them harmony**
   - Route the drums (or claps) into the vocoder and play chords: each hit takes on the chord ("instead of a clap you get a chord"), thickening the drums and tying them into the song's harmony.
   - → [[2 Drums Group|Drums]] — Disclosure, [Ultimatum](https://youtu.be/uWe3UvI4KlU)
 - **Build a cymbal's character out of a flanger** — run a 909 ride through a loaded Flanger so the flanger *is* the bulk of the sound (crank it further for a build/transition). → [[2 Drums Group|Drums]] — Disclosure, [Blue World](https://youtu.be/lFTEptvdBg8)
 - **Vocoder is far more than a robot-voice effect — cleanup, pitch-tracking color, noise texture, and chord-driven pads all live in the same device**
-  - a dedicated deep-dive on Ableton's stock Vocoder covers five distinct creative uses beyond the classic vocoded-voice sound: a subtle Modulator-mode cleanup/de-washing pass, a built-in pitch-tracking oscillator for a coloring layer under any source, noise/cymbal-into-texture design (paired with a high/low splitter for per-band snare use), an External-carrier chord-driven "watery rhythm," and narrow-Bandwidth modulator-mode "bloopy swoop" sound design.
+  - A dedicated deep-dive on Ableton's stock Vocoder covers five distinct creative uses beyond the classic vocoded-voice sound: a subtle Modulator-mode cleanup/de-washing pass, a built-in pitch-tracking oscillator for a coloring layer under any source, noise/cymbal-into-texture design (paired with a high/low splitter for per-band snare use), an External-carrier chord-driven "watery rhythm," and narrow-Bandwidth modulator-mode "bloopy swoop" sound design.
   - Full breakdown lives on the device's own note.
   - → [[Vocoder]] — dnksaus, [Why Vocoder is Ableton's Most Versatile Device!!](https://www.youtube.com/watch?v=v6tJJ2Y8Eos)
 - **Vocoder routing recipe (the reusable one)**
-  - On the vocal, add a **pre-fader** send to a bus (constant level, independent of the fader) and **mute that bus** (you don't hear the raw send)
-  - Set the **vocoder's sidechain/side-input = that bus**
+  - On the vocal, add a **pre-fader** send to a bus (constant level, independent of the fader) and **mute that bus** (you don't hear the raw send).
+  - Set the **vocoder's sidechain/side-input = that bus**.
   - Play chords on the vocoder synth.
   - The vocal is now the modulator, the chords the carrier.
   - Also works on a **whole drum bus** (send the drums through a vocoder) for added tonality/texture.

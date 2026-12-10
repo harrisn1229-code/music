@@ -33,7 +33,8 @@ briefed: backlog
 - **Connecting the two devices into one line-building system** — over D minor: play the F major 7 arpeggio, find a way to transition into D7 (the secondary dominant), then resolve onto a chord tone of the upcoming G minor.
   - Over G minor: B♭ major 7 arpeggio → A7 → resolve onto a D minor chord tone.
   - This sequencing (relative-major arpeggio → secondary dominant → resolve on a chord tone of the next chord) is the actual technique — the two substitutions aren't meant to be used in isolation. → [[Chord Substitution]], [[Secondary Dominants]]
-- **Layering the harmonic minor scale onto the secondary dominant for tension** — once the arpeggio shapes are comfortable, add color tones from the harmonic minor scale *of the chord being approached*: use G harmonic minor over the D7 (which is heading to G minor) to build tension before resolving; use D harmonic minor over the A7 (heading to D minor) the same way.
+- **Layering the harmonic minor scale onto the secondary dominant for tension** — once the arpeggio shapes are comfortable, add color tones from the harmonic minor scale *of the chord being approached*: use G harmonic minor over the D7 (which is heading to G minor) to build tension before resolving
+  - Use D harmonic minor over the A7 (heading to D minor) the same way.
   - The harmonic minor's raised 7th over the dominant chord gives the extra "pull" toward the target.
   - *(General principle, stated qualitatively — no exact scale degrees or fingerings called out in the transcript beyond naming the two scales.)* → [[Scale Modes Reference]] § Harmonic Minor
 - **Applied over a minor-blues-style i–iv vamp** — the whole lesson frames these substitutions as a way to "break out of tendencies/habits" when soloing over a simple, repetitive minor progression (D minor / G minor, i.e. i–iv in D minor) rather than defaulting to running the D natural minor (Aeolian) scale start to finish. → [[Blues Form and Harmony]] § Minor blues

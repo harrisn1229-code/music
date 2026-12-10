@@ -20,14 +20,17 @@ briefed: backlog
 ## Synopsis
 
 - Jared (episode 15 of his "How to Learn Guitar Chords" series) lays out a complete **8-shape system** — spread across two root strings for 16 total shapes — that claims to cover **every** jazz chord quality (60+ named types) a lead sheet can throw at you, by reducing any symbol down to root+3rd+7th (or a stated variant) and applying a short list of "ignore this" rules for everything else.
-  - This is a companion/superset to [[Guitar Lesson - Simple 7th Chords For Jazz And Other Styles (Shell Voicings)]] (Daniel Seriff) — that video teaches the same core mechanic (root-3rd-7th, no 5th, movable off two root strings) for the five most common 7th-chord qualities with exact fret numbers; this video covers the same core plus **four more chord types Seriff's video doesn't touch** (major 6, dominant7sus4, minor 6, minor(major7), plus a major-triad shape) and adds a **symbol-reduction rulebook** — how to sight-read a dense jazz chord symbol down to one of the eight shapes on the fly, and a real practice workflow (iReal Pro + a recommended tune list) for drilling it against real lead sheets.
+  - This is a companion/superset to [[Guitar Lesson - Simple 7th Chords For Jazz And Other Styles (Shell Voicings)]] (Daniel Seriff) — that video teaches the same core mechanic (root-3rd-7th, no 5th, movable off two root strings) for the five most common 7th-chord qualities with exact fret numbers
+    - This video covers the same core plus **four more chord types Seriff's video doesn't touch** (major 6, dominant7sus4, minor 6, minor(major7), plus a major-triad shape) and adds a **symbol-reduction rulebook**
+      - How to sight-read a dense jazz chord symbol down to one of the eight shapes on the fly, and a real practice workflow (iReal Pro + a recommended tune list) for drilling it against real lead sheets.
   - Confidence: high — clean creator captions, a spoken lesson with explicit interval/scale-degree formulas called out shape by shape, though (unlike the Seriff video) **no fret numbers are spoken aloud** — Jared refers to on-screen chord diagrams ("here's the shape," "you see it on the screen") rather than calling out frets verbally, so exact fret numbers for this video's shapes are not transcript-recoverable and are not guessed here.
 
 ## What's taught
 
 **The core claim:** any of 60+ jazz chord-quality symbols reduces to one of **8 shapes** (9 counting the reused minor-triad case), played as **16 total shapes** (each doubled: one rooted off the 6th string, one off the 5th string). Memorize the 6th-string set first, then the 5th-string set.
 
-- **What a shell voicing is:** root + 3rd + 7th only (sometimes a 6th in place of the 7th) — the "guide tones" (3rd = major/minor, 7th = dominant/major-7) are what actually define a chord's quality; the 5th is always dropped ("it's implied, we're just not playing it"), matching [[Chord Voicings]]'s own "the 5th is the first thing to go" rule almost word for word — third independent source confirming that principle after Jared Borkowski/[[Rootless Voicings - WOW!]] and Daniel Seriff.
+- **What a shell voicing is:** root + 3rd + 7th only (sometimes a 6th in place of the 7th) — the "guide tones" (3rd = major/minor, 7th = dominant/major-7) are what actually define a chord's quality
+  - The 5th is always dropped ("it's implied, we're just not playing it"), matching [[Chord Voicings]]'s own "the 5th is the first thing to go" rule almost word for word — third independent source confirming that principle after Jared Borkowski/[[Rootless Voicings - WOW!]] and Daniel Seriff.
 - **The 8 shapes (spelling given root-relative; shape number is Jared's own numbering):**
   1. **Major 7 (maj7 / M7 / △7)** — spelled 1-3-5-7, shell = **root-7-3**. Two root-string positions (6th-string and 5th-string), no 5th played.
   2. **Major 6 (6)** — same family as maj7 but swap the 7th for the plain 6th: **root-3-6**. New chord type vs. Seriff's video (Seriff's series doesn't cover 6 chords at all).
@@ -49,7 +52,8 @@ briefed: backlog
 - **Practice workflow demonstrated live:** pull a real lead sheet (Google image search or the **iReal Pro** app's "Jazz 1350 Standards" playlist, ~1300+ tunes) and read straight through applying the reduction rules in real time. Demoed cold on three unfamiliar/semi-familiar tunes (including "Dancing on the Ceiling" and an unnamed ballad) scanning specifically for chords likely to "throw you off" (slash chords, bare extension numbers, sus-with-alteration like `C7sus♭9`) to stress-test the system — every chord resolved cleanly to one of the 8 shapes.
 - **Full musical demo:** plays the complete chord changes to **"Manhã de Carnaval" (Black Orpheus)** using only these shell shapes, with the melody layered on top, to show the system in actual musical context rather than isolated shapes.
 - **Recommended tunes to drill the system on** (all findable in iReal Pro): **Fly Me to the Moon, The Girl from Ipanema, Autumn Leaves, Dream a Little Dream of Me, My Funny Valentine.**
-- **Series context:** episode 15 of a "How to Learn Guitar Chords" series; companion free PDF booklet "Any Jazz Chord" (soundguitarlessons.com) contains the same diagrams and a fretboard note-name reference chart for the 6th/5th strings. The next two videos in the series cover extended-chord theory (9ths/11ths/13ths) in general, then specifically how to layer those extensions back on top of these exact shell shapes.
+- **Series context:** episode 15 of a "How to Learn Guitar Chords" series
+  - Companion free PDF booklet "Any Jazz Chord" (soundguitarlessons.com) contains the same diagrams and a fretboard note-name reference chart for the 6th/5th strings. The next two videos in the series cover extended-chord theory (9ths/11ths/13ths) in general, then specifically how to layer those extensions back on top of these exact shell shapes.
 
 ## Routed to
 

@@ -34,16 +34,16 @@ Sony's early-70s consumer/prosumer reel-to-reel — 3 heads (so it can monitor o
 ## Techniques
 
 - **The TC-630's own 3¾/7½ ips speeds are the "home producer" character speeds, not the fidelity ones**
-  - a buying-guide breakdown of tape speed puts 15 ips at excellent-clarity/professional/low-noise, 7½ ips as the warm/balanced middle, and 3¾ ips as the hissier, darker, more-character end
+  - A buying-guide breakdown of tape speed puts 15 ips at excellent-clarity/professional/low-noise, 7½ ips as the warm/balanced middle, and 3¾ ips as the hissier, darker, more-character end.
   - The TC-630's selectable range sits at the two character speeds, not the 15 ips this vault's [[Kramer Tape]] "Tape finish" master-bus stage runs at, confirming its role here as a color box rather than a fidelity transfer deck.
   - → [[Saturation and Distortion]] — Zach Scholz, [Don't Buy a Tape Machine Before Watching This](https://www.youtube.com/watch?v=SXiwDEBE9VM)
 - **What a tape machine's *preamps and transformers* add is separate from tape itself**
-  - Running a mic or instrument through a tape machine's input stage colors the sound before it even hits the tape, "totally different" from an interface
+  - Running a mic or instrument through a tape machine's input stage colors the sound before it even hits the tape, "totally different" from an interface.
   - Deliberately overdriving a mic input with a hot instrument signal (wrong-input-on-purpose) is a real, repeatable fuzz technique, not just a mistake to avoid.
   - → [[BASS Slot]] — Zach Scholz, [7 Things Tape Does That Plugins Can't](https://www.youtube.com/watch?v=UCN09lA7TW0)
 - **Real tape delay/flanging both come from the mechanical record-head/playback-head gap, not a modeled algorithm**
-  - The physical distance between the two heads IS the delay time (changeable by changing tape speed), and feeding a return back into the machine builds a self-degrading feedback loop
-  - Tape flanging works by combining a tape-delayed pass with the original digital signal and letting the tape's natural speed drift create the sweep
+  - The physical distance between the two heads IS the delay time (changeable by changing tape speed), and feeding a return back into the machine builds a self-degrading feedback loop.
+  - Tape flanging works by combining a tape-delayed pass with the original digital signal and letting the tape's natural speed drift create the sweep.
   - Touching the reel by hand while it plays lets you steer where the flange lands, a physical performance move no plugin flanger offers.
   - → [[Modulation]] — Zach Scholz, [7 Things Tape Does That Plugins Can't](https://www.youtube.com/watch?v=UCN09lA7TW0)
 - **Sampling off tape: print a basic sound to tape, then load the tape's OUTPUT into a sampler**
@@ -58,17 +58,17 @@ Sony's early-70s consumer/prosumer reel-to-reel — 3 heads (so it can monitor o
   - See [[Committing and Printing]] for the full technique writeup.
   - → [[Gain Staging]] — Zach Scholz, [Why 70's Records Sound so Warm (How to Get That Character)](https://www.youtube.com/watch?v=s6eGa5NOTYg)
 - **Bus multiple related tracks to tape together for glue, not just single sources**
-  - Sending a small group (e.g. several guitar parts at once) out to a hardware deck and consolidating them to a stereo pass gets tape's own compression/saturation to do bus-glue duty, the same principle behind digital busing but done through a physical deck
+  - Sending a small group (e.g. several guitar parts at once) out to a hardware deck and consolidating them to a stereo pass gets tape's own compression/saturation to do bus-glue duty, the same principle behind digital busing but done through a physical deck.
   - The TC-630's usual "one source at a time" use in this vault is the narrower case of the same idea.
   - → [[Saturation and Distortion]] — Zach Scholz, [Using Analog Tape to Glue a Mix Together](https://www.youtube.com/watch?v=Xk0LYE7HGAI)
 - **Tape returns don't always land back sample-accurately — budget time to manually realign**
-  - a printed take coming back off tape may need cutting/nudging to resync with the rest of the track; treat this as a normal step of any bounce-to-tape-and-back pass, not a sign something went wrong.
+  - A printed take coming back off tape may need cutting/nudging to resync with the rest of the track; treat this as a normal step of any bounce-to-tape-and-back pass, not a sign something went wrong.
   - Afterward, a match-EQ pass (owned: [[Ozone 9 Match EQ]]) can pull the tape-returned tone back toward a pre-tape balance that was already working, when the goal is glue/character without a big tonal shift.
-  - — Zach Scholz, [Recording Vintage Acoustic Guitar Tones](https://www.youtube.com/watch?v=CQuuXtnyZy8)
+  - *Source:* Zach Scholz, [Recording Vintage Acoustic Guitar Tones](https://www.youtube.com/watch?v=CQuuXtnyZy8)
 - **Concrete bounce-to-tape-and-back workflow:**
   - Headphones on the tape monitor, select the tape return as the source and check input level while playing the part back, arm the track once the level is right, switch monitoring to tape, then press play on the tape machine and in the computer at the same time to print the take.
   - A repeatable, step-by-step version of the print-to-tape move referenced throughout this vault's tape-stage chains.
-  - — Zach Scholz, [I Tried Recording a Song Like It's 1976](https://www.youtube.com/watch?v=6kA1mWeTiZc)
+  - *Source:* Zach Scholz, [I Tried Recording a Song Like It's 1976](https://www.youtube.com/watch?v=6kA1mWeTiZc)
 - **On a machine with an adjustable transport speed, the pitch/speed control doubles as a real varispeed instrument, not just a fidelity setting**
   - Slowing tape drops tempo+pitch together (softens transients); speeding it up raises both (tightens the groove); even a few-percent move audibly changes how a track feels.
   - Nate's [[Varispeed 3.0]] plugin recreates exactly this relationship for sources that don't need to touch physical tape.

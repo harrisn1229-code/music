@@ -27,7 +27,8 @@ lesson: 1
 
 ## Drill
 
-Play a minor triad, raise only the middle note, hear it turn major. Then hold the outer notes and move the 5th instead to reach diminished and augmented from the same root.
+1. Play a minor triad (C E♭ G), raise only the middle note (E♭ → **E**): it turns major.
+2. Hold the root and 3rd, move the 5th instead: **G♭** gives diminished (from minor), **G♯** gives augmented (from major).
 
 ## Source
 

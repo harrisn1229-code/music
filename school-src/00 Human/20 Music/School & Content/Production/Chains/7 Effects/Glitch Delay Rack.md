@@ -86,7 +86,7 @@ Drop a limiter at the very end of the chain. Jump-mode transitions and high feed
 ## From videos
 
 - **A genuine "happy accident" alternative to a designed glitch rack: push a synth-into-delay signal chain past the software's real-time calculation limit for real, unrepeatable glitches.**
-  - Justice ran a mono synth through a digital delay and sped the tempo up until Ableton's delay could no longer calculate the taps in real time
+  - Justice ran a mono synth through a digital delay and sped the tempo up until Ableton's delay could no longer calculate the taps in real time.
   - The resulting glitches are a literal one-take recording of the software failing to keep up, not a simulated effect.
   - Deliberately used for a specific dramatic goal (turning a "sunny" outro into "a feverish nightmare"), and kept once discovered — an example of treating a genuine technical limitation as a compositional device rather than a bug to avoid.
   - Distinct from this rack's LFO-on-delay-time approach: no macro control, no repeatability, found by pushing a real signal chain past breaking rather than designed. — Justice, [[Behind the Track - 'Dear Alan' by Justice]]

@@ -70,7 +70,8 @@ briefed: backlog
 **Tuning (song-specific, but the "why" generalizes):**
 - **The riff is in E♭**, and Gorillaz's actual touring/session bassist Shay Adelican confirms in a shared voice note: "the riff is E flat, so I detune my E string to E flat... yeah, the song is in E flat."
 - **You only need to retune the E string** (down a half step to E♭) — this riff only uses the E and A strings, so the D and G strings can be left standard/ignored entirely for this song.
-- **Shay's own approach differs from the beginner teaching method:** rather than crossing from the low string to the A string as taught in challenges 1–5, Shay plays the *entire* main riff on the single detuned low string — likely because the notes sound fatter on the thicker string, and it means less on-stage retuning overall. BassBuzz doesn't teach it that way to beginners because the cross-string version is judged easier to learn first, but names it as the "cooler," more advanced alternative once the basic version is solid.
+- **Shay's own approach differs from the beginner teaching method:** rather than crossing from the low string to the A string as taught in challenges 1–5, Shay plays the *entire* main riff on the single detuned low string
+  - Likely because the notes sound fatter on the thicker string, and it means less on-stage retuning overall. BassBuzz doesn't teach it that way to beginners because the cross-string version is judged easier to learn first, but names it as the "cooler," more advanced alternative once the basic version is solid.
 
 **Song context:** "Feel Good Inc." is the lead single from Gorillaz's 2005 album *Demon Days* — described in the video as the riff that "sold a million bass guitars," with Murdoc's (the band's in-universe bassist/frontman persona) own music-video commentary cited as calling out the riff's syncopation as key to why it hits so hard.
 

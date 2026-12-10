@@ -37,7 +37,9 @@ briefed: backlog
 - **Mixing is sculpture, producing is a hammer** — chip-chip-chip vs two good hits; accept the iterative loop instead of hunting one big move. → mindset
 
 ### Composition (the melody collage)
-- **Three unremarkable melodies > one perfect one** — stack ~3 airy melodies in the same key/chord (high octave + low octave Rhodes + a bell flutter), none a strong hook on its own; filter/texture/reverse them into a drone. "It doesn't matter if any of them is a really strong melody once they all sit there." → [[BED Slot]], [[TEXTURE Slot]]
+- **Three unremarkable melodies > one perfect one** — stack ~3 airy melodies in the same key/chord (high octave + low octave Rhodes + a bell flutter), none a strong hook on its own
+  - Filter/texture/reverse them into a drone. "It doesn't matter if any of them is a really strong melody once they all sit there."
+  - → [[BED Slot]], [[TEXTURE Slot]]
 - **The bassline does the harmony — reharm without theory** — over the static collage, a hard bassline that walks different roots *implies* the chord changes (reharmonization); the 808/bass melody dictates where the song goes (his Young Chop / Chicago-drill influence: Nexus melody stacks + the 808 line IS the song). Drawn in one note at a time — no keys skills needed. → [[Hip Hop - Trap]], [[1 Digital Bass Track|Digital Bass Track]]
 - **When the notes are meh, make the RHYTHM interesting** — anticipation/swung placement on the first-expected beat; "even if I hate what I play, if the bassline is hard and the drums slap, something forms." → arrangement craft
 

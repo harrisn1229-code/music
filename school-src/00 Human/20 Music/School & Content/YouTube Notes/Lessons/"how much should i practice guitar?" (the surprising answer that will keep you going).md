@@ -23,7 +23,8 @@ Full transcript: [["how much should i practice guitar?" (the surprising answer t
 
 - A talking-head/mindset episode (a new once-a-month format Jared is testing, distinct from his usual deep technical drill videos) answering a viewer question from "Pat" (David Patrick, a repeat commenter): how do you actually pick and stick to a daily practice time window?
   - Jared reads Pat's comment on-screen, then gives a three-part answer he'd already posted in reply, elaborating on each part.
-  - The video is explicitly framed as a companion/prequel to [[The Practice Priority Pyramid]] — Jared opens by restating that **consistency is the first and most important stage**, before any question of *what* or *how hard* to practice even matters, then spends the rest of the video on the specific tactic that makes consistency achievable: deliberately **committing to half of the amount you think you want to practice**.
+  - The video is explicitly framed as a companion/prequel to [[The Practice Priority Pyramid]]
+    - Jared opens by restating that **consistency is the first and most important stage**, before any question of *what* or *how hard* to practice even matters, then spends the rest of the video on the specific tactic that makes consistency achievable: deliberately **committing to half of the amount you think you want to practice**.
   - That halving rule is the "surprising answer" of the title.
   - He closes with his own current routine (1 hour/day jazz guitar, calendar + habit-tracker, a missed-day "quota" make-up system, and a fixed daily warm-up) and a closing perspective-shift ("it's all a construct — expect to fall off, diagnose why, and adjust rather than repeat the same broken plan").
 
@@ -49,7 +50,8 @@ Full transcript: [["how much should i practice guitar?" (the surprising answer t
    - He's iterated his own system "for years and years," changing it each time something stopped working, and expects to change it again.
 
 **Jared's own current routine (concrete, as of this recording):**
-- **Minimum commitment: 1 hour/day of jazz guitar**, deliberately kept low — he trained at a "competitive" conservatory-style program where 8 hrs/day was normal, and still keeps his real commitment at 1 hour because it's what he can *actually* sustain; he does more "if I'm inspired," often doubling it (mentions playing 2 hours the morning he recorded this), but the commitment stays at 1 hour.
+- **Minimum commitment: 1 hour/day of jazz guitar**, deliberately kept low — he trained at a "competitive" conservatory-style program where 8 hrs/day was normal, and still keeps his real commitment at 1 hour because it's what he can *actually* sustain
+  - He does more "if I'm inspired," often doubling it (mentions playing 2 hours the morning he recorded this), but the commitment stays at 1 hour.
 - **Tracking:** the practice slot lives in his calendar (so order/position is preserved even when the clock time shifts), plus a separate **habit-tracker app** where he checks off each day he practiced, giving him a visible streak.
 - **Missed-day "quota" system:** if he misses a day, he treats the missed session as a quota owed and **makes it up by doing roughly double on a later day** — explicitly flagged as "a little intense/hardcore," offered as an option rather than a rule everyone needs.
 - **Fixed daily warm-up, no exceptions:** does the same specific warm-up "every single day, every time I practice" (~5–10 min) — he calls it "the best warm-up," it's tab + notation, and it's a **free PDF** at `soundguitarlessons.com/warmup` (linked in his own video description).

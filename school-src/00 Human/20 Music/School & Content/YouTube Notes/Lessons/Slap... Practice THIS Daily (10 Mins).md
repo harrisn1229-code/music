@@ -48,7 +48,8 @@ briefed: backlog
 - **Ingredient 3, note length: control how long a slapped note rings before it's muted.**
   - Framed as easy to overlook (a wrong note or wrong rhythm is obvious; a note ringing too long isn't) but just as important to a tight sound — missing it is called "a surefire way to sound like amateur-hour karaoke bass."
   - Mechanically it's an explicit **slap-mute** pattern on every note that isn't meant to ring into the next one: touch the string with any fretting-hand finger right after the slap to cut it off, e.g. slap–mute–slap–slap–mute across a bar.
-- **Ingredient 4, rhythm: playing in time, with a concrete trick for it.** Rather than the generic "practice more" answer, the actionable trick given is **listen to the drums, especially the kick drum**, and use it as a timing grid to check against — amateur slappers get so absorbed in the slap-hand mechanics that they forget the rest of the band exists and lose the grid entirely.
+- **Ingredient 4, rhythm: playing in time, with a concrete trick for it.** Rather than the generic "practice more" answer, the actionable trick given is **listen to the drums, especially the kick drum**, and use it as a timing grid to check against
+  - Amateur slappers get so absorbed in the slap-hand mechanics that they forget the rest of the band exists and lose the grid entirely.
 
 ### Level 2 — the Teeter-Totter pop technique (full extraction on its own note, [[Teeter-Totter Slap-Pop Technique]])
 - Diagnosis of sloppy/slow slap-and-pop: too much **wasted motion** — rotating all the way back up after the slap before coming back down for the pop (a "down-up-down-up" four-part motion) — not a coordination problem so much as a motion-efficiency one, and it's a hard ceiling on speed.
@@ -83,7 +84,8 @@ briefed: backlog
 - **The problem named:** straight octave-jumping slap lines ("disco octaves") are exciting at first but stop feeling satisfying once the basics are down, because they don't read as melodic.
 - **Why, per the video:** the ear's sense of melody is anchored to the human voice, and speech/singing moves in a relatively small pitch range — we don't naturally jump wildly high and low. Music that jumps a lot (like a straight octave line) registers as *less* melodic for the same reason.
 - **The fix:** sprinkle in **close-together, non-jumpy notes** alongside the big jumps — even a small amount signals "melody is happening here" to the listener and keeps them engaged, rather than replacing the octaves outright.
-- **Where it already shows up in the exercise, pointed out explicitly:** the hammer-ons added in level 4 are close-together by nature; the slap movement at the end of bar 2 stays tight even with the octave pops around it (described as "something you could sing in a stadium"); and the bigger fill added in bar 4 looks jumpy on paper but, followed by ear through the actual slapped notes, still reads as tight and "singable."
+- **Where it already shows up in the exercise, pointed out explicitly:** the hammer-ons added in level 4 are close-together by nature
+  - The slap movement at the end of bar 2 stays tight even with the octave pops around it (described as "something you could sing in a stadium"); and the bigger fill added in bar 4 looks jumpy on paper but, followed by ear through the actual slapped notes, still reads as tight and "singable."
 
 ### Outro
 - Two-week follow-up teased with real BassBuzz Forum students who'd struggled on day one — framed as proof the single-exercise, daily-practice approach works, without giving specific before/after numbers in the transcript.

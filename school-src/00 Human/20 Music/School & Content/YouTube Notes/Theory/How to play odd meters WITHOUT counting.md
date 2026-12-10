@@ -22,7 +22,8 @@ A practical method for staying inside an odd time signature by internalizing a r
 
 ## What's taught
 
-- **Core method**: pick a repeating rhythmic pattern (an ostinato/"clave") that fills exactly one bar of the odd meter, and lock onto *that rhythm* rather than mentally counting "1-2-3-4-5" etc. — described as far more musical and natural than a counting scheme, and the underlying pattern can still be varied/embellished as long as its overall shape (and therefore bar length) is preserved.
+- **Core method**: pick a repeating rhythmic pattern (an ostinato/"clave") that fills exactly one bar of the odd meter, and lock onto *that rhythm* rather than mentally counting "1-2-3-4-5" etc.
+  - Described as far more musical and natural than a counting scheme, and the underlying pattern can still be varied/embellished as long as its overall shape (and therefore bar length) is preserved.
 - **5/4** — "long-long-short-short" = two dotted quarter notes + two regular quarter notes (the *Mission: Impossible* theme's rhythm). Trivia: this exact long-long-short-short pattern is Morse code for "MI" (M = dash-dash, I = dot-dot) — presumably the intended pun on the theme's title.
 - **7/8** — quarter + quarter + three eighth notes (variant: eighth + eighth in place of the opening quarters).
 - **9/8** — three quarter notes + three eighth notes (avoid the flatter "4/4 plus one extra 8th note" framing — grouping the extra beat as three 8ths at the end reads as more natural/flowing).

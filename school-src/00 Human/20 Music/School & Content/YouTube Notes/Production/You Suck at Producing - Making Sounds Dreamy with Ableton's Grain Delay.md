@@ -33,7 +33,9 @@ briefed: backlog
 - **Spray randomizes delay TIME, not pitch, and matters most with small grains** — with Frequency low (big, whole grains) Spray barely does anything audible; with Frequency high (tiny, metallic grains) Spray smears the timing of left/right channels and de-metallizes the result, at the cost of losing some clarity.
 - **The XY pad maps any two parameters to one control surface at once** — pick which parameter drives the X axis and which drives the Y axis (e.g. Frequency and Spray) to sound-design two dimensions simultaneously with a single drag.
 - **Pair with an Auto Filter afterward to tame excess brightness** the granular processing adds, rather than living with a harsh top end.
-- **Build a parallel wet/dry rack to keep the original signal's full character present** — group Grain Delay + Auto Filter into an Audio Effect Rack (Cmd/Ctrl+G), open the Chains list, and add a second chain that's just the untouched dry signal; blend the two chains' volumes to taste so the source's original high-frequency detail survives underneath the granular treatment instead of being filtered away. → [[Auto Filter]]
+- **Build a parallel wet/dry rack to keep the original signal's full character present** — group Grain Delay + Auto Filter into an Audio Effect Rack (Cmd/Ctrl+G), open the Chains list, and add a second chain that's just the untouched dry signal
+  - Blend the two chains' volumes to taste so the source's original high-frequency detail survives underneath the granular treatment instead of being filtered away.
+  - → [[Auto Filter]]
 - **The same rack works on percussion, not just melodic/harmonic sources** — dropped onto a hi-hat loop with Sync off and Delay Time set very fast, it reads as a pleasant stereo/high-frequency smear rather than an audible discrete echo.
 
 ## Routed to

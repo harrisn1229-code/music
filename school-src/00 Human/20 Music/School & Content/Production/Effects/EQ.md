@@ -19,25 +19,25 @@ Shaping tone and carving space by boosting/cutting frequency bands — the most-
 - **The four-lane drum EQ map: every drum gets a high-pass, and the ascending order of those high-passes IS the lane assignment.**
   - Kick low-cut **40–60 Hz** (rumble) → snare low-cut **100–200 Hz** → toms low-cut **60–200 Hz** (per drum: floor toms low, racks high) → hats low-cut **200–300 Hz** ("or more, use ears").
   - Then the paired rule that runs through the whole chart: **cut below the fundamental, boost at it** — kick shelf **80–100 Hz** (thump), snare shelf **200–300 Hz** (umph), toms boost **100–300 Hz** (low-end power).
-  - Presence side: kick **2–4 kHz** (snap), snare **5–7 kHz** (crisp), toms **5–10 kHz** (high-end punch), hats high-shelf **7–10 kHz+** (sizzle)
-  - Tom boxiness cut **300–800 Hz**. No Q/gain/slope given anywhere
-  - Ranges only, and the card's own footer says "always use your ears." *Read its two "remove harsh freq" high-cuts (snare 15–20 kHz, hats 18–20 kHz) skeptically
-  - Real harshness is 2–5 kHz / 5–12 kHz and is better handled dynamically ([[Soothe2]], [[De-essing]]).*
+  - Presence side: kick **2–4 kHz** (snap), snare **5–7 kHz** (crisp), toms **5–10 kHz** (high-end punch), hats high-shelf **7–10 kHz+** (sizzle).
+  - Tom boxiness cut **300–800 Hz**. No Q/gain/slope given anywhere.
+  - Ranges only, and the card's own footer says "always use your ears." *Read its two "remove harsh freq" high-cuts (snare 15–20 kHz, hats 18–20 kHz) skeptically.
+  - Real harshness is 2–5 kHz / 5–12 kHz and is better handled dynamically ([[Soothe2]], [[De-essing]]).*.
   - → [[Masking and Carving]], [[Kick Design]], [[Snare Design]], [[SUB Slot]], [[BASS Slot]], [[BED Slot]], [[MIDS Slot]], [[LEAD Slot]], [[AIR Slot]], [[TRANSIENT Slot]] — Whipped Cream Sounds, [[Drum Mixing EQ Guide - Enrichment|Drum Mixing EQ Guide]]
 
 ## From videos
 
 - **A hand-built analog console designer's case for the midrange specifically, plus subtle harmonic saturation as a distinct "glue" tool from overt distortion.**
   - Rodec's MX modular console (co-designed with Sherman) deliberately gives its channel EQ a fully parametric mid band, on the reasoning that "the mid is where the action happens in music"
-  - Modern mixes are described as commonly having plenty of low end and high-end sizzle but a real dip in the middle, and pulling midrange back in (felt physically, "in your chest") is framed as a corrective, alongside the opposite move
+  - Modern mixes are described as commonly having plenty of low end and high-end sizzle but a real dip in the middle, and pulling midrange back in (felt physically, "in your chest") is framed as a corrective, alongside the opposite move.
   - Deliberately scooping the mid out for a hollow, near-band-pass-filtered character when that's the goal instead.
   - **Subtle saturation as mix glue, distinct from audible distortion**: some of the console's preamp modules include a "+30dB" boost stage explicitly nicknamed as going "past 11"
   - Gently pushing into it, well short of obvious distortion, is said to add harmonics that "blend the mix together" even when a listener wouldn't consciously identify what's happening as saturation.
-  - **Architecture behind the console's character**: discrete hand-soldered op-amps of two distinct in-house designs (one deliberately voiced closer to a "70s-style" saturating character for the first gain stage, one clean/high-slew-rate specifically to properly drive the output transformer stage) paired with Lundahl transformers, +26 dBu of headroom, and
+  - **Architecture behind the console's character**: discrete hand-soldered op-amps of two distinct in-house designs (one deliberately voiced closer to a "70s-style" saturating character for the first gain stage, one clean/high-slew-rate specifically to properly drive the output transformer stage) paired with Lundahl transformers, +26 dBu of headroom, and.
   - Notably — designed by ear over 3 years of listening sessions with a guitar-amp builder as the key saturation-focused engineer, rather than a purely spec/measurement-driven process.
   - → [[Saturation and Distortion]] — Anthony Marinelli Music (feat. Tom De Ridder), [[Sherman Filter in a High-End Mixer Should Be ILLEGAL]]
 - **Clarity is largely the high/low frequency ratio — a fast go-to move: boost 3-5 kHz (centered ~4 kHz), a few dB on a track, only 1-2 dB on a bus (ears are sensitive enough there that small bus moves read large).**
-  - High-pass placement matters too: don't push a lead vocal's own high-pass above its own fundamental (thins it)
+  - High-pass placement matters too: don't push a lead vocal's own high-pass above its own fundamental (thins it).
   - Instead high-pass COMPETING elements (synths, guitars) to just above the vocal's fundamental to open room without touching the vocal.
   - For an "air" boost specifically (distinct from clarity): a parallel linear-phase send, high-Q shelf boosting above ~12 kHz while cutting below, linear phase to avoid phase cancellation on blend, then a low-latency upward compressor to bring the quietest air-range detail forward before blending via the send fader.
   - → [[Masking and Carving]], [[AIR Slot]], [[Compression]] — Sage Audio, [How to Mix for Clarity](https://www.youtube.com/watch?v=R-UjkDtleVU)
@@ -47,57 +47,57 @@ Shaping tone and carving space by boosting/cutting frequency bands — the most-
   - EQ #2 (post-compression): amplify what you now want more of — a boost around **2–5 kHz** for clarity, air via EQ or an exciter, and (placed later still, after reverb/delay) side-image warmth around **~300 Hz**.
   - → [[Compression]] — Sage Audio, [Vocal Compression: Save Years of Trial & Error](https://www.youtube.com/watch?v=2RWijLWuW7I)
 - **A filter causes amplitude-modulation "ringing" on a signal whenever that signal's amplitude changes — even when the cutoff is set far from that signal's own frequency, on BOTH minimum- and linear-phase filters.**
-  - Demoed with a variable-amplitude sine wave through a high-pass set well above the sine's frequency, where theory predicts zero effect: every amplitude change instead triggers a modulating spike/dip that takes measurable time to settle
-  - ~20 ms at 2 kHz, but **close to half a second at 88 Hz**. To fully silence an 88 Hz signal with a high-pass required pushing the cutoff all the way to **~23 kHz**. Linear phase reduces the amplitude artifact but adds audible pre-ringing on top of post-ringing
+  - Demoed with a variable-amplitude sine wave through a high-pass set well above the sine's frequency, where theory predicts zero effect: every amplitude change instead triggers a modulating spike/dip that takes measurable time to settle.
+  - ~20 ms at 2 kHz, but **close to half a second at 88 Hz**. To fully silence an 88 Hz signal with a high-pass required pushing the cutoff all the way to **~23 kHz**. Linear phase reduces the amplitude artifact but adds audible pre-ringing on top of post-ringing.
   - Steeper slopes shift but never remove the tradeoff.
   - A filter near a signal's own frequency is less "surgical" than its dB/octave spec implies — applies to bells/notches too, not just high/low-pass.
   - For genuinely surgical cuts, consider [[RX Spectral Editor]] instead, which selects and removes the spectral data directly rather than filtering it.
   - → [[Phase Alignment]] — Sage Audio, [The Cleanest, Most Accurate EQ Possible (and you've never tried it)](https://www.youtube.com/watch?v=Tfq7XkbYk5U)
 - **Think of an EQ band as a granular extension of the channel fader — an amplitude tool scoped to a fundamental, overtone, or transient, not a separate "tone" tool.**
-  - A channel fader moves an entire instrument's level
+  - A channel fader moves an entire instrument's level.
   - An EQ band does the same thing but scoped to just one part of it (a kick's 60 Hz fundamental vs. its 180/360 Hz overtones vs. its ~1 kHz transient click) — Q value is effectively how many "sub-faders" are being controlled at once.
   - → [[RETHINK EQ - It'll Change How You Mix Music]] — Sage Audio, [RETHINK EQ - It'll Change How You Mix Music](https://www.youtube.com/watch?v=JCjHSd10rGI)
 - **EQ's mix-wide loudness impact depends on which frequency you touch, not just the dB amount — ears peak in sensitivity around 3.5 kHz (near the vocal's third formant).**
-  - A 6 dB boost doubles perceived loudness of that range, but a boost around 3.5 kHz on a lead/vocal moves the mix's overall perceived loudness (and LUFS reading) far more than an equal-dB boost buried in the low-mids (e.g. 500 Hz on a bass)
-  - a more efficient lever for perceived energy than reaching for the fader.
+  - A 6 dB boost doubles perceived loudness of that range, but a boost around 3.5 kHz on a lead/vocal moves the mix's overall perceived loudness (and LUFS reading) far more than an equal-dB boost buried in the low-mids (e.g. 500 Hz on a bass).
+  - A more efficient lever for perceived energy than reaching for the fader.
   - → [[LEAD Slot]] — Sage Audio, [RETHINK EQ - It'll Change How You Mix Music](https://www.youtube.com/watch?v=JCjHSd10rGI)
 - **EQ reshapes dynamic range in ways that compound unpredictably across overlapping bands — recheck peak levels after any EQ pass, not just tone.**
-  - Boosting a fundamental raises its peak more than the quiet parts of the same range, widening dynamic range
+  - Boosting a fundamental raises its peak more than the quiet parts of the same range, widening dynamic range.
   - With multiple bands touching overlapping harmonics, whether a net peak rises or falls after EQ depends on which harmonic actually dominates that peak — don't assume a single-band EQ move leaves levels/peaks untouched, especially right before a compressor or limiter.
   - → [[Compression]] — Sage Audio, [RETHINK EQ - It'll Change How You Mix Music](https://www.youtube.com/watch?v=JCjHSd10rGI)
 - **EQ after a saturator can isolate and reshape the harmonics it generated, for more surgical control than the saturator's own drive/mix knobs.**
-  - Send to a parallel track, low-pass to isolate just the fundamental, saturate, then EQ the resulting harmonic stack
+  - Send to a parallel track, low-pass to isolate just the fundamental, saturate, then EQ the resulting harmonic stack.
   - Boost a shelf above the fundamental to emphasize the added grit, or high-pass out the original fundamental to isolate the distortion-only content and blend it back at a controlled level.
   - → [[Saturator]], [[Saturation and Distortion]] — Sage Audio, [RETHINK EQ - It'll Change How You Mix Music](https://www.youtube.com/watch?v=JCjHSd10rGI)
 - **Extreme EQ boosts can create real psychoacoustic illusions — phantom harmonics and perceived pitch shift — a ceiling to be aware of, not a technique to reach for.**
-  - A large boost at a fundamental (e.g. +30 dB at 100 Hz) can shift perceived pitch by up to roughly a semitone even though the actual frequency never moved
-  - a large boost at one frequency (e.g. 2 kHz) can cause the ear to perceive harmonics above it (4 kHz, 8 kHz…) that aren't physically present.
+  - A large boost at a fundamental (e.g. +30 dB at 100 Hz) can shift perceived pitch by up to roughly a semitone even though the actual frequency never moved.
+  - A large boost at one frequency (e.g. 2 kHz) can cause the ear to perceive harmonics above it (4 kHz, 8 kHz…) that aren't physically present.
   - Explains why an aggressive EQ move sometimes sounds more drastic than its dB reading suggests.
-  - — Sage Audio, [RETHINK EQ - It'll Change How You Mix Music](https://www.youtube.com/watch?v=JCjHSd10rGI)
+  - *Source:* Sage Audio, [RETHINK EQ - It'll Change How You Mix Music](https://www.youtube.com/watch?v=JCjHSd10rGI)
 - **Vocal formants F1/F2/F3 all live in the mids; F3 (roughly 2–5 kHz) is the single most important range for perceived clarity, and it's also where the ear canal resonates.**
   - Formants are frequency clusters encoding which vowel is being sung; three per voice typically (F1 lowest, F3 highest), varying by singer/vowel.
   - F3 sits in the ear's most sensitive zone — boost somewhere in 2–5 kHz if a vocal reads unclear, attenuate there if it reads harsh/upfront.
   - Isolate a given voice's F3 carefully; once found accurately, very small moves produce a large clarity change.
   - → [[Pitch and Formant]], [[LEAD Slot]] (2.5–6 kHz) — Sage Audio, [Mids - the Most Important Frequency Range](https://www.youtube.com/watch?v=23pezFNXW_4)
 - **Almost every instrument's overtones occupy the MIDS even when its fundamental sits elsewhere — this is what makes the mid-range the busiest, most information-dense zone in any mix, more than its energy content alone would suggest.**
-  - A kick's fundamental/2nd harmonic sit in the lows, but most of its overtones land in the mids
-  - Bass guitar's harmonics (carrying most of its actual timbral character) sit in the mids despite a low fundamental
-  - a vocal's articulation content sits above its low-mid fundamental.
+  - A kick's fundamental/2nd harmonic sit in the lows, but most of its overtones land in the mids.
+  - Bass guitar's harmonics (carrying most of its actual timbral character) sit in the mids despite a low fundamental.
+  - A vocal's articulation content sits above its low-mid fundamental.
   - Not every instrument occupies the lows or highs, but almost every instrument occupies the mids.
   - → [[Masking and Carving]], [[MIDS Slot]] — Sage Audio, [Mids - the Most Important Frequency Range](https://www.youtube.com/watch?v=23pezFNXW_4)
 - **A seven-part conceptual map of where different kinds of vocal information sit across the frequency range.**
-  - Low to high: (1) below the fundamental — unrelated/unmusical (mic rumble, plosives, room noise) — safe to high-pass
-  - (2) the fundamental range itself
-  - (3) 2nd/3rd-order harmonics — fullness/warmth, too much = muddiness
-  - (4)–(5) 4th–5th (up to 7th) order harmonics — vowel articulation, can carry nasal resonance
-  - (6) 8th–11th order harmonics, roughly **2–5 kHz** — the vocal formant carrying vowel + consonant info, the range the ear is most sensitive to (ties to the critical-band/ear-canal-resonance material above) — amplify here for clarity/intelligibility
-  - (7a) **5–12 kHz** — percussive, language-specific consonant content (T, K, S), the first place things turn unpleasant if overdone
+  - Low to high: (1) below the fundamental — unrelated/unmusical (mic rumble, plosives, room noise) — safe to high-pass.
+  - (2) the fundamental range itself.
+  - (3) 2nd/3rd-order harmonics — fullness/warmth, too much = muddiness.
+  - (4)–(5) 4th–5th (up to 7th) order harmonics — vowel articulation, can carry nasal resonance.
+  - (6) 8th–11th order harmonics, roughly **2–5 kHz** — the vocal formant carrying vowel + consonant info, the range the ear is most sensitive to (ties to the critical-band/ear-canal-resonance material above) — amplify here for clarity/intelligibility.
+  - (7a) **5–12 kHz** — percussive, language-specific consonant content (T, K, S), the first place things turn unpleasant if overdone.
   - (7b) above that — "air," very-high-order harmonics and room reflections.
   - Everything from the fundamental through the high-order harmonics moves together when the note changes; the percussive and air ranges are language/room-dependent content layered on top.
   - → [[De-essing]], [[LEAD Slot]] (2.5–6 kHz), [[Vocal Mic Technique]], [[Pitch and Formant]] — Sage Audio, [This Makes Equalizing Vocals A Lot Easier](https://www.youtube.com/watch?v=dM8TyAYzpxs)
 - **EQ the START of a vocal chain to control what feeds subsequent processors, not to fully balance the vocal — because saturation, compression, reverb, and delay all reshape frequency response too (harmonics, decaying taps), quietly undoing an early EQ move that only chased final tone.**
-  - High-pass below the fundamental to remove plosives/rumble before later stages can amplify them
-  - Bell-cut a hot low-mid range before it gets compressed harder than intended
+  - High-pass below the fundamental to remove plosives/rumble before later stages can amplify them.
+  - Bell-cut a hot low-mid range before it gets compressed harder than intended.
   - Small pre-boost on a range you want more of before a compressor, since makeup gain will amplify that pre-boosted range further.
   - → [[Compression Staging]], [[Compression]], [[Reverb]], [[Delay]], [[Saturation and Distortion]] — Sage Audio, [This Makes Equalizing Vocals A Lot Easier](https://www.youtube.com/watch?v=dM8TyAYzpxs)
 - **ADSR framing for EQ decisions: transient (attack/decay) and tonal (sustain/release) content usually carry different frequency information on the same instrument, and arrangement — not just processing — determines whether they collide with something else.**
@@ -108,19 +108,19 @@ Shaping tone and carving space by boosting/cutting frequency bands — the most-
   - → [[Masking and Carving]], [[TRANSIENT Slot]] — Sage Audio, [Arrangement and Music Mixing: Understanding the Relationship](https://www.youtube.com/watch?v=_--yEbcNjAs)
 - **Why EQ is logarithmic: the cochlea encodes pitch logarithmically because each hair cell tops out at ~500 Hz of vibration, so a constant-Q filter's ballooning Hz bandwidth at high frequencies mirrors reduced high-frequency pitch discrimination — not a flaw to fight.**
   - ~10,000 hair cells encode up to 500 Hz each individually; above that, cells work in sequence.
-  - Result: pitch discrimination is sharp below 500 Hz, still decent to ~4 kHz, then degrades
-  - a one-octave-Q filter spans ~100–200 Hz in the lows but 1,000+ Hz in the highs, and that wider real-world bandwidth isn't perceived as inaccurate because the ear's own resolution is just as wide up there.
+  - Result: pitch discrimination is sharp below 500 Hz, still decent to ~4 kHz, then degrades.
+  - A one-octave-Q filter spans ~100–200 Hz in the lows but 1,000+ Hz in the highs, and that wider real-world bandwidth isn't perceived as inaccurate because the ear's own resolution is just as wide up there.
   - Don't second-guess a wide-sounding high-frequency EQ move on this basis.
   - → [[Masking and Carving]] — Sage Audio, [Psychoacoustics Pt.2 - the Logarithmic Ear](https://www.youtube.com/watch?v=Aha_7purQQo)
 - **Center a boost's frequency on its critical band's own center, with a ~1/3-octave filter, to reduce masking of the target note versus surrounding content.**
-  - Worked example: boosting A5 (880 Hz) — nearest critical band centers at 840 Hz with a 150 Hz bandwidth
-  - a ~1/3-octave filter on 880 Hz stays mostly inside that band, amplifying the target note more than what could mask it.
+  - Worked example: boosting A5 (880 Hz) — nearest critical band centers at 840 Hz with a 150 Hz bandwidth.
+  - A ~1/3-octave filter on 880 Hz stays mostly inside that band, amplifying the target note more than what could mask it.
   - Don't go narrower to "improve" this — an ultra-narrow filter's steep phase rotation amplifies content right around the center frequency and can itself cause beating (linear-phase avoids this).
   - Occasional tool for dense/masked productions, not a default approach.
   - → [[Masking and Carving]] — Sage Audio, [Psychoacoustics Pt.2 - the Logarithmic Ear](https://www.youtube.com/watch?v=Aha_7purQQo)
 - **Dynamic EQ timing follows the same rule as compression timing — no reliable BPM formula, tune by ear against the gain-reduction/gain-change meter.**
   - The attack/release interaction that defeats formulaic compression timing (see [[Compression]]) applies equally to dynamic EQ; the fix is the same — watch the meter, aim the return to unity right before the next transient.
-  - A dynamic EQ built around an envelope-follower/envelope-generator routed to a filter band's gain (create envelope → attach to gain → set positive depth to expand / negative depth to compress; decay controls transient length, curve controls when peak attenuation/amplification lands, delay/attack/hold control onset and duration) CAN hit genuinely BPM-accurate timing, the same way modulated saturation can
+  - A dynamic EQ built around an envelope-follower/envelope-generator routed to a filter band's gain (create envelope → attach to gain → set positive depth to expand / negative depth to compress; decay controls transient length, curve controls when peak attenuation/amplification lands, delay/attack/hold control onset and duration) CAN hit genuinely BPM-accurate timing, the same way modulated saturation can.
   - See [[Saturn 2]] for the equivalent owned workflow.
   - Named plugin for this envelope-to-gain routing (transcript-garbled, likely "Shade EQ" by UVI) is not owned — logged to [[Plugin Wishlist]].
   - → [[Compression]], [[Saturn 2]], [[Plugin Wishlist]] — Sage Audio, [How to Time Every Audio Effect to the BPM](https://www.youtube.com/watch?v=MXz2hPL36PQ)
@@ -132,7 +132,7 @@ Shaping tone and carving space by boosting/cutting frequency bands — the most-
   - → [[Masking and Carving]], [[SUB Slot]] — Mix with the Masters (Andy Wallace), [[Mixing Avenged Sevenfold - Andy Wallace]]
 - **A single shared bus/aux EQ move instead of duplicating the same correction across every individual track — "why use twelve EQs when you can use one?"**
   - Andrew Scheps builds a guitar aux specifically to apply one overall mid-range presence move once, rather than repeating it per-track.
-  - Also: a Helios-style channel EQ's low-frequency circuit switch (60 Hz vs. 120 Hz) creates an audible resonant "bump" purely from switching bands in, with zero gain dialed in
+  - Also: a Helios-style channel EQ's low-frequency circuit switch (60 Hz vs. 120 Hz) creates an audible resonant "bump" purely from switching bands in, with zero gain dialed in.
   - "even though technically I'm not adding, there's just some resonance in that circuit." And on bass, presence was found in the 700 Hz–1 kHz tone/string-noise range rather than boosting already-excessive low end.
   - → [[EQ Three]], [[6 Guitars/3 Guitar Bus|Guitar Bus]], [[4 Bass/2 Bass Group|Bass Group]], [[Masking and Carving]] — Andrew Scheps (Mix with the Masters), [[Mixing Guitars & Bass - Andrew Scheps]]
 - **A Helios-style channel EQ pushed on purpose into its own circuit distortion for character, loved specifically for its mid-range and its cranked-gain saturation.**
@@ -144,7 +144,7 @@ Shaping tone and carving space by boosting/cutting frequency bands — the most-
   - → [[UAD Pultec EQP-1A]], [[Master Chain]] — Mix with the Masters (Andrew Scheps), [[Mix buss & drum processing with Andrew Scheps]]
 - **A two-stage hi-hat "crispness" recipe: broad, visual low-end roll-off first, then an aggressive narrow high-frequency boost on a second EQ.**
   - Stage 1 — roll off the low end broadly with a visual/graphic EQ, picking the spot by eye/ear.
-  - Stage 2 — a more surgical EQ boosting one chosen high frequency **~4 dB**, deliberately aggressive on that single band
+  - Stage 2 — a more surgical EQ boosting one chosen high frequency **~4 dB**, deliberately aggressive on that single band.
   - Framed as subtle overall since the hi-hat itself has little top-end information to begin with, so the boost adds crispness rather than correcting brightness that's already there.
   - → [[EQ Eight]], [[Sound Selection Guide]] — Mix with the Masters (Leslie Brathwaite), [[Being efficient - Leslie Brathwaite]]
 - **Translate a client's verbal EQ language into a specific move once you've learned their vocabulary — "make it bite" decoded as a high-frequency attack boost, applied dry-to-processed based purely on that one word.**
@@ -153,14 +153,18 @@ Shaping tone and carving space by boosting/cutting frequency bands — the most-
   - → [[Client Communication and Revisions]] — Mix with the Masters (Leslie Brathwaite), [[Being efficient - Leslie Brathwaite]]
 - **Frequency-hunting method for notching an annoying resonance by ear, with an explicit hardware-safety step — full six-step method on [[EQ Eight]].** → [[EQ Eight]], [[Gain Staging]] — Mix with the Masters (Leslie Brathwaite), [[Being efficient - Leslie Brathwaite]]
 - **"Know when to EQ and when to leave it alone" — repeated three times across one guitar pass on an analog-recorded band record, with several tracks (a lead-guitar layer, a chorus double, a whole bridge-guitar track) getting little or no EQ at all because the source already sounded right.**
-  - Tom Lord-Alge, opening the guitar section of the mix: "you're gonna be shocked as I go through the guitars to see that there's minimal — there's no gouging of EQ — because again this is an analog recording." A bridge-guitar track got literally zero: "this guitar just sounds great, so I didn't need to do anything to it other than gain it." Where he DID reach for EQ it was small and purposeful
-  - a tight, narrow +6 dB bump around 700 Hz on the main guitars for "bark," and a deliberate HPF + ~6–7 kHz boost on the intro guitar specifically to thin it out to match the original mix.
-  - Worth reading against his brother Chris Lord-Alge's "never be shy with EQ" entry directly above — both are real, both are situational: CLA's applies to correcting problem mics (kick/snare direct signals), TLA's applies to a source that's already tracked well
+  - Tom Lord-Alge, opening the guitar section of the mix: "you're gonna be shocked as I go through the guitars to see that there's minimal — there's no gouging of EQ — because again this is an analog recording."
+  - A bridge-guitar track got literally zero: "this guitar just sounds great, so I didn't need to do anything to it other than gain it."
+  - Where he DID reach for EQ it was small and purposeful.
+  - A tight, narrow +6 dB bump around 700 Hz on the main guitars for "bark," and a deliberate HPF + ~6–7 kHz boost on the intro guitar specifically to thin it out to match the original mix.
+  - Worth reading against his brother Chris Lord-Alge's "never be shy with EQ" entry directly above — both are real, both are situational: CLA's applies to correcting problem mics (kick/snare direct signals), TLA's applies to a source that's already tracked well.
   - The discipline is knowing which situation you're in.
   - → [[2 Guitar Group|Guitar Group]], [[1 Electric Guitar Amp Track]], [[Sound Selection Guide]] — Mix with the Masters (Tom Lord-Alge), [[Bass and Guitar sound with Tom Lord-Alge]]
 - **"Never be shy with EQ" — and a matching two-tier rule for WHERE to spend that EQ budget on a live drum kit: heat the direct mics, leave the ambient mics alone.**
-  - Tracking live drums, CLA heard a snare's top mic read "a little too deep" on first listen and opened it up rather than under-correcting it
-  - His stated rule: "never be shy with EQ, that's what it's here for." Paired with an explicit split on where that confidence should actually get spent: "the important thing about cutting drums is the direct mics — the kick and snare — that's where you're gonna put some heat and EQ'ing... the room tracks and the [overheads] — they're so good you're not gonna EQ those." A good overhead/room pair already captures the kit correctly
+  - Tracking live drums, CLA heard a snare's top mic read "a little too deep" on first listen and opened it up rather than under-correcting it.
+  - His stated rule: "never be shy with EQ, that's what it's here for."
+  - Paired with a split on where to spend that confidence: "the important thing about cutting drums is the direct mics — the kick and snare — that's where you're gonna put some heat and EQ'ing... the room tracks and the [overheads] — they're so good you're not gonna EQ those."
+  - A good overhead/room pair already captures the kit correctly.
   - The license to be aggressive belongs on the close mics that need correcting, not the ambient ones that don't.
   - → [[Drum Mic Technique]], [[2 Drums Group|Drums Group]], [[1 Drums Snare-Clap Track|Drums Snare-Clap Track]] — Chris Lord-Alge (Mix with the Masters), [[Tracking live drums with Chris Lord-Alge]]
 - **A bus-level darkening EQ move on a lead vocal Group: a gentle low-pass around 10 kHz plus a broad mid-frequency cut — mellowing rather than adding air, deliberately, at the mix bus stage.**
@@ -169,41 +173,42 @@ Shaping tone and carving space by boosting/cutting frequency bands — the most-
   - Paired with a "basic SSL EQ" style subtractive pass earlier in the chain (HPF the low end + one narrow-Q resonance notch by ear) — owned equivalent for both moves: [[Pro-Q 4]].
   - → [[Pro-Q 4]], [[Masking and Carving]], [[MIDS Slot]], [[AIR Slot]], [[James Blake Vocal Chain]] — Mix with the Masters, [[MSM Mixing James Blake's Vocals]]
 - **Aggressive, repeated narrow-Q ("tight Q's") notching to dig out harsh, ear-piercing resonances — framed explicitly as "don't be afraid" advice for up-and-coming mixers, and as a loud-playback-safety discipline, not just tone-shaping.**
-  - "Some harsh frequencies that I heard, that I notched out with really tight Q's... don't be afraid, when you're mixing digitally, to go in there and find those frequencies that are harsh and pierce into your ear, find them, and pull them out — because it works really really well... I'm not afraid to notch multiple times if I have to, whatever it takes." The stated reason: a mix meant to play loud can't have spiky frequencies that "kill" the listener's ear when it jumps out.
+  - "Some harsh frequencies that I heard, that I notched out with really tight Q's... don't be afraid, when you're mixing digitally, to go in there and find those frequencies that are harsh and pierce into your ear, find them, and pull them out — because it works really really well... I'm not afraid to notch multiple times if I have to, whatever it takes."
+  - Reason: a mix meant to play loud can't have spiky frequencies that "kill" the listener's ear when it jumps out.
   - One problem zone is named but garbled by auto-captions — treat as a rough **~2.2–2.8 kHz** harsh/sibilant-adjacent range rather than an exact number.
-  - Repeated later in the same pass on a different section, plus a second EQ move deliberately cutting "the air" for a darker, non-"pop-bright" tone to match the song's vibe
+  - Repeated later in the same pass on a different section, plus a second EQ move deliberately cutting "the air" for a darker, non-"pop-bright" tone to match the song's vibe.
   - This notching tool specifically praised for staying low-artifact even after several passes ("you don't really get much artifacts... when you pull out stuff with it").
   - Mix goal throughout: warm/thick/even, with brightness deliberately left for mastering's own EQ pass.
   - No product named on-screen; given the manual, by-ear, narrow-Q description (not an automatic/dynamic resonance detector), the owned-lane match is [[Pro-Q 4]]'s surgical EQ rather than [[Soothe2]].
   - → [[Pro-Q 4]], [[De-essing]], [[Masking and Carving]], [[LEAD Slot]], [[AIR Slot]], [[Mix Handoff]], [[1 Main Vocal Track|Main Vocal Track]] — Mix with the Masters (Stuart White), [[Mixing vocals in the box with Stuart White]]
 - **A targeted low-end trim on a vocal he still wants to sound rich — richness and low-end control treated as two separate axes, not a tradeoff.**
   - "When I listen to the vocals right here, the first thing I think is I'm getting a little bit of a low end thing, even though I want his voice to be rich — I'm taking a little bit of that off." The move keeps whatever low-mid body reads as "rich" while trimming the excess underneath it reading as mud
-  - a small, targeted cut rather than a broad low-end rolloff.
+  - A small, targeted cut rather than a broad low-end rolloff.
   - *(general starting point — no Hz/dB given, low-confidence transcript)*
   - → [[BASS Slot]], [[1 Main Vocal Track]] — Chris Lord-Alge (Mix with the Masters), [[Chris Lord-Alge processing vocals]]
 - **A fixed, feel-first 3-band vocal recipe — same three moves on every singer, built entirely around adding top end.**
   - "The red" (~10 kHz high shelf, air/brightness), "the purple" (a mid band, small boost), and "the blue" (small boost)
-  - Applied identically session to session rather than diagnosed per voice: "I do the exact same thing on every singer because all I need is just high-end." Stated philosophy behind it: not knowing exact frequency terminology is framed as fine, even useful
+  - Applied identically session to session rather than diagnosed per voice: "I do the exact same thing on every singer because all I need is just high-end." Stated philosophy behind it: not knowing exact frequency terminology is framed as fine, even useful.
   - Tune to how it *feels*, since listeners have no frequency vocabulary either but are "experts at feeling." Owned equivalent for the named plugin (Waves Renaissance EQ, unowned): [[Pro-Q 4]].
   - *(qualitative — "a little" is the only amount given)*
   - → [[Pro-Q 4]], [[RVox]], [[Vocal Mic Technique]], [[1 Main Vocal Track]] — Kuk Harrell, [[Radio-ready vocal effects with Kuk Harrell]]
 - **A mid-range boost to "normalize" the tonal balance between a synth's original low register and a freshly pitched-up octave layer sitting on top of it.**
-  - Immediately after pitching a mono keyboard part up an octave (see [[Pitch and Formant]]), a mid-range boost brings the two registers into balance against each other
+  - Immediately after pitching a mono keyboard part up an octave (see [[Pitch and Formant]]), a mid-range boost brings the two registers into balance against each other.
   - "trying to sort of normalize... between the low sound and high sound, which is what you do with these things," stated as a standard move for any source that now spans a wide register gap, not a one-off fix.
   - *(qualitative — no frequency/gain given, auto-caption transcript)*
   - → [[Pitch and Formant]], [[Layering and Stacking]] — Mix with the Masters (Tchad Blake), [Shaping synth sounds with Tchad Blake](https://www.youtube.com/watch?v=mf8iWnF0JXQ)
 - **Boost the bottom hard on a lead vocal even when the source is naturally thin, to counteract an earlier in-the-box thinning stage rather than to match the singer's natural tone.**
-  - A broad passive EQ (Pultec-style) added a real boost around **~100 Hz** plus a touch more top on a thin-sounding lead vocal — deliberate compensation, since a driven parallel double built earlier in the chain had already thinned it out further for character
+  - A broad passive EQ (Pultec-style) added a real boost around **~100 Hz** plus a touch more top on a thin-sounding lead vocal — deliberate compensation, since a driven parallel double built earlier in the chain had already thinned it out further for character.
   - The low boost is putting analog richness back in, not describing the voice.
-  - Later in the same chain, a second EQ (a Neve/API-style channel strip) was used for exactly one job: **only its low-pass filter**, pulled down a couple of clicks, with no other band touched
+  - Later in the same chain, a second EQ (a Neve/API-style channel strip) was used for exactly one job: **only its low-pass filter**, pulled down a couple of clicks, with no other band touched.
   - Purely to shave off "top-end Hi-Fi quality" so the vocal didn't read too clean/digital, kept deliberately un-dynamic even against a very dynamic vocal performance.
   - Two contrasting EQ moves on one vocal: one stage adding richness broadly, a later stage doing one narrow surgical job and nothing else.
   - → [[UAD Pultec EQP-1A]], [[BASS Slot]], [[Compression Staging]], [[Plugin Wishlist]] — Mix with the Masters (Ben Baptie), [[Julian Casablancas' vocal sound with Ben Baptie]]
 - **"Pushpull" EQ — parametric bands placed BEFORE the compressor stage, aimed at a level indicator rather than dialed for tone.**
-  - Distinct mental model from normal EQ: these bands sit ahead of the compressor and exist to "push" or "pull" a signal's level into a target range on a per-band indicator (demoed pushing more energy into a mid-range indicator)
+  - Distinct mental model from normal EQ: these bands sit ahead of the compressor and exist to "push" or "pull" a signal's level into a target range on a per-band indicator (demoed pushing more energy into a mid-range indicator).
   - Closer to pre-compression gain-staging than corrective or tonal shaping.
   - A **Big Knee** mode gives a broader, gentler curve when a narrower push/pull reads as too aggressive.
-  - Paired in the same chain with **artist-matched reference-EQ presets**: a match/reference-EQ workflow with presets captured from specific artists' own vocal tonal signatures (Whitney Houston and Rihanna for the main vocal-EQ stage, Michael Jackson and Prince for a later "air" stage)
+  - Paired in the same chain with **artist-matched reference-EQ presets**: a match/reference-EQ workflow with presets captured from specific artists' own vocal tonal signatures (Whitney Houston and Rihanna for the main vocal-EQ stage, Michael Jackson and Prince for a later "air" stage).
   - Load the preset and it applies a matching curve toward that artist's captured balance rather than dialing bands from scratch.
   - Owned-lane equivalent for the matching mechanism (reference-track spectral matching, not artist-specific presets out of the box): [[Ozone 9 Match EQ]].
   - → [[Pro-Q 4]], [[Ozone 9 Match EQ]], [[Master Chain]] — Jaycen Joshua (Mix with the Masters), [Mixing Summits with Jaycen Joshua](https://www.youtube.com/watch?v=L6xx7DWKzng)
@@ -217,8 +222,8 @@ Shaping tone and carving space by boosting/cutting frequency bands — the most-
   - *(qualitative only — no frequencies given, auto-caption transcript)*
   - → [[Little AlterBoy]], [[Reverb]] (effect), [[Little Plate]], [[90s R&B Sample Chain]] — loner, [how to make your own 90's rnb samples](https://www.youtube.com/watch?v=PQjIBDgJehQ)
 - **A deliberate "cut both ends hard" recipe for making a from-scratch part sound like it was actually sampled off a period record, not just vintage-flavored.**
-  - On a Bryson Tiller-style '90s R&B beat built entirely from layered VSTs (no real sample): the finished vocal-chop stem gets a heavy cut of BOTH the highs and the lows before reverb and a panning tremolo
-  - Reasoned directly on-screen, "if you're sampling a '90s R&B record, you're going to have to cut loads of the highs out and loads of the lows out, so I did that to make it sound like I'm actually sampling a song." The individual chord-bed layers get their own EQ moves too: the lead Rhodes layer cuts lows + some mids ahead of a heavy Juno emulation
+  - On a Bryson Tiller-style '90s R&B beat built entirely from layered VSTs (no real sample): the finished vocal-chop stem gets a heavy cut of BOTH the highs and the lows before reverb and a panning tremolo.
+  - Reasoned directly on-screen, "if you're sampling a '90s R&B record, you're going to have to cut loads of the highs out and loads of the lows out, so I did that to make it sound like I'm actually sampling a song." The individual chord-bed layers get their own EQ moves too: the lead Rhodes layer cuts lows + some mids ahead of a heavy Juno emulation.
   - The vocal chop itself also gets lows + highs cut ahead of AlterBoy's formant stage.
   - → [[Reverb]] (effect), [[Modulation]], [[Sampling and Sound Selection]], [[Bryson Tiller Fake-Sample Chord Bed Chain]] — loner, [how to make smooth rnb beats for bryson tiller from scratch (no samples)](https://www.youtube.com/watch?v=ZMB_sqF_Y3Q)
 - **EQ used defensively to mask an untrained vocal performance, "quite a lot" of cut, rather than for tonal shaping.**
@@ -227,8 +232,8 @@ Shaping tone and carving space by boosting/cutting frequency bands — the most-
   - *(qualitative only — no frequencies/dB given)* Full build: [[Jetsonmade Bouncy Melodic Sample Chain]].
   - → [[Little AlterBoy]], [[Reverb]] (effect), [[Kontakt 7]], [[Sound Selection Guide]] — loner, [how jetsonmade makes bouncy/melodic beats for playboi carti & lil keed (from scratch)](https://www.youtube.com/watch?v=OQZbvASWIQE)
 - **A five-zone "bad system dwarves" frequency-naming framework for bass tone, each zone a cut-to-fix / boost-to-chase-a-tone pair: Tubby ~80 Hz (rumble), Muddy ~250 Hz (mush/lost definition), Honky ~500 Hz (nasal), Bitey ~1.5 kHz (harsh edge), Edgy ~3–5 kHz+ (clank/hiss).**
-  - On a basic 3–4-knob amp EQ, the bass/low-mid/high-mid/treble knobs only roughly align with these zones (a treble knob centered as high as 10 kHz barely touches the 3 kHz "clank" problem it's often reached for)
-  - a graphic EQ or a bass's own passive tone knob/contour switch gets closer to the actual zone.
+  - On a basic 3–4-knob amp EQ, the bass/low-mid/high-mid/treble knobs only roughly align with these zones (a treble knob centered as high as 10 kHz barely touches the 3 kHz "clank" problem it's often reached for).
+  - A graphic EQ or a bass's own passive tone knob/contour switch gets closer to the actual zone.
   - Demonstrated cutting each zone to fix a named symptom, then boosting the same zone (while taming the others) to chase five different bassists' tones — full breakdown on [[Bass EQ Frequency Zones — The Five Dwarves]].
   - → [[BASS Slot]], [[BED Slot]], [[MIDS Slot]], [[LEAD Slot]], [[1 Electric Bass DI Track]] — BassBuzz, [[How to Get the PERFECT Bass Tone]]
 - **"Make Dynamic" turns a static peak/cut band into a threshold-gated one, "almost like compression."**
@@ -240,13 +245,13 @@ Shaping tone and carving space by boosting/cutting frequency bands — the most-
   - Chords: a plain low-end cut, the ONLY processing on an otherwise-dry 3-note major-triad progression.
   - Violin (free Pianobook bank): a high-end cut specifically "to drown the sound out a bit" before a heavy [[ValhallaVintageVerb]] — EQ used to darken/bury, not brighten.
   - Flute (Kontakt Ventus Ethnic Winds): low + some mid-range cut, mid-chain in a 4-effect chain.
-  - Perc loop: a bandpass to narrow it into a subtle texture role
+  - Perc loop: a bandpass to narrow it into a subtle texture role.
   - Named directly as "the key to Frank Ocean's beats." Water-stream SFX: low end cut only, since the low end there was "pointless." Bass (MODO Bass + AmpliTube underwater preset): a cleanup cut for muddiness.
   - Piano (Postcard Piano): cut BOTH low and high specifically to separate it register-wise from a Lounge Lizard/Rhodes chord bed sharing the same beat — "I wanted to separate it from the Roads."
   - → [[ValhallaVintageVerb]], [[Reverb]], [[Ambient Texture and Field Recording]], [[Bass Design]], [[Sound Selection Guide]], [[Frank Ocean Chill Ambient Chain]] — loner, [how to make chill ambient beats for frank ocean (sad/melodic chord technique)](https://www.youtube.com/watch?v=whI75NJcom8)
 - **A bandpass-style filter as the FIRST move on an ambient texture layer, both times ahead of reverb, not after.**
-  - Two applications in the same afrobeats build: a reversed/chopped guitar layer gets a low+high cut ("a good bandpass") before a heavy vintage reverb finishes it super ambient
-  - a melodic Splice vocal chop gets the same filter-then-reverb order before being forced mono and panned right.
+  - Two applications in the same afrobeats build: a reversed/chopped guitar layer gets a low+high cut ("a good bandpass") before a heavy vintage reverb finishes it super ambient.
+  - A melodic Splice vocal chop gets the same filter-then-reverb order before being forced mono and panned right.
   - In both cases the filter narrows the source down BEFORE the reverb has anything to smear, rather than filtering the wet result after.
   - → [[Reverb]], [[Depth and Space]], [[Sound Selection Guide]] — loner, [making a soulful afrobeats beat for rema & wizkid from scratch (use voice notes to start ideas!?)](https://www.youtube.com/watch?v=e-KvnLXHAy4)
 - **A dynamic EQ pass immediately after a plain EQ, specifically to knock down two identified resonant peaks a static cut wouldn't target.**
@@ -262,25 +267,25 @@ Shaping tone and carving space by boosting/cutting frequency bands — the most-
   - *(general starting point — no specific frequency/gain given)*
   - → [[ValhallaDelay]], [[Reverb]] — loner, [is this the best new vst for adding vocals to your melodies!?](https://www.youtube.com/watch?v=uQyDT0NEfTE)
 - **A low-cut EQ as one stage of a 5-device vintage-color chain, reused identically on two doubled melodic layers.**
-  - Guitar and piano (playing the same chords) both run: reverb → tape/vintage-color plugin → light compressor → **low-cut EQ** → lossy-codec finish
+  - Guitar and piano (playing the same chords) both run: reverb → tape/vintage-color plugin → light compressor → **low-cut EQ** → lossy-codec finish.
   - The piano layer's EQ additionally notches out "a really harsh frequency" alongside the low cut.
   - Positioned deliberately between the color/compression stages and the final degradation stage, not first in the chain.
   - *(general starting point — no specific frequency given)*
   - → [[Pro-C 2]], [[Ghz Lossy 3]], [[Saturation and Distortion]], [[Prof Jam Trouble Now Sample Chain]] — loner, [how i made the sample that got me a platinum song!?](https://www.youtube.com/watch?v=6aHjhniTOnk)
 - **Same tool, three different jobs in one build: low-cut a pad before reverb, boost-for-presence on a vocal before pitch-shifting, and a finishing accent EQ on a bass run after saturation.**
-  - A Post Malone-style pop beat runs EQ in three distinct roles: cutting the low end out of an ambient synth pad *before* the heavy reverb/tape stages that follow (keeps the pad out of the bass's lane from the start)
-  - Boosting the high end on a lead vocal as the FIRST move in the chain, ahead of a pitch-shift ghost-double stage (presence decided before character processing)
+  - A Post Malone-style pop beat runs EQ in three distinct roles: cutting the low end out of an ambient synth pad *before* the heavy reverb/tape stages that follow (keeps the pad out of the bass's lane from the start).
+  - Boosting the high end on a lead vocal as the FIRST move in the chain, ahead of a pitch-shift ghost-double stage (presence decided before character processing).
   - And a plain EQ pass right after [[Decapitator]] on a pitched-down bass run, closing out that run's "make it stand out" processing.
   - → [[Reverb]], [[Little AlterBoy]], [[Decapitator]], [[Bass Design]] — loner, [making a billboard number 1 pop beat for post malone's next album from scratch!?](https://www.youtube.com/watch?v=WX_IB6K-xIo)
 - **A plain low/mid cleanup pass repeated across all three elements of a placed sample, with the exact bands varied by role.**
   - Chord bed: cut low end + some mid-range frequencies, then a light spring reverb — nothing else.
-  - Pad layer (mid-chain, before a bounce/chop pass): cut low end only, widen with chorus, texture with delay
+  - Pad layer (mid-chain, before a bounce/chop pass): cut low end only, widen with chorus, texture with delay.
   - Then, AFTER the bounce/chop, a second EQ cuts BOTH low and high end to narrow the chopped layer into a supporting textural role.
   - Guitar counter-melody: cut low end + mid-range frequencies right after the amp stage, ahead of chorus/delay/reverb.
   - *(general starting point — no specific frequencies given)*
   - → [[Reverb]], [[Chorus-Ensemble]], [[Sound Selection Guide]], [[Afro Sample Chain]] — loner, [how i made the sample that got a 1 million stream placement (it's easier than you think!?)](https://www.youtube.com/watch?v=atjGOpxBzag)
 - **A low-pass band's Frequency macro-mapped as one of only two exposed controls on a 6-stage textural macro chain, closing out the chain.**
-  - Final stage of a "one/two knob pedal" build (tape-echo → octave pitch shift → Portal → chorus → half-time → **low-pass EQ**): the low-pass cutoff and the half-time device's mix are the only two parameters mapped to macros
+  - Final stage of a "one/two knob pedal" build (tape-echo → octave pitch shift → Portal → chorus → half-time → **low-pass EQ**): the low-pass cutoff and the half-time device's mix are the only two parameters mapped to macros.
   - Everything upstream stays baked-in — so the end user gets exactly two performable knobs on a chain built from six devices.
   - Also: a plain, unspecified low-end cut closes a simpler chorus-modulated-reverb chain earlier in the same video, described only as routine cleanup.
   - → [[EQ Eight]], [[Portal]], [[EffectRack]], [[Sparkle Texture Rack]] — loner, [this secret plugin will change the way you process your melodies!?](https://www.youtube.com/watch?v=xwuodd40bug)
@@ -294,15 +299,19 @@ Shaping tone and carving space by boosting/cutting frequency bands — the most-
   - A community perc loop sits under a piano/vocal-chop sample; a bandpass filter on it removes both low and high content so it reads as a supporting texture element instead of a full-range competing layer.
   - → [[Sound Selection Guide]] — loner, [turning your melodies into crazy full samples!?](https://www.youtube.com/watch?v=M8saMeKUdTE)
 - **Many vintage microphones had a natural roll-off around 100 Hz — apply that same high-pass to a modern source to make it read vintage, especially on bass.**
-  - A concrete, named payoff from researching actual period gear (not just imitating the "vibe" of a decade): high-passing around 100 Hz, applied across a from-scratch 60s/70s psych-rock sample build and specifically called out on the bass, "gave it so much more of a natural feel." Also carried through the guitar/flute/vocal EQ passes in the same build: cut lows + boost/trim highs on the guitar, cut lows + trim highs on the flute and vocal.
+  - A named payoff from researching actual period gear (not just imitating a decade's "vibe"): high-passing around 100 Hz across a from-scratch 60s/70s psych-rock sample build.
+    - On the bass it "gave it so much more of a natural feel."
+  - Carried through the other EQ passes in the same build:
+    - Guitar: cut lows, boost/trim highs.
+    - Flute and vocal: cut lows, trim highs.
   - → [[Vintage Gear Worklist]], [[Beatles Psych-Rock Sample Chain]], [[60s - Beatles]] — loner, [these 1960's production secrets will change the way you make samples!?](https://www.youtube.com/watch?v=Ngz_fZraTP4)
 - **A low-end cut to compensate for a vintage piano source's naturally boomy tone, paired with a compressor to bring the level back up — two fixes for one deliberately-chosen source tone.**
-  - A "vintage upright" piano patch was chosen specifically for its character on a Marvin Gaye-style chord bed
+  - A "vintage upright" piano patch was chosen specifically for its character on a Marvin Gaye-style chord bed.
   - Because that tone runs boomy in the low end, an EQ cut removed some low frequencies afterward, with a compressor separately restoring the level the vintage voicing lost.
   - *(general starting point — no specific frequency/gain given)*
   - → [[Compression]], [[Sound Selection Guide]] — loner, [these 1970's soul secrets will change how you make melodies!?](https://www.youtube.com/watch?v=oRLzsshf6yg)
 - **EQ as the opening stage of a clean-guitar chain, and the closing stage of a vintage vocal chain, on the same beat.**
-  - A *Blind*-inspired ("SOS") R&B recipe uses EQ twice with opposite roles: first device on the dry guitar chain (EQ → compressor → spring reverb → slap delay → flanger → shaper box), shaping tone before any space/movement effects touch it
+  - A *Blind*-inspired ("SOS") R&B recipe uses EQ twice with opposite roles: first device on the dry guitar chain (EQ → compressor → spring reverb → slap delay → flanger → shaper box), shaping tone before any space/movement effects touch it.
   - And the LAST device on a separate vintage-styled vocal chain elsewhere in the same video (AlterBoy → reverb → a vintage-mic-emulation plugin → EQ), settling the tone after all the character-adding stages.
   - *(general starting point — no specific curves given)*
   - → [[Reverb]], [[Little AlterBoy]], [[SZA R&B Guitar Chain]] — loner, [the secrets behind sza's 'sos' production!?](https://www.youtube.com/watch?v=qbkFwpExtVQ)
@@ -315,7 +324,7 @@ Shaping tone and carving space by boosting/cutting frequency bands — the most-
   - Deliberately punctuated re-entries rather than one continuous ramp (contrast with this page's existing bridge-build entry below, which is a single smooth climb).
   - → [[Automation]], [[Arrangement and Song Form]] — loner, [the secrets behind Travis Scott's 'UTOPIA' production!?](https://www.youtube.com/watch?v=9vHZnAAegfw)
 - **Automate an EQ band's frequency to slowly rebuild high end across a bridge, undoing an earlier filter cut on purpose — a build technique, not a corrective one.**
-  - A house chord/piano part gets heavily filtered by an earlier EQ move in its chain
+  - A house chord/piano part gets heavily filtered by an earlier EQ move in its chain.
   - On the bridge/pre-hook, automating that same band's frequency to climb back up gradually restores the high end, building tension into the hook.
   - Full "last tweaked" workflow for grabbing the parameter fast on [[Automation]].
   - → [[Automation]], [[Arrangement and Song Form]], [[House - EDM|House / EDM]] — loner, [how to make authentic house beats for drake's 'honestly, nevermind'!?](https://www.youtube.com/watch?v=E63Q8-gXoMU)
@@ -328,31 +337,31 @@ Shaping tone and carving space by boosting/cutting frequency bands — the most-
   - Maps onto owned [[Gullfoss]] closely enough by behavior (frequency-range exclusion + Brighten parameter + its own "reduce masking" framing) to read as the same plugin despite the source's auto-captions garbling the name entirely.
   - → [[Gullfoss]], [[Master Chain]] — Sage Audio, [Creating a Hip Hop Mastering Chain](https://www.youtube.com/watch?v=4JXwuR6AUok)
 - **An independent-per-image mid/side EQ opening move, mono-ing the side lows first.**
-  - Attenuate the **side** image's lows to mono the low end, then shape each image separately rather than mirroring one move across both: side **+~400 Hz** (synth depth), side **−~2 kHz** (let the vocal cut through)
+  - Attenuate the **side** image's lows to mono the low end, then shape each image separately rather than mirroring one move across both: side **+~400 Hz** (synth depth), side **−~2 kHz** (let the vocal cut through).
   - Mid **−~250 Hz** (de-mask the vocal), mid **+~2 kHz** (vocal presence).
   - → [[Pro-Q 4]], [[Width and Stereo]], [[Master Chain]] — Sage Audio, [Creating a Hip Hop Mastering Chain](https://www.youtube.com/watch?v=4JXwuR6AUok)
 - **A minimal-subtractive-EQ discipline for a mastering-chain first insert — two moves only, and a reminder that all EQ types affect transients, not just linear-phase ones.**
-  - A **side-image high-pass filter at 12 dB/octave** keeps phase rotation to a minimum while still focusing the low end into the center of the stereo image (a gentler slope than a steeper side-HPF chosen specifically to limit phase disruption)
-  - a **mid-image bell dip in the highs** reduces sibilance (center frequency mix-dependent, may need more than one filter).
+  - A **side-image high-pass filter at 12 dB/octave** keeps phase rotation to a minimum while still focusing the low end into the center of the stereo image (a gentler slope than a steeper side-HPF chosen specifically to limit phase disruption).
+  - A **mid-image bell dip in the highs** reduces sibilance (center frequency mix-dependent, may need more than one filter).
   - The governing rule: only change the spectrum where it's absolutely needed — worth remembering that natural- and linear-phase EQ both affect transients in some way, which is the actual reason to keep a first-insert EQ this sparse.
   - → [[Master Chain]], [[Pro-Q 4]] — Sage Audio, [My Favorite Mastering Chain - Why Simple is Better](https://www.youtube.com/watch?v=bLVMsAwjRPw)
 - **Dynamic-EQ sequencing rule for mastering: subtractive at the START of the chain, additive AFTER compression and saturation.**
   - Subtractive dynamic EQ (sibilance, muddiness, masking-reduction, hi-hat taming) belongs early, before other processing shapes the signal.
-  - Additive dynamic EQ (kick/vocal presence bumps, stereo widening, mid-range power) belongs after compression and saturation specifically — running it earlier amplifies the signal ahead of the compressor and provokes more aggressive gain reduction than intended
+  - Additive dynamic EQ (kick/vocal presence bumps, stereo widening, mid-range power) belongs after compression and saturation specifically — running it earlier amplifies the signal ahead of the compressor and provokes more aggressive gain reduction than intended.
   - Keep additive moves small regardless, since they increase dynamic range by design.
   - A dedicated dynamic-EQ ordering rule distinct from this page's existing static-EQ-ordering entry below ("first EQ insert = subtractive").
   - → [[Pro-Q 4]], [[Master Chain]], [[Masking and Carving]], [[Width and Stereo]], [[De-essing]] — Sage Audio, [How to Use Dynamic Eq During Mastering](https://www.youtube.com/watch?v=tvuBplNrYMs)
 - **A mastering-EQ gain-staging rule and the mechanism behind natural-phase EQ's phase-vs-curve tradeoff.**
-  - Never move a band more than **±3 dB** during mastering unless fixing a serious mix problem you can't go back and revise
+  - Never move a band more than **±3 dB** during mastering unless fixing a serious mix problem you can't go back and revise.
   - Normal working range **0.25–2 dB** — enough to matter without reading as an aggressive, noticeable change.
   - Mechanism: a zero-phase/natural-phase EQ shifts the signal's phase on **every** boost or cut, and that shift **alters the shape of the resulting curve itself**, not just the timbre — reach for **linear phase** when precise, accurate changes matter more than a natural feel.
-  - When genuinely unsure what a master needs: a generic starting point is a small boost **~80 Hz**, a small boost **~2 kHz**, a subtle shelf **~5 kHz and up** — louder kick, more prominent vocal, clearer master
+  - When genuinely unsure what a master needs: a generic starting point is a small boost **~80 Hz**, a small boost **~2 kHz**, a subtle shelf **~5 kHz and up** — louder kick, more prominent vocal, clearer master.
   - Explicitly not a fit for every mix.
   - → [[Master Chain]], [[Phase Alignment]] — Sage Audio, [How to EQ Your Master](https://www.youtube.com/watch?v=GF-XMVa3lW8)
 - **Choosing between an analog-emulation EQ and a digital EQ by the kind of change needed, demonstrated on the Maag EQ4.**
   - Broadband, tonal changes → **analog-emulation** (natural-sounding curves, character coming from how closely the curve is modeled off the real hardware; most run natural phase, some add a linear-phase option).
   - Narrow, surgical changes (sibilance, a harsh resonance confined to a narrow range) → **digital**.
-  - A lot of an analog-emulation plugin's mystique comes from **hiding its curve**
+  - A lot of an analog-emulation plugin's mystique comes from **hiding its curve**.
   - No display showing what's actually changing — put a frequency/curve analyzer on one (demoed on the **Maag EQ4**) and the curves, while unique, are mostly reproducible on a typical digital EQ, except the Maag EQ4 specifically reaches into **supersonic frequencies** most digital EQs don't model.
   - → [[Ozone 9 Vintage EQ]], [[Ozone 9 Equalizer]], [[Plugin Wishlist]] — Sage Audio, [How to EQ Your Master](https://www.youtube.com/watch?v=GF-XMVa3lW8)
 - **First EQ insert = subtractive, additive EQ comes later in the chain.**
@@ -360,7 +369,7 @@ Shaping tone and carving space by boosting/cutting frequency bands — the most-
   - Some engineers combine both moves into one insert instead — a valid variant, not a rule violation.
   - → [[Master Chain]] — Sage Audio, [How to Setup Your Mastering Chain](https://www.youtube.com/watch?v=Y-5B4kOXUoM)
 - **Advanced mid-side EQ: dynamically duck an instrumental's specific frequencies off an external vocal sidechain, with per-band mid/side placement.**
-  - Worked example, mixing a vocal against an instrumental: build multiple bands centered on the exact frequencies that should dip whenever the vocal is present, set each band **Dynamic**, then point each band's **external sidechain** at the vocal
+  - Worked example, mixing a vocal against an instrumental: build multiple bands centered on the exact frequencies that should dip whenever the vocal is present, set each band **Dynamic**, then point each band's **external sidechain** at the vocal.
   - The band's threshold now measures the vocal's level, so the instrumental only ducks those specific frequencies while the vocal is actually singing.
   - Taken further: assign **Stereo Placement per band** (one band ducking the mid image, another the side image), combining the frequency-specific vocal-triggered duck with a stereo-imaging decision in the same move.
   - A worked example that touches nearly the whole EQ toolkit at once — parametric bands, dynamic EQ, external sidechaining, mid-side placement.
@@ -378,24 +387,24 @@ Shaping tone and carving space by boosting/cutting frequency bands — the most-
 - **A concrete natural-vs-digital EQ recipe, and when linear phase actually earns its cost.**
   - Natural: natural phase response + proportional Q + slopes ≤12 dB/octave (lower Q = more natural).
   - Digital/surgical: low-latency linear phase + higher slopes/Q, best for pinpointing a narrow problem frequency.
-  - Linear phase specifically solves two problems — a parallel signal whose original path isn't filtered (avoids phase cancellation on recombine) and high-pass filtering — at the cost of pre-ringing at high settings (often overstated in practice)
+  - Linear phase specifically solves two problems — a parallel signal whose original path isn't filtered (avoids phase cancellation on recombine) and high-pass filtering — at the cost of pre-ringing at high settings (often overstated in practice).
   - Default otherwise to zero-latency natural phase or low-latency linear phase.
   - Also: watch for **semi-parametric bands hiding inside an otherwise-parametric EQ** (the Weiss EQ1's high-pass barely controls slope) — check per band, not per plugin.
   - → [[Pro-Q 4]], [[Parallel Processing]], [[Phase Alignment]] — Sage Audio, [EQ Masterclass](https://www.youtube.com/watch?v=iPBnL6mx9c0)
 - **A masking-driven dynamic EQ duck: one band's level triggers a DIFFERENT band's gain reduction, not itself — plus the same dynamic-EQ mechanism run in reverse as an expander.**
-  - Demoed as a 4-band mastering pass (plugin name garbled in captions): a band around **2.5 kHz** is set up purely as a *trigger*, doing no processing itself, while a separate band around **250 Hz** attenuates whenever that 2.5 kHz band crosses its own threshold
+  - Demoed as a 4-band mastering pass (plugin name garbled in captions): a band around **2.5 kHz** is set up purely as a *trigger*, doing no processing itself, while a separate band around **250 Hz** attenuates whenever that 2.5 kHz band crosses its own threshold.
   - Because 250 Hz commonly masks 2.5 kHz, ducking 250 Hz specifically when 2.5 kHz gets loud lets the higher content read through instead of getting buried.
-  - The same source demos the reverse move on a second pass: a mid-image bell over a kick's fundamental and a side-image shelf over the highs, both set to EXPAND rather than attenuate when triggered
+  - The same source demos the reverse move on a second pass: a mid-image bell over a kick's fundamental and a side-image shelf over the highs, both set to EXPAND rather than attenuate when triggered.
   - The kick bell adds punch on the beat (mid-only, doesn't touch the sides), the high shelf adds perceived width (side-only, doesn't touch the kick's mono core).
   - → [[Pro-Q 4]], [[Masking and Carving]], [[Width and Stereo]], [[Master Chain]] — Sage Audio, [How to Master a Song Start to Finish](https://www.youtube.com/watch?v=aUygMNRx2yE)
 - **A three-move mid/side EQ recipe, simpler and more general-purpose than the mastering-chain version below.**
-  - High-pass the **side** image to lock the low end mono
-  - Boost **~2.5 kHz on the mid** image to help a vocal cut through in a master, without touching the side
-  - a **high shelf on the side** image expands perceived highs/brightness without affecting the center.
+  - High-pass the **side** image to lock the low end mono.
+  - Boost **~2.5 kHz on the mid** image to help a vocal cut through in a master, without touching the side.
+  - A **high shelf on the side** image expands perceived highs/brightness without affecting the center.
   - → [[Ghz Midside 3]], [[Width and Stereo]] — Sage Audio, [Mid Side Masterclass](https://www.youtube.com/watch?v=SHxih1xc5yM)
 - **A minimal two-pass mastering EQ structure: corrective before dynamics, tonal after — with a side-image-only HPF placement rule shared by both passes.**
-  - Pass 1 (before the RMS comp/upward processor): linear phase at a low-latency setting (minimal pre-ringing, less transient smear than zero-latency), a **side-image-only** high-pass filter placed **between the source's fundamental and its 2nd-order harmonic** (18 or 24 dB/oct is safe at linear-phase low-latency without messing up phase rotation)
-  - This makes everything below the filter identical L/R without touching the fundamental itself
+  - Pass 1 (before the RMS comp/upward processor): linear phase at a low-latency setting (minimal pre-ringing, less transient smear than zero-latency), a **side-image-only** high-pass filter placed **between the source's fundamental and its 2nd-order harmonic** (18 or 24 dB/oct is safe at linear-phase low-latency without messing up phase rotation).
+  - This makes everything below the filter identical L/R without touching the fundamental itself.
   - Plus a small dip ~250 Hz (masking/mud) and a small dip in a resonant high-mid pocket (vocal nasal resonance, busy instruments).
   - Pass 2 (after dynamics are settled): repeat the side-image HPF cleanup (upstream stages reintroduce side-image lows), dip low mids if still needed, boost lows + high mids, add a side-image bell in the mid-range for stereo impressiveness without unbalancing overall tone, and place the air band on the side (expand), the mid (focus), or both identically.
   - → [[Pro-Q 4]], [[Width and Stereo]], [[Master Chain]] — Sage Audio, [The Only Music Mastering Video You'll Ever Need](https://www.youtube.com/watch?v=M88T8jFL2uU)
@@ -404,35 +413,35 @@ Shaping tone and carving space by boosting/cutting frequency bands — the most-
   - Worked example: attenuating a 50 Hz waveform with a compressor can waveshape it enough to generate a 150 Hz harmonic — one compression move produces two simultaneous EQ effects (50 Hz down, 150 Hz up).
   - → [[Compression]], [[Saturation and Distortion]], [[Reverb]], [[SUB Slot]], [[BASS Slot]] — Sage Audio, [All Processing is Connected - Crucial Knowledge for Pro Mixes & Masters](https://www.youtube.com/watch?v=XV-0rdUrgHs)
 - **ADSR framing for EQ: transient (attack/decay) and tonal (sustain/release) content usually carry different frequency content, so anything that treats them differently is indirectly EQing.**
-  - A snare's snap (attack/decay) sits in different frequencies than its ring/resonance (sustain/release, lower amplitude, longer duration)
+  - A snare's snap (attack/decay) sits in different frequencies than its ring/resonance (sustain/release, lower amplitude, longer duration).
   - Eventide's **Split EQ** (unowned — see [[Plugin Wishlist]]) makes this deliberate by isolating transient vs. tonal content into two separately-adjustable "time zones" rather than conventional frequency bands.
   - → [[TRANSIENT Slot]], [[Compression]] — Sage Audio, [All Processing is Connected - Crucial Knowledge for Pro Mixes & Masters](https://www.youtube.com/watch?v=XV-0rdUrgHs)
 - **EQ retroactively turns another processor's own effect up or down without touching that processor's parameters — it changes perceived character, not just tone.**
-  - Since reverb, clipping, saturation etc. all add or amplify content in specific frequency ranges as a byproduct, EQing that range afterward amplifies or attenuates the perceived amount of that processor's effect (boost the band a reverb's reflections occupy and the tail reads as more present) even though the reverb's decay time or the clipper's threshold never changed
+  - Since reverb, clipping, saturation etc. all add or amplify content in specific frequency ranges as a byproduct, EQing that range afterward amplifies or attenuates the perceived amount of that processor's effect (boost the band a reverb's reflections occupy and the tail reads as more present) even though the reverb's decay time or the clipper's threshold never changed.
   - The same clipper/reverb setting reads completely differently depending on the EQ placed after it.
   - → [[Masking and Carving]], [[Reverb]], [[Clipping and Loudness]] — Sage Audio, [All Processing is Connected - Crucial Knowledge for Pro Mixes & Masters](https://www.youtube.com/watch?v=XV-0rdUrgHs)
 - **Automate an EQ band directly for a rhythmic notch/wah movement on a bass tone**
-  - , rather than reaching for a dedicated filter or envelope-follower device — once a decent base tone is dialed in, automating the EQ itself adds moving notch character on top, before the sound gets bounced and processed further.
+  - Rather than reaching for a dedicated filter or envelope-follower device — once a decent base tone is dialed in, automating the EQ itself adds moving notch character on top, before the sound gets bounced and processed further.
   - → [[Automation]], [[EDM Subgenres]] (Dubstep) — Max Konyi, [How to Make Dubstep in Studio One with Stock Instruments | Weekly Challenge #10](https://www.youtube.com/watch?v=sD3mE-siI5M)
 - **A low-shelf boost as the fast rescue for a thin real-bass take**
-  - After tracking a real bass part that came out short on weight, a straightforward low-shelf EQ boost adds the missing sub before reaching for anything more elaborate (saturation, layering)
-  - a quick first move rather than the final answer when a bass needs more low end.
+  - After tracking a real bass part that came out short on weight, a straightforward low-shelf EQ boost adds the missing sub before reaching for anything more elaborate (saturation, layering).
+  - A quick first move rather than the final answer when a bass needs more low end.
   - → [[BASS Slot]] — Max Konyi, [How I Make Chill-Hop in Studio One](https://www.youtube.com/watch?v=C9hcFfEOLhI)
 - **Sweep a narrow soloed EQ band up a reference track's whole spectrum to map where every element actually lives**
-  - Put EQ Eight on a reference track, expand it, narrow one band's Q (hold Option while dragging), and enable the headphone solo icon so only that narrow slice plays
+  - Put EQ Eight on a reference track, expand it, narrow one band's Q (hold Option while dragging), and enable the headphone solo icon so only that narrow slice plays.
   - Slowly sweep it up from the bottom (EQ Eight goes down to 10 Hz) while the frequency-to-note readout in the corner names the pitch at each stop.
-  - In the worked example (Skrillex & AB), the kick's fundamental sat around 50 Hz (G) with an octave overtone at 100 Hz, while the bass fundamental sat lower at ~40 Hz (E) with its own perfect-fifth overtone above it
+  - In the worked example (Skrillex & AB), the kick's fundamental sat around 50 Hz (G) with an octave overtone at 100 Hz, while the bass fundamental sat lower at ~40 Hz (E) with its own perfect-fifth overtone above it.
   - Kick and bass tuned to *different* notes so they don't fight for the same sub-100 Hz space, which is part of why club music leans on keys like G/F/E: below roughly 30-40 Hz most speakers can't reproduce a fundamental realistically at all, so the overtone is what small speakers actually reproduce.
-  - Continuing the sweep revealed toms/percussion and the low end of the vocal in the low-mids, the snare (also tuned to the key) in the mid-range, progressively brighter percussion above that, and finally a high-hat/percussion "airiness" band near the very top
+  - Continuing the sweep revealed toms/percussion and the low end of the vocal in the low-mids, the snare (also tuned to the key) in the mid-range, progressively brighter percussion above that, and finally a high-hat/percussion "airiness" band near the very top.
   - Rolling that top band off entirely made the whole track sound noticeably dull, confirming it's doing real work even though it's nearly inaudible in isolation.
   - → [[Referencing and Translation]], [[Masking and Carving]], [[Kick Design]] — You Suck at Producing, [You Suck at Mixing No. 5: Analyzing a Track Using EQ](https://www.youtube.com/watch?v=N_KIHqHb_jA)
 - **Iteratively widen a 3-band EQ's crossover to fully capture a problem zone, then dial part of it back in for balance**
-  - With EQ Three, killing a track's whole Low band can still leave a residual chunk of the same problem sound poking through in the Mid band
-  - Instead of leaving it there, raise the Low/Mid crossover frequency so more of that range falls under the band already being cut, re-listen, and only then decide how much of the cut to restore
-  - a full subtractive pass first, then a partial reintroduction for musical balance, rather than leaving a band fully dead.
-  - — You Suck at Producing, [You Suck at Producing: How to Use EQ](https://www.youtube.com/watch?v=gBE9pVGVPgk)
+  - With EQ Three, killing a track's whole Low band can still leave a residual chunk of the same problem sound poking through in the Mid band.
+  - Instead of leaving it there, raise the Low/Mid crossover frequency so more of that range falls under the band already being cut, re-listen, and only then decide how much of the cut to restore.
+  - A full subtractive pass first, then a partial reintroduction for musical balance, rather than leaving a band fully dead.
+  - *Source:* You Suck at Producing, [You Suck at Producing: How to Use EQ](https://www.youtube.com/watch?v=gBE9pVGVPgk)
 - **Diagnose mid vs. side content with Utility before reaching for a mid/side EQ**
-  - Right-click Utility's Width knob and switch to Mid/Side mode to solo just the mid content (identical L/R) versus just the side content (out-of-phase, the "wide and weird" part) before deciding what to carve
+  - Right-click Utility's Width knob and switch to Mid/Side mode to solo just the mid content (identical L/R) versus just the side content (out-of-phase, the "wide and weird" part) before deciding what to carve.
   - On a bass, the mid content was appropriately mono while the side content was the muddy, club-unfriendly part worth cutting.
   - → [[Width and Stereo]] — You Suck at Producing, [You Suck at Mixing No. 4: Mid-Side EQ](https://www.youtube.com/watch?v=MlGYmSPy5DE)
 - **Widen a snare's reverb by boosting the SIDE channel and carving the same band out of the middle**
@@ -441,8 +450,8 @@ Shaping tone and carving space by boosting/cutting frequency bands — the most-
   - On a bass, the equivalent move runs the other way: cut the low end on the side channel only, leaving the mono mid core untouched, to clean up stereo smear that won't translate on a mono/club system.
   - → [[Masking and Carving]], [[Width and Stereo]] — You Suck at Producing, [You Suck at Mixing No. 4: Mid-Side EQ](https://www.youtube.com/watch?v=MlGYmSPy5DE)
 - **EQ out non-musical content BEFORE compression, not after**
-  - When a source carries content that isn't really "the sound" (a vocal's breath hitting the mic, mic-stand bumps, low-end rumble visible on the EQ's analyzer), cut it first
-  - a compressor placed after will otherwise react to that noise, throwing off how it responds to the actual performance.
+  - When a source carries content that isn't really "the sound" (a vocal's breath hitting the mic, mic-stand bumps, low-end rumble visible on the EQ's analyzer), cut it first.
+  - A compressor placed after will otherwise react to that noise, throwing off how it responds to the actual performance.
   - This is the one case where EQ-before-compress beats the usual compress-then-EQ order.
   - → [[Compression]] — You Suck at Producing, [You Suck at Mixing No. 9: EQing Before or After Compression](https://www.youtube.com/watch?v=GDnfm7e_vWU)
 - **Sweep to find a sibilant frequency before reaching for a de-esser**
@@ -450,7 +459,7 @@ Shaping tone and carving space by boosting/cutting frequency bands — the most-
   - A *static* cut there removes the frequency for the whole recording and starts sounding unnatural/thin; the fix needs to be dynamic (see [[De-essing]]'s Multiband Dynamics build) rather than a permanent EQ carve.
   - → [[De-essing]], [[Multiband Dynamics]] — You Suck at Producing, [You Suck at Mixing No. 11: How to Make Your Own De-esser in Ableton](https://www.youtube.com/watch?v=y36rFBUYhEc)
 - **Cut low end from every track that doesn't need it — a top-tier "favorite mixing technique"**
-  - Hi-hats, room mics, and secondary snares almost always carry a hidden low-end bump
+  - Hi-hats, room mics, and secondary snares almost always carry a hidden low-end bump.
   - EQ Eight it out (switching the filter curve to the steeper "X4" type helps precision) and the whole mix cleans up, letting the bass read more clearly without touching the bass itself.
   - → [[Masking and Carving]] — You Suck at Producing, [You Suck at Mixing: The Ultimate Guide](https://www.youtube.com/watch?v=YSR6P2G5GvY)
 - **Check sub consistency across different bass patches on a spectrum analyzer, not just by ear**
@@ -459,14 +468,14 @@ Shaping tone and carving space by boosting/cutting frequency bands — the most-
   - → [[Referencing and Translation]] — You Suck at Producing, [You Suck at Mixing: The Ultimate Guide](https://www.youtube.com/watch?v=YSR6P2G5GvY)
 - **Filters/resonance as modulation targets, not just static shaping**
   - Low-pass lets lows through and cuts highs (high-pass the reverse); resonance emphasizes right at the cutoff for a distinct "cutting through" character as it sweeps.
-  - The more useful move: link a filter's cutoff to a controller (mod wheel for a performable sweep) or a tempo-synced LFO/step sequence for automatic rhythmic movement
+  - The more useful move: link a filter's cutoff to a controller (mod wheel for a performable sweep) or a tempo-synced LFO/step sequence for automatic rhythmic movement.
   - The general principle being that any modulatable parameter can be linked to any source, filters are just the easiest entry point.
   - → [[Plugin Wishlist]] — Synthet, [what is a filter in music production](https://www.youtube.com/watch?v=CN8ExY1s3r0)
 - **Cascading multiplied EQ bands = a "magnifying glass" — needs a limiter downstream**
-  - a rack that multiplies the same EQ boost across several stacked bands at once (a "magnifying glass" effect, cited alongside Roddy Ricch-style mix lightning) reads as very dangerous without a limiter/compressor/clipper after it, since the boosts compound fast.
+  - A rack that multiplies the same EQ boost across several stacked bands at once (a "magnifying glass" effect, cited alongside Roddy Ricch-style mix lightning) reads as very dangerous without a limiter/compressor/clipper after it, since the boosts compound fast.
   - → [[Clipping and Loudness]], [[Plugin Wishlist]] — dnksaus, [Instrument Racks + Dank Sauces Updates](https://www.youtube.com/watch?v=Kd16qh8_h4g)
 - **Additive EQ, not subtractive — "EQ *is* a volume knob"**
-  - Surgical cuts leave all the mush around the frequency you wanted
+  - Surgical cuts leave all the mush around the frequency you wanted.
   - Instead **turn the whole track down and boost only the prominent frequencies you need** (e.g. −8 dB on the whole track, +17 dB on the dominant band).
   - Ian's biggest anti-mud revelation.
   - → [[Masking and Carving]], [[Pro-Q 4]] — Ian Kirkpatrick, [Move Me Full Breakdown](https://www.youtube.com/watch?v=22odAiV5I5w)
@@ -482,14 +491,14 @@ Shaping tone and carving space by boosting/cutting frequency bands — the most-
   - Never just low-pass a kick's top ("kick under a pillow" — the attack dies): shelf the lower-highs down + filter only the extreme top, and dip ~1 kHz on boxy/distorted kicks.
   - → [[1 Drums Kick Track|Drums Kick Track]], [[Kick Design]], [[TRANSIENT Slot]] — Lophiile, [All About Basslines stream](https://www.youtube.com/watch?v=Tnruvmw_OWc)
 - **Cut "papery" snare top after saturating; park each element in its own air**
-  - Saturated snares get a papery hiss — cut it, you want mid slap not top fizz
+  - Saturated snares get a papery hiss — cut it, you want mid slap not top fizz.
   - And when one element (lo-fi hat) leaves the high-highs empty, boost another (shaker) exactly there: "you don't want things fighting — pick where everything sits."
   - → [[Masking and Carving]], [[AIR Slot]] — Lophiile, [All About Basslines stream](https://www.youtube.com/watch?v=Tnruvmw_OWc)
 - **Notch what annoys you before boosting anything** — his snare had one "whistling" resonance ("I hate that frequency") — sweep, find, cut; that one notch fixed the sample — Lophiile, [Make Your Drums Slap](https://www.youtube.com/watch?v=v4ZhwlhF5yE)
 - **Pro-Q 3 speed shortcuts**
   - **pull the *ring* around a band's gain knob to arm dynamic mode** (don't hunt a menu); **double-click** the curve to drop a frequency node instantly; **scroll-wheel adjusts the Q/sharpness** of the selected bell.
   - A scroll-wheel/touch mouse makes EQ work much faster.
-  - — Disclosure, [Making 129bpm](https://youtu.be/rTZgRtzWeak)
+  - *Source:* Disclosure, [Making 129bpm](https://youtu.be/rTZgRtzWeak)
 - **Static + dynamic on the *same band* (Pro-Q 3) = a double-whammy**
   - Stack a fixed −10 dB cut *and* a dynamic −5 dB on the same frequency: the static reshapes the tone permanently, the dynamic reacts to level.
   - One node does what a de-esser + surgical cut do, in one window.
@@ -500,22 +509,22 @@ Shaping tone and carving space by boosting/cutting frequency bands — the most-
   - → [[AIR Slot]] — Disclosure, [Blue World](https://youtu.be/lFTEptvdBg8)
 - **Boost ~1 kHz for a "little old radio" / small-speaker character** on a lo-fi vocal or send. → [[Saturation and Distortion]] — Disclosure, [Watch Your Step](https://youtu.be/5l2j2U9585c)
 - **Additive vs subtractive — carve, don't just boost.**
-  - The infamous +12 dB vocal-high boost redone right: cut the lows (subtractive), a small **dynamic** bell (~+3 dB) that de-esses as it lifts, then [[Gem Dopamine]] for air — not a raw treble boost
+  - The infamous +12 dB vocal-high boost redone right: cut the lows (subtractive), a small **dynamic** bell (~+3 dB) that de-esses as it lifts, then [[Gem Dopamine]] for air — not a raw treble boost.
   - HPF the bass rumble + plosives first.
   - → [[LEAD Slot]] / [[AIR Slot]] — Disclosure, [Help Me Lose My Mind](https://youtu.be/FPgLRkgKoMU)
 - **Take away rather than add — record a bit too bright, then subtract.**
   - It's easier to remove what's there than boost what isn't; boosting highs that aren't there also boosts mic noise and invites phasing.
-  - Go in slightly hot on treble and carve after
-  - — Disclosure, [Higher Than Ever Before](https://youtu.be/9XkHSronZck)
+  - Go in slightly hot on treble and carve after.
+  - *Source:* Disclosure, [Higher Than Ever Before](https://youtu.be/9XkHSronZck)
 - **Cut low-mids on a boxy bass; add sub, not mud.** On a high, busy bassline there's little natural boom — subtract ~150 Hz (boxiness) and boost the sub instead — Disclosure, [You've Got To Let Go](https://youtu.be/1iRPvK1gaOI)
 - **Carve the vocal's highs (or the drums') so hi-hats don't collide with air.**
   - Bright genres (garage) fight for the top end; pull some highs from the vocal, or make the drums a touch less bright — but never dead drums.
-  - It's air-vs-air real estate
-  - — Disclosure, [Waterfall](https://youtu.be/sL5CG444qwQ)
+  - It's air-vs-air real estate.
+  - *Source:* Disclosure, [Waterfall](https://youtu.be/sL5CG444qwQ)
 - **Air vs body is a balance, and arrangement is part of the EQ.** If shakers/tambourines/hats are busy, there's no room for vocal air — roll off some drum highs to make room rather than only boosting the vocal — Disclosure, [Higher Than Ever Before](https://youtu.be/9XkHSronZck)
 - **Rhythmic EQ automation turns a loop into a groove.**
-  - Notch out every frequency a sound produces (e.g. a rim), then automate that EQ in/out every few beats so the element only plays every other time — kills monotony without editing the sample
-  - — Disclosure, [NO CAP](https://youtu.be/kz5dmb3QdI8)
+  - Notch out every frequency a sound produces (e.g. a rim), then automate that EQ in/out every few beats so the element only plays every other time — kills monotony without editing the sample.
+  - *Source:* Disclosure, [NO CAP](https://youtu.be/kz5dmb3QdI8)
 - **"Telephone/old-radio" tone = scoop lows *and* highs** to a narrow midrange band — Disclosure, [Waterfall](https://youtu.be/sL5CG444qwQ)
 - **Strings/pads to sit on top:** take out all the lows, keep only the sparkly highs so they float over the chords — Disclosure, [Waterfall](https://youtu.be/sL5CG444qwQ)
 - **Master EQ, if any, is tiny and linear-phase:** a nudge of mids, −1 to −1.5 dB of super-highs — do it as a *guide*, then bypass and screenshot it for the mastering engineer — Disclosure, [Waterfall](https://youtu.be/sL5CG444qwQ) & [Looking For Love](https://youtu.be/NlJt0pCptGk)
@@ -524,6 +533,6 @@ Shaping tone and carving space by boosting/cutting frequency bands — the most-
 - **Note-following EQ** (e.g. Surfer EQ) changes the *tone* of a bass by tracking pitch, unlike static EQ — a different tool when you want consistent timbre across notes — Disclosure, [Looking For Love](https://youtu.be/NlJt0pCptGk)
 - **Go-to EQ:** FabFilter [[Pro-Q 4]] (Pro-Q 3 in the videos) — Disclosure, [NO CAP](https://youtu.be/kz5dmb3QdI8)
 - **Low-cut ~100 Hz to remove a plosive/mic-pop, not a broad sweep**
-  - a spittle hit or plosive consonant on a vocal shows up as an ugly low-frequency spike; raising the low cutoff to roughly 100 Hz surgically removes it without touching the rest of the vocal's tone.
+  - A spittle hit or plosive consonant on a vocal shows up as an ugly low-frequency spike; raising the low cutoff to roughly 100 Hz surgically removes it without touching the rest of the vocal's tone.
   - Beginner-tier version of the sub-rumble-removal logic already covered above.
-  - — You Suck at Producing, [You Suck At Producing: Rap Vocals](https://www.youtube.com/watch?v=DIuHKtdDK8Y)
+  - *Source:* You Suck at Producing, [You Suck At Producing: Rap Vocals](https://www.youtube.com/watch?v=DIuHKtdDK8Y)

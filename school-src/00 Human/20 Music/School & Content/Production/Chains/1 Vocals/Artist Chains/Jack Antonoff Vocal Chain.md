@@ -21,7 +21,7 @@ status: reference
 ### 1. "I'm Not Joking" — dry, room-mic'd, zero-plugin band take
 
 - **Mic:**
-  - a Shure 50-series dynamic, chosen specifically over a condenser (47) or an SM58 for how close/live it feels — "I want to feel like it is live... you lose that transient with [a booth mic]." Deliberately not isolated in a booth
+  - A Shure 50-series dynamic, chosen specifically over a condenser (47) or an SM58 for how close/live it feels — "I want to feel like it is live... you lose that transient with [a booth mic]." Deliberately not isolated in a booth.
   - Recorded live with the band.
 - **Processing:** none. Antonoff turns off every plugin in the session mid-demo to prove the vocal (and the whole band take) sounds no different — the point of the song is that almost nothing is processed.
 - **Backup layer:** a hard-panned "choir of a man talking to himself in the mirror" — multiple takes of himself doing different character voices/registers, layered as a gang-vocal texture rather than a normal harmony stack. → [[Vocal Stacks and Ad-libs]]
@@ -36,12 +36,12 @@ status: reference
 - **Mic:** Shure SM58, tracked live in the room over the grid.
 - **Hook processing — TC Helicon, deliberately mistuned:** the "We should talk" hook vocal is doubled through a TC Helicon **left on the wrong pitch/tuning setting on purpose** — "wasn't even set to the right tuning but it's cool." A broken-preset-as-texture move, not a mistake he fixed.
 - **Loose instrumental layer ("personality bits"):**
-  - a trace (3-string Cuban instrument, "12-string mandolin world"), doubled with a baritone 6-string played high plus a second baritone doing a rhythmic pattern, a direct-DI'd Ovation acoustic-electric (praised for a Lindsey Buckingham-style tone), banjo, and Moog Model D noise
+  - A trace (3-string Cuban instrument, "12-string mandolin world"), doubled with a baritone 6-string played high plus a second baritone doing a rhythmic pattern, a direct-DI'd Ovation acoustic-electric (praised for a Lindsey Buckingham-style tone), banjo, and Moog Model D noise.
   - All played slightly loose/"sloppy," explicitly to remind the listener "we're not living on this grid" against the tight M1/ARP foundation.
   - → [[Layering and Stacking]], [[Rhythm and Groove]]
 - **Space Echo played as a pitched instrument:**
   - Turn the unit's echo return up loud enough to self-oscillate/feed back, then manually ride the delay-time knob live to tune the resulting drone to a note that's "not really in key but hovering around it"
-  - a real, repeatable technique (self-oscillating tape-echo feedback, pitch-tracked by ear) distinct from using the unit as a normal echo. → **Roland Space Echo RE-201** (unowned — see [[Vintage Gear Worklist]])
+  - A real, repeatable technique (self-oscillating tape-echo feedback, pitch-tracked by ear) distinct from using the unit as a normal echo. → **Roland Space Echo RE-201** (unowned — see [[Vintage Gear Worklist]]).
 - **The one tuned vocal on the whole album:**
   - Normally records a tuned scratch vocal then re-tracks it untuned for the final — on this song he kept the Auto-Tune specifically because the correction artifact read as "a soul stuck in a machine," matching the lyric's theme of being trapped in forward motion.
   - → [[Vocal Tuning]]
@@ -57,7 +57,7 @@ status: reference
 - **Manual fader-style automation:** rides V1 and V2 in and out of each other by hand in Pro Tools, explicitly likening it to riding a physical console fader rather than drawing automation curves — "manual automation isn't super common on Pro Tools."
 - **Session color convention (his own, non-standard):** bass = red, main lead vocal = blue (other vocal/double takes = other shades of blue), guitars = green, ear-candy/texture tracks = yellow, older/alternate vocal takes = orange-brown — a personal navigation system for high-track-count sessions.
 - **String part as a single unprocessed take:**
-  - Wrote a "stagnant" string-style part (cello + plucked-violin idea) and played/recorded it himself in one take rather than sending it out for real strings, then drowned it in reverb
+  - Wrote a "stagnant" string-style part (cello + plucked-violin idea) and played/recorded it himself in one take rather than sending it out for real strings, then drowned it in reverb.
   - The pitchiness and imperfection of the single take is treated as a feature ("blips of memory"), not corrected.
   - → [[Reverb]]
 

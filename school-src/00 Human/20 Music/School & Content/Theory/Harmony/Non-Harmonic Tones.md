@@ -50,10 +50,16 @@ Part of [[Music Theory]]. A **non-harmonic tone (NHT)** is a note that doesn't b
   - Called out by name specifically to distinguish it from the looser "passing tone"/"approach tone" language used elsewhere: an appoggiatura, unlike a passing tone, is *leapt to* rather than stepped to, and must land on a strong beat.
   - → [[Species Counterpoint]] — Sound Guitar Lessons With Jared, [[SOMEDAY MY PRINCE WILL COME Guitar Lesson (tab, chords, scales) Top Jazz Standards for Guitar No. 17]]
 - **The pedal-tone (PED) concept also applies to the melody/top voice, not just the bass**
-  - [[Loop-Based Harmony]] documents the bass-pedal case (a sustained bass note held under moving chords); a melodic pedal works the same way in reverse: hold the tonic note fixed in the *melody* while the chords underneath move freely (including through borrowed/non-diatonic chords), and the fixed top note keeps re-anchoring "home" so the moving harmony reads as adventurous rather than lost.
+  - [[Loop-Based Harmony]] documents the bass-pedal case (a sustained bass note held under moving chords)
+    - A melodic pedal works the same way in reverse: hold the tonic note fixed in the *melody* while the chords underneath move freely (including through borrowed/non-diatonic chords), and the fixed top note keeps re-anchoring "home" so the moving harmony reads as adventurous rather than lost.
   - → [[Chord Progressions]], [[Loop-Based Harmony]] — Max Konyi, [This Chord Progression Technique Melts Minds](https://www.youtube.com/watch?v=4Y14WHifBvE)
-- **The 9-type NHT taxonomy, classified by approach/resolution** — full table above; the same approach-and-resolution logic (step/leap/common-tone in, step/leap/common-tone out) is what distinguishes all 9 types from each other, not the notes themselves. — Toby W. Rush, [[Music Theory for Musicians and Normal People - Enrichment|Music Theory for Musicians and Normal People]], p.30
-- **Suspension numbering and the "what chord do I need first" planning trick** — full breakdown above; the practical takeaway is to work backward from the target suspension type to figure out what the *preceding* chord needs to contain. → [[Part-Writing]] — Toby W. Rush, [[Music Theory for Musicians and Normal People - Enrichment|Music Theory for Musicians and Normal People]], p.31
+- **The 9-type NHT taxonomy, classified by approach/resolution**
+  - Full table above
+  - The same approach-and-resolution logic (step/leap/common-tone in, step/leap/common-tone out) is what distinguishes all 9 types from each other, not the notes themselves. — Toby W. Rush, [[Music Theory for Musicians and Normal People - Enrichment|Music Theory for Musicians and Normal People]], p.30
+- **Suspension numbering and the "what chord do I need first" planning trick**
+  - Full breakdown above; the practical takeaway is to work backward from the target suspension type to figure out what the *preceding* chord needs to contain.
+  - → [[Part-Writing]] — Toby W. Rush, [[Music Theory for Musicians and Normal People - Enrichment|Music Theory for Musicians and Normal People]], p.31
 - **Neighbor tones and chromatic passing tones drilled as a physical improvisation reflex, not just an analytical label**
-  - a guitar drill that alternates a chord tone (on the beat) with its upper/lower neighbor tone (on the offbeat) in growing cell sizes, explicitly including a case where the added note is a chromatic passing tone that's outside both the chord *and* the scale (the major 7th over a dominant chord) and only works because of its strict offbeat placement.
+  - A guitar drill that alternates a chord tone (on the beat) with its upper/lower neighbor tone (on the offbeat) in growing cell sizes
+    - Explicitly including a case where the added note is a chromatic passing tone that's outside both the chord *and* the scale (the major 7th over a dominant chord) and only works because of its strict offbeat placement.
   - → [[Treading Water Drill]], [[Bebop Vocabulary]] — Sound Guitar Lessons With Jared, [The hard truth about learning to improvise (Bebop Scale Guitar Lesson - Level 2)](https://www.youtube.com/watch?v=pIk3A3lmt4Y)

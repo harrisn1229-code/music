@@ -23,7 +23,12 @@ A second, differently-organized Sage Audio vocal deep-dive (companion to [[Clean
 ## Techniques
 
 - **A labeled vocal frequency map: 100-300 Hz fundamental, ~500 Hz vowel pronunciation, 700 Hz-1 kHz nasal resonance, 1-4 kHz perceived clarity, 4-11 kHz sibilance, air shelf above that.**
-  - Actionable moves per zone: high-pass up to 100 Hz + small boost at the vocal's actual fundamental (within 100-300 Hz); gentle boost around 500 Hz for intelligibility (or cut it to push the vocal further back in the mix — a deliberate front/back placement lever); find and dip the specific nasal frequency between 700 Hz-1 kHz until it's gone; boost somewhere in 1-4 kHz (2 kHz is a good starting search point, ~1-octave bandwidth) for clarity; handle 4-11 kHz sibilance with EQ, dynamic EQ, or a de-esser — a mix of dynamic EQ + de-essing is the stated preference; a high shelf above the sibilance range for "air," described as more felt than explained. → [[EQ]], [[De-essing]]
+  - Actionable moves per zone: high-pass up to 100 Hz + small boost at the vocal's actual fundamental (within 100-300 Hz)
+    - Gentle boost around 500 Hz for intelligibility (or cut it to push the vocal further back in the mix — a deliberate front/back placement lever)
+    - Find and dip the specific nasal frequency between 700 Hz-1 kHz until it's gone
+    - Boost somewhere in 1-4 kHz (2 kHz is a good starting search point, ~1-octave bandwidth) for clarity; handle 4-11 kHz sibilance with EQ, dynamic EQ, or a de-esser
+    - A mix of dynamic EQ + de-essing is the stated preference; a high shelf above the sibilance range for "air," described as more felt than explained.
+    - → [[EQ]], [[De-essing]]
 - **Stack three compressors on a vocal, each doing a DIFFERENT job in this order: peak-down, RMS-down, upward.**
   - Peak-down attenuates the loudest individual transients.
   - RMS-down measures overall loudness (not just instantaneous peaks) and compresses from the loudest points down — a smoother, more program-aware form of downward control.

@@ -21,10 +21,16 @@ music_enriched: true
 - **This note** — the earlier skill: *deriving* the labels of any shape, including inversions, slash chords and altered or extended voicings.
 
 ## The method
-1. **Find the chord's lowest note and call it 1.** If it's a root-position chord (root is the lowest note — true of all basic open-position triads), this is just the bottom note of the voicing. If the root isn't the lowest note (an inversion or slash chord), the process is identical — you just also count *down* from the root to label whatever sits below it.
-2. **Count up the major scale from that note, crossing strings as needed, using the whole-step/half-step "measuring stick" from earlier in the series (episodes 2–3 — the technique itself isn't re-taught in this video, only reused).** Every scale-degree step is a **whole step** except **3→4** and **7→1**, which are **half steps**. When the next scale degree lands on a different string than the current one, cross to it, picking whichever whole/half-step shape the target note and fret distance call for.
+1. **Find the chord's lowest note and call it 1.**
+   - If it's a root-position chord (root is the lowest note — true of all basic open-position triads), this is just the bottom note of the voicing.
+   - If the root isn't the lowest note (an inversion or slash chord), the process is identical — you just also count *down* from the root to label whatever sits below it.
+2. **Count up the major scale from that note, crossing strings as needed, using the whole-step/half-step "measuring stick" from earlier in the series (episodes 2–3 — the technique itself isn't re-taught in this video, only reused).**
+   - Every scale-degree step is a **whole step** except **3→4** and **7→1**, which are **half steps**.
+   - When the next scale degree lands on a different string than the current one, cross to it, picking whichever whole/half-step shape the target note and fret distance call for.
 3. **Every time you land on one of the chord's actual played notes, label it with the scale-degree number you're currently on.** Keep counting past chord tones that aren't hit yet; only notes physically present in the voicing get a label.
-4. **A played note a half step off a natural degree** is named as an alteration of the *nearest* 1, 3, 5 or 7. Never as the sharp or flat of the degree before or after it.
+4. **A played note a half step off a natural degree**
+   - Is named as an alteration of the *nearest* 1, 3, 5 or 7.
+   - Never as the sharp or flat of the degree before or after it.
    - Half step **below** a natural degree → that degree's **flat**. A half step below 5 is **♭5**, not ♯4.
    - Half step **above** → that degree's **sharp**. A half step above 5 is **♯5**.
    - **Exception** — if the natural degree is already in the chord, name the note as the **next** number's flat. With a natural 5 present, the would-be ♯5 is **♭6**.
@@ -32,7 +38,9 @@ music_enriched: true
 5. **Don't skip the slow counting.** The shortcuts (recognizing "oh, that's always the 5" on sight) emerge from having done the full count-up enough times, not from memorizing them directly — counting it out by hand is "how you learn," not a workaround to graduate past.
 
 ## Shortcut once labels start repeating
-Fixed interval *shapes* start becoming visually recognizable across the neck once you've derived a few chords this way — e.g. a root on the 3rd string always has its 5 one string below at the same fret; that same same-fret/adjacent-string 1-to-5 relationship recurs in multiple other spots around the neck too. These are the payoff of having done the manual count-up repeatedly, not a substitute for it early on.
+- Fixed interval *shapes* start becoming visually recognizable across the neck once you've derived a few chords this way — e.g. a root on the 3rd string always has its 5 one string below at the same fret
+- That same same-fret/adjacent-string 1-to-5 relationship recurs in multiple other spots around the neck too.
+- These are the payoff of having done the manual count-up repeatedly, not a substitute for it early on.
 
 ## Worked examples (open/first-position chords)
 All labels given low string to high string, only for the strings actually played:
@@ -46,7 +54,18 @@ All labels given low string to high string, only for the strings actually played
 A chord shape shown on screen with the root pre-labeled "1" — label the rest of the chord tones by number only (not the chord's official name), low string to high string, using this method.
 
 ## Related
-[[Chord-Tone Soloing]] (the jazz improvisation-practice ladder built on top of already-identified chord tones, rather than this page's derivation method) · [[Triads as a Fretboard Map]] (relocating a known triad shape across fixed neck zones for soloing) · [[Root-to-Root Scale-Form Mapping Method]] (same channel, same "measuring stick" scale-degree instinct applied to internalizing a scale's five shapes rather than labeling a chord's tones) · [[Octave and Unison Shapes for Fretboard Navigation]] (same channel, the string-crossing "major-scale chunking" technique this page's counting method reuses, applied there to finding unisons/octaves instead of chord tones) · [[Fretboard Logic - 2 ESSENTIAL skills for fretboard mapping]] (same channel, later series episode that references "episodes 2–3" for this same crossing-strings counting technique) · [[Intervals]] · [[Extended Chords]] (the ♭6-vs-♭13/extension-naming layer this page defers) · [[Chord Voicings]] · [[Chord Inversions]] · [[Guitar Positions]]
+- [[Chord-Tone Soloing]] (the jazz improvisation-practice ladder built on top of already-identified chord tones, rather than this page's derivation method)
+- [[Triads as a Fretboard Map]] (relocating a known triad shape across fixed neck zones for soloing)
+- [[Root-to-Root Scale-Form Mapping Method]] (same channel, same "measuring stick" scale-degree instinct applied to internalizing a scale's five shapes rather than labeling a chord's tones)
+- [[Octave and Unison Shapes for Fretboard Navigation]] (same channel, the string-crossing "major-scale chunking" technique this page's counting method reuses, applied there to finding unisons/octaves instead of chord tones)
+- [[Fretboard Logic - 2 ESSENTIAL skills for fretboard mapping]] (same channel, later series episode that references "episodes 2–3" for this same crossing-strings counting technique)
+- [[Intervals]]
+- [[Extended Chords]] (the ♭6-vs-♭13/extension-naming layer this page defers)
+- [[Chord Voicings]]
+- [[Chord Inversions]]
+- [[Guitar Positions]]
 
 ## From videos
-- **The complete method (root-finding, crossing-strings scale-degree counting, the flat/sharp alteration-naming rule) and all five worked open-chord examples above — everything on this page.** → [[Guitar Chord Tones - Know what you're playing!]] — Sound Guitar Lessons With Jared, [Guitar Chord Tones - Know what you're playing!](https://www.youtube.com/watch?v=NmLmJIEXTQo)
+- **The complete method (root-finding, crossing-strings scale-degree counting, the flat/sharp alteration-naming rule) and all five worked open-chord examples above — everything on this page.**
+  - → [[Guitar Chord Tones - Know what you're playing!]]
+  - *Source:* Sound Guitar Lessons With Jared, [Guitar Chord Tones - Know what you're playing!](https://www.youtube.com/watch?v=NmLmJIEXTQo)

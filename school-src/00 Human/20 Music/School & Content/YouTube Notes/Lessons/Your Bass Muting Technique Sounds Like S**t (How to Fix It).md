@@ -21,7 +21,8 @@ tags: [yt-note, music, bass, technique, muting, beginner, intermediate, bon-jovi
 
 - A dedicated, ground-up muting breakdown from BassBuzz — five named fixes, ordered easiest-to-hardest and explicitly split across the two hands (plucking hand handles the low strings, fretting hand handles the high strings), all drilled live against the main riff from Bon Jovi's "You Give Love a Bad Name."
   - Opens with a genuinely useful demo of **sympathetic vibration** — fretting a note on the D string and muting every other string except the low E still leaves the low E audibly buzzing, proving that unwanted ringing isn't only caused by careless knocks.
-  - This is the vault's most systematic single-video treatment of bass muting to date; it names and orders tools ([[Bass Note Muting Technique]] already documents several of them individually — thumb anchoring, pull-across, and the fretting-hand release-and-hold — but this video is the first to give them names, sequence them as a five-step progression, and pair each with a matched fretting-hand/plucking-hand zone) and closes with a practical self-diagnostic (the "big muting test") that's new to the vault.
+  - This is the vault's most systematic single-video treatment of bass muting to date
+    - It names and orders tools ([[Bass Note Muting Technique]] already documents several of them individually — thumb anchoring, pull-across, and the fretting-hand release-and-hold — but this video is the first to give them names, sequence them as a five-step progression, and pair each with a matched fretting-hand/plucking-hand zone) and closes with a practical self-diagnostic (the "big muting test") that's new to the vault.
   - Genuinely deepens the existing muting note rather than just repeating it — routed there as the primary landing spot.
 
 ## What's taught

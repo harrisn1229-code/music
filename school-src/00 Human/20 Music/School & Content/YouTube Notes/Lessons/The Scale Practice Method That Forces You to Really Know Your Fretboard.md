@@ -27,7 +27,8 @@ briefed: backlog
 ## What's taught
 
 - **The core drill: circle-of-fourths, one-position, all-12-keys scale mastery check.** Pick one scale or mode, stay in roughly one fretboard position/area, and play it root-to-root or low-to-high-to-low through **all 12 keys back to back in the circle of fourths**, in one unbroken take, with **zero mistakes** — that single clean pass is what lets him check the scale off in his tracking spreadsheet. (~1:30–3:00, ~7:30–10:30)
-- **Two organizing axes for scale practice, named explicitly:** (1) all five scale-forms/positions off the *same root* (stay on one key, move the shape around the neck), or (2) all 12 *roots* inside the *same position* (stay in one area, cycle the key) — this video drills the second axis; he alternates between both approaches across his overall practice but demos only the same-position/all-keys version here. (~1:45–2:20)
+- **Two organizing axes for scale practice, named explicitly:** (1) all five scale-forms/positions off the *same root* (stay on one key, move the shape around the neck), or (2) all 12 *roots* inside the *same position* (stay in one area, cycle the key) — this video drills the second axis
+  - He alternates between both approaches across his overall practice but demos only the same-position/all-keys version here. (~1:45–2:20)
 - **Parent scale vs. mode changes the phrasing rule.**
   - For a **parent scale** (e.g. harmonic minor), just play all the notes available in the position, any starting point.
   - For a **mode** (e.g. Lydian, derived from a parent scale), play strictly **root-to-root** — starting and ending the run on the mode's own root note — because that's the only way the modal color is actually audible; playing the same notes from an arbitrary starting point just sounds like the parent scale. (~2:35–2:55, ~8:45–9:00)

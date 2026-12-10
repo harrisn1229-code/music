@@ -38,8 +38,8 @@ Hand-tune → light shape → gentle 2:1 → placement layers. Less chain than a
 
 ## Step 3 — Effects (placement, not wash)
 - **Dry lead, dead center** — often literally no reverb send. Space comes from *other layers*:
-  - Harmony layers panned wide with **different treatments each** (one dark + roomy, one pitched-up + dry, one whispered + close) — the Blonde signature 3D stack
-  - A distant double: same line re-sung soft, 2–3 ft off mic, tucked −12 dB (real depth beats reverb)
+  - Harmony layers panned wide with **different treatments each** (one dark + roomy, one pitched-up + dry, one whispered + close) — the Blonde signature 3D stack.
+  - A distant double: same line re-sung soft, 2–3 ft off mic, tucked −12 dB (real depth beats reverb).
 - [[Delay Send Slap]] mono, low, for select phrases · [[Reverb Send Long]] only as an *event* on a single line, automated in and out.
 
 ## Vocal arrangement

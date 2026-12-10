@@ -56,7 +56,9 @@ briefed: backlog
 **Room bleed / mic-bleed simulation — the headline technique:**
 - **Recreate cross-mic bleed (the sound of every instrument recorded together in one room, leaking into every other mic) by printing a physical-tape-style pass with the mic/hiss circuit engaged, then pitching it up and burying it under the mix.**
   - Noticed on every stem of the reference Marvin Gaye songs: the other instruments audibly bleed into each individual stem, a direct byproduct of tracking everything live together.
-  - Recipe: put a tape-emulation plugin ("Reels," used elsewhere on this vault as a tape/noise-envelope tool — see [[Plugin Wishlist]]) on the master bus, turn ON its mic-noise button, turn UP the hiss, bounce that pass to audio, pitch the resulting bounce UP an octave, then lay it quietly in the background on top of the full sample — the hiss-and-bleed texture reads as "recorded together" glue rather than a stack of isolated VST layers. → [[Ambient Texture and Field Recording]], [[Layering and Stacking]], [[Sound Selection Guide]]
+  - Recipe: put a tape-emulation plugin ("Reels," used elsewhere on this vault as a tape/noise-envelope tool — see [[Plugin Wishlist]]) on the master bus, turn ON its mic-noise button, turn UP the hiss, bounce that pass to audio, pitch the resulting bounce UP an octave, then lay it quietly in the background on top of the full sample
+    - The hiss-and-bleed texture reads as "recorded together" glue rather than a stack of isolated VST layers.
+    - → [[Ambient Texture and Field Recording]], [[Layering and Stacking]], [[Sound Selection Guide]]
 - **Add a separate crowd-noise layer (sourced from Splice) alongside the tape-bleed layer, to finish the "live room" illusion.** A second, distinct ambience layer from a crowd-noise sample rather than relying on the tape-hiss layer alone. → [[Ambient Texture and Field Recording]]
 
 **Strings:**

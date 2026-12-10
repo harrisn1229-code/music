@@ -12,7 +12,8 @@ swept: 2026-08-01
 
 # Twelve-Tone & Serialism
 
-Part of [[Music Theory]] → [[20th-Century Harmony]]. **Atonality** is the complete absence of a tonal center — the logical endpoint of the Romantic era's steadily increasing chromaticism. **Arnold Schoenberg** engineered a systematic way to guarantee it mathematically: **twelve-tone technique**.
+- Part of [[Music Theory]]
+- → [[20th-Century Harmony]]. **Atonality** is the complete absence of a tonal center — the logical endpoint of the Romantic era's steadily increasing chromaticism. **Arnold Schoenberg** engineered a systematic way to guarantee it mathematically: **twelve-tone technique**.
 
 ## The twelve-tone row
 - Every composition begins with a sequence of all 12 chromatic pitches, each used **exactly once** — the **row**.
@@ -44,4 +45,6 @@ Convention: start a piece with **P-1**, so an analyst can reconstruct the matrix
 
 ## From videos
 
-- **The twelve-tone row and the 12×12 matrix construction method (P/I/R/RI)** — full step-by-step above; the matrix is purely a derivation tool for generating every row variant related to one original P-1 row. → [[Set Theory]] — Toby W. Rush, [[Music Theory for Musicians and Normal People - Enrichment|Music Theory for Musicians and Normal People]], p.58
+- **The twelve-tone row and the 12×12 matrix construction method (P/I/R/RI)**
+  - Full step-by-step above; the matrix is purely a derivation tool for generating every row variant related to one original P-1 row.
+  - → [[Set Theory]] — Toby W. Rush, [[Music Theory for Musicians and Normal People - Enrichment|Music Theory for Musicians and Normal People]], p.58

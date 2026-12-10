@@ -14,7 +14,7 @@ created: 2026-08-12
 ## The core split: direct mics get the heat, ambient mics stay alone
 
 - **Kick and snare (direct/close mics) are where EQ and dynamics processing belongs; overheads and room mics mostly shouldn't be touched.**
-  - Stated as the whole philosophy in one line: "the important thing about cutting drums is the direct mics — the kick and snare — that's where you're gonna put some heat and EQ'ing... the room tracks and the [overheads] — they're so good you're not gonna EQ those, so it's easy, left for later." A good overhead/room pair already captures the kit's real balance and space
+  - Stated as the whole philosophy in one line: "the important thing about cutting drums is the direct mics — the kick and snare — that's where you're gonna put some heat and EQ'ing... the room tracks and the [overheads] — they're so good you're not gonna EQ those, so it's easy, left for later." A good overhead/room pair already captures the kit's real balance and space.
 - Processing it risks undoing what the mic placement already got right.
 - Spend the EQ/comp budget where the mics are closest and least representative of the whole kit (kick, snare), and leave the mics that already sound like "the record" alone.
 - → [[EQ]], [[2 Drums Group|Drums Group]]
@@ -75,9 +75,9 @@ created: 2026-08-12
 
 - **Three named stereo mic formations for capturing an ensemble/room, each filling the 90° stereo field differently.**
   - **Spaced pair**: two identical mics, equally spaced from each other AND from the source (the equal spacing specifically minimizes phase cancellation between them), panned hard L/R after recording.
-  - **Mid/side**: one cardioid mic (stays centered, mono) + one figure-8 (bidirectional) mic, duplicated with one copy phase-inverted, both panned hard L/R — three channels total (mid, side-L, side-R)
+  - **Mid/side**: one cardioid mic (stays centered, mono) + one figure-8 (bidirectional) mic, duplicated with one copy phase-inverted, both panned hard L/R — three channels total (mid, side-L, side-R).
   - The mid/side LEVEL balance directly sets the recorded stereo width, adjustable even after tracking.
-  - **Decca tree**: a spaced pair (panned hard L/R) plus a third, un-panned center omni mic
+  - **Decca tree**: a spaced pair (panned hard L/R) plus a third, un-panned center omni mic.
   - The omni fills the gap a spaced pair alone leaves in the middle of the field, for a fuller, more continuous stereo image than a spaced pair achieves on its own.
   - → [[Width and Stereo]] — Sage Audio, [What is Stereo Imaging?](https://www.youtube.com/watch?v=h1aNrMEi5XA)
 - **Sennheiser 421 on kick, occasionally doubled, positioned close (a couple of inches from the head), inside near the beater — a deliberately simple, unfancy setup.**
@@ -85,11 +85,11 @@ created: 2026-08-12
   - Worth reaching for when the goal is speed and simplicity over an elaborate character build.
   - → [[Kick Design]], [[1 Drums Kick Track|Drums Kick Track]] — Mix with the Masters (Andy Wallace), [[Mix with the Masters 2011 - Andy Wallace]]
 - **Fix drum mic problems by moving the mic in small increments, live, one piece at a time — a direct worked example of this note's own "fix mic problems by moving the mic" rule, applied across a whole kit rather than just a hi-hat.**
-  - Joe Chiccarelli, tracking session: hi-hat mic moved up slightly for more stick attack
-  - Rack tom aimed closer to where the drummer actually hits the head for more presence
-  - Floor tom brought in and pointed more toward the middle of the drum
-  - Kick's inside mic nudged a tiny bit closer to the shell for more bottom weight
-  - Kick's outer mic angle changed slightly to reduce beater click
+  - Joe Chiccarelli, tracking session: hi-hat mic moved up slightly for more stick attack.
+  - Rack tom aimed closer to where the drummer actually hits the head for more presence.
+  - Floor tom brought in and pointed more toward the middle of the drum.
+  - Kick's inside mic nudged a tiny bit closer to the shell for more bottom weight.
+  - Kick's outer mic angle changed slightly to reduce beater click.
   - Room mic pair spread wider (same distance from kit) for more stereo width.
   - Every fix physical, none reached for EQ.
   - → [[1 Drums Kick Track|Drums Kick Track]], [[Width and Stereo]] — Mix with the Masters (Joe Chiccarelli), [[Tracking Drums - Joe Chiccarelli]]
@@ -98,33 +98,46 @@ created: 2026-08-12
   - Same family as this note's other character-mic entries (JJP's birdcage mic, Epworth's speaker-as-kick-mic) — a deliberately colored extra source layered under the clean main mics.
   - → [[Sound Selection Guide]] — Mix with the Masters (Joe Chiccarelli), [[Tracking Drums - Joe Chiccarelli]]
 - **A caution on this note's own room-mic bus-compression rule: a stereo compressor on far room mics adds real excitement/energy, but can tip over into too much — back it off (or bypass) rather than re-EQ.**
-  - "I like what my far room mics sound like with a compressor, but they might actually be a little over the top, so I might just back the compressor off... without that stereo compressor it's a little boring sounding." Same instrument (a room-bus stereo compressor for glue/excitement) as this note's existing Fairchild room-comp rule above, with the added nuance that it's a dial-to-taste amount, not an always-on fixed move.
+  - "I like what my far room mics sound like with a compressor, but they might actually be a little over the top, so I might just back the compressor off... without that stereo compressor it's a little boring sounding."
+  - Same instrument (a room-bus stereo compressor for glue and excitement) as this note's Fairchild room-comp rule above.
+  - New nuance: it is a dial-to-taste amount, not an always-on fixed move.
   - → [[Compression]] (effect) — Mix with the Masters (Joe Chiccarelli), [[Tracking Drums - Joe Chiccarelli]]
 - **Reamp a whole kit through a flat-response amp, then capture only that amp's room with a single distant mic — an ambient-overdub technique distinct from close-mic room recording.**
-  - Andrew Scheps busses every close mic on the kit (kick, snare, toms, overhead, a second front-of-kit mic) into a keyboard amp chosen for its flat, uncolored response, then records only one distant ribbon mic (RCA KU3, positioned high) capturing the amp's room
+  - Andrew Scheps busses every close mic on the kit (kick, snare, toms, overhead, a second front-of-kit mic) into a keyboard amp chosen for its flat, uncolored response, then records only one distant ribbon mic (RCA KU3, positioned high) capturing the amp's room.
   - "we're basically doing a lively amp of the drums and capturing it with one microphone." None of the close mics are actually recorded
   - They exist only to drive the amp.
   - Full technique on [[Ambient Texture and Field Recording]].
   - → [[Ambient Texture and Field Recording]], [[TEXTURE Slot]], [[Gate]] — Mix with the Masters (Andrew Scheps), [[Overdubs - Andrew Scheps]]
 - **A deep multi-mic drum-kit reference built on the "get the sound right up front" philosophy — commit at the source rather than chase it later in the mix.**
-  - Sylvia Massy, tracking The Melvins on a Neve 8048: "if I like the sound I don't want to have to try to chase that sound later — I get the right sound up front and then I come into that sound." Full kit: kick (Sennheiser 421 + homemade sub mic), snare (SM57 top + SM81 top run through a dbx 160 for snap, blended under the SM57, + a phase-reversed bottom mic), toms (AKG C12A top + phase-reversed Sennheiser 421 bottom, same setup on both toms), hat/ride (KM 54 tube mics), MS overheads on a rare AKG C24 (one capsule down for cymbals, one figure-8 for sides, side phase flipped in the patch bay), room (a pair of U67 tube mics), plus two special-character mics: a mono JZ Black Hole room mic through heavy compression, and a "crush" ribbon mic through a Teletronix LA-2A.
+  - Sylvia Massy, tracking The Melvins on a Neve 8048: "if I like the sound I don't want to have to try to chase that sound later — I get the right sound up front and then I come into that sound."
+  - Full kit:
+    - **Kick:** Sennheiser 421 + homemade sub mic.
+    - **Snare:** SM57 top + SM81 top run through a dbx 160 for snap (blended under the SM57) + a phase-reversed bottom mic.
+    - **Toms:** AKG C12A top + phase-reversed Sennheiser 421 bottom, same setup on both toms.
+    - **Hat/ride:** KM 54 tube mics.
+    - **Overheads:** MS on a rare AKG C24 (one capsule down for cymbals, one figure-8 for sides, side phase flipped in the patch bay).
+    - **Room:** a pair of U67 tube mics.
+    - **Special-character mics:** a mono JZ Black Hole room mic through heavy compression, and a "crush" ribbon mic through a Teletronix LA-2A.
   - → [[Phase Alignment]], [[Width and Stereo]], [[UAD Teletronix LA-2A]], [[Compression Staging]], [[Gain Staging]] — Sylvia Massy (Mix with the Masters), [[Analog Recording workflow - Sylvia Massy]]
 - **Build a versatile, mix-and-match drum-sound "palette" at setup time, before the band arrives or the song is known, so you're ready to hit record without repatching.**
-  - Tchad Blake's explicit goal: "if the band came in and said we don't have time for anything, record without even listening to it... I'm reasonably sure that in 99% of the cases I can make this work." Method: rapidly audition combinations of mic sources and processing (a SansAmp-driven signal panned one way, compressed overheads panned the other, blended with a flat/unprocessed bass-drum mic) so the range of available colors is known ahead of time
-  - a current favorite blend is exactly that SansAmp + compressed-overheads + flat-bass-drum combination, valued for how much character it offers without heavy processing.
+  - Tchad Blake's explicit goal: "if the band came in and said we don't have time for anything, record without even listening to it... I'm reasonably sure that in 99% of the cases I can make this work."
+  - **Method:** rapidly audition combinations of mic sources and processing, so the range of available colours is known ahead of time.
+    - Example: a SansAmp-driven signal panned one way, compressed overheads panned the other, blended with a flat, unprocessed bass-drum mic.
+  - A current favorite blend is exactly that SansAmp + compressed-overheads + flat-bass-drum combination, valued for how much character it offers without heavy processing.
   - → [[Compression]], [[Plugin Wishlist]], [[Vintage Gear Worklist]] — Mix with the Masters (Tchad Blake), [[Drum Sounds - Tchad Blake]]
 - **A passive speaker used as a THIRD snare mic (alongside a close dynamic and a condenser), specifically to fill the 200–400 Hz lower-mid pocket and add ambience/tail — not for attack.**
-  - JJP's snare build: "545, add the 64, then add a speaker — you can hear how it fills in that lower mid-range area, that two-three-four-hundred area, and actually adds a little bit of ambience to the snare, a little bit tail. So without it, it gets really tight... you want to use it to taste." The kick-drum version of this trick (an NS10 driver as a second kick mic) was already logged below from Paul Epworth
+  - JJP's snare build: "545, add the 64, then add a speaker — you can hear how it fills in that lower mid-range area, that two-three-four-hundred area, and actually adds a little bit of ambience to the snare, a little bit tail. So without it, it gets really tight... you want to use it to taste."
+  - The kick-drum version of this trick (an NS10 driver as a second kick mic) is logged below from Paul Epworth.
   - This confirms the same speaker-as-mic move generalizes to snare, aimed at a named frequency pocket rather than character alone.
   - → [[SUB Slot]], [[BASS Slot]], [[Sound Selection Guide]], [[1 Drums Snare-Clap Track|Drums Snare-Clap Track]] — Mix with the Masters (Jack Joseph Puig), [[Tracking drums with Jack Joseph Puig]]
 - **Deconstruct the full kit sound live, adding one mic (or mic pair) at a time and A/B'ing each addition, so every mic's individual job is audible before the full blend is heard.**
-  - JJP's whole teaching method for this session: kick built D30 → +FET47 → +speaker
-  - Snare built 545 → +KM64 → +speaker
+  - JJP's whole teaching method for this session: kick built D30 → +FET47 → +speaker.
+  - Snare built 545 → +KM64 → +speaker.
   - Then close mics, front/back mono pair, character mics, and cymbal spots each demonstrated in/out in turn.
   - The same instinct as Nick Launay's progressive-solo parallel-drum demos below, applied here to close-mic layering rather than parallel processing.
   - → [[Layering and Stacking]] — Mix with the Masters (Jack Joseph Puig), [[Tracking drums with Jack Joseph Puig]]
 - **A front + back "mono, tight, center" support-mic pair, run through heavy compression/EQ and judged by ear only in context — soloed alone it "might not sound like it was that hard," blended with the rest of the kit it reads as genuinely punchy.**
-  - Pulling the pair's processing out entirely dropped level but also visibly changed "the EQ curve at the front mic" and lost a "silky top end." The kick's front head is separately noted as flocked (fabric/foam-damped)
+  - Pulling the pair's processing out entirely dropped level but also visibly changed "the EQ curve at the front mic" and lost a "silky top end." The kick's front head is separately noted as flocked (fabric/foam-damped).
   - The physical prep behind why this pair reads so controlled.
   - Same discipline as this note's room-mic rule above: judge a support mic's contribution in the full blend, not solo.
   - *(exact compression/EQ amounts not given — source unit name garbled in captions)*
@@ -142,16 +155,16 @@ created: 2026-08-12
   - → [[1 Drums Kick Track|Drums Kick Track]], [[Kick Design]], [[Layering and Stacking]] — Mix with the Masters (Paul Epworth), [[Paul Epworth opens up the session for Adele's "Rolling In The Deep"]]
 - **A passive speaker driver (NS10 monitor) used in reverse as a second kick mic, paired with a D12 for the low end.**
   - Epworth: the kick was mic'd with "an NS10 driver on the front of the kick, a D12"
-  - The D12 carries the low/subby foundation, the NS10 driver contributes the "quite bright," "loose slappiness" on top
+  - The D12 carries the low/subby foundation, the NS10 driver contributes the "quite bright," "loose slappiness" on top.
   - Two mics on one drumhead splitting the tonal job rather than one mic covering everything.
   - An unconventional-mic-as-character-source trick, same family as this vault's other speaker-mic/harmonica-mic entries on [[Sound Selection Guide]].
   - → [[Sound Selection Guide]] — Mix with the Masters (Paul Epworth), [[Paul Epworth opens up the session for Adele's "Rolling In The Deep"]]
 - **A binaural head used to capture the whole kit's overall stereo image, rather than (or alongside) a standard overhead/room pair.**
-  - Described as capturing "the overall sound of the kit," giving "this sort of stereo image of the kit" heard as a whole rather than element-by-element
-  - a distinct approach from the overhead-as-the-single-most-important-mic rule elsewhere on this page, worth trying as an alternative when the goal is one cohesive image of the kit rather than a balanced multi-mic blend.
+  - Described as capturing "the overall sound of the kit," giving "this sort of stereo image of the kit" heard as a whole rather than element-by-element.
+  - A distinct approach from the overhead-as-the-single-most-important-mic rule elsewhere on this page, worth trying as an alternative when the goal is one cohesive image of the kit rather than a balanced multi-mic blend.
   - → [[Width and Stereo]] — Mix with the Masters (Paul Epworth), [[Paul Epworth opens up the session for Adele's "Rolling In The Deep"]]
 - **Direct mic + a fully parallel distorted-channel duplicate, on BOTH kick and snare, plus room mics and overdub brushes stacked on top — four layers total, built up one at a time.**
-  - Nick Launay's live-drum setup for a BRMC mix: kick = a direct/close-mic signal blended under a second kick channel run through a guitar distortion pedal (SansAmp) for thickness
+  - Nick Launay's live-drum setup for a BRMC mix: kick = a direct/close-mic signal blended under a second kick channel run through a guitar distortion pedal (SansAmp) for thickness.
   - Snare = a direct SM57 blended under a second snare channel run through a Distressor compressor driven hard, used only for the low end (EQ'd top rolled off, low boosted, for a thuddy layer).
   - Both pairs are demonstrated by soloing progressively — direct alone, then + distorted layer, then + room mics, then + overdub brushes — so each layer's individual contribution is audible before hearing the full stack.
   - **Two entire drum kits** (a lighter one, a heavier "more normal" one) run through this same setup and share the same physical output channels on the desk, with the kit choice per section controlled entirely in the box rather than on separate console channels.

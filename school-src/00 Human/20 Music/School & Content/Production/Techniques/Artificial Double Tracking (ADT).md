@@ -15,7 +15,7 @@ source: https://en.wikipedia.org/wiki/Automatic_double_tracking · Abbey Road / 
 ## The origin (log this)
 - Invented by Abbey Road engineer **Ken Townsend in April 1966**, expressly because **John Lennon hated the tedium of manually double-tracking his vocals** and asked for a shortcut. First used across *Revolver*, then on nearly every Lennon vocal (and many instruments) from 1966 on.
 - **How the original worked:**
-  - The recorded signal was tapped from one tape machine and fed to a **second tape machine to delay it**
+  - The recorded signal was tapped from one tape machine and fed to a **second tape machine to delay it**.
   - The delay time was **wavered by driving that machine's capstan with a variable-frequency (varispeed) oscillator**, then the delayed copy was recombined with the original.
   - Two machines → one wandering, slightly-detuned copy.
 - Lennon called it **"Ken's flanger"**; McCartney famously fobbed him off with a nonsense explanation about a "double-bifurcated sploshing flange" — which is where the word **[[Modulation|flanging]]** comes from.
@@ -42,19 +42,19 @@ The modern equivalent is a **micro-pitch/modulated-delay doubler** — pick by f
 - **A real-world case where an unintended discrepancy between two manually double-tracked takes became a permanent, audible fingerprint on a released recording.**
   - "Imagine"'s piano riff carries a faint "ghostly" D note in some published transcriptions but not others
   - Session footage confirms Lennon doesn't play it on his primary take, and the likely source is the double-tracked overdub layered on top (they'd briefly tried a second live keyboardist, Nicky Hopkins, before scrapping that for Lennon overdubbing himself).
-  - **Diagnostic tip**: listen for where a part suddenly widens from mono/narrow into full stereo image
+  - **Diagnostic tip**: listen for where a part suddenly widens from mono/narrow into full stereo image.
   - That's often exactly where a second independently-performed take has been layered in, and any note-level inconsistency between the two takes shows up as an audible artifact right there. → David Bennett Music Theory, [[John Lennons imaginary note]]
 - **The origin mechanism, from the Abbey Road engineer who built it**
-  - Ken Townsend routed the same signal down two paths
-  - One dry, one delayed by roughly 100ms (achieved via tape speed offset, 15 vs. ~14 in/sec)
+  - Ken Townsend routed the same signal down two paths.
+  - One dry, one delayed by roughly 100ms (achieved via tape speed offset, 15 vs. ~14 in/sec).
   - Then recombined them, producing the same thickened effect as a manually re-sung double take without requiring a second vocal performance.
   - Built specifically because John Lennon had grown tired of the tedium of real double-tracking (re-singing a take to match the original's exact timing/phrasing); Lennon "fell in love with it straight away" on first hearing it.
   - Audible on "I'm Only Sleeping" — the first line ("Lift my head") is a dry take, the next line is passed through ADT and noticeably thickens.
   - → [[Vocal Tuning]] — David Bennett Music Theory, [[8 Things The Beatles Pioneered]]
 - **De-ess a double MUCH harder than the lead — sibilant/consonant timing mismatches are what give away "two takes" faster than any other cue.**
-  - Doubling works because small timing/pitch/amplitude/frequency variations between takes blend into one bigger, more complex sound
+  - Doubling works because small timing/pitch/amplitude/frequency variations between takes blend into one bigger, more complex sound.
   - But sibilants and hard consonants are short and percussive, so if they land even slightly out of time between the lead and the double, the ear catches the mismatch and hears two distinct performances instead of one thick one.
-  - Fix: de-ess the double/BGV much harder than the lead so it blends rather than announces its own timing
+  - Fix: de-ess the double/BGV much harder than the lead so it blends rather than announces its own timing.
   - Alternatively attenuate highs with EQ/dynamic EQ, or boost the mids slightly (accentuating the pitch differential between takes produces a subtle chorus effect that helps fusion).
   - Directly reinforces this note's own five-cue grouping mechanism above — onset mismatch (cue 2) is exactly what a mistimed S/T/K exposes.
   - → [[De-essing]], [[Vocal Stacks and Ad-libs]] — Sage Audio, [The 5 MOST IMPORTANT Vocal Mixing Tips](https://www.youtube.com/watch?v=rXk1lvT6AhU)
@@ -63,15 +63,15 @@ The modern equivalent is a **micro-pitch/modulated-delay doubler** — pick by f
   - A double is different enough not to be phase-identical, but similar enough across all five to read as one thickened voice rather than two distinct ones — this is the mechanism, not just a description, behind the doubling effect.
   - → [[Width and Stereo]]
 - **Deliberately GROUP two dissimilar sources (different singers, a lead + counter-melody) into reading as one, by matching them across all five auditory-scene-analysis cues — a five-move recipe.**
-  - Worked example, two vocal takes from different singers tracked in different rooms: (1) **compress both similarly** → matches amplitude co-modulation
-  - (2) **de-ess both** → attenuates high-frequency transients similarly, reducing onset differences (see [[De-essing]])
-  - (3) **EQ both similarly** → makes frequency responses read alike
-  - (4) **saturate both with identical settings** → generates overlapping harmonic content even with different underlying melodies, more effective the more aggressive the saturation (see [[Saturation and Distortion]])
+  - Worked example, two vocal takes from different singers tracked in different rooms: (1) **compress both similarly** → matches amplitude co-modulation.
+  - (2) **de-ess both** → attenuates high-frequency transients similarly, reducing onset differences (see [[De-essing]]).
+  - (3) **EQ both similarly** → makes frequency responses read alike.
+  - (4) **saturate both with identical settings** → generates overlapping harmonic content even with different underlying melodies, more effective the more aggressive the saturation (see [[Saturation and Distortion]]).
   - (5) **send both to the same reverb/delay and pan both to the same location** → matches the location cue.
   - Won't read as identical as a true double, but meaningfully increases the odds the two voices are perceived as belonging together — usable for genuine grouping (a duet) or, run in reverse (keep the cues distinct), for deliberate separation of two similar-sounding layers.
   - → [[De-essing]], [[Saturation and Distortion]], [[Compression]], [[Width and Stereo]] — Sage Audio, [Psychoacoustics: The Least Talked About, Most Important Part of Music Production Pt.1](https://www.youtube.com/watch?v=SZ_2yIPp4g4)
 - **The doubler audibility test: never chorus/phasey, and the proof it's doing its job is that pulling it out is audibly worse — not that you can hear it while it's in.**
-  - Greg Wells: "a little bit of kind of a doubler effect is nice if it doesn't sound phasey, if it doesn't sound like a chorus thing." On a "raging rock track" specifically, a little doubling avoids having to turn the vocal fader up to compete
+  - Greg Wells: "a little bit of kind of a doubler effect is nice if it doesn't sound phasey, if it doesn't sound like a chorus thing." On a "raging rock track" specifically, a little doubling avoids having to turn the vocal fader up to compete.
   - The target is you never consciously register the doubler while it's on, but "if you take the doubler out, it's like — what happened, why doesn't it sound as good." Same "invisible until removed" standard Wells applies to reverb, delay, and tuning elsewhere in the same breakdown.
   - *(qualitative — no detune/delay/mix values given)*
   - → [[Doubler2]], [[Depth and Space]], [[1 Main Vocal Track]] — Greg Wells (Mix with the Masters), [[Bringing vocals out of the speakers with Greg Wells]]
@@ -83,7 +83,7 @@ The modern equivalent is a **micro-pitch/modulated-delay doubler** — pick by f
 - **ADT applied to a GUITAR for width, not a vocal — a use case outside ADT's usual doubling role.**
   - On a from-scratch 60s/70s psych-rock guitar recreation, Waves Real ADT (unowned, see [[Plugin Wishlist]]) was inserted after the amp+pedal stage specifically "to widen the guitar even more," ahead of reverb/delay.
   - Owned equivalent: [[Doubler2]] or [[MicroShift]] at the settings above.
-  - Distinct on the same build from a REAL double on the vocal (record the vocal twice, matched as closely as possible)
+  - Distinct on the same build from a REAL double on the vocal (record the vocal twice, matched as closely as possible).
   - The two techniques side-by-side confirm the width hierarchy: a real double for the vocal, an ADT-style fake for the guitar where a second take wasn't practical.
   - → [[Beatles Psych-Rock Sample Chain]], [[Fender Stratocaster]] — loner, [these 1960's production secrets will change the way you make samples!?](https://www.youtube.com/watch?v=Ngz_fZraTP4)
 

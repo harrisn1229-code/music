@@ -58,7 +58,9 @@ briefed: backlog
   - A specific fingering drilled live: 2 → ♭3 → 2, executed as slide up, slide down, pull off — all from a single pick attack (the rest articulated by the fretting hand).
   - Assigned to be practiced starting from a different scale degree (the 6th, at the B note on the 9th fret of the D string) as a variation, and specifically with the ring finger. → [[Blues Lead Phrasing and Touch]]
 - **Solo dynamics — building the arc, saving the peak, and the "dismount."**
-  - A full macro-structure lesson distinct from the note-choice material above: walk register up gradually rather than jumping straight to the highest available note; save the single highest/"high root" note in the position for the actual climax near the end of the solo rather than an early phrase (spending it early "shows your cards" too soon); once you've built up into the higher frets, keep climbing rather than backing off; deliberately execute a "dismount" at the end — repeating notes at the current pitch while descending (rather than a straight scalar walk-down) keeps the energy up even as the pitch drops, landing in a register that reads as a natural resting point.
+  - A full macro-structure lesson distinct from the note-choice material above: walk register up gradually rather than jumping straight to the highest available note
+    - Save the single highest/"high root" note in the position for the actual climax near the end of the solo rather than an early phrase (spending it early "shows your cards" too soon)
+    - Once you've built up into the higher frets, keep climbing rather than backing off; deliberately execute a "dismount" at the end — repeating notes at the current pitch while descending (rather than a straight scalar walk-down) keeps the energy up even as the pitch drops, landing in a register that reads as a natural resting point.
   - Full extraction (new note, no prior home in the vault) → [[Solo Dynamics and Arc]]
 - **Repetition over novelty — "play it again."**
   - The single biggest actionable takeaway condensed at the end: when a phrase lands well, the instinct is to move on to the next idea — instead, restate/elaborate on it, because dwelling on a strong idea creates more meaning for the listener than constantly introducing new material.
@@ -66,7 +68,8 @@ briefed: backlog
 - **Steal your own rhythm from an earlier lick as a unifying theme across the solo.** A device for tying a longer solo together: reuse the *rhythmic* cell from an earlier phrase (not necessarily its pitches) later in the solo, so the whole thing reads as thematically connected rather than a sequence of disconnected licks. → [[Solo Dynamics and Arc]]
 - **Copy a bend/melodic idea across strings as a lightweight variation device.** A half-step bend (B up to C) used on one string is relocated to a different string later as a "theme" — generating a sense of development without inventing new material from scratch. → [[Solo Dynamics and Arc]]
 - **Making mistakes mid-solo is fine as long as you don't get lost.** Explicit framing: hitting an unintended note is a normal, acceptable cost of trying things live in a coaching/practice context — the actual failure mode to avoid is losing your place in the form, not hitting a wrong note.
-- **"If you make a mistake, play it again" — endorsed, despite being commonly dismissed as bad advice.** Seriff explicitly defends a piece of advice he says most people consider terrible: if a mistake happens because you don't know the fretboard in that spot, playing through it again (rather than avoiding the area) is how you actually learn it — treated as a necessity, not an excuse to avoid practicing accuracy.
+- **"If you make a mistake, play it again" — endorsed, despite being commonly dismissed as bad advice.** Seriff explicitly defends a piece of advice he says most people consider terrible: if a mistake happens because you don't know the fretboard in that spot, playing through it again (rather than avoiding the area) is how you actually learn it
+  - Treated as a necessity, not an excuse to avoid practicing accuracy.
 
 ## Routed to
 

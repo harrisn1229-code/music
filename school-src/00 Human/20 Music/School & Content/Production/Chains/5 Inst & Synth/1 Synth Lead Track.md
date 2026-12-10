@@ -31,8 +31,8 @@ tags: [chain, synth, track]
 ## 2 — Programming Best Practice
 
 - 🎬 **Keep the foundation thin and mono, on purpose, to leave room for the vocal**
-  - Where "typically people use big, rich sounds," a deliberately thin, simple, **mono** patch (bass + lead synth both in mono) leaves more frequency and stereo headroom for the voice to sit in
-  - a new synth entering later gets staggered a bar early and hard-panned to introduce width — see [[Width and Stereo]] for the pan-timing half of the move.
+  - Where "typically people use big, rich sounds," a deliberately thin, simple, **mono** patch (bass + lead synth both in mono) leaves more frequency and stereo headroom for the voice to sit in.
+  - A new synth entering later gets staggered a bar early and hard-panned to introduce width — see [[Width and Stereo]] for the pan-timing half of the move.
   - → [[Width and Stereo]] — loner, [James Blake's production tricks are GAMECHANGING!?](https://www.youtube.com/watch?v=9FX7p23hSlc)
 - 🎬 **Two-synth morph** — layer a **smooth synth + a raspy one on the same MIDI** and fade the filter so one *becomes* the other across the phrase (clean Diva/Juno → filter-distorted MS-20) — Disclosure, [NO CAP](https://youtu.be/kz5dmb3QdI8).
 - 🎬 **Velocity → filter, not volume** — expression via cutoff mapping (the Poly6 move) — Disclosure, [Howard Is Here](https://youtu.be/gCfU5Cq9WU4).

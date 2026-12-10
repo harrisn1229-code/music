@@ -28,11 +28,16 @@ briefed: backlog
 ## Techniques
 
 - **Glue-sidechain the whole instrument bus off the kick, dialed to be felt not heard.**
-  - Route every non-drum instrument plus every reverb that isn't on the drums into a shared "instrument bus," put a standard bus compressor on it, then send the kick's own compressor sidechain input to that bus's compressor instance — switch the sidechain mode to **external/pre-fader ("preader")** so the duck amount stays constant even if the kick's own fader gets pulled down later (the send is independent of the kick's actual output level).
+  - Route every non-drum instrument plus every reverb that isn't on the drums into a shared "instrument bus," put a standard bus compressor on it, then send the kick's own compressor sidechain input to that bus's compressor instance
+    - Switch the sidechain mode to **external/pre-fader ("preader")** so the duck amount stays constant even if the kick's own fader gets pulled down later (the send is independent of the kick's actual output level).
   - Compressor setup for sidechain duty: **knee 0, high ratio** (doesn't matter much exactly how high), **attack instant, release ~300 ms**.
   - Dial the threshold by ear with playback running: pull it down to an extreme first to hear the mechanism clearly (Max demos ~26 dB of reduction), then back off to the target — **6–9 dB GR**, explicitly *not* meant to be noticed as "a sidechain happening," just felt as cohesion. → [[Sidechaining]], [[2 Inst-Synth Group]]
 - **Final low-end cleanup pass, instrument by instrument, once the arrangement is otherwise settled.**
-  - Go through every non-bass, non-kick element and pull out sub content it doesn't need, adjusting how much by how exposed that instrument's low end actually is: piano got more low cut than its existing highpass (it had some already, but not enough — cutting slightly into usable low-mid was accepted as the tradeoff); guitar could take a much bigger cut since its two primary notes in this part live well above the sub zone; the lead synth and its reverse-hit swell were already handled (see [[Retro Lead Synth Studio One LoFi Tutorial Part 7|Part 7]]'s inline EQ/reverb work); the bass — which owns this range — got only a token cut, ~20 Hz at 24 dB/oct, purely to remove inaudible super-low mud, not to shape its actual low end; drums were already handled on the drum bus's own top/bottom Pro-Q cut.
+  - Go through every non-bass, non-kick element and pull out sub content it doesn't need, adjusting how much by how exposed that instrument's low end actually is: piano got more low cut than its existing highpass (it had some already, but not enough — cutting slightly into usable low-mid was accepted as the tradeoff)
+    - Guitar could take a much bigger cut since its two primary notes in this part live well above the sub zone
+    - The lead synth and its reverse-hit swell were already handled (see [[Retro Lead Synth Studio One LoFi Tutorial Part 7|Part 7]]'s inline EQ/reverb work)
+    - The bass — which owns this range — got only a token cut, ~20 Hz at 24 dB/oct, purely to remove inaudible super-low mud, not to shape its actual low end
+    - Drums were already handled on the drum bus's own top/bottom Pro-Q cut.
   - The rule underneath: cut the loser's low end hard, leave the low-end owner (bass/kick) almost untouched. → [[Masking and Carving]]
 - **Balance-check by ear at whisper volume, then hold every fader to ~0.5 dB of "done."**
   - After the low-end pass, do a general glance-over of the whole mix (nothing formal) listening specifically for anything poking out — demoed on the hi-hats, where only one of two hats was audible in the mix even though both existed, caught by ear and fixed with a gain bump on the buried one.

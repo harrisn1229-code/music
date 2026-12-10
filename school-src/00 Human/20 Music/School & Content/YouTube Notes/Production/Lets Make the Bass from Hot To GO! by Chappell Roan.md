@@ -22,7 +22,8 @@ A multi-synth (Prophet-5, Jupiter-8, ARP 2600, then a deliberate Minimoog compar
 
 ## Techniques
 
-- **The core recipe: sawtooth + square, one octave apart, with the square wave's pulse width modulated by a slow LFO for a "chorusing" richness — the low (square) oscillator's level backed off below the high (sawtooth) oscillator's so it thins rather than muddies.** PWM rate is a genuine sweet spot: too fast and "the synth sounds sick"; too slow and the part has "no attitude" — dial LFO speed and modulation-wheel depth to taste, not to a fixed number.
+- **The core recipe: sawtooth + square, one octave apart, with the square wave's pulse width modulated by a slow LFO for a "chorusing" richness — the low (square) oscillator's level backed off below the high (sawtooth) oscillator's so it thins rather than muddies.** PWM rate is a genuine sweet spot: too fast and "the synth sounds sick"
+  - Too slow and the part has "no attitude" — dial LFO speed and modulation-wheel depth to taste, not to a fixed number.
 - **Filter resonance used deliberately as an informal high-pass, not for a resonant "peak."**
   - On a bass patch, cranking resonance thins the low end out ("gets really thin and squirty"); backed off to near-zero it stays "bassy"/full.
   - The move here is the reverse of the usual "add resonance for character" advice — use a *little* resonance specifically to shave excess low-frequency mud off a two-oscillator bass patch, not to create a resonant peak.

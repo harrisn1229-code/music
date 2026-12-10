@@ -25,7 +25,8 @@ tags: [yt-note, music, production, remix, sound-design, harmony, dubstep, serum,
 
 ## Techniques
 
-- **Remix strategy #1: take an idea used sparingly in the original and repeat it heavily in the remix** — identify an element the original artist only touched on briefly, and build a whole section/hook around it instead — a fast way to make a remix feel distinct from the source without writing from scratch. *(General approach — no dedicated technique-note home; held on this page.)*
+- **Remix strategy #1: take an idea used sparingly in the original and repeat it heavily in the remix** — identify an element the original artist only touched on briefly, and build a whole section/hook around it instead
+  - A fast way to make a remix feel distinct from the source without writing from scratch. *(General approach — no dedicated technique-note home; held on this page.)*
 - **Gate to remove reverb/noise tails, "gun sub" underneath for weight** — a gate on a perky synth strips its trailing reverb/noise, cleaning up the tail; layering a distorted sub ("gun sub") underneath the same synth gives it low-end weight without changing its top-end character.
 - **Serum "gun bass": Envelope 2 → Master Tuning for a whole-patch percussive kick** — mapping a fast envelope to the synth's overall Master Tuning (not a single oscillator's pitch) pitch-drops every oscillator at once for an instant at note-on, adding a percussive "kick" that a per-oscillator pitch envelope doesn't give the same way. Credited to producer Eli derp. → [[Serum 2]], [[Kick Design]]
 - **Hi-hats nudged late for a "drunk" feel; occasional dub echo on snares for a "Rastafari" character** — a small deliberate timing offset on the hi-hat layer only (not the whole kit) for looseness, plus a dub-style echo thrown on select snare hits (not every hit) for genre-appropriate flavor. → [[Rhythm and Groove]], [[Delay]]

@@ -27,7 +27,10 @@ You do not need to want to play jazz to need this.
 
 Jazz harmony looks complicated and is mostly four ideas applied repeatedly.
 
-**1. Sevenths are the baseline, not an extension.** In common-practice harmony a triad is the default and a seventh is a colour. In jazz the seventh is the default — a "C chord" means Cmaj7 or C6 unless something says otherwise. Every rule below assumes four-note chords. → [[Seventh Chords]]
+- **1. Sevenths are the baseline, not an extension.** In common-practice harmony a triad is the default and a seventh is a colour.
+- In jazz the seventh is the default — a "C chord" means Cmaj7 or C6 unless something says otherwise.
+- Every rule below assumes four-note chords.
+- → [[Seventh Chords]]
 
 **2. The ii–V–I is the sentence.** Nearly all standard-repertoire harmony is ii–V–I units, chained, transposed and disguised. Learn to see them and most lead sheets stop looking arbitrary. → [[The ii-V-I]]
 

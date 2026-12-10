@@ -51,7 +51,7 @@ Corrective EQ → kit compression → color → punch restore. The Transient Mas
 - **Tom EQ starting point (parked here: toms have no track note of their own)**
   - Four moves, tuned *per drum*, not on a tom bus.
   - **Low cut 60–200 Hz** — "stop clashing"; floor toms near 60, rack toms near 200, each out from under the drum below it.
-  - **Cut 300–800 Hz** — boxiness. Sweep a narrow +8–10 dB band until the honk rings, then flip it to a 3–5 dB cut. *General starting point; source gives no Q or gain.*
+  - **Cut 300–800 Hz** — boxiness. Sweep a narrow +8–10 dB band until the honk rings, then flip it to a 3–5 dB cut. *General starting point; source gives no Q or gain.*.
   - **Boost 100–300 Hz** — low-end power; [[BASS Slot]], top edge into the [[BED Slot]].
   - **Boost 5–10 kHz** — stick attack / punch; [[LEAD Slot]] into the [[AIR Slot]]; a [[TRANSIENT Slot]] job.
   - Cut and boost overlap on purpose: cut *below* that drum's fundamental, boost *at* it.
@@ -68,9 +68,9 @@ Corrective EQ → kit compression → color → punch restore. The Transient Mas
   - Full breakdown: [[4 Ways to Use Drum Bus Compression]].
   - → [[Compression Staging]], [[Parallel Processing]], [[Multiband Compression]], [[Saturation and Distortion]] — Sage Audio, [4 Ways to Use Drum Bus Compression](https://www.youtube.com/watch?v=eY-vIUZzA4s)
 - **A second live-tracking mic-technique lesson, JJP's this time — on-topic even though this chain runs from samples: mic layering, not just EQ/level philosophy, is the whole subject.**
-  - Full recipe on [[Drum Mic Technique]] — headline moves: a passive speaker used as a third mic on BOTH kick and snare (on snare, aimed specifically at a 200–400 Hz lower-mid fill + tail)
-  - a subtle SPL-style transient-designer pass on the underneath mic ([[Transient Master]] is the owned best-match — a third SPL use case on this vault)
-  - a heavily processed mono front/back "punch" pair judged only in the full blend, not solo
+  - Full recipe on [[Drum Mic Technique]] — headline moves: a passive speaker used as a third mic on BOTH kick and snare (on snare, aimed specifically at a 200–400 Hz lower-mid fill + tail).
+  - A subtle SPL-style transient-designer pass on the underneath mic ([[Transient Master]] is the owned best-match — a third SPL use case on this vault).
+  - A heavily processed mono front/back "punch" pair judged only in the full blend, not solo.
   - And cymbal spot mics layered under the overheads specifically for overtone/ring character.
   - Complements the CLA session directly below (that one is EQ/level philosophy; this one is mic choice/layering).
   - → [[Drum Mic Technique]], [[Transient Master]], [[Sound Selection Guide]] — Mix with the Masters (Jack Joseph Puig), [[Tracking drums with Jack Joseph Puig]]
@@ -79,9 +79,9 @@ Corrective EQ → kit compression → color → punch restore. The Transient Mas
   - [[Decapitator]], Transient Designer (SPL, unowned — [[Plugin Wishlist]]), and [[Transient Master]] all kept loaded on toms/drum loops "in case I need to do any transient love" — available tools, not blanket-applied processing.
   - → [[Decapitator]], [[Transient Master]], [[Mix Handoff]], [[Plugin Wishlist]], [[Dua Lipa Vocal Chain]] — Mix with the Masters (Josh Gudwin), [[Mixing Dua Lipa's vocals with Josh Gudwin]]
 - **A live-tracking mic-technique lesson from CLA, on-topic even though this chain runs from samples: overhead-as-whole-picture, direct-vs-ambient EQ split, per-tom pan-not-EQ discipline, and "simple miking + a good drummer beats an elaborate setup."**
-  - Full recipe on the new [[Drum Mic Technique]] note — headline moves: overhead named the single most important mic ("that's the whole picture of the record")
-  - EQ/comp effort reserved for kick/snare (direct mics) while overhead/room stay untouched
-  - Toms checked one hit at a time, each panned to its own position but kept EQ-consistent across the set
+  - Full recipe on the new [[Drum Mic Technique]] note — headline moves: overhead named the single most important mic ("that's the whole picture of the record").
+  - EQ/comp effort reserved for kick/snare (direct mics) while overhead/room stay untouched.
+  - Toms checked one hit at a time, each panned to its own position but kept EQ-consistent across the set.
   - Stated philosophy, "if you keep the miking simple and you have a good drummer, it's really easy — it's all about how you blend it," echoing this section's own Kenny Beats/Zach Scholz mic-placement entries below.
   - → [[Drum Mic Technique]], [[EQ]], [[Gain Staging]] — Chris Lord-Alge (Mix with the Masters), [[Tracking live drums with Chris Lord-Alge]]
 - **Section-staged drum sample reinforcement: bass drum sample under the whole song, but snare/clap/tambourine reinforcement layers reserved for the chorus only — full recipe on [[Sound Selection Guide]].**
@@ -92,23 +92,23 @@ Corrective EQ → kit compression → color → punch restore. The Transient Mas
   - The notable addition here is the explicit claim that fill quality, not kit quality, is what actually differentiates an afrobeats groove.
   - → [[Sound Selection Guide]], [[Rhythm and Groove]] — loner, [making a soulful afrobeats beat for rema & wizkid from scratch (use voice notes to start ideas!?)](https://www.youtube.com/watch?v=e-KvnLXHAy4)
 - **Dual-mic snare trick: a standard top mic + a second angled position that doubles as a near-front kick mic**
-  - Mic 1 in the usual top-snare spot a few inches off the batter head
+  - Mic 1 in the usual top-snare spot a few inches off the batter head.
   - Mic 2 (same model) positioned slightly above the shell and a bit further back — not quite side-snare, chosen because it also catches the kick's batter head almost like a front kick mic, plus extra kit ambience.
   - Both run into independent mixer channels, EQ'd separately, then get **summed to a single input** — a hardware pre-sum before the DAW.
   - → [[1 Drums Snare-Clap Track|Drums Snare-Clap Track]] — Zach Scholz, [Recording Old School "Hip-Hop" Drum Tones](https://www.youtube.com/watch?v=R14N3T5AikU)
 - **Push mic input hard into an analog stage for deliberate clipping, kept as intentional lo-fi character, not gain-staged away**
-  - Both snare mics driven hot enough to clip an analog mixer produced "a very distorted snare" that read as a genre-appropriate choice in the context of a full lo-fi drum mix
+  - Both snare mics driven hot enough to clip an analog mixer produced "a very distorted snare" that read as a genre-appropriate choice in the context of a full lo-fi drum mix.
   - The kick got the same treatment (EQ boosted hard around 60 Hz until it clipped) for a deliberately weird low end that "sounds really cool" once blended with the overhead.
   - → [[Saturation and Distortion]], [[SUB Slot]] — Zach Scholz, [Recording Old School "Hip-Hop" Drum Tones](https://www.youtube.com/watch?v=R14N3T5AikU)
 - **When a source can't go through the analog stage (no phantom power for a condenser overhead), emulate the same character in the box instead**
   - Drive a preamp plugin hard on the direct-to-interface overhead to match the vibe of the already-driven kick/snare, rather than letting one mic sound cleaner than the rest of the kit.
   - → [[UAD Neve 1073]] — Zach Scholz, [Recording Old School "Hip-Hop" Drum Tones](https://www.youtube.com/watch?v=R14N3T5AikU)
 - **Budget stereo-pair trick: cheap pencil condensers hung directly from the cable instead of mounted on stands**
-  - Light enough to skip buying stands entirely
+  - Light enough to skip buying stands entirely.
   - Used here as a subtle stereo-widening pair kept very low in the mix (the kit stays mostly mono), with extra top-end attenuation since cheap pencil condensers tend to read bright.
   - → [[Stereo Field]] — Zach Scholz, [Recording Old School "Hip-Hop" Drum Tones](https://www.youtube.com/watch?v=R14N3T5AikU)
 - **Ambience trick: a spare mic in an unrelated adjacent room, processed through an amp sim purely for reverb**
-  - Reads "more natural" for a bigger drum sound than throwing reverb on the drum bus directly
+  - Reads "more natural" for a bigger drum sound than throwing reverb on the drum bus directly.
   - General takeaway — if there's a spare mic during a drum session, throw it somewhere far away and process it separately rather than leaving it unused.
   - → [[Depth and Space]], [[Reverb]] — Zach Scholz, [Recording Old School "Hip-Hop" Drum Tones](https://www.youtube.com/watch?v=R14N3T5AikU)
 - **Snare/hi-hat bleed fix: expansion instead of compression on a bussed snare pair**
@@ -116,14 +116,14 @@ Corrective EQ → kit compression → color → punch restore. The Transient Mas
   - Once separated this way, the snare can take additional distortion for extra lo-fi grit without dragging the hi-hat bleed along with it.
   - → [[1 Drums Snare-Clap Track|Drums Snare-Clap Track]], [[Sidechaining]] — Zach Scholz, [Recording Old School "Hip-Hop" Drum Tones](https://www.youtube.com/watch?v=R14N3T5AikU)
 - **Group saturation IS the drum glue (and drums don't get limited)**
-  - Kick+snare+hats saturated together so hits interact; his control doctrine: saturate/distort drums, limit everything else; alternate section trick: print a "wavy" version of this whole group through filter+phaser+auto-pan performed by hand for verse 2
-  - — Lophiile, [Make Your Drums Slap](https://www.youtube.com/watch?v=v4ZhwlhF5yE) & [Maria Isabel breakdown](https://www.youtube.com/watch?v=RXrF27xqogg)
+  - Kick+snare+hats saturated together so hits interact; his control doctrine: saturate/distort drums, limit everything else; alternate section trick: print a "wavy" version of this whole group through filter+phaser+auto-pan performed by hand for verse 2.
+  - *Source:* Lophiile, [Make Your Drums Slap](https://www.youtube.com/watch?v=v4ZhwlhF5yE) & [Maria Isabel breakdown](https://www.youtube.com/watch?v=RXrF27xqogg)
 - **Scratch-kit chain order: Pultec EQ → Gate → [[Soothe2]] on the GROUP → [[Devil-Loc Deluxe]]**
-  - EQ first on the snare, gate the noise between hits, one Soothe2 resonance pass over the summed kit (not per mic), Devil-Loc for the crush
-  - Then warp the timing and **pitch the drums down** for weight (the sampled-break move on your own kit)
-  - — Kenny Beats, [Cook Up From Scratch](https://youtu.be/l7AjRTXex2U)
+  - EQ first on the snare, gate the noise between hits, one Soothe2 resonance pass over the summed kit (not per mic), Devil-Loc for the crush.
+  - Then warp the timing and **pitch the drums down** for weight (the sampled-break move on your own kit).
+  - *Source:* Kenny Beats, [Cook Up From Scratch](https://youtu.be/l7AjRTXex2U)
 - **Four close mics, NO room mic**
   - U87 overhead placed low at knee height **between snare and floor tom, aimed at the kick, far from the hi-hat** (bright condensers near the hat only add ping; from there one mic hears the whole kit incl. kick) + ribbon over the kick + snare + kick-front.
-  - Rooms are optional, placement isn't
-  - — Kenny Beats, [Drum Recording Process 2023](https://youtu.be/HTbdB6rWHNI)
+  - Rooms are optional, placement isn't.
+  - *Source:* Kenny Beats, [Drum Recording Process 2023](https://youtu.be/HTbdB6rWHNI)
 - **Mechanical bleed control beats gating** — snare mic ~1" above the rim aimed near-straight down, with a crash-guard shield blocking the hat; fix spill at the source, not with plugins — Kenny Beats, [Drum Recording Process 2023](https://youtu.be/HTbdB6rWHNI)

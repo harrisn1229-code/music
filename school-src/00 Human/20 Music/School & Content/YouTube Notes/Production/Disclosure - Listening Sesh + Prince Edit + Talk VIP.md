@@ -27,7 +27,9 @@ briefed: backlog
 ## Techniques
 
 ### The delayed sidechain (the big one)
-- **Three trigger lanes: kick / straight sidechain / DELAYED sidechain** — UAD plugins run outside the computer, and Soothe/Inflator are latent, so a straight sidechain lands out of sync in Logic; he keeps a **delay-compensated duplicate of the sidechain trigger** and feeds latent chains from that. If the pump feels late, the trigger — not the compressor — is the fix. → [[Sidechaining]], [[Latency-Free Tracking]]
+- **Three trigger lanes: kick / straight sidechain / DELAYED sidechain** — UAD plugins run outside the computer, and Soothe/Inflator are latent, so a straight sidechain lands out of sync in Logic
+  - He keeps a **delay-compensated duplicate of the sidechain trigger** and feeds latent chains from that. If the pump feels late, the trigger — not the compressor — is the fix.
+  - → [[Sidechaining]], [[Latency-Free Tracking]]
 
 ### The Prince edit (rescuing a YouTube rip)
 - **Rip-rescue chain: EQ out the digital hiss → [[Soothe2]] → [[Oxford Inflator]] → [[Gem Dopamine]]** (test the highs first — "I don't think any highs really exist in the sample"). → [[Sampling and Sound Selection]], [[RX Voice De-noise]] lane
@@ -38,8 +40,12 @@ briefed: backlog
 
 ### Percussion & width
 - **"Always overdrive your shakers — ALWAYS, big time"** — the distortion "reminds me of how a shaker sounds on a 7-inch record — it just breaks up"; he's permanently chasing that breakup. → [[2 Drums Hats Group|Drums Hats Group]], [[Saturation and Distortion]]
-- **Straight hat under a swung hat, sidechained rhythmically** — a quiet straight hi-hat layered under the swung one adds "a bit of flaming" and fills gaps without sounding busy; works because the afrobeat loop underneath is straight while everything else swings. → [[2 Drums Hats Group|Drums Hats Group]] — Sol State, [In the Studio: Disclosure "Talk VIP" (11 Best Tips from Twitch)](https://www.youtube.com/watch?v=XR38TQ685-A)
-- **Pans drums from the drummer's POV, not the listener's** — hi-hat goes left (not the usual right) because "that's where it is for me when I'm playing"; toms follow the same logic. Panned elements also get turned down since panning already makes them cut through. → [[Width and Stereo]] — Sol State, [In the Studio: Disclosure "Talk VIP" (11 Best Tips from Twitch)](https://www.youtube.com/watch?v=XR38TQ685-A)
+- **Straight hat under a swung hat, sidechained rhythmically** — a quiet straight hi-hat layered under the swung one adds "a bit of flaming" and fills gaps without sounding busy
+  - Works because the afrobeat loop underneath is straight while everything else swings.
+  - → [[2 Drums Hats Group|Drums Hats Group]] — Sol State, [In the Studio: Disclosure "Talk VIP" (11 Best Tips from Twitch)](https://www.youtube.com/watch?v=XR38TQ685-A)
+- **Pans drums from the drummer's POV, not the listener's** — hi-hat goes left (not the usual right) because "that's where it is for me when I'm playing"
+  - Toms follow the same logic. Panned elements also get turned down since panning already makes them cut through.
+  - → [[Width and Stereo]] — Sol State, [In the Studio: Disclosure "Talk VIP" (11 Best Tips from Twitch)](https://www.youtube.com/watch?v=XR38TQ685-A)
 - **Haas-delay panning for aux perc** — cabasa "super left and right" by **delaying one channel ~680 samples**; small amounts = separation, large = the sound splits in two. → [[Width and Stereo]], [[Utility]]
 - **[[Roland TR-8]]-style step sequencing + polyrhythms, then pull it off the grid.** → [[2 Drums Group|Drums Group]]
 

@@ -30,7 +30,7 @@ Live's float engine can't clip internally, so gain staging isn't about digital o
 - **Record vocals within a −18 dB to −3 dB range, chosen by INTENT — not just "hot enough."**
   - Nearer −18 dB gives a cleaner, more transparent signal; nearer −3 dB (via higher preamp gain) captures more preamp coloration/character.
   - Below this range, any digital gain added later amplifies the noise floor along with the signal.
-  - Once recorded, ride CLIP GAIN on specific loud/quiet sections BEFORE reaching for a compressor — an unevened performance hits a compressor harder on its loud moments, making the compression more audible than necessary
+  - Once recorded, ride CLIP GAIN on specific loud/quiet sections BEFORE reaching for a compressor — an unevened performance hits a compressor harder on its loud moments, making the compression more audible than necessary.
   - Manually balancing with clip gain first (using the waveform display) lets the compressor do less work and stay more transparent.
   - → [[Vocal Mic Technique]], [[Compression]] — Sage Audio, [How to Process Vocals Like a Pro](https://www.youtube.com/watch?v=I06KKVnCAVU)
 - **Always start a mix with the drums, regardless of genre or whether the song even has drums.**
@@ -38,14 +38,15 @@ Live's float engine can't clip internally, so gain staging isn't about digital o
   - The same instinct as Mosty's "always start with the bass" habit on [[Bass Design]] (there, because bass is what "moves the song" in reggaeton), each engineer anchoring the build-up on the element their own background makes fastest/easiest to judge.
   - → [[Bass Design]] — Mix with the Masters (Manny Marroquin), [[Mix with the Masters 2012 - Manny Marroquin]]
 - **Mix-bus fader "juggling": push all channel faders up together to find the balance, routinely end up collectively too hot, then select every fader at once on an automated desk and pull them down together, rather than re-balancing tracks individually.**
-  - Nick Launay: "my mixing process is a bit of a juggling thing — push the faders up, play around with them a bit, and very often I will end up with everything being too loud, but on all automated desks we can just select all the faders and bring them all down a bit so it's not overloading the bus." Owned-lane equivalent: select every track's fader in Ableton (or group them) and trim as a block rather than nudging one at a time.
+  - Nick Launay: "my mixing process is a bit of a juggling thing — push the faders up, play around with them a bit, and very often I will end up with everything being too loud, but on all automated desks we can just select all the faders and bring them all down a bit so it's not overloading the bus."
+  - Owned-lane equivalent: select every track's fader in Ableton (or group them) and trim as a block rather than nudging one at a time.
   - → [[Session Templates]] — Mix with the Masters (Nick Launay), [[Mixing Nick Cave & The bad seeds - Nick Launay]]
 - **Do a track's gain trim with the plugin's own input/output control, not the fader — specifically so the fader position stays a reliable visual reference.**
-  - Tom Lord-Alge on a guitar track: "you can see I do a little bit of gain trim — remember, I let the plugin do the work so that my fader doesn't have to, so in case I bump it, I know where it is." A distinct rationale from the usual "unity gain in/out of every device" convention above
+  - Tom Lord-Alge on a guitar track: "you can see I do a little bit of gain trim — remember, I let the plugin do the work so that my fader doesn't have to, so in case I bump it, I know where it is." A distinct rationale from the usual "unity gain in/out of every device" convention above.
   - This is about *which control* absorbs a trim, kept separate on purpose so the fader always tells you at a glance whether it's been bumped.
   - → [[1 Electric Guitar Amp Track|Electric Guitar Amp Track]] — Mix with the Masters (Tom Lord-Alge), [[Bass and Guitar sound with Tom Lord-Alge]]
 - **Drums-first gain structure, verified by exactly where the drum bus hits its compressor — a concrete numeric checkpoint, not a vibe check.**
-  - Route the drum bus through an analog-console-emulation stage into a mastering-style bus compressor and set gain so it **hits the compressor at roughly −1 dB** (a little over/under is fine)
+  - Route the drum bus through an analog-console-emulation stage into a mastering-style bus compressor and set gain so it **hits the compressor at roughly −1 dB** (a little over/under is fine).
   - Since drums are deliberately the loudest element in the record, that reading confirms the whole drum bus is properly gain-staged, which in turn guarantees headroom for everything layered in after.
   - Check the master/2-bus next: sweet spot **−5 to −6 dB** (roughly −5, −4 to −6 acceptable), leaving ~5 dB of headroom before 0 so vocals and instruments can be added without clipping risk.
   - → [[Master Chain]] — Jaycen Joshua (Mix with the Masters), [Mixing Summits with Jaycen Joshua](https://www.youtube.com/watch?v=L6xx7DWKzng)
@@ -57,17 +58,17 @@ Live's float engine can't clip internally, so gain staging isn't about digital o
   - A flat, over-compressed performance defeats both effects simultaneously — the dynamic range has to survive from the performance all the way through the chain, not get flattened before it reaches these gates/thresholds.
   - → [[Saturation and Distortion]], [[Gate]], [[Mk.gee Baritone Guitar Chain]] — loner, [the secrets behind Mk.gee's HYPNOTIC production!?](https://www.youtube.com/watch?v=969p5Q4JSZU)
 - **"Play light, then push it hard" — playing/programming SOFT first for tone, boosting level second, as two separate deliberate moves.**
-  - Mk.gee's own description of his drum sound: "just saturation... play light and then push it hard." A softly-played hit has a genuinely different tone from a hard one, not just lower volume
+  - Mk.gee's own description of his drum sound: "just saturation... play light and then push it hard." A softly-played hit has a genuinely different tone from a hard one, not just lower volume.
   - So play light to get the tone, then boost gain/level afterward to get the punch.
   - Only audible on a velocity-sensitive multi-sampled instrument, since a static one-shot's tone doesn't change with velocity.
   - → [[Kontakt 7]], [[Saturation and Distortion]] — loner, [the secrets behind Mk.gee's HYPNOTIC production!?](https://www.youtube.com/watch?v=969p5Q4JSZU)
 - **Size headroom in dB true peak (dBTP), not RMS — the two answer different questions.**
-  - dBTP accounts for inter-sample peaks (the reconstructed waveform's amplitude *between* digital samples, invisible to a plain sample-peak meter) so it's the accurate read on how much headroom actually exists
+  - dBTP accounts for inter-sample peaks (the reconstructed waveform's amplitude *between* digital samples, invisible to a plain sample-peak meter) so it's the accurate read on how much headroom actually exists.
   - RMS measures average loudness instead, reads much lower than dBTP, and doesn't represent peaking at all — useful for judging dynamic range against the peak, not for sizing headroom.
   - Ties into this note's own VU/peak meter-sandwich convention above: watch both, but size headroom decisions off the peak (true-peak) reading specifically.
   - → [[Mix Handoff]], [[Clipping and Loudness]] — Sage Audio, [What is Headroom for Mastering?](https://www.youtube.com/watch?v=mYtL4V01Unw)
 - **Keep 3–6 dB of headroom while mastering, peaks landing between −3 and −6 dBFS — with the arithmetic reason spelled out, not just the number.**
-  - Worked example: start with only 1 dB of headroom and a saturator/EQ stage that adds 2 dB of gain and the signal clips
+  - Worked example: start with only 1 dB of headroom and a saturator/EQ stage that adds 2 dB of gain and the signal clips.
   - Start with 6 dB of headroom and the same 2 dB gain still leaves 4 dB in hand, room to keep processing without introducing clipping distortion.
   - A wider range than [[Master Chain]]'s own "~5 dB of clip-gain headroom" Session Setup target from a different Sage Audio source — same house habit, stated as a range with the underlying math rather than a single fixed number.
   - → [[Master Chain]] — Sage Audio, [How to Gain Stage Your Master](https://www.youtube.com/watch?v=WW4bnNi4DAA)
@@ -78,11 +79,11 @@ Live's float engine can't clip internally, so gain staging isn't about digital o
   - Rule of thumb: if two sounds already sound good level-wise with zero EQ, adding EQ afterward makes them sound great — skipping straight to EQ before levels are settled undermines the whole pass.
   - → [[EQ]] — Jay Eskar (Sol State), [Get UNSTUCK Using A "Song Theme"](https://www.youtube.com/watch?v=HJSK_EIGNP8)
 - **Plan bus levels by number before mixing, so the master bus lands with predictable headroom.**
-  - A concrete per-bus target set: drum bus ≈ -8 dB, vocals ≈ -8 dB, bass ≈ -10 dB, pads/synths ≈ -10 dB, summing to roughly -6 to -4 dB going into the master compressor/limiter
-  - a numbers-first habit that lets the master input level be predicted before actually mixing into it, instead of pushing buses up "until it feels loud enough."
+  - A concrete per-bus target set: drum bus ≈ -8 dB, vocals ≈ -8 dB, bass ≈ -10 dB, pads/synths ≈ -10 dB, summing to roughly -6 to -4 dB going into the master compressor/limiter.
+  - A numbers-first habit that lets the master input level be predicted before actually mixing into it, instead of pushing buses up "until it feels loud enough."
   - → [[Master Chain]] — Disclosure, [Loudness The SMART Way](https://www.youtube.com/watch?v=xfqCnOYjRNY)
 - **Program every new MIDI part at maximum velocity, then only ever reduce it from there**
-  - a simple session-wide discipline: since a part will only ever get quieter relative to its max, starting at 127 removes the need to track/match previous parts' relative velocities as new ones get added — one less thing to think about across a whole session.
+  - A simple session-wide discipline: since a part will only ever get quieter relative to its max, starting at 127 removes the need to track/match previous parts' relative velocities as new ones get added — one less thing to think about across a whole session.
   - → [[House Music Tutorial in Studio One in 15 Minutes - Weekly Challenge No. 04|House Music Tutorial in Studio One in 15 Minutes]] — Max Konyi, [House Music Tutorial in Studio One in 15 Minutes | Weekly Challenge #04](https://www.youtube.com/watch?v=CIO3Z_a0gaA)
 - **Do the first volume-balance pass at low listening volume, since loud monitoring distorts perceived frequency balance**
   - Turning monitors up changes how the ear perceives balance between elements: something that reads fine loud can be genuinely wrong quiet, and vice versa.
@@ -92,25 +93,25 @@ Live's float engine can't clip internally, so gain staging isn't about digital o
   - Before touching a fader, mentally rank every element in the song by importance (a lead melody/vocal outranks supporting parts), then work outward one element at a time, always checking the newest addition against the single most-important element rather than against the whole mix at once.
   - Pick one instrument as a fixed reference point (drums, here) that the ranking is built around, and re-check every new element against it.
   - A variant of the same "primary element first" idea already documented above, applied with an explicit importance-ranking + fixed-anchor discipline rather than a strict −∞-up rebuild.
-  - — Max Konyi, [Creating a Solid First Mix (Specific Process)](https://www.youtube.com/watch?v=dXBNtKHt2r0)
+  - *Source:* Max Konyi, [Creating a Solid First Mix (Specific Process)](https://www.youtube.com/watch?v=dXBNtKHt2r0)
 - **A track with volume automation ignores fader moves — insert a gain-only device instead of fighting the fader**
   - Moving a track's fader has no lasting effect once that track already carries volume automation: on playback, the automation snaps the level right back to whatever it says, because the automation curve (not the fader position) drives the track's level.
-  - To adjust the overall level of an already-automated track without erasing the automation, insert a gain-only utility device ahead of the fader instead
-  - The Ableton stock equivalent of Studio One's "Mix Tool" is [[Utility]]'s Gain knob
+  - To adjust the overall level of an already-automated track without erasing the automation, insert a gain-only utility device ahead of the fader instead.
+  - The Ableton stock equivalent of Studio One's "Mix Tool" is [[Utility]]'s Gain knob.
   - And use that as the new volume control, leaving the drawn curve untouched underneath it.
   - → [[Automation]], [[Utility]] — Max Konyi, [Creating a Solid First Mix (Specific Process)](https://www.youtube.com/watch?v=dXBNtKHt2r0)
 - **Prep every track before bouncing to a mixdown project — strip what's inessential, keep what defines the sound, extend the render tail**
-  - Before exporting individual audio stems, comb through each track's effects and only leave what's actually integral to the character of the sound (a camel-crusher distortion that gave a congas part its whole identity stayed on; unfinished EQ/reverb and a sidechain compressor still being tuned got turned off so they can be rebuilt properly in the mixdown project instead of getting baked into the audio)
+  - Before exporting individual audio stems, comb through each track's effects and only leave what's actually integral to the character of the sound (a camel-crusher distortion that gave a congas part its whole identity stayed on; unfinished EQ/reverb and a sidechain compressor still being tuned got turned off so they can be rebuilt properly in the mixdown project instead of getting baked into the audio).
   - Also strip unnecessary automation and any unused tracks.
   - For a drum rack, right-click each drum sound and Extract Chains to split it onto its own track — with its own MIDI and any audio effects on that hit — before bouncing, rather than exporting the whole rack as one baked-together drum track.
-  - When exporting, set the render length a little past the end of the track to catch reverb/delay tails, and leave Normalize on even though it wipes out the relative volume balance
+  - When exporting, set the render length a little past the end of the track to catch reverb/delay tails, and leave Normalize on even though it wipes out the relative volume balance.
   - That forces a second, more careful gain-staging pass and surfaces anything you'd buried in the mix.
   - Leave dither off (save it for the final master only) and convert stereo content to mono where appropriate.
-  - Once bounced, drag every file into a blank Live set (hold Cmd/Ctrl so each gets its own track) and organize before touching a single fader: color-code by instrument group, then within each group order the elements top-to-bottom by when they occur in the track
-  - a "downward staircase" layout that makes the next step, rebuilding relative volumes, much faster.
+  - Once bounced, drag every file into a blank Live set (hold Cmd/Ctrl so each gets its own track) and organize before touching a single fader: color-code by instrument group, then within each group order the elements top-to-bottom by when they occur in the track.
+  - A "downward staircase" layout that makes the next step, rebuilding relative volumes, much faster.
   - → [[Committing and Printing]] — You Suck at Producing, [You Suck at Mixing No. 1: Preparing Your Track for a Mixdown](https://www.youtube.com/watch?v=YP1dSPX8doc)
 - **Rebuild relative volumes from silence, working primary-instrument-first and group-by-group — trust ears over eyes**
-  - Select every track and pull all faders to −∞, then bring the most primary element of the whole song up first (usually the kick, ~−12 dB is a safe non-clipping starting point — the exact number doesn't matter much since everything else gets set relative to it, not to an absolute target)
+  - Select every track and pull all faders to −∞, then bring the most primary element of the whole song up first (usually the kick, ~−12 dB is a safe non-clipping starting point — the exact number doesn't matter much since everything else gets set relative to it, not to an absolute target).
   - Within that same instrument group, bring up secondary and tertiary elements next (a second/layered snare, then hi-hats) before moving on to the next group's primary element.
   - While dialing any fader in, look away from the screen and judge purely by what's coming through the speakers, and loop a specific section of the track instead of playing from the top so elements don't drop in and out mid-adjustment.
   - When a problem surfaces (a bass that clearly needs EQ/compression), don't stop to fix it — note it for later and keep moving; this pass is about relative levels only.
@@ -118,21 +119,21 @@ Live's float engine can't clip internally, so gain staging isn't about digital o
 - **Build the mix up from silence, in priority order**
   - Select every track, pull all faders to −∞, then bring elements in one at a time starting with the kick (~−12 dB as a first guess), then the next-most-important (clap), then hi-hats/loops — go by ear for anything without an obvious reference point.
   - Related: exporting stems with Normalize on maximizes each stem's individual level (makes clicks/pops easier to spot) but destroys the mix's relative volumes in the process, so a "bounce to a fresh project" mixdown always means rebuilding levels from scratch on the other side, not carrying them over.
-  - — You Suck at Producing, [You Suck at Mixing: The Ultimate Guide](https://www.youtube.com/watch?v=YSR6P2G5GvY)
+  - *Source:* You Suck at Producing, [You Suck at Mixing: The Ultimate Guide](https://www.youtube.com/watch?v=YSR6P2G5GvY)
 - **Drums own the limiter — turn everything ELSE down**
   - "the number one thing" wrong when drums don't come through: pads/keys/808s too loud.
   - Drums should be the loudest elements hitting the master limiter; everything else sits secondary.
-  - Mix by pulling the rest down, not pushing drums up
-  - — Lophiile, [Make Your Drums Slap](https://www.youtube.com/watch?v=v4ZhwlhF5yE)
+  - Mix by pulling the rest down, not pushing drums up.
+  - *Source:* Lophiile, [Make Your Drums Slap](https://www.youtube.com/watch?v=v4ZhwlhF5yE)
 
 - **Select-all, push to just under the red**
   - Raise every fader together until the master almost clips, then back off: at full level the balance problems announce themselves (snare too loud, hat louder than you thought).
-  - Quiet mixes hide bad balance
-  - — Kenny Beats, [Beat Mix & Creation Process](https://youtu.be/FC__hbvnETY)
+  - Quiet mixes hide bad balance.
+  - *Source:* Kenny Beats, [Beat Mix & Creation Process](https://youtu.be/FC__hbvnETY)
 - **Never send/record over a limited beat**
   - Nothing on the master of a beat you'll track vocals on (or send to artists): a smashed 2-track leaves no room, vocals fight the snare, artists push or pass.
-  - Loudness comes from staging hot early in the chain, not a master limiter
-  - — Kenny Beats, [Vocal Template](https://youtu.be/X_iDENABLmk)
+  - Loudness comes from staging hot early in the chain, not a master limiter.
+  - *Source:* Kenny Beats, [Vocal Template](https://youtu.be/X_iDENABLmk)
 - **Turn OFF the "Analog"/"Lo-Fi" buttons Waves ships enabled** — "it's just noise"; audition-off any character switch a plugin ships on before trusting it — Kenny Beats, [Vocal Template](https://youtu.be/X_iDENABLmk)
 General tips pulled from production breakdowns (via `/music-enrich`), newest-first.
 

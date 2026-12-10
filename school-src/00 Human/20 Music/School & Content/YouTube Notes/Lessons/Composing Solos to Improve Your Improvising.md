@@ -27,7 +27,8 @@ briefed: backlog
 ## What's taught
 
 - **The one-position-through-the-whole-tune method: comp the changes, learn the melody, and map the arpeggios all in the SAME single guitar position before ever composing a solo.**
-  - Explicit reasoning given for staying in one position at each stage: "this is going to help me see the connection between all these chords" and it "forces me to really learn the guitar one position at a time" — positions get tied together later, but each pass through a tune is deliberately confined to one physical spot on the neck.
+  - Explicit reasoning given for staying in one position at each stage: "this is going to help me see the connection between all these chords" and it "forces me to really learn the guitar one position at a time"
+    - Positions get tied together later, but each pass through a tune is deliberately confined to one physical spot on the neck.
   - This applies the [[Arpeggio Shapes for Playing Over Changes]] CAGED-adjacency idea to an entire song-learning workflow (comping AND melody AND arpeggios, not just the arpeggio stage). → [[Arpeggio Shapes for Playing Over Changes]], [[Guitar Positions]]
 - **Phrasing tip when learning a melody: reuse the melody's own rhythm, but substitute different note choices.**
   - Stated as a direct fix for "struggling with phrasing" — playing new pitches in the exact rhythmic pattern of the tune's melody produces phrases that "fit perfectly within the feel of the song," a cheap way to borrow a standard's phrasing without borrowing its actual notes.
@@ -50,7 +51,8 @@ briefed: backlog
   - Stated directly: "the upper structure triad of a C major seven chord is an E minor triad, so these two chords are almost interchangeable in this instance."
   - This is the video's second distinct harmony-analysis move (after the tritone-sub 3-6-2-5) and isn't yet documented on [[Upper Structure Triads from Seventh Chords]] or [[The ii-V-I]] in this specific "borrow a I-chord line to land on iii instead" framing — most of what's already on those pages targets comping/soloing triad extraction from a single chord, not tonic-substitution via the shared upper-structure triad. → [[Upper Structure Triads from Seventh Chords]], [[The ii-V-I]], [[Chord Substitution]]
 - **Chunk 5 (the turnaround/"first ending" of the A section) — a reusable "3-6-2-5-1" vocabulary line dropped in wholesale, then deliberately fragmented: "I could plug in just a piece of it, or I could take it apart and use it different ways."**
-  - Framed as the payoff of building up standard-vocabulary lines over common changes ahead of time: "if you play these types of songs a lot you'll kind of build up some vocabulary you can use" — the same "vocabulary transfers because the same changes recur constantly" logic already documented on [[Arpeggio Shapes for Playing Over Changes]]'s chunk-then-connect section and [[Chord-Tone Soloing]].
+  - Framed as the payoff of building up standard-vocabulary lines over common changes ahead of time: "if you play these types of songs a lot you'll kind of build up some vocabulary you can use"
+    - The same "vocabulary transfers because the same changes recur constantly" logic already documented on [[Arpeggio Shapes for Playing Over Changes]]'s chunk-then-connect section and [[Chord-Tone Soloing]].
   - Practice tip embedded in the demonstration: deliberately practice using only a *fragment* of a memorized line, not just the whole thing verbatim, to build flexibility.
 - **Chunk 6 — targeting a secondary dominant's chord tones on the way to its resolution: Em7 → A7 (V7/ii, a secondary dominant resolving to Dm) → Dm7 → G7.**
   - Explicitly named as a functioning secondary dominant resolving to ii ("that A7 is going to a D minor, it's a secondary dominant chord... a functioning dominant five chord that's resolving"), matching [[Secondary Dominants]]'s V7/ii entry and [[The ii-V-I]]'s "insert a ii-V/secondary dominant wherever you're about to land" device.

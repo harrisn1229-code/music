@@ -31,7 +31,8 @@ Jens Larsen introduces the **Hirajoshi scale** (a Japanese pentatonic, scale deg
 - **The general analysis method, worked in full:**:
   - (1) list the scale's notes across two octaves
   - (2) scan for known triads/structures hiding inside (found here: a C major triad, an E minor triad, a B sus4 triad, and an F♯ diminished-sus♯4 triad — plus the full Cmaj7♯11 arpeggio already noted)
-  - (3) take one found voicing (e.g. a Gmaj7 shell voicing, since G-B-F♯ are all in the scale) and walk it through the scale by moving each voice up to the next scale tone, generating a full progression of usable chords/arpeggios from the single starting shape — the same "walk the shape through the scale" method used throughout this vault's other Jens Larsen chord-voicing content, applied here to an unfamiliar scale rather than a familiar chord type.
+  - (3) take one found voicing (e.g. a Gmaj7 shell voicing, since G-B-F♯ are all in the scale) and walk it through the scale by moving each voice up to the next scale tone, generating a full progression of usable chords/arpeggios from the single starting shape
+    - The same "walk the shape through the scale" method used throughout this vault's other Jens Larsen chord-voicing content, applied here to an unfamiliar scale rather than a familiar chord type.
 - **A "split the scale into two rows, stack a note from each" chord-building method**, mirrored from standard pentatonic-scale chord-building — applied to the Hirajoshi fingering, yields voicings readable as a rootless D7(13), an Am6, or a Cmaj7(♯11) without the 3rd, depending on context.
 
 ## Routed to

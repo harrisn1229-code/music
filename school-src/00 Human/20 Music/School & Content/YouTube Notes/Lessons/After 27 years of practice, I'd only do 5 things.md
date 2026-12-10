@@ -37,7 +37,9 @@ briefed: backlog
 - **Consistent Rhythms drill:** backing track (demoed over a D minor one-chord vamp — D Dorian or D minor pentatonic both fit), pick a subdivision (quarters → eighths → triplets → 16ths), improvise locked to that subdivision the whole time — not scale-running up and down.
 - **"Slowing the rate of change" tool:** when a subdivision is too fast, repeat each note 4× at that rate, then 2×, then 1× (full speed) as a graduated ramp into it.
 - Push tempo over time, staying "on the edge of your ability" — Seriff speeds the backing track up gradually in Ableton Live; any backing-track player works.
-- **Targeted Rhythms drill:** same backing track, still improvising, but restrict yourself to playing on only one specific beat (e.g. only beat 2, or only "3-and" in eighths) and try to make music out of just that hit — cycle target beats/subdivisions. Hard to make musical at first; builds beat recognition and a felt sense of where you are in the groove.
+- **Targeted Rhythms drill:** same backing track, still improvising, but restrict yourself to playing on only one specific beat (e.g. only beat 2, or only "3-and" in eighths) and try to make music out of just that hit
+  - Cycle target beats/subdivisions. Hard to make musical at first
+  - Builds beat recognition and a felt sense of where you are in the groove.
 
 **2. Immersive listening**
 - Find genuinely inspiring playing (classic — Gilmour, Beck, Hendrix — or modern, found on Instagram/YouTube).

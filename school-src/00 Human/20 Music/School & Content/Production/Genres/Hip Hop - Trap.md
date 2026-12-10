@@ -73,17 +73,17 @@ swept: 2026-07-19
 ## From videos
 
 - **Dynamic trap drums**
-  - Swing/off-grid hits, weirder perc, multiple beat-sections (Sicko Mode = 3 beats in one song), pan the aux percussion (kick/snare/808 stay center), drum-drop arrangement (claps out for a section, everything out at bar ends), and multiple bass *sections* (synth-bass "Mike Dean" section vs 808 section)
-    - — Kenny Beats, [Trap Drums More Interesting](https://youtu.be/fo-E8dY81Nw)
+  - Swing/off-grid hits, weirder perc, multiple beat-sections (Sicko Mode = 3 beats in one song), pan the aux percussion (kick/snare/808 stay center), drum-drop arrangement (claps out for a section, everything out at bar ends), and multiple bass *sections* (synth-bass "Mike Dean" section vs 808 section).
+    - *Source:* Kenny Beats, [Trap Drums More Interesting](https://youtu.be/fo-E8dY81Nw)
   - → [[Arrangement and Song Form]]
 - **Artists are the simplicity referee** — Lil Baby reacted at 5–7 sounds; the extra layer matters less than it feels while producing — Kenny Beats, [Trap Drums More Interesting](https://youtu.be/fo-E8dY81Nw)
 - **The melody collage + bass reharm**
-  - Stack ~3 unremarkable airy melodies in one key (high octave / low octave / bell flutter) into a drone texture, then let a hard 808/bassline walking different roots imply the chord changes (Young Chop Chicago blueprint: the 808 line IS the song)
-  - — Kenny Beats, [Beat Mix & Creation Process](https://youtu.be/FC__hbvnETY)
+  - Stack ~3 unremarkable airy melodies in one key (high octave / low octave / bell flutter) into a drone texture, then let a hard 808/bassline walking different roots imply the chord changes (Young Chop Chicago blueprint: the 808 line IS the song).
+  - *Source:* Kenny Beats, [Beat Mix & Creation Process](https://youtu.be/FC__hbvnETY)
 - **No-kick trap is a real option** — an 808 with enough front-end attack carries modern trap alone; audition harder 808 samples before adding kick + sidechain — Kenny Beats, [808 & Kick + Subtractive EQ](https://youtu.be/4iAKvWWlCvY)
 - **A concrete worked example of pillar 4's "half-step motion for menace": a 2–3 note chord voicing where the internal clash IS the whole chord.**
-  - Southside/Future-style dark synth trap: a D♯m triad with its top note pulled a semitone (F♯→F) starts the darkness before any processing
-  - The next chord strips down to JUST the two clashing notes (F/F♯, a semitone apart)
+  - Southside/Future-style dark synth trap: a D♯m triad with its top note pulled a semitone (F♯→F) starts the darkness before any processing.
+  - The next chord strips down to JUST the two clashing notes (F/F♯, a semitone apart).
   - The progression resolves on a borrowed iv chord (G♯m) re-voiced with its top note dropped an octave to stay in range.
   - Full breakdown on [[Chord Progressions]] and [[Southside Dark Synth Trap Chain]].
   - Arrangement-wise: no kick for the hook's first 8 bars, a half-time counter-melody effect toggled off exactly when the kick comes in (both together read as an energy jump), and a verse signaled by bouncing the intro pad to audio and pitching it down an octave rather than writing new material.

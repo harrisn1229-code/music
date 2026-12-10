@@ -28,9 +28,9 @@ swept: 2026-08-11
 
 | Section | Bars | Key center | What happens |
 |---|---|---|---|
-| A1 | 8 | A♭ major → C major | 1-6-2-5-style turnaround, then a G7 pivot resolves UP to C major instead of down to the expected Cm |
+| A1 | 8 | A♭ major → C major | I–VI–ii–V-style turnaround, then a G7 pivot resolves UP to C major instead of down to the expected Cm |
 | A2 | 8 | E♭ major → G major | Same shape as A1, transposed up a step; C7 pivots up to G major |
-| Bridge | 8 | G major → E major | 2-5-1 in G, then a deceptive ii-V that resolves to E major instead of the expected vi (E minor) |
+| Bridge | 8 | G major → E major | ii–V–I in G, then a deceptive ii-V that resolves to E major instead of the expected vi (E minor) |
 | A3 | 12 | E major → A♭ major (stays) | One-bar pivot (E major → C7alt) drops back into F minor/A♭ major; extended +4 bars into a tag/coda ending, no further modulation |
 
 ## Chords
@@ -55,12 +55,17 @@ swept: 2026-08-11
 
 ## Steal this
 
-- **Confirm the key from the ENDING (final cadence + final melody note), never from the opening chord** — the tune opens on what sounds like a tonic-minor (Fm7) but the real key is A♭ major, confirmed only by where it actually resolves. → [[Keys]], [[Cadences]]
+- **Confirm the key from the ENDING (final cadence + final melody note), never from the opening chord**
+  - The tune opens on what sounds like a tonic-minor (Fm7) but the real key is A♭ major, confirmed only by where it actually resolves.
+  - → [[Keys]], [[Cadences]]
 - **"Modulate up a major 3rd" is a reusable, recognizable device** — worth having in the toolkit for both analysis (spot it fast in other tunes) and composition/reharmonization. → [[Modulation (Key Change)]]
 - **When a pivot chord is genuinely ambiguous, pick the reading that puts the surprise at the resolution, not at the dominant** — an altered dominant already signals "modulating," so save the "aha" for the landing chord. → [[Modulation (Key Change)]]
 - **A single altered chord tone can flip a stable tonic triad into a functioning altered dominant for a fast one-bar key exit** (E major → lower the 5th → functions as C7alt → resolves to F minor). → [[Chord Substitution]] § *Tritone substitution*
 - **The ♭3°/♯4° diminished before a final ii-V is a recurring, teachable device, not a one-off** — same chord/melody-note relationship also appears in "Stella by Starlight" and "I Remember You." → [[Diminished Chords]]
-- **Bare triad voicings (not extended chords) can be a deliberate ambiguity tool** — Kern's own coda opens in plain triads specifically so the F-minor/A♭-major ambiguity survives a couple of bars before resolving; voicing the tonic minor as a m6 chord (the "normal" jazz habit) would kill that ambiguity outright. → [[Chord Voicings]]
+- **Bare triad voicings (not extended chords) can be a deliberate ambiguity tool**
+  - Kern's own coda opens in plain triads specifically so the F-minor/A♭-major ambiguity survives a couple of bars before resolving
+  - Voicing the tonic minor as a m6 chord (the "normal" jazz habit) would kill that ambiguity outright.
+  - → [[Chord Voicings]]
 
 ## Why I like it
 

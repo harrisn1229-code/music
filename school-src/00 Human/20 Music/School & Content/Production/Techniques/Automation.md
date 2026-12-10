@@ -37,19 +37,19 @@ swept: 2026-07-19
   - A useful counterweight when a chain feels over-compressed but still uneven — automate the level instead of reaching for more gain reduction.
   - → [[Compression Staging]] — Mix with the Masters (Andy Wallace), [[Mix with the Masters 2011 - Andy Wallace]]
 - **Gain-automate a single quiet ad-lib moment up by a large, specific amount to make it pop, instead of re-recording it louder.**
-  - A naturally quiet laugh Billie Eilish did on a verse take was a keeper performance, just too soft
+  - A naturally quiet laugh Billie Eilish did on a verse take was a keeper performance, just too soft.
   - The fix wasn't a louder retake, it was riding the gain up **+27 dB** on that one moment so it would "pop out in the mix." A concretely-quantified example of item 5 above (single-word/single-moment events) applied to an ad-lib rather than a lyric word.
   - → [[Vocal Stacks and Ad-libs]], [[Billie Eilish Vocal Chain]], [[Gain Staging]] — Mix with the Masters (Finneas), [[Vocal production for Billie Eilish by Finneas]]
 - **Automate a mixer channel's pan knob left-to-right, timed exactly to a section transition, on a reversed/pitched-down/time-stretched element used as the bridge into the hook.**
   - Right-click the pan knob → create automation clip, then draw the pan starting hard left and arriving hard right exactly as the beat drops into the hook — a physically-panned transition element rather than a static-panned one.
   - → [[Modulation]], [[Width and Stereo]] — loner, [how to make hard drill beats with synths from scratch (headie one, drake etc.)](https://www.youtube.com/watch?v=rcJ-j6X9bAU)
 - **Automate a master-bus half-time effect with a deliberate fade-back-out "slope," rather than a hard on/off toggle, immediately before dropping every drum out for a final big hook.**
-  - For an outro breakdown, the master half-time device's automation is drawn to ramp in, hold, then ramp back OUT on a slope (not snap off)
+  - For an outro breakdown, the master half-time device's automation is drawn to ramp in, hold, then ramp back OUT on a slope (not snap off).
   - And that fade-out lands right where the drums cut entirely for one bar before the final hook hits at full energy.
   - A shaped, gradual automation curve on a whole-mix effect, paired with a hard drum-drop, reads as a more deliberate breakdown than either move alone.
   - → [[Arrangement and Song Form]] — loner, [how to make hard drill beats with synths from scratch (headie one, drake etc.)](https://www.youtube.com/watch?v=rcJ-j6X9bAU)
 - **Two half-time moves in one build, both applied by EAR after hearing the layer in context, not planned in advance.**
-  - A fully-processed reversed/chopped guitar layer gets a half-time device as its final stage, turning it into an ambient, near-vocal-sounding texture
+  - A fully-processed reversed/chopped guitar layer gets a half-time device as its final stage, turning it into an ambient, near-vocal-sounding texture.
   - Separately, a flute layer written earlier is half-timed late in the build specifically because it read "a little bit too present" once the full arrangement was audible — a mix-balance correction, not a creative decision made when the part was written.
   - → [[1 Electric Guitar DI Track]], [[Sound Selection Guide]] — loner, [making a soulful afrobeats beat for rema & wizkid from scratch (use voice notes to start ideas!?)](https://www.youtube.com/watch?v=e-KvnLXHAy4)
 - **Automate an unidentified half-time device's on/off state on a vocal chop to mark the pre-hook/hook boundary — fully engaged for a 4-bar pre-hook, partially disengaged for the hook, with the energy lift from that single toggle doing the section-contrast work.**
@@ -59,34 +59,34 @@ swept: 2026-07-19
   - Built in the final two minutes of a 10-minute speed-challenge beat, after the raw idea was already done — structure is treated as a separate pass from idea generation, not something the timer window itself needs to cover.
   - → [[Arrangement and Song Form]] — loner, [i made a crazy beat for futures next album in 10 minutes!? (insane reversed melody)](https://www.youtube.com/watch?v=A65eldijUX4)
 - **Automate a half-time device to engage only in the second half of a loop**
-  - , rather than running it constantly across the whole bar — an arrangement-level automation move so the texture shift itself becomes a build/contrast device within a single repeating loop, not just a section-to-section on/off switch.
+  - Rather than running it constantly across the whole bar — an arrangement-level automation move so the texture shift itself becomes a build/contrast device within a single repeating loop, not just a section-to-section on/off switch.
   - Recreating Dez Wright's *Wants and Needs* (Drake) sample, on a pluck wash-out chain (spring reverb → Portal → half-time → EQ).
   - → [[Portal]], [[Ghz DC19 3]] — loner, [dez wright's synth secrets will elevate your melodies!?](https://www.youtube.com/watch?v=_8vOz54DTiY)
 - **Automate halftime engagement so it switches on for the drop and off for the intro, instead of committing the whole beat to one feel.**
-  - A halftime treatment applied to a reversed/time-stretched R&B chord chop is automated on/off rather than baked in for the whole track
+  - A halftime treatment applied to a reversed/time-stretched R&B chord chop is automated on/off rather than baked in for the whole track.
   - Off (or different) in the intro, engaged specifically "when it drops," so the same chop reads as two different rhythmic feels across the arrangement.
   - Paired in the same beat with an automated EQ high-cut that darkens the intro and clears when the drums enter, purely to separate the intro from the drop section.
   - → [[EQ]] — loner, [these sampling secrets will instantly elevate your beats!?](https://www.youtube.com/watch?v=_97dAWKhLv0)
 - **Automate a synth's attack time per-chord for stab-length variety, without touching notes or voicing.**
-  - Jake One's *A Man* (Travis Scott)-style bright, unorthodox synth part: a chord progression is put down first, then attack time is automated across it so some chords play as short, percussive stabs and others sustain longer
-  - a rhythmic/textural variation move on a single automation lane, reusable on any synth.
+  - Jake One's *A Man* (Travis Scott)-style bright, unorthodox synth part: a chord progression is put down first, then attack time is automated across it so some chords play as short, percussive stabs and others sustain longer.
+  - A rhythmic/textural variation move on a single automation lane, reusable on any synth.
   - → [[Melody Writing]], [[Oberheim OB-Xa]] — loner, [the secret samplemaker behind Southside's best beats!?](https://www.youtube.com/watch?v=WLOHe9CJChY)
 - **Automate tempo through a mid-track speed-up, leaving the last chord ringing across the change instead of cutting it.**
   - *UTOPIA*'s MY EYES → TELEKINESIS-style switch-up automates tempo from 120 to 155 BPM, with the final chord of the slower section left sustaining through the transition rather than a hard cut at the tempo change — the ringing chord is what bridges the two beats.
   - → [[Arrangement and Song Form]] — loner, [the secrets behind Travis Scott's 'UTOPIA' production!?](https://www.youtube.com/watch?v=9vHZnAAegfw)
 - **Automate an arpeggiator on/off together with attack and filter-cutoff to morph a pad into an arp'd version of the SAME patch, instead of writing a new part.**
-  - For a new section entering a bar early (a choir, in the source), rather than reaching for a fresh synth sound, the existing pad patch is turned into an up-arp by automating three things together: the **arpeggiator's on/off state**, the **attack** time, and the **filter cutoff frequency**
+  - For a new section entering a bar early (a choir, in the source), rather than reaching for a fresh synth sound, the existing pad patch is turned into an up-arp by automating three things together: the **arpeggiator's on/off state**, the **attack** time, and the **filter cutoff frequency**.
   - The same underlying patch reads as a totally different element ("it went from pad to up[arp]") purely through automation, not a new device.
   - Stated reasoning: reusing one sound in a different form gives a track more cohesion than introducing a competing new sound at the same structural moment — attributed to a James Blake move on "Radio Silence."
   - → [[Arrangement and Song Form]], [[1 Synth Bed Track]] — loner, [James Blake's production tricks are GAMECHANGING!?](https://www.youtube.com/watch?v=9FX7p23hSlc)
 - **Copy a drawn automation curve onto a second, different parameter for correlated movement**
-  - Rather than drawing each parameter's automation separately, copy one already-drawn curve (e.g. [[Arpeggiator]]'s Rate automation) and paste it directly onto a second parameter's automation lane (e.g. a filter's cutoff), then reshape the pasted curve to taste on its new target
+  - Rather than drawing each parameter's automation separately, copy one already-drawn curve (e.g. [[Arpeggiator]]'s Rate automation) and paste it directly onto a second parameter's automation lane (e.g. a filter's cutoff), then reshape the pasted curve to taste on its new target.
   - Reuses one performed/drawn shape to drive two aspects of a sound in correlated motion.
   - Demoed on a kick-sample instrument: the Rate curve pasted onto a resonant high-pass filter's cutoff, combined with pitching the sample up and tightening its amplitude envelope, for a tighter "clicky" sound.
   - → [[Arpeggiator]], [[Kick Design]], [[Rhythm and Groove]] — asd, [EXPONENTIAL RHYTHMS \[1/5\] Free Rate Arpeggiator](https://www.youtube.com/watch?v=WXzDesXWA3I)
 - **A "last tweaked" shortcut to grab any VST-internal knob for automation fast, then use it to build a bridge into a hook by slowly reopening a filtered EQ band.**
   - Workflow: click the target knob inside a plugin, then open the host's "last tweaked"/last-touched control list — that exact parameter is now available to drop into an automation clip without hunting through the plugin's full parameter list.
-  - Applied on a house-chord bridge/pre-hook: an EQ band had been heavily filtering out high end earlier in the chain (a chords/piano part run through reverb → EQ → delay → compression)
+  - Applied on a house-chord bridge/pre-hook: an EQ band had been heavily filtering out high end earlier in the chain (a chords/piano part run through reverb → EQ → delay → compression).
   - Automating that same EQ band's frequency to slowly climb back up across the bridge gradually reintroduces the high end, building tension straight into the hook.
   - → [[EQ]], [[Arrangement and Song Form]], [[House - EDM|House / EDM]] — loner, [how to make authentic house beats for drake's 'honestly, nevermind'!?](https://www.youtube.com/watch?v=E63Q8-gXoMU)
 - **Automate mastering-stage saturation/upward-processing amount and limiter Enhance up during choruses, or just the last chorus, for a differentiated, more engaging ending.**
@@ -94,87 +94,87 @@ swept: 2026-07-19
   - Distinct from this note's existing chorus-lift entries (which target sends/width/level on the mix side): this automates the *mastering-bus* processors themselves, specifically increasing [[Oxford Inflator]]-style upward processing and a limiter's Enhance-type feature.
   - → [[Master Chain]], [[Oxford Inflator]] — Sage Audio, [How to Make a Mastering Chain](https://www.youtube.com/watch?v=WNkkwWh7DJg)
 - **Two reverb automation moves: pre-delay up for verse intelligibility, RT60/decay to max then snapped back down for a creative swell.**
-  - A reverb plugin's automatable parameters aren't limited to send level — increasing pre-delay during a verse keeps a vocal more intelligible without changing the reverb's character
+  - A reverb plugin's automatable parameters aren't limited to send level — increasing pre-delay during a verse keeps a vocal more intelligible without changing the reverb's character.
   - Separately, pushing RT60/decay to its maximum value then quickly dropping it back down is a fast creative-swell move, distinct from a static Wet/Decay ramp.
   - → [[Reverb]] (Ableton), [[Reverb]] (effect) — Sage Audio, [Reverb Masterclass](https://www.youtube.com/watch?v=9G1ME30K2ro)
 - **Automate compressor Attack time as a live performance move, not just a static setting.**
   - Riding attack up and down through a vocal phrase lets specific words/accents punch through with extra transient at chosen moments — functions like a performed dynamics move rather than a "set once" parameter.
-  - Paired technique: **automate vocal volume inversely against a filter cutoff automation**
-  - Turn the vocal up (~3 dB) as a cutoff closes down, and back off slightly as it opens
+  - Paired technique: **automate vocal volume inversely against a filter cutoff automation**.
+  - Turn the vocal up (~3 dB) as a cutoff closes down, and back off slightly as it opens.
   - To hold the vocal's perceived presence roughly constant through a filter sweep instead of letting it seem to recede as the cutoff closes.
   - → [[Compression]] — Disclosure, [10 Dance-Vocal Tricks](https://www.youtube.com/watch?v=CWmIqmSzhE8)
 - **Rescue a buried, forgotten background element by automating its filter open over time instead of muting/deleting it**
   - Noticing a layer "you can't really hear" late in a session, the fix demonstrated is to let its filter cutoff open gradually across the section so it emerges into audibility on its own arc, rather than either cutting it entirely or leaving it stuck buried.
   - → [[Arrangement and Song Form]] — Max Konyi, [How to Make Dubstep in Studio One with Stock Instruments | Weekly Challenge #10](https://www.youtube.com/watch?v=sD3mE-siI5M)
 - **Automate an EQ band directly for a moving notch/wah character on a sound-design pass**
-  - , rather than adding a separate filter device — once a base tone is decent, automating the EQ itself layers in movement before the sound gets bounced and processed further.
+  - Rather than adding a separate filter device — once a base tone is decent, automating the EQ itself layers in movement before the sound gets bounced and processed further.
   - → [[EQ]] — Max Konyi, [How to Make Dubstep in Studio One with Stock Instruments | Weekly Challenge #10](https://www.youtube.com/watch?v=sD3mE-siI5M)
 - **Automation silently overrides manual fader/knob moves — edit the automation, or insert a device underneath it, rather than fighting the parameter it's already driving**
   - Once a parameter (fader volume, pan) carries drawn automation, touching that same control by hand during playback has no lasting effect: the automation snaps the value right back to whatever the curve says the instant playback continues.
-  - To make a lasting change to an already-automated parameter, either edit the automation curve itself, or
-  - When the goal is an overall level/position shift rather than reshaping the automated move
+  - To make a lasting change to an already-automated parameter, either edit the automation curve itself, or.
+  - When the goal is an overall level/position shift rather than reshaping the automated move.
   - Insert a *second*, un-automated device ahead of it (e.g. a [[Utility]] Gain knob standing in for the fader) so the new control sits underneath the automated one instead of competing with it.
   - A basic but easy-to-forget craft rule worth stating plainly since it silently wastes time otherwise.
   - → [[Gain Staging]], [[Width and Stereo]], [[Utility]] — Max Konyi, [Creating a Solid First Mix (Specific Process)](https://www.youtube.com/watch?v=dXBNtKHt2r0)
 - **Live-record a macro sweep timed to the groove, then clean it up with Simplify Envelope + manual point nudges**
-  - Rather than hand-drawing a filter/macro automation curve, play the bass part on a controller while manually turning the mapped macro knob in time with the drum groove during a live recording pass
+  - Rather than hand-drawing a filter/macro automation curve, play the bass part on a controller while manually turning the mapped macro knob in time with the drum groove during a live recording pass.
   - Captures a genuinely musical, human-timed movement a drawn curve would take much longer to fake.
   - Afterward, select the recorded automation region and run **Simplify Envelope** to reduce the noisy, over-dense breakpoints a live take generates down to a clean, editable curve, then nudge individual points left/right by small amounts to fix any timing that lands just off the groove.
   - → [[Randomized Rack Design]] — You Suck at Producing, [How to make (and PERFORM) a Neurobass](https://www.youtube.com/watch?v=5RNBLgC455s)
 - **A filter cutoff automated open across an ENTIRE arrangement section (bars, not beats), then fully bypassed at the payoff moment — "training wheels come off"**
-  - Rather than a quick sweep, drag a filter's cutoff automation as one long, slowly-rising ramp spanning a whole intro/build section, so the sound gradually opens/brightens over dozens of bars as the arrangement develops
+  - Rather than a quick sweep, drag a filter's cutoff automation as one long, slowly-rising ramp spanning a whole intro/build section, so the sound gradually opens/brightens over dozens of bars as the arrangement develops.
   - Reshape WHEN the opening accelerates by dragging individual breakpoints earlier/later along that same ramp rather than adding new points.
   - At the actual structural payoff (a drop, a key arrival), turn the filter off entirely instead of just automating it fully open — the clean removal of the device reads as a more complete release than an automated value reaching its max.
   - → [[Arrangement and Song Form]] — You Suck at Producing, [Part 2 of my video with Ableton!](https://www.youtube.com/watch?v=OKa4Pu5SftI)
 - **Slow Utility-Gain fade-in to introduce a new layer over dozens of bars, instead of an abrupt mute-toggle entrance**
-  - For a layer that should feel like it gradually "arrives" rather than suddenly switches on, automate a Utility's Gain knob from silence up to full level across a long span (matched to where the new layer should be fully present) rather than just unmuting the clip at that bar
+  - For a layer that should feel like it gradually "arrives" rather than suddenly switches on, automate a Utility's Gain knob from silence up to full level across a long span (matched to where the new layer should be fully present) rather than just unmuting the clip at that bar.
   - Reads as an organic introduction instead of a hard cut-in, and multiple such layers can be staggered to start their fades at different points for a layered gradual build.
   - → [[Layering and Stacking]] — You Suck at Producing, [Part 2 of my video with Ableton!](https://www.youtube.com/watch?v=OKa4Pu5SftI)
 - **The gray-dot override + orange "back to automation" button**
-  - Nudging an automated parameter outside of deliberately editing its automation makes the current breakpoint turn gray, Ableton's way of flagging the live value has strayed from what's written
+  - Nudging an automated parameter outside of deliberately editing its automation makes the current breakpoint turn gray, Ableton's way of flagging the live value has strayed from what's written.
   - Clicking the small orange arrow that appears above the device/track snaps the parameter back to the automated value without manually re-matching it by ear.
-  - Basics for reference: automation lanes only exist in Arrangement View (not Session View)
-  - Turning a knob while the transport plays records that motion as an automation curve with no separate "record" step
+  - Basics for reference: automation lanes only exist in Arrangement View (not Session View).
+  - Turning a knob while the transport plays records that motion as an automation curve with no separate "record" step.
   - The pink line on an automated track mirrors the parameter's value over time — click it to drop a breakpoint, drag a second one up/down to draw a ramp between them.
   - → [[Auto Filter]] — You Suck at Producing, [How To Use Automation](https://www.youtube.com/watch?v=ZFXrs2-s_YI)
 - **FL's Sequence articulator generates non-obvious automation-curve placements automatically**
-  - Create a quick automation clip on a parameter, then run its Articulator tools' Sequence function instead of hand-drawing every curve variant
+  - Create a quick automation clip on a parameter, then run its Articulator tools' Sequence function instead of hand-drawing every curve variant.
   - Works on volume, filter cutoff, and EQ bands alike (called out as "really cool on synths" for filter/EQ), and can include swing on the sequenced result.
   - Standard structural payoff move worth stacking with it: cut the bass on the master/bass bus just before the chorus, then restore it at the drop for extra impact.
   - → [[Rhythm and Groove]] — Synthet, [one click creative automations!](https://www.youtube.com/watch?v=kkGGj98D5Pc)
 - **Live 12: automate a knob while it's being modulated, stack multiple modulations with polarity control**
-  - Ableton's modulation-mapping system was updated so a parameter already being modulated (LFO, envelope follower, etc.) can still be automated on top rather than the automation being locked out
+  - Ableton's modulation-mapping system was updated so a parameter already being modulated (LFO, envelope follower, etc.) can still be automated on top rather than the automation being locked out.
   - Multiple modulation sources can drive the same parameter at once, each with its own polarity, and a "Remote" option reverts to the older fully-overriding behavior when that's what's wanted instead.
-  - — dnksaus, [Live 12 has more features than you think...](https://www.youtube.com/watch?v=TwkIhzIqho8)
+  - *Source:* dnksaus, [Live 12 has more features than you think...](https://www.youtube.com/watch?v=TwkIhzIqho8)
 - **Option-drag exponential curves for a reverb "wash-in," and automate Size for a repitching tail**
-  - Automating a reverb's Wet (and Decay) as a straight ramp reads mechanical
+  - Automating a reverb's Wet (and Decay) as a straight ramp reads mechanical.
   - Holding Option while dragging the automation curve bends it exponential instead, so the wash builds slowly then blooms — a more natural swell into a texture layer.
   - Automating **Size** while the reverb is ringing produces a cool repitching-tail side effect, useful as its own texture move on a boring intro.
   - → [[Reverb]] — dnksaus, [Expressive Chords Trick - Live 12.2](https://www.youtube.com/watch?v=lEUkcbhdDqo)
 - **Record a randomized MIDI performance to a new track to lock in a keeper**
-  - Once a generative/randomized rack (Random Generator-driven pitch wander, arp, chord articulation, etc.) produces a take worth keeping, route its output MIDI to a new MIDI track and record it
+  - Once a generative/randomized rack (Random Generator-driven pitch wander, arp, chord articulation, etc.) produces a take worth keeping, route its output MIDI to a new MIDI track and record it.
   - Freezing that one random pass into fixed, repeatable MIDI without needing the randomizing devices (Expression Control, Random Generator) live in the chain anymore.
   - The recorded-performance counterpart to [[Randomized Rack Design]]'s generative racks.
   - → [[Randomized Rack Design]] — dnksaus, [Expressive Chords Trick - Live 12.2](https://www.youtube.com/watch?v=lEUkcbhdDqo)
 - **Automate WHICH impulse response a convolution reverb loads to follow the chord progression**
-  - Bounce each chord of a progression to a short clip, load one into each chain of a racked, duplicated [[Hybrid Reverb]] (Convolution mode) on a percussion loop, distribute the chain-select ranges equally, map that bar to a macro, then automate the macro so the right chord's bounce is loaded as the impulse response at the right time
+  - Bounce each chord of a progression to a short clip, load one into each chain of a racked, duplicated [[Hybrid Reverb]] (Convolution mode) on a percussion loop, distribute the chain-select ranges equally, map that bar to a macro, then automate the macro so the right chord's bounce is loaded as the impulse response at the right time.
   - An authored (not random) macro automation that makes a texture's *timbre* track the harmony.
   - → [[Hybrid Reverb]], [[Randomized Rack Design]] (same distribute-ranges-equally/macro mechanism, applied deterministically here rather than randomly) — dnksaus, [reverb can be POWERFUL](https://www.youtube.com/watch?v=Gi_y81NmoGg)
 - **Automate a synth's Global Time knob for a unified tension riser**
-  - Rather than automating individual envelope/LFO rates separately, automate the single Global Time knob (present on [[Wavetable]], [[Sampler]], [[Operator]], [[Envelope MIDI]], [[Serum 2]]) from 0 to 100 across a long build (16+ bars) on a chord/pad patch
-  - Every envelope and LFO in the patch stretches together, reading as one unified "everything winding up" build
+  - Rather than automating individual envelope/LFO rates separately, automate the single Global Time knob (present on [[Wavetable]], [[Sampler]], [[Operator]], [[Envelope MIDI]], [[Serum 2]]) from 0 to 100 across a long build (16+ bars) on a chord/pad patch.
+  - Every envelope and LFO in the patch stretches together, reading as one unified "everything winding up" build.
   - Snap it back down with Sustain at the drop.
   - → [[Wavetable]] — dnksaus, [the best knob in ableton's stock plugins](https://www.youtube.com/watch?v=dcP02dHWgu4)
 - **Globally scale an automation curve via its pin markers**
-  - Select an entire automation lane and drag the small "pin" markers at the edges of the selection up/down to rescale the whole curve's range at once (and slope them for a tilt), instead of redrawing or multiplying every breakpoint individually
-  - — dnksaus, [the best knob in ableton's stock plugins](https://www.youtube.com/watch?v=dcP02dHWgu4)
+  - Select an entire automation lane and drag the small "pin" markers at the edges of the selection up/down to rescale the whole curve's range at once (and slope them for a tilt), instead of redrawing or multiplying every breakpoint individually.
+  - *Source:* dnksaus, [the best knob in ableton's stock plugins](https://www.youtube.com/watch?v=dcP02dHWgu4)
 - **Perform the filter, don't preset it** — for wavy sections he refuses FilterFreak-style pattern presets: "I like to just do it myself" — record the knob moves live in Ableton, print the performance; the imperfect timing IS the vibe — Lophiile, [Maria Isabel breakdown](https://www.youtube.com/watch?v=RXrF27xqogg)
 - **Build combo-macros and automate ONE lane** — a Massive macro that opens the filter AND raises reverb together turns a simple line into an expressive bridge with a single automation lane — Lophiile, [Paradise breakdown](https://www.youtube.com/watch?v=L968H6x2sBY)
 - **Automate the delay tail's space** — reverb wet rising as a delay tail decays = designed echoes instead of stock ones — Lophiile, [Alina Baraz breakdown](https://www.youtube.com/watch?v=mdfdbKBmY_A)
 - **Two-drop demo structure for fresh-ears choice**
-  - In a demo, make drop 1 = everything + chords but *minimal drums*, and drop 2 = *all drums* but just bass
-  - Keep both so tomorrow you have two arrangement options in one file to pick from. → arrangement
-  - — Disclosure, [Making 129bpm](https://youtu.be/rTZgRtzWeak)
+  - In a demo, make drop 1 = everything + chords but *minimal drums*, and drop 2 = *all drums* but just bass.
+  - Keep both so tomorrow you have two arrangement options in one file to pick from. → arrangement.
+  - *Source:* Disclosure, [Making 129bpm](https://youtu.be/rTZgRtzWeak)
 - **"Establish the rhythm, then go wrong, then come back."**
   - For glitchy/unpredictable moments (stutters, off-grid stabs): lock the groove first, break it (ghost notes at lower velocity + slightly late, or a remix-effects plugin on the bus), then resolve — and print a ton of takes, committing favorites to audio.
   - Don't commit to the wonky version early.
@@ -196,6 +196,6 @@ swept: 2026-07-19
   - → [[3 FX Bus|Sends & FX]] — Disclosure, [Never Enough](https://youtu.be/lGopQwQo9Ag)
 - **Layer many small automated risers instead of one Splice riser** — a ring-shifter build + a delay build + a filtered-reverb build + drifting tambourines, all cresting together, equal a riser and feel handmade. — Disclosure, [Never Enough](https://youtu.be/lGopQwQo9Ag)
 - **Automate the master pitch downward through a buildup so every instrument detunes together, creating a rising-tension "wind up" before the drop.**
-  - Rather than a filter sweep or riser sample, the entire mix's master pitch is automated to detune progressively through the buildup
+  - Rather than a filter sweep or riser sample, the entire mix's master pitch is automated to detune progressively through the buildup.
   - A/B'd against the same buildup with the automation removed, the plain version noticeably fails to build the same anticipation for the drop.
   - → [[Arrangement and Song Form]] — Laxcity (Sol State), [Laxcity Breaks Down "Focus" (19 GREAT Music Production Tips) [part 1]](https://www.youtube.com/watch?v=NseRLW5SN3I)

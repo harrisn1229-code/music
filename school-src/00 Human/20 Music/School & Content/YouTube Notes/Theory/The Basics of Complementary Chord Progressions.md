@@ -28,7 +28,8 @@ briefed: backlog
 - **Withhold the tonic from a section to make its eventual arrival land harder.**
   - Worked example: a 4-chord verse in C major that never touches the I chord (F–Dm–Em–G), followed by a 2-chord chorus that does (C–F) — because the ear tracks where "home" is, hitting C for the first time at the chorus reads as an arrival/payoff.
   - Not a rule to apply every time, but a deliberate lever: decide per section whether landing on (or avoiding) the tonic serves the feeling you want. → [[Keys]], [[Chord Progressions]]
-- **Every chord within a key has its own distinct "feel" relative to the tonic, even chords that share the same quality.** E minor, D minor and A minor are all minor chords in the key of C, but each feels different against the C tonic because of *which* scale degree it sits on — worth consciously auditioning alternatives from the same key rather than defaulting to the first minor chord that comes to mind.
+- **Every chord within a key has its own distinct "feel" relative to the tonic, even chords that share the same quality.** E minor, D minor and A minor are all minor chords in the key of C, but each feels different against the C tonic because of *which* scale degree it sits on
+  - Worth consciously auditioning alternatives from the same key rather than defaulting to the first minor chord that comes to mind.
 - **Deciding whether adjacent sections should repeat or avoid the same ending/starting chord is also a deliberate choice** — ending a section on the tonic and starting the next section on it too (for continuity) is just as valid as deliberately avoiding a repeat (for freshness); the point is to make the choice on purpose and evaluate whether you like the result, not to follow a rule.
 
 ## Routed to

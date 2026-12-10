@@ -53,7 +53,8 @@ briefed: backlog
 - **Chromatic connector via the blues note.** The same quartal shape, built off the ♭5/blues note of the pentatonic scale, works as a passing/connecting voicing between the diatonic pentatonic-harmonized shapes.
 - **General-purpose version: quartal shapes over any chord type.** Map quartal shapes off the scale a given chord actually belongs to (e.g. quartal shapes over a G7 pull from the C major scale) — same reharmonization approach as the minor-chord case, generalized.
 - **One quartal shape, eight different tertian chord identities depending purely on assumed root.**
-  - A single fixed 3-note quartal shape reads as: minor 11 (bottom note as root) → ♭ major 7♯11 → sus4 → 6/9 → major 13 → 7sus4 (or minor 11) → sus2 → 6/9 (register up) as the assumed root moves up through the shape's other notes — the physical grip never changes, only which note the ear treats as the root.
+  - A single fixed 3-note quartal shape reads as: minor 11 (bottom note as root) → ♭ major 7♯11 → sus4 → 6/9 → major 13 → 7sus4 (or minor 11) → sus2 → 6/9 (register up) as the assumed root moves up through the shape's other notes
+    - The physical grip never changes, only which note the ear treats as the root.
   - A direct crossover with the "one shape, many chord identities" rootless-voicing principle.
   - Stringing several of these root-reinterpretations together reads as a coherent, ambiguous chord progression — exactly the non-committal quality that makes quartal shapes suit modal contexts. → [[Quartal Chord Voicings]], [[Chord Voicings]]
 - **Two inversions of a quartal pentatonic shape, each producing a genuinely new usable color from identical notes.**

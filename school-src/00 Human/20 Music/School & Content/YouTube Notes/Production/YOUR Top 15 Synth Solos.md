@@ -23,7 +23,8 @@ Audience-submitted follow-up to the channel's Top 10 Synth Solos video — a fur
 
 ## Techniques
 
-- **A volume pedal used extensively through a solo (Joe Zawinul), specifically into delay/reverb, called out as "a really underrated tool" for expression** — the same guitarist-borrowed technique already logged from [[5 Mistakes People Make With Synths]] and [[TOP 10 SYNTH SOLOS THAT BLEW ME AWAY]]; a third independent citation of the same move, reinforcing it as a real recurring practice rather than a one-off.
+- **A volume pedal used extensively through a solo (Joe Zawinul), specifically into delay/reverb, called out as "a really underrated tool" for expression** — the same guitarist-borrowed technique already logged from [[5 Mistakes People Make With Synths]] and [[TOP 10 SYNTH SOLOS THAT BLEW ME AWAY]]
+  - A third independent citation of the same move, reinforcing it as a real recurring practice rather than a one-off.
 - **Named gear/genre pairing: OB-Xa + Minimoog is credited as a defining source of the "Minneapolis sound"** (Prince, via keyboardist Dr. Fink) — a raw, funky synth character that departed from a purely R&B palette; a concrete genre-to-gear reference point for anyone chasing that era's texture.
 - **Reference-listening list, not settings**: Keith Emerson (ELP, "Lucky Man" — an early, largely improvised rock synth solo kept in the final mix); Cory Henry (*Lingus*, gospel-influenced technique); Dr. Fink on Prince's "Head"; Joe Zawinul (Weather Report) plus the remaining submissions in the video.
 

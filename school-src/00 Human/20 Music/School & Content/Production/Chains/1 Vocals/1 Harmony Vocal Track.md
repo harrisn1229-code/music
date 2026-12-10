@@ -33,7 +33,7 @@ tags: [chain, vocal, track]
 - **Time-align to the lead, keep their own pitch** — harmonies match *timing* (manually or [[VocAlign Ultra AU]]) but never pitch-match to the lead's notes.
 - 🎬 **Blend later stack layers down in level for balance, rather than matching the first pair at full strength.** After the first two stacks are level-matched and mono-checked while tracking (see [[1 Double Vocal Track]]), a third/fourth note gets pulled down slightly
   - "this particular note is blended down just a little bit because [they] have to be balanced properly"
-  - The level-matching discipline is for judging the blend honestly, not for the final print level of every layer
+  - The level-matching discipline is for judging the blend honestly, not for the final print level of every layer.
   - Kuk Harrell (Mix with the Masters), [[Creating vocal stacks with Kuk Harrell]].
 - 🎬 **Fifthy/medieval harmonies are a flavor** — Khalid's "very fifthy, quite medieval-sounding" stacks; parallel fifths break the rules and sound modern — Disclosure, [Making Beats + Talk](https://youtu.be/1GhqAf9lc3A).
 - 🎬 Consider **more tune on harmonies than the main** when the singer is reaching (Smino logic) — Kenny Beats, [Auto-Tune Process](https://youtu.be/dyr6F9DLG7c).
@@ -84,15 +84,15 @@ Routing: **Harmony Vocal → [[2 Main Vocal Group|Main Vocal Group]] → [[3 Voc
 - **Beatles block harmonies:** less tune (retune 40+), [[LALA]] instead of Pro-C 2, mono-ish placement, drier — the blend comes from the takes.
 - **Pad harmonies (ooh/aah beds):**
   - Treat as [[1 Synth Bed Track|Synth Bed Track]]
-  - Heavier LPF, long reverb, sidechain-duck under the lead. 🎬 **Non-singer-friendly build method:** record (or reuse) a single sustained tone with variation minimized, pan it center, then duplicate and pitch-shift copies to different scale degrees to build the harmonic backdrop
+  - Heavier LPF, long reverb, sidechain-duck under the lead. 🎬 **Non-singer-friendly build method:** record (or reuse) a single sustained tone with variation minimized, pan it center, then duplicate and pitch-shift copies to different scale degrees to build the harmonic backdrop.
   - The pitching does the harmonic work, not vocal performance, so it doesn't require an actual multi-note take.
   - A rough demo tone is enough raw material to start from.
-  - — Synthet, [All producers should do this](https://www.youtube.com/watch?v=8t3Ep4e_dyE)
+  - *Source:* Synthet, [All producers should do this](https://www.youtube.com/watch?v=8t3Ep4e_dyE)
 - 🎬 **Synthesized harmonies (Henry Saiz method):** skip singing the harmony takes entirely
   - Route a MIDI chord/melody track → vocoder (lead vocal as modulator) → a MIDI-playable vocal synth (Neptune's "voice synth" mode) as the carrier, so playing the chord track live re-pitches the vocal into a harmony stack.
   - Keep the lead vocal itself minimally processed (light multiband comp + delay/reverb only) so it reads as distinct from the synthesized layer underneath — same [[BED Slot]] role as a pad harmony, but MIDI-controllable instead of comped from takes.
   - Nate doesn't own a MIDI-playable vocal synth yet — see [[Plugin Wishlist]].
-  - — Henry Saiz, [How Henry Saiz gets crazy vocal effects](https://youtu.be/tzS2ogFszuI)
+  - *Source:* Henry Saiz, [How Henry Saiz gets crazy vocal effects](https://youtu.be/tzS2ogFszuI)
 
 ## From videos
 

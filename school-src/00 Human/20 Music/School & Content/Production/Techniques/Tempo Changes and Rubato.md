@@ -26,7 +26,7 @@ swept: 2026-08-30
   - Deliberately reversed from the usual "verse slow, chorus fast" intuition (the band found verses worked better fast and choruses better slow, so relocated all the fast material to the front as an intro rather than splitting it verse-by-verse).
   - "We Are Young" (fun.): abrupt 116→91 BPM drop ~40 seconds in, stays slow for the rest.
 - **Verse/chorus tempo alternation**
-  - a temporary jump for the chorus, back to the verse tempo after.
+  - A temporary jump for the chorus, back to the verse tempo after.
   - "Prayer of the Refugee" (Rise Against): 151→170ish BPM at the chorus, back to 151 for the verse — a rhythmic break bridges the drop so the faster section can end cleanly.
   - "Welcome to the Black Parade" (My Chemical Romance): 75 BPM intro → 194 BPM main section → 88 BPM (not all the way back to 75) for the next section — three distinct tempos, not a simple two-way toggle.
   - "Good Vibrations" (Beach Boys): 153→132→153, a full there-and-back.
@@ -58,7 +58,7 @@ swept: 2026-08-30
 ## From videos
 
 - **A joking extreme pitch/tempo-down reveals a hidden usable texture in an unworkable jam.**
-  - An unusably fast instrumental jam was slowed as a joke via the DAW's extreme tempo/pitch-down function (Logic's Speed Change, pushed to −9 semitones — explicitly flagged in-app as "really dangerous... gonna crash" at that setting)
+  - An unusably fast instrumental jam was slowed as a joke via the DAW's extreme tempo/pitch-down function (Logic's Speed Change, pushed to −9 semitones — explicitly flagged in-app as "really dangerous... gonna crash" at that setting).
   - The slowdown immediately revealed a droney, Velvet Underground-adjacent character that became the actual finished song rather than a throwaway experiment.
   - The project had to be fully exported and re-imported once it hit the DAW's processing ceiling at that extreme a setting.
   - → [[Analog vs Digital Workflow Philosophy]] — Charli XCX / A.G. Cook / Finn Keane (Tape Notes), [[TN 185 Charli XCX, A. G. Cook, Finn Keane - Full Video Episode]]

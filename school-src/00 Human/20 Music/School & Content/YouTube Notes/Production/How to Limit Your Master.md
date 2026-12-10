@@ -41,7 +41,9 @@ briefed: backlog
   - Mechanically: pushing a signal into a brick-wall ceiling generates harmonic distortion; if those harmonics come from high enough frequencies they alias, and oversampling is what avoids that.
 - **Stereo expansion via a limiter — two distinct methods.**
   - (1) Use a **mid-side limiter** so the mid image gets attenuated more than the side.
-  - (2) **Unlink the channels** so left and right are limited independently — won't widen every master, but can make L/R read as more unique/distinct, a pleasant side effect rather than a guaranteed win. → the channel-unlink route is already deeply documented in this vault (dual-mono limiting, Channel Link tuning) on [[Pro-L 2]], [[Limiting]], [[Master Chain]] (Variations), and [[Width and Stereo]]; the **mid-side-limiter** route (mid attenuated more than side, via the limiter itself rather than a separate mid/side bus compressor) is new to this vault — see [[Width and Stereo]] for the equivalent mid-image-*compression* version of the same "attenuate the center, sides read louder by comparison" idea.
+  - (2) **Unlink the channels** so left and right are limited independently
+    - Won't widen every master, but can make L/R read as more unique/distinct, a pleasant side effect rather than a guaranteed win. → the channel-unlink route is already deeply documented in this vault (dual-mono limiting, Channel Link tuning) on [[Pro-L 2]], [[Limiting]], [[Master Chain]] (Variations), and [[Width and Stereo]]
+    - The **mid-side-limiter** route (mid attenuated more than side, via the limiter itself rather than a separate mid/side bus compressor) is new to this vault — see [[Width and Stereo]] for the equivalent mid-image-*compression* version of the same "attenuate the center, sides read louder by comparison" idea.
 
 ## Routed to
 

@@ -51,7 +51,7 @@ Carve → glue harder than the main group → widen slightly → duck under the 
   - Vary the blend section-to-section (a phrase before the chorus, or the end of a chorus) rather than repeating the same treatment every time, specifically to hold listener attention.
   - → [[De-essing]], [[RX De-ess]], [[Vocal Stacks and Ad-libs]], [[Layering and Stacking]] — Tony Maserati (Mix with the Masters), [[Background Vocals  - Tony Maserati]]
 - **The Disclosure stack-bus chain**
-  - Per track: Tube-Tech-style EQ (lows out) + de-esser
+  - Per track: Tube-Tech-style EQ (lows out) + de-esser.
   - On the GROUP: **overdrive (saturate in) → stereo 1176 (LA-3A auditioned for group vocals, passed) → EQ → [[Decapitator]] → de-ess AGAIN** ("a lot of S's as a group").
   - De-ess before AND after the group color — Disclosure, [Remix Stems Stream](https://youtu.be/IOSPhXcXT_8)
   - → [[Compression Staging]]

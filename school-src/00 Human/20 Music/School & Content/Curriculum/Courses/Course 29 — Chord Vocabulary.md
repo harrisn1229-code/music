@@ -97,7 +97,13 @@ Teaches how to **spell** a chord, and how the naming system that spells it works
 - **What you play is smaller than what you spell.** Drop the 5th on a 9th chord, the 3rd on an 11th because it clashes with the 11, and the 5th, 9th and especially the 11th on a 13th.
 - Then the move that turns three shapes into a vocabulary: [[CHD-C06 — Upper structures: a chord over a foreign bass|an upper structure is a chord over a bass note that is not its own]].
 - If that bass note is already in the upper chord you have an inversion and nothing new. If it isn't, the composite gets its own name, its own function and its own resolution. Home position is the ♭6 of a major key.
-- The same E minor triad over six different bass notes reads as a ♭6 major 7♯11, a ♭7 dominant 13, a iv minor 6/9, an altered dominant, and two rarer suspended-dominant colours. One shape, six chords.
+- **One shape, six chords** — the same E minor triad (E G B) over six bass notes, in E major:
+  - **Cmaj7** over C (♭6)
+  - **D6/9sus4** over D (♭7)
+  - **A9 with no 3rd** over A (4)
+  - **G♯m(maj7)♭13** over G♯ (3)
+  - **F♯7sus4♭9** over F♯ (2)
+  - **Fmaj7(9, ♯11)** over F (♭2)
 
 **Concepts**
 - [[CHD-C04 — The four seventh qualities]]

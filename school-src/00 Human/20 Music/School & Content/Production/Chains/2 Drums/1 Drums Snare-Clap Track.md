@@ -22,14 +22,14 @@ tags: [chain, drums, track]
 
 - **A snare that already crunches through raw needs almost no chain; a weak/airy one can't be EQ'd into hardness.** Audition in [[XO]] against the beat's *intent* — hard trap = crunchy digital, boom bap = live/dusty — before reaching for a single plugin.
 - 🎬 **No sample fits? Build the snare from scratch** — Operator body oscillator (fixed frequency ~160–250 Hz + pitch envelope) + noise tail + texture layers ([[Shifter]]/[[Corpus]]/[[Grain Delay]]), grouped and saved as a reusable "snare starter" rack — see [[Snare Design]] for the full recipe
-  - — dnksaus, [craft UNIQUE snares](https://www.youtube.com/watch?v=WeHN9GPokMA).
+  - *Source:* dnksaus, [craft UNIQUE snares](https://www.youtube.com/watch?v=WeHN9GPokMA).
 - 🎬 **Match transients across a loop** — one snare with a bad transient/pop gets chopped and replaced so it matches the rest — Disclosure, [Never Enough](https://youtu.be/lGopQwQo9Ag).
 - 🎬 **[[Hand Clap Studio]] "underneath claps"** — layered under the main clap for thickness (Clappers 4–8, a little Looseness for a human group, Close-mic'd/dry and fairly narrow so it reinforces without adding space) — Disclosure, [Remix Stems Stream](https://youtu.be/IOSPhXcXT_8).
 
 ## 2 — Programming Best Practice
 
 - 🎬 **UK garage bounce snares: 4 ticks off-grid, selected as a group.** Alongside the normal on-grid backbeat snare hits, place extra "bounce" snares in the gaps, then Select None → select just those extra hits → nudge right 4 ticks (arrow key ×4)
-  - a specific, repeatable offset (not "a little late") credited as the actual source of garage's bounce feel.
+  - A specific, repeatable offset (not "a little late") credited as the actual source of garage's bounce feel.
   - A clap layered on top with some hits landing ON the snare and some just BEFORE it adds further bounce.
   - Full kit build order (hats, kick) on [[Genre Drum Patterns]].
   - → [[Pocket and Microtiming]], [[Genre Drum Patterns]] — loner, [i combined r&b melodies with uk garage drums to make an insane beat (crazy bounce!?)](https://www.youtube.com/watch?v=I4-jcoCVdC0)
@@ -50,7 +50,7 @@ Optional analog pass when a sample feels sterile — printed to audio:
   - "you get a little bit of the natural sound but you get that compression." Named payoff on a rolled passage: the parallel layer pulls up the quieter in-between/ghost notes along with the main hits.
   - Full recipe on [[Parallel Processing]]. — Mix with the Masters (Bob Clearmountain), [[Bob Clearmountain's mixing techniques]]
 - 🎬 *From video:* **parallel low-end-only distorted snare** — duplicate the direct/close snare (a 57) to a second channel, drive a compressor hard for character (Nick Launay uses a hardware Distressor; owned stand-in [[UAD UA 1176LN]] or [[Devil-Loc Deluxe]]), then EQ that channel top-rolled-off/low-boosted so it reads as a pure thuddy low-end layer, and blend it under the direct mic
-  - a narrower target than the kick's full-signal parallel-distortion trick above.
+  - A narrower target than the kick's full-signal parallel-distortion trick above.
   - Full recipe on [[Parallel Processing]] — Mix with the Masters (Nick Launay), [[Parallel distortion by Nick Launay]].
 
 ## 4 — Ableton Initial Processing
@@ -58,7 +58,7 @@ Optional analog pass when a sample feels sterile — printed to audio:
 ### 1. [[Pro-Q 4]] — Shape
 - Body +1–3 dB @ 200–250 Hz (the "thwack") · cut mud 400–600 Hz · crack/presence 3–6 kHz · air 10 kHz+ for claps
 - 📖 *From book:* add an HPF **100–200 Hz** ahead of the body boost — but set it *below* this snare's body, since the chart's own 200–300 Hz "umph" shelf overlaps the same range as the cut
-  - Crisp/crack alternative **5–7 kHz**
+  - Crisp/crack alternative **5–7 kHz**.
   - Optional high cut 15–20 kHz (headroom only, not a harshness fix) — Whipped Cream Sounds, [[Drum Mixing EQ Guide - Enrichment|Drum Mixing EQ Guide]]
 - **Why:** Body-vs-crack balance is the whole snare identity — set it before dynamics.
 
@@ -115,11 +115,11 @@ Routing: **Drums Snare/Clap → [[2 Drums Group|Drums Group]] → [[3 Drums Bus|
   - See the inline 🎬 note in §2 above; also live-recorded hand claps (compressor → Cool Room-preset reverb → bandpass EQ) layered under the programmed snare/clap for extra texture and bounce.
   - → [[Pocket and Microtiming]], [[Genre Drum Patterns]], [[Reverb]] — loner, [i combined r&b melodies with uk garage drums to make an insane beat (crazy bounce!?)](https://www.youtube.com/watch?v=I4-jcoCVdC0)
 - **Scoop the snare's fundamental frequency, THEN compress hard, for a fat-but-not-punchy character**
-  - Removing the fundamental first changes what the compressor actually grabs
+  - Removing the fundamental first changes what the compressor actually grabs.
   - The goal is "the close-mic sound of the snare but without so much of the punch, almost like the punch of an overhead." Finish with a touch of spring reverb.
   - → [[3 Drums Bus|Drums Bus]], [[Snare Design]] — Zach Scholz, [I Tried Recording a Song Like It's 1976](https://www.youtube.com/watch?v=6kA1mWeTiZc)
 - **Dual-mic snare trick for a live/hybrid source: a standard top mic + a second angled mic that doubles as a near-front kick mic**
-  - Second mic (same model as the first) positioned slightly above the shell, a bit further back, not quite side-snare — picked up more kick batter-head and kit ambience than a straight top mic alone
+  - Second mic (same model as the first) positioned slightly above the shell, a bit further back, not quite side-snare — picked up more kick batter-head and kit ambience than a straight top mic alone.
   - Both summed to one input before the DAW.
   - Driving both mics hot into an analog stage for deliberate clipping is a genre-appropriate lo-fi choice, not a mistake to fix.
   - When the second mic directly faces the hi-hat and bleed is unavoidable, use **expansion instead of compression** to push the snare out and drop the bleed down, rather than compressing (which pulls bleed up toward the snare).
@@ -129,7 +129,7 @@ Routing: **Drums Snare/Clap → [[2 Drums Group|Drums Group]] → [[3 Drums Bus|
   - → [[Snare Design]] — dnksaus, [craft UNIQUE snares](https://www.youtube.com/watch?v=WeHN9GPokMA)
 - **Mono the snare, shorten the sample, saturate first**
   - [[Utility]] width 0 ("snares are dope mono"), clip the baked-in reverb off hit 1 (leave it on hit 2 for contrast), saturate a soft sample before reaching for a new one, EQ out the papery top
-  - — Lophiile, [All About Basslines stream](https://www.youtube.com/watch?v=Tnruvmw_OWc) & [Make Your Drums Slap](https://www.youtube.com/watch?v=v4ZhwlhF5yE)
+  - *Source:* Lophiile, [All About Basslines stream](https://www.youtube.com/watch?v=Tnruvmw_OWc) & [Make Your Drums Slap](https://www.youtube.com/watch?v=v4ZhwlhF5yE)
 ## Sources
 
 Kenny Beats — [Cook Up From Scratch](https://youtu.be/l7AjRTXex2U) · Disclosure — [Never Enough](https://youtu.be/lGopQwQo9Ag) · [Remix Stems Stream](https://youtu.be/IOSPhXcXT_8) · [Prince Edit](https://youtu.be/hOvLf9nX500)

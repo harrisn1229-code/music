@@ -28,7 +28,8 @@ briefed: backlog
 ## What's taught
 
 ### The core thesis: formulas over tune-count
-- **Reframe practice from "how many tunes do I know" to "how many formulas do I recognize"** — nearly every jazz standard is built from a short list of recurring harmonic devices, and once those are internalized a new/unfamiliar tune stops looking arbitrary. Explicitly not an argument against learning songs ("you absolutely should learn songs — that's how you actually get out and play music with other musicians") — the formulas are what make learning *each individual song* fast, not a replacement for repertoire.
+- **Reframe practice from "how many tunes do I know" to "how many formulas do I recognize"** — nearly every jazz standard is built from a short list of recurring harmonic devices, and once those are internalized a new/unfamiliar tune stops looking arbitrary. Explicitly not an argument against learning songs ("you absolutely should learn songs — that's how you actually get out and play music with other musicians")
+  - The formulas are what make learning *each individual song* fast, not a replacement for repertoire.
 - **Communicating harmony as functional shorthand lets a whole tune transfer between musicians in seconds, with zero chart in hand.**
   - Worked real example: at a jam session, a trombone player called Gershwin's "Soon" (key of E♭) to Borton as *"the one, then two-five to the two, then minor-four-five to [one], five-seven-of-four, two-five back to the two, and then finally a sharp-four walkdown"* — and Borton learned the entire A section from that sentence alone in about five seconds, with no sheet music.
   - This is presented as the entire point of the lesson: internalize the four formulas below well enough to both *hear* them and *speak* them this way. → [[Chord Progressions]] (echoes its existing "names a 2-5-1... as the literal diatonic interval numbers, not arbitrary jargon" point from a second source)
@@ -52,7 +53,9 @@ briefed: backlog
 - **Two named rhythmic forms of a 2–5, worth having vocabulary for:** the **short 2–5** — both the ii and the V share a single one-measure/four-beat bar, usually splitting it in half (two beats each); and the **long 2–5** — each chord gets its own full four-beat measure, doubling the time available to develop a line over each chord. Matches and extends [[Turnarounds]]'s existing two-bar/one-bar compression section with the named "short/long 2-5" terminology used on real charts.
 - **Turnarounds are framed here as two 2–5's stacked.**
   - In C: a **2-5 of 2** (i.e. a secondary ii–V targeting the ii chord — Em7→A7 targeting Dm7) moving into the **normal 2-5** (Dm7→G7) back to I. Either half can be played short or long independently.
-  - This is a variant of [[Turnarounds]]'s existing I–vi–ii–V family — instead of a bare VI7 (the existing **VI7** row) or a bare secondary dominant on iii (the existing **III7–VI7** row), *both* pre-tonic chords get upgraded to full ii–V units: `Em7 A7 Dm7 G7` rather than `Cmaj7 A7 Dm7 G7` or `Cmaj7 E7 A7 Dm7 G7`. → [[Turnarounds]] § *From videos* (new bullet added, see Routed to)
+  - This is a variant of [[Turnarounds]]'s existing I–vi–ii–V family
+    - Instead of a bare VI7 (the existing **VI7** row) or a bare secondary dominant on iii (the existing **III7–VI7** row), *both* pre-tonic chords get upgraded to full ii–V units: `Em7 A7 Dm7 G7` rather than `Cmaj7 A7 Dm7 G7` or `Cmaj7 E7 A7 Dm7 G7`.
+    - → [[Turnarounds]] § *From videos* (new bullet added, see Routed to)
 - Jazz-language licks are demonstrated for short/long/minor 2–5's (again `[music]`-tagged, no note names given verbally).
 
 ### Formula 3 — the backdoor dominant

@@ -28,9 +28,9 @@ tags: [chain, vocal, track]
 ## 2 — Tracking Best Practice
 
 - **Stack discipline (Kuk Harrell):**
-  - Stacks come in **fours**, panned hard L/R *as you track them*
-  - Check the first take's tightness in mono before the pan spreads it wide, and keep every added stack's level identical to the last while tracking so the blend judgment stays honest (see [[1 Double Vocal Track]] for both steps in full)
-  - Sung softer than the lead, with a softer "give it to me sexy" unison direction when the lead is already powerful (see [[Vocal Stacks and Ad-libs]])
+  - Stacks come in **fours**, panned hard L/R *as you track them*.
+  - Check the first take's tightness in mono before the pan spreads it wide, and keep every added stack's level identical to the last while tracking so the blend judgment stays honest (see [[1 Double Vocal Track]] for both steps in full).
+  - Sung softer than the lead, with a softer "give it to me sexy" unison direction when the lead is already powerful (see [[Vocal Stacks and Ad-libs]]).
   - **one shared FX chain across all stacks** — reverb, delay, a little doubler, EQ, compressor, then "the driver" (unconfirmed device), dialed in once and reused for the entire record's stacks, not reinvented per line — simplicity makes a stack read as one instrument.
   - Kuk Harrell (Mix with the Masters), [[Creating vocal stacks with Kuk Harrell]].
 - 🎬 **The Kenny ad-lib architecture: pan-L track + pan-R track + phone-filter track (center)** — two takes alternate sides; the band-limited phone-filter lane cuts through *between* the mains without being louder — [New Vocal Chain 2022](https://youtu.be/-SvBNOBWJ_8) → [[Masking and Carving]].

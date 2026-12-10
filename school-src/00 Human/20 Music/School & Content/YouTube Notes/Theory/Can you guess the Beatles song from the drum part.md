@@ -29,7 +29,8 @@ A guess-the-song quiz format (re-recorded Ringo Starr drum parts, 20 songs, gues
 
 ## Routed to
 
-- No new technique bullets added elsewhere — the "Tomorrow Never Knows" drum-loop claim and "Here Comes the Sun" meter detail are both already documented in more depth (with sourcing) on existing pages from prior enrichment passes; this video doesn't add anything beyond what's already there, so it's left as a standalone reference rather than force-duplicating a thin restatement into another note.
+- No new technique bullets added elsewhere — the "Tomorrow Never Knows" drum-loop claim and "Here Comes the Sun" meter detail are both already documented in more depth (with sourcing) on existing pages from prior enrichment passes
+  - This video doesn't add anything beyond what's already there, so it's left as a standalone reference rather than force-duplicating a thin restatement into another note.
 
 ## Source
 

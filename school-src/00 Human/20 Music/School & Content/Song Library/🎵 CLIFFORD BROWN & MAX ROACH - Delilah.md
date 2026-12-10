@@ -39,7 +39,8 @@ enrich_checked: 2026-08-12
 ## Chords
 **Key:** F♯ minor · **Form:** AABA, 8 bars per section.
 
-**A section (i–iv–V):** **F♯m (i) → Bm7 (iv) → C♯7alt (V)** — a straightforward minor-key cadential shape, the altered dominant setting up the pull back to F♯m at the top of the next section. Not a ii–V (there's no ii chord present — iv stands in its place), so this doesn't map onto the vault's ii-V-I tag; it's closer to a plain minor i–iv–V turn.
+- **A section (i–iv–V):** **F♯m (i) → Bm7 (iv) → C♯7alt (V)** — a straightforward minor-key cadential shape, the altered dominant setting up the pull back to F♯m at the top of the next section.
+- Not a ii–V (there's no ii chord present — iv stands in its place), so this doesn't map onto the vault's ii-V-I tag; it's closer to a plain minor i–iv–V turn.
 
 **Bridge:** **Bm7 (iv) → C♯7 (V) → D7/D9 (♭VI7, a half-step-above approach chord) → C♯7 (V)** — the ♭VI7 works as a chromatic approach into the dominant rather than a real modulation, resolving back to the V before the final A section.
 
@@ -51,7 +52,9 @@ Two full passes through the same AABA changes, each pass using a different vocab
 **Pass 1 (bluesy):**
 - Over F♯m (i): bluesy phrasing leaning hard on the ♭5 (blue note) — repetitive, signature minor-blues phrasing. → [[Blues Scales and Blue Notes]]
 - Over Bm7 (iv): a **D major 7 arpeggio** (the relative major of Bm) — outlining the relative-major triad/7th over a minor chord gives a minor-9 color without naming it directly. → [[Chord Substitution]], [[Scale Modes Reference]]
-- Over C♯7alt (V): an **upper-structure diminished-7 arpeggio built off the 3rd** of the altered dominant (3rd–5th–♭7–♭9 stack) — a classic bebop device; because a diminished 7th chord is symmetrical, the same shape slides up in minor thirds anywhere over the chord. → [[Altered Chords]], [[Diminished Chords]]
+- Over C♯7alt (V): an **upper-structure diminished-7 arpeggio built off the 3rd** of the altered dominant (3rd–5th–♭7–♭9 stack) — a classic bebop device
+  - Because a diminished 7th chord is symmetrical, the same shape slides up in minor thirds anywhere over the chord.
+  - → [[Altered Chords]], [[Diminished Chords]]
 
 **Pass 2 (melodic-minor):**
 - Over F♯m (i): **F♯ melodic minor** — the natural 7 (major 7th) over a minor tonic is the ear-catching move (vs. the expected ♭7 of a plain minor 7 chord). → [[Scale Modes Reference]]

@@ -21,7 +21,8 @@ briefed: backlog
 
 - An interview with Spinnin' Records' head of A&R on how label signing decisions actually get made.
   - Industry/business content rather than production technique — useful mainly if pursuing a label relationship rather than self-releasing.
-  - Core message: decisions are gut-feeling-first ("the stomach feeling"), demo submissions genuinely matter (roughly 50/50 split between cold demos and connections), and the label's real philosophy is "extend the current trend, don't outrun it" — records that innovate too far ahead of what an audience already understands get passed over in favor of ones that push a recognizable trend slightly further.
+  - Core message: decisions are gut-feeling-first ("the stomach feeling"), demo submissions genuinely matter (roughly 50/50 split between cold demos and connections), and the label's real philosophy is "extend the current trend, don't outrun it"
+    - Records that innovate too far ahead of what an audience already understands get passed over in favor of ones that push a recognizable trend slightly further.
 
 ## Techniques
 
@@ -35,7 +36,8 @@ briefed: backlog
 - **A strong social following helps but isn't essential to get signed** — explicitly downplayed as a "nice plus," not a requirement, despite being a common assumption among producers trying to get noticed.
 - **Labels increasingly sign artist profiles for multiple releases rather than single tracks**, specifically to avoid a scenario where a breakout single benefits a different company that opportunistically rushes out a follow-up to profit from the momentum (a "cannibalization" risk of one-off deals).
 - **The one trait cited across every successful artist the A&R has worked with: passion for making the music itself, not the trappings of being a DJ/artist** — explicitly contrasted against wanting fame/status as the primary driver.
-- **What a label actually adds over self-release: an established promotional network, not a magic quality bar.** DJ promotion relationships built over years, territory-specific radio promotion teams, and brand recognition ("it's signed by [label], so it's a good record" as an instant credibility shortcut) — infrastructure a bedroom producer doesn't have access to on their own, distinct from any claim that label-signed music is inherently better.
+- **What a label actually adds over self-release: an established promotional network, not a magic quality bar.** DJ promotion relationships built over years, territory-specific radio promotion teams, and brand recognition ("it's signed by [label], so it's a good record" as an instant credibility shortcut)
+  - Infrastructure a bedroom producer doesn't have access to on their own, distinct from any claim that label-signed music is inherently better.
 
 ## Routed to
 

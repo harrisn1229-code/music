@@ -19,8 +19,10 @@ briefed: backlog
 
 ## Synopsis
 
-- A five-artist rapid-fire compilation, mostly mindset and career rather than technical: Disclosure open on the "you don't need expensive plugins" framing and then pivot into a preference for imperfection and character over a polished mix; Kenny Beats relays a specific piece of career advice Benny Blanco gave him directly; Chris Lake makes the case that differentiation, not fitting in, is the actual job of an artist; Benny Blanco (in his own segment) explains how he revived a stalled stretch of his career by changing his approach rather than waiting it out; and Jon Sine tells the story of the worst professional decision of his career — a bad management deal — and how he engineered his way out of it early.
-  - Note: Disclosure's opening "don't buy expensive plugins, our biggest hit was all stock Logic" bit and their closing "mix on budget speakers, cheap Tannoys from my dad's auction house" bit are the exact same interview footage already fully captured in [[Wish I Knew This Before Spending $3k on Plugins]] — both are skipped here as verbatim repeats; only the genuinely new back half of Disclosure's segment (their imperfection/character preference) is included below.
+- A five-artist rapid-fire compilation, mostly mindset and career rather than technical: Disclosure open on the "you don't need expensive plugins" framing and then pivot into a preference for imperfection and character over a polished mix; Kenny Beats relays a specific piece of career advice Benny Blanco gave him directly
+  - Chris Lake makes the case that differentiation, not fitting in, is the actual job of an artist; Benny Blanco (in his own segment) explains how he revived a stalled stretch of his career by changing his approach rather than waiting it out; and Jon Sine tells the story of the worst professional decision of his career — a bad management deal — and how he engineered his way out of it early.
+  - Note: Disclosure's opening "don't buy expensive plugins, our biggest hit was all stock Logic" bit and their closing "mix on budget speakers, cheap Tannoys from my dad's auction house" bit are the exact same interview footage already fully captured in [[Wish I Knew This Before Spending $3k on Plugins]] — both are skipped here as verbatim repeats
+    - Only the genuinely new back half of Disclosure's segment (their imperfection/character preference) is included below.
 
 ## Techniques
 

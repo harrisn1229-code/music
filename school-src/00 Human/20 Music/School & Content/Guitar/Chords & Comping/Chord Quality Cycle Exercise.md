@@ -6,7 +6,8 @@ tags: [technique, guitar, chords, ear-training, practice]
 
 # Chord Quality Cycle Exercise
 
-A single-root drill for internalizing how 7th-chord qualities relate to and transform into each other, and for training the ear to hear exactly which chord tone changes between neighboring qualities — distinct from practicing chords in the context of a key (see [[Chords by Key]] for that complementary approach).
+- A single-root drill for internalizing how 7th-chord qualities relate to and transform into each other, and for training the ear to hear exactly which chord tone changes between neighboring qualities
+- Distinct from practicing chords in the context of a key (see [[Chords by Key]] for that complementary approach).
 
 ## The cycle
 
@@ -33,7 +34,8 @@ Skip a shape entirely rather than forcing an uncomfortable stretch (especially r
 
 ## Why it works
 
-Practicing chords that exist together diatonically within a key (the complementary drill) doesn't put chord qualities directly next to each other for comparison — you don't have to locate *which specific chord tone* differs between two chords. Cycling through qualities off a single shared root forces exactly that: "minor 7 has to have a flat 3rd — where is that on this shape?" It's an ear-training and fretboard-relationship drill, not a harmony-in-context drill, and works best as a targeted tool for those specific goals rather than a daily-practice default.
+- Practicing chords that exist together diatonically within a key (the complementary drill) doesn't put chord qualities directly next to each other for comparison — you don't have to locate *which specific chord tone* differs between two chords.
+- Cycling through qualities off a single shared root forces exactly that: "minor 7 has to have a flat 3rd — where is that on this shape?" It's an ear-training and fretboard-relationship drill, not a harmony-in-context drill, and works best as a targeted tool for those specific goals rather than a daily-practice default.
 
 ## In real music
 

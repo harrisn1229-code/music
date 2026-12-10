@@ -20,7 +20,8 @@ briefed: 2026-W31
 
 ## Synopsis
 
-- An "unstuck" workflow trick for a song you've been staring at too long: separate the stems, pitch everything *except* the drums down, and add a light chorus on the instrument bus — the pitch/tone shift is often enough to make the song sound fresh to tired ears again, doubling as a quick way to test whether the song would actually sit better in a different key.
+- An "unstuck" workflow trick for a song you've been staring at too long: separate the stems, pitch everything *except* the drums down, and add a light chorus on the instrument bus
+  - The pitch/tone shift is often enough to make the song sound fresh to tired ears again, doubling as a quick way to test whether the song would actually sit better in a different key.
   - Comes with a fair warning that pitch-shifting introduces artifacts and changes the original sound, which the video treats as an acceptable tradeoff for breaking a rut.
 
 ## Techniques

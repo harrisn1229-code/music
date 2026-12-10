@@ -38,12 +38,16 @@ briefed: backlog
 ### 1. Recolor the chord without changing its root — an Ab-family sound built from harmonic-minor material
 
 - Over the first A section, Larsen makes **no root changes** from the original changes — he stays on the same chord (read as Ab) but voices it with color it doesn't normally carry: what he calls essentially an **Ab major7(♯9/♯11)**-type sound, described as playable/thought of as "two triads stacked" over the Ab root.
-  - He names the source material as **C harmonic minor** (the chord's ♯9/♯11 color tones are drawn from that scale) and compares the resulting sound to **Thelonious Monk's** harmonic vocabulary — a chord you don't hear often but that isn't "far away" because it's still diatonically explainable from the tune's own key center. → [[Reharmonization]] § *1. Change the chord's function under a held note*, [[Diminished Chords]] (harmonic-minor-sourced alteration family), [[Altered Chords]]
+  - He names the source material as **C harmonic minor** (the chord's ♯9/♯11 color tones are drawn from that scale) and compares the resulting sound to **Thelonious Monk's** harmonic vocabulary
+    - A chord you don't hear often but that isn't "far away" because it's still diatonically explainable from the tune's own key center.
+    - → [[Reharmonization]] § *1. Change the chord's function under a held note*, [[Diminished Chords]] (harmonic-minor-sourced alteration family), [[Altered Chords]]
 
 ### 2. Ambiguous-root dominant resolved with a suspension-style voice-leading move
 
 - The chord following #1 is described as readable from two different roots simultaneously — a tritone-related pair (he checks it "from a D♭ perspective" and "from an E♭ perspective" and gets a consistent altered-dominant reading either way) — resolving into a **C-rooted chord voiced as something close to a slash chord** (an inversion, not root position), landing where the melody's C sits.
-  - He then runs a **suspension-resolution device** he says he reaches for often: hold a **♯11/♯5-type extension** so the chord itself "sounds like a suspension," then resolve the top voice **down a step to the 5th, or up a step to the 6th** — a sound he calls close to a "6/9" color, and notes the whole ambiguous-root chord and its resolution options are **melodic-minor material** throughout. → [[Reharmonization]], [[Altered Chords]], [[Chord Substitution]] § *2. Tritone substitution* (the tritone-ambiguous root reading)
+  - He then runs a **suspension-resolution device** he says he reaches for often: hold a **♯11/♯5-type extension** so the chord itself "sounds like a suspension," then resolve the top voice **down a step to the 5th, or up a step to the 6th**
+    - A sound he calls close to a "6/9" color, and notes the whole ambiguous-root chord and its resolution options are **melodic-minor material** throughout.
+    - → [[Reharmonization]], [[Altered Chords]], [[Chord Substitution]] § *2. Tritone substitution* (the tritone-ambiguous root reading)
 
 ### 3. Chromatic-bass suspension into the tonic, and a rootless flat-9 dominant, in place of the plain V7→I
 

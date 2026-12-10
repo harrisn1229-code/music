@@ -39,7 +39,8 @@ briefed: backlog
 **On relative polarity (mic-to-mic within one source):**
 - **Interrogate every mic pairing on the kit independently — there's no absolute right answer, only what sums best for that setup.** "I think it's important to interrogate the polarity of each of the elements of the drum kit to see if you prefer one or the other standing polarity." No universal setting works twice.
 - **Rack tom vs. floor tom** — sometimes the recording is better with the two in opposite phase, sometimes better coherent (same phase). Audition per session.
-- **Overheads vs. front (room) mic** — the overheads (behind the kit) and the front mic (in front, facing the opposite direction at the same cymbals/drums) are looking at every source from opposite sides; "sometimes it sounds distinctly better if I reverse the polarity of these mics relative to the microphone in front of the drum kit." Flip and listen, don't assume.
+- **Overheads vs. front (room) mic** — the overheads (behind the kit) and the front mic (in front, facing the opposite direction at the same cymbals/drums) are looking at every source from opposite sides
+  - "sometimes it sounds distinctly better if I reverse the polarity of these mics relative to the microphone in front of the drum kit." Flip and listen, don't assume.
 - **Stereo mic (overhead pair) vs. close mics** — a separate relationship from the one above: listening to just the close mics plus the stereo pair, reversing the stereo mic's polarity alone sometimes reads distinctly better. Test this pairing on its own too, not just close-vs-front.
 - **The rule of thumb is: there is no rule of thumb.** "There's no hard and fast rule, but I have found that polarity matters within the relationship of the different microphones to each other" — treat every multi-mic setup as a fresh audition, not a fixed preset.
 

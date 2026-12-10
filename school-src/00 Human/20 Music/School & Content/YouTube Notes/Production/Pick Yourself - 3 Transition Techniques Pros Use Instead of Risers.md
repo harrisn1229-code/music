@@ -64,7 +64,9 @@ tags: [yt-note, music, production, ableton, arrangement, automation, sound-desig
 - [[Hybrid Reverb]] — new `## Techniques` bullet: subtle send-wet automation to pre-embed a cymbal ahead of a section, paired with Grain Delay on the same return
 - [[Depth and Space]] — new `## From videos` bullet: wet/dry ratio automated as an active transition/drop technique (not just a static depth cue), plus its stereo-width side effect
 - [[Width and Stereo]] — new `## From videos` bullet: wet-vs-dry sends as a stereo-width contrast tool, tied to the same drop technique
-- **Chain candidate considered, not created** — the three techniques are automation moves layered onto existing send/insert chains (Auto Filter, Grain Delay + Hybrid Reverb return) rather than a novel, reusable device *order*; no dedicated "Transitions"/"Drop FX" chain exists under `Production/Chains/` and none of the three techniques is a fixed enough signal path to warrant creating one — routed as technique + plugin knowledge instead, consistent with how the prior "Using Silence" drop video was handled on [[Depth and Space]]
+- **Chain candidate considered, not created** — the three techniques are automation moves layered onto existing send/insert chains (Auto Filter, Grain Delay + Hybrid Reverb return) rather than a novel, reusable device *order*
+  - No dedicated "Transitions"/"Drop FX" chain exists under `Production/Chains/` and none of the three techniques is a fixed enough signal path to warrant creating one
+  - Routed as technique + plugin knowledge instead, consistent with how the prior "Using Silence" drop video was handled on [[Depth and Space]]
 
 ## Source
 

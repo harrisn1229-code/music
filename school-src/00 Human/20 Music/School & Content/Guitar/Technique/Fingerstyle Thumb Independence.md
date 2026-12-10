@@ -31,7 +31,8 @@ music_enriched: true
 - **Prerequisite** — map the scale on the fretboard first. It assumes fretboard fluency.
 - **Endurance** — one minute straight is genuinely hard; five minutes is "really really challenging".
 
-**A much more granular 9-step rhythmic-duration ladder** than the "8ths → quarters → halves → 16ths" summary above — work each rung, over the same steady drone, until solid before moving on (define your own pass bar per rung: "30 seconds straight," "up and down a scale form without missing," etc.):
+- **A much more granular 9-step rhythmic-duration ladder** than the "8ths → quarters → halves → 16ths" summary above
+- Work each rung, over the same steady drone, until solid before moving on (define your own pass bar per rung: "30 seconds straight," "up and down a scale form without missing," etc.):
 1. **Whole notes** — bass felt as quarter notes 2-3-4 under one long melody note; let it "sink in," described as "haunting," movie-soundtrack-ish.
 2. **Dotted half notes** — every 3 beats.
 3. **Half notes** — every 2 beats; notes don't even need to stay in the scale at this stage — pure separation/coordination training, "like what a drummer has to do."
@@ -47,37 +48,84 @@ Once each rung works at least a little, move to free improvisation over the dron
 **Musical variations for once the coordination holds:**
 - **String-position color** — play the melody voice along one string group for a distinct tone: top note on the **2nd string (B)** for a bluesy sound, same idea on the **3rd string**, or the **4th string** (playing strings 4-3-2 as a set).
 - **Octaves** on the melody voice for a fuller top line.
-- **Move harmony over a fixed or shifting bass** — keep the drone root the same while the chord color above it changes (E drone under an A minor shape), or move the root itself and back (E → A-string root under A minor → back to E) — a minimal two-voice chord progression built directly out of the drone drill.
+- **Move harmony over a fixed or shifting bass**
+  - Keep the drone root the same while the chord color above it changes (E drone under an A minor shape), or move the root itself and back (E → A-string root under A minor → back to E)
+  - A minimal two-voice chord progression built directly out of the drone drill.
 - **Swap scale color, same drone** — same root note held in the bass, but change what's improvised over it: E minor/pentatonic/blues → **E phrygian dominant (5th mode of harmonic minor)** for an exotic color shift without touching the bass.
 
 ## Exercise 2: alternating bass (root-fifth) under a static chord
-Instead of a single held root, the thumb alternates **1–5 of the current chord** (A chord → A–E–A–E; G chord → G–D–G–D), starting on half notes/long notes on top before adding phrasing. Framed as much harder than exercise 1 — "survival of trying to keep that thumb going is the game." Song version: "In My Life" again, now with A–E alternating bass under one static harmony rather than following the actual chord changes.
+- Instead of a single held root, the thumb alternates **1–5 of the current chord** (A chord → A–E–A–E; G chord → G–D–G–D), starting on half notes/long notes on top before adding phrasing.
+- Framed as much harder than exercise 1 — "survival of trying to keep that thumb going is the game." Song version: "In My Life" again, now with A–E alternating bass under one static harmony rather than following the actual chord changes.
 
 ## Exercise 3: root-only thumb under a changing chord
-Play a **single root note** for the current chord with the thumb, repeated, and switch to the new chord's root the instant the chord changes — nothing else moves, just the bass. Suggested starting rhythm: **4 counts per chord (2 measures of 4/4)** before switching, i.e. "Root Root Root Root" then move — slow enough to lock the coordination before compressing the rhythm. **Open strings are the easiest root notes to grab** for this drill since they need no fretting-hand commitment; once comfortable, fretted roots work the same way. Demoed over an A minor → E major/E7 change and a C → G change. This is a coordination exercise before it's a musical one — the goal is a rock-steady, undisturbed thumb regardless of what the fingers do above it.
+- Play a **single root note** for the current chord with the thumb, repeated, and switch to the new chord's root the instant the chord changes — nothing else moves, just the bass.
+- Suggested starting rhythm: **4 counts per chord (2 measures of 4/4)** before switching, i.e. "Root Root Root Root" then move — slow enough to lock the coordination before compressing the rhythm.
+- **Open strings are the easiest root notes to grab** for this drill since they need no fretting-hand commitment; once comfortable, fretted roots work the same way.
+- Demoed over an A minor → E major/E7 change and a C → G change.
+- This is a coordination exercise before it's a musical one — the goal is a rock-steady, undisturbed thumb regardless of what the fingers do above it.
 
 ## Add scale notes above the held root
-Once the root-only version is solid, layer in **notes from the chord's scale above the held bass** — "what's the scale above that" — while the thumb keeps its job unchanged. This is the bridge from a pure coordination drill into something musical: the thumb still just tracks roots, but the fingers now have real melodic material to work with over each chord.
+- Once the root-only version is solid, layer in **notes from the chord's scale above the held bass** — "what's the scale above that" — while the thumb keeps its job unchanged.
+- This is the bridge from a pure coordination drill into something musical: the thumb still just tracks roots, but the fingers now have real melodic material to work with over each chord.
 
 ## Exercise 4: alternating bass (1–5) through changing chords
-Combines exercises 2 and 3 — flagged as the hardest to even set up: unlike piano, 1–5 alternation doesn't work under any random chord on guitar, you have to **map out specific spots where it's physically playable**. Worked example: G chord alternating **G–D–G–D** (1 and 5 of G), switching to a **D chord first inversion** (bass note F♯: **F♯–D–F♯–D**), G major scale improvised on top through the switch. Song version: "What A Wonderful World" with 1–5 alternating bass under every chord change — not locked to root-fifth, the chord's 3rd works too for variety.
+- Combines exercises 2 and 3 — flagged as the hardest to even set up: unlike piano, 1–5 alternation doesn't work under any random chord on guitar, you have to **map out specific spots where it's physically playable**.
+- Worked example: G chord alternating **G–D–G–D** (1 and 5 of G), switching to a **D chord first inversion** (bass note F♯: **F♯–D–F♯–D**), G major scale improvised on top through the switch.
+- Song version: "What A Wonderful World" with 1–5 alternating bass under every chord change — not locked to root-fifth, the chord's 3rd works too for variety.
 
 ## Exercise 5: trading voices (isolate-then-reintegrate listening drill)
-A distinct **ear-training** exercise (from Jared's fingerstyle guitar course) for hearing bass and melody as genuinely separate voices instead of one undifferentiated "blob" — the default failure mode in solo guitar playing, where bass lines get cut off awkwardly mid-phrase (unlike a choir singer, who'd never stop a note at a weird spot and restart). Method, on any passage with a clear bass+melody split: (1) play the **full** pattern/passage; (2) isolate and play **only the bottom voice** alone; (3) isolate and play **only the top voice** alone; (4) play the full thing again and actively **listen for the voice you just isolated** — it should "pop out" once your ear has locked onto it. Demoed on the pinch fingerpicking pattern and on Bach's Bourrée in E minor (BWV 996). Doesn't work on every piece, but generalizes to any solo-guitar/classical texture with a clear multi-voice split — and it's a listening habit, not a coordination drill, so it stacks on top of exercises 1–4 rather than replacing them.
+- A distinct **ear-training** exercise (from Jared's fingerstyle guitar course) for hearing bass and melody as genuinely separate voices instead of one undifferentiated "blob"
+- The default failure mode in solo guitar playing, where bass lines get cut off awkwardly mid-phrase (unlike a choir singer, who'd never stop a note at a weird spot and restart).
+- Method, on any passage with a clear bass+melody split: (1) play the **full** pattern/passage
+- (2) isolate and play **only the bottom voice** alone
+- (3) isolate and play **only the top voice** alone
+- (4) play the full thing again and actively **listen for the voice you just isolated** — it should "pop out" once your ear has locked onto it.
+- Demoed on the pinch fingerpicking pattern and on Bach's Bourrée in E minor (BWV 996).
+- Doesn't work on every piece, but generalizes to any solo-guitar/classical texture with a clear multi-voice split — and it's a listening habit, not a coordination drill, so it stacks on top of exercises 1–4 rather than replacing them.
 
 ## Applying it to a full song = pre-arrangement
-Run the same root-per-chord thumb technique through an entire song's chord changes (worked example: "What a Wonderful World," a chord on nearly every beat) — every chord needs its root found and fingered, which is real mapping work, but once solid the result is **one or two steps away from a full solo-guitar arrangement**. The next step from there: swap the plain quarter-note-driving root pulse for an occasional **fuller chord shape** dropped in under the melody (not on every beat — "every once in a while," at a phrase end or wherever it needs body) for a fuller sound without losing the independence the drill built.
+- Run the same root-per-chord thumb technique through an entire song's chord changes (worked example: "What a Wonderful World," a chord on nearly every beat)
+- Every chord needs its root found and fingered, which is real mapping work, but once solid the result is **one or two steps away from a full solo-guitar arrangement**.
+- The next step from there: swap the plain quarter-note-driving root pulse for an occasional **fuller chord shape** dropped in under the melody (not on every beat — "every once in a while," at a phrase end or wherever it needs body) for a fuller sound without losing the independence the drill built.
 
 ## Why this matters
-This is the mechanical foundation [[Chord Melody Arranging]] assumes: chord-melody playing needs the bass/harmony moving independently of the melody on top, and root-note thumb independence is the simplest form of that split — get the coordination here before adding [[Chord Melody Arranging]]'s harder skill (reading each melody note as a scale degree of the *current* chord).
+- This is the mechanical foundation [[Chord Melody Arranging]] assumes: chord-melody playing needs the bass/harmony moving independently of the melody on top, and root-note thumb independence is the simplest form of that split
+- Get the coordination here before adding [[Chord Melody Arranging]]'s harder skill (reading each melody note as a scale degree of the *current* chord).
 
 ## Related
-[[Chord Melody Arranging]] (the more advanced solo-guitar-arrangement skill this feeds) · [[Chord Voicings]] · [[Chord Inversions]] · [[Reading Notation on Guitar]] · [[Right-Hand Pinky Fingerstyle Technique]] (adjacent picking-hand independence skill — finger vs. finger rather than thumb vs. fingers) · [[Travis Picking Patterns]] (the fixed/closed-set named-pattern counterpart to this page's open-ended thumb/finger independence drills — same alternating-bass engine) · [[Bossa Nova Comping Pattern]] (a genre-specific fixed named pattern built on the same thumb-holds-a-voice/fingers-move-independently split, syncopated rather than steady) · [[Song Practice]]
+- [[Chord Melody Arranging]] (the more advanced solo-guitar-arrangement skill this feeds)
+- [[Chord Voicings]]
+- [[Chord Inversions]]
+- [[Reading Notation on Guitar]]
+- [[Right-Hand Pinky Fingerstyle Technique]] (adjacent picking-hand independence skill — finger vs. finger rather than thumb vs. fingers)
+- [[Travis Picking Patterns]] (the fixed/closed-set named-pattern counterpart to this page's open-ended thumb/finger independence drills — same alternating-bass engine)
+- [[Bossa Nova Comping Pattern]] (a genre-specific fixed named pattern built on the same thumb-holds-a-voice/fingers-move-independently split, syncopated rather than steady)
+- [[Song Practice]]
 
 ## From videos
-- **A shred-context application, not a solo-guitar-arrangement one: thumb/index alternation used for fast lead lines rather than bass+melody independence.** Thumb plucks the lowest note in a group, index plucks the highest; the speed trick is a pull-off to an open string wedged between the two plucked notes so each three-note group only costs two actual strokes (index → pull-off to open string → thumb), naturally landing as a triplet. Worked from a slow two-note foundation (thumb/index alternating on a metronome) up to the full pattern, then moved through a scale in different positions. → [[Can You Shred WITHOUT A Pick?? - Fast Fingerpicking Lesson]] — BERNTH, [Can You Shred WITHOUT A Pick?? - Fast Fingerpicking Lesson](https://www.youtube.com/watch?v=SCW6WLS-aKE)
-- **A full 17-minute deep dive purely on Exercise 1 (single-note drone + improvised melody)**, gamified as "don't miss the bass note or start over" — the source of the granular 9-step rhythmic-duration ladder (whole notes → dotted halves → halves → dotted quarters+rest → quarters → dotted eighths → eighths → quarter triplets → 16ths) and the string-position/octave/moving-harmony/scale-swap variations now folded into Exercise 1 above. → [[Fingerstyle Guitar Challenge That Sounds Amazing]] — Sound Guitar Lessons With Jared, [Fingerstyle Guitar Challenge That Sounds Amazing - Take fingerstyle noodling to the next level](https://www.youtube.com/watch?v=9IcQUiDYozc)
-- **The full five-exercise progression on this page** — single-note drone + improvised melody (ex. 1), alternating root-fifth bass under a static chord (ex. 2), root-only thumb under a changing chord (ex. 3, previously the only exercise captured on this page), alternating bass through changing chords (ex. 4), and the trading-voices isolate-then-reintegrate listening drill (ex. 5). Direct full-length deep-dive companion to the exercise-3 clip below. → Sound Guitar Lessons With Jared, [Enhance your fingerpicking with these thumb independence guitar exercises](https://www.youtube.com/watch?v=-egKf1llm00)
-- **A drone-plus-moving-voice variant of the thumb/finger split, used to compose (not just execute) an original fingerstyle part.** Thumb (p) plucks two open drone strings together (open B + open G, in G major), index (i) plays a fretted diatonic-10th shape above them, counted as a repeating 1-2-3-4-1-2 figure — same thumb-holds-one-voice/fingers-move-independently split this page documents, but the thumb's "held" part is a drone dyad rather than a single walking bass root, and the piece it produces is original material, not an arrangement of an existing song. Full compositional device (the diatonic-10ths-over-a-drone idea this pattern executes, plus the chromatic passing-shape technique layered on top) → [[Diatonic Tenths Over a Drone with Chromatic Passing Shapes]]. → [[Diatonic Tenths Over a Drone with Chromatic Passing Shapes]] — Sound Guitar Lessons With Jared, [How I wrote this unique fingerstyle guitar part with chromaticism](https://www.youtube.com/watch?v=QIqV9TMf66U)
-- **A finished-arrangement instance of thumb independence, worked measure-by-measure on "Georgia on My Mind": an opening Travis-picking/Chet-Atkins-style alternating bass under a held chord, then melody and bass held as genuinely separate, independently-timed voices through the rest of the piece** — described directly as the trait that defines "great solo guitar playing, fingerstyle and classical guitar." Concretely: pluck a C chord, 4th finger to the 3rd fret, then the picking-hand **thumb** plucks fret 2 string 4 for the alternating-bass moment; later, a pinky note is reached via a wrist rotation while a first-finger note keeps ringing elsewhere, executing the melody/bass split physically rather than just in theory. Full arrangement → [[🎵 HOAGY CARMICHAEL - Georgia on My Mind (Guitar)]]. → [[Chord Melody Arranging]] — Sound Guitar Lessons With Jared, [Georgia on My Mind Fingerstyle Guitar Tutorial (With Sheet Music & Tab)](https://www.youtube.com/watch?v=-HjQmFifw0Y)
-- **The full technique on this page — root-only thumb, adding scale notes above it, and applying it to a full song as a pre-arrangement step.** Exercise 3 of a fingerstyle series aimed at playing two independent parts on one guitar. → [[Chord Melody Arranging]] — Sound Guitar Lessons With Jared, [Soloing, Theory, Fingerstyle, & More - My 10 Favorite Lessons of 2023](https://www.youtube.com/watch?v=xeFuUkMRBBM)
+- **A shred-context application, not a solo-guitar-arrangement one: thumb/index alternation used for fast lead lines rather than bass+melody independence.**
+  - Thumb plucks the lowest note in a group, index plucks the highest
+  - The speed trick is a pull-off to an open string wedged between the two plucked notes so each three-note group only costs two actual strokes (index → pull-off to open string → thumb), naturally landing as a triplet.
+  - Worked from a slow two-note foundation (thumb/index alternating on a metronome) up to the full pattern, then moved through a scale in different positions.
+  - → [[Can You Shred WITHOUT A Pick?? - Fast Fingerpicking Lesson]] — BERNTH, [Can You Shred WITHOUT A Pick?? - Fast Fingerpicking Lesson](https://www.youtube.com/watch?v=SCW6WLS-aKE)
+- **A full 17-minute deep dive purely on Exercise 1 (single-note drone + improvised melody)**
+  - Gamified as "don't miss the bass note or start over"
+  - The source of the granular 9-step rhythmic-duration ladder (whole notes → dotted halves → halves → dotted quarters+rest → quarters → dotted eighths → eighths → quarter triplets → 16ths) and the string-position/octave/moving-harmony/scale-swap variations now folded into Exercise 1 above.
+  - → [[Fingerstyle Guitar Challenge That Sounds Amazing]] — Sound Guitar Lessons With Jared, [Fingerstyle Guitar Challenge That Sounds Amazing - Take fingerstyle noodling to the next level](https://www.youtube.com/watch?v=9IcQUiDYozc)
+- **The full five-exercise progression on this page**
+  - Single-note drone + improvised melody (ex. 1), alternating root-fifth bass under a static chord (ex. 2), root-only thumb under a changing chord (ex. 3, previously the only exercise captured on this page), alternating bass through changing chords (ex. 4), and the trading-voices isolate-then-reintegrate listening drill (ex. 5).
+  - Direct full-length deep-dive companion to the exercise-3 clip below. → Sound Guitar Lessons With Jared, [Enhance your fingerpicking with these thumb independence guitar exercises](https://www.youtube.com/watch?v=-egKf1llm00)
+- **A drone-plus-moving-voice variant of the thumb/finger split, used to compose (not just execute) an original fingerstyle part.**
+  - Thumb (p) plucks two open drone strings together (open B + open G, in G major), index (i) plays a fretted diatonic-10th shape above them, counted as a repeating 1-2-3-4-1-2 figure
+  - Same thumb-holds-one-voice/fingers-move-independently split this page documents, but the thumb's "held" part is a drone dyad rather than a single walking bass root, and the piece it produces is original material, not an arrangement of an existing song.
+  - Full compositional device (the diatonic-10ths-over-a-drone idea this pattern executes, plus the chromatic passing-shape technique layered on top)
+  - → [[Diatonic Tenths Over a Drone with Chromatic Passing Shapes]].
+    - → [[Diatonic Tenths Over a Drone with Chromatic Passing Shapes]] — Sound Guitar Lessons With Jared, [How I wrote this unique fingerstyle guitar part with chromaticism](https://www.youtube.com/watch?v=QIqV9TMf66U)
+- **A finished-arrangement instance of thumb independence, worked measure-by-measure on "Georgia on My Mind": an opening Travis-picking/Chet-Atkins-style alternating bass under a held chord, then melody and bass held as genuinely separate, independently-timed voices through the rest of the piece**
+  - Described directly as the trait that defines "great solo guitar playing, fingerstyle and classical guitar." Concretely: pluck a C chord, 4th finger to the 3rd fret, then the picking-hand **thumb** plucks fret 2 string 4 for the alternating-bass moment
+  - Later, a pinky note is reached via a wrist rotation while a first-finger note keeps ringing elsewhere, executing the melody/bass split physically rather than just in theory.
+  - Full arrangement → [[🎵 HOAGY CARMICHAEL - Georgia on My Mind (Guitar)]].
+  - → [[Chord Melody Arranging]] — Sound Guitar Lessons With Jared, [Georgia on My Mind Fingerstyle Guitar Tutorial (With Sheet Music & Tab)](https://www.youtube.com/watch?v=-HjQmFifw0Y)
+- **The full technique on this page — root-only thumb, adding scale notes above it, and applying it to a full song as a pre-arrangement step.**
+  - Exercise 3 of a fingerstyle series aimed at playing two independent parts on one guitar.
+  - → [[Chord Melody Arranging]] — Sound Guitar Lessons With Jared, [Soloing, Theory, Fingerstyle, & More - My 10 Favorite Lessons of 2023](https://www.youtube.com/watch?v=xeFuUkMRBBM)

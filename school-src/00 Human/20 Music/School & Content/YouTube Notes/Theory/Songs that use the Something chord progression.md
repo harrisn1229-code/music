@@ -24,7 +24,8 @@ Answering a viewer question, Bennett traces the descending line-cliché progress
 
 - **The progression**: C – Cmaj7 – C7 – F, the top voice walking C→B→B♭ over an otherwise-static chord before the harmony moves to F.
 - **Why C7 resolves to F**: C7 isn't diatonic to C major (its B♭ isn't in the key) — it's a secondary dominant, specifically the V of IV (F's own dominant chord), so the ear feels a strong pull from C7 to F even though we never actually left the key of C.
-- **Line cliché, defined**: a chromatic line moving in one voice (top or bottom) while the rest of the chord holds still. Strictly, only the first three chords here (C–Cmaj7–C7) count as a pure line cliché, since the move to F changes another voice (E→F) alongside the line — the melodic device is still audible into the IV chord, just not in the strict textbook sense past that point.
+- **Line cliché, defined**: a chromatic line moving in one voice (top or bottom) while the rest of the chord holds still. Strictly, only the first three chords here (C–Cmaj7–C7) count as a pure line cliché, since the move to F changes another voice (E→F) alongside the line
+  - The melodic device is still audible into the IV chord, just not in the strict textbook sense past that point.
 - **The line can run in the bass instead of the top voice** — same chords, same function, different register, audibly different character.
 - **Common extension**: IV → iv (minor four) → I — continuing the chromatic-descent logic one more step (by darkening the IV chord's quality) before resolving home, for a melancholic color.
 - **Paul McCartney's bassline** on the original "Something" is non-root-motion and exploratory enough that the 2nd chord (Cmaj7) is actually voiced as a 2nd-inversion (C/G), not root position — cited as one of his most celebrated Beatles basslines.

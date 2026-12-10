@@ -57,9 +57,14 @@ enrich_note: "cover left blank — album filled (Columbia's 1946 Show Boat reviv
 ## Steal this
 
 - **Pick one standard that happens to be harmonically dense and drill it as a survey of the whole vocabulary, rather than sampling one device per tune across many tunes.** → [[Song Practice]]
-- **A diminished chord's resolution DIRECTION decides how to play it** — resolving up a half step into a dominant target → read it as a rootless dominant a half step below; resolving DOWN → read it as triads out of the diminished scale instead. A clean, generalizable rule, not tune-specific. → [[Diminished Chords]]
+- **A diminished chord's resolution DIRECTION decides how to play it**
+  - Resolving up a half step into a dominant target → read it as a rootless dominant a half step below; resolving DOWN → read it as triads out of the diminished scale instead.
+  - A clean, generalizable rule, not tune-specific.
+  - → [[Diminished Chords]]
 - **"Dominant two chord" and "backdoor dominant" are the same underlying sound wearing two different chord-symbol hats** — both get the lydian-dominant/tonic-dominant treatment (melodic minor off the 5th), so learning one grip vocabulary covers both. → [[Modal Jazz]] § *Tonic dominant*, [[Turnarounds]] § *Backdoor*
-- **When a passage looks harmonically overwhelming, there's almost always a cheaper legal read available** — outline the key center instead of chasing every chord (walkup progressions), or lean on a single pentatonic scale across a dense turnaround (Tadd Dameron) — reserve the literal chord-by-chord read for when you actually want that level of detail. → [[Chord Progressions]], [[Turnarounds]]
+- **When a passage looks harmonically overwhelming, there's almost always a cheaper legal read available**
+  - Outline the key center instead of chasing every chord (walkup progressions), or lean on a single pentatonic scale across a dense turnaround (Tadd Dameron) — reserve the literal chord-by-chord read for when you actually want that level of detail.
+  - → [[Chord Progressions]], [[Turnarounds]]
 - **Some chord changes exist to harmonize the melody, not to move through function — check whether the "chord progression" is actually just voicing a static or repeating melody note before analyzing it as real harmonic motion.** → [[Reharmonization]]
 
 ## Why I like it

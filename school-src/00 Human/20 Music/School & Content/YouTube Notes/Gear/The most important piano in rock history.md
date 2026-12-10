@@ -36,7 +36,8 @@ Gear history, not theory: the story of a single handmade C. Bechstein grand pian
   - The Boomtown Rats — "I Don't Like Mondays" (1979).
   - Also named more loosely: Manfred Mann, Genesis, Supertramp, Nick Cave and the Bad Seeds.
 - **General instrument-character lesson**: a mass-produced modern instrument (the video's own example: a Nord Piano 3) sounds essentially identical unit-to-unit; a century-old handmade piano, by contrast, develops genuinely one-of-a-kind character from its specific construction and maintenance history — part of why a "the studio's own piano" story like this one becomes a lasting part of a recording's identity.
-- **What happened to it**: Trident Studios sold in 1981; the piano's post-studio history is murky and only sourced to unverified secondhand studio-worker accounts — reportedly damaged when a crane cable snapped during the move out, possibly repaired and resold, possibly restrung at some point and "never sounded the same" afterward. Reportedly sold at auction in 2008 for £200,000; current location/owner unknown.
+- **What happened to it**: Trident Studios sold in 1981; the piano's post-studio history is murky and only sourced to unverified secondhand studio-worker accounts
+  - Reportedly damaged when a crane cable snapped during the move out, possibly repaired and resold, possibly restrung at some point and "never sounded the same" afterward. Reportedly sold at auction in 2008 for £200,000; current location/owner unknown.
 
 ## Routed to
 

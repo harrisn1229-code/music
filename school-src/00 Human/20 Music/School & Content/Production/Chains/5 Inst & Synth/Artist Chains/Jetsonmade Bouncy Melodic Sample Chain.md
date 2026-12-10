@@ -92,7 +92,7 @@ tags: [chain, keys, synths, trap, plugg, style, sampling, vocal-chop]
 ## Variations
 
 - **The reverse-and-pitch-down-an-octave verse trick generalizes to any melodic sample flip**
-  - a cheap way to signal a section change using only the material already built, no new instrumentation required.
+  - A cheap way to signal a section change using only the material already built, no new instrumentation required.
   - Directly comparable to the half-time/kick-out toggles used for the same purpose on [[Southside Dark Synth Trap Chain]] and [[Future-Style Vintage Sample Chain]] — a third distinct "signal the section via processing, not new parts" mechanism on this vault.
 - **Skip-the-kick-when-the-808-already-hits is a reusable rule, not specific to this beat** — any build where the bass/808 has a strong front-end attack is a candidate to drop the kick entirely rather than fight for space.
 - **Extracting a bassline from a finished bounce (instead of writing a fresh 808) is worth trying whenever a sample's own low end already reads right** — see [[Sampling and Sound Selection]] for the owned-lane equivalent (Melodyne-based note extraction).

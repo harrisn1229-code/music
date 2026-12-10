@@ -22,7 +22,8 @@ Deliberately alternate-picks arpeggio shapes (minor, major, diminished, descendi
 
 ## What's taught
 
-- **Why arpeggio shapes, alternate-picked, is uniquely hard:** most fast fretboard-spanning material (3-notes-per-string scale runs) lets you settle into one favorable picking angle and hold it, because the same stroke tends to open each new string. One-note-per-string arpeggio shapes remove that shortcut entirely — the pattern is constantly flipping which stroke opens the next string, so no single fixed angle serves the whole shape.
+- **Why arpeggio shapes, alternate-picked, is uniquely hard:** most fast fretboard-spanning material (3-notes-per-string scale runs) lets you settle into one favorable picking angle and hold it, because the same stroke tends to open each new string. One-note-per-string arpeggio shapes remove that shortcut entirely
+  - The pattern is constantly flipping which stroke opens the next string, so no single fixed angle serves the whole shape.
 - **The actual training target is stated explicitly: NOT "learn to alternate-pick arpeggios instead of sweeping them."**
   - At real performance tempo, sweep/economy picking remains the faster, easier choice for these shapes — physically superior for raw speed.
   - The point of drilling them with strict alternate picking instead is to build a more adaptable picking-angle vocabulary that transfers to *other* odd alternate-picking patterns encountered elsewhere, not to replace sweep picking as the go-to technique for arpeggios specifically.

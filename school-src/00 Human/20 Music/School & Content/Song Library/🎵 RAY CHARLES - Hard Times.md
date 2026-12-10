@@ -45,7 +45,8 @@ music_enriched: true
 - **Passing diminished chord** between IV and I (♯IV°).
 - **Chromatically walked VI7 turnaround** — C7 sliding down in half steps, then the closing V (B♭7) sends the form back to the top.
 
-→ **I – V7/vi – vi – (ii-V-I of IV) – IV – ♯IV°(passing) – I – VI7(turnaround) – V** — the same jazz-blues 1-6-2-5 family already documented on [[Blues Form and Harmony]] and [[Turnarounds]], just with the "6" reached via a secondary dominant (G7) rather than a plain vi chord, and the "2-5" landing on the IV rather than the I. Full bar-by-bar reconstruction (from Jack Ruch's spoken-changes video, not a verified lead sheet) below.
+- → **I – V7/vi – vi – (ii-V-I of IV) – IV – ♯IV°(passing) – I – VI7(turnaround) – V**
+- The same jazz-blues I–VI–ii–V family already documented on [[Blues Form and Harmony]] and [[Turnarounds]], just with the "6" reached via a secondary dominant (G7) rather than a plain vi chord, and the "2-5" landing on the IV rather than the I. Full bar-by-bar reconstruction (from Jack Ruch's spoken-changes video, not a verified lead sheet) below.
 
 **Reconstructed from the video's spoken chord names** (Ruch shows chord names on screen against a backing track rather than reciting a lead sheet — treat this as best-effort, not a verified transcription, and check against the video or a real lead sheet before relying on it for performance):
 
@@ -66,9 +67,16 @@ music_enriched: true
 ## The three-level soloing map (Jack Ruch's lesson)
 Same tune, same solo skeleton, three passes with increasing harmonic sophistication — see [[Soloing Over Changes in 3 LEVELS!]] for full detail on each level.
 
-- **Level 1 — pentatonic blues foundation.** E♭ major pentatonic (two CAGED-adjacent shapes, C-shape and A-shape, rooted 6th fret/A string) for the bright/sweet sound, switching to E♭ minor pentatonic specifically at the C→B→B♭ walk-down over the passing diminished chord. Phrasing/dynamics/touch over theory. → [[Diagonal Pentatonic Blues Soloing]]
-- **Level 2 — chord-tone/arpeggio outlining.** Each chord's root-3rd-5th-♭7 arpeggio, fingered with CAGED-adjacent shapes kept in one small position (the whole E♭-G7-Cm7-B♭m7 stretch stays in one ~5-fret zone), stitched together with chromatic connecting tones and blended back into Level 1's pentatonic phrasing. → [[Arpeggio Shapes for Playing Over Changes]], [[Chord-Tone Soloing]]
-- **Level 3 — the altered scale over the three functioning dominants.** G altered (over G7→Cm), E♭ altered (over the E♭7 in the 251 to A♭), and B♭ altered (over the closing V7) — same shape relocated to each root, always resolved onto a chord tone of the next chord on the downbeat. → [[Scale Modes Reference]], [[Altered Chords]]
+- **Level 1 — pentatonic blues foundation.**
+  - E♭ major pentatonic (two CAGED-adjacent shapes, C-shape and A-shape, rooted 6th fret/A string) for the bright/sweet sound, switching to E♭ minor pentatonic specifically at the C→B→B♭ walk-down over the passing diminished chord.
+  - Phrasing/dynamics/touch over theory.
+  - → [[Diagonal Pentatonic Blues Soloing]]
+- **Level 2 — chord-tone/arpeggio outlining.**
+  - Each chord's root-3rd-5th-♭7 arpeggio, fingered with CAGED-adjacent shapes kept in one small position (the whole E♭-G7-Cm7-B♭m7 stretch stays in one ~5-fret zone), stitched together with chromatic connecting tones and blended back into Level 1's pentatonic phrasing.
+  - → [[Arpeggio Shapes for Playing Over Changes]], [[Chord-Tone Soloing]]
+- **Level 3 — the altered scale over the three functioning dominants.**
+  - G altered (over G7→Cm), E♭ altered (over the E♭7 in the 251 to A♭), and B♭ altered (over the closing V7) — same shape relocated to each root, always resolved onto a chord tone of the next chord on the downbeat.
+  - → [[Scale Modes Reference]], [[Altered Chords]]
 
 ## Steal this
 - **Practice a new tune in exactly this order** — plain pentatonic/blues phrasing first (touch and space, no theory pressure), then chord-tone/arpeggio precision, then altered/outside color — rather than trying to sound "advanced" on the first pass.

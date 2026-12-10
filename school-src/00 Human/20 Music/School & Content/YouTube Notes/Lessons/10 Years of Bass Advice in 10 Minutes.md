@@ -55,7 +55,8 @@ briefed: backlog
 - **[5:53–7:09] Lesson 4 — Fix bad technique; feedback is what tells you what to fix.**
   - Frames Lesson 3 and 4 as directly linked: you can't know *what* the "right stuff" to focus on is without feedback on your own technique.
   - Illustrated with a personal anecdote from Josh's upright-bass study with Karen Zimmerman (Santa Rosa Symphony): upright technique requires keeping the elbow up, and Karen would place a sharp pencil just below where his elbow should sit — not to stab him, but so that *dropping* his elbow meant stabbing himself.
-  - Framed as extreme but effective: "bad technique has consequences... sometimes that's your teacher [with a pencil], but most of the time it's that you have to struggle way harder to play anything" — the takeaway is that bad technique has a real, felt cost even without a dramatic enforcement mechanism, and at some point you have to face and fix it rather than work around it forever.
+  - Framed as extreme but effective: "bad technique has consequences... sometimes that's your teacher [with a pencil], but most of the time it's that you have to struggle way harder to play anything"
+    - The takeaway is that bad technique has a real, felt cost even without a dramatic enforcement mechanism, and at some point you have to face and fix it rather than work around it forever.
 - **[7:09–7:29] Guest clip — guitar teacher Alex Leach gives Josh live technique feedback.**
   - Three concrete tips delivered on camera:
     - (1) **when gripping a chord, be already thinking about the next chord** — anticipate the upcoming shape rather than reacting to it after landing the current one
@@ -93,4 +94,5 @@ briefed: backlog
 ## Source
 
 - [10 Years of Bass Advice in 10 Minutes](https://www.youtube.com/watch?v=D_PeUEPJMZw) — BassBuzz, 10:30.
-- Transcript: captions, high confidence — clean spoken lesson/vlog audio throughout, no music-garbled sections. **Note on extraction:** the vault's standard `yt-transcript.cjs` script returned an empty transcript for this video (its VTT parser expects auto-generated caption markup and this video's caption track is a plain manually-authored track with no inline timing tags, so every line was filtered out as a false "carry-over duplicate"); the transcript was instead parsed directly from the same downloaded `.en.vtt` caption file with a tag-tolerant parser, so this is still a genuine captions-sourced transcript, not Whisper. Full transcript: [[10 Years of Bass Advice in 10 Minutes (transcript)]].
+- Transcript: captions, high confidence — clean spoken lesson/vlog audio throughout, no music-garbled sections. **Note on extraction:** the vault's standard `yt-transcript.cjs` script returned an empty transcript for this video (its VTT parser expects auto-generated caption markup and this video's caption track is a plain manually-authored track with no inline timing tags, so every line was filtered out as a false "carry-over duplicate")
+  - The transcript was instead parsed directly from the same downloaded `.en.vtt` caption file with a tag-tolerant parser, so this is still a genuine captions-sourced transcript, not Whisper. Full transcript: [[10 Years of Bass Advice in 10 Minutes (transcript)]].

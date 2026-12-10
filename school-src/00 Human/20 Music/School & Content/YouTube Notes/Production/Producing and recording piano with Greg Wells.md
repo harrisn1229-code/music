@@ -20,7 +20,10 @@ briefed: backlog
 ## Synopsis
 
 - A short, on-the-floor tracking-session clip from producer/mixer Greg Wells via Mix with the Masters — a sibling video to [[Bringing vocals out of the speakers with Greg Wells]] (also Wells, also this channel), but concrete and hands-on where that one was pure philosophy.
-  - Wells walks through recording a grand piano part for a track he's rebuilding from a ten-month-old laptop demo, covering three things in sequence: how he's choosing to *play* the part (economically, leaning into repetition, deliberately avoiding harmonic density), the physical mic array capturing it (a three-zone Gefell setup — hammer pair, room pair, and a distant low-end mic), and the signal path getting it to Pro Tools (a Neve 88R console and a Chandler TG-1 compressor run in limit mode).
+  - Wells walks through recording a grand piano part for a track he's rebuilding from a ten-month-old laptop demo, covering three things in sequence.
+    - How he's choosing to *play* the part (economically, leaning into repetition, deliberately avoiding harmonic density)
+    - The physical mic array capturing it (a three-zone Gefell setup — hammer pair, room pair, and a distant low-end mic)
+    - The signal path getting it to Pro Tools (a Neve 88R console and a Chandler TG-1 compressor run in limit mode).
   - The most valuable part of the clip is its second half: a real mid-session problem (a big chord choking the compressor on the featured mic pair) and the fix (backing the compressor off and re-tracking), used as a launching point for a stated philosophy about committing to tracked sounds while staying willing to backpedal — and a closing reflection on mistakes as a normal, even valuable, part of the recording process.
 
 ## Techniques

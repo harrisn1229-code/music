@@ -29,7 +29,9 @@ briefed: backlog
 ## What's taught
 
 - **The "hub-latching approach," named and defined.**
-  - Pick one familiar root-position voicing of a chord and treat it as the "hub"/home base everything else returns to; build inversions rooted on the chord's other tones and jump out to them from the hub, back to the hub, repeatedly — rather than walking a single inversion up the neck string by string (which stays anchored to a moving root instead of one fixed hand position).
+  - Pick one familiar root-position voicing of a chord and treat it as the "hub"/home base everything else returns to
+    - Build inversions rooted on the chord's other tones and jump out to them from the hub, back to the hub, repeatedly
+    - Rather than walking a single inversion up the neck string by string (which stays anchored to a moving root instead of one fixed hand position).
   - Explicitly framed as closer to how comping happens in real playing.
   - Full writeup, including the practice-progression steps and the root→9 doubling trick, on the new technique note [[Hub-Latching Approach]].
 - **Why every voicing has four inversions.** Any 4-note chord (root-3rd-5th-♭7 for a dominant 7) has four inversions — root, 3rd, 5th, or ♭7 on the bottom. Stated as general theory, not specific to this chord type.
@@ -44,7 +46,9 @@ briefed: backlog
 - **Rooted-vs-rootless comping judgment call, tied to whether a bass player is present.**
   - Coming back to the hub (a rooted voicing) frequently, using rootless/upper-structure inversions as short "punches"/statements you venture to and return from, keeps a run of comping from losing the sense of the root — especially in **solo guitar**, where nothing else covers it.
   - With a bass player in the band, this constraint relaxes and you can live in rootless upper voicings much more freely since the root is covered elsewhere.
-- **Playing-hand technique, mentioned in passing while demonstrating:** slides into some voicings rather than picking cleanly; fingerstyle order is thumb first, then fingers; a pick-player should just strum. A common voicing-shape habit noted: playing the top note first, then filling in the rest underneath gives the chord "a little melody on top" — an easy way to add a chord-melody feel without deliberately arranging one.
+- **Playing-hand technique, mentioned in passing while demonstrating:** slides into some voicings rather than picking cleanly; fingerstyle order is thumb first, then fingers
+  - A pick-player should just strum. A common voicing-shape habit noted: playing the top note first, then filling in the rest underneath gives the chord "a little melody on top"
+  - An easy way to add a chord-melody feel without deliberately arranging one.
 - **Doubling the vocabulary — substitute the 9th for the root in every voicing already learned.**
   - Take each inversion from the path (plain 1-3-5-♭7 shapes) and replace its root with the note a whole step up (the 9th) — same "shift a known shape's root a whole step to build the 9" logic already documented on [[Extended Chords]], here applied across an entire hub-latched path at once rather than one voicing.
   - States this "doubles our voicings... without too much headache," since the hand only needs to know where the root is and slide it.

@@ -29,7 +29,8 @@ A deliberately narrowed modes lesson — only Aeolian (natural minor) vs. Phrygi
   - Worked with two E-rooted metal power-chord riffs: riff 1 built from E-F♯-G power chords (F♯ = Aeolian's major 2nd) calls for natural minor; riff 2 built from E-F-G power chords (F = Phrygian's minor 2nd) calls for Phrygian.
   - Playing the "wrong" scale audibly clashes — demonstrated directly: Phrygian's F over the F♯-containing riff, and natural minor's F♯ over the F-containing riff, both sound "terrible"/dissonant in an unintended way.
   - **Key takeaway stated directly: the chords/riff in the background dictate the correct scale choice — you can't pick a mode just because you personally like its sound**, and neither scale is a universal "safe" default.
-- **Being theoretically correct doesn't guarantee sounding good — a caution about dissonant scale degrees.** Even when playing the objectively "correct" scale (Phrygian over the Phrygian-flavored riff), constantly landing/accenting the scale's own most dissonant note (the ♭2, plus a mention of the ♭6) still sounds bad if overused without care — these notes are legitimate tension/color tools, not notes to lean on by default just because they're technically in-key.
+- **Being theoretically correct doesn't guarantee sounding good — a caution about dissonant scale degrees.** Even when playing the objectively "correct" scale (Phrygian over the Phrygian-flavored riff), constantly landing/accenting the scale's own most dissonant note (the ♭2, plus a mention of the ♭6) still sounds bad if overused without care
+  - These notes are legitimate tension/color tools, not notes to lean on by default just because they're technically in-key.
 
 No production/gear content.
 

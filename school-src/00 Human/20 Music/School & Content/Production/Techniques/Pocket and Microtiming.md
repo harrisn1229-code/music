@@ -107,31 +107,36 @@ Now your stiff MIDI inherits the microtiming of a real drummer. Everything shari
   - Reusable perceived-tempo device: a busy, syncopated counter-part under a slower main part reads as more urgent than the tempo alone suggests.
   - → [[Rhythm and Groove]] — Mix with the Masters (Paul Epworth), [[Paul Epworth opens up the session for Adele's "Rolling In The Deep"]]
 - **The exact repeatable keyboard shortcut behind loner's recurring "separate the hi-hat from the kick" nudge, named for the first time — a third confirmed sighting of the same shorten/pitch-down/off-grid hi-hat recipe.**
-  - After shortening a hi-hat's tail and pitching it down, the timing nudge itself is done with a specific, named workflow: **Select None → Ctrl+A (select all) → Shift-right arrow twice**
-  - "so it's got like — it's separated from the kick, it's not hitting straight away." The same three-step recipe (shorten, pitch down, nudge off-grid) already appears twice elsewhere on this vault from this channel (the Bryson Tiller bounce recipe and the UK garage 4-tick-right recipe logged below) described only qualitatively or with a different tick count
+  - After shortening a hi-hat's tail and pitching it down, the timing nudge itself is done with a specific, named workflow: **Select None → Ctrl+A (select all) → Shift-right arrow twice**.
+  - "so it's got like — it's separated from the kick, it's not hitting straight away."
+  - The same three-step recipe (shorten, pitch down, nudge off-grid) already appears twice elsewhere in this vault from this channel (the Bryson Tiller bounce recipe and the UK garage 4-tick-right recipe logged below), described only qualitatively or with a different tick count
   - This is the first sighting to name the actual keyboard shortcut used to do the nudging.
   - → [[Genre Drum Patterns]], [[2 Drums/1 Drums Hat Track|Drums Hat Track]], [[Synthwave]] — loner, [how to make an 80's synthwave/pop beat for the weeknd.](https://www.youtube.com/watch?v=dWhh27UFWhY)
 - **Two studio-take timing quirks on the same riff, both framed as maybe-intentional/maybe-sloppy but genre-appropriate either way — a real-recording case study in when "off the grid" reads as character instead of a mistake.**
-  - BassBuzz's breakdown of Nirvana's "Smells Like Teen Spirit" (bass by Krist Novoselic) surfaces two separate microtiming quirks in the Level 5 (closest-to-the-record) pass, both isolated to the bass: **(1) A slide that starts late, on a triplet subdivision.** The song's "monster" intro slide (1st fret up to the 6th, back down) is usually covered starting on a clean, even beat subdivision
+  - BassBuzz's breakdown of Nirvana's "Smells Like Teen Spirit" (bass by Krist Novoselic) surfaces two microtiming quirks in the Level 5 (closest-to-the-record) pass, both isolated to the bass.
+  - **(1) A slide that starts late, on a triplet subdivision.**
+    - The "monster" intro slide (1st fret up to the 6th, back down) is usually covered starting on a clean, even beat subdivision.
   - But the actual studio bass track starts it noticeably later, as if the beat were divided into a triplet and the slide begins on the triplet's last third rather than an even subdivision.
   - Notably, Novoselic doesn't reproduce this in live footage (the slide comes in earlier there), which points toward a one-take studio artifact rather than a deliberate, repeatable performance choice.
-  - **(2) Uneven off-beat 16th notes on beat 3**, the same four 16ths this video's Level 3 rhythm section counts as "three-e-and-a" — on the record they aren't evenly spaced
+  - **(2) Uneven off-beat 16th notes on beat 3**, the same four 16ths this video's Level 3 rhythm section counts as "three-e-and-a" — on the record they aren't evenly spaced.
   - The off-beat 16ths land audibly late, and neither the guitar nor the drums match that lateness, so it's isolated to the bass alone.
-  - **The framing for both, useful as a template for judgment calls like it:** BassBuzz explicitly declines to resolve intentional-vs-sloppy either way, and instead argues it barely matters for the listener
-  - Recorded in an era before "everyone was perfectly lining up every single rhythm on the grid," the imprecision reads as part of the genre's identity, compared directly to "the ripped jeans and the greasy hair and the oversized flannel that makes it all grunge." A useful genre-specific data point for this page's own "not everything shifts together" / "past about 40ms it reads as a mistake" framework above: grunge is a case where audible, unmatched-across-instruments lateness reads as authenticity rather than error, the opposite of how the same offset would land in a genre built on tight quantization.
+  - **The framing for both, useful as a template for judgment calls like it:** BassBuzz explicitly declines to resolve intentional-vs-sloppy either way, and instead argues it barely matters for the listener.
+  - Recorded before "everyone was perfectly lining up every single rhythm on the grid," the imprecision reads as part of the genre's identity: "the ripped jeans and the greasy hair and the oversized flannel that makes it all grunge."
+  - A genre-specific data point for this page's "not everything shifts together" / "past about 40 ms it reads as a mistake" framework above.
+  - In grunge, audible lateness unmatched across instruments reads as authenticity rather than error; the same offset would land the opposite way in a genre built on tight quantization.
   - → [[Locking In With the Drummer]] (this video's Level 3 rhythm-following content), [[Bass Slide Technique]] (the slide's fingering/mechanics) — BassBuzz, [[The 5 Levels of Smells Like Teen Spirit (For Bass)]]
 - **The same push/pull-the-beat move, demonstrated live on a fretted instrument rather than in a DAW — and the explicit prerequisite the production-side framing above tends to skip.**
-  - A bass player pushing slightly ahead of the beat gets a "more insistent, driving, falling over the cliff" feeling
+  - A bass player pushing slightly ahead of the beat gets a "more insistent, driving, falling over the cliff" feeling.
   - Pulling slightly behind gets a "laid back, fashionably late to the party" feeling — the same two directions this page's Laying Back vs. Pushing section documents, described in performer rather than production language.
   - **The prerequisite named directly: most players don't do this, and you need a genuinely solid foundation of consistent on-the-beat playing before you can pull it off** — attempted without that foundation, an intentional push/pull just reads as drift/sloppiness rather than a deliberate feel choice.
   - Full context on building that consistency-first foundation (the skill this page's push/pull assumes is already in place): [[Locking In With the Drummer]]. → BassBuzz, [[Why Beginner - Intermediate Bassists Sound “Karaoke-y”]]
 - **A named, repeatable off-grid amount for UK garage bounce snares: exactly 4 ticks right, selected as a group and nudged with the right-arrow key.**
-  - Rather than dragging each note by ear, extra "bounce" snares placed between the normal on-grid backbeat hits get Select-None'd, group-selected, then nudged right 4 times with the arrow key
-  - a small, specific, repeatable offset (not "a little late," an actual tick count) credited as the source of garage's characteristic bounce and natural feel, especially once claps/hats/kick layer in around it.
+  - Rather than dragging each note by ear, extra "bounce" snares placed between the normal on-grid backbeat hits get Select-None'd, group-selected, then nudged right 4 times with the arrow key.
+  - A small, specific, repeatable offset (not "a little late," an actual tick count) credited as the source of garage's characteristic bounce and natural feel, especially once claps/hats/kick layer in around it.
   - The second hi-hat in the same build gets the same off-grid shift treatment, plus its tail shortened via the device's Out knob, for "where the bounce really comes in." Full kit-build order on [[Genre Drum Patterns]].
   - → [[Genre Drum Patterns]] — loner, [i combined r&b melodies with uk garage drums to make an insane beat (crazy bounce!?)](https://www.youtube.com/watch?v=I4-jcoCVdC0)
 - **Shift one hi-hat layer noticeably late off the grid — described as "really off the grid" — specifically for a natural, live-feeling swing, as one of three differently-timed/processed hi-hat layers stacked together.**
-  - Rather than a subtle nudge, this hi-hat is dragged far enough off-grid that the lateness is audible, layered against an "old-school acoustic" hat (timed normally) and a "modern" hat with rolls
+  - Rather than a subtle nudge, this hi-hat is dragged far enough off-grid that the lateness is audible, layered against an "old-school acoustic" hat (timed normally) and a "modern" hat with rolls.
   - The deliberate off-grid layer is what sells the live/human feel against the other two, more quantized layers.
   - Reconstructing a Tory Lanez-style beat's "boom-bappy swing mixed with modern sounds."
   - → [[Genre Drum Patterns]], [[Rhythm and Groove]], [[Tory Lanez Underwater Synth Chain]] — loner, [how to make melodic r&b beats for tory lanez & chris brown (underwater synth/vocal sample)](https://www.youtube.com/watch?v=7JCup6FVW5o)
@@ -142,7 +147,7 @@ Now your stiff MIDI inherits the microtiming of a real drummer. Everything shari
   - → [[Simpler]], [[Sound Selection Guide]], [[Kendrick Lamar Soul Sample Chain]] — loner, [how to make the most realistic vintage soul samples for kendrick lamar!?](https://www.youtube.com/watch?v=oMbeATqXOww)
 - **Randomly push individual drum notes back off the grid, "here and there," for a natural feel — a manual/random nudge rather than a groove template.**
   - On a from-scratch vintage psych-rock drum build (Ludwig Oyster Black Pearl replica in Addictive Drums 2), a simple pattern (snares hitting normally, kicks spaced well apart) had some notes deliberately pushed back off-grid at random points, described simply as giving "a more natural feel"
-  - a lighter-touch, less systematic move than a full groove-template humanization pass.
+  - A lighter-touch, less systematic move than a full groove-template humanization pass.
   - → [[Sound Selection Guide]], [[Beatles Psych-Rock Sample Chain]] — loner, [these 1960's production secrets will change the way you make samples!?](https://www.youtube.com/watch?v=Ngz_fZraTP4)
 - **Play drums in by hand and leave them unquantized when recreating an acoustic-era swing feel — the swing IS the character being recreated.**
   - Rebuilding a Marvin Gaye-style 70s soul drum pattern (kick/hi-hat/perc, Addictive Drums), the part was performed live rather than programmed-then-quantized, because grid-snapping the performance away loses the exact thing the recreation is going for.

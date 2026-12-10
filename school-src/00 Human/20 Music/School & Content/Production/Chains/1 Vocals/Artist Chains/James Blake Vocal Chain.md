@@ -29,7 +29,7 @@ status: reference
 3. **[[Pro-Q 4]] — Basic EQ** — HPF the low end (general starting point ~80–120 Hz), one narrow-Q cut pulling out a single ugly resonance found by ear. Owned stand-in for the source's "basic SSL EQ." See [[EQ]].
 4. **[[Soothe2]] — Resonance suppression** — "softening the aggression," a second-pass catch for whatever the EQ notch above didn't fully deal with.
 5. **[[Pro-Q 4]] — Proximity-effect correction (AudioSuite/offline)**
-   - a batch, non-realtime dynamic-EQ pass targeting inconsistent low-mid buildup from mic-distance changes between phrases, applied surgically to specific bothersome words rather than the whole take.
+   - A batch, non-realtime dynamic-EQ pass targeting inconsistent low-mid buildup from mic-distance changes between phrases, applied surgically to specific bothersome words rather than the whole take.
    - See [[Vocal Mic Technique]]. 🎬 *From video:* this whole stage only exists because the vocal is wet/printed — a dry take would get a normal compressor here instead.
 6. **[[Pro-C 2]] — Parallel compression (the only compression on the lead)** — deliberately parallel, not serial, specifically to preserve the artist's original dynamic performance while still "tucking in" a slightly denser version. See [[Parallel Processing]].
 7. **[[Pro-DS]] — De-ess (second pass)** — catches sibilance any of the above stages (esp. the drive/saturation stage) reintroduced or exaggerated.

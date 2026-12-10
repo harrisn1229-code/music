@@ -36,7 +36,8 @@ Augmented chords (major triad, ♯5) as a dominant-substitute and voice-leading 
   - (David Bowie, pre-chorus) — an ASCENDING line cliché (A♭/E♭ → E+ → Fm → A♭7/G♭, repeated a step higher for the second half) where the augmented chord appears as one step of the rising bass line.
   - Composers likely arrive at these augmented chords as a side effect of moving one voice by step, not by deliberately reaching for "an augmented chord." → [[Line Cliché]].
 - **Genuine notational quirk — augmented chords can't be truly inverted**: because an augmented triad is built from two stacked major 3rds (fully symmetric), "inverting" C+ (putting E at the bottom) doesn't produce "C+/E" — the resulting notes ARE literally E+ instead, and inverting again yields G♯+.
-  - Any given augmented chord can correctly be named three different ways (its three "inversions" are really three separate augmented chords sharing the same notes) — real transcriptions of "Life on Mars?" disagree on whether to call the same sound "E+" or "C+/E." Bennett's rule of thumb: pick whichever name is simplest to read, since chord symbols exist to make playing easier, not to be maximally "correct."
+  - Any given augmented chord can correctly be named three different ways (its three "inversions" are really three separate augmented chords sharing the same notes)
+    - Real transcriptions of "Life on Mars?" disagree on whether to call the same sound "E+" or "C+/E." Bennett's rule of thumb: pick whichever name is simplest to read, since chord symbols exist to make playing easier, not to be maximally "correct."
 
 ## Routed to
 

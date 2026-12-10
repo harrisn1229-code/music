@@ -47,26 +47,37 @@ music_enriched: true
 - **B♭7** = a dominantised **ii7**.
 - **G7** = a passing secondary dominant (**V7/V of vi**) that walks the turnaround down to C7 before it resolves to Fm7.
 
-**Nat Adderley's own recording** reportedly plays **F7 throughout** instead of a clean Fm7. That is the "every chord can be a dominant 7th, the ♭7 is a colour not a tension" convention → [[Blues Form and Harmony]] § *Why every chord is a dominant 7th*. It blurs the line between minor blues and straight dominant blues.
+- **Nat Adderley's own recording** reportedly plays **F7 throughout** instead of a clean Fm7.
+- That is the "every chord can be a dominant 7th, the ♭7 is a colour not a tension" convention → [[Blues Form and Harmony]] § *Why every chord is a dominant 7th*.
+- It blurs the line between minor blues and straight dominant blues.
 
-Doesn't map cleanly onto this vault's `progressions:` controlled vocabulary — 16 bars rather than a 12-bar form, and the closing B♭7-G7-C7 turnaround is a descending secondary-dominant chain rather than a clean I-vi-ii-V shape — so it's tagged `progressions: []` rather than forced onto the closest-sounding label.
+- Doesn't map cleanly onto this vault's `progressions:` controlled vocabulary
+- 16 bars rather than a 12-bar form, and the closing B♭7-G7-C7 turnaround is a descending secondary-dominant chain rather than a clean I-vi-ii-V shape
+- So it's tagged `progressions: []` rather than forced onto the closest-sounding label.
 
-**What the source video actually covers** (a subset of the full form above): only three short excerpts of the solo are analyzed (bar 2, bar 8, bar 12); the full 12-bar/chorus form isn't transcribed in the video itself. Bar 2 sits over an **F minor 7** (the relative minor within A♭ major), bar 8 sits over a **V-I dominant resolution (E♭7 → A♭)**, and bar 12 is played against a stretch of **diatonic A♭-major chords**.
+- **What the source video actually covers** (a subset of the full form above): only three short excerpts of the solo are analyzed (bar 2, bar 8, bar 12)
+- The full 12-bar/chorus form isn't transcribed in the video itself.
+- Bar 2 sits over an **F minor 7** (the relative minor within A♭ major), bar 8 sits over a **V-I dominant resolution (E♭7 → A♭)**, and bar 12 is played against a stretch of **diatonic A♭-major chords**.
 
 ## Solo devices by passage (Nathan Borton's analysis)
 Three short excerpts, each reduced to one reusable device — see [[Solo Analysis and Concept Extraction]] for the general chunk-analyze-name-concept method this lesson loosely follows (without Jack Ruch's explicit "replay it as your own line" step).
 
-- **Bar 2, over F minor 7:** an **A♭ major 7 arpeggio played over Fm7** — three shared notes plus a G that reads as the **9th of Fm9** — reversible (Fm9 arpeggio over A♭maj7 → A♭ major 13 sound), since A♭maj7 and Fm9 are relative major/minor. → [[Arpeggio Shapes for Playing Over Changes]], [[Extended Chords]]
+- **Bar 2, over F minor 7:**
+  - An **A♭ major 7 arpeggio played over Fm7** — three shared notes plus a G that reads as the **9th of Fm9** — reversible (Fm9 arpeggio over A♭maj7 → A♭ major 13 sound), since A♭maj7 and Fm9 are relative major/minor.
+  - → [[Arpeggio Shapes for Playing Over Changes]], [[Extended Chords]]
 - **Bar 8, resolving E♭7 → A♭ (V–I)**
   - **Line** — hits the **9th**, jumps to the **13th**, then the **♭9**, resolving down to the **5th** of the A♭ tonic.
   - **Guitar reading** — an **F minor(maj7) arpeggio shape**.
   - **Condition** — it works over E♭7 only if its ♭3 (**A♭**) is treated as a **passing tone resolving to the 9th (G)**, not a static chord tone. Without the backing chords it just sounds like plain F minor.
   - → [[Extended Chords]], [[Arpeggio Shapes for Playing Over Changes]], [[Chord-Tone Soloing]]
-- **Bar 12, over a diatonic A♭ stretch:** a movable **4-note guitar shape (C-B♭-G-F)** shared with Grant Green, transposable in octaves down the neck and portable across any diatonic chord in the key for an instant extension color — no single "correct" target chord prescribed. → [[Arpeggio Shapes for Playing Over Changes]]
+- **Bar 12, over a diatonic A♭ stretch:**
+  - A movable **4-note guitar shape (C-B♭-G-F)** shared with Grant Green, transposable in octaves down the neck and portable across any diatonic chord in the key for an instant extension color — no single "correct" target chord prescribed.
+  - → [[Arpeggio Shapes for Playing Over Changes]]
 
 ## Steal this
 - **Relative-major/relative-minor arpeggio swap** as a one-shape way to imply a 9th (major arpeggio over the relative minor chord) or a 13th (minor arpeggio over the relative major chord) — reusable any time a minor chord's relative major (or vice versa) is already comfortable under the fingers.
-- **A shape that "doesn't work" over its chord in isolation can still work once one note is reframed as a passing tone resolving into a real chord tone** — always test an extension-heavy line against the actual backing progression before judging it, not a cappella.
+- **A shape that "doesn't work" over its chord in isolation can still work once one note is reframed as a passing tone resolving into a real chord tone**
+  - Always test an extension-heavy line against the actual backing progression before judging it, not a cappella.
 - **A single 4-note shape (C-B♭-G-F) portable across every diatonic chord in a key**, octave-transposable — a low-overhead "extension color" tool to reach for without re-deriving an arpeggio per chord.
 
 ## Why I like it

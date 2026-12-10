@@ -23,7 +23,8 @@ A single-artist deep-dive into Noel Gallagher's openly-acknowledged habit of bui
 ## Techniques
 
 - **Combining two riff elements from one source into a single new riff**: "Cigarettes and Alcohol" fuses T. Rex's "Get It On" chugging E chord AND its descending blues-lick guitar part into one riff.
-- **Full melody/chord/key match, resulting in a lawsuit and credit**: "Whatever" vs. Neil Innes' "How Sweet to Be an Idiot" — identical opening melodic phrase, same descending chord progression, same key (G major); Oasis was sued by Innes' label and Innes received a songwriting credit. Innes later got a cheeky retaliation in on his own Rutles track "Shangri-La," quoting both "Whatever" and "A Day in the Life."
+- **Full melody/chord/key match, resulting in a lawsuit and credit**: "Whatever" vs. Neil Innes' "How Sweet to Be an Idiot" — identical opening melodic phrase, same descending chord progression, same key (G major)
+  - Oasis was sued by Innes' label and Innes received a songwriting credit. Innes later got a cheeky retaliation in on his own Rutles track "Shangri-La," quoting both "Whatever" and "A Day in the Life."
 - **Note-for-note Beatles melody lift, openly acknowledged**: "She's Electric"'s chorus melody matches "While My Guitar Gently Weeps" in places; its outro directly references "With a Little Help from My Friends."
 - **Simplified-riff homage, source acknowledged**: "Don't Look Back in Anger" opens on a simplified version of the piano riff from Lennon's "Imagine."
 - **Unconscious absorption, explicitly described that way by the songwriter**: Gallagher says the "Supersonic" guitar solo lifting George Harrison's "My Sweet Lord" riff wasn't a deliberate choice — "it's just a natural part of how he writes his songs," i.e. internalized influence surfacing without conscious intent, distinct from the deliberate combination technique above.

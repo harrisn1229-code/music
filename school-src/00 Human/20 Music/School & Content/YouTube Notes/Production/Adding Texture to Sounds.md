@@ -23,7 +23,9 @@ A short, simple sound-design lesson demonstrating a 4-stage device chain for tak
 
 ## Techniques
 
-- **4-stage aging texture stack: Erosion (Wide Noise) → Redux (light bit-crush) → Overdrive (light) → Vinyl Distortion (Crackle)** — applied in sequence to a clean pad, each stage adds a different kind of grit/wear rather than relying on one device — Erosion for noise texture, Redux for lo-fi crunch, Overdrive for a pushed/driven character, and Vinyl Distortion's Crackle for a worn, aged top layer. → [[Saturation and Distortion]], [[Erosion]], [[Redux]], [[Overdrive]], [[Vinyl Distortion]]
+- **4-stage aging texture stack: Erosion (Wide Noise) → Redux (light bit-crush) → Overdrive (light) → Vinyl Distortion (Crackle)** — applied in sequence to a clean pad, each stage adds a different kind of grit/wear rather than relying on one device
+  - Erosion for noise texture, Redux for lo-fi crunch, Overdrive for a pushed/driven character, and Vinyl Distortion's Crackle for a worn, aged top layer.
+  - → [[Saturation and Distortion]], [[Erosion]], [[Redux]], [[Overdrive]], [[Vinyl Distortion]]
 
 ## Routed to
 

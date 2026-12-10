@@ -45,7 +45,7 @@ tags: [chain, keys, vocals, guitar, bass, style, sampling, vintage]
 
 - **Instrument:** "SSS Vintage Upright" (see [[Plugin Wishlist]] — second confirmed use of this exact name), copying the same chords an octave up, chosen for its deliberately imperfect/old character.
 - **Processing:**
-  - Velocities pulled down significantly → pushed toward mono (not fully) → panned right → [[ValhallaVintageVerb]] (ambient room preset, short, high mix) → AudioThing Speakers (radio/mic/bathroom-style emulation, see [[Plugin Wishlist]]) → AudioThing Reels ("Excited Tape" preset, wow/flutter pushed up for detune)
+  - Velocities pulled down significantly → pushed toward mono (not fully) → panned right → [[ValhallaVintageVerb]] (ambient room preset, short, high mix) → AudioThing Speakers (radio/mic/bathroom-style emulation, see [[Plugin Wishlist]]) → AudioThing Reels ("Excited Tape" preset, wow/flutter pushed up for detune).
   - → [[Pro-Q 4]] (high-cut) → delay.
 - 🎬 *From video:* automate the reverb's wet/dry mix UP under the last four bars, where only one chord is hitting — the space should track arrangement density, not stay static. → [[Automation]], [[Depth and Space]]
 

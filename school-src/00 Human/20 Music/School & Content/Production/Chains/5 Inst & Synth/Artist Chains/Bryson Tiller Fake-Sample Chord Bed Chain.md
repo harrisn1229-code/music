@@ -36,7 +36,7 @@ tags: [chain, keys, vocals, style, sampling, r&b, 90s, bryson-tiller]
 ## 2. Vocal chop + harmony
 
 1. **Main chop:**
-   - a 4-bar wordless vocal run (deliberate nonsense lyrics — texture, not a topline)
+   - A 4-bar wordless vocal run (deliberate nonsense lyrics — texture, not a topline).
    - → [[Little AlterBoy]] (pitch all the way up, Formant down a little) → EQ (cut lows AND highs) → reverb "to drown it out, space it out." → [[Pitch and Formant]]
 2. **Harmony chop:** a second layer of vocal chops behind the main run, same chain (AlterBoy → reverb → delay). → [[Vocal Stacks and Ad-libs]]
 - 🎬 *From video:* AlterBoy's pitch-up/formant-down move works as well on a texture/sample-style vocal chop as it does on a lead vocal — same recipe, different musical role.

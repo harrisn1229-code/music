@@ -49,7 +49,9 @@ swept: 2026-07-19
 *User-verified chords (corrects an earlier unverified Hooktheory/Ultimate Guitar reading).*
 
 ## Production & Arrangement
-The album's **cinematic closer** — shimmery, soaring synths, an earworm chorus over quick verses. Critics note that *without the drums it reads like a Frank Ocean record*, and **James Blake appears (uncredited)** on the track — which explains the lush, gospel-leaning chord voicings and the airy, processed vocal aesthetic ([Line of Best Fit](https://www.thelineofbestfit.com/reviews/albums/baby-keem-the-melodic-blue-album-review) · [Wikipedia](https://en.wikipedia.org/wiki/The_Melodic_Blue)).
+- The album's **cinematic closer** — shimmery, soaring synths, an earworm chorus over quick verses.
+- Critics note that *without the drums it reads like a Frank Ocean record*, and **James Blake appears (uncredited)** on the track
+- *Source:* which explains the lush, gospel-leaning chord voicings and the airy, processed vocal aesthetic ([Line of Best Fit](https://www.thelineofbestfit.com/reviews/albums/baby-keem-the-melodic-blue-album-review) · [Wikipedia](https://en.wikipedia.org/wiki/The_Melodic_Blue)).
 
 - **Palette:** the maj7/dom7 loop on a warm pad/synth = the harmonic bed; sparse 808 + light trap kit sits *under* it rather than driving it (subtract the drums → ambient R&B).
 - **Vocal treatment:** airy, layered, lightly-tuned lead — the James-Blake-adjacent "processed but intimate" sound (soft tune, air, wide doubles), not hard trap tune.

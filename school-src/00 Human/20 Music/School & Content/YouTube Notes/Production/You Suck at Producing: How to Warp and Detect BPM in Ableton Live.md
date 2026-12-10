@@ -25,7 +25,8 @@ briefed: backlog
 ## Techniques
 - **Set the start marker to the exact first downbeat/kick before detecting BPM** — find the first kick drum's transient in the waveform, move the play marker right up against it, and make sure the clip's start point lines up exactly with that hit.
 - **"Warp From Here (Straight)" locks Ableton's BPM detection to that anchor point** — right-click (Ctrl-click on Mac) the play marker at the exact start of the first downbeat and choose Warp From Here (Straight) rather than letting Ableton guess the downbeat location on its own.
-- **Verify the detected BPM two ways: by ear, then by eye** — turn on the metronome and listen for it to line up with the track's actual drum hits; separately, check visually that every numbered bar/beat marker running along the top of the waveform lines up with a transient bulge all the way through the song, not just at the very start (drift later in the song means the detection isn't actually locked in).
+- **Verify the detected BPM two ways: by ear, then by eye** — turn on the metronome and listen for it to line up with the track's actual drum hits
+  - Separately, check visually that every numbered bar/beat marker running along the top of the waveform lines up with a transient bulge all the way through the song, not just at the very start (drift later in the song means the detection isn't actually locked in).
 - **Switch the warping algorithm from Beats to Complex for extreme tempo changes** — the default Beats algorithm reads noticeably jittery/uneven when the tempo is pushed far from the original (very sped-up or very slowed-down); switching to the Complex algorithm produces a visibly and audibly smoother result at those extremes.
 
 ## Routed to

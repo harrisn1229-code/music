@@ -28,7 +28,8 @@ A deliberate technique+theory combo exercise: the exact same picking pattern and
   - **Phrygian** — lower the 2nd degree (F→F♮ from F♯, i.e. the half-step-above-root color). Named as common in rock/metal for that dark half-step-above-root sound; the practical warning given is not to solo with plain natural minor over a Phrygian riff — landing on the natural 2nd against a Phrygian riff's ♭2 produces obvious unwanted tension.
   - **Dorian** — raise the 6th degree. Described as underused in rock/metal relative to how good it sounds; contrasted directly against natural minor's "sadder" minor 6th.
   - **Harmonic minor** — raise the 7th degree, the "exotic"/oriental-leaning sound already covered in an earlier dedicated lesson.
-- **Mechanical/picking side: strict continuous alternate picking, no slurs.** Deliberately arranged so the same pick-hand angle serves most of the pattern by repeating certain scale positions before a string change — the same "repeat positions to keep one favorable angle" device as this batch's other alternate-picking videos, here applied specifically to make a 4-mode-cycling exercise mechanically approachable rather than adding a second layer of difficulty on top of the theory content.
+- **Mechanical/picking side: strict continuous alternate picking, no slurs.** Deliberately arranged so the same pick-hand angle serves most of the pattern by repeating certain scale positions before a string change
+  - The same "repeat positions to keep one favorable angle" device as this batch's other alternate-picking videos, here applied specifically to make a 4-mode-cycling exercise mechanically approachable rather than adding a second layer of difficulty on top of the theory content.
 - **Explicit scope note:** this is a short-form summary of picking-angle-switching mechanics covered in much more depth in BERNTH's paid 10-week course — flagged here as a paid resource, not pulled into the vault.
 
 ## Routed to

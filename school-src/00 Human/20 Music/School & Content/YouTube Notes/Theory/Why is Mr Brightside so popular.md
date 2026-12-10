@@ -24,7 +24,8 @@ A close read of why The Killers' "Mr. Brightside" (the UK's longest-charting hit
 ## Techniques
 
 - **A deceptively difficult, unusually-voiced guitar riff**: high on the neck (well above the 12th fret) and dependent on ringing open strings, so the fretting hand has to carefully avoid muting them — arrived at by starting from one chord voicing and experimentally moving the bass note around underneath it (up/down/sideways/diagonally).
-- **A near-monotone verse melody as the core catchiness device.** The entire verse melody sits on essentially one note — the tonic (D♭) — which is unusually easy for a crowd to chant along to even without actually singing a melody; contrasted directly against a typical wedding-floor staple like "Livin' on a Prayer," where crowds sing the chorus but not the verse.
+- **A near-monotone verse melody as the core catchiness device.** The entire verse melody sits on essentially one note — the tonic (D♭) — which is unusually easy for a crowd to chant along to even without actually singing a melody
+  - Contrasted directly against a typical wedding-floor staple like "Livin' on a Prayer," where crowds sing the chorus but not the verse.
 - **Identical lyrics across both verses** — the only Killers song where this happens — reinforcing the "everyone already knows these words" effect that drives crowd singalong.
 - **Melodic release engineered by contrast, not new material alone.**
   - Because the verse is deliberately flat/monotone, even a fairly simple pre-chorus/chorus melody reads as a real injection of energy once it finally introduces melodic movement — the release works BECAUSE of what came before it, not from the chorus melody's own complexity.

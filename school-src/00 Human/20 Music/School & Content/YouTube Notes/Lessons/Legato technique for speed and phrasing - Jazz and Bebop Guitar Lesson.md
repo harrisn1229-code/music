@@ -43,11 +43,13 @@ briefed: backlog
 - **A legato note reads softer than a picked note — so technique choice is also a dynamics choice.** Picking a note gives it more attack/volume than hammering onto or pulling off to the same note; choosing legato vs. picking for a given note is a direct way to control which notes in a line pop and which recede, without changing the notes themselves.
 - **Stated rule of thumb (from Jens's own teacher): jazz phrase accents mostly land on high notes, off the beat.** Not an absolute — other notes get accented too — but a real starting heuristic for where to put emphasis in a bebop line.
 - **Applying it: pick the note you want to pop, use legato for the note right before or after it that you want to recede.**
-  - Worked example — line 1's high A: picking it (rather than hammering onto it) makes it land as the phrase's accent point and "gives some life to the phrase"; the same idea runs the other way at a resolution — sliding *into* a resolution note (rather than picking it cleanly) deliberately softens/de-accents the landing, because the note just before the resolution sits higher in pitch than the resolution itself and you don't want the ear pulled toward the arrival.
+  - Worked example — line 1's high A: picking it (rather than hammering onto it) makes it land as the phrase's accent point and "gives some life to the phrase"
+    - The same idea runs the other way at a resolution — sliding *into* a resolution note (rather than picking it cleanly) deliberately softens/de-accents the landing, because the note just before the resolution sits higher in pitch than the resolution itself and you don't want the ear pulled toward the arrival.
 - **This is a distinct, lower-level companion to [[Solo Dynamics and Arc]]'s "hammer-on/pull-off drilling gives you a controlled dismount" point** — that note covers arc-level dynamics (shaping a whole solo); this is the same mechanism (legato = softer, picked = louder) applied note-by-note within a single line.
 
 ### Slides as a dual-purpose device: phrasing *and* position shift
-- **A slide can execute a note and physically relocate the hand at the same time.** Worked example, line 3: sliding is used to move from the hand position for a G minor chord idea into the position needed for the C7 altered scale that follows — one physical motion covers both "play this note" and "get in position to play the next phrase's scale," rather than treating position shifts as a separate mechanical problem from note choice.
+- **A slide can execute a note and physically relocate the hand at the same time.** Worked example, line 3: sliding is used to move from the hand position for a G minor chord idea into the position needed for the C7 altered scale that follows
+  - One physical motion covers both "play this note" and "get in position to play the next phrase's scale," rather than treating position shifts as a separate mechanical problem from note choice.
 
 ### Small two-string sweeps / economy picking
 - **Small (two-string) sweeps used as connective tissue between picked accent notes**, distinct from full sweep-picking arpeggio runs — see [[Sweep Picking Arpeggio Shapes]] for the larger-scale version of the same downstroke-based mechanic. Worked example, line 2: a downstroke pull-off into a two-string sweep, repeated as a descending "cascade" shape, then on the C7 a downstroke-upstroke-upstroke sweep executing a shape derived from a Db minor-major arpeggio.
@@ -56,7 +58,8 @@ briefed: backlog
 
 ### Three worked ii-V-I lines in F (all over an alt dominant) — technique breakdown
 1. **Line 1 — Bb major 7 arpeggio idea into a G/A passing tone, resolving.**
-   - Opens with an upstroke hammer-on into the Bb maj7 arpeggio shape, picks up to a passing A (outside the arpeggio, a G sits between), pulls off A→G (buys right-hand time before the string-change to F, which is picked), then continues with two slides (again for right-hand rest/ease of execution), and closes by sliding *into* the resolution rather than picking it cleanly — the note just before the resolution is higher in pitch, so sliding into the landing avoids over-accenting the arrival.
+   - Opens with an upstroke hammer-on into the Bb maj7 arpeggio shape, picks up to a passing A (outside the arpeggio, a G sits between), pulls off A→G (buys right-hand time before the string-change to F, which is picked), then continues with two slides (again for right-hand rest/ease of execution), and closes by sliding *into* the resolution rather than picking it cleanly
+     - The note just before the resolution is higher in pitch, so sliding into the landing avoids over-accenting the arrival.
 2. **Line 2 — cascading descending shapes built from downstroke-pull-off-into-two-string-sweep, repeated.**
    - First descending gesture: downstroke, pull-off, two-string sweep.
    - Second: the same shape, downstroke/two-string-sweep/downstroke.

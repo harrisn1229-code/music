@@ -19,10 +19,13 @@ briefed: backlog
 
 ## Synopsis
 
-- A BassBuzz beginner lesson that solves the exact "bass chords sound muddy" problem this vault's [[Bass Chords and Double Stops]] note already names, but from the opposite direction — instead of "just play the same triad shape higher up the neck," it hands over a specific, purpose-built two-note voicing (the **tenth**) that's engineered to sound clean *anywhere* on the neck, including low.
-  - The derivation is the heart of the lesson: start from a standard major or minor triad (root-third-fifth), strip the fifth (it adds thickness but not color, and isn't needed for this voicing), then invert the remaining third up an octave so it lands far enough from the root to stop reading as mud — the resulting two-note shape is called a tenth because the third-up-an-octave is the tenth scale step counting through two octaves.
+- A BassBuzz beginner lesson that solves the exact "bass chords sound muddy" problem this vault's [[Bass Chords and Double Stops]] note already names, but from the opposite direction
+  - Instead of "just play the same triad shape higher up the neck," it hands over a specific, purpose-built two-note voicing (the **tenth**) that's engineered to sound clean *anywhere* on the neck, including low.
+  - The derivation is the heart of the lesson: start from a standard major or minor triad (root-third-fifth), strip the fifth (it adds thickness but not color, and isn't needed for this voicing), then invert the remaining third up an octave so it lands far enough from the root to stop reading as mud
+    - The resulting two-note shape is called a tenth because the third-up-an-octave is the tenth scale step counting through two octaves.
   - Two movable shapes come out of this (major tenth and minor tenth, one fret apart), demoed with concrete fingering and plucking recommendations, then applied to three real two-chord/simple-progression songs ("For What It's Worth," "Dreams," "Fallin'") to show how little theory it takes to start using them.
-  - The back half pivots to a genuinely reusable songwriting tool: the diatonic seven-chord sequence (I ii iii IV V vi vii°) mapped onto the E string, so a bassist can walk any major-key chord progression and know instantly which tenth shape (major or minor) to grab for each chord — closed out with a concrete four-step method (pick a key → pick chord numbers → find the roots and plug in shapes → pick a rhythm/plucking pattern) for turning the whole system into original chord progressions on the spot.
+  - The back half pivots to a genuinely reusable songwriting tool: the diatonic seven-chord sequence (I ii iii IV V vi vii°) mapped onto the E string, so a bassist can walk any major-key chord progression and know instantly which tenth shape (major or minor) to grab for each chord
+    - Closed out with a concrete four-step method (pick a key → pick chord numbers → find the roots and plug in shapes → pick a rhythm/plucking pattern) for turning the whole system into original chord progressions on the spot.
   - Confidence: automatic captions, spoken lesson content over demonstrated bass audio — transcribes very cleanly; the isolated demo/song-example bass playing itself isn't represented in the caption text (no timestamps carried), so this page describes what's played rather than quoting it note-for-note.
 
 ## What's taught
@@ -45,7 +48,8 @@ briefed: backlog
 
 ### Worked song examples (two-chord/simple vamps)
 - **"For What It's Worth" (Buffalo Springfield)** — alternates E major and A major.
-  - Root notes found on the E string (open E for the E chord, 5th fret for A); because the E chord uses the **open** low E string, its major tenth shape has to adapt — the high note lands on the **1st fret of the G string** instead of the usual two-frets-up interval, since there's no fretted root to count from.
+  - Root notes found on the E string (open E for the E chord, 5th fret for A); because the E chord uses the **open** low E string, its major tenth shape has to adapt
+    - The high note lands on the **1st fret of the G string** instead of the usual two-frets-up interval, since there's no fretted root to count from.
   - The A chord uses the standard major tenth (root on 5th fret E string, pinky on 6th fret G string).
   - Played as straight whole notes across the progression as a first attempt.
 - **"Dreams"** — moves from F major to G major, both roots findable low on the E string (F = 1st fret, G = 3rd fret) with the plain major tenth shape on each. Rather than just holding whole notes, the lesson upgrades this one to **copy the original bassline's actual rhythm** — moving notes on the bottom (root) while holding the top (tenth) note sustained — with a fallback to plain whole notes if the rhythm is too hard at first.
@@ -65,8 +69,10 @@ briefed: backlog
 2. **Pick some chord numbers from the diatonic sequence**, starting on I to establish the key, then any other numbers — worked example picks **I, vi, iii, IV**.
 3. **Find each chord's root on the E string and plug in the matching tenth shape** (major tenth for the major-quality numbers, minor tenth for the minor/diminished ones) — worked example: G (I) → E minor (vi, reusing the open 12th-fret E for convenience) → B minor (iii) → C major (IV).
 4. **Pick a rhythm and a plucking pattern to fit the groove you're playing over** — demoed three ways over the same I-vi-iii-IV progression: straight whole notes, alternating plucks between the two notes of each chord, and copying the feel of a reference kick-drum rhythm.
-- **Stated payoff, beyond just having a bassline:** a progression built this way can become "the basis of a jam or a song," a melody can be written over it, it can be looped and soloed over (using the matching major scale), or a singer can accompany themselves with it — the tenths aren't just a bass-chord trick, they're offered as a compact songwriting/jamming tool.
-- **Explicit caveat on the worked song examples:** none of "For What It's Worth," "Dreams," or "Fallin'" were actually played with bass chords by their original bassists — these are BassBuzz's own reharmonizations to demonstrate the tenth shapes on real material, offered as something that "could easily work in a live situation with your band or your jam buddies," not a transcription claim.
+- **Stated payoff, beyond just having a bassline:** a progression built this way can become "the basis of a jam or a song," a melody can be written over it, it can be looped and soloed over (using the matching major scale), or a singer can accompany themselves with it
+  - The tenths aren't just a bass-chord trick, they're offered as a compact songwriting/jamming tool.
+- **Explicit caveat on the worked song examples:** none of "For What It's Worth," "Dreams," or "Fallin'" were actually played with bass chords by their original bassists
+  - These are BassBuzz's own reharmonizations to demonstrate the tenth shapes on real material, offered as something that "could easily work in a live situation with your band or your jam buddies," not a transcription claim.
 
 ## Routed to
 

@@ -14,7 +14,7 @@ swept: 2026-08-01
 
 ## Setup: beatmatching and clip-free routing
 - **BPM detection: "Warp from here (straight)" on the first downbeat.**
-  - Move the play marker to the exact first downbeat of a dragged-in song, right-click it, select Warp from here (straight) — Live analyzes and reports its best-guess BPM from that point on
+  - Move the play marker to the exact first downbeat of a dragged-in song, right-click it, select Warp from here (straight) — Live analyzes and reports its best-guess BPM from that point on.
   - Round to the nearest whole number.
 - **Match the project's master BPM to the detected tempo before anything else** — a mismatched master BPM makes playback sound sped up or slowed relative to the actual track, and every downstream step (tempo-riding, bar-matching) assumes the master BPM is already correct.
 - **Route each deck to Sends Only, not directly to Master, to build in a clipping ceiling.** In each track's In/Out section, set Audio To → Sends Only — sends cap out at 0 dB, so riding the blend faders can't push a deck past that ceiling the way a direct Volume fader could.

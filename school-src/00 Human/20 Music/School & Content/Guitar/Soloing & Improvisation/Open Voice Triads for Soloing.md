@@ -51,7 +51,7 @@ root; dominant7 → diminished triad a major 3rd above root; major7 → minor tr
 root), demonstrated here as a *live worked application over one real progression* rather than derived
 in the abstract, plus a genuinely new fifth source (the [[Diminished Chords|diminished scale]]) folded
 in on the dominant chord:
-- **On Gm7 (the ii):** the chord's own top three notes (3-5-7 = B♭-D-F) are a **B♭ major triad** —
+- **On Gm7 (the ii):** the chord's own top three notes (3-5-7 = B♭-D-F) are a **B♭ major triad**
   matches the rule exactly (minor7 → major triad a minor 3rd above the root). Add the 9th (A) and the
   chord's 9-3-5 stack reads as a **D minor triad**. Add the 11th (C, i.e. the chord's 4th degree) instead
   of the 9th and the resulting 11-3-5 stack reads as an **F major triad**, the tonic itself, usable as a
@@ -95,16 +95,36 @@ pitches; treat this section as a map of the *devices* used per line, not a note-
   up to the **9th**.
 
 ## Worked over a full tune: Out of Nowhere (G major7 / B♭m7-E♭7 / E7 altered)
-A second worked application, over the opening changes of the standard **Out of Nowhere** rather than a static 251 vamp — see [[🎵 JOHNNY GREEN - Out of Nowhere]] for the tune's own harmonic analysis. Two new reusable principles come out of this pass that the F-major-251 lesson above doesn't cover:
-- **Voicing-choice caution:** in an open-voice triad, one of the three notes sits much lower in register than the other two — that low note can accidentally read in context as a **new implied root** rather than as part of the intended triad, an unwanted side effect worth actively listening for when choosing which shape/inversion to grab, not just a technical detail.
-- **General principle — closer-related triads first:** open-voice triads work better when they're **harmonically closer to the underlying chord**; save the more distant/outside upper-structure open triads for chords with more time to resolve them. Demonstrated directly: over the static **G major7**, open **B minor** (top of the chord) and open **D major** are the first choices, with **E minor** as a further option, including a leading-tone move (**B minor open → A major open**) and a smaller melodic addition (**E minor open with an added F♯** worked in as a single note rather than a second full triad) to keep the phrase reading as one balanced melody. Over the brief **B♭m7-E♭7**, the same **open B♭ minor triad works across both chords**, resolving via a close-position **F major triad**. Over **E7 altered**, the choices stay deliberately close to the chord — **F minor** (contains the 3rd), **D half-diminished**, and **A♭ major/A♭ augmented** — rather than reaching for a distant upper-structure shape on a fast-moving altered dominant.
+- A second worked application, over the opening changes of the standard **Out of Nowhere** rather than a static 251 vamp — see [[🎵 JOHNNY GREEN - Out of Nowhere]] for the tune's own harmonic analysis.
+- Two new reusable principles come out of this pass that the F-major-251 lesson above doesn't cover
+- **Voicing-choice caution:**
+  - In an open-voice triad, one of the three notes sits much lower in register than the other two
+  - That low note can accidentally read in context as a **new implied root** rather than as part of the intended triad, an unwanted side effect worth actively listening for when choosing which shape/inversion to grab, not just a technical detail.
+- **General principle — closer-related triads first:**
+  - Open-voice triads work better when they're **harmonically closer to the underlying chord**; save the more distant/outside upper-structure open triads for chords with more time to resolve them.
+  - Demonstrated over a static **G major7**:
+    - First choices — open **B minor** (top of the chord) and open **D major**.
+    - Further option — **E minor**.
+    - Leading-tone move — **B minor open → A major open**.
+    - Smaller melodic addition — **E minor open with an added F♯**, worked in as a single note rather than a second full triad.
+    - Aim: keep the phrase reading as one balanced melody.
+  - Over the brief **B♭m7-E♭7**, the same **open B♭ minor triad works across both chords**, resolving via a close-position **F major triad**.
+  - Over **E7 altered**, the choices stay deliberately close to the chord — **F minor** (contains the 3rd), **D half-diminished**, and **A♭ major/A♭ augmented** — rather than reaching for a distant upper-structure shape on a fast-moving altered dominant.
 - **Source of the melodic-resolution instinct, named directly:** classical repertoire — some Bach, some choral writing — is cited as the model for the "big leap, then step back down" shape that keeps a wide-interval open-voice line reading as a natural melody rather than an abstract interval study.
-- **The angularity-vs-coherence principle, stated directly and worth carrying into any wide-interval triad work (open-voice or not):** the more/larger the intervals in a line, the more care is required to keep it reading as a real melody rather than "chaos" — judged by ear, by playing a phrase back multiple times, not derived from theory. **Mark Turner** is named as the model for controlled angularity that still makes complete melodic sense; **Kurt Rosenwinkel** is flagged (as an impression, not a stated fact) as having absorbed a lot of that specifically from Turner. Beginner guidance: start with shapes closer to the chord and resolve into a clear statement, rather than stacking leap after leap immediately.
-- **A deliberate "surprise" use of an open-structured upper-structure triad, over the same G major7:** playing an **A major triad** (the Lydian upper structure) while leaving out the chord's own B-minor part reads as a strong effect specifically when it lands **after** a line that sounds like it's resolving normally (e.g. off an altered-dominant line pulling toward the tonic) — landing on the Lydian color instead of the expected plain tonic triad. Same device with the **Lydian augmented** sound resolving to a **B major triad**: "two elements still home, but the sharp 5 is really out." → [[Triad Melodic Devices for Jazz Soloing]] §7 for the full Lydian/Lydian-augmented/augmented-scale triad catalog this draws from.
+- **The angularity-vs-coherence principle, stated directly and worth carrying into any wide-interval triad work (open-voice or not):**
+  - The more/larger the intervals in a line, the more care is required to keep it reading as a real melody rather than "chaos" — judged by ear, by playing a phrase back multiple times, not derived from theory.
+  - **Mark Turner** is named as the model for controlled angularity that still makes complete melodic sense
+  - **Kurt Rosenwinkel** is flagged (as an impression, not a stated fact) as having absorbed a lot of that specifically from Turner.
+  - Beginner guidance: start with shapes closer to the chord and resolve into a clear statement, rather than stacking leap after leap immediately.
+- **A deliberate "surprise" use of an open-structured upper-structure triad, over the same G major7:**
+  - Playing an **A major triad** (the Lydian upper structure) while leaving out the chord's own B-minor part reads as a strong effect specifically when it lands **after** a line that sounds like it's resolving normally (e.g. off an altered-dominant line pulling toward the tonic)
+  - Landing on the Lydian color instead of the expected plain tonic triad.
+  - Same device with the **Lydian augmented** sound resolving to a **B major triad**: "two elements still home, but the sharp 5 is really out."
+  - → [[Triad Melodic Devices for Jazz Soloing]] §7 for the full Lydian/Lydian-augmented/augmented-scale triad catalog this draws from.
 
 ## Practice philosophy: blend, don't isolate — and write your own
 Two closing points Larsen makes explicitly, both reusable beyond this specific triad device:
-- **Mix open triads into everything else you're already doing** (scales, arpeggios, other devices) —
+- **Mix open triads into everything else you're already doing** (scales, arpeggios, other devices)
   don't treat them as a separate mode you switch in and out of. The goal is a line that sounds like one
   vocabulary, not "now I'm doing the triad trick."
 - **The real learning happens writing your own lines, not just replaying the examples above.** Playing
@@ -127,7 +147,13 @@ inversions, and the 3-1-5 pattern, plus its own worked spread-triad example over
 diatonic key, rather than soloing vocabulary) · [[Chord Inversions]]
 
 ## From videos
-- **The chord/comping companion use case this page flagged as missing: the same open-voice triads, applied to comping a cadence instead of soloing.** Two moves turn a close root-on-bottom triad "open": (1) use inversions — don't always put the root on the bottom, and (2) spread the three notes across a wider interval (skip strings) instead of stacking them adjacently. Worked over Am-G-C-G: each chord gets a different inversion (Am root-position-but-spread across all six strings; G with the 3rd as bass note; C with 5th-root-3rd string order; the repeated G deliberately re-voiced with the 5th as bass this time). **Rule: avoid repeating the same inversion when a chord recurs in a cadence** — both for a less predictable sound and to let the bass notes trace an intentional melodic contour (ascending, in the worked example) across the whole progression. Optional refinement once the plain shapes are comfortable: add one color tone on top (a 9th, a major 7th) to an otherwise-plain open triad. → [[Chord Melody Arranging]] — BERNTH, [The LEGENDARY Trick For Beautiful Chords (you need to know)! - Guitar Lesson](https://www.youtube.com/watch?v=dMe_IuTqKw4)
+- **The chord/comping companion use case this page flagged as missing: the same open-voice triads**
+  - Applied to comping a cadence instead of soloing.
+  - Two moves turn a close root-on-bottom triad "open": (1) use inversions — don't always put the root on the bottom, and (2) spread the three notes across a wider interval (skip strings) instead of stacking them adjacently.
+  - Worked over Am-G-C-G: each chord gets a different inversion (Am root-position-but-spread across all six strings; G with the 3rd as bass note; C with 5th-root-3rd string order; the repeated G deliberately re-voiced with the 5th as bass this time).
+  - **Rule: avoid repeating the same inversion when a chord recurs in a cadence** — both for a less predictable sound and to let the bass notes trace an intentional melodic contour (ascending, in the worked example) across the whole progression.
+  - Optional refinement once the plain shapes are comfortable: add one color tone on top (a 9th, a major 7th) to an otherwise-plain open triad.
+  - → [[Chord Melody Arranging]] — BERNTH, [The LEGENDARY Trick For Beautiful Chords (you need to know)! - Guitar Lesson](https://www.youtube.com/watch?v=dMe_IuTqKw4)
 - **The two soloing exercises (inversions drill, diatonic-through-the-neck drill), the full four-rule
   (plus diminished-scale-extra) triad-selection breakdown for a 251, all four worked example lines, and
   the "blend it in / write your own" practice philosophy — everything on this page.** → [[Open Triads in solos - Spread Triad Guitar Lesson]] — Jens Larsen, [Open Triads in solos - Spread Triad Guitar

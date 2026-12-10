@@ -24,7 +24,9 @@ briefed: backlog
 
 ## Techniques
 
-- **Ear-ID method for Dorian, independent of theory analysis:** "Do I hear this note?" — over what would otherwise read as a plain minor key, the presence of the natural 6th (the one note that distinguishes Dorian from Aeolian/natural minor) heard recurring "over and over" is the practical tell; there are lots of ways to build the Dorian sound, but hearing that one color-tone repeatedly is the fast, ear-first identification method, independent of working out scale formulas. → [[Diatonic Modes]]
+- **Ear-ID method for Dorian, independent of theory analysis:** "Do I hear this note?" — over what would otherwise read as a plain minor key, the presence of the natural 6th (the one note that distinguishes Dorian from Aeolian/natural minor) heard recurring "over and over" is the practical tell
+  - There are lots of ways to build the Dorian sound, but hearing that one color-tone repeatedly is the fast, ear-first identification method, independent of working out scale formulas.
+  - → [[Diatonic Modes]]
 - **Write chord voicings with no bass note first, add the bass/root separately afterward** — chords built and auditioned with only the upper voicing (no root in the bass) "sound kind of funny/hilarious" on their own but are meant to be paired with a separate bass part once the groove is in place; voicing and bass-note assignment are treated as two separate writing passes rather than one.
 - **A dramatic full stop is a legitimate drum-fill alternative** — cutting the drums out completely for a beat (rather than playing a busy fill through it) reads as a deliberate "oh" moment; paired here with an unusually long, showy drum fill on either side of the stop for contrast.
 - **Brass stabs from a synth-brass patch, pitched an octave higher and tightened rhythmically**, used as a disco-adjacent accent layer within an otherwise Dorian-fusion arrangement — a reminder that genre-defining harmonic constraints (diatonic-only Dorian here) don't have to lock the instrumentation/arrangement palette to one lane.

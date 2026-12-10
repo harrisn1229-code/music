@@ -22,7 +22,11 @@ briefed: backlog
 
 - Jack Ruch transcribes and analyzes two Grant Green blues-solo excerpts — the opening chorus of "Miss Ann's Tempo" and the first chorus of his solo on "Number One Green Street," both swing/jazz blues in B♭ — to extract reusable **jazz-blues vocabulary** rather than just admire the playing.
   - A second Jack Ruch video, [[Transcribing Licks And Making Them Your Own]], revisits an overlapping stretch of the same two solos plus a third tune ("Blues for Willarine") with a methodology focus — how to rework a transcribed lick into your own, including a minor-third/half-step transposition device not covered here.
-  - This is a direct companion to [[The Key To Understanding A Jazz Blues]] (same channel, same B♭ jazz-blues form, same 6-2-5-1 turnaround, and that video names Grant Green as one of its two headline jazz-blues players alongside Wes Montgomery) — where that video builds one worked line from scratch, this one reverse-engineers Green's actual recorded vocabulary over the identical harmonic terrain and finds the same core devices independently: hit the ♭9 over the VI7 chord for the altered/bebop color, and chromatically approach the tonic's chord tone to close the turnaround.
+  - This is a direct companion to [[The Key To Understanding A Jazz Blues]] (same channel, same B♭ jazz-blues form, same 6-2-5-1 turnaround, and that video names Grant Green as one of its two headline jazz-blues players alongside Wes Montgomery)
+    - Where that video builds one worked line from scratch.
+    - This one reverse-engineers Green's actual recorded vocabulary over the identical harmonic terrain and finds the same core devices independently.
+    - Hit the ♭9 over the VI7 chord for the altered/bebop color.
+    - Chromatically approach the tonic's chord tone to close the turnaround.
   - The most valuable transferable idea isn't a single lick but the **method** stated at both the start and the end: learn a handful of these vocabulary phrases, and over time — through repetition and by tying fragments together in different combinations rather than replaying them verbatim — they blend into your own playing and start appearing on their own in improvisation.
   - Ruch also states a concrete on-ramp for anyone newer to this: learn the arpeggios of the underlying chords first, and the licks in this video will turn up naturally inside those chord tones.
 
@@ -40,10 +44,23 @@ briefed: backlog
   - A useful reminder that not every chord change needs to be outlined elaborately; sometimes the plainest possible landing is the right call right before a denser phrase. → [[Turnarounds]] § *VI7*
 - **The signature 6-2-5-1 line: target the ♭9 over the VI7, dense with enclosures and chromatic pedal tones.**
   - Over G7 (VI), the line targets the **♭9 (A♭)** — called out directly as "a really nice sound" — built from "a lot of enclosures and chromatic kind of pedal-tone stuff."
-  - This is the same altered-dominant device [[The Key To Understanding A Jazz Blues]] extracted from Green's playing in the abstract (leap to the ♭9 for "a really cool altered, very jazz-bebop type of sound"); seeing it confirmed inside an actual transcribed Green solo (twice — it recurs almost identically in "Number One Green Street"'s 6-2-5-1) is good evidence this is genuinely a Green signature, not a one-off Ruch demonstration. → [[Bebop Vocabulary]] § *Target the guide tones* / *Enclosures*, [[Turnarounds]] § *VI7*
-- **A distinct "common Grant Green / bebop phrase" bridging the IV-chord lick into the G7 line**, taught deliberately slow first, then at tempo with swing feel, and described as a phrase type Green "reinterprets and rearranges" across many recordings rather than a single fixed lick — Ruch's stated takeaway is to learn a few of these and start combining fragments of them freely once they're under your fingers, rather than memorizing them start-to-finish. → [[Solo Analysis and Concept Extraction]] § *A more literal alternative*
+  - This is the same altered-dominant device [[The Key To Understanding A Jazz Blues]] extracted from Green's playing in the abstract (leap to the ♭9 for "a really cool altered, very jazz-bebop type of sound")
+    - Seeing it confirmed inside an actual transcribed Green solo (twice — it recurs almost identically in "Number One Green Street"'s 6-2-5-1) is good evidence this is genuinely a Green signature.
+    - Not a one-off Ruch demonstration.
+    - → [[Bebop Vocabulary]] § *Target the guide tones* / *Enclosures*, [[Turnarounds]] § *VI7*
+- **A distinct "common Grant Green / bebop phrase" bridging the IV-chord lick into the G7 line**, taught deliberately slow first.
+  - Then at tempo with swing feel.
+  - Described as a phrase type Green "reinterprets and rearranges" across many recordings rather than a single fixed lick.
+  - Ruch's stated takeaway is to learn a few of these and start combining fragments of them freely once they're under your fingers.
+  - Rather than memorizing them start-to-finish.
+  - → [[Solo Analysis and Concept Extraction]] § *A more literal alternative*
 - **2-5-1 arpeggio approach into the IV chord (Number One Green Street, bars 5–6).**
-  - To move from I to IV (B♭ to E♭), Green plays a lick built straight out of the **ii chord of the target IV** — a 2-5-1 of E♭ is **F minor 7 – B♭7 – E♭**, and the lick over that first bar is "right out of an F minor seven" arpeggio; Ruch's framing: "you can play any idea over that chord as kind of part of a 2-5-1" — i.e. treat the ii-chord arpeggio as the target, not a scale over the whole two-bar stretch.
+  - To move from I to IV (B♭ to E♭), Green plays a lick built straight out of the **ii chord of the target IV**
+    - A 2-5-1 of E♭ is **F minor 7 – B♭7 – E♭**
+    - The lick over that first bar is "right out of an F minor seven" arpeggio.
+    - Ruch's framing: "you can play any idea over that chord as kind of part of a 2-5-1"
+    - i.e. treat the ii-chord arpeggio as the target.
+    - Not a scale over the whole two-bar stretch.
   - Same I→IV chromatic-pivot device as above shows up again on landing at E♭ (the ♭7/D♭ note). → [[Chord Substitution]] § *4. Interpolating a ii in front of any dominant*, [[Arpeggio Shapes for Playing Over Changes]]
 - **Basic root-3rd-4th-5th-root-♭7 blues vocabulary over the I chord**, called out explicitly as "pretty standard blues stuff" — the plain scalar/chord-tone line Green opens "Number One Green Street" with after a rhythmic pickup phrase, before the more elaborate 2-5-1 and 6-2-5-1 material. Useful as the floor: not every bar needs the dense vocabulary above. → [[Blues Scales and Blue Notes]]
 - **Chromatic walk-up into the I chord's 3rd as the turnaround's closing move (Number One Green Street).**

@@ -32,7 +32,9 @@ briefed: backlog
   - Check the master bus level next: sweet spot is **−5 to −6 dB** (roughly −5, −4 to −6 acceptable) on the 2-bus meter, leaving ~5 dB of headroom before 0 so vocals/instruments can be added without clipping risk. → [[Gain Staging]], [[Master Chain]]
 - **Multiple-kick cleanup, a reggaetón-specific habit.**
   - Reggaetón sessions routinely arrive with 2–3 kick drums stacked by different producers, often with no clean "main" kick isolated.
-  - Find the actual main kick (cross-check with the producer/engineer if needed), mute the rest, and A/B: if the mix sounds just as good without the extra kicks, cut them — "sometimes producers just add stuff because they like to add stuff," then hear their own kick made bigger by the *mix*, not their sample. → [[Kick Design]], [[Sound Selection Guide]]
+  - Find the actual main kick (cross-check with the producer/engineer if needed), mute the rest, and A/B: if the mix sounds just as good without the extra kicks, cut them
+    - "sometimes producers just add stuff because they like to add stuff," then hear their own kick made bigger by the *mix*, not their sample.
+    - → [[Kick Design]], [[Sound Selection Guide]]
 - **The core low-end move: duplicate the kick (with every plugin already on it), duck the bass under it by hand, then let [[Soothe2]] mop up whatever still pokes through.**
   - Duplicate the kick track complete with its full processing chain (not a dry copy — the *exact* triggering kick matters for timing), bring the duplicate down to sit right under the bass, then manually "dip" the bass around each kick hit (a hand-drawn duck, not a compressor reacting live) before adding [[Soothe2]] on top, triggered by the kick, to catch any transient/resonant energy that still leaks through after the manual dip.
   - Net result: kick and bass/808 read as if they're not fighting for room, with **no audible bass-dip** and **no voltage added** even after the bass comes in — a straight 4 dB of headroom recovered vs. not doing this at all.

@@ -217,7 +217,7 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q10.** **The bass note decides the chord; a bass note already in the upper triad gives only an inversion**
 > *Rubric (5):* says the upper chord stays fixed while the bass note changes the composite's name and function (2) · says a bass note that is already a tone of the upper chord yields an inversion and nothing new (1) · names at least two resulting chord types (1) · says the difficulty is the bass motion and voice leading connecting two readings (1)
-> **One triad, six readings,** set by the bass note alone: a ♭6 major 7♯11 with its own root underneath, a ♭7 dominant 13 a fourth below, a iv minor 6/9 a major third below, an altered dominant, and two rarer suspended-dominant colours.
+> **One triad, six readings,** set by the bass note alone (Em = E G B, in E major): **Cmaj7** over C (♭6) · **D6/9sus4** over D (♭7) · **A9 with no 3rd** over A (4) · **G♯m(maj7)♭13** over G♯ (3) · **F♯7sus4♭9** over F♯ (2) · **Fmaj7(9, ♯11)** over F (♭2).
 > **The hand doesn't move.**
 > **What stops it being new:** a bass note already in the upper triad gives an inversion, nothing more.
 > **The hard part is chaining,** not naming. An upper structure with no line into it sounds like a wrong bass note, not harmony.

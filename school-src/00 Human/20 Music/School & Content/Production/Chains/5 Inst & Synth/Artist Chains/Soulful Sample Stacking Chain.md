@@ -30,7 +30,7 @@ tags: [chain, keys, bass, synths, style, sampling, layering, vintage]
 
 - **Instrument:** AAS Lounge Lizard, chosen directly after watching a "K1" breakdown video that used a real Rhodes — see [[Plugin Wishlist]] (repeat-use unowned electric-piano VST on this vault).
 - **Processing:**
-  - Spring reverb (short, pushed toward mono) → [[Ghz Vulf Compressor 3]] (tight compression, loud/close-together) → EQ (cut lows, boost some highs)
+  - Spring reverb (short, pushed toward mono) → [[Ghz Vulf Compressor 3]] (tight compression, loud/close-together) → EQ (cut lows, boost some highs).
   - → [[ValhallaDelay]] (short mix, feedback pushed high, Wow/Flutter left on for detune character, delay time kept short enough that it reads "almost like a chorus effect" rather than a distinct echo).
 - 🎬 *From video:* a short, high-feedback, unsynced-ms delay is a deliberate chorus substitute — the same short/high-feedback pattern also documented on [[ValhallaDelay]] from a different loner build (dark synth trap counter melody).
   - Worth reaching for whenever a part wants chorus-like thickening without an actual chorus device.

@@ -25,7 +25,9 @@ tags: [yt-note, music, production, songwriting, arrangement, sabrina-carpenter, 
 
 ## Techniques
 
-- **Blend a straight LinnDrum against a galloping, swung Juno bass to generate rhythmic tension — "straight and swung are the spectrum... the space between is where the magic happens."** The two founding elements of the track sit at opposite ends of the same rhythmic axis on purpose; the mix decision (how hard to lean into either extreme, and how much to blur the line between them) is treated as the actual songwriting move, not a secondary polish step. → [[Rhythm and Groove]], [[LinnDrum]], [[Roland Juno-106]], [[Sound Selection Guide]]
+- **Blend a straight LinnDrum against a galloping, swung Juno bass to generate rhythmic tension — "straight and swung are the spectrum... the space between is where the magic happens."** The two founding elements of the track sit at opposite ends of the same rhythmic axis on purpose
+  - The mix decision (how hard to lean into either extreme, and how much to blur the line between them) is treated as the actual songwriting move, not a secondary polish step.
+  - → [[Rhythm and Groove]], [[LinnDrum]], [[Roland Juno-106]], [[Sound Selection Guide]]
 - **Play tape-echo hardware (a Copycat, a Roland Space Echo, and a unit named "the Benson") live and manually during the mix — riding tape speed/feedback by hand in real time rather than dialing in a preset — specifically because it makes the result impossible to duplicate.**
   - "What's cool about things like the chorus echo or the space echo or the Benson, it makes it impossible to be duplicated and it makes it completely unique and it makes it an expression of how you were feeling in that moment."
   - He auditions swells live, keeps some ("that's interesting for something else") and discards others, hunting for "odd moments" that make the track feel like it came from somewhere the listener can't place. → [[Committing and Printing]], [[Modulation]], [[Vintage Gear Worklist]]
@@ -41,7 +43,9 @@ tags: [yt-note, music, production, songwriting, arrangement, sabrina-carpenter, 
 - **Deliberately minimal, nearly undoubled lead vocal, with only a "slap" impression of a double rather than a real doubled take, and a four-voice stack standing in for a much bigger sound in the chorus.**
   - "There's basically a lead vocal that tells the story and it's very important for the song to start that way... to double that would just completely lose the intimacy."
   - The chorus reads as "a hundred people singing from a mountaintop" while actually being a four-stack — the size comes from arrangement/performance choices around the stack, not from adding more voices. → [[Vocal Stacks and Ad-libs]], [[Width and Stereo]]
-- **A conversational, single-narrator vocal concept drives every vocal-processing decision: avoid over-stacking, doubling, or harmonizing because the song is "one person in conversation."** The lyric's tone (a friend "bitching about dating") is treated as the reason the vocal stays comparatively bare — the processing restraint is in service of the writing's voice, not a generic minimalism rule. → [[Vocal Stacks and Ad-libs]], [[Masking and Carving]]
+- **A conversational, single-narrator vocal concept drives every vocal-processing decision: avoid over-stacking, doubling, or harmonizing because the song is "one person in conversation."** The lyric's tone (a friend "bitching about dating") is treated as the reason the vocal stays comparatively bare
+  - The processing restraint is in service of the writing's voice, not a generic minimalism rule.
+  - → [[Vocal Stacks and Ad-libs]], [[Masking and Carving]]
 - **Leave space for the listener's imagination rather than maximizing density/loudness — stated as a direct trade-off, not a vague philosophy.**
   - "A huge chorus... we could have a few things going on and then we could sit with them and treat them in ways to make them feel like the most special thing in the world, because I think that leaves the ability for myself and other people to imagine it bigger than it actually was — which for me is more powerful than slamming it to the very ends of the sonic earth where there's no room for a human being's ear or body to squeeze into that field." → [[Depth and Space]], [[Masking and Carving]], [[Arrangement and Song Form]]
 

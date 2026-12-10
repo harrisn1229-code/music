@@ -5,7 +5,9 @@ tags: [guitar, technique, picking, string-skipping]
 
 # String Skipping Approaches
 
-**What it is** — building shred licks by **skipping a string** instead of always using adjacent pairs. Example: pick the low E and D strings, leave the A string untouched, instead of the usual E–A pair.
+- **What it is**
+  - Building shred licks by **skipping a string** instead of always using adjacent pairs.
+  - Example: pick the low E and D strings, leave the A string untouched, instead of the usual E–A pair.
 **Payoff** — variety. Constant adjacent-pair phrasing makes licks sound repetitive.
 **Why a separate note** — the picking-angle problem is distinct from [[Directional Alternate Picking System]] (linked both ways). From a BERNTH lesson.
 
@@ -33,5 +35,10 @@ A descending run through **E natural minor**, ending in **E Phrygian**.
 
 ## From videos
 
-- **A second independent source: a 4-exercise progression (moving octave → pentatonic skip → heptatonic 3-notes-per-string skip in triplets → composed spread arpeggio), plus a picking-angle contrast this page didn't yet cover.** The pentatonic string-skip (2 notes per string) always alternates down-up-down-up straight through, so one fixed picking angle serves the whole pattern; the heptatonic 3-notes-per-string version constantly flips which stroke opens each string (down-up-down / up-down-up alternating), which is a materially harder angle problem than a plain adjacent-string 3-note run — no single angle serves the whole pattern, unlike the pentatonic case. Capstone example spreads arpeggio tones across skipped strings instead of sweeping them in string order, for a piano-like non-linear contour. — BERNTH, [[4 Best Intermediate Picking EXERCISES - Do This Every Day!]]
-- **The whole page** — string-pair-skipping concept, the picking-angle direction-switch problem, and the E natural minor/Phrygian worked example. → [[The Shred Skill You NEED In Your Life - String Skipping Lesson]] — BERNTH, [The Shred Skill You NEED In Your Life | String Skipping Lesson](https://www.youtube.com/watch?v=QGwMugiGTXk)
+- **A second independent source: a 4-exercise progression (moving octave → pentatonic skip → heptatonic 3-notes-per-string skip in triplets → composed spread arpeggio), plus a picking-angle contrast this page didn't yet cover.**
+  - The pentatonic string-skip (2 notes per string) always alternates down-up-down-up straight through, so one fixed picking angle serves the whole pattern
+  - The heptatonic 3-notes-per-string version constantly flips which stroke opens each string (down-up-down / up-down-up alternating), which is a materially harder angle problem than a plain adjacent-string 3-note run — no single angle serves the whole pattern, unlike the pentatonic case.
+  - Capstone example spreads arpeggio tones across skipped strings instead of sweeping them in string order, for a piano-like non-linear contour. — BERNTH, [[4 Best Intermediate Picking EXERCISES - Do This Every Day!]]
+- **The whole page**
+  - String-pair-skipping concept, the picking-angle direction-switch problem, and the E natural minor/Phrygian worked example.
+  - → [[The Shred Skill You NEED In Your Life - String Skipping Lesson]] — BERNTH, [The Shred Skill You NEED In Your Life | String Skipping Lesson](https://www.youtube.com/watch?v=QGwMugiGTXk)

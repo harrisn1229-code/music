@@ -31,7 +31,8 @@ briefed: backlog
 - **Morgan Page's "piano test": play the core musical idea on a real piano, sung, with no production at all — if it's not compelling there, no sound design will save it.**
   - Production supports a musical core, it doesn't create one; a chord progression/melody that only works with fancy plugins and presets probably isn't the real idea yet.
   - Worth doing specifically because it strips away every crutch simultaneously. → [[Melody Writing]]
-- **Ian Kirkpatrick's "make singable phrases": the core might be a group of sounds, not just one or two — but the bar is the same, something a listener could hum.** The listener never perceives layer count or production complexity, only the resulting outline; a track can carry a huge number of layers and still read as one simple, memorable phrase if the arrangement resolves down to something singable.
+- **Ian Kirkpatrick's "make singable phrases": the core might be a group of sounds, not just one or two — but the bar is the same, something a listener could hum.** The listener never perceives layer count or production complexity, only the resulting outline
+  - A track can carry a huge number of layers and still read as one simple, memorable phrase if the arrangement resolves down to something singable.
 - **Zedd's brutal post-production reduction pass: after the song is fully produced, go back and ruthlessly cut anything that doesn't add real musical information.**
   - Explicit goal on the referenced track: make the verse as catchy as the chorus, not just build toward a drop — anything that isn't earning its place gets muted, filtered, or removed entirely, even after significant work went into it.
   - Framed as one of the hardest skills: making something simple that's genuinely good, "something the Beatles would do that sounds easy but really isn't." → [[Committing and Printing]]

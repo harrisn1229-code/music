@@ -41,7 +41,8 @@ briefed: backlog
 - **Lower frequencies drove the effect harder than higher guitar notes — cited directly in the session ("the lower frequencies work better").**
   - On guitar, a strong sustained feedback squeal (not a picked note) was the target; opening the studio door was used to help sustain feedback longer by giving the amp more room to couple back into the strings.
   - *(qualitative — no numeric threshold given for what counts as "low enough")*
-- **Guitar-through-pickles result: no visible light-up, but a usable, good-sounding feedback tone was kept as a take** — "they're not lighting up, but it sounds pretty good... why don't we just record it going through the pickles." The visual gimmick (lighting up) and the usable audio result are two separate outcomes; the take was worth keeping even when the light-up didn't happen.
+- **Guitar-through-pickles result: no visible light-up, but a usable, good-sounding feedback tone was kept as a take** — "they're not lighting up, but it sounds pretty good... why don't we just record it going through the pickles." The visual gimmick (lighting up) and the usable audio result are two separate outcomes
+  - The take was worth keeping even when the light-up didn't happen.
 - **Switched from guitar to BASS specifically to chase the light-up effect, reasoning from AC mains frequency: a low B is close to 60 Hz, the same frequency household AC runs at (the frequency that's known to make a plugged-in pickle glow).**
   - Explicit exchange: "that is that 60 hertz is a low B — so should I tune down to a low B?... or as close as you can get to 60 hertz, because if you plug a pickle in the wall it'll light up like a light bulb."
   - A passing reference that the Melvins tune even lower, to C, for comparison.
@@ -53,7 +54,8 @@ briefed: backlog
 - **Light-bulb-through-guitar-solo: a full guitar solo was recorded with the light bulb inline in the speaker-output path, monitored through headphones and cued to the existing track — described as "a nice distortion" and, after playback, "pretty freaking awesome sound."**
   - The take was kept ("save that on a playlist") and then **doubled** (recorded a second pass) through the same light-bulb signal path for a stacked lead layer — the same double-tracking instinct used on a normal amp tone, just applied to this experimental signal chain.
   - *(no gain/volume settings given — purely a qualitative "it sounded good, do it again" result)* → [[Layering and Stacking]]
-- **General transferable takeaway:** treat the speaker-output stage of any tube/solid-state rig (after the power amp, before the final speaker) as an insertable point for experimentation — a load box/power soak makes this safe to do at controlled, non-destructive volume, and any sufficiently conductive found object (produce, a lamp, presumably other household items) is fair game as a passive coloration stage with a character no plugin will replicate. Sylvia Massy is known for this kind of physical/found-object studio experimentation more broadly; this video documents one specific instance of it.
+- **General transferable takeaway:** treat the speaker-output stage of any tube/solid-state rig (after the power amp, before the final speaker) as an insertable point for experimentation
+  - A load box/power soak makes this safe to do at controlled, non-destructive volume, and any sufficiently conductive found object (produce, a lamp, presumably other household items) is fair game as a passive coloration stage with a character no plugin will replicate. Sylvia Massy is known for this kind of physical/found-object studio experimentation more broadly; this video documents one specific instance of it.
 
 ## Routed to
 

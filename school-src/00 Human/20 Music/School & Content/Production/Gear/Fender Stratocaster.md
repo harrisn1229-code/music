@@ -42,7 +42,7 @@ Into the pedalboard ([[Wah Pedal]] → [[Big Muff Pi]] / [[Boss DS-2]] → [[Lin
   - Counteracts string tension by bowing the neck; too much forward relief (concave, "bowed away from strings") needs the rod tightened (clockwise), too little relief / back-bow (convex) needs it loosened (counterclockwise).
   - Check with a capo at fret 1 + fretting the low E at the last fret, then measure the gap at the 8th fret.
 - **Intonation**
-  - Is set per-string at the bridge saddles, front-to-back, using the string's own gauge as the spacing reference between adjacent saddles (the manual gives an exact worked example: measure 1st string nut-to-saddle-center, then offset the 2nd saddle back by that string's gauge, and so on)
+  - Is set per-string at the bridge saddles, front-to-back, using the string's own gauge as the spacing reference between adjacent saddles (the manual gives an exact worked example: measure 1st string nut-to-saddle-center, then offset the 2nd saddle back by that string's gauge, and so on).
   - This is the step most bedroom players skip and then wonder why chords go out of tune up the neck.
 - **Pickup height**
   - Is set per-pickup by ear/feel, not a fixed number — closer to the strings = louder and more midrange bite but more risk of magnetic pull dulling sustain (especially on the low E/high E), farther = cleaner/quieter.
@@ -53,8 +53,17 @@ Into the pedalboard ([[Wah Pedal]] → [[Big Muff Pi]] / [[Boss DS-2]] → [[Lin
 ## Techniques
 
 - **This is the exact guitar demonstrated in a from-scratch 60s/70s psych-rock sample-flip build**
-  - a Stratocaster was confirmed as the historically-accurate choice (commonly used by the Beatles, Pink Floyd, etc. on psych-rock records) before the video's producer reached for the real instrument they own.
-  - Full recipe: amp sim ("British Guitar A1" model, Drive-voiced, "Wide Large" cab, built-in reverb OFF) → vibrato pedal (called out as *more* important than the amp for the psychedelic character) → ADT for width (Waves Real ADT — a guitar use case for ADT, see [[Artificial Double Tracking (ADT)]]) → Abbey Road Chambers reverb → tape delay → compressor → vintage-mic emulation (Waves King's Microphones, compensating for period mic quality) → EQ (cut lows, boost highs) → hard-pan to one side, collapsed almost to mono.
+  - A Stratocaster was confirmed as the historically-accurate choice (commonly used by the Beatles, Pink Floyd, etc. on psych-rock records) before the video's producer reached for the real instrument they own.
+  - Full recipe, in order:
+    - Amp sim ("British Guitar A1" model, Drive-voiced, "Wide Large" cab, built-in reverb OFF).
+    - → vibrato pedal (called out as *more* important than the amp for the psychedelic character).
+    - → ADT for width (Waves Real ADT; a guitar use case for ADT, see [[Artificial Double Tracking (ADT)]]).
+    - → Abbey Road Chambers reverb.
+    - → tape delay.
+    - → compressor.
+    - → vintage-mic emulation (Waves King's Microphones, compensating for period mic quality).
+    - → EQ (cut lows, boost highs).
+    - → hard-pan to one side, collapsed almost to mono.
   - Full chain note: [[Beatles Psych-Rock Sample Chain]].
   - → [[Modulation]], [[Reverb]], [[Delay]], [[EQ]], [[Width and Stereo]] — loner, [these 1960's production secrets will change the way you make samples!?](https://www.youtube.com/watch?v=Ngz_fZraTP4)
 

@@ -18,7 +18,8 @@ tags: [yt-note, music, theory, bass, fundamentals, scales, intervals, chords, rh
 📺 [Watch on YouTube](https://www.youtube.com/watch?v=GkQGceZynxg)
 
 ## Synopsis
-- A "mega dump" survey of essentially the whole beginner/intermediate theory curriculum, taught explicitly through the lens of "use it immediately on the bass or it doesn't count" — the host frames his own college theory classes as a cautionary tale (classmates who memorized rules like figured bass and cadence names without ever applying them never actually learned the material) and states his method up front: every new concept gets picked up and played on the instrument the moment it's introduced.
+- A "mega dump" survey of essentially the whole beginner/intermediate theory curriculum, taught explicitly through the lens of "use it immediately on the bass or it doesn't count"
+  - The host frames his own college theory classes as a cautionary tale (classmates who memorized rules like figured bass and cadence names without ever applying them never actually learned the material) and states his method up front: every new concept gets picked up and played on the instrument the moment it's introduced.
   - The video moves fast through notes/pitches → the musical alphabet and fretboard navigation → generic vs. specific intervals → scales → chords/triads and arpeggios → chord progressions and diatonic numbering → rhythm (beat/tempo/time signature/note values) → song form, consistently translating each abstract concept into "what shape does this make on the bass neck."
   - Nothing here is deep on any single topic by design (the host repeatedly defers depth to a paid course and a free PDF), and every topic already has a dedicated, much deeper reference page in this vault's [[Music Theory]] library — the video's real value-add is the **bass-first framing**: intervals become fretboard shapes ("box shapes") you can navigate without knowing interval names, chords become arpeggios you outline one note at a time instead of full grips, and the musical alphabet becomes a literal fret-by-fret map starting from the four open strings.
   - Good orientation video for a bass beginner; low new-information density for anyone who has already read the theory library, but the bass-specific translations are worth capturing since nothing in the vault currently documents them.
@@ -52,11 +53,14 @@ tags: [yt-note, music, theory, bass, fundamentals, scales, intervals, chords, rh
 - **Ear application, scale-degree framing**: once a scale is genuinely "in your ear," a bassline reads as its scale-degree pattern rather than a memorized sequence of notes — cited examples: Gorillaz' "Feel Good Inc." bassline as the 1st/2nd/3rd (etc.) degrees of the **E minor** scale shape; The Jackson 5's "I Want You Back" bassline as octave-7-6-5-4-3-2-5 of a major scale
 
 **Chords, triads & arpeggios**
-- A chord = a scale-derived stack of notes sounded together, built by **skipping every other note** of a scale: playing degrees 1-3-5 of a major scale (skipping 2, 4) gives a **major triad**; the same 1-3-5 skip on a minor scale gives a **minor triad**. Major and minor triads are stated as "by far the most common chords in the music we all listen to" — cited examples that use only major/minor chords: The Beatles "I Want to Hold Your Hand," Coldplay "Yellow," Fleetwood Mac "The Chain"
+- A chord = a scale-derived stack of notes sounded together, built by **skipping every other note** of a scale: playing degrees 1-3-5 of a major scale (skipping 2, 4) gives a **major triad**
+  - The same 1-3-5 skip on a minor scale gives a **minor triad**. Major and minor triads are stated as "by far the most common chords in the music we all listen to"
+  - Cited examples that use only major/minor chords: The Beatles "I Want to Hold Your Hand," Coldplay "Yellow," Fleetwood Mac "The Chain"
 - **Bassists mostly don't play full chords** — playing several notes of a chord together on bass "makes a bunch of mud that doesn't work in the average song."
   - Exceptions named: Peter Hook, Marcus Miller do play chords on bass, but that's the exception, not the norm.
   - Standard bass practice instead: play the same chord notes **one at a time** — an **arpeggio** — choosing from the guitar/keyboard's chord tones to build a bassline that fits
-- **Two triad shapes cover most bass playing**: the **major triad shape** (grabbed from the 1-3-5 of the major scale shape already learned) works over any major chord; the **minor triad shape** (1-3-5 of the minor scale shape) works over any minor chord. Workflow: find the chord's root via the alphabet/fretboard map, then lay the matching major- or minor-triad shape over that root
+- **Two triad shapes cover most bass playing**: the **major triad shape** (grabbed from the 1-3-5 of the major scale shape already learned) works over any major chord
+  - The **minor triad shape** (1-3-5 of the minor scale shape) works over any minor chord. Workflow: find the chord's root via the alphabet/fretboard map, then lay the matching major- or minor-triad shape over that root
 
 **Chord progressions & diatonic numbering**
 - A **chord progression** is how chords move through a song; the chord built on the scale's root/tonic note is the song's "home base" and establishes the key — other chords are the "journey" away from and back to that home base

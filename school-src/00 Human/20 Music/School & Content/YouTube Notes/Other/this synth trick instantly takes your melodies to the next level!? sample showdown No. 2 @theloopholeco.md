@@ -31,7 +31,8 @@ briefed: backlog
 - **loner's round:** BPM/key landed near 110, A minor (later referenced as "80" for the actual build — inconsistent/garbled in captions), with a stated "minus two minutes" handicap outcome.
   - Opens the flip by **reversing the sample immediately** ("straight away i'm reversing this, get it out of the way") before anything else — consistent with the well-documented reverse-first move already captured in depth in [[Sampling and Sound Selection]] (no new specifics here — no chain, no reasoning given beyond doing it first).
   - Mentions building around a "cheeky little 1-5 progression" as a fast, low-effort harmonic starting point under time pressure — no voicing, inversion, or instrument detail given.
-- **theloopholeco's (Louie's) round:** wheel lands away from major ("if i get major i'm gonna leave the room"), confusion in the transcript over F minor vs. F major's key signature ("there's only one flat in f... oh no that's f major, i don't know my scales") — banter, not a teachable moment. Builds "a big chord" and finishes under visible time pressure.
+- **theloopholeco's (Louie's) round:** wheel lands away from major ("if i get major i'm gonna leave the room"), confusion in the transcript over F minor vs. F major's key signature ("there's only one flat in f... oh no that's f major, i don't know my scales")
+  - Banter, not a teachable moment. Builds "a big chord" and finishes under visible time pressure.
 - **Format note:** both flips are judged purely by viewer vote in the comments; the video closes with a request for who to feature next in the series.
 
 No plugin, effect, EQ/compression setting, arrangement technique beyond a bare "reverse first" and "1-5 progression" name-drop, or sound-selection detail was concrete enough to clear the Depth Standard's "actual technique, not a name-drop" bar — this page is the full record of what the video actually contains.

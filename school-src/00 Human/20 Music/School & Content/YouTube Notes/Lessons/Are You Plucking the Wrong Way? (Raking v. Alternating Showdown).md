@@ -57,7 +57,8 @@ tags: [yt-note, music, bass, plucking, right-hand, string-crossing, technique]
   - Same root-cause framing as [[Fix Your Plucking in 5 Minutes]]'s "indecision at the fork" diagnosis, from the tempo-tolerance angle instead of the decision-fork angle.
 - **When each technique tends to win, as a general summary (beyond the parity hack):** strict alternating is "often simpler" because it removes plucking decisions entirely (just alternate through everything), but it can make a song *harder* when note grouping/string-crossing works against it (the Metallica case).
   - Raking gives a flowing feel and is named as **essential** for funky rake patterns (**"Strut" by The Meters**) and **funky ghost notes** (**"Girls on Film" by Duran Duran**) — two named go-to reference tracks for when raking is the right call, not just a stylistic option.
-- **Raking as a crutch — a stated pedagogical stance.** The host doesn't let students in his paid "Beginner to Badass" course rake early on (encourages avoiding it, doesn't police it outside class) because raking can mask/enable bad alternating technique rather than being used as a deliberate choice — echoes the plucking-trap warning above: build the disciplined default (alternating) before leaning on the shortcut (raking).
+- **Raking as a crutch — a stated pedagogical stance.** The host doesn't let students in his paid "Beginner to Badass" course rake early on (encourages avoiding it, doesn't police it outside class) because raking can mask/enable bad alternating technique rather than being used as a deliberate choice
+  - Echoes the plucking-trap warning above: build the disciplined default (alternating) before leaning on the shortcut (raking).
 - **Myth-busting: "real bass players only strictly alternate" doesn't hold up.**
   - Bass-forum wisdom cites Dave LaRue and Adam Nitti as never-rake examples — the video counters that Dave LaRue is shown raking in his own playing, and Adam Nitti's actual quoted position is "alternating is not better than raking, neither is raking better than alternating — there are two different technical disciplines that you should master."
   - Also debunks "raking is inherently slower" by naming fast players who use it: Jeff Berlin, Mohini Dey, Billy Sheehan.
@@ -67,7 +68,8 @@ tags: [yt-note, music, bass, plucking, right-hand, string-crossing, technique]
 ## Routed to
 
 - [[String Crossing and Plucking Patterns]] — primary landing spot: new "math hack" parity rule (even groups → alternate, odd groups → rake), the three worked case studies (Cars/Metallica/RHCP), the plucking-trap warning, and the myth-busting/no-universal-answer takeaway all added there, cross-linked back to this page.
-- **Fretting-hand mirror, added 2026-08-11:** [[Are You Fretting the Wrong Way? (Bass Fingering Showdown)]] is BassBuzz's same versus-battle format applied to the fretting hand (Simandl vs. One Finger Per Fret) and reaches the identical "no single correct technique, pros use both depending on the passage" conclusion this video reaches for the plucking hand — see [[Simandl vs. One Finger Per Fret — Choosing a Bass Fretting Technique]].
+- **Fretting-hand mirror, added 2026-08-11:** [[Are You Fretting the Wrong Way? (Bass Fingering Showdown)]] is BassBuzz's same versus-battle format applied to the fretting hand (Simandl vs. One Finger Per Fret) and reaches the identical "no single correct technique, pros use both depending on the passage" conclusion this video reaches for the plucking hand
+  - See [[Simandl vs. One Finger Per Fret — Choosing a Bass Fretting Technique]].
 
 ## Source
 

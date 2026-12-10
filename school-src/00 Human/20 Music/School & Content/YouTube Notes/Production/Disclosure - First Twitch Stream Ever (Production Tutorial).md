@@ -48,7 +48,8 @@ briefed: backlog
 - The "classic Disclosure sound" on a Juno pad: dry signal down the middle + a bus with (1) Logic's stock Chorus (not an exotic third-party chorus — he's explicit that people often assume it's something fancier) then (2) Logic's Roto Cab (rotary-speaker emulation) for an organ-like ~1–5kHz lift. Two stock Logic effects, used deliberately/simply.
 - Go-to synth-bus delay: H-Delay (Soundtoys) at ~80% feedback, lows cut/highs kept so the repeats "swish" rather than muddy, modulation rate around 4 (matched to feel).
 - ValhallaDelay is the reach for more experimental/pitchy delay effects (reverse/pitch-shifted feedback) vs. H-Delay's cleaner tape-style repeats.
-- ValhallaVintageVerb, Concert Hall + 1980s Color ("bright hall") is the default reverb reach — describes himself as "more of an 80s reverb guy than a 70s guy," saving the 1970s Color's deader/darker top end for something meant to sit further back (e.g. behind a vocal rather than a lead synth). Cites George Michael's "Jesus to a Child" as the reference point for how far an artist (not an engineer) can push vocal reverb.
+- ValhallaVintageVerb, Concert Hall + 1980s Color ("bright hall") is the default reverb reach
+  - Describes himself as "more of an 80s reverb guy than a 70s guy," saving the 1970s Color's deader/darker top end for something meant to sit further back (e.g. behind a vocal rather than a lead synth). Cites George Michael's "Jesus to a Child" as the reference point for how far an artist (not an engineer) can push vocal reverb.
 - UAD EMT plate reverb is the "go-to emergency send" — subtle, works on vocals, group vocals, snare, or anything needing a quick reverb without much thought; also likes Logic's built-in spring-reverb emulation specifically for plucky guitar. Notes that Logic's Space Designer (used on the first two Disclosure albums) now sounds slightly digital/artifact-y to his ears in retrospect.
 
 **Kick synthesis**

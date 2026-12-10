@@ -48,5 +48,5 @@ Real-time acoustic-instrument synthesis (no samples at all — Audio Modeling's 
 ## From videos
 
 - **The full framework above**
-  - Continuous-articulation modeling vs. sample-switching, auto-randomized divisi instancing to avoid phasing, geometric (not convolution) real-time reverb, phrase-driven bowing logic, and register-dependent mute subtlety
+  - Continuous-articulation modeling vs. sample-switching, auto-randomized divisi instancing to avoid phasing, geometric (not convolution) real-time reverb, phrase-driven bowing logic, and register-dependent mute subtlety.
   - Demonstrated live on Audio Modeling's SWAM engine (flute, trumpet, French horn, and a divisi string patch). → Anthony Marinelli Music (feat. Stefano/Audio Modeling), [[Orchestra at Your Fingertips - Audio Modeling]]

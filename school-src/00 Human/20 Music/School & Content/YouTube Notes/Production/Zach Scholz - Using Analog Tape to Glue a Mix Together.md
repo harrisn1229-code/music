@@ -31,7 +31,8 @@ Zach frames mix glue as fundamentally a busing problem: group related tracks and
 - **Mic placement over double-micing** — instead of blending two mics on the guitar, moves a single mic's position/angle between takes to change the captured tone, and notes the shift is audible.
 - **Bass = body mic + DI blended together** — hollow-body ("Höfner"-style) bass captured as a blend of a [[Shure SM57]] (on the body, for the acoustic resonance) and the DI signal at the same time, not either alone. Notably close to Nate's own [[Hofner B-Bass H-Series]] and its chain's documented "Beatles/Sgt Pepper lane: DI + amp blended" variation.
 - **Chorus printed on the vocal for an "indie" color** — a chorus effect is deliberately printed on his voice while tracking, not left clean, for that specific character.
-- **What actually goes into this tape-bus pass** — three guitar parts played together (the main acoustic lead, a "reciprocal" tremolo guitar doubling the same line, and a third harmonizing part), then bused to tape to hear how the combination glues; a separate stereo acoustic pair and additional slide guitar were tracked in the same session but outside this specific bused group.
+- **What actually goes into this tape-bus pass** — three guitar parts played together (the main acoustic lead, a "reciprocal" tremolo guitar doubling the same line, and a third harmonizing part), then bused to tape to hear how the combination glues
+  - A separate stereo acoustic pair and additional slide guitar were tracked in the same session but outside this specific bused group.
 
 ## Routed to
 - [[Kramer Tape]] — new Techniques bullet (hardware validation of the Master Chain tape-finish stage)

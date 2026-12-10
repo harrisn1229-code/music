@@ -29,7 +29,9 @@ briefed: backlog
 ## Techniques
 
 **Chord bed — three independently-processed electric-piano layers (the "fake sample" trick):**
-- **Layer 1 — Lounge Lizard Rhodes, basic 4-chord progression, the heaviest-processed layer of the three.** Chain: [[Cassette]] (tape/lo-fi coloration) → **chorus** ([[TAL-Chorus-LX]], owned-lane match) → a heavy reverb → a heavy delay → EQ (cut the lows and some of the mids) → a **Juno emulation, run "quite heavy"** — called out on-screen as "actually a free plugin, so definitely go get that" (unowned; owned stand-in is [[Model 84 Polyphonic Synthesizer]], see [[Plugin Wishlist]]). → [[BED Slot]], [[Sampling and Sound Selection]]
+- **Layer 1 — Lounge Lizard Rhodes, basic 4-chord progression, the heaviest-processed layer of the three.** Chain: [[Cassette]] (tape/lo-fi coloration) → **chorus** ([[TAL-Chorus-LX]], owned-lane match) → a heavy reverb → a heavy delay → EQ (cut the lows and some of the mids) → a **Juno emulation, run "quite heavy"**
+  - Called out on-screen as "actually a free plugin, so definitely go get that" (unowned; owned stand-in is [[Model 84 Polyphonic Synthesizer]], see [[Plugin Wishlist]]).
+  - → [[BED Slot]], [[Sampling and Sound Selection]]
 - **Layer 2 — Wurlitzer V2 (Arturia Wurli V), a "watery"/already-washed-out patch, kept purely as background texture.** Lighter chain than layer 1 since the source is already soft: reverb, delay, EQ. → [[Plugin Wishlist]], [[BED Slot]]
 - **Layer 3 — a SECOND Lounge Lizard instance, added specifically "for more depth," running the same chord pattern transposed to each different key of the progression.** Chain: EQ → **mid-sides** ([[Ghz Midside 3]], owned-lane match) — "makes it wider." → [[Width and Stereo]], [[BED Slot]]
 - 🎬 general lesson: **stack multiple instances of the same source instrument (here two separate Lounge Lizard loads) rather than one layer doing everything** — each instance gets its own distinct processing chain and register/transposition, so three "Rhodes" reads as one lush, wide chord bed instead of three duplicate parts. → [[Layering and Stacking]]
@@ -44,12 +46,17 @@ briefed: backlog
 
 **Vocal bus — a deliberate "sampled from a record" finishing pass:**
 - New mixer channel for the consolidated vocal stem. Cut out **a lot of the frequencies** (heavy EQ, both highs and lows) → reverb → **tremolo panning the result side to side** ([[Ghz Trem Control 3]], owned-lane match).
-- 🎬 general lesson, stated directly on-screen: **"if you're sampling a '90s R&B record, you're going to have to cut loads of the highs out and loads of the lows out"** — heavy dual-end EQ cut + reverb + tremolo is presented as a specific recipe for making a from-scratch part read as if it were actually lifted off a period record, not just "vintage-flavored."
-  - Distinct from (and more extreme than) the restraint-based "match the age of the processing to the reference era" lesson already logged on [[Sampling and Sound Selection]] for a *2000s*-era build — this is the '90s-and-earlier version of the same judgment call, where heavy dual-end EQ cutting IS the era-matching move rather than something to hold back on. → [[EQ]], [[Reverb]], [[Modulation]], [[Sampling and Sound Selection]]
+- 🎬 general lesson, stated directly on-screen: **"if you're sampling a '90s R&B record, you're going to have to cut loads of the highs out and loads of the lows out"**
+  - Heavy dual-end EQ cut + reverb + tremolo is presented as a specific recipe for making a from-scratch part read as if it were actually lifted off a period record, not just "vintage-flavored."
+  - Distinct from (and more extreme than) the restraint-based "match the age of the processing to the reference era" lesson already logged on [[Sampling and Sound Selection]] for a *2000s*-era build
+    - This is the '90s-and-earlier version of the same judgment call, where heavy dual-end EQ cutting IS the era-matching move rather than something to hold back on.
+    - → [[EQ]], [[Reverb]], [[Modulation]], [[Sampling and Sound Selection]]
 
 **Tempo trick — write slow, stretch up:**
 - Reference track: Bryson Tiller's *Always Forever*, "a lot higher tempo than this." The chord bed + vocal were written and arranged at **80 BPM**.
-- Once the arrangement was locked, both the keys and vocal clips were switched to **Stretch/Warp mode**, then the project tempo was bumped to **135 BPM** — the whole bed speeds up via time-stretch rather than being composed at the final tempo from the start. Stated payoff: "it's easy to get a good bounce with the drums" once the material is already stretched into the faster pocket. → [[Rhythm and Groove]], [[Sampling and Sound Selection]]
+- Once the arrangement was locked, both the keys and vocal clips were switched to **Stretch/Warp mode**, then the project tempo was bumped to **135 BPM**
+  - The whole bed speeds up via time-stretch rather than being composed at the final tempo from the start. Stated payoff: "it's easy to get a good bounce with the drums" once the material is already stretched into the faster pocket.
+  - → [[Rhythm and Groove]], [[Sampling and Sound Selection]]
 
 **Drums:**
 - Palette goal: **"tight, sharp, punchy"** — a rim shot + hi-hats as the core kit sounds.

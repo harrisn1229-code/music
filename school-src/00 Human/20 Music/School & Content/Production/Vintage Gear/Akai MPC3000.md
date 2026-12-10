@@ -29,8 +29,8 @@ Roger Linn's final Akai design and the [[Akai MPC60]]'s grown-up successor — 1
 ## Used on
 - J Dilla — the canonical MPC3000 artist (Slum Village, *Donuts*-era beats; his unit is in the Smithsonian's NMAAHC collection).
 - Young Guru (Jay-Z's longtime engineer/producer) — still MPC-rooted today: "I love my MPC 3000," workflow now carried everywhere via the modern MPC Studio hybrid unit
-  - Stated reason is tool-fluency (grab the tool you know fastest during creative time) over chasing new plugins
-  - — [Starting a new production with Young Guru](https://www.youtube.com/watch?v=QDvQ8x0QyFI)
+  - Stated reason is tool-fluency (grab the tool you know fastest during creative time) over chasing new plugins.
+  - *Source:* [Starting a new production with Young Guru](https://www.youtube.com/watch?v=QDvQ8x0QyFI)
 - Genre/era: mid-90s→2000s hip hop and the neo-soul lane it fed (Soulquarians orbit), boom bap's second wave → [[Rap Subgenres]], [[Neo-Soul - Lo-fi]].
 
 ## See also

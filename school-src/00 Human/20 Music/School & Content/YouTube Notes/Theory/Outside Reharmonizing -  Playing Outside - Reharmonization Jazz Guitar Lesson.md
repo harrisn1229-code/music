@@ -19,9 +19,14 @@ briefed: backlog
 
 ## Synopsis
 
-- Jens Larsen frames reharmonization not as a chord-substitution catalog for its own sake but as a specific tool for **playing outside**: the goal of "outside" playing is to introduce notes the listener isn't expecting at that point in the form, but a soloist can't just pick random non-chord tones and still make a coherent melody — so instead of abandoning chord tones, replace the *chords themselves* with a different, self-consistent progression, then play normal strong chord-tone melodies on top of that substitute progression.
+- Jens Larsen frames reharmonization not as a chord-substitution catalog for its own sake but as a specific tool for **playing outside**
+  - The goal of "outside" playing is to introduce notes the listener isn't expecting at that point in the form.
+  - But a soloist can't just pick random non-chord tones and still make a coherent melody.
+  - So instead of abandoning chord tones, replace the *chords themselves* with a different, self-consistent progression.
+  - Then play normal strong chord-tone melodies on top of that substitute progression.
   - The substitute sounds far away from what's expected, but because it's still a real, logical progression, the lines built on it still sound intentional rather than random.
-  - He demonstrates the whole approach as a single continuous worked pass through **"There'll Never Be Another You"** (E♭, the same tune he used in his memorize-a-standard video), moving through the form four bars at a time and offering 2–4 substitute options at each stage — explicitly noting which options fit the tune's actual melody and which are "further away" and clash with it.
+  - He demonstrates the whole approach as a single continuous worked pass through **"There'll Never Be Another You"** (E♭, the same tune he used in his memorize-a-standard video), moving through the form four bars at a time and offering 2–4 substitute options at each stage
+    - Explicitly noting which options fit the tune's actual melody and which are "further away" and clash with it.
   - A recurring meta-point ties the whole video together: **every substitute needs a logical starting point and a logical way back inside**, and this "out and back" shape, more than any individual chord trick, is what makes the outside sound land as exciting rather than just wrong.
   - Two named devices recur constantly across different spots in the form: **chromatic parallel planing** (sliding a chord shape up by half or whole steps before resolving) and **tritone-substituting an entire two-bar ii–V** (not just the V) to stretch tension further than a single-chord tritone sub would.
   - Several techniques double as both **soloing-only substitutes** (played mentally against a band holding the real changes) and **written reharmonizations of the melody statement itself** — Larsen flags which is which as he goes.
@@ -46,7 +51,8 @@ Stated as the thesis of the whole approach: don't try to pick "outside" notes di
 ### 4. Bars 1–2, the actual worked "short trip out": chromatic planing from a side-slipped tonic through a reinterpreted ii chord into the altered dominant (~5:45–8:30)
 - Larsen's own go-to solution for this exact two bars, built by chaining earlier ideas: keep the **Dm7-instead-of-Dø7** substitute from #2, then notice a *second* way to voice "that same D-minor sound" is an **F major 7** (an F major 7 shares four of D minor 9's notes — 3rd, 5th, ♭7, 9th — read from D, so it functions as a color-shifted stand-in for the ii chord).
   - Chaining that with a side-slip of the tonic gives a four-chord, bar-by-bar chromatic ascent: **E♭maj7 (bar 1) → Emaj7 (still bar 1/2) → Fmaj7 (chromatic step up, standing in for the ii) → G7alt → resolve to C minor**.
-  - **Why it works, stated directly:** E major where the ear expects E♭ is "pretty far out" on its own; F major 7 substituting for the expected D half-diminished reads as "a D minor with a fifth and a ninth" — different color, same functional slot — so the ear can follow the ii-chord logic even through the substitution; and the whole four-chord run is one continuous **half-step-up chromatic planing** line, which is what makes disparate substitute chords cohere into a single directional gesture rather than a grab-bag.
+  - **Why it works, stated directly:** E major where the ear expects E♭ is "pretty far out" on its own
+    - F major 7 substituting for the expected D half-diminished reads as "a D minor with a fifth and a ninth" — different color, same functional slot — so the ear can follow the ii-chord logic even through the substitution; and the whole four-chord run is one continuous **half-step-up chromatic planing** line, which is what makes disparate substitute chords cohere into a single directional gesture rather than a grab-bag.
   - Explicitly named as a general tool he reaches for often ("these type of parallel movement... is something I do quite a lot"), not a one-off for this tune. → [[Chord Substitution]] (chromatic planing as a substitution device — candidate for a numbered technique, none of the existing 1–5 quite covers parallel chord-shape motion; flagged in Routed to), [[The ii-V-I]] § *The minor version*, [[Reharmonization]] § *7. Modal interchange* (functional-color-swap kinship)
 
 ### 5. Form-placement principle, stated directly as the throughline (~5:45, restated ~13:00)
@@ -68,7 +74,11 @@ Stated as the thesis of the whole approach: don't try to pick "outside" notes di
 The tune moves **A♭ (IV) → D♭7 (a backdoor-flavored ♭VII7) → E♭ (I)** — described as a spot where the listener can already hear the return home coming *before* it arrives (because of the ♭VII7's strong pull), making it a prime spot to subvert. Three redirects of the same D♭7, in increasing distance from home:
   (a) **Resolve D♭7 as a dominant to G♭ instead of up to E♭** — "already pretty far away," described as landing somewhere that reads almost like E♭ *minor* in feel.
   (b) **Resolve the same D♭7 to C major instead** — explicitly named **"almost a Coltrane thing to do"** (a half-step-down deceptive resolution in the Coltrane-changes family) — held for **two bars**, then typically approached into the next line's F7 via a preceding **Cm7 → F7** (a secondary ii–V feeding the F7 that was already coming next in the form).
-  (c) A parallel option for the same A♭ → D♭7 → E♭ stretch: **A♭m → B major → E♭** — pick a triad or pentatonic shape that works over the A♭m/D♭7 pair and **move it up in parallel** before resolving to E♭; described as **not very outside** on its own but effective because the B major (as a B♭maj7-adjacent color) "sounds a bit strange" against the A♭ and D♭7 depending on rhythmic placement — the tension comes from the parallel-planing friction, not from a harmonically distant target.
+  - (c) A parallel option for the same A♭ → D♭7 → E♭ stretch.
+    - **A♭m → B major → E♭**
+    - Pick a triad or pentatonic shape that works over the A♭m/D♭7 pair and **move it up in parallel** before resolving to E♭.
+    - Described as **not very outside** on its own but effective because the B major (as a B♭maj7-adjacent color) "sounds a bit strange" against the A♭ and D♭7 depending on rhythmic placement.
+    - The tension comes from the parallel-planing friction, not from a harmonically distant target.
   → [[Reharmonization]] § *3. Tritone-substitute the dominants* (D♭7's ♭VII7 role), [[Chord Substitution]] § *5. Coltrane changes* (option b), [[Diminished Chords]] (candidate ♯4-diminished framing, not explicitly named here but the same slot as the sibling Body and Soul video's function-change device)
 
 ### 9. Bars 13–14 (F7, the dominant of the dominant): usually left alone, but the same tools still apply (~21:30–23:00)
@@ -90,16 +100,27 @@ The tune moves **A♭ (IV) → D♭7 (a backdoor-flavored ♭VII7) → E♭ (I)*
   - Flagged as **unresolved/tentative** rather than a confirmed citation. → [[Turnarounds]]
 
 ### 13. General rule: minor cadences and major cadences are interchangeable, direction preserved (~26:15–26:45)
-Stated as a standalone, reusable rule: **any minor cadence can be swapped for a major cadence** (and vice versa) while keeping the same resolution direction/target — i.e. changing a cadence's quality doesn't require changing where it resolves to. Offered without a specific worked example at this point in the video, as a closing generalization of the m7↔m7♭5 and Fm↔Emaj swaps already demonstrated in #11. → [[The ii-V-I]] § *The minor version*, [[Reharmonization]] § *1. Change the chord's function under a held note*
+- Stated as a standalone, reusable rule.
+  - **any minor cadence can be swapped for a major cadence** (and vice versa) while keeping the same resolution direction/target.
+  - i.e. changing a cadence's quality doesn't require changing where it resolves to. Offered without a specific worked example at this point in the video.
+  - As a closing generalization of the m7↔m7♭5 and Fm↔Emaj swaps already demonstrated in #11.
+  - → 
+  - → [[The ii-V-I]] § *The minor version*, [[Reharmonization]] § *1. Change the chord's function under a held note*
 
 ### 14. Closing turnaround: reduce to the essential two-bar-plus-ii–V skeleton before refilling with new material (~27:00–29:00)
 - The tune's closing turnaround is nominally a full chain (**A♭ – Gm – C7 – Fm –** ...), but Larsen points out **you don't have to play all of it** — it reduces to "just two bars of E♭ and a two-five."
   - Once reduced, the same tools from bars 1–2 apply again: **E♭ → E → up to F** (the identical chromatic-planing device from #4, reused on the ending).
-  - Because the underlying skeleton is really a **cycle-of-fifths/circle-of-fifths motion**, it can also be rebuilt as a **chain of dominants**: **E♭ → A♭7 → G7 → G♭7 → F minor**, or made **fully chromatic** in its approach to F minor, or even have the **F minor itself swapped for B7** (its tritone-related dominant) as a further variant. → [[Reharmonization]] § *1. Change the chord's function under a held note* (the reduce-then-refill move — matches the sibling Body and Soul video's device #1 exactly), [[Chord Substitution]] § *3. Tritone substitution*, [[Turnarounds]]
+  - Because the underlying skeleton is really a **cycle-of-fifths/circle-of-fifths motion**
+    - It can also be rebuilt as a **chain of dominants**
+    - **E♭ → A♭7 → G7 → G♭7 → F minor**
+    - Or made **fully chromatic** in its approach to F minor.
+    - Or even have the **F minor itself swapped for B7** (its tritone-related dominant) as a further variant.
+    - → [[Reharmonization]] § *1. Change the chord's function under a held note* (the reduce-then-refill move — matches the sibling Body and Soul video's device #1 exactly), [[Chord Substitution]] § *3. Tritone substitution*, [[Turnarounds]]
 
 ### 15. Closing turnaround, counterpoint variant: chromatic-ascending bass line into a tritone-sub dominant (~29:00–30:00)
 - A distinct final variant on the same closing turnaround: the tune needs to get from **E♭ to F minor** via a C7.
-  - Substitute the C7 with its **tritone sub, G♭7**, then notice that **E♭ can move chromatically UP to G♭** (rather than the more obvious descending bass motion) — described as weak-sounding played as static chords but effective once treated as a **counterpoint line**, moving "increasingly away and into space" before landing on a dominant that resolves normally and gets the line back inside quickly.
+  - Substitute the C7 with its **tritone sub, G♭7**, then notice that **E♭ can move chromatically UP to G♭** (rather than the more obvious descending bass motion)
+    - Described as weak-sounding played as static chords but effective once treated as a **counterpoint line**, moving "increasingly away and into space" before landing on a dominant that resolves normally and gets the line back inside quickly.
   - Matches the ascending-mirror-of-tritone-substitution principle already on file (if C→B♭ descending works, C→E ascending also works because E is B♭'s tritone sub) — same mechanism, worked here as a full melodic bass line rather than a single chord swap. → [[Chord Substitution]] § *3. Tritone substitution*, [[Reharmonization]] § *3. Tritone-substitute the dominants*
 
 ### 16. Meta-point: both a soloing tool and a written-arrangement tool, discovered largely by ear (~30:30–32:00)

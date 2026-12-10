@@ -12,7 +12,8 @@ classes: ["4"]
 
 # Song-Reference Interval Recognition
 
-A song-anchor method for identifying intervals by ear: memorize one famous melody per interval (its opening two notes ARE that interval), ascending and descending separately, then compare an unknown interval against the anchor set until one matches. Instrument-independent — pure listening/singing, no fretboard or keyboard needed — which is why it sits in `Theory/Practice Method/` rather than under Guitar/Piano/Bass.
+- A song-anchor method for identifying intervals by ear: memorize one famous melody per interval (its opening two notes ARE that interval), ascending and descending separately, then compare an unknown interval against the anchor set until one matches.
+- Instrument-independent — pure listening/singing, no fretboard or keyboard needed — which is why it sits in `Theory/Practice Method/` rather than under Guitar/Piano/Bass.
 
 ## The anchor set
 
@@ -34,9 +35,13 @@ A song-anchor method for identifying intervals by ear: memorize one famous melod
 
 ## How to run it
 
-- **Drill format**: play (or imagine) an interval, run through the anchor list until one matches by ear, name the interval. Do both directions — ascending and descending sets are genuinely different sounds for the same interval, not mirror images.
+- **Drill format**
+  - Play (or imagine) an interval, run through the anchor list until one matches by ear, name the interval.
+  - Do both directions — ascending and descending sets are genuinely different sounds for the same interval, not mirror images.
 - **Sing, don't just recognize**: hum the anchor melody's first two notes before checking the answer — connects the sound to a physical/vocal memory, not just a label.
-- **Weak anchors are still useful**: a couple of the descending examples (minor 6th, major 7th) are flagged by the source as imperfect — use them anyway until a better one is found; a weak-but-memorized anchor beats no anchor.
+- **Weak anchors are still useful**
+  - A couple of the descending examples (minor 6th, major 7th) are flagged by the source as imperfect — use them anyway until a better one is found
+  - A weak-but-memorized anchor beats no anchor.
 - No tempo target, no gear needed — a few minutes any time, ideally spread across days rather than crammed once.
 
 ## Related

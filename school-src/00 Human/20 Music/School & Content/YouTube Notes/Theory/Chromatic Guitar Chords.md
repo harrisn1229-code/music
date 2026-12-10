@@ -28,7 +28,8 @@ tags: [yt-note, music, guitar, theory, chromatic, secondary-dominants, modal-mix
   - This can be done for every diatonic chord except vii (no secondary dominant target for the diminished chord).
   - Already fully documented → [[Secondary Dominants]] — not re-extracted here.
 - **New song example 1 — "On the Road Again" (Willie Nelson): a secondary dominant that does NOT resolve to the chord it tonicizes.**
-  - The chord functions and analyzes as **V/vi** (built as if resolving to the relative minor), but in the actual song it resolves somewhere else entirely — flagged explicitly as an important exception to the "secondary dominants resolve to their target" default: "you don't always have to go to the chord that it is the five of... you can go anywhere else... but still it would be considered a secondary dominant."
+  - The chord functions and analyzes as **V/vi** (built as if resolving to the relative minor), but in the actual song it resolves somewhere else entirely
+    - Flagged explicitly as an important exception to the "secondary dominants resolve to their target" default: "you don't always have to go to the chord that it is the five of... you can go anywhere else... but still it would be considered a secondary dominant."
   - A concrete, named counterexample to the resolve-as-expected assumption.
 - **New song example 2 — "All of Me" (the classic standard): a CHAINED secondary dominant, one tonicization leading directly into a second.**
   - Second chord of the tune is **V/vi**, which — instead of resolving straight to vi — moves to **V/ii**, which then resolves to the actual ii chord: `I → V/vi → V/ii → ii`.

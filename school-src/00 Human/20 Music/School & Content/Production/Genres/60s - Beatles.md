@@ -69,13 +69,13 @@ Track to a click loosely or not at all · commit sounds at the source (print the
   - Guitar: real Stratocaster (or amp-sim + vibrato pedal, called out as more important than the amp for the psychedelic character) → ADT for width → Abbey Road Chambers reverb (picked specifically because the reference records were tracked at Abbey Road) → tape delay → compressor → vintage-mic emulation (compensating for period mic quality, not just character) → EQ (cut lows, boost highs) → hard-panned to one side, collapsed almost to mono.
   - Bass: Höfner 500/1 violin-bass replica, finger-picked and **muted 100%** (the muting IS the "Höfner sound," matching this page's own §1 pillar above), through a Fender Bassman replica, heavily compressed.
   - Flute: researched via Jethro Tull's concert-flute-led sound, a period-plausible lead choice this page's guitar/vocal-focused pillars didn't previously cover — panned opposite the guitar, almost fully mono.
-  - Vocals: real double takes (not ADT), pushed back in the mix, EQ trimming both ends, Abbey Road Chambers reverb, plus a direct recreation of the Beatles' *Blue Jay Way* trick
+  - Vocals: real double takes (not ADT), pushed back in the mix, EQ trimming both ends, Abbey Road Chambers reverb, plus a direct recreation of the Beatles' *Blue Jay Way* trick.
   - Bounce the vocal, reverse it, chop two sections back in as lead-ins, finish with a phaser + vintage reverb.
   - Drums: Ludwig Oyster Black Pearl kit replica (Addictive Drums 2), snares hitting normally, kicks spaced out, individual notes randomly pushed back off-grid for a natural feel.
   - Full chain: [[Beatles Psych-Rock Sample Chain]]; instrument matches to owned gear: [[Fender Stratocaster]], [[Hofner B-Bass H-Series]].
   - → [[Artificial Double Tracking (ADT)]], [[Width and Stereo]], [[Reverb]], [[EQ]], [[Pocket and Microtiming]] — loner, [these 1960's production secrets will change the way you make samples!?](https://www.youtube.com/watch?v=Ngz_fZraTP4)
 - **Three closing lessons from studying the era, stated directly:**
-  - (1) dramatic hard-panning — not stereo-widening — of individual instruments to opposite sides is what fills out a mix ("as long as you fill both sides with different things it creates a full mix")
-  - (2) research the real limitations of period gear, not just its "vibe" — the concrete payoff cited: many vintage microphones rolled off around 100 Hz, and applying that same roll-off (especially to the bass) reads as genuinely more natural/vintage, not just an EQ preference
+  - (1) dramatic hard-panning — not stereo-widening — of individual instruments to opposite sides is what fills out a mix ("as long as you fill both sides with different things it creates a full mix").
+  - (2) research the real limitations of period gear, not just its "vibe" — the concrete payoff cited: many vintage microphones rolled off around 100 Hz, and applying that same roll-off (especially to the bass) reads as genuinely more natural/vintage, not just an EQ preference.
   - (3) be willing to experiment — the era's most memorable tricks (the *Blue Jay Way* reverse-vocal move) were avant-garde, not safe/proven, when they were first done.
   - → [[Width and Stereo]], [[EQ]], [[Vintage Gear Worklist]] — loner, [these 1960's production secrets will change the way you make samples!?](https://www.youtube.com/watch?v=Ngz_fZraTP4)

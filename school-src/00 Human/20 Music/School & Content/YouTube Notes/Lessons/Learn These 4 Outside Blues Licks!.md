@@ -32,7 +32,9 @@ briefed: backlog
 
 - **Concept setup — three scale choices for the D7alt sound over Gm.**
   - Over a G minor one-chord vamp, imply the D7 (V7 of Gm) as **D7 altered**.
-  - Three usable scale sources named for that sound: the **D altered scale**, the **D half-whole diminished scale**, and the **D whole-tone scale** — Ruch notes there are "a few scales you can use to get this sound" but deliberately skips scale-theory drilling in favor of teaching licks directly, "because that, in my opinion, is the best way to get these sounds into your head." → [[Altered Chords]], [[Scale Modes Reference]], [[Diminished Chords]]
+  - Three usable scale sources named for that sound: the **D altered scale**, the **D half-whole diminished scale**, and the **D whole-tone scale**
+    - Ruch notes there are "a few scales you can use to get this sound" but deliberately skips scale-theory drilling in favor of teaching licks directly, "because that, in my opinion, is the best way to get these sounds into your head."
+    - → [[Altered Chords]], [[Scale Modes Reference]], [[Diminished Chords]]
 
 - **Lick 1 — pentatonic setup → D-altered descent → B♭maj7 arpeggio tag, low position.**
   - Structure:

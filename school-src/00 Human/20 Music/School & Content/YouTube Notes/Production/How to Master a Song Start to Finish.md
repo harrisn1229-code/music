@@ -20,7 +20,14 @@ briefed: 2026-W33
 ## Synopsis
 
 - An 8:44 real-time-style walkthrough from Sage Audio (the same mastering studio behind the five other Sage Audio breakdowns already in this vault — [[Mastering Compression Settings]], [[The Only Music Mastering Video You’ll Ever Need]], [[Audio Mastering Science: Using Research to Make Informed Decisions]], [[Stop Limiting Your Masters]], and [[Reverb on a Master: Everything You Need to Know]]) that runs one song through a complete mastering chain start to finish, narrated stage-by-stage rather than as a technique menu the way most of the channel's other videos are structured.
-  - It opens with de-essing and a four-band dynamic EQ pass built around a genuine masking relationship (one band's level triggers a *different* band's gain reduction), moves into dynamic-EQ-as-expander (adding punch on the kick and width on the highs by expanding instead of attenuating), layers an upward processor with a frequency-split saturator, offers two optional aux-based moves (a very subtle 100%-wet collective reverb, and a mid-frequency upward-processing send that also feeds that same reverb aux for cohesion), lands on mid-side bus compression with de-linked triggering plus a "dual phase rotation" low-end trick, uses Gullfoss isolated to mids/highs for clarity, runs a late Pultec-style tone pass, and finishes with two limiters run in series before a loudness-metering check.
+  - It opens with de-essing and a four-band dynamic EQ pass built around a genuine masking relationship (one band's level triggers a *different* band's gain reduction)
+    - Moves into dynamic-EQ-as-expander (adding punch on the kick and width on the highs by expanding instead of attenuating)
+    - Layers an upward processor with a frequency-split saturator.
+    - Offers two optional aux-based moves (a very subtle 100%-wet collective reverb, and a mid-frequency upward-processing send that also feeds that same reverb aux for cohesion)
+    - Lands on mid-side bus compression with de-linked triggering plus a "dual phase rotation" low-end trick.
+    - Uses Gullfoss isolated to mids/highs for clarity.
+    - Runs a late Pultec-style tone pass.
+    - And finishes with two limiters run in series before a loudness-metering check.
   - Most valuable here is the ordering — a single complete narrated pass rather than a chapter menu, useful as a sanity check against this vault's own [[Master Chain]] for stage sequence and slotting — plus a handful of techniques (the mid-side de-esser's incidental stereo-widening side effect, the band-linked masking EQ, the mid-frequency-aux-into-reverb-aux routing, and the specific Oxford Limiter + Pro-L 2 pairing) that aren't documented anywhere else in the vault yet.
   - Captions never name the first two processors (the mid-side de-esser, the four-band dynamic EQ called "Shady EQ" in the auto-transcript) or the exact bus compressor model ("press work" in captions) — those are flagged inline as unclear rather than guessed.
 
@@ -60,15 +67,27 @@ briefed: 2026-W33
   - Because the plugin's real-time analysis introduces latency that could smear a transient, the frequency-range limiters are pulled in to keep it working only on mids and highs, away from the kick — the same "exclude a range it shouldn't touch" mechanism already documented on [[Gullfoss]]'s own note.
   - Recover is the main control reached for here, described in the video as dynamically making buried mix detail easier to hear — read this as the plugin's standard unmasking job (pulling masked content back into audibility) rather than a literal phase-cancellation fix; the captions' "reduce phase cancellation" framing doesn't match Gullfoss's documented mechanism, which is unmasking, not phase correction.
   - Owned: standard [[Gullfoss]] (not [[Gullfoss Master]], which isn't licensed) covers this directly. → [[Gullfoss]], [[EQ]], [[Master Chain]]
-- **Pultec-style tone shaping placed near the end of the chain, once the corrective/clarity stages are already done — small, deliberate moves only.** With the earlier stages (dynamic EQ, Gullfoss) already carrying most of the clarity work, a Pultec-style EQ handles final tone: boost the lows a touch, boost the air band around **16 kHz**, dip roughly **700 Hz**, boost roughly **3 kHz** — every move gradual and subtle, explicitly framed as a late-chain tone pass, not a corrective one. → [[UAD Pultec EQP-1A]], [[EQ]], [[Master Chain]]
+- **Pultec-style tone shaping placed near the end of the chain, once the corrective/clarity stages are already done — small, deliberate moves only.** With the earlier stages (dynamic EQ, Gullfoss) already carrying most of the clarity work.
+  - A Pultec-style EQ handles final tone.
+  - Boost the lows a touch, boost the air band around **16 kHz**, dip roughly **700 Hz**, boost roughly **3 kHz**
+  - Every move gradual and subtle, explicitly framed as a late-chain tone pass, not a corrective one.
+  - → [[UAD Pultec EQP-1A]], [[EQ]], [[Master Chain]]
 - **Two limiters in series for a specific combined character — the Oxford Limiter feeding a Pro-L 2 — plus a stance against true-peak limiting mode in favor of oversampling with very low lookahead.**
   - Named pairing: the Oxford Limiter first (credited with a "thick and full" sound, mainly from its Enhance function), then FabFilter Pro-L 2 (reads "modern," its dynamic algorithm helps retain impact) — combined, described as full, aggressive, and upfront, a different result than either alone.
-  - Separately: avoid true-peak limiting specifically, instead running oversampling with very low levels of lookahead — a contrarian stance that echoes (from a different Sage Audio video, already on this vault's [[Pro-L 2]] and [[Limiting]] notes) the argument that true-peak mode itself can read as quieter/less impactful the same way heavy lookahead does. → [[Pro-L 2]], [[Limiting]], [[Master Chain]], [[Plugin Wishlist]]
-- **Loudness metering: measure integrated LUFS and target roughly −10 LUFS for streaming, accepting some platform turn-down.** On this example master the measured loudness landed close to **−10 LUFS integrated**, described as working well for streaming distribution even if the platform normalizes it down somewhat afterward — a more moderate target than some of this vault's other Sage Audio sources (which push closer to −9 to −7 LUFS for pop/trap), consistent with this video presenting a general, moderate example rather than a genre-maximal loudness push. → [[Clipping and Loudness]], [[Master Chain]]
+  - Separately: avoid true-peak limiting specifically, instead running oversampling with very low levels of lookahead
+    - A contrarian stance that echoes (from a different Sage Audio video, already on this vault's [[Pro-L 2]] and [[Limiting]] notes) the argument that true-peak mode itself can read as quieter/less impactful the same way heavy lookahead does.
+    - → [[Pro-L 2]], [[Limiting]], [[Master Chain]], [[Plugin Wishlist]]
+- **Loudness metering: measure integrated LUFS and target roughly −10 LUFS for streaming, accepting some platform turn-down.** On this example master the measured loudness landed close to **−10 LUFS integrated**, described as working well for streaming distribution even if the platform normalizes it down somewhat afterward.
+  - A more moderate target than some of this vault's other Sage Audio sources (which push closer to −9 to −7 LUFS for pop/trap), consistent with this video presenting a general, moderate example rather than a genre-maximal loudness push.
+  - → [[Clipping and Loudness]], [[Master Chain]]
 
 ## Routed to
 
-- [[Master Chain]] — inline `🎬` notes on §2 [[Soothe2]] (Gullfoss mids/highs-only Recover pass), §3 [[Glue Compressor]] (de-linked mid-side triggering + dual phase rotation), §6 [[Oxford Inflator]] (paired frequency-split saturator), §8 [[Ozone 9 Maximizer]]/[[Pro-L 2]] (Oxford Limiter → Pro-L 2 series pairing + true-peak-avoidance stance) — plus two new `## From videos` bullets: the mid-side de-esser's incidental width side effect, and a whole-chain-shape summary (band-linked masking EQ opening → dynamic-EQ expansion on kick/highs → Inflator+split-saturator → optional reverb/mid-aux pair → mid-side bus comp → Gullfoss → Pultec tone → dual-limiter → −10 LUFS target)
+- [[Master Chain]].
+  - Inline `🎬` notes on §2 [[Soothe2]] (Gullfoss mids/highs-only Recover pass), §3 [[Glue Compressor]] (de-linked mid-side triggering + dual phase rotation), §6 [[Oxford Inflator]] (paired frequency-split saturator), §8 [[Ozone 9 Maximizer]]/[[Pro-L 2]] (Oxford Limiter → Pro-L 2 series pairing + true-peak-avoidance stance)
+  - Plus two new `## From videos` bullets.
+  - The mid-side de-esser's incidental width side effect.
+  - A whole-chain-shape summary (band-linked masking EQ opening → dynamic-EQ expansion on kick/highs → Inflator+split-saturator → optional reverb/mid-aux pair → mid-side bus comp → Gullfoss → Pultec tone → dual-limiter → −10 LUFS target)
 - [[Pro-DS]] (plugin) — mastering-stage mid-side de-essing recipe
 - [[Pro-Q 4]] (plugin) — band-linked masking dynamic EQ (250 Hz triggered by 2.5 kHz) + upward-EQ-as-expander on kick fundamental/highs
 - [[Oxford Inflator]] (plugin) — paired with a frequency-split saturator for density + prominence

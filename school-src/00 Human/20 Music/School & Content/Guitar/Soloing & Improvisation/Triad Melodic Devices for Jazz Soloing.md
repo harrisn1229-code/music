@@ -22,7 +22,9 @@ Part of [[Jazz Harmony]] and [[Bebop Vocabulary]].
 
 ## 1. Superimposing diatonic triads onto chords
 The base move: instead of running the full 4-note chord/scale, pick out just a **3-note diatonic triad that sits inside it** and use that as the melodic core of the phrase. Worked example over a **Dm7 – G7 – Cmaj7** ii-V-I:
-- **Dm7 (ii):** enter with a chromatic enclosure targeting **F** on beat 3 (see [[Enclosures Through the Scale]] / [[Chord-Tone Soloing]] for the enclosure device itself), then play an **F major triad** — the top three notes of Dm7 (D-F-A-C → F-A-C), i.e. the **3rd-5th-7th** of the chord as an open-structure triad.
+- **Dm7 (ii):**
+  - Enter with a chromatic enclosure targeting **F** on beat 3 (see [[Enclosures Through the Scale]] / [[Chord-Tone Soloing]] for the enclosure device itself), then play an **F major triad**
+  - The top three notes of Dm7 (D-F-A-C → F-A-C), i.e. the **3rd-5th-7th** of the chord as an open-structure triad.
 - **G7 (V):** a **G major triad** (root position, the chord's own 1-3-5), followed by a short **D minor pentatonic** fragment.
 - **Cmaj7 (I):** three different diatonic triads back to back, each one a clean chord-tone read — **E minor** (3rd-5th-7th of Cmaj7), **A minor** (the 6th/13th, root, and 3rd — a borrowed-feeling extension that still resolves cleanly), then **G major** (5th, 7th, and 9th).
 
@@ -76,8 +78,13 @@ Practice the same way as the other triad devices — run the 3-1-5 pattern throu
 - The leaps are still fully consonant, but sound far more open than a close-position run.
 
 **Worked example over Dm7-G7alt-Cmaj7:**
-- **Dm7:** **D minor, 1st inversion, spread voicing** — F, then D, then up to A (the 5th) — followed by a **descending scale run**, deliberately resolving the wide-interval opening phrase by stepping back down in the **opposite direction** it opened in (a general shape-balancing principle: after a big ascending leap, resolve with stepwise descending motion).
-- **G7alt:** an **E♭ major triad, 1st inversion, spread** on top of G7 — reads as the **♭13, root, and ♯9** (altered-dominant color tones) — E♭ down to G, back up to E♭, then B♭, followed by an **"A♭ minor Coltrane pattern"** (named directly, not elaborated — flag for further research if a Coltrane-pattern reference note gets built later).
+- **Dm7:**
+  - **D minor, 1st inversion, spread voicing** — F, then D, then up to A (the 5th)
+  - Followed by a **descending scale run**, deliberately resolving the wide-interval opening phrase by stepping back down in the **opposite direction** it opened in (a general shape-balancing principle: after a big ascending leap, resolve with stepwise descending motion).
+- **G7alt:**
+  - An **E♭ major triad, 1st inversion, spread** on top of G7
+  - Reads as the **♭13, root, and ♯9** (altered-dominant color tones)
+  - E♭ down to G, back up to E♭, then B♭, followed by an **"A♭ minor Coltrane pattern"** (named directly, not elaborated — flag for further research if a Coltrane-pattern reference note gets built later).
 - **Cmaj7:** a **G major triad, 1st inversion, open-voiced/spread** — down to B, up to G, then D, ending the line on the **3rd (E)**.
 
 **Practical notes on playing spread triads:**
@@ -115,7 +122,7 @@ Practice the same way as the other triad devices — run the 3-1-5 pattern throu
 
 ## 5. Modal color triads over a static major7 (worked over Out of Nowhere's opening G major7)
 Beyond the basic diatonic set, a **static** major7 chord (two bars or more, no motion) is an invitation to reach for progressively more "outside" triad families — worked over the tune's opening G major7:
-- **Basic diatonic set (4 triads)** over a G major7 sound:
+- **Basic diatonic set (4 triads)** over a G major7 sound
   - **G major** — the chord itself.
   - **B minor** — 3 – 5 – 7.
   - **D major** — 5 – 7 – 9.
@@ -124,11 +131,16 @@ Beyond the basic diatonic set, a **static** major7 chord (two bars or more, no m
 - **Lydian (G major7♯11) reopens those three:** raising the 4th to C♯ removes the avoid-note problem — **C♯ diminished** (still the least useful, diminished triads read unstable), **A major** (genuinely strong — a clear "outside the key but still resolves" color), **F♯ minor** (also solid).
 - **Lydian augmented (= the parent major scale's IV-flavor swapped for melodic minor rooted a major 3rd up — here, E melodic minor over G):** adds **B major** and **G augmented** as further colors, a clear step further out than plain Lydian.
 - **Augmented scale (hexatonic, symmetric — two major triads a major 3rd apart):** for the "augmented major7" sound specifically, combine **G major + E♭ major** triads.
-- **General escalation ladder (reusable on any long static major7 vamp, not just this tune):** basic diatonic → Lydian → Lydian augmented → augmented scale is, in that order, an increasingly "outside" set of triad colors for a static major7 — treat it as a menu to work through across multiple choruses rather than choosing one color and staying there. → [[Diatonic Modes]] · [[Scale Modes Reference]] · [[Augmented Chords]]
+- **General escalation ladder (reusable on any long static major7 vamp, not just this tune):**
+  - Basic diatonic → Lydian → Lydian augmented → augmented scale is, in that order, an increasingly "outside" set of triad colors for a static major7 — treat it as a menu to work through across multiple choruses rather than choosing one color and staying there.
+  - → [[Diatonic Modes]] · [[Scale Modes Reference]] · [[Augmented Chords]]
 
 ## 6. Cross-chord connective devices
 Two reusable ways to link triad material *across* a chord change rather than treating each chord as an isolated puzzle, both demonstrated over Out of Nowhere's Gmaj7 → B♭m7-E♭7 move:
-- **Half-step motif transposition** — a triad idea on one chord (B minor on Gmaj7) is reusable a **half step down** on the next chord (B♭m7 – E♭7). A transposable motif gives continuity across a phrase. Landing on the target in a **less literal, non-parallel** way usually sounds better than a straight parallel slide.
+- **Half-step motif transposition**
+  - A triad idea on one chord (B minor on Gmaj7) is reusable a **half step down** on the next chord (B♭m7 – E♭7).
+  - A transposable motif gives continuity across a phrase.
+  - Landing on the target in a **less literal, non-parallel** way usually sounds better than a straight parallel slide.
 - **One-note scale-difference trick** — adjacent chords' soloing scales sometimes differ by **exactly one note**. G major (over Gmaj7) and G melodic minor (over the following C7, a Lydian-dominant reading) differ only in the **3rd, B → B♭** (the 7th is F♯ in both).
   - Take the idea you are already playing and swap that one note for the second chord's version: a connected line across the change, almost free.
   - Caveat: if the idea is triad-based, the swapped note still has to be used somewhere in the phrase.
@@ -143,10 +155,36 @@ Two reusable ways to link triad material *across* a chord change rather than tre
 7. Where a dominant chord allows it, try **borrowing a passing chord from the parallel harmonic minor** (e.g. an F minor triad on the way to G7 in a C-major context) for extra color/variation.
 
 ## Related
-[[Jazz Harmony]] · [[Bebop Vocabulary]] · [[Chord-Tone Soloing]] · [[Enclosures Through the Scale]] · [[The ii-V-I]] · [[Borrowed Chords|Borrowed Chords]] · [[Altered Chords]] · [[Chord Inversions]] · [[Chord Voicings]] · [[Quartal Chord Voicings]] · [[Triads as a Fretboard Map]] (single-triad, three-zone fretboard version) · [[Upper Structure Triads from Seventh Chords]] (triad extracted from inside one chord) · [[Harmonized Scale Triads for Soloing]] (whole-scale harmonization, Mixolydian/blues context) · [[Open Voice Triads for Soloing]] (same author's companion lesson on the spread/open-voice triad device, worked live over a full 251 with its own exercise set — read together with §4 here) · [[Triad Pairs]] (two-adjacent-triads compound device, also same author) · [[Arpeggio Shapes for Playing Over Changes]] · [[Augmented Sixth Chords]] · [[Diatonic Modes]] · [[Scale Modes Reference]] · [[🎵 JOHNNY GREEN - Out of Nowhere]] · [[Song Practice]] · [[Triad Scale Patterns Across the Five CAGED Positions]] (a pure scale-pattern sibling — plain 1-3-5 triads off every scale note, run through five CAGED scale-form positions with four ordered ascending/descending/alternating variations, rather than this page's inversion/reorder/spread devices for jazz turnarounds)
+- [[Jazz Harmony]]
+- [[Bebop Vocabulary]]
+- [[Chord-Tone Soloing]]
+- [[Enclosures Through the Scale]]
+- [[The ii-V-I]]
+- [[Borrowed Chords|Borrowed Chords]]
+- [[Altered Chords]]
+- [[Chord Inversions]]
+- [[Chord Voicings]]
+- [[Quartal Chord Voicings]]
+- [[Triads as a Fretboard Map]] (single-triad, three-zone fretboard version)
+- [[Upper Structure Triads from Seventh Chords]] (triad extracted from inside one chord)
+- [[Harmonized Scale Triads for Soloing]] (whole-scale harmonization, Mixolydian/blues context)
+- [[Open Voice Triads for Soloing]] (same author's companion lesson on the spread/open-voice triad device, worked live over a full 251 with its own exercise set — read together with §4 here)
+- [[Triad Pairs]] (two-adjacent-triads compound device, also same author)
+- [[Arpeggio Shapes for Playing Over Changes]]
+- [[Augmented Sixth Chords]]
+- [[Diatonic Modes]]
+- [[Scale Modes Reference]]
+- [[🎵 JOHNNY GREEN - Out of Nowhere]]
+- [[Song Practice]]
+- [[Triad Scale Patterns Across the Five CAGED Positions]] (a pure scale-pattern sibling — plain 1-3-5 triads off every scale note, run through five CAGED scale-form positions with four ordered ascending/descending/alternating variations, rather than this page's inversion/reorder/spread devices for jazz turnarounds)
 
 ## From videos
 
-- **Diatonic triad superimposition over a ii-V-I, first- and second-inversion triad licks (including the borrowed-harmonic-minor passing chord on the dominant), the 3-1-5 triad pattern, and the spread/open-voiced triad device with the Coltrane-pattern reference — everything on this page.** → [[Jens Larsen - Triads - How To Make Jazz Licks and what to Practice]] — Jens Larsen, [Triads - How To Make Jazz Licks and what to Practice](https://www.youtube.com/watch?v=AxVF86KmLAk)
-- **A transcribed Charlie Parker line built by wrapping every note of a diatonic triad in the same fixed enclosure shape (diatonic step above, chromatic half step below), an avoid-note-driven filter for which diatonic triads to draw from over a major-7 tonic, and a harmonized-passing-tone device that connects two chord-tones of an arpeggio by triad-harmonizing every scale step in between — everything in §7 and §8.** → [[Bebop Vocabulary]] §2 — Nathan Borton, [[Playing Triads Like THIS Made Jazz Simple, Easy, and Fun!]]
-- **The Lydian/Lydian-augmented/augmented-scale triad escalation over a static major7, and the half-step motif transposition + one-note scale-difference connective devices, worked over Out of Nowhere's opening changes — §5 and §6.** → [Advanced Jazz Guitar: Triads and Spread Triads on Out Of Nowhere - Modern Jazz Guitar Licks](https://www.youtube.com/watch?v=0fK8UiNDchc) — Jens Larsen, [Advanced Jazz Guitar: Triads and Spread Triads on Out Of Nowhere - Modern Jazz Guitar Licks](https://www.youtube.com/watch?v=0fK8UiNDchc)
+- **Diatonic triad superimposition over a ii-V-I**
+  - First- and second-inversion triad licks (including the borrowed-harmonic-minor passing chord on the dominant), the 3-1-5 triad pattern, and the spread/open-voiced triad device with the Coltrane-pattern reference — everything on this page.
+  - → [[Jens Larsen - Triads - How To Make Jazz Licks and what to Practice]] — Jens Larsen, [Triads - How To Make Jazz Licks and what to Practice](https://www.youtube.com/watch?v=AxVF86KmLAk)
+- **A transcribed Charlie Parker line built by wrapping every note of a diatonic triad in the same fixed enclosure shape (diatonic step above, chromatic half step below), an avoid-note-driven filter for which diatonic triads to draw from over a major-7 tonic, and a harmonized-passing-tone device that connects two chord-tones of an arpeggio by triad-harmonizing every scale step in between — everything in §7 and §8.**
+  - → [[Bebop Vocabulary]] §2 — Nathan Borton, [[Playing Triads Like THIS Made Jazz Simple, Easy, and Fun!]]
+- **The Lydian/Lydian-augmented/augmented-scale triad escalation over a static major7**
+  - And the half-step motif transposition + one-note scale-difference connective devices, worked over Out of Nowhere's opening changes — §5 and §6. → [Advanced Jazz Guitar: Triads and Spread Triads on Out Of Nowhere - Modern Jazz Guitar Licks](https://www.youtube.com/watch?v=0fK8UiNDchc)
+  - *Source:* Jens Larsen, [Advanced Jazz Guitar: Triads and Spread Triads on Out Of Nowhere - Modern Jazz Guitar Licks](https://www.youtube.com/watch?v=0fK8UiNDchc)

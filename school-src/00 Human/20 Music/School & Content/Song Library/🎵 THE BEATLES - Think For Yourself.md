@@ -22,15 +22,21 @@ tags:
 
 ## Pollack's analysis
 
-**Form:** Intro (**2 bars** of I-chord vamp that quietly declare the whole song) · Verse (**12 bars** as two parallel **6-bar** phrases, not three fours) · Refrain (**8 bars**) · Refrain · Outro (two more refrains plus a *petit reprise*, complete ending). The seams are smoothed over deliberately: the verse's vocal-against-bass-lick byplay carries straight through the refrain, and the refrain loops back into the next verse with no join.
+**Form**
+- Intro (**2 bars** of I-chord vamp that quietly declare the whole song) · Verse (**12 bars** as two parallel **6-bar** phrases, not three fours) · Refrain (**8**) · Refrain · Outro (two more refrains plus a *petit reprise*, complete ending).
+- Seams are smoothed deliberately: the verse's vocal-against-bass-lick byplay carries through the refrain, which loops into the next verse with no join.
 
-- The distinguishing move is that Harrison **blends** the parallel major and minor rather than switching between them ([[HAR-C08 — Borrowed chords and modal interchange]]).
-- The I chord is bi-modal, carrying **B natural in an inner voice against a B♭ in the melody** ([[BLU-C07 — Why the ♭3 isn't wrong]]), and minor v, ♭III and ♭VI belong only to the minor.
-- Never quite major, never quite minor, which is exactly the lyric's posture.
+**Harmony**
+- Harrison **blends** parallel major and minor rather than switching ([[HAR-C08 — Borrowed chords and modal interchange]]).
+- The I chord is bi-modal: **B natural in an inner voice against B♭ in the melody** ([[BLU-C07 — Why the ♭3 isn't wrong]]); minor v, ♭III and ♭VI belong only to the minor.
+  - Never quite major, never quite minor: the lyric's posture.
+- Home arrives late, by a wandering route: the verse opens on **ii**, and only at the end of the first 6-bar phrase does G register as home.
+  - The second phrase is identical until its last bar, where landing on ii erodes the arrival.
+- In the refrain the harmony parses two phrases while the tune parses three, which makes the section loop.
 
-Home arrives late and by a wandering route — the verse opens on **ii**, and only at the end of the first six-bar phrase does G register as home at all; the second phrase is identical until its last bar, where landing on ii erodes whatever arrival you just got. In the refrain the harmony parses two phrases while the tune parses three, which is what makes the section loop.
-
-Tambourine and maracas go four-in-the-bar in cheerful contradiction of the slow triplets everything else plays ([[RHY-C04 — Polyrhythm and hemiola]]), and the "fuzz bass" panned right does not carry the bass part at all — it selectively doubles the real bass an octave up.
+**Notable**
+- Tambourine and maracas play four-in-the-bar against the slow triplets everything else plays ([[RHY-C04 — Polyrhythm and hemiola]]).
+- The "fuzz bass" panned right does not carry the bass part; it selectively doubles the real bass an octave up.
 
 ## Why I like it
 - 

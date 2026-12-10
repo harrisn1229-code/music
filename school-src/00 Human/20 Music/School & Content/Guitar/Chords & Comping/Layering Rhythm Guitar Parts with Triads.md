@@ -69,5 +69,8 @@ source: Jack Ruch (music_enrich 2026-08-11)
 
 ## From videos
 
-- **The full detail behind this page's Part 1 (bed) layer: the three-position triad map for the same A-E-F♯m-D progression (one consistent inversion-shape family per position), the diatonic-scale-tone connecting-fill technique for gluing adjacent triads together, and the position-by-position practice drill order.** No tone/pickup content in this one — pairs with this page's separation section rather than repeating it. → [[Learn These Simple Triads to Improve Your Rhythm Guitar Skills!]] — Jack Ruch, [Learn These Simple Triads to Improve Your Rhythm Guitar Skills!](https://www.youtube.com/watch?v=oZWZ81aHoQU)
+- **The full detail behind this page's Part 1 (bed) layer**
+  - The three-position triad map for the same A-E-F♯m-D progression (one consistent inversion-shape family per position), the diatonic-scale-tone connecting-fill technique for gluing adjacent triads together, and the position-by-position practice drill order.
+  - No tone/pickup content in this one — pairs with this page's separation section rather than repeating it.
+  - → [[Learn These Simple Triads to Improve Your Rhythm Guitar Skills!]] — Jack Ruch, [Learn These Simple Triads to Improve Your Rhythm Guitar Skills!](https://www.youtube.com/watch?v=oZWZ81aHoQU)
 - **The complete three-part triad-based layering system — bed/backbeat/melody, the four string-groupings-by-three-positions vocabulary, both double-stop devices, and the pickup-per-layer separation rule — everything on this page.** — Jack Ruch, [[Make Your Rhythm Guitar Sound Like A Record]]

@@ -60,7 +60,7 @@ Comp/edit → de-pop the proximity → gentle level → de-ess soft → intimate
   - Corroborates this chain's "handheld, 1–3" away, bedroom not booth" signal-source note above from the writer/producer's own account.
   - → [[Neumann TLM 102]] (owned equivalent), [[Vocal Mic Technique]] — Mix with the Masters (Finneas), [[Vocal production for Billie Eilish by Finneas]]
 - **Gain-automate a naturally quiet ad-lib by a large, specific amount to make it pop, rather than re-recording it louder.**
-  - A laugh Billie did on that same verse take was a genuinely quiet, natural laugh they liked
+  - A laugh Billie did on that same verse take was a genuinely quiet, natural laugh they liked.
   - Instead of asking for a louder take, they rode the gain up **+27 dB** on that single moment "just so that it would pop out in the mix." A concrete, quantified example of the ad-lib treatment hierarchy: automation rescuing a good quiet performance instead of discarding it.
   - → [[Automation]], [[Vocal Stacks and Ad-libs]], [[Gain Staging]] — Mix with the Masters (Finneas), [[Vocal production for Billie Eilish by Finneas]]
 - **The loudness trick:** the vocal sits far above the sparse track — intimacy = vocal loud + arrangement quiet, never vocal effects.

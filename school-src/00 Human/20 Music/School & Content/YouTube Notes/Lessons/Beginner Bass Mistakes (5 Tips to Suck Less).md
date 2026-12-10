@@ -22,7 +22,8 @@ briefed: backlog
 - An early BassBuzz beginner-fixes video (2019) that wraps five common beginner-bass mistakes around a single ongoing rock groove played along at increasing speed (slow → medium → full), so each tip lands as something the viewer actually plays rather than just hears about.
   - Josh's structure: teach the plucking-hand rhythm and thumb-anchor first (tip 1), fold in fretted notes with the pinky (tip 3) as the groove builds, and thread tips 2 and 4 (gear doesn't matter; talent doesn't either — deliberate practice does) into the breaks between play-alongs.
   - It closes on tip 5 (plucking dynamics — too hard vs. too soft) worked directly against the full-speed play-along, then a short "go have fun" close tying practice motivation to enjoyment.
-  - Every one of the five tips is already independently documented in the vault from other BassBuzz sources — this video's value is mostly as corroboration (a third or fourth independent source confirming the same fixes) plus one clean, fully worked groove example that ties thumb-anchoring, alternating plucking, and pinky-fretting together into a single practiced pattern rather than five separate isolated drills.
+  - Every one of the five tips is already independently documented in the vault from other BassBuzz sources
+    - This video's value is mostly as corroboration (a third or fourth independent source confirming the same fixes) plus one clean, fully worked groove example that ties thumb-anchoring, alternating plucking, and pinky-fretting together into a single practiced pattern rather than five separate isolated drills.
 
 ## What's taught
 

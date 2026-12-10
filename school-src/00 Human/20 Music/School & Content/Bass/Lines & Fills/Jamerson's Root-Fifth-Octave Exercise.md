@@ -9,7 +9,8 @@ music_enriched: true
 
 # Jamerson's Root-Fifth-Octave Exercise
 
-**James Jamerson** (Motown's uncredited house bassist, the Funk Brothers, Rock and Roll Hall of Fame) taught this exercise to Ron Brown (bassist on later West Coast Motown sessions) to drill his **chromatic approach**. It is documented in *Standing in the Shadows of Motown*, which writes it out in only a few keys.
+- **James Jamerson** (Motown's uncredited house bassist, the Funk Brothers, Rock and Roll Hall of Fame) taught this exercise to Ron Brown (bassist on later West Coast Motown sessions) to drill his **chromatic approach**.
+- It is documented in *Standing in the Shadows of Motown*, which writes it out in only a few keys.
 
 It is a compressed formula for how Jamerson built hit basslines on the fly. BassBuzz splits it into three combinable ingredients:
 1. **Root-fifth-octave** — the harmonic skeleton.
@@ -36,7 +37,9 @@ Played over a static **C**.
 - **Root** — the home-base note for the current key/chord.
 - **Octave** — the same note name, one octave up.
 - **Fifth** — a strong supportive note that adds movement without adding new harmonic color (i.e. it doesn't change the listener's read of the chord).
-- **Deliberately the most generic note set** — "the bread and butter of bass playing". Songs as different as "Sittin' On the Dock of the Bay", "I Just Called to Say I Love You" and "Have You Ever Seen the Rain" all share root-fifth skeletons, and nobody calls it a copy (see [[Bass Pentatonic Riff-Writing Recipe]], method-3 safety note).
+- **Deliberately the most generic note set**
+  - "the bread and butter of bass playing".
+  - Songs as different as "Sittin' On the Dock of the Bay", "I Just Called to Say I Love You" and "Have You Ever Seen the Rain" all share root-fifth skeletons, and nobody calls it a copy (see [[Bass Pentatonic Riff-Writing Recipe]], method-3 safety note).
 - **Why it is still the default** — today's bassists reach for root-fifth-octave largely because Jamerson normalized it in the '60s.
 - → links the [[BASS Slot]] directly: root-fifth-octave is the low-end harmonic scaffold this slot is built around.
 
@@ -111,7 +114,8 @@ Worked demo over `| Gmaj7 | Bm7 | Am7 | D7 | Gmaj7 |` (I – iii – ii – V �
 
 ## Gear and technique for the tone
 
-Jamerson's own setup, named directly as part of "getting this sounding right": **plucked with one finger**, on a **Fender Precision Bass (P-bass)**, strung with **flatwound strings**, set up with **high action**. → [[Sound Selection Guide]] (Bass section) has this logged as a tone recommendation alongside the vault's other flatwound-bass reference.
+- Jamerson's own setup, named directly as part of "getting this sounding right": **plucked with one finger**, on a **Fender Precision Bass (P-bass)**, strung with **flatwound strings**, set up with **high action**.
+- → [[Sound Selection Guide]] (Bass section) has this logged as a tone recommendation alongside the vault's other flatwound-bass reference.
 
 ## Beyond Motown — the formula in other genres
 
@@ -121,19 +125,65 @@ Framed directly as why Jamerson is in the Rock and Roll Hall of Fame — not jus
 - **Stone Temple Pilots — "Plush" (Robert DeLeo):** a walk up to the four, then a three-fret chromatic walk up to that chord's fifth (ingredient 2), plus heavy syncopation (ingredient 3).
 - **Rush — "The Spirit of Radio" (Geddy Lee):** a chromatic walk leading into the A, plus syncopation leading into each chord change — both ingredients again, cited as Jamerson influence surfacing in prog rock.
 
-**Takeaway stated directly in the lesson:** starting from a generic, straightforward root-note-only bassline over any track, layering in chromatic walks plus a few fifths/octaves is what makes it "spicier" — the formula travels across genres because it's a set of *devices* (harmonic skeleton + approach-tone connective tissue + rhythmic displacement), not a Motown-specific style choice.
+- **Takeaway stated directly in the lesson:** starting from a generic, straightforward root-note-only bassline over any track, layering in chromatic walks plus a few fifths/octaves is what makes it "spicier"
+- The formula travels across genres because it's a set of *devices* (harmonic skeleton + approach-tone connective tissue + rhythmic displacement), not a Motown-specific style choice.
 
-**A direct genre-crossover confirmation, funk side — "Chameleon" (Herbie Hancock & The Headhunters; the line as usually played on bass is actually Paul Jackson's synth part, not a bass part in the original recording, though it functions as the bassline whenever a band's keys player isn't covering it).** Learned in a Motown/soul cover band, this line uses **ingredient 2 in its plainest, most portable form** — start the walk three frets below the target root, walk up chromatically into it, no fifth/octave pairing required to make it work. Named directly in the source video as a "soap killer" pattern usable across **funk, disco, gospel, and slap**, not just this one tune — independent, real-world confirmation of this note's own "Beyond Motown" claim that the formula is a set of portable devices rather than a Motown-specific style choice. → [[Bass Walkup and Walkdown Fills]] (that video's own pointer to its "walk-ups" video for more of the same family) — BassBuzz, [[10 Songs that Taught Me Bass (Easy to Effin’ Hard)]]
+- **Funk-side crossover confirmation — "Chameleon" (Herbie Hancock & The Headhunters).**
+  - The line is usually played on bass, but on the original recording it is Paul Jackson's synth part.
+  - It works as the bassline whenever a band's keys player isn't covering it.
+  - Learned in a Motown/soul cover band; it uses **ingredient 2 in its plainest, most portable form**
+- Start the walk three frets below the target root, walk up chromatically into it, no fifth/octave pairing required to make it work.
+- Named directly in the source video as a "soap killer" pattern usable across **funk, disco, gospel, and slap**, not just this one tune
+- Independent, real-world confirmation of this note's own "Beyond Motown" claim that the formula is a set of portable devices rather than a Motown-specific style choice.
+- → [[Bass Walkup and Walkdown Fills]] (that video's own pointer to its "walk-ups" video for more of the same family) — BassBuzz, [[10 Songs that Taught Me Bass (Easy to Effin’ Hard)]]
 
 ## Related
 
-[[Bass Fill Writing — The 3-Step Rhythm-and-Shape Method]] (a fill-specific application of this note's root-fifth-octave shape — no chromatic walks or syncopation, just root-fifth-octave slotted into a 2/4-beat fill rhythm; also introduces a separate major/minor "triangle" shape for fills once the chord's quality is known) · [[Root-Fifth Bass Lines and the 3-Step Style Rhythm Formula]] (the prerequisite, root-fifth-**only** BassBuzz video this one directly points back to — "check out my root-fifth video in the description" — covers the frequency-ratio/consonance theory behind ingredient 1 in far more depth than this note does, plus a style-adaptation rhythm formula this note doesn't cover) · [[Chromatic Bass Lines]] (the harmony-side/reharmonization use of chromatic bass motion — line clichés, tritone-sub-driven ascending/descending lines — sibling device, different mechanism) · [[Bass Walkup and Walkdown Fills]] (a simpler, "no theory required" sibling version of ingredient 2 — two frets instead of three, no root-fifth-octave pairing, taught around the theory rather than through it — good beginner precursor to this note's fuller formula) · [[Syncopation and Metric Displacement]] (general syncopation theory this note's ingredient 3 draws on) · [[Non-Harmonic Tones]] (the approach/passing-tone taxonomy) · [[Bass Scale Shapes — Major, Minor, Pentatonic & Blues]] and [[Bass Pentatonic Riff-Writing Recipe]] (sibling BassBuzz bass-composition notes — the root-fifth generic-note-set point cross-referenced above) · [[Bassline Writing]] (production-side bassline composition — also documents a chromatic walk-up/walk-down device from a different video) · [[BASS Slot]] · [[The BassBuzz 55-Step Bass Learning Roadmap]] (step 39, "Roots, fifths, and octaves," links here) · [[Song Practice]]
+- [[Bass Fill Writing — The 3-Step Rhythm-and-Shape Method]] (a fill-specific application of this note's root-fifth-octave shape — no chromatic walks or syncopation, just root-fifth-octave slotted into a 2/4-beat fill rhythm; also introduces a separate major/minor "triangle" shape for fills once the chord's quality is known)
+- [[Root-Fifth Bass Lines and the 3-Step Style Rhythm Formula]] (the prerequisite, root-fifth-**only** BassBuzz video this one directly points back to — "check out my root-fifth video in the description" — covers the frequency-ratio/consonance theory behind ingredient 1 in far more depth than this note does, plus a style-adaptation rhythm formula this note doesn't cover)
+- [[Chromatic Bass Lines]] (the harmony-side/reharmonization use of chromatic bass motion — line clichés, tritone-sub-driven ascending/descending lines — sibling device, different mechanism)
+- [[Bass Walkup and Walkdown Fills]] (a simpler, "no theory required" sibling version of ingredient 2 — two frets instead of three, no root-fifth-octave pairing, taught around the theory rather than through it — good beginner precursor to this note's fuller formula)
+- [[Syncopation and Metric Displacement]] (general syncopation theory this note's ingredient 3 draws on)
+- [[Non-Harmonic Tones]] (the approach/passing-tone taxonomy)
+- [[Bass Scale Shapes — Major, Minor, Pentatonic & Blues]] and [[Bass Pentatonic Riff-Writing Recipe]] (sibling BassBuzz bass-composition notes — the root-fifth generic-note-set point cross-referenced above)
+- [[Bassline Writing]] (production-side bassline composition — also documents a chromatic walk-up/walk-down device from a different video)
+- [[BASS Slot]]
+- [[The BassBuzz 55-Step Bass Learning Roadmap]] (step 39, "Roots, fifths, and octaves," links here)
+- [[Song Practice]]
 
 ## From videos
 
-- **The prerequisite root-fifth-only video this note's own exercise points back to — full theory and method detail on that note's own page, not repeated here.** Where this note's ingredient 1 treats root-fifth-octave as a given starting point, the sibling video proves *why* root-fifth specifically works (frequency ratios — the perfect fifth is a 3:2 ratio, the acoustic sweet spot between stable and interesting) and adds a three-step rhythm-generator method for adapting root-fifth to country, bossa nova, soul, and rock — independent of this note's chromatic-walk/syncopation formula. The two videos cross-reference each other directly (this one says "check out my root-fifth video in the description"). → [[Root-Fifth Bass Lines and the 3-Step Style Rhythm Formula]] — BassBuzz, [[Bass Lines *Any Style* with Just 2 Notes (for Beginners)]]
-- **A funk-genre confirmation of ingredient 2 in its plainest form — full detail above.** "Chameleon" (Headhunters/Paul Jackson): the same three-frets-below chromatic walk-up this note's own exercise teaches, minus the root-fifth-octave/syncopation pairing, named directly as usable across funk, disco, gospel, and slap. → [[Bass Walkup and Walkdown Fills]] — BassBuzz, [[10 Songs that Taught Me Bass (Easy to Effin’ Hard)]]
-- **A simpler, two-fret "no theory required" sibling of ingredient 2 above — same underlying chromatic-approach device, taught as a standalone beginner trick rather than folded into the full root-fifth-octave/syncopation formula.** Where this note's exercise starts the walk three frets from the target and always pairs it with root-fifth-octave and swing-eighths syncopation, the sibling video teaches a plain two-frets-below (walkup) / two-frets-above (walkdown) version with its own named rhythm placements (two eighth notes or two sixteenth notes before the target) and a practical "add a gap if it clashes" fix-it hack — worked on three real basslines (Pixies "Hey," Fleetwood Mac "Gold Dust Woman," Earth Wind & Fire "Can't Hide Love"). Good next stop for a player not ready for this note's full three-ingredient formula yet. Full method → [[Bass Walkup and Walkdown Fills]]. → BassBuzz, [[Boring Bass Lines Fixed (With 1 Simple Walkup Trick)]]
-- **Chromatic walk-down and scale walk-down variants of ingredient 2, plus a moving-root (chord-change) worked example — full detail above.** Same daily-practice exercise also contributes new content to [[Fretting-Hand Strength, Stretch, Stamina, and Finger Control]] (a whole-riff flying-fingers self-check) and [[String Crossing and Plucking Patterns]] (a worked rake-vs-alternate example). → BassBuzz, [[Practice THIS Daily (10 Mins)]]
-- **A plain root-note (or simple-repeated-pattern) bassline confirmed as a legitimate, sufficient baseline choice — not just a stepping stone toward the chromatic/syncopated upgrades above — via two metal-genre worked examples.** Ozzy Osbourne's "Crazy Train" (bassist **Bob Daisley**): despite playing "a ton of great riffage" elsewhere on the tune, Daisley deliberately sits on **simple, solid root notes** at points to support the vocal and guitar rather than compete with them — pitched in the source video as "the single most important skill you'll ever learn as a bassist," ahead of any flashier technique. Slayer's "Raining Blood" (bassist **Tom Araya**): under a wild, fast lead guitar riff, the bass doesn't mirror the guitar's complexity — it plays a **simple, repeated pattern** instead (compared to the two-note "Jaws theme"), which reads as far simpler once isolated from the mix than the "hard-sounding" full-band recording suggests. Both reinforce this note's own framing (§ "Beyond Motown"): a generic root-note-only line is the correct starting point to build *from*, and — per these two examples — is sometimes the entire correct answer on its own, not merely a placeholder awaiting chromatic walks. → BassBuzz, [[10 Songs That Taught Me Metal (Easy to Effin’ Hard)]]
-- **Full three-ingredient formula above** (root-fifth-octave, chromatic approach walks, syncopation), the exercise itself, worked examples on "Bernadette," "For Once in My Life," and "Darling Dear," the gear/technique notes, the applied G-B-A-D-G writing demo, and the cross-genre examples (Beatles, Stone Temple Pilots, Rush). → BassBuzz, [[Jamerson's Stupidly Simple Exercise (for Killer Bass Lines)]]
+- **The prerequisite root-fifth-only video this note's own exercise points back to**
+  - Full theory and method detail on that note's own page, not repeated here.
+  - Where this note's ingredient 1 takes root-fifth-octave as a given, the sibling video proves **why** root-fifth works: frequency ratios (the perfect fifth is 3:2, the sweet spot between stable and interesting).
+  - It adds a three-step rhythm generator for adapting root-fifth to country, bossa nova, soul and rock.
+  - Independent of this note's chromatic-walk/syncopation formula.
+  - The two videos cross-reference each other directly (this one says "check out my root-fifth video in the description").
+  - → [[Root-Fifth Bass Lines and the 3-Step Style Rhythm Formula]] — BassBuzz, [[Bass Lines *Any Style* with Just 2 Notes (for Beginners)]]
+- **A funk-genre confirmation of ingredient 2 in its plainest form — full detail above.**
+  - "Chameleon" (Headhunters/Paul Jackson): the same three-frets-below chromatic walk-up this note's own exercise teaches, minus the root-fifth-octave/syncopation pairing, named directly as usable across funk, disco, gospel, and slap.
+  - → [[Bass Walkup and Walkdown Fills]] — BassBuzz, [[10 Songs that Taught Me Bass (Easy to Effin’ Hard)]]
+- **A simpler, two-fret "no theory required" sibling of ingredient 2 above**
+  - Same underlying chromatic-approach device, taught as a standalone beginner trick rather than folded into the full root-fifth-octave/syncopation formula.
+  - This note starts the walk **three frets** from the target and always pairs it with root-fifth-octave and swing-eighths syncopation.
+  - The sibling video teaches a plain **two frets** below (walkup) / above (walkdown) version.
+  - Its named rhythm placements: two eighth notes or two sixteenth notes before the target.
+  - Plus a practical "add a gap if it clashes" fix
+  - Worked on three real basslines (Pixies "Hey," Fleetwood Mac "Gold Dust Woman," Earth Wind & Fire "Can't Hide Love").
+  - Good next stop for a player not ready for this note's full three-ingredient formula yet.
+  - Full method
+  - → [[Bass Walkup and Walkdown Fills]]. → BassBuzz, [[Boring Bass Lines Fixed (With 1 Simple Walkup Trick)]]
+- **Chromatic walk-down and scale walk-down variants of ingredient 2**
+  - Plus a moving-root (chord-change) worked example — full detail above. Same daily-practice exercise also contributes new content to [[Fretting-Hand Strength, Stretch, Stamina, and Finger Control]] (a whole-riff flying-fingers self-check) and [[String Crossing and Plucking Patterns]] (a worked rake-vs-alternate example).
+  - → BassBuzz, [[Practice THIS Daily (10 Mins)]]
+- **A plain root-note (or simple-repeated-pattern) bassline confirmed as a legitimate**
+  - Sufficient baseline choice — not just a stepping stone toward the chromatic/syncopated upgrades above — via two metal-genre worked examples.
+  - Ozzy Osbourne's "Crazy Train" (bassist **Bob Daisley**): despite playing "a ton of great riffage" elsewhere on the tune, Daisley deliberately sits on **simple, solid root notes** at points to support the vocal and guitar rather than compete with them
+  - Pitched in the source video as "the single most important skill you'll ever learn as a bassist," ahead of any flashier technique.
+  - Slayer's "Raining Blood" (bassist **Tom Araya**): under a wild, fast lead guitar riff, the bass doesn't mirror the guitar's complexity
+  - It plays a **simple, repeated pattern** instead (compared to the two-note "Jaws theme"), which reads as far simpler once isolated from the mix than the "hard-sounding" full-band recording suggests.
+  - Both reinforce this note's own framing (§ "Beyond Motown"): a generic root-note-only line is the correct starting point to build *from*, and
+  - Per these two examples — is sometimes the entire correct answer on its own, not merely a placeholder awaiting chromatic walks.
+  - → BassBuzz, [[10 Songs That Taught Me Metal (Easy to Effin’ Hard)]]
+- **Full three-ingredient formula above** (root-fifth-octave, chromatic approach walks, syncopation), the exercise itself, worked examples on "Bernadette," "For Once in My Life," and "Darling Dear," the gear/technique notes, the applied G-B-A-D-G writing demo, and the cross-genre examples (Beatles, Stone Temple Pilots, Rush).
+  - → BassBuzz, [[Jamerson's Stupidly Simple Exercise (for Killer Bass Lines)]]

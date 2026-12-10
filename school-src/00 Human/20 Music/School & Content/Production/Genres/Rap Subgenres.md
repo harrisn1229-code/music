@@ -51,7 +51,7 @@ Companion to [[Hip Hop - Trap]] — the quick-identity card for each rap lane: t
 - **Identity:** the whiny portamento sine/saw lead (the "G-funk whistle"), live-feel funk bass, laid-back swing, talkbox/vocoder colors — sunshine menace.
 - **Techniques:** mono lead with heavy glide + pitch LFO ([[Drift]]/[[Analog]]) · bass played behind the beat ([[1 Electric Bass DI Track|Electric Bass DI Track]], Hofner thumb works) · claps + live kit layered · [[Bitspeek]]/[[Echobode]] for talkbox-ish hooks.
 - **The modern "Mustard bounce" (the LA-bounce descendant already named above): two bouncy major-scale pianos layered**
-  - For the melodic chord identity, drums built in a specific order
+  - For the melodic chord identity, drums built in a specific order.
   - Snap + cowbell + rim first, a tom added purely as a section-transition device, then hi-hat + clap layered in only when the hook needs more energy, spaced-out kick, deep synth bass or 808 to finish.
   - Full build (plus a darker/uptempo variant that doubles the hat rate at the same ~100 BPM, and a stripped-down pop-hit variant for outside artists) on [[Genre Drum Patterns]].
   - → [[1 Electric Piano Track|Electric Piano Track]], [[Melody Writing]] — loner, [the secrets behind DJ Mustard's ICONIC beats!?](https://www.youtube.com/watch?v=bID1-whdYB0)

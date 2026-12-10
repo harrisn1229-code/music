@@ -26,7 +26,8 @@ briefed: backlog
   - Day 4 spins an artist wheel (21 Savage) and runs a synth pad through a guitar amp for grit — a texture move loner calls something he'd never tried before.
   - Day 5 is a hard per-sound time-limit round (as little as ~14 seconds per sound) — the standout finding is negative: panic under a tight timer pushed him toward the safest, most obvious choice for each sound rather than a creative one.
   - Day 6 removes MIDI entirely — every part recorded in as live audio takes, no clicking in notes — and a botched hi-hat take gets rescued by recording it slower than tempo, then speeding the audio back up afterward.
-  - Day 7 combines several handicaps at once (random BPM, a longer 35-minute time box, "reuse one sound twice," and "one VST allowed") and is loner's favorite result of the week — the closing thesis is that moderate constraints (limited sound pool, a longer time box) sharpened creativity, while the extreme one-minute-per-sound constraint actively hurt it by inducing panic rather than experimentation.
+  - Day 7 combines several handicaps at once (random BPM, a longer 35-minute time box, "reuse one sound twice," and "one VST allowed") and is loner's favorite result of the week
+    - The closing thesis is that moderate constraints (limited sound pool, a longer time box) sharpened creativity, while the extreme one-minute-per-sound constraint actively hurt it by inducing panic rather than experimentation.
   - Light on hard settings (a fast, narrated edit with garbled auto-captions), so several tips below are recorded qualitatively rather than with exact numbers.
 
 ## Techniques

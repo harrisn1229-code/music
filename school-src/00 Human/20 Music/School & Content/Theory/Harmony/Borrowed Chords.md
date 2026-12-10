@@ -39,6 +39,10 @@ Part of [[Music Theory]] → [[Chords]] / [[Chord Progressions]]. **Home note** 
 - **♭II is not actually borrowed from the parallel minor**, despite its place in the table → [[Neapolitan Sixth]].
   - Almost always in **first inversion** (hence "Neapolitan 6th").
   - Resolves to a dominant 7th in 3rd inversion, or a cadential 6/4.
+- **♭VII7 — the backdoor dominant** (home note for it; full progression → [[Backdoor Progression]])
+  - In C: **B♭7**, which is Fm6 with B♭ in the bass → `IV – ♭VII7 – I`, or `iv – ♭VII7 – I`.
+  - Resolves down a whole step into I, not a 5th. Warmer and less final than V7.
+  - Scale: F melodic minor / Lydian dominant (usually natural 13; non-resolving, so ♯11 is fine).
 - **Borrowed ii°** is always in first inversion (diminished triad rule, see [[Part-Writing]]).
 - **♭III and ♭VI** (altered roots) resolve better with **contrary motion** than by strict alteration direction — avoids parallel octaves.
 
@@ -75,7 +79,8 @@ A section that **stays** in the parallel minor (not one chord) is **[[Modulation
   - Key of C; the cadence to **A♭maj7** is read as C's own ♭VI (from C minor).
   - Larsen's reason: it keeps the whole form in one key centre instead of a short tonicization.
   - Many analysts call it a modulation; "where you want to hear it" is a legitimate choice.
-  - Chord-by-chord analysis → [[Analysis and Jazz Guitar Solo ideas for a Jazz Standard - Lady Bird - Pentatonic, Lydian Dominant]]. → [[🎵 TADD DAMERON - Lady Bird|"Lady Bird"]], [[Modulation (Key Change)]] — Jens Larsen, [[Analysis and Jazz Guitar Solo ideas for a Jazz Standard - Lady Bird - Pentatonic, Lydian Dominant]]
+  - Chord-by-chord analysis → [[Analysis and Jazz Guitar Solo ideas for a Jazz Standard - Lady Bird - Pentatonic, Lydian Dominant]].
+    - → [[🎵 TADD DAMERON - Lady Bird|"Lady Bird"]], [[Modulation (Key Change)]] — Jens Larsen, [[Analysis and Jazz Guitar Solo ideas for a Jazz Standard - Lady Bird - Pentatonic, Lydian Dominant]]
 - **Function-preserving swap for borrowed iv — "There'll Never Be Another You"**
   - In E♭, play **E major** instead of **F minor (iv)**. Larsen finds it beautiful and unpredictable; credited to a teacher at the Conservatory.
   - **Reasoning**: E major is analysed as also belonging to the **minor-predominant family** here — same function (PD), different quality. Same mechanism as [[Reharmonization]] § *1. Change the chord's function under a held note*, but with a fixed function instead of a fixed melody note.

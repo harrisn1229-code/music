@@ -31,7 +31,8 @@ briefed: backlog
 **2. Lock the melody to a metronome with an accented downbeat, not 2-and-4.**
 - Play the bare melody in time, with swing feel and a real groove, before adding anything to it.
 - **Metronome setting: accent beat 1 only, not 2 and 4.**
-  - Practical reasoning: accenting 2-and-4 is the more "final" sound most players default to, but if your internal sense of where beat 1 falls isn't already solid, 2-and-4 accents let you fake it — you can groove along without ever really locking to the downbeat, whereas accenting only 1 forces you to feel/track the downbeat directly, since there's nothing else marking the bar.
+  - Practical reasoning: accenting 2-and-4 is the more "final" sound most players default to, but if your internal sense of where beat 1 falls isn't already solid, 2-and-4 accents let you fake it
+    - You can groove along without ever really locking to the downbeat, whereas accenting only 1 forces you to feel/track the downbeat directly, since there's nothing else marking the bar.
   - **Only switch to accenting 2-and-4 once your beat-1 feel is already solid** — otherwise it's guessing dressed up as groove.
   - Tool named: the **Pro Metronome** app, set (in its settings) to make the beat-1 click the loudest/biggest bar in the pattern.
 

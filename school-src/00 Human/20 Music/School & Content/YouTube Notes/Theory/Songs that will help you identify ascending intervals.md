@@ -41,7 +41,9 @@ tags: [yt-note, music, theory, ear-training, intervals]
 - **Major 7th** — quite dissonant in isolation, sounds like it wants to resolve up to the octave. "Take On Me" (a-ha) — the famous high chorus melody opens on a major 7th leap, part of why that chorus is notoriously hard to sing.
 - **Octave** — "Somewhere Over the Rainbow" — sustained/drawn-out opening octave leap, called "almost the most foolproof song example" for the interval because it isn't brief.
 - **Bonus 13th interval — minor 9th (octave + minor 2nd)**: flagged as worth knowing separately from its in-octave equivalent (minor 2nd) because it sounds meaningfully LESS dissonant than a bare minor 2nd despite being built from the same two pitch classes — the octave separation removes the "rub" of adjacent notes. "Killing in the Name" (Rage Against the Machine) bass line — D up to E♭ a minor 9th (not minor 2nd) above.
-- **Why compound intervals (beyond the octave) are rarely taught**: (1) most compound intervals sound nearly identical in character to their in-octave equivalent (a major 10th sounds about as consonant as a major 3rd), so ear-training systems lump them together; (2) intervals are fundamentally about melody, and wide leaps beyond an octave are hard to sing/hear as melodic, so real songs rarely use them — except the minor 9th, which genuinely sounds different enough from the plain minor 2nd to be worth a dedicated anchor.
+- **Why compound intervals (beyond the octave) are rarely taught**: (1) most compound intervals sound nearly identical in character to their in-octave equivalent (a major 10th sounds about as consonant as a major 3rd), so ear-training systems lump them together
+  - (2) intervals are fundamentally about melody, and wide leaps beyond an octave are hard to sing/hear as melodic, so real songs rarely use them
+  - Except the minor 9th, which genuinely sounds different enough from the plain minor 2nd to be worth a dedicated anchor.
 
 ## Routed to
 

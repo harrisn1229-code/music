@@ -8,7 +8,9 @@ music_enriched: true
 
 # Guitar Technique Difficulty Tier List
 
-Brandon D'Eon's S-to-F difficulty ranking of 30 guitar techniques, judged at their extreme execution (fast/accurate/musical) rather than a casual first attempt. Useful as a technique-study roadmap. Companion piece to [[Ear Training Difficulty Tier List]] (same format, applied to the ear instead of the hands).
+- Brandon D'Eon's S-to-F difficulty ranking of 30 guitar techniques, judged at their extreme execution (fast/accurate/musical) rather than a casual first attempt.
+- Useful as a technique-study roadmap.
+- Companion piece to [[Ear Training Difficulty Tier List]] (same format, applied to the ear instead of the hands).
 
 ## The ranking, easiest to hardest
 

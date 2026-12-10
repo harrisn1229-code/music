@@ -26,7 +26,7 @@ tags: [chain, keys, vocals, style, sampling, vintage, soul, kendrick-lamar]
 - **Instrument:** Cinesamples Blue (Contact bank) — "probably my favorite piano vst." No owned equivalent, see [[Plugin Wishlist]].
 - **Chords:** VI–III–v–VII in B natural minor — **Gmaj9 → Dmaj9 → F♯m → Amaj7** (spoken on-screen as "6-3-5-7"). Full theory writeup: [[Chord Progressions]].
 - **Voicing:**
-  - Root low, then the rest of each chord (including the 7th/9th) spread up a full octave
+  - Root low, then the rest of each chord (including the 7th/9th) spread up a full octave.
   - "helps to create such a different vibe... much more emotion out of your chords." The second chord (Dmaj9) repeats the exact same major-9 shape but is re-voiced slightly differently (F♯ brought up) purely for variety between two structurally identical chords.
   - → [[Chord Inversions]]
 - **Velocity:** dropped to near-zero on every note, deliberately — "the texture sounds better doing this... when the velocity is super high the notes can be a bit too harsh."

@@ -18,13 +18,13 @@ Generating harmonics that make a sound bigger, warmer, or nastier — and, acros
 ## From videos
 
 - **On modular hardware, EVERY gain stage between oscillator and output is a potential saturation source — deliberately drive the mixer stage past unity, not just a dedicated drive/distortion module.**
-  - Recreating Stevie Wonder's "Superstition" bass on a Moog 3C: oscillators mixed into a modular mixer stage that saturates heavily once pushed past roughly 70% of its range, driven further still into the following output/master gain stage for compounding saturation
+  - Recreating Stevie Wonder's "Superstition" bass on a Moog 3C: oscillators mixed into a modular mixer stage that saturates heavily once pushed past roughly 70% of its range, driven further still into the following output/master gain stage for compounding saturation.
   - Demonstrated A/B per-oscillator and combined, audibly "breaking up" more each stage it passes through.
   - The general principle: on any signal chain with multiple gain-staged stops between source and output, each one is worth deliberately overdriving for character rather than treating only a dedicated saturator/distortion device as the place to add grit.
   - → [[Bass Design]] — Anthony Marinelli, [[Stevie Wonder's REAL Superstition Bass - Minimoog vs Moog IIIc]]
 - **An outboard mic preamp pushed hard by the SYNTH's own output level, not an insert/pedal, was the missing ingredient in a decades-long attempt to recreate Herbie Hancock's "Chameleon" ARP Odyssey bass.**
-  - Route the synth output through a preamp (a Great River, in the demo) and drive it into overdrive by riding the synth's own output level faders, not a gain knob on the preamp itself
-  - Described as needing to "find the right spot" where it starts "ripping" for the character to click
+  - Route the synth output through a preamp (a Great River, in the demo) and drive it into overdrive by riding the synth's own output level faders, not a gain knob on the preamp itself.
+  - Described as needing to "find the right spot" where it starts "ripping" for the character to click.
   - Too little and the tone stays clean/thin, too much loses the pitch definition.
   - The distortion isn't optional coloration here, it's load-bearing: without it, the same oscillator/filter/envelope patch is recognizably NOT the reference sound no matter how exactly the rest is dialed in.
   - → [[Bass Design]] — Anthony Marinelli, [[Herbie Hancock Chameleon Synth Bass Breakdown]]
@@ -34,12 +34,12 @@ Generating harmonics that make a sound bigger, warmer, or nastier — and, acros
   - General lesson either way: when judging an aggressive filter/drive design (hardware or plugin), locate *where* in the path the actual clipping is happening rather than assuming one drive knob tells the whole story.
   - → [[Filters and Resonance]] — Anthony Marinelli, [[The SCREAMING Filter - How Herman Gillis Created the Sherman Filterbank]]
 - **The first fuzz pedal on a hit record was originally a placeholder, not the intended final sound.**
-  - Keith Richards' guitar riff on The Rolling Stones' "Satisfaction" (1965) uses the Maestro FZ-1, the first commercially available fuzz pedal — but Richards' original plan was for the fuzz line to stand in for a horn part he imagined replacing it with later
+  - Keith Richards' guitar riff on The Rolling Stones' "Satisfaction" (1965) uses the Maestro FZ-1, the first commercially available fuzz pedal — but Richards' original plan was for the fuzz line to stand in for a horn part he imagined replacing it with later.
   - The band ended up keeping the fuzz tone instead.
-  - Worth remembering when a placeholder distorted pass on a demo ends up sounding more distinctive than the "proper" instrumentation it was meant to be replaced by
-  - a placeholder is allowed to become the final part. → David Bennett Music Theory, [[15 facts you didn't know about classic songs]]
+  - Worth remembering when a placeholder distorted pass on a demo ends up sounding more distinctive than the "proper" instrumentation it was meant to be replaced by.
+  - A placeholder is allowed to become the final part. → David Bennett Music Theory, [[15 facts you didn't know about classic songs]]
 - **A fuzz pedal (Electro-Harmonix Big Muff, silicon) on synth bass, always blended back with the dry signal, never used 100% wet.**
-  - Full fuzz alone loses the bass's fundamental/low-end weight and reads as pure crunch with no foundation
+  - Full fuzz alone loses the bass's fundamental/low-end weight and reads as pure crunch with no foundation.
   - The fix is a parallel mult (see [[Parallel Processing]]) — one path straight, one through the fuzz, blended until the crunch adds "spice" on top of a still-solid low end rather than replacing it.
   - Owned equivalent: any of the drive stages above run on a send/return rather than the insert, following the same wet/dry-blend logic as this page's saturation entries generally.
   - → [[Bass Design]], [[Parallel Processing]] — Anthony Marinelli, [[Synth Bass on Steroids - The Power of EFX Pedals]]
@@ -47,9 +47,9 @@ Generating harmonics that make a sound bigger, warmer, or nastier — and, acros
   - Tube's dominant 2nd-order harmonic reads as an almost-doubling of the signal at a lower pitch — the source of its "full" character.
   - Transistor's mid-to-high-order harmonics read brighter/more defined, useful when something needs to cut through rather than sit warm.
   - Tape saturates via magnetic particles reorienting (not an electrical component overloading), but real tape chains also run through tube/transistor amplifier stages, so tape saturation in practice often layers with one of the other two characters.
-  - *(All generalizations — varies by specific unit and drive amount.)* Distortion is the broader umbrella term
+  - *(All generalizations — varies by specific unit and drive amount.)* Distortion is the broader umbrella term.
   - Harmonic distortion (from saturation) is the most common meaning, but noise, intermodulation distortion, phase distortion/cancellation, and bit-depth distortion are all distinct named forms worth distinguishing when troubleshooting an artifact that doesn't fit the harmonic-distortion model.
-  - — Sage Audio, [What's the Difference Between Distortion and Saturation?](https://www.youtube.com/watch?v=JbkPe6mXhts)
+  - *Source:* Sage Audio, [What's the Difference Between Distortion and Saturation?](https://www.youtube.com/watch?v=JbkPe6mXhts)
 - **A concrete THD ceiling for mastering-stage saturation: keep it under ~1% total harmonic distortion — an individual track can go far more intense.**
   - There's no universally "best" saturation type — different components (tube, tape, transistor, transformer) produce different harmonic formations, onset points, and knee character, so A/B multiple types on the actual source rather than defaulting to one.
   - Worth knowing even unowned: a "transient-transparent" saturation mode (Softube Harmonix's "Master Desk" mode) is specifically designed to leave transients untouched while still saturating — useful vocabulary for judging what any bus/master saturator should NOT do to attack.
@@ -59,22 +59,22 @@ Generating harmonics that make a sound bigger, warmer, or nastier — and, acros
   - Upward: the generated harmonics themselves add low-level detail, plus a psychoacoustic masking effect makes quiet content easier to perceive once harmonics are present — the effective noise floor reads more present even without literal gain applied there.
   - A saturator's frequency response is shaped by both its harmonic content AND the emulated hardware's own character (e.g. slow tape speed attenuates highs/boosts lows independent of the distortion itself) — account for both when picking a unit.
   - A good analog emulation varies its nonlinearity by the incoming signal's own frequency AND amplitude (not a fixed curve), and may add mild stereo width from cross-channel crosstalk.
-  - Practical techniques: turn a favorite compressor into a saturator by driving input hot + trimming output, or via the fastest attack/release it allows
-  - Run a DIFFERENT saturator character per band on a multiband saturator (e.g. tube on lows, tape on highs) rather than one type everywhere
+  - Practical techniques: turn a favorite compressor into a saturator by driving input hot + trimming output, or via the fastest attack/release it allows.
+  - Run a DIFFERENT saturator character per band on a multiband saturator (e.g. tube on lows, tape on highs) rather than one type everywhere.
   - Modulate Drive with an envelope/LFO for signal-dependent distortion depth.
   - → [[Compression]], [[Multiband Compression]], [[Saturn 2]] — Sage Audio, [Saturation Masterclass](https://www.youtube.com/watch?v=M9nrePMo1kY)
 - **EQ after a saturator can isolate and re-shape the exact harmonics it generated, for more surgical tone control than the saturator's own drive/mix knobs.**
-  - Chain: send to a parallel/aux track, low-pass to isolate just the fundamental, saturate, then EQ the resulting harmonic stack
+  - Chain: send to a parallel/aux track, low-pass to isolate just the fundamental, saturate, then EQ the resulting harmonic stack.
   - Boost a shelf above the fundamental to emphasize the grit, or high-pass out the original fundamental to isolate the distortion-only content and blend it back at a controlled level.
   - Note also that EQ itself introduces small unintended harmonic distortion even when it's not the point.
   - → [[EQ]], [[Saturator]] — Sage Audio, [RETHINK EQ - It'll Change How You Mix Music](https://www.youtube.com/watch?v=JCjHSd10rGI)
 - **Symmetrical vs. asymmetrical distortion — which real devices generate which harmonics, and why the split is set by the algorithm, not the device category.**
-  - Symmetrical shaping (peak and trough treated identically) generates **odd harmonics only**
-  - Asymmetrical shaping (peak and trough treated differently) generates **both even and odd harmonics**
+  - Symmetrical shaping (peak and trough treated identically) generates **odd harmonics only**.
+  - Asymmetrical shaping (peak and trough treated differently) generates **both even and odd harmonics**.
   - Rectification (one side left alone, the other fully inverted) generates **even harmonics only** and kills the fundamental by doubling the oscillation rate.
   - Real-device buckets: **asymmetrical** — tubes, transformers, transistors, guitar amps, and any hardware/emulation built from those; **symmetrical** — soft/hard-knee clippers, tape upward processors/maximizers ([[Oxford Inflator]]), brick-wall limiters.
-  - The bucket isn't fixed by "type of saturator" — [[Saturn 2]]'s saturation reads symmetrical (odd harmonics), Melda Audio's Saturate reads asymmetrical (even + odd) despite both being general-purpose saturators (see [[Plugin Wishlist]] for Melda Saturate)
-  - a single tape machine can even straddle both buckets depending on whether the tape itself or its tube/transformer circuit is what's actually saturating.
+  - The bucket isn't fixed by "type of saturator" — [[Saturn 2]]'s saturation reads symmetrical (odd harmonics), Melda Audio's Saturate reads asymmetrical (even + odd) despite both being general-purpose saturators (see [[Plugin Wishlist]] for Melda Saturate).
+  - A single tape machine can even straddle both buckets depending on whether the tape itself or its tube/transformer circuit is what's actually saturating.
   - Also true of harmonics generally: even-order harmonics are always perfect octaves of the fundamental (in-key, musical), while a non-whole-number-multiple overtone (e.g. 2.3×) lands off-scale and reads as dissonance — the actual mechanism behind "even harmonics sound warmer, odd/non-integer harmonics sound edgier."
   - → [[Oxford Inflator]], [[Saturn 2]], [[Plugin Wishlist]] — Sage Audio, [Distortion: The Definitive Guide](https://www.youtube.com/watch?v=lnoMqI8Hodo)
 - **Reintroduce in-key 2nd-order-harmonic warmth on a vocal via multiband saturation isolated to the fundamental, to compensate for low-distortion modern playback (earbuds).**
@@ -82,7 +82,7 @@ Generating harmonics that make a sound bigger, warmer, or nastier — and, acros
   - If the playback system isn't adding this, the mixer has to: use a MULTIBAND saturator and isolate saturation to the vocal's fundamental specifically, avoiding intermodulation distortion so the added harmonics stay tied to in-key content rather than saturating the whole signal (which distorts according to whatever the peak happens to be).
   - → [[Pitch and Formant]], [[Saturn 2]] — Sage Audio, [Perfecting Vocals on Modern Playback Systems](https://www.youtube.com/watch?v=pzEG3HxI3WE)
 - **Split multiband bus saturation ACROSS buses by a different saturation model per bus, not just per band within one bus — prevents harmonics from different instrument groups piling into the same pocket.**
-  - For each instrument bus (drums, bass, guitar, vocal), isolate that bus's fundamental range and saturate with a DIFFERENT model per bus in a similar register
+  - For each instrument bus (drums, bass, guitar, vocal), isolate that bus's fundamental range and saturate with a DIFFERENT model per bus in a similar register.
   - e.g. warm tube on the bass's fundamental (even+odd harmonics, in-key since they're direct overtones), tape or transformer on the isolated kick/snare fundamentals specifically so the resulting harmonics don't overlap heavily with the bass's tube harmonics.
   - Net effect: every bus's saturated harmonics occupy slightly different spectral pockets, so the whole mix reads fuller without getting muddier.
   - To learn any saturator's harmonic signature: run a sine wave through it and read the output on an analyzer, memorizing which model produces which harmonic formation.
@@ -90,7 +90,7 @@ Generating harmonics that make a sound bigger, warmer, or nastier — and, acros
 - **Two at-the-instrument distortion techniques on synths, before any outboard preamp/pedal is involved — self-feedback on a Minimoog, and rerouting the internal preamp on an ARP 2600.**
   - (1) **Minimoog self-feedback**: patch the synth's own high output back into its own External Input Volume mixer channel (the 5th mixer input, alongside the 3 oscillators and noise) — creates harmonic feedback distortion at the instrument level, no external gear needed.
   - There's a real "sweet spot": too much input and the pitch itself starts moving around chaotically as the input overloads; dialed in correctly, you get genuine playable pitches with rich harmonic distortion layered on top.
-  - (2) **ARP 2600 internal preamp reroute**: the 2600 has a built-in preamp stage normally bypassed in a standard VCF→VCA signal path
+  - (2) **ARP 2600 internal preamp reroute**: the 2600 has a built-in preamp stage normally bypassed in a standard VCF→VCA signal path.
   - Patching VCF output → preamp input → preamp output → VCA instead routes the filtered signal through that preamp first, adding distortion before the VCA/output stage.
   - Because the 2600's preamp input/output are separately patchable, you can also run the distorted preamp path AND the clean normalled path in parallel (two cables from the same filter output, one through the preamp, one direct) and blend them, rather than committing 100% to the distorted signal.
 - **Distorting a modulation source (an LFO), not just an audio signal — turns a triangle wave into a square wave/trill and creates hybrid waveforms as a byproduct.**
@@ -99,30 +99,30 @@ Generating harmonics that make a sound bigger, warmer, or nastier — and, acros
   - The genuinely useful part: partial distortion settings land on a genuine hybrid between triangle and square that neither waveform alone produces — a usable technique for sculpting custom LFO shapes on any synth architecture that allows patching audio-rate distortion into the mod path.
   - → [[Voice Architecture]], [[Modulation]]
 - **A hands-on pedal/amp/plugin shootout for synth distortion, same core patch (a simple filtered rectangle-wave Minimoog/ARP tone) run through 6 different drive sources, revealing genuinely different character per unit.**
-  - **Moogerfooger MF-104M** (analog delay pedal, Bob Moog's own design) — used purely for its input drive stage with the delay bypassed: full sweep from subtle "quack" through steady-state harmonic distortion to full clipped breakup
-  - Adding filter resonance interacts directly with the drive (resonance is itself a form of filter feedback, so it compounds with the drive circuit's own distortion)
+  - **Moogerfooger MF-104M** (analog delay pedal, Bob Moog's own design) — used purely for its input drive stage with the delay bypassed: full sweep from subtle "quack" through steady-state harmonic distortion to full clipped breakup.
+  - Adding filter resonance interacts directly with the drive (resonance is itself a form of filter feedback, so it compounds with the drive circuit's own distortion).
   - Engaging the actual delay circuit on top gives a distinctly different, "ripping" combined color.
-  - **Boss HM-2 Heavy Metal** — cheap and easy to find secondhand (vintage units cost only slightly more than reissues and are preferred "just in case" of circuit differences)
-  - Sweeping filter resonance through the pedal brings in strong harmonic distortion
+  - **Boss HM-2 Heavy Metal** — cheap and easy to find secondhand (vintage units cost only slightly more than reissues and are preferred "just in case" of circuit differences).
+  - Sweeping filter resonance through the pedal brings in strong harmonic distortion.
   - Running the filter's sustain level high enough makes the filter's Contour stage behave like the initial cutoff frequency control, giving direct hands-on tone shaping through the distortion.
   - **Boss FZ-2 Hyper Fuzz** — has two distinct fuzz voicings on one pedal: "Fuzz 1" reads closer to a vintage Big Muff-style fuzz, "Fuzz 2" reads brighter, more like a 1960s transistor-radio speaker breakup.
-  - **Mu-Tron III** (envelope follower with a gain stage)
-  - Switchable between low-pass/high-pass/band-pass filter types with selectable sweep direction (up or down), driven hard enough it becomes a genuinely different-sounding distortion source than any of the dedicated drive pedals, because the filter type/direction combination shapes which harmonics get emphasized
+  - **Mu-Tron III** (envelope follower with a gain stage).
+  - Switchable between low-pass/high-pass/band-pass filter types with selectable sweep direction (up or down), driven hard enough it becomes a genuinely different-sounding distortion source than any of the dedicated drive pedals, because the filter type/direction combination shapes which harmonics get emphasized.
   - Historically used to distort a portable organ to compete in volume/character with guitar players in a band.
   - **Fender Showman tube amp** — smoother, more consistently "satisfying" character than any of the pedals, run direct with no pedal in front.
-  - **Joyo American Sound** (~$40, a Fender Deluxe amp-in-a-box) — genuinely effective for the price
+  - **Joyo American Sound** (~$40, a Fender Deluxe amp-in-a-box) — genuinely effective for the price.
   - Distinct "frying the speaker cone" character available by pushing drive and shaping the onboard bass/mid/treble controls, e.g. lots of highs + heavy drive + reduced low end for an aggressive top-end bite, or the opposite balance for a thicker, less "speaker-crazy" tone.
 - **A hardware-vs-plugin drive comparison (Moogerfooger MF-104M hardware vs. Arturia's MF-104S emulation) surfaced a real gap: the plugin's drive lacked the analog units' characteristic "cliff" transition, and turned out to be distorting mainly the wet/delay signal rather than the dry input.**
-  - The felt difference: on the hardware and pedals above, turning the drive knob up produces a distinct progression — clean, then a "sizzle" onset, then a sharp transition ("the cliff") into audible breakup, then further turns add higher-order harmonics up to full buzz-saw clipping
+  - The felt difference: on the hardware and pedals above, turning the drive knob up produces a distinct progression — clean, then a "sizzle" onset, then a sharp transition ("the cliff") into audible breakup, then further turns add higher-order harmonics up to full buzz-saw clipping.
   - The plugin's drive knob, by contrast, just read as "getting brighter" with no equivalent cliff or nuanced staging.
-  - Root cause found by ear: raising the plugin's drive barely affected the dry/input signal at all, but distorted the delay/effect signal heavily once the wet mix was brought up
+  - Root cause found by ear: raising the plugin's drive barely affected the dry/input signal at all, but distorted the delay/effect signal heavily once the wet mix was brought up.
   - i.e. the emulation's drive circuit sits on the effect return path, not the input stage, unlike the real MF-104M where the drive knob distorts the input before it ever reaches the delay.
-  - **Practical takeaway**: don't assume a plugin emulation of a hardware unit distorts the same *stage* of the signal the hardware does — verify by ear (or by isolating dry vs. wet) before relying on a plugin's drive knob to replicate a known hardware behavior
+  - **Practical takeaway**: don't assume a plugin emulation of a hardware unit distorts the same *stage* of the signal the hardware does — verify by ear (or by isolating dry vs. wet) before relying on a plugin's drive knob to replicate a known hardware behavior.
   - For this specific use case, the ~$40 Joyo pedal above was judged to give more useful/interesting color than the tested plugin.
   - → [[Plugin Wishlist]]
 - **Distortion occurs in nature, with no electronics involved — worth remembering as a caution about monitoring level and about how loud, non-linear air pressure can misrepresent a mix.**
   - A rocket launch's air-pressure waveform genuinely deforms from a sine wave toward triangle/square shapes at extreme SPL — audible on an oscilloscope, not a result of mic/preamp clipping.
-  - Separately, the human ear's own auditory reflex (middle-ear muscles contracting on loud transients, onset ~20–100 ms, settling to roughly 50% attenuation after a couple seconds) is a real physical compressor that generates genuine harmonic distortion from inside the listener's own ear
+  - Separately, the human ear's own auditory reflex (middle-ear muscles contracting on loud transients, onset ~20–100 ms, settling to roughly 50% attenuation after a couple seconds) is a real physical compressor that generates genuine harmonic distortion from inside the listener's own ear.
   - The same wave-shaping → harmonics mechanism as any electronic saturator.
   - → [[Referencing and Translation]] — Sage Audio, [3 Advanced Audio Concepts You've (Probably) Never Heard Of](https://www.youtube.com/watch?v=cjwBvTtE5-I)
 - **Saturation generates new harmonic content ABOVE whatever fundamental triggers it — know this before saturating anything, because it can amplify a range you didn't intend to touch.**
@@ -137,7 +137,7 @@ Generating harmonics that make a sound bigger, warmer, or nastier — and, acros
   - Caution advised on how aggressively low-mid content gets saturated/compressed, and watch for modulation (chorus, modulated reverb/delay) introduced in the same range for the same reason.
   - → [[Compression]], [[Multiband Compression]], [[MIDS Slot]] — Sage Audio, [Mids - the Most Important Frequency Range](https://www.youtube.com/watch?v=23pezFNXW_4)
 - **Modulated saturation can hit BPM-accurate attenuation timing far more precisely than a compressor, because clipping the waveform (not gain-riding it) sidesteps the attack/release interaction that makes compression timing unreliable — settings on [[Saturn 2]]'s envelope follower/generator.**
-  - Full mode-by-mode settings on the plugin note
+  - Full mode-by-mode settings on the plugin note.
   - The transferable idea is that a saturator's clipping behavior is simpler and more repeatable to time-lock than a compressor's gain reduction, so reach for modulated saturation (or dynamic EQ with the same envelope-to-gain routing) when a technique needs precise BPM-timed attenuation rather than fighting a compressor for it.
   - → [[Saturn 2]], [[Compression]] — Sage Audio, [How to Time Every Audio Effect to the BPM](https://www.youtube.com/watch?v=MXz2hPL36PQ)
 - **SansAmp on a kick, driven for a tuned NOTE rather than pure grit — deliberately tuned to the song's key using a very narrow, sweepable EQ, then blended under the clean close mic for extra "boom" without losing top-end clarity.**
@@ -150,7 +150,11 @@ Generating harmonics that make a sound bigger, warmer, or nastier — and, acros
   - No settings given (by-ear pedal knobs).
   - → [[TEXTURE Slot]], [[Plugin Wishlist]] — Mix with the Masters (Andrew Scheps), [[Overdubs - Andrew Scheps]]
 - **A hardware SansAmp Classic run as a general-purpose parallel-distortion/pseudo-EQ tool on nearly every instrument, most consistently on kick drum — used to shape tone, not just to add overt distortion.**
-  - Tchad Blake: "on drums, especially kick drum, it's on everything that I do, and I use them like an EQ as well — if I just want to change an acoustic guitar sound a little bit, not too much, I'll use it as an EQ, sometimes in parallel, sometimes not." Demo chain on a kick: steep pre-distortion high-pass (~33 Hz, 18 dB/oct) → SansAmp → expander to re-punch the transient, all dialed by ear with no fixed recipe.
+  - Tchad Blake: "on drums, especially kick drum, it's on everything that I do, and I use them like an EQ as well — if I just want to change an acoustic guitar sound a little bit, not too much, I'll use it as an EQ, sometimes in parallel, sometimes not."
+  - Demo chain on a kick, all dialled by ear with no fixed recipe:
+    - Steep pre-distortion high-pass (~33 Hz, 18 dB/oct).
+    - SansAmp.
+    - Expander to re-punch the transient.
   - Owned-lane stand-in: [[Decapitator]].
   - Reinforces the existing SansAmp entry in [[Plugin Wishlist]] with a second independent artist endorsement.
   - → [[Decapitator]], [[Kick Design]], [[Parallel Processing]], [[Plugin Wishlist]] — Tchad Blake (Mix with the Masters), [[Parallel Distortion - Tchad Blake]]
@@ -159,14 +163,15 @@ Generating harmonics that make a sound bigger, warmer, or nastier — and, acros
   - → [[EQ]], [[Plugin Wishlist]] — Philippe Zdar (Mix with the Masters), [[Mixing Phoenix Guitars - Philippe Zdar]]
 - **"Drums dirt" send: high-pass EQ → a lo-fi/bitcrush stage → an aggressive multiband clipper, used ONLY as an automated push effect on transitions and choruses, never as a constant processing stage.**
   - Andrew Scheps' recipe, muted/unmuted section-by-section (not left running): high-pass EQ into a lo-fi/downsample stage into an iZotope-Trash-style multiband clipper, followed by an EQ cutting the nasty mid-range that stage creates.
-  - Purpose is beefing up the whole kit in specific moments without simply raising the fader
+  - Purpose is beefing up the whole kit in specific moments without simply raising the fader.
   - "in context, that drums-the-dirt is really helping the kit keep up... [without it] the cymbals don't push as much." General parallel-effects principle stated alongside it: the goal is that "you don't think you're missing anything when you get to the next section," not that the effect itself is consciously noticed.
   - → [[Redux]], [[Automation]], [[Parallel Processing]], [[3 Drums Bus]] — Mix with the Masters (Andrew Scheps), [[Mix buss & drum processing with Andrew Scheps]]
 - **Per-element sample-rate reduction (Lo-Fi/bitcrush) across nearly every drum channel — kick/808, snare, hats, layered vinyl samples — as an album-wide darkening tool, not a one-off effect.**
   - Full recipe and per-element notes on [[Redux]] (owned best-match for the "Avid Lo-Fi" plugin used throughout).
   - → [[Redux]], [[Sound Selection Guide]] — Mix with the Masters (Kieron Menzies), [[Drum programing with Kieron Menzies]]
 - **Deliberately leave tape-emulation hum/hiss ON for grit, even when it started as not fully understanding the plugin — a case for keeping "wrong" settings when the result serves the sound.**
-  - Stelios, on a UAD Ampex (Warmth preset) + Studer A800 (Vintage preset) stack on a synth: "around this time I was still getting to know the UAD plug-ins, so I still have all the hum and the hiss turned on... maybe now I almost always turn off the hum and the hiss, but seeing the noise turned on for this synth, to me makes a lot of sense, and I'm happy I didn't turn it off — it just adds a little more fuzz and buzz to it." Unowned units — see [[Plugin Wishlist]].
+  - Stelios, on a UAD Ampex (Warmth preset) + Studer A800 (Vintage preset) stack on a synth: "around this time I was still getting to know the UAD plug-ins, so I still have all the hum and the hiss turned on... maybe now I almost always turn off the hum and the hiss, but seeing the noise turned on for this synth, to me makes a lot of sense, and I'm happy I didn't turn it off — it just adds a little more fuzz and buzz to it."
+  - Unowned units; see [[Plugin Wishlist]].
   - → [[Plugin Wishlist]], [[Vintage Gear Worklist]] — Mix with the Masters (Stelios), [[Vocal and synth production with Stelios]]
 - **Overdrive an SSL channel's line input for console saturation on a vocal comp, print/commit the result — a direct, named recreation of an analog console move via a channel-strip-emulation plugin insert.**
   - Tom Lord-Alge, on his own 2000s mix: "I was doing console saturation by overdriving the line input of the console, which you can do with the SSL plug-in — I got the sound that I wanted, and I committed it."
@@ -176,18 +181,20 @@ Generating harmonics that make a sound bigger, warmer, or nastier — and, acros
   - Same loop chain also ends on a noise suppressor run backwards as a deliberate fidelity-destroying lo-fi effect — see [[RX Voice De-noise]].
   - → [[Decimort 2]], [[RX Voice De-noise]], [[Masking and Carving]] — Mix with the Masters (Jaycen Joshua), [[Jaycen Joshua on creative drum mixing]]
 - **Two saturation stages stacked in series on the way to tape, not one device carrying the whole character: an overdriven console mic pre first, then the tape itself hit hard on top.**
-  - Eddie Kramer on the crunchy 12-string/6-string guitar blend opening "All Along The Watchtower": "the Helios mic pre would break up quite quickly, and I'm obviously overdriving it... driving it really hard so you get that slight crunch on the acoustic, and then, of course, the tape is being hit really hard too — I can imagine the needles are banging off the end stops." Notable that the result "sounds almost like it's amplified through an amp" despite no amp being in the signal path at all
+  - Eddie Kramer on the crunchy 12-string/6-string blend opening "All Along The Watchtower": "the Helios mic pre would break up quite quickly, and I'm obviously overdriving it... driving it really hard so you get that slight crunch on the acoustic, and then, of course, the tape is being hit really hard too — I can imagine the needles are banging off the end stops."
+  - Notable: the result "sounds almost like it's amplified through an amp" though no amp is in the signal path.
   - The crunch is purely preamp-drive + tape-level stacking.
-  - His stated modern no-plugin fallback: "use a normal mic pre, start to gradually distort the input, just gradually, just enough, and then use the plug-in for the EQ." Owned-lane recreation: [[UAD Neve 1073]] (Unison gain driven for harmonic push)
+  - His stated modern no-plugin fallback: "use a normal mic pre, start to gradually distort the input, just gradually, just enough, and then use the plug-in for the EQ." Owned-lane recreation: [[UAD Neve 1073]] (Unison gain driven for harmonic push).
     - → [[Kramer Tape]] (hit hard, needles-banging level).
   - Waves HLS (the plugin built to model this exact chain) is unowned — see [[Plugin Wishlist]].
   - → [[UAD Neve 1073]], [[Kramer Tape]], [[1 Acoustic Guitar Track|Acoustic Guitar Track]] — Mix with the Masters (Eddie Kramer), [[Eddie Kramer's story behind "All Along The Watchtower" by Jimi Hendrix]]
 - **Blend a clean bass DI with a heavily-distorted amp-sim parallel layer, run from a personal saved distortion preset as the starting point, for a deliberately "nasty and gritty" tone — added as a creative upgrade on a remix, not present on the original mix of the same song.**
-  - Tom Lord-Alge, IK Multimedia AmpliTube: "I have a couple of my own presets that I have in my rig that I use, and one of them is for bass distortion — I use that preset as my starting point and then I dialed in the sound that I was looking for. So when you play the two sounds together, it's just nasty and gritty." AmpliTube is unowned (see [[Plugin Wishlist]])
+  - Tom Lord-Alge, IK Multimedia AmpliTube: "I have a couple of my own presets that I have in my rig that I use, and one of them is for bass distortion — I use that preset as my starting point and then I dialed in the sound that I was looking for. So when you play the two sounds together, it's just nasty and gritty."
+  - AmpliTube is unowned (see [[Plugin Wishlist]]).
   - Matches this chain's own existing "Parallel dirty bass" variation almost exactly (amp-sim drive blended under the clean DI).
   - → [[Parallel Processing]], [[Plugin Wishlist]], [[1 Electric Bass DI Track]] — Mix with the Masters (Tom Lord-Alge), [[Bass and Guitar sound with Tom Lord-Alge]]
 - **Hit a non-vocal bus noticeably harder with a resonance-suppressor/multiband stage than the vocal-chain setting for the same plugin, explicitly BECAUSE it isn't a vocal — a reusable "the rules loosen once it's not the lead voice" habit.**
-  - On an outro guitar bus: "Some Trash. And some Soothe. Yeah, so, this isn't a vocal, so I'm hitting it a little harder than I normally would, well for vocals. I dropped my wetness down just so it's hitting it like..." Trash (iZotope, unowned — see [[Plugin Wishlist]]) supplies the drive/distortion character
+  - On an outro guitar bus: "Some Trash. And some Soothe. Yeah, so, this isn't a vocal, so I'm hitting it a little harder than I normally would, well for vocals. I dropped my wetness down just so it's hitting it like..." Trash (iZotope, unowned — see [[Plugin Wishlist]]) supplies the drive/distortion character.
   - [[Soothe2]] gets pushed past its vocal-chain 38% Mix setting.
   - → [[Soothe2]], [[Plugin Wishlist]], [[2 Guitar Group]] — Mix with the Masters (Josh Gudwin), [[Mixing Dua Lipa's vocals with Josh Gudwin]]
 - **A "whatever feels good, do it" outro live-kit chain: filtering → de-essing → tape emulation/saturation → a Fatso-style tape compressor/saturator for glue, on a combined live-kit-plus-guitar track.**
@@ -195,9 +202,9 @@ Generating harmonics that make a sound bigger, warmer, or nastier — and, acros
   - Same session also uses light Decapitator Drive on hi-hats, A/B'd by ear across the plugin's different Style algorithms.
   - → [[Decapitator]], [[Plugin Wishlist]], [[2 Guitar Group]] — Mix with the Masters (Josh Gudwin), [[Mixing Dua Lipa's vocals with Josh Gudwin]]
 - **Add distortion to an 808 purely for grit and cut-through audibility, not tone-matching or harmonic reinforcement.**
-  - Marcella Araica: "another thing that I love to do is add distortion to the 808s. It just brings it a nice grit. Little tricks that I use to kind of cut things through." No plugin named, no drive/mix figures given
-  - a qualitative endorsement, made on a stage judged primarily on NS-10 monitors (see [[Referencing and Translation]]), then finished with the [[UAD Pultec EQP-1A]] for low-end warmth.
-  - Consistent with this vault's own 808-chain thesis: driving the *heard* mids (not the *felt* sub) is what makes an 808 audible on small speakers
+  - Marcella Araica: "another thing that I love to do is add distortion to the 808s. It just brings it a nice grit. Little tricks that I use to kind of cut things through." No plugin named, no drive/mix figures given.
+  - A qualitative endorsement, made on a stage judged primarily on NS-10 monitors (see [[Referencing and Translation]]), then finished with the [[UAD Pultec EQP-1A]] for low-end warmth.
+  - Consistent with this vault's own 808-chain thesis: driving the *heard* mids (not the *felt* sub) is what makes an 808 audible on small speakers.
   - See [[4 Bass/1 Digital Bass Track|Digital Bass Track]] §4's Saturn 2 stage for the worked multiband version of the same idea.
   - Owned-lane options for a general 808 grit pass: [[Decapitator]] or [[Saturn 2]].
   - → [[Bass Design]], [[Decapitator]], [[Saturn 2]], [[SUB Slot]], [[4 Bass/1 Digital Bass Track|Digital Bass Track]] — Mix with the Masters (Marcella Araica), [[Blending melodies with Marcella Araica]]
@@ -207,19 +214,25 @@ Generating harmonics that make a sound bigger, warmer, or nastier — and, acros
   - No owned guitar-distortion-pedal plugin currently tracked — see [[Plugin Wishlist]]; nearest owned-lane stand-ins for a parallel drum-distortion duplicate are [[Decapitator]] or [[Devil-Loc Deluxe]].
   - → [[Parallel Processing]], [[Compression]], [[Drum Mic Technique]], [[2 Drums/1 Drums Kick Track|Drums Kick Track]], [[Plugin Wishlist]] — Mix with the Masters (Nick Launay), [[Parallel distortion by Nick Launay]]
 - **Routing home-tracked material through a real analog console specifically to add "warmth and a type of distortion and clarity" that matches parts recorded straight to the desk — analog coloration used as a deliberate cross-session matching tool, not just a mix-control convenience.**
-  - Nick Launay took a home Pro Tools mix as far as he could, then brought it into Sunset Sound to route through an API-based console
+  - Nick Launay took a home Pro Tools mix as far as he could, then brought it into Sunset Sound to route through an API-based console.
   - The desk's own character was the point, so the home-tracked overdubs would sit next to the drums/bass/guitars that were originally recorded through the same desk.
-  - No owned console-summing plugin currently tracked for this exact role
+  - No owned console-summing plugin currently tracked for this exact role.
   - Nearest owned lanes are a UAD channel-strip pass ([[UAD Century Tube Channel Strip]] / [[UAD Neve 1073]]) or the in-the-box tape-commitment simulation on [[Committing and Printing]].
   - → [[Committing and Printing]], [[UAD Century Tube Channel Strip]] — Mix with the Masters (Nick Launay), [[Parallel distortion by Nick Launay]]
 - **A hardware, no-plugin distortion technique: insert a conductive "found object" directly into the SPEAKER-OUTPUT stage of a guitar rig — after the power amp, before the final monitoring speaker — as a passive coloration/distortion source.**
-  - Sylvia Massy tracking guitar/bass feedback and solo overdubs: guitar → splitter → a bass amp (GK) used purely as a preamp → a power amplifier (Crest) → the power amp's **speaker output** run through a pair of **dill pickles** (chosen for their sodium content/conductivity — "there's a lot of sodium in these, and the sodium actually will light up," referencing pickles glowing when plugged straight into household AC), wired in series on the positive/negative leads → the return of that cable goes into a **power soak** (load box/attenuator, used to keep the actual monitoring speaker's volume down while still driving full signal/energy through the pickles) → an isolated speaker in another room.
-  - **Lower frequencies drove the effect harder** than higher guitar notes
-  - a **bass tuned toward a low B (~60 Hz)** was tried specifically because household AC (the known trigger for a pickle lighting up) runs at 60 Hz
+  - Sylvia Massy tracking guitar/bass feedback and solo overdubs. Signal path:
+    - Guitar → splitter → a bass amp (GK) used purely as a preamp.
+    - → a power amplifier (Crest).
+    - → the power amp's **speaker output** through a pair of **dill pickles**, wired in series on the positive/negative leads.
+      - Chosen for sodium content and conductivity: "there's a lot of sodium in these, and the sodium actually will light up," referencing pickles glowing when plugged into household AC.
+    - → the cable's return into a **power soak** (load box/attenuator that keeps the monitoring speaker quiet while full signal still drives the pickles).
+    - → an isolated speaker in another room.
+  - **Lower frequencies drove the effect harder** than higher guitar notes.
+  - A **bass tuned toward a low B (~60 Hz)** was tried specifically because household AC (the known trigger for a pickle lighting up) runs at 60 Hz.
   - Tune the source instrument toward a resonant/nonlinear object's known-sensitive frequency rather than assuming any pitch drives it equally.
   - A **sustained held note** got a stronger reaction than a picked attack.
   - **Variation, same signal position: swap the pickles for a plain incandescent light bulb** — reasoning "it should work because you can drive a drill with it" (the power amp's current capacity), the differing filament material expected to color the tone differently.
-  - A full guitar solo recorded through the light-bulb-inline chain was kept and doubled — "that's a nice distortion... pretty freaking awesome sound." No owned equivalent for the GK/Crest/power-soak rig
+  - A full guitar solo recorded through the light-bulb-inline chain was kept and doubled — "that's a nice distortion... pretty freaking awesome sound." No owned equivalent for the GK/Crest/power-soak rig.
   - The transferable idea (any sufficiently conductive found object inserted post-power-amp/pre-speaker is a usable passive distortion stage, safely leveled via a load box) is the reusable lesson.
   - → [[TEXTURE Slot]], [[LEAD Slot]], [[Bass Design]], [[Layering and Stacking]], [[Sound Selection Guide]] — Mix with the Masters (Sylvia Massy), [[Recording guitar through a pickle with Sylvia Massy]]
 - **An unnamed "Drive" stage run early in a lead vocal chain, right after the first de-ess and before EQ — described only as "a bit of character, distortion," with no product visibly confirmed.**
@@ -227,45 +240,49 @@ Generating harmonics that make a sound bigger, warmer, or nastier — and, acros
   - Owned-lane candidates for the slot: [[Decapitator]] (light drive) or an analog channel-strip drive stage ([[UAD Century Tube Channel Strip]] / [[UAD Neve 1073]]).
   - → [[James Blake Vocal Chain]] — Mix with the Masters, [[MSM Mixing James Blake's Vocals]]
 - **An unnamed "warmth" stage run first/early in a staged vocal chain, subtle enough to A/B by ear rather than read off a meter.**
-  - "Starting out, just using this for some warmth... so you feel it? It kind of got forward a little bit, and it gave it a little bit of warmth. It's subtle, but it's nice." One stage in a deliberately gradual, many-small-plugins approach ("every little thing is doing a little thing") rather than one drastic move — see [[Compression Staging]].
+  - "Starting out, just using this for some warmth... so you feel it? It kind of got forward a little bit, and it gave it a little bit of warmth. It's subtle, but it's nice."
+  - One stage in a deliberately gradual, many-small-plugins approach ("every little thing is doing a little thing") rather than one drastic move; see [[Compression Staging]].
   - No product named on-screen and no drive/mix amount given — logged qualitatively.
   - Owned-lane candidates for an early, subtle, forward-pushing warmth stage: [[Saturn 2]] (Warm Tape/Warm Tube, low drive) or an analog channel-strip pass ([[UAD Neve 1073]] / [[UAD Century Tube Channel Strip]]).
   - → [[Compression Staging]], [[1 Main Vocal Track|Main Vocal Track]] — Mix with the Masters (Stuart White), [[Mixing vocals in the box with Stuart White]]
 - **An analog tube signal path reveals more low-level resolution/decay detail than digital summing does — audible specifically in a decaying tail, not the source hit itself.**
-  - Live A/B on a stereo bus: an all-tube path vs. an API-flavored path vs. digital summing, judged by listening to the ring of a snare's reverb/echo/compression tail rather than the snare hit itself
+  - Live A/B on a stereo bus: an all-tube path vs. an API-flavored path vs. digital summing, judged by listening to the ring of a snare's reverb/echo/compression tail rather than the snare hit itself.
   - Tube reveals the most of that low-level information ("the tube again has even the highest resolution, it's even more than the solid state"), digital reveals the least (the tail reads comparatively short/thin), and API+tube together reveals the most of all three.
   - Corroborates this note's own tube-saturation entries above (2nd-order harmonic reads as "tube warmth") from a different angle — here it's resolution/decay-length rather than harmonic flavor.
   - → [[Critical Listening for Mastering]], [[UAD Century Tube Channel Strip]], [[UAD Tube-Tech CL 1B mkII]], [[Dynamic Tube]] — Jack Joseph Puig (Mix with the Masters), [Listening to the details with Jack Joseph Puig](https://www.youtube.com/watch?v=20CbTBdY8sk)
 - **Distortion + hard limiting on a fully parallel duplicate vocal, run under (not replacing) the untouched lead, to build a stable "box" for the voice to sit in without sacrificing its dynamics.**
-  - A distinct, more extreme structure than blending in a lightly-driven copy: the duplicate channel is thinned out aggressively (iZotope Trash on the milder of two channels; a distortion plugin with an unclear/garbled auto-caption name — "the sanzan plugin" — on the more extreme one), then the extreme channel gets limited "really really hard to take off any of the peaks." The untouched original still carries the vocal's natural dynamic range
-  - The driven-and-limited double just fills in a dense, stable mid-range underneath it
+  - A more extreme structure than blending in a lightly driven copy:
+    - The duplicate channel is thinned out aggressively: iZotope Trash on the milder of two channels, and a distortion plugin with a garbled auto-caption name ("the sanzan plugin") on the more extreme one.
+    - The extreme channel is then limited "really really hard to take off any of the peaks."
+  - The untouched original still carries the vocal's natural dynamic range.
+  - The driven-and-limited double just fills in a dense, stable mid-range underneath it.
   - "creates a box for him to sit in" and "brings out the fizz of his voice." Both channels blend before hitting the main analog vocal chain (Pultec → 1176 → CL 1B → LPF-only EQ).
   - → [[Parallel Processing]], [[Phase Alignment]], [[UAD Pultec EQP-1A]], [[MIDS Slot]], [[Plugin Wishlist]] — Mix with the Masters (Ben Baptie), [[Julian Casablancas' vocal sound with Ben Baptie]]
 - **Distortion as the opening move of a deliberately dense bridge, built specifically to contrast a simple song.**
   - "Because the song was so simple, I wanted to have the bridge be very dense"
-  - a raw/borrowed vocal fragment is pulled down in level and distorted first, before [[Saturn 2]] adds its own character on top and delay/reverb/vocoder are stacked afterward
+  - A raw/borrowed vocal fragment is pulled down in level and distorted first, before [[Saturn 2]] adds its own character on top and delay/reverb/vocoder are stacked afterward.
   - Distortion as the FIRST stage of a texture-building chain, not a finishing touch.
   - *(qualitative only — no drive amount given)*
   - → [[Saturn 2]], [[1 Main Vocal Track]] — Mix with the Masters (Benny Blanco & Selena Gomez), [Behind the Track｜'Younger And Hotter Than Me' by Selena Gomez & benny blanco](https://www.youtube.com/watch?v=rkJ-LaoArUY)
 - **Reach for a saturation/distortion stage on a vocal ONLY when it isn't cutting through the mix — an ear-triggered rule, not a default insert.**
-  - Stated directly: "if I feel like the vocal isn't cutting through the mix enough, it doesn't have enough grit to it, then I'll throw a Decapitator on there." Preset: "mild tube vox." Runs after pitch/formant and EQ stages, before reverb/delay
+  - Stated directly: "if I feel like the vocal isn't cutting through the mix enough, it doesn't have enough grit to it, then I'll throw a Decapitator on there." Preset: "mild tube vox." Runs after pitch/formant and EQ stages, before reverb/delay.
   - Grit added as a targeted fix, not a chain-default stage.
   - → [[Decapitator]], [[Little AlterBoy]], [[Pro-Q 4]], [[2000s R&B Piano Sample Chain]] — loner, [how to make a 2000's r&b sample & flip it into a beat for tory lanez/bryson tiller](https://www.youtube.com/watch?v=sPqBmZLaDM4)
 - **A delay's own repeats deliberately degraded toward a bit-crushed character, on a rim shot pitched down two semitones.**
   - After the pitch move, a delay is added with wet and level pulled down, a low-pass filter with its cutoff brought down so the repeats lose their high end, and two further unnamed knobs pulled down described only as affecting "the sample rate"
-  - The combination reads "almost like a bit crushed sound." *(exact device/parameters not confirmed — sounds like a degrade section built into the delay plugin itself rather than a separate bit-crusher, described qualitatively per the auto-caption transcript)*
+  - The combination reads "almost like a bit crushed sound." *(exact device/parameters not confirmed — sounds like a degrade section built into the delay plugin itself rather than a separate bit-crusher, described qualitatively per the auto-caption transcript)*.
   - → [[Delay]], [[Frank Ocean Chill Ambient Chain]] — loner, [how to make chill ambient beats for frank ocean (sad/melodic chord technique)](https://www.youtube.com/watch?v=whI75NJcom8)
 - **Cassette/tape saturation as a mid-chain crunch stage on a guitar, deliberately AFTER a compressor, not before — dirt applied to an already-evened signal.**
   - On a simple guitar counter-melody: amp-sim → valve compressor (tightening uneven notes) → tape/cassette saturation ("a bit more crunch and a more vintage dirty kind of sound") → a second amp-preset switch for presence.
   - Compressing first means the saturation stage adds character to a consistent signal rather than distorting whichever notes happened to hit hardest.
   - → [[Cassette]], [[UAD Tube-Tech CL 1B mkII]], [[1 Electric Guitar DI Track]] — loner, [making a soulful afrobeats beat for rema & wizkid from scratch (use voice notes to start ideas!?)](https://www.youtube.com/watch?v=e-KvnLXHAy4)
 - **A tape-instrument's built-in "mechanics" saturation + noise as the character stage when reprocessing a reused one-shot, then bit crusher named as the favorite distortion flavor in a 4-stage effects chain.**
-  - Mellotron V ("the melotron"): after looping/pitching a dragged-in one-shot and adding flutter, the instrument's own tape-mechanism saturation and noise emulate a real Mellotron's mechanical character
+  - Mellotron V ("the melotron"): after looping/pitching a dragged-in one-shot and adding flutter, the instrument's own tape-mechanism saturation and noise emulate a real Mellotron's mechanical character.
   - The following effects chain opens with a bit crusher specifically called out as "my favorite, a really kind of weird metallic distorted sound," before flanger → reverb → rotary speaker.
   - → [[Ambient Texture and Field Recording]], [[Modulation]], [[Reverb]], [[Plugin Wishlist]] — loner, [easy ambient sound design technique!? | making a melodic r&b synth beat for drake from scratch](https://www.youtube.com/watch?v=I5nYK1mCmW4)
 
 - **Run bass AND guitar through one simple amp-sim stage each, instead of a modern multi-processor chain, when recreating a 70s-era simplicity.**
-  - Both the bass and electric guitar on a Marvin Gaye-style soul recreation get a single AmpliTube pass and nothing else
+  - Both the bass and electric guitar on a Marvin Gaye-style soul recreation get a single AmpliTube pass and nothing else.
   - The stated reasoning is period-accurate: "back in the 70s there wasn't such a wide range of equipment so they often just ran things through amps," making a bare amp-sim the whole processing chain rather than one stage of several.
   - → [[Sound Selection Guide]], [[Plugin Wishlist]] — loner, [these 1970's soul secrets will change how you make melodies!?](https://www.youtube.com/watch?v=oRLzsshf6yg)
 - **A guitar amp run on a synth PAD, not a guitar — a texture move the producer called explicitly new to him ("something I've never done before").**
@@ -277,7 +294,7 @@ Generating harmonics that make a sound bigger, warmer, or nastier — and, acros
   - Closing element of Future's *Looking Exotic*-style beat: a "Spinz 808" (name matches an unresolved plugin/source already flagged from a separate loner *Rodeo* breakdown — cross-confirmed across two videos, still not confidently identified) with added distortion, explicitly "to make it sound a little bit different." Owned distortion options for the same 808-grit role: [[Decapitator]], [[Corrosion]].
   - → [[Bass Design]], [[SUB Slot]], [[Plugin Wishlist]] — loner, [the secret samplemaker behind Southside's best beats!?](https://www.youtube.com/watch?v=WLOHe9CJChY)
 - **A guitar amp run on a VOCAL clone, specifically to cut through the mix — not a guitar-tone move.**
-  - *UTOPIA*'s "God's Country" clones the lead vocal into two layers
+  - *UTOPIA*'s "God's Country" clones the lead vocal into two layers.
   - Where Layer 1 gets the standard vocal chain (Auto-Tune → reverb → EQ), Layer 2 is run through a guitar amp + EQ purely because it "needed to cut through the mix more"
   - The amp's job here is presence/aggression on a voice, not amp-modeling a guitar.
   - Maps to owned [[Morgan Amps Suite]].
@@ -297,8 +314,8 @@ Generating harmonics that make a sound bigger, warmer, or nastier — and, acros
   - *(general starting point — no numeric gain figures given)*
   - → [[Kontakt 7]], [[Glue Compressor]], [[Gain Staging]] — loner, [the secrets behind Mk.gee's HYPNOTIC production!?](https://www.youtube.com/watch?v=969p5Q4JSZU)
 - **Crank a preamp/drive stage so ONLY the loudest notes crunch, gated behind a genuinely wide dynamic-range performance.**
-  - In a Mk.gee-inspired baritone guitar-bass chain, the preamp is driven hard enough that loud notes get a crunchy distorted texture while quiet notes stay comparatively clean — this only works because the performance itself swings from really quiet to really loud
-  - a flat/compressed take never triggers the distortion.
+  - In a Mk.gee-inspired baritone guitar-bass chain, the preamp is driven hard enough that loud notes get a crunchy distorted texture while quiet notes stay comparatively clean — this only works because the performance itself swings from really quiet to really loud.
+  - A flat/compressed take never triggers the distortion.
   - The same "distortion that only fires on loud notes" logic reappears as the actual mechanism behind the video's noise-gated reverb send (see [[Reverb]], [[Gate]]) — dynamic range is the thread connecting both effects.
   - → [[Decapitator]], [[Gate]], [[Gain Staging]], [[Mk.gee Baritone Guitar Chain]] — loner, [the secrets behind Mk.gee's HYPNOTIC production!?](https://www.youtube.com/watch?v=969p5Q4JSZU)
 - **Heavy compression placed at the very END of a multi-stage color chain reveals texture the earlier stages generated, rather than just leveling the part.**
@@ -307,7 +324,7 @@ Generating harmonics that make a sound bigger, warmer, or nastier — and, acros
   - → [[Glue Compressor]], [[Little Plate]], [[Kramer Tape]] — loner, [the secrets behind Mk.gee's HYPNOTIC production!?](https://www.youtube.com/watch?v=969p5Q4JSZU)
 - **An MP3-style lossy-encoding artifact treated as its own distinct filter type, separate from generic bit-crush/sample-rate reduction.**
   - Rather than one "lo-fi" stage covering both, a purpose-built plugin ships **sample rate reduction** and a **separate MP3 lossy effect ("spectral gate")** side by side — the idea reportedly sparked by talking through "the MP3 sound" at an audio developer conference.
-  - The distinction worth keeping: decimation/bit-crush grit (aliasing, stair-stepped waveform) is a different-sounding artifact from lossy-encoding character (spectral thinning/pre-echo, the psychoacoustic masking an MP3 codec throws away) — reach for [[Decimort 2]] for the former
+  - The distinction worth keeping: decimation/bit-crush grit (aliasing, stair-stepped waveform) is a different-sounding artifact from lossy-encoding character (spectral thinning/pre-echo, the psychoacoustic masking an MP3 codec throws away) — reach for [[Decimort 2]] for the former.
   - No owned plugin specifically emulates the latter, so approximate it by band-limiting + a light gate/expander on the top end rather than reaching for more bit-crush when an "MP3-y" result is the actual target.
   - → [[Decimort 2]] — loner, [I Created The 'Perfect' Plugin For Producers](https://www.youtube.com/watch?v=kI2f9JNImGE)
 - **Stack multiple saturation/coloration stages in series, each doing a different job, rather than one heavy hit — the Mike Dean "woozy Rodeo guitar" recipe.**
@@ -316,14 +333,17 @@ Generating harmonics that make a sound bigger, warmer, or nastier — and, acros
   - → [[Cassette]], [[Radiator]], [[Auto-Tune Pro]], [[EQ Eight]], [[Delay]] — loner, [the secrets behind mike dean's 'rodeo' production!?](https://www.youtube.com/watch?v=V9FhndW8t74)
 - **Isolate the low fundamentals into one multiband-saturation band and drive that band alone — a mastering technique that also removes the need for oversampling.**
   - Multiband-isolate the kick/bass/snare fundamentals into their own band and saturate it a fair amount; run zero saturation on the highs (cymbals, sibilance) since those harmonics turn ugly fast rather than musical.
-  - Because the driven band is low-only, no resulting harmonic can realistically alias past the Nyquist limit, so **oversampling isn't needed for that band**
+  - Because the driven band is low-only, no resulting harmonic can realistically alias past the Nyquist limit, so **oversampling isn't needed for that band**.
   - Worth noting as its own benefit, since oversampling's own linear-phase filter is a second source of transient smear on top of what saturation itself costs.
   - Drive amount is genre-dependent (demoed heavier on punk, where extra distortion is expected).
   - → [[Saturn 2]], [[Master Chain]], [[Clipping and Loudness]] — Sage Audio, [My Favorite Mastering Chain - Why Simple is Better](https://www.youtube.com/watch?v=bLVMsAwjRPw)
 - **Pick tape emulation vs. a clipper by genre, not by default — a worked EDM-vs-jazz comparison.**
   - EDM with an intentionally aggressive kick/snare/pluck → skip tape emulation (its subtle wave-shaping plus attenuation to the highs would counteract the intended aggression), reach for a **Clipper** instead — it imparts distortion to each transient, which keeps the aggressive character the genre wants.
-  - Jazz mastering → tape emulation is the right call (peaks attenuate gradually, shaped in a manner indicative of the era the genre is being evoked from — the emulation can even be tuned toward the settings of the specific machine that style of jazz would have run through) and works as a genuine **alternative to limiting**, not just tonal color
-  - a Clipper here would be a bad choice (no reason to impart aggressive distortion to transients, and no reason to push the track toward a loudness that would necessitate clipping in the first place).
+  - For jazz mastering, tape emulation is the right call:
+    - Peaks attenuate gradually, shaped in a manner indicative of the era being evoked.
+    - The emulation can be tuned toward the settings of the specific machine that style of jazz would have run through.
+  - It works as a genuine **alternative to limiting**, not just tonal colour.
+  - A Clipper here would be a bad choice (no reason to impart aggressive distortion to transients, and no reason to push the track toward a loudness that would necessitate clipping in the first place).
   - → [[Critical Listening for Mastering]], [[Clipping and Loudness]], [[Kramer Tape]], [[kHs Clipper]] — Sage Audio, [Before You Master Music, Watch This](https://www.youtube.com/watch?v=tEqcGkgHgqc)
 - **Transformer vs. tube saturation character, framed for picking a mastering-chain saturation type by ear.**
   - **Transformer** saturation compresses moderately and can attenuate higher frequencies, reading mellow.
@@ -335,36 +355,39 @@ Generating harmonics that make a sound bigger, warmer, or nastier — and, acros
   - Turning the whole (now-compressed) signal back up afterward lifts the quietest, most-masked detail the most — the actual mechanism behind saturation making a mix sound "more detailed and complex," not a vague warmth effect.
   - → [[Compression]] — Sage Audio, [What is Saturation for Mixing and Mastering?](https://www.youtube.com/watch?v=KkzZbDg73Zg)
 - **Why tape, tube, and transistor saturation each sound different — the actual electrical failure mode behind each one, not just "tape=warm, tube=warm, transistor=aggressive."**
-  - **Tape:** saturates when a loud enough signal requires the entirety of the tape's magnetic particles to reorient
+  - **Tape:** saturates when a loud enough signal requires the entirety of the tape's magnetic particles to reorient.
   - Once none are left to reorient, compression + even/odd harmonic generation begin — plugin emulations often fake "warmth" by rolling off the highs, but a properly calibrated real tape machine actually reproduces highs accurately.
-  - **Tube:** saturates when a positive charge builds up between cathode and anode and blocks electron flow once the input is strong enough to overwhelm the tube
+  - **Tube:** saturates when a positive charge builds up between cathode and anode and blocks electron flow once the input is strong enough to overwhelm the tube.
   - Generates a strong **2nd-order harmonic** (close to the fundamental, low in the spectrum — this is most of what reads as "tube warmth") plus a mix of even/odd harmonics depending on drive.
-  - **Transistor:** saturates when input current increases enough to cause a voltage drop that blocks further signal — the most common hardware-saturation type since transistors are more ubiquitous than tubes
+  - **Transistor:** saturates when input current increases enough to cause a voltage drop that blocks further signal — the most common hardware-saturation type since transistors are more ubiquitous than tubes.
   - Unlike tape/tube it has no fixed tonal signature, just a full/complex even+odd-harmonic sound that varies by transistor type.
   - → [[Kramer Tape]], [[Saturator]], [[Decapitator]] — Sage Audio, [What is Saturation for Mixing and Mastering?](https://www.youtube.com/watch?v=KkzZbDg73Zg)
 - **Saturation's three production-stage roles: hardware-driven at tracking, dial-a-character at mixing, loudness+glue+era-tone at mastering.**
   - **Tracking:** drive the outboard gear itself (preamp/EQ/comp in a channel strip) hot before recording — mostly rock and bass/electric-guitar amplification, but usable anywhere distortion is wanted.
   - **Mixing:** the same tool spans a full spectrum from "full-bodied, warm, present" to "garbled and unintelligible" purely as a function of how hard it's driven — a technical fix (thickening a thin element) and a creative choice (a genuinely unique texture) at once.
   - **Mastering:**
-    - Does three separate jobs — (1) shrinking dynamic range/adding low-level detail raises perceived loudness and playback translation, (2) a specific flavor (tape) can be reached for specifically to evoke an era's tone, (3) running the *entire* mix through one shared saturation stage sums every element through the same nonlinear process, which is the literal mechanism behind saturation's "glue" reputation, not a metaphor.
+    - Does three separate jobs:
+      - Shrinking dynamic range and adding low-level detail raises perceived loudness and playback translation.
+      - A specific flavour (tape) can evoke an era's tone.
+      - Running the *entire* mix through one shared saturation stage sums every element through the same nonlinear process: the literal mechanism behind saturation's "glue" reputation, not a metaphor.
   - → [[Master Chain]], [[Oxford Inflator]] — Sage Audio, [What is Saturation for Mixing and Mastering?](https://www.youtube.com/watch?v=KkzZbDg73Zg)
 - **Pick the saturation color for the character you want, keep it subtle, and oversample.**
   - Tape, tube, and transistor saturation each carry a different harmonic flavor ("extra clarity" is the common framing) — pick based on the source and the target character rather than a default.
   - At a mastering stage especially, drive it **subtly** (overdone saturation here reads as unpleasant distortion, not glue) and, if the plugin offers it, run **2x or more oversampling** so the added harmonics don't alias.
   - → [[Master Chain]] — Sage Audio, [How to Setup Your Mastering Chain](https://www.youtube.com/watch?v=Y-5B4kOXUoM)
 - **A saturator's harmonic generation reshapes frequency response far more drastically than a compressor's — verify it on an analyzer, not just by ear.**
-  - Running a plain sine wave through a saturator (demoed: Softube Saturation Knob) generates a dense stack of additional harmonic content
+  - Running a plain sine wave through a saturator (demoed: Softube Saturation Knob) generates a dense stack of additional harmonic content.
   - Measuring the processed signal on a spectrum analyzer shows exactly how far that shifts the frequency balance versus the dry tone.
   - General takeaway: it doesn't matter whether a frequency-response change comes from an EQ or from another processor type entirely — the shift happens either way, worth accounting for regardless of which device caused it.
   - Owned equivalent: [[Saturator]]'s own Color pre-EQ interacts with the same effect.
   - → [[Saturator]], [[EQ]] — Sage Audio, [EQ Masterclass](https://www.youtube.com/watch?v=iPBnL6mx9c0)
 - **Split parallel saturation by TARGET ELEMENT, not just by generic low/high band — low section on the kick's fundamental, high section on vocal presence.**
-  - A more specific variant of the PSP mid/side split entries below: run a parallel valve/tube saturator (PSP per captions, exact model unclear) alongside an upward processor ([[Oxford Inflator]])
+  - A more specific variant of the PSP mid/side split entries below: run a parallel valve/tube saturator (PSP per captions, exact model unclear) alongside an upward processor ([[Oxford Inflator]]).
   - The saturator's low section tuned to the kick's fundamental specifically, the high section tuned to vocal presence specifically, both by ear rather than a fixed crossover.
   - Paired with the Inflator doing overall density, the saturator's targeted split makes the kick and vocal specifically read more prominent while the Inflator makes the whole mix read fuller.
   - → [[Oxford Inflator]], [[Master Chain]], [[Plugin Wishlist]] — Sage Audio, [How to Master a Song Start to Finish](https://www.youtube.com/watch?v=aUygMNRx2yE)
 - **Pick a saturator by where its harmonics land, when the goal is loudness: mids/highs emphasis, subtle on the lows.**
-  - Saturation's harmonics concentrate in specific frequency ranges depending on the unit
+  - Saturation's harmonics concentrate in specific frequency ranges depending on the unit.
   - For a loud master, the target is a saturator whose harmonic emphasis sits in the mids/highs (the same range a perceived-loudness EQ boost targets, see [[Masking and Carving]]) rather than piling extra harmonic content into the low end, which just adds mud without helping loudness.
   - Demoed on a **PSP saturator** (unowned, exact model unclear from captions — distinct from the already-wishlisted PSP Vintage Warmer 2's knee function, see [[Plugin Wishlist]]), which makes it easier to emphasize saturation on higher frequency ranges specifically.
   - **Always enable oversampling, and the smoothing function if the unit has one, to avoid aliasing** — the same aliasing-avoidance discipline this note's other oversampling-aware saturation entries already carry.
@@ -375,53 +398,57 @@ Generating harmonics that make a sound bigger, warmer, or nastier — and, acros
   - The setup plus the harmonics generated becomes a stereo-imaging tool, not just coloration.
   - → [[Saturn 2]], [[Roar]], [[Stereo Tool]], [[Width and Stereo]] — Sage Audio, [Mid Side Masterclass](https://www.youtube.com/watch?v=SHxih1xc5yM)
 - **Saturation, upward processing, and limiting are three mechanically distinct tools, not overlapping ones — the reasoning behind reaching for all three in a mastering chain instead of one.**
-  - Saturation reshapes the waveform's peaks
-  - a limiter ideally retains peak shape entirely and uses clean gain to attenuate
+  - Saturation reshapes the waveform's peaks.
+  - A limiter ideally retains peak shape entirely and uses clean gain to attenuate.
   - **upward processing reshapes the wave from its quietest points up**, which preserves timbre and transient impact while still adding loudness/density.
   - Every upward processor "shapes a little differently" and introduces unique harmonics — named as three different-flavored options for the same slot: [[Oxford Inflator]] (owned), PSP Vintage Warmer 2's knee function, and the Weiss MM-1 Maximizer (Softube) — the latter two not owned, see [[Plugin Wishlist]].
   - Placed in chain order after RMS/peak compression, before the final tone EQ + limiter — bringing up quiet detail there is what lets the limiter stay light (max ~3 dB) at the very end.
   - → [[Oxford Inflator]], [[Limiting]], [[Master Chain]] — Sage Audio, [The Only Music Mastering Video You'll Ever Need](https://www.youtube.com/watch?v=M88T8jFL2uU)
 - **Waveshaping is the mechanism behind saturation's harmonics — reshaping a waveform's oscillation literally generates new, higher-frequency content, which is the point here (unlike a compressor, where it's usually an artifact to avoid).**
-  - Any change to a waveform's shape isn't pure attenuation/removal
+  - Any change to a waveform's shape isn't pure attenuation/removal.
   - The altered portion — occupying less time than the original oscillation — reads as new, higher-frequency harmonic content layered on top, most audible on low frequencies with long oscillation periods.
   - Saturators are designed to gradually saturate rather than sheer, and clippers square the waveform's peak by design — waveshaping (and the harmonics it generates) is the effect they're built to produce, which is why lookahead/oversampling (the compressor fix) doesn't apply here.
   - → [[SUB Slot]], [[BASS Slot]], [[Compression]], [[Clipping and Loudness]] — Sage Audio, [All Processing is Connected - Crucial Knowledge for Pro Mixes & Masters](https://www.youtube.com/watch?v=XV-0rdUrgHs)
 - **Asymmetrical saturation generates a 2nd-order harmonic that amplifies the low-mids on bass-register material.**
-  - A 2nd-order harmonic sits an octave above the fundamental, so on a bass-heavy source, asymmetrical saturation's 2nd harmonic lands in and lifts the low-mid range as a byproduct
+  - A 2nd-order harmonic sits an octave above the fundamental, so on a bass-heavy source, asymmetrical saturation's 2nd harmonic lands in and lifts the low-mid range as a byproduct.
   - Compensate for any overall gain change and A/B specifically for the frequency-response shift, not just perceived loudness.
   - → [[BASS Slot]], [[BED Slot]] — Sage Audio, [All Processing is Connected - Crucial Knowledge for Pro Mixes & Masters](https://www.youtube.com/watch?v=XV-0rdUrgHs)
 - **Saturation is literally clipping the tops off transients — the clip shape it chooses IS the character of the distortion.**
   - A useful mental model for what saturation actually does mechanically, distinct from EQ or compression.
   - **Stack two different saturation types (tape + tube) rather than one pushed harder** — different algorithms clip differently, so combining flavors shapes character more precisely than maxing a single one.
-  - **Calibration method:** crank the saturation well past the intended amount to clearly hear what it's doing in isolation (a drum bus pushed hard reads as "techno rave"), then pull back until bypassed-vs-engaged is barely audible as a difference
+  - **Calibration method:** crank the saturation well past the intended amount to clearly hear what it's doing in isolation (a drum bus pushed hard reads as "techno rave"), then pull back until bypassed-vs-engaged is barely audible as a difference.
   - The goal on a subtle pass is a bypassed/engaged A-B that's nearly identical except for a small textural squelch, with overall levels roughly unchanged.
   - → [[Referencing and Translation]], [[Gain Staging]] — Disclosure, [Loudness The SMART Way](https://www.youtube.com/watch?v=xfqCnOYjRNY)
 - **Distortion on a bass/low element often generates NEW unwanted low-frequency content — plan on an EQ cleanup pass after it, not just before it**
-  - Driving distortion doesn't only add harmonics upward
+  - Driving distortion doesn't only add harmonics upward.
   - It can also introduce extra low-end mud below what the source originally had, so a low cut/shelf pass after the distortion stage is often needed even when the pre-distortion tone was already checked.
   - → [[EQ]], [[Synthwave]] — Max Konyi, [Synthwave in Studio One with Stock Instruments | Weekly Challenge #9](https://www.youtube.com/watch?v=IA61_2JAd84)
 - **Crank distortion, not EQ, to generate missing harmonics on a thin sub**
   - When a sub-bass element sounds thin/harmonically empty, driving distortion harder directly manufactures the missing overtone content, rather than boosting an EQ band that has nothing there to boost.
   - → [[Bass Design]], [[EDM Subgenres]] (Dubstep) — Max Konyi, [How to Make Dubstep in Studio One with Stock Instruments | Weekly Challenge #10](https://www.youtube.com/watch?v=sD3mE-siI5M)
 - **Distort a plain sine wave until it stops being one, as the seed for a full sound-design chain**
-  - Start a dubstep bass from a bare sine oscillator and drive it through distortion immediately
+  - Start a dubstep bass from a bare sine oscillator and drive it through distortion immediately.
   - The oscillator choice barely matters afterward since the distortion (then multiband, EQ, resampling) does the actual tone-shaping — "chain stuff together over and over" as the method rather than one device doing the whole job.
   - → [[Multiband Dynamics]], [[EDM Subgenres]] (Dubstep) — Max Konyi, [How to Make Dubstep in Studio One with Stock Instruments | Weekly Challenge #10](https://www.youtube.com/watch?v=sD3mE-siI5M)
 - **Distort + filter a clean instrument sample into a crushed background texture layer, not a lead**
-  - a clean piano sample pushed through heavy distortion and filtering becomes a low-key "doohickey" texture under the main parts
+  - A clean piano sample pushed through heavy distortion and filtering becomes a low-key "doohickey" texture under the main parts.
   - The same move works on any clean melodic sample when the goal is grit/interest rather than a musical part.
   - → [[Sound Selection Guide]] — Max Konyi, [How I Make Chill-Hop in Studio One](https://www.youtube.com/watch?v=C9hcFfEOLhI)
 - **A 4-stage "aging" texture stack: Erosion (Wide Noise) → Redux (bit-crush) → Overdrive (light) → Vinyl Distortion (crackle)**
-  - To take a clean, sterile-sounding synth pad and give it grit/character/age in one pass: [[Erosion]] in its **Wide Noise** mode turned up for a noisy texture layer, [[Redux]] to reduce bit depth for lo-fi crunch, a light touch of [[Overdrive]] for drive/character (subtle — the goal is character, not distortion), and finally [[Vinyl Distortion]]'s Crackle for an aged, worn-in top layer.
+  - To give a clean, sterile synth pad grit, character and age in one pass:
+    - [[Erosion]] in **Wide Noise** mode, turned up for a noisy texture layer.
+    - [[Redux]] to reduce bit depth for lo-fi crunch.
+    - A light touch of [[Overdrive]] for drive and character (subtle; the goal is character, not distortion).
+    - [[Vinyl Distortion]]'s Crackle last, for an aged, worn-in top layer.
   - Each stage adds a distinct flavor of "wear" rather than one device doing all the work.
   - → [[Erosion]], [[Redux]], [[Overdrive]], [[Vinyl Distortion]] — You Suck at Producing, [Adding Texture to Sounds](https://www.youtube.com/watch?v=fBjSAwzxefA)
 - **"Dial-up/Limewire" digital-nostalgia crush — a dedicated plugin (Digitalis) or a stack of stock bitcrush/downsample effects as the free equivalent**
-  - Pushing a sound through a heavy downsample/bitcrush-type process for an exaggerated "downloading over a bad connection" early-2000s digital-nostalgia character
+  - Pushing a sound through a heavy downsample/bitcrush-type process for an exaggerated "downloading over a bad connection" early-2000s digital-nostalgia character.
   - The video calls out a paid plugin (Digitalis) for this specifically but notes stock Ableton effects stacked together (bit-depth/rate reduction + a touch of distortion) get a comparable result without buying it.
   - Owned tools for the free-alternative stack: [[Redux]], [[Erosion]].
   - → [[Plugin Wishlist]] — You Suck at Producing, [5 Ways To Make Any Genre Sound 'Hyper'](https://www.youtube.com/watch?v=MFCiyKwWjeQ)
 - **The stock distortion menu as a hard↔soft decision tree, not a pick-a-favorite list**
-  - a beginner-level tour through Ableton's built-in distortion options, each landing at a different point on the hard-clip↔soft-clip spectrum: [[Utility]]'s Gain knob pushed hot is the crudest hard clip (shears a sine into a square wave — same result as swapping an oscillator to a square wave at the source)
+  - A beginner-level tour through Ableton's built-in distortion options, each landing at a different point on the hard-clip↔soft-clip spectrum: [[Utility]]'s Gain knob pushed hot is the crudest hard clip (shears a sine into a square wave — same result as swapping an oscillator to a square wave at the source).
   - [[Saturator]]'s Soft Clip curve rounds the same waveform instead of shearing it, while its Digital Clip curve goes back to hard-clip territory, with Drive sliding between the two
   - [[Overdrive]] adds a built-in notch/resonant filter for extra crunch
   - [[Pedal]] (guitar-stompbox emulation) exposes separate bass/mid/treble drive bands plus a Fuzz mode for heavier, bass-emphasized distortion
@@ -436,17 +463,17 @@ Generating harmonics that make a sound bigger, warmer, or nastier — and, acros
   - The surprise result undercutting the assumption that tape *is* "warmth": the traits people credit to tape mostly get decided during mixing, before tape ever enters — track-count discipline, broad-stroke by-ear EQ, and early commitment.
   - Tape is real and does add something, but the workflow/mindset shift it forces does more perceptual work than its sonic fingerprint alone.
   - See [[Committing and Printing]] for the full technique.
-  - — Zach Scholz, [Why 70's Records Sound so Warm (How to Get That Character)](https://www.youtube.com/watch?v=s6eGa5NOTYg)
+  - *Source:* Zach Scholz, [Why 70's Records Sound so Warm (How to Get That Character)](https://www.youtube.com/watch?v=s6eGa5NOTYg)
 - **7 non-obvious things real tape does beyond "warmth": bus glue, preamp/transformer color (including deliberate wrong-input fuzz), physical delay (record/playback head gap), tape flanging (drift between a tape pass and the original), sampling off tape's own output, deliberate clipping that reads differently from digital clipping, and the forced-commitment workflow effect**
   - The last one is called out as the biggest one; see [[Sony TC-630]] for the full per-technique breakdown.
   - → [[TEXTURE Slot]], [[TRANSIENT Slot]] — Zach Scholz, [7 Things Tape Does That Plugins Can't](https://www.youtube.com/watch?v=UCN09lA7TW0)
 - **Recreating a specific era's tape character entirely with plugins, no hardware, using tape's three real ingredients as the checklist: subtle saturation, subtle compression, top-end rolloff**
-  - Chased per-instrument with small chains (wow/flutter+saturation → EQ → a tape-compression plugin) rather than one blanket bus effect
+  - Chased per-instrument with small chains (wow/flutter+saturation → EQ → a tape-compression plugin) rather than one blanket bus effect.
   - Owned matches: [[Ozone 9 Vintage Tape]] for the drive/tone half, [[Kramer Tape]]'s Lowpass for the explicit rolloff half.
   - Self-reported finding: "I didn't really find myself processing anything that much" — intentional, minimal moves got surprisingly close to the era without real tape.
   - → [[Ghz Wow Control 3]], [[Cassette]] — Zach Scholz, [I Tried Recreating 1970s Tape Sound… Without Tape](https://www.youtube.com/watch?v=Ma276-aF5lg)
 - **Deliberately "wonky" pre-saturation EQ exists to provoke a bigger reaction out of the saturation stage that follows it**
-  - a broad mid scoop plus a low-shelf and high-shelf boost sounds thin and odd soloed, on purpose, specifically because it's "strategic": pushing more low end into a saturation stage deliberately makes that stage react harder/distort more.
+  - A broad mid scoop plus a low-shelf and high-shelf boost sounds thin and odd soloed, on purpose, specifically because it's "strategic": pushing more low end into a saturation stage deliberately makes that stage react harder/distort more.
   - The general lesson (shape the input to provoke the effect, not just to sound good dry) transfers to any saturator.
   - → [[BED Slot]], [[MIDS Slot]], [[AIR Slot]] — Zach Scholz, [Recording Vintage Acoustic Guitar Tones](https://www.youtube.com/watch?v=CQuuXtnyZy8)
 - **An in-the-box tape-saturation plugin stage and a later physical tape print are two separate, non-redundant stages, not belt-and-suspenders overkill**
@@ -461,33 +488,33 @@ Generating harmonics that make a sound bigger, warmer, or nastier — and, acros
   - Same logic applied to a kick boosted at ~60 Hz until it clipped for a deliberately weird low end.
   - → [[TRANSIENT Slot]], [[SUB Slot]] — Zach Scholz, [Recording Old School "Hip-Hop" Drum Tones](https://www.youtube.com/watch?v=R14N3T5AikU)
 - **Bus multiple related tracks to a saturation/tape stage together, not just single tracks, for glue**
-  - Sending several tracks (e.g. a small group of guitar parts) to a shared saturation/tape stage at once and consolidating them gets the harmonic interaction to do bus-glue duty, the same "everything runs through the same wires" summing idea already documented above (Disclosure's Watch Your Step bullet)
+  - Sending several tracks (e.g. a small group of guitar parts) to a shared saturation/tape stage at once and consolidating them gets the harmonic interaction to do bus-glue duty, the same "everything runs through the same wires" summing idea already documented above (Disclosure's Watch Your Step bullet).
   - Here demonstrated via a literal hardware tape bus instead of a plugin.
   - → [[Kramer Tape]], [[Sony TC-630]] — Zach Scholz, [Using Analog Tape to Glue a Mix Together](https://www.youtube.com/watch?v=Xk0LYE7HGAI)
 - **A multi-stage saturator meant for bus points, not just single tracks — "a bus of buses"**
   - Ableton's [[Roar]] routes two saturation stages serially, in parallel, multiband, mid/side, or through a self-oscillating feedback loop; treat it like a drum bus feeding a further drum bus rather than reserving it for one-track coloring.
   - → [[Roar]], [[Compression Staging]] — dnksaus, [Live 12 has more features than you think...](https://www.youtube.com/watch?v=TwkIhzIqho8)
 - **Saturate the drum GROUP, not just hits**
-  - Kick+snare+hats into one group with tape-style saturation so the kick pushes distortion through everything ("your hi-hat ducks a bit — a bit more life"): [[Radiator]] (noise off, dial input/mix), UAD Ampex, [[Kramer Tape]]/J37
+  - Kick+snare+hats into one group with tape-style saturation so the kick pushes distortion through everything ("your hi-hat ducks a bit — a bit more life"): [[Radiator]] (noise off, dial input/mix), UAD Ampex, [[Kramer Tape]]/J37.
   - Ableton Drum Buss works but is "a bit heavy-handed"
-  - — Lophiile, [Make Your Drums Slap](https://www.youtube.com/watch?v=v4ZhwlhF5yE)
+  - *Source:* Lophiile, [Make Your Drums Slap](https://www.youtube.com/watch?v=v4ZhwlhF5yE)
 - **Saturate drums INSTEAD of limiting/compressing them** — his drum-control doctrine: master and bass/keys get limiters, drums get saturation/distortion for loudness and glue — Lophiile, [All About Basslines stream](https://www.youtube.com/watch?v=Tnruvmw_OWc)
 - **Soft snare rescue = saturation first**
-  - a weak snare sample saturated "already sounds amazing," then EQ out the papery top; also his shorts-length doctrine: don't sample-search forever — saturate and pitch a close-enough drum to fit
-  - — Lophiile, [All About Basslines stream](https://www.youtube.com/watch?v=Tnruvmw_OWc) & [drum mixing short](https://www.youtube.com/shorts/d4LB06VC1G8)
+  - A weak snare sample saturated "already sounds amazing," then EQ out the papery top; also his shorts-length doctrine: don't sample-search forever — saturate and pitch a close-enough drum to fit.
+  - *Source:* Lophiile, [All About Basslines stream](https://www.youtube.com/watch?v=Tnruvmw_OWc) & [drum mixing short](https://www.youtube.com/shorts/d4LB06VC1G8)
 - **Dirty a clean plugin-synth with [[Decapitator]] on the way *in**
   - * — a soft-synth ([[Poly6]]) run in hot to make it "a bit worse, a bit real," because it wasn't tracked through a desk.
   - Also: push Decapitator **Punish** hard on a vocal bus for the harmonics, then blend it *down* in the mix.
   - → [[Poly6]] — Disclosure, [Douha (Mali Mali)](https://youtu.be/gCfU5Cq9WU4)
 - **"Megaphone/gramophone" lo-fi vocal — start at the *mic*, not the plugin.**
   - Track the vocal through the *worst mic in the building* (a **Shure 520DX "Green Bullet" harmonica mic**: no low-mids, no harsh super-highs, built-in gain), right in front of the speakers so the kick bleeds in.
-  - Then: cut rumble → hard comp → lots of overdrive → de-ess → **[[Decapitator]]** leading → extra crackle → more comp → brutal EQ (**boost ~1 kHz = "little old radio"**, lift the distorted crackle)
+  - Then: cut rumble → hard comp → lots of overdrive → de-ess → **[[Decapitator]]** leading → extra crackle → more comp → brutal EQ (**boost ~1 kHz = "little old radio"**, lift the distorted crackle).
   - → [[Oxford Inflator]] driven → de-ess + [[Soothe2]] (so it's not painful) → delay/reverb → bit-crush. The breaking-up plosive P's *are* the character. → [[Sound Selection Guide]] — Disclosure, [Watch Your Step](https://youtu.be/5l2j2U9585c)
 - **Pre-grit a clean vocal toward a distorted section**
   - Push a distortion (CamelPhat-style) hard but at ~20% mix on the main vocal bus so a little lo-fi radio grit sits under the clean verses, easing the ear into a fully-crushed post-chorus (a "halfway house," not clean→destroyed with nothing between).
   - → [[Automation]] — Disclosure, [Watch Your Step](https://youtu.be/5l2j2U9585c)
 - **Saturate/compress *groups* together to recreate analog interaction**
-  - a DAW loses the "everything runs through the same wires/transistors" summing you get from tape/a desk; even a barely-moving [[Saturn 2|Saturn]] (clean-tube) across a pad/bass/drum bus matters because it *sums and interacts* the parts.
+  - A DAW loses the "everything runs through the same wires/transistors" summing you get from tape/a desk; even a barely-moving [[Saturn 2|Saturn]] (clean-tube) across a pad/bass/drum bus matters because it *sums and interacts* the parts.
   - Bus processing is the final 10%, though — bad sounds can't be saved by it.
   - → [[Compression Staging]] — Disclosure, [Watch Your Step](https://youtu.be/5l2j2U9585c)
 - **Bedroom MPC/Akai saturation across the whole loop for UK-garage lo-fi**
@@ -495,22 +522,22 @@ Generating harmonics that make a sound bigger, warmer, or nastier — and, acros
   - → [[TEXTURE Slot]], [[House - EDM]] — Disclosure, [Writing U.K. Garage in the Studio!](https://youtu.be/OJ9d8AR8bBg)
 - **MS-20 → 303 acid: drive the resonant *peak* into distortion**
   - *(settings)* — hot resonant filter (~+20 dB) sweeping, fed **hard** into [[Decapitator]] so the resonance peak drives the distortion (not the whole signal); reverb/delay/pan + a little [[Soothe2]] to tame.
-  - Works on any synth with an aggressive resonant filter
-  - — Disclosure, [Deeper (with Leon Thomas)](https://youtu.be/SM0FZ58ckVw)
+  - Works on any synth with an aggressive resonant filter.
+  - *Source:* Disclosure, [Deeper (with Leon Thomas)](https://youtu.be/SM0FZ58ckVw)
 - **[[Decapitator]] "Punish" mode as an effect, not a whisper.**
   - Feed a synth or a rap vocal through Punish (drive up near 9–10) to animate it — sounds like you're riding the synth when you're just driving it.
-  - Reserve 10/10 for a single hero moment (the final "no cap")
-  - — Disclosure, [NO CAP](https://youtu.be/kz5dmb3QdI8), [Waterfall](https://youtu.be/sL5CG444qwQ) & [You've Got To Let Go](https://youtu.be/1iRPvK1gaOI)
+  - Reserve 10/10 for a single hero moment (the final "no cap").
+  - *Source:* Disclosure, [NO CAP](https://youtu.be/kz5dmb3QdI8), [Waterfall](https://youtu.be/sL5CG444qwQ) & [You've Got To Let Go](https://youtu.be/1iRPvK1gaOI)
 - **Stack many gentle saturation stages across a bus, not one big one.**
-  - A drum bus with tape + tube + a third saturator, each adding ~10% harmonics across the *whole* bus (not one drum), reads louder and fuller while the meter reads *lower* (6.9 vs 8)
-  - — Disclosure, [Waterfall](https://youtu.be/sL5CG444qwQ)
+  - A drum bus with tape + tube + a third saturator, each adding ~10% harmonics across the *whole* bus (not one drum), reads louder and fuller while the meter reads *lower* (6.9 vs 8).
+  - *Source:* Disclosure, [Waterfall](https://youtu.be/sL5CG444qwQ)
 - **Saturation is a whole-mix loudness strategy.** Get enough saturation across the mix already, then clip — the clip *is* saturation. Don't tape-sat the master anymore; put tape on drums and bass and get precise with it — Disclosure, [NO CAP](https://youtu.be/kz5dmb3QdI8)
 - **Drive a filter/resonance until it distorts** for raspy analog character (Korg MS-20 style, Daft Punk) — then layer the raspy synth against a smooth one and morph between them — Disclosure, [NO CAP](https://youtu.be/kz5dmb3QdI8)
 - **"Bass-amp fizz" on the top of a bass** — overdrive + a tube saturator adds the high fizz a real bass amp gives; you only notice it when it's gone — Disclosure, [Waterfall](https://youtu.be/sL5CG444qwQ)
 - **[[Oxford Inflator]] for up-front loudness/richness**
   - Subtle on individual vocals and buses, and on the master; it boosts gain a touch (balance that out to hear what it's really doing).
-  - Adds a "go time" presence
-  - — Disclosure, [You've Got To Let Go](https://youtu.be/1iRPvK1gaOI), [Waterfall](https://youtu.be/sL5CG444qwQ) & [Looking For Love](https://youtu.be/NlJt0pCptGk)
+  - Adds a "go time" presence.
+  - *Source:* Disclosure, [You've Got To Let Go](https://youtu.be/1iRPvK1gaOI), [Waterfall](https://youtu.be/sL5CG444qwQ) & [Looking For Love](https://youtu.be/NlJt0pCptGk)
 - **Even vs odd harmonics:** even-harmonic saturation reads smoother/"tube," odd-harmonic reads more aggressive — pick by how nasty you want it (tape vs tube vs fuzz) — Disclosure, [Looking For Love](https://youtu.be/NlJt0pCptGk)
 - **A character EQ/preamp (Pultec-style) adds vibe at zero** — even with the knobs flat it colors and saturates; use it just to pull lows and it still adds harmonic character — Disclosure, [You've Got To Let Go](https://youtu.be/1iRPvK1gaOI)
 - **Bit-crush/sampler grunge for a 2000s-house buzz** — run parts through bit-crushers ([[Decimort 2]] style) for the "everything went through a sampler" texture — Disclosure, [Looking For Love](https://youtu.be/NlJt0pCptGk)

@@ -32,7 +32,9 @@ A full-mix workflow overview from Sage Audio — mostly a sequencing/ordering le
   - (7) Room + ambient reverb sends off the buses, timed to BPM.
   - (8) Rebalance levels — every effect added likely shifted perceived level, so revisit the mix (bus faders make group-level adjustments easy).
   - (9) Automate effect parameters for movement/creativity (wet/dry sweeps, EQ sweeps, dramatic reverb-length changes) as a final creative pass. → [[Session Templates]]
-- **Avoid over-relying on the solo button when setting initial levels — how something sounds alone is not how it sounds in context, because of phase relationships between simultaneously-playing signals.** Use faders to get a rough balance instead of soloing each track to judge it individually; the fader-based balance will still need revision later, but it starts from an in-context judgment rather than an isolated one. → [[Session Templates]]
+- **Avoid over-relying on the solo button when setting initial levels — how something sounds alone is not how it sounds in context, because of phase relationships between simultaneously-playing signals.** Use faders to get a rough balance instead of soloing each track to judge it individually
+  - The fader-based balance will still need revision later, but it starts from an in-context judgment rather than an isolated one.
+  - → [[Session Templates]]
 - **Two distinct reverb sends off the instrument buses — room and ambient — each timed to BPM via the standard formula.**
   - Room reverb emulates a specific physical space (studio/practice room); ambient reverb emulates a more generalized, undefined space.
   - Worked example: `60,000 / BPM` gives one quarter note = 500 ms at the session's tempo, so room reverb decay was set to 500 ms (one quarter note) and ambient reverb to 1 second (two quarter notes) — both bus-level sends, individual tracks (e.g. vocal) can still get additional dedicated reverb on top if needed. → [[Reverb]]

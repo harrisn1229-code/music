@@ -57,13 +57,13 @@ Six interchangeable endings, each swapped in for the base's final bar:
 ## Applying it in Nate's lanes (hip-hop, trap, EDM)
 
 - **Hip-hop/boom-bap:**
-  - Keep the base close to [[Genre Drum Patterns]]'s boom-bap skeleton (kick syncopated off beat 1, snare on 2 and 4) and build 3–4 endings that range from a bare pickup (like Ending 4 above) to a busy kick run (like Ending 6)
+  - Keep the base close to [[Genre Drum Patterns]]'s boom-bap skeleton (kick syncopated off beat 1, snare on 2 and 4) and build 3–4 endings that range from a bare pickup (like Ending 4 above) to a busy kick run (like Ending 6).
   - Cycle through them by section energy rather than randomly, so the busiest ending is reserved for the pre-hook, not the verse.
 - **Trap:**
   - The base bar can stay simple since the hi-hats are already carrying the density (see [[Genre Drum Patterns]]'s trap hi-hat roll section) — let the endings do the 808/kick syncopation work that would otherwise get hand-written as a one-off fill every 4 or 8 bars.
   - A trap ending built from a run like Hybrid Break Ending 6 (busy kick into the "and" of 3) works well right before a half-time backbeat lands on beat 3.
 - **EDM:**
-  - Endings function as the pre-drop or pre-build punctuation
+  - Endings function as the pre-drop or pre-build punctuation.
   - Swap in the busiest ending (6, or 7-B) exactly where a build resolves into a drop, and keep every other bar on the plain base so the drop-ending contrast actually reads as a lift rather than getting buried in constant variation.
 
 - In all three lanes, the discipline that makes this work is **treating the endings as a small, curated set you reuse across songs** — not writing a new one-off fill per project.

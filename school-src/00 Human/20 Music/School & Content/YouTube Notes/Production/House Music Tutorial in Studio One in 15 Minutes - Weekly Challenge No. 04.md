@@ -20,7 +20,8 @@ briefed: backlog
 ## Synopsis
 
 - Weekly Challenge #4: minimal house at 128 BPM, "mix as I go," speed-built in **Studio One** (a different DAW than Nate's Ableton Live — techniques below are DAW-agnostic).
-  - This is the most mix-craft-dense of the four videos in this batch — Max narrates concrete engineering decisions in real time: a velocity-discipline habit (always start maxed, only ever reduce), stereo-informed clap/snare layering, attack-vs-body kick compression for punch, 16th-note vs 8th-note swing, drum-bus glue compression rationale, a bass philosophy split between "childish simple" and "syncopated funky" house baselines, heavy sidechaining, a chord-extensions-vs-triads aggression tradeoff, a 4-bar "state then tail" phrase structure, percussion routed through a serial small→large reverb chain (echoing the tiered-reverb-for-realism logic already documented from the jazz-fusion breakdown), and an organ-derived synth-pad tone built by stripping harmonics from an organ patch.
+  - This is the most mix-craft-dense of the four videos in this batch
+    - Max narrates concrete engineering decisions in real time: a velocity-discipline habit (always start maxed, only ever reduce), stereo-informed clap/snare layering, attack-vs-body kick compression for punch, 16th-note vs 8th-note swing, drum-bus glue compression rationale, a bass philosophy split between "childish simple" and "syncopated funky" house baselines, heavy sidechaining, a chord-extensions-vs-triads aggression tradeoff, a 4-bar "state then tail" phrase structure, percussion routed through a serial small→large reverb chain (echoing the tiered-reverb-for-realism logic already documented from the jazz-fusion breakdown), and an organ-derived synth-pad tone built by stripping harmonics from an organ patch.
 
 ## Techniques
 
@@ -48,8 +49,12 @@ briefed: backlog
 - **A short vocal/synth phrase "dup and loop"-ed as a rhythmic hook element** — duplicate and loop a short recorded phrase directly into the arrangement as a repeating hook/texture, the same quick-and-dirty technique used for buildup material elsewhere in this channel's videos.
 
 **Harmony**
-- **Writing chord voicings by ear on paper without listening first is explicitly flagged as a bad idea** — tried live as a self-aware anti-pattern ("the worst thing... I would not recommend anybody does this"); the result was initially unusable ("garbage") until the voicings were simplified back down to straight triads — a cautionary data point that composing harmony fully blind, even for an experienced writer, doesn't reliably work.
-- **Advanced slash-chord voicings over a non-root bass note** — worked examples: an E triad over an F bass note, a major7♯5 voiced over a different chord tone (not the root), and an F♯13(♯11)-type extended dominant — a non-root bass note doesn't have to be a simple inversion; it can support a genuinely different chord quality above it for a more "sophisticated" house harmonic color. → [[Chord Voicings]]
+- **Writing chord voicings by ear on paper without listening first is explicitly flagged as a bad idea** — tried live as a self-aware anti-pattern ("the worst thing... I would not recommend anybody does this")
+  - The result was initially unusable ("garbage") until the voicings were simplified back down to straight triads
+  - A cautionary data point that composing harmony fully blind, even for an experienced writer, doesn't reliably work.
+- **Advanced slash-chord voicings over a non-root bass note** — worked examples: an E triad over an F bass note, a major7♯5 voiced over a different chord tone (not the root), and an F♯13(♯11)-type extended dominant — a non-root bass note doesn't have to be a simple inversion
+  - It can support a genuinely different chord quality above it for a more "sophisticated" house harmonic color.
+  - → [[Chord Voicings]]
 - **Repeat a chord hit ("this chord should hit twice") and revoice it on the second hit** rather than sustaining or repeating identically — a small voice-leading move that keeps a static harmonic moment from feeling flat.
 
 ## Sound/tone selection

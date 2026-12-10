@@ -39,7 +39,8 @@ briefed: backlog
   - Worked example 2: blues in F#, root = **F#, 4th fret D string** → IV = down a string, down two frets → V = up two frets from there (same shape, different key; explicitly called out that a sharp in the key name doesn't make it harder).
   - **These two worked low-shape examples are the first time exact frets for this shape land anywhere in the vault** — see the update to [[Blues Bass Survival Shapes and Vocabulary Ladder]] below, which had flagged the low shape's fretting as "not given on camera" in the newer video.
 - **[~4:30–6:15] Building a real bassline on top of the shape (worked in E).**
-  - Two demonstrated approaches: (1) **survival mode** — just plug away on the I with quarter notes (or any rhythm), and use the shape purely to know *which string* to jump to when the chord changes to IV or V; (2) **decorated mode** — keep the I/IV/V notes as fixed anchor points at the same shape positions, and "add stuff around the shape" (fills, rhythm, passing notes) between and around them rather than replacing them.
+  - Two demonstrated approaches: (1) **survival mode** — just plug away on the I with quarter notes (or any rhythm), and use the shape purely to know *which string* to jump to when the chord changes to IV or V
+    - (2) **decorated mode** — keep the I/IV/V notes as fixed anchor points at the same shape positions, and "add stuff around the shape" (fills, rhythm, passing notes) between and around them rather than replacing them.
   - Framed as the natural next step once the shape itself is automatic — the shape is scaffolding, not the whole part.
 - **[~6:15–8:00] Theory: why the high shape works (optional but recommended).**
   - Demonstrated in D: walk the D major scale on camera, count to the 4th scale degree (G) — it lands on the exact same fret, one string up from D, matching the high shape's IV.
@@ -53,10 +54,13 @@ briefed: backlog
   - Structure: 12 bars, grouped into **three chunks of four bars each**, that repeat over and over through a song.
 - **[~9:15–10:30] "Jump, Jive and Wail" (Louis Prima, Brian Setzer version) — counted through the three 4-bar chunks live**, across a verse, a repeated chorus, and a solo, to make the "three groups of four" structure concrete and audible rather than abstract.
 - **[~10:30–11:15] Why the chord progression matters — an audible A/B demonstration.**
-  - Plays the same song's vocal melody over **no chord progression at all** (comedically "stuck" — "why is this still happening?"), then over the **real** chord progression, to make the point stick: *"a chord progression gives us some destinations to travel to"* — the changes are what make a song feel like it's going somewhere instead of sitting on one note.
+  - Plays the same song's vocal melody over **no chord progression at all** (comedically "stuck" — "why is this still happening?"), then over the **real** chord progression, to make the point stick: *"a chord progression gives us some destinations to travel to"*
+    - The changes are what make a song feel like it's going somewhere instead of sitting on one note.
   - A good, reusable teaching device for explaining harmonic movement to a total beginner without any Roman-numeral vocabulary yet.
 - **[~11:15–12:00] The 12-bar I/IV/V map, with the turnaround variation named.**
-  - `I I I I / IV IV I I / V IV I [I or V]` — bars 1–4 stay on I; bars 5–6 go to IV, bars 7–8 back to I; the final four bars (**"the turn around"**) go V, IV, I, and then **either stay on I or go back to V for the closing bar** — called "a really common variation on the form."
+  - `I I I I / IV IV I I / V IV I [I or V]` — bars 1–4 stay on I
+    - Bars 5–6 go to IV, bars 7–8 back to I
+    - The final four bars (**"the turn around"**) go V, IV, I, and then **either stay on I or go back to V for the closing bar** — called "a really common variation on the form."
   - Flags that real songs have slight variations on this skeleton, but this is "a good starting point."
 - **[~12:00–12:30] "Good Golly, Miss Molly" — same form, same progression, counted through live** as a second confirming example of the exact same I/IV/V map (including landing the turnaround on I here, one of the two named variations).
 - **[~12:30–13:30] Play-along 1 — "Killing Floor" (Howlin' Wolf), 12-bar blues in A, high shape.**
@@ -71,7 +75,8 @@ briefed: backlog
 
 ## Routed to
 
-- [[Blues Bass Survival Shapes and Vocabulary Ladder]] — this is the origin video for the note's Level 1 shapes; added the exact low-shape fretting this video demonstrates in two keys (C and F#), replacing the "not given on camera" caveat that note carried (the low shape's fretting had only been *reconstructed* from the newer, denser video, which never showed it on screen), plus a new `## From videos` bullet.
+- [[Blues Bass Survival Shapes and Vocabulary Ladder]] — this is the origin video for the note's Level 1 shapes
+  - Added the exact low-shape fretting this video demonstrates in two keys (C and F#), replacing the "not given on camera" caveat that note carried (the low shape's fretting had only been *reconstructed* from the newer, denser video, which never showed it on screen), plus a new `## From videos` bullet.
 - [[Blues Form and Harmony]] — added a `## From videos` entry: a second, simpler beginner-bass confirmation of § *The 12-bar form* and § *Turnarounds* (the same "end the turnaround on I or V" variation that page already documents), plus the video's own derivation of *why* I/IV/V are the 1st/4th/5th major-scale degrees and its audible no-chords-vs-chords demonstration of why a progression matters.
 
 ## Not routed (and why)

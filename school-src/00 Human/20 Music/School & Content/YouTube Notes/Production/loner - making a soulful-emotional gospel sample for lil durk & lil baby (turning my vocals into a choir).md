@@ -75,4 +75,5 @@ briefed: backlog
 ## Source
 
 - **Video:** [making a soulful/emotional gospel sample for lil durk & lil baby (turning my vocals into a choir)](https://www.youtube.com/watch?v=nHBEE-uvq4M) — loner, 00:08:16, published 2022-04-21
-- **Transcript:** captions, good confidence for the spoken narration; plugin/instrument names are the weak point as usual for this channel — "Altar Boy," "Reels," and "J37" match previously-confirmed names from other loner videos, but "Loophole 3" does not resolve to any known product and is flagged unresolved rather than guessed. Full transcript: [[loner - making a soulful-emotional gospel sample for lil durk & lil baby (turning my vocals into a choir) (transcript)]]
+- **Transcript:** captions, good confidence for the spoken narration; plugin/instrument names are the weak point as usual for this channel
+  - "Altar Boy," "Reels," and "J37" match previously-confirmed names from other loner videos, but "Loophole 3" does not resolve to any known product and is flagged unresolved rather than guessed. Full transcript: [[loner - making a soulful-emotional gospel sample for lil durk & lil baby (turning my vocals into a choir) (transcript)]]

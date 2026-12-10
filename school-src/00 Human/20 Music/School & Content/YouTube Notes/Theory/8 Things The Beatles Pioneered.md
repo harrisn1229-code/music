@@ -23,7 +23,8 @@ A "firsts" video rather than a technique breakdown — David Bennett surveys eig
 ## Techniques
 
 - Most of this video is music-industry history/trivia rather than reproducible technique — genuinely useful for context, but there isn't a setting or transferable move behind most of these "firsts."
-  - The one with real, reusable studio-technique content is **ADT (Artificial Double Tracking)**: engineer Ken Townsend split a vocal signal into a dry path and a ~100ms-delayed path (achieved via a tape-speed offset) and recombined them, giving the thickening effect of a real double-tracked vocal without a second performance — built specifically because Lennon was tired of the tedium of manually re-singing double takes.
+  - The one with real, reusable studio-technique content is **ADT (Artificial Double Tracking)**: engineer Ken Townsend split a vocal signal into a dry path and a ~100ms-delayed path (achieved via a tape-speed offset) and recombined them, giving the thickening effect of a real double-tracked vocal without a second performance
+    - Built specifically because Lennon was tired of the tedium of manually re-singing double takes.
   - Full mechanism now on [[Artificial Double Tracking (ADT)]].
 
 - Everything else stays page-only as historical context: tape-loop composition (Paul McCartney ran ~12 simultaneous tape loop machines live into the mixing desk for "Tomorrow Never Knows," a technique he compares directly to modern DJ/dance-music live looping); intentional guitar feedback (John Lennon's amp feeding back by accident on "I Feel Fine," kept in as the first commercial use of the effect); backmasking (reversed vocal on "Rain," 1966); George Harrison's sitar on "Norwegian Wood" as the first use of the instrument on a Western pop record; and Sgt.

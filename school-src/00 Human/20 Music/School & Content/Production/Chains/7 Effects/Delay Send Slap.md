@@ -43,7 +43,7 @@ tags: [chain, send, delay]
   - Pairs with an EQ dip at 200–400 Hz on the return for the vocal-masking-range half of the fix.
   - → [[Sidechaining]], [[Masking and Carving]] — Sage Audio, [The 5 MOST IMPORTANT Vocal Mixing Tips](https://www.youtube.com/watch?v=rXk1lvT6AhU)
 - **Howard's one-slap rule**
-  - a single, extremely short delay repeat, very low in the mix, on almost anything (vocals, drums, instruments): "it makes it sound like you're in a small club — that's where things sound good" — Disclosure, [Remix Stems Stream](https://youtu.be/IOSPhXcXT_8)
+  - A single, extremely short delay repeat, very low in the mix, on almost anything (vocals, drums, instruments): "it makes it sound like you're in a small club — that's where things sound good" — Disclosure, [Remix Stems Stream](https://youtu.be/IOSPhXcXT_8)
   - → [[Depth and Space]]
 - **Band-limit inside [[EchoBoy]]** — use EchoBoy's built-in high/low cut on the return instead of a separate EQ after it: one less device, same tail control — Kenny Beats, [New Vocal Chain 2022](https://youtu.be/-SvBNOBWJ_8)
 - **Sidechain-duck the return to the lead** — compressor on the delay return keyed from the main vocal: tails tuck while words happen, bloom in the gaps — Kenny Beats, [Vocal Template](https://youtu.be/X_iDENABLmk) → [[Sidechaining]]

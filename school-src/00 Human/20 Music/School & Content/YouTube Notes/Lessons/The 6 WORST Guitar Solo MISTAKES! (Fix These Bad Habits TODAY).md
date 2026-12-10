@@ -23,7 +23,8 @@ BERNTH plays six "bad" solo takes over a simple E minor backing track, then show
 ## What's taught
 
 - **Mistake 1 — playing a scale straight up/down; fix — build from a small motive instead.** A short, catchy fragment (a mini-melody, scale pattern, or arpeggio snippet) repeated and rhythmically varied across a few measures reads as far more memorable/melodic than a scale run, even when the fragment itself is simple — demonstrated by taking a small scale fragment as a motive and altering its rhythm on the second pass.
-- **Mistake 2 — always moving to the scale's adjacent note; fix — space notes out.** Constantly playing "the next note up or down" in a scale position is diagnosed as a habit, not a skill gap; deliberately increasing the interval distance between consecutive notes (skipping around the scale rather than stepping through it) immediately sounds more professional/interesting with no new theory required.
+- **Mistake 2 — always moving to the scale's adjacent note; fix — space notes out.** Constantly playing "the next note up or down" in a scale position is diagnosed as a habit, not a skill gap
+  - Deliberately increasing the interval distance between consecutive notes (skipping around the scale rather than stepping through it) immediately sounds more professional/interesting with no new theory required.
 - **Mistake 3 — centering phrases on the root; fix — pick a more interesting harmonic center note.**
   - The root is called "the least interesting note" to emphasize; demonstrated by re-centering ideas around F♯ (the 9th over the backing E power chord) instead of E — same backing track, dramatically more interesting result.
   - Suggests avoiding both the root AND the perfect 5th as default centers.

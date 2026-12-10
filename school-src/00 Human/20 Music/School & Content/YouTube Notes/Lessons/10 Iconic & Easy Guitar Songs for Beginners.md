@@ -39,7 +39,8 @@ tags: [yt-note, music, lesson, guitar, beginner, riffs, chords]
 - **Ode to Joy (Beethoven, arranged for guitar)** — melody in D major, single-note technique piece; taught landing on the root and playing the notes surrounding it (root-centric scale visualization, matches [[Root-to-Root Scale-Form Mapping Method]]'s own root-anchoring principle).
 - **Knockin' on Heaven's Door (Bob Dylan)** — **G–D–Am–G–D–C** (color-note G voicing as in Wagon Wheel/Free Fallin'). Dynamics tip: alternate harder/softer strums for emotional expression ("orchestrating" the chords).
 - **Wonderwall (Oasis)** — flagged as the hardest song on the list: capo 2, fingers 3+4 anchored on strings 1–2 throughout (same shape as the color-note G used elsewhere in this lesson), producing **Em7 → G → Dsus4 → A(sus4♭7, functionally ambiguous)** — the anchored ringing top notes are the song's signature character; playing plain E–G–D–A "doesn't feel right" by comparison. Strumming caution: top-three-strings only on the D-shape chord.
-- **Stand By Me (Ben E. King)** — key of G: **G → Em → C → D**, with a strum-then-palm-mute technique on the G. Note on key choice: G is repeatedly the default beginner key across this whole video because most of its chords are open-string shapes with minimal technical difficulty — capos let any song be played with the same easy shapes regardless of its actual recorded key.
+- **Stand By Me (Ben E. King)** — key of G: **G → Em → C → D**, with a strum-then-palm-mute technique on the G. Note on key choice: G is repeatedly the default beginner key across this whole video because most of its chords are open-string shapes with minimal technical difficulty
+  - Capos let any song be played with the same easy shapes regardless of its actual recorded key.
 
 **Genuinely reusable technique (not song-specific):**
 - **Fretting-hand first-finger touch-mute of an unwanted open low string, for pick-strummed rhythm parts.**

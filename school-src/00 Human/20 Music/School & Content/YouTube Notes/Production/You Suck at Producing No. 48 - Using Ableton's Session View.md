@@ -28,7 +28,9 @@ tags: [yt-note, music, production, workflow, session-view, arrangement, automati
 - **Build lead-in variations by duplicating a scene and progressively stripping/adding elements** — an "Intro" duplicated down to a sparse core, then an "Intro Plus" reintroducing a few (not all) elements, smooths the jump into the full section rather than cutting abruptly. → [[Session View Workflow]]
 - **Per-clip automation via the clip's own Envelopes button — with a reset needed before the next clip triggers** — automate a device parameter tied to one specific clip/scene rather than the Arrangement timeline; because the parameter snaps back to default when a different clip launches, add a closing automation point at the end of the same clip so the handoff reads as smooth rather than an abrupt reset. → [[Session View Workflow]], [[Automation]]
 - **Remove a scene's Stop-Clip slots so it layers onto already-playing clips instead of cutting them off** — by default a new scene implicitly stops any track it doesn't have its own clip for; right-click and remove that stop-clip slot to let previously-triggered clips on other tracks keep playing through the new scene. → [[Session View Workflow]]
-- **Record a live Session View performance straight into Arrangement View** — hit global Record, trigger scenes in the desired order, and Ableton lays that performance out as a linear timeline automatically; switch the orange play-source toggle (top-right) from Session to Arrangement afterward to actually hear/edit it. Recommended workflow: draft in Session View first, then move to Arrangement for finer transitions/automation. → [[Session View Workflow]]
+- **Record a live Session View performance straight into Arrangement View** — hit global Record, trigger scenes in the desired order, and Ableton lays that performance out as a linear timeline automatically
+  - Switch the orange play-source toggle (top-right) from Session to Arrangement afterward to actually hear/edit it. Recommended workflow: draft in Session View first, then move to Arrangement for finer transitions/automation.
+  - → [[Session View Workflow]]
 
 ## Routed to
 

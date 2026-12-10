@@ -40,7 +40,9 @@ briefed: backlog
 - **Half-time automation clip built in the last two minutes to turn a flat loop into a structured intro/verse.**
   - After the raw idea was done, drums were pulled back out, then a half-time device's on/off state was automated via an automation clip — turned ON for roughly the first 8 bars (intro), with the drums (full kick) dragged in later than the rest of the arrangement so the half-time section and the kick's entrance don't line up — creating a switch-up moment rather than the kick and half-time both starting/stopping together.
   - This is a compressed, real-time version of the same "automate a half-time device on/off across a loop" move already logged on [[Automation]] (there used mid-loop for a texture build; here used at the song-structure level for an intro-to-verse switch-up). → [[Automation]], [[Arrangement and Song Form]]
-- **10 minutes is enough for a raw idea, not enough to structure it — treat speed challenges as idea-generation, with structure as a deliberate separate pass after the timer stops.** Explicitly stated: the beat "sounds pretty good" and is send-out-ready as an idea at the buzzer, but arrangement/structure only happens once the timer pressure is off — the challenge format is framed as good for generating usable raw ideas fast, not for finishing a full arrangement in the window. → [[Arrangement and Song Form]]
+- **10 minutes is enough for a raw idea, not enough to structure it — treat speed challenges as idea-generation, with structure as a deliberate separate pass after the timer stops.** Explicitly stated: the beat "sounds pretty good" and is send-out-ready as an idea at the buzzer, but arrangement/structure only happens once the timer pressure is off
+  - The challenge format is framed as good for generating usable raw ideas fast, not for finishing a full arrangement in the window.
+  - → [[Arrangement and Song Form]]
 
 ## Routed to
 

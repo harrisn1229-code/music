@@ -65,8 +65,8 @@ Routing: **Main Vocal High → [[2 Main Vocal Group|Main Vocal Group]] → [[3 V
   - A specific-word throw stays an insert on a dedicated throw track ([[EchoBoy]]), never this track's send.
   - Cohesion → group send · moment → insert.
 - 🎬 *From video:* on a hook/chorus this layer can also be pushed hard and *audible* rather than tucked-back cohesion — a large-room [[ValhallaRoom]] verb, deliberately heavy, as a featured chorus-uplift effect, not glue.
-  - This is the exception to "invisibility is the job" above, reserved for a chorus moment
-  - — Kevin Davis (Mix with the Masters), [Mixing Vocals from 'Dancing With A Stranger' with Kevin Davis](https://www.youtube.com/watch?v=bQIZONdZvk8)
+  - This is the exception to "invisibility is the job" above, reserved for a chorus moment.
+  - *Source:* Kevin Davis (Mix with the Masters), [Mixing Vocals from 'Dancing With A Stranger' with Kevin Davis](https://www.youtube.com/watch?v=bQIZONdZvk8)
 
 ## Variations
 
@@ -76,7 +76,7 @@ Routing: **Main Vocal High → [[2 Main Vocal Group|Main Vocal Group]] → [[3 V
 ## From videos
 
 - **Octave-up doubled vocal drenched in a large room reverb as a deliberate, audible chorus-uplift effect — the opposite of this track's usual "invisibility is the job" treatment.**
-  - On Sam Smith's chorus ("Dancing With A Stranger"): "there was this high octave vocal verbed out, we used the large room — that's just his vocal, octaved up... nothing major, just to uplift the chorus slightly." Paired against a [[Vocoder]] treatment on the song's second lead vocalist for the same job (uplift the chorus) but a deliberately different color
+  - On Sam Smith's chorus ("Dancing With A Stranger"): "there was this high octave vocal verbed out, we used the large room — that's just his vocal, octaved up... nothing major, just to uplift the chorus slightly." Paired against a [[Vocoder]] treatment on the song's second lead vocalist for the same job (uplift the chorus) but a deliberately different color.
   - "it's just a different color for the chorus." *(qualitative only — no decay/mix given)*
   - → [[ValhallaRoom]], [[Vocoder]], [[Reverb]] (effect) — Kevin Davis (Mix with the Masters), [Mixing Vocals from 'Dancing With A Stranger' with Kevin Davis](https://www.youtube.com/watch?v=bQIZONdZvk8)
 

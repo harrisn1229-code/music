@@ -20,7 +20,8 @@ briefed: backlog
 ## Synopsis
 
 - Part 1 of Max Konyi's 3-part "Essentials of Rhythm" foundations series (→ Part 2: [[Essentials of Rhythm - Basic Subdivisions (Note Length)]], Part 3: [[Essentials of Rhythm - Organizing Beats and Bars (Meter)]]).
-  - Establishes the conceptual groundwork before any notation talk: rhythm is defined as the organization of sound through time (note lengths, starts/stops, silences, patterns), and the whole video argues that an individual rhythm has no fixed meaning on its own — its meaning only emerges relative to **the beat**, the underlying, unchanging pulse a listener feels even when nothing is literally hitting on it.
+  - Establishes the conceptual groundwork before any notation talk: rhythm is defined as the organization of sound through time (note lengths, starts/stops, silences, patterns), and the whole video argues that an individual rhythm has no fixed meaning on its own
+    - Its meaning only emerges relative to **the beat**, the underlying, unchanging pulse a listener feels even when nothing is literally hitting on it.
   - Demonstrated with the same high-hat pattern re-contextualized by three different kick/snare placements, each producing a different felt beat and therefore a different "meaning" for the identical pattern.
   - Closes with tempo/BPM and typical genre tempo ranges.
 

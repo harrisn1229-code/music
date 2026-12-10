@@ -49,9 +49,11 @@ briefed: backlog
   - Each bar repeats twice because pinky/ring independence is the hardest to train.
   - Named trap: an offbeat rhythm hiding in the pattern's tail.
   - Learning method: one bar at a time in slow motion until each transition is solid, **then** add the backing track and tempo.
-- **Dosage and sequencing (stated framing, general starting point):** run the four exercises in this order — each depends on the one before (stretch needs strength's pressure/release control; stamina reuses stretch's pattern; finger control assumes the first three aren't actively fighting the hand). 10 minutes/day for a couple of weeks is the stated target; consistency across many sessions, not any single exercise's difficulty, is called out as the actually hard part.
+- **Dosage and sequencing (stated framing, general starting point):** run the four exercises in this order — each depends on the one before (stretch needs strength's pressure/release control; stamina reuses stretch's pattern; finger control assumes the first three aren't actively fighting the hand). 10 minutes/day for a couple of weeks is the stated target
+  - Consistency across many sessions, not any single exercise's difficulty, is called out as the actually hard part.
 - **Practice-mode note:** start the drills at a **slowed-down tempo** if the full-speed count-in track is too fast, and build up from there — stated for Exercise 1 but applies generally.
-- **Not a technique — noted for completeness:** a free companion PDF (tabs + play-along backing tracks) is offered in the video description (not captured by this pipeline — no file access); the "Beginner to Badass" paid course is pitched mid-video as a consistency aid, and a follow-up "practice this daily" video is referenced for more flying-fingers drilling built on a walking bass pattern (not queued — out of scope for this pass).
+- **Not a technique — noted for completeness:** a free companion PDF (tabs + play-along backing tracks) is offered in the video description (not captured by this pipeline — no file access)
+  - The "Beginner to Badass" paid course is pitched mid-video as a consistency aid, and a follow-up "practice this daily" video is referenced for more flying-fingers drilling built on a walking bass pattern (not queued — out of scope for this pass).
 
 ## Routed to
 

@@ -22,9 +22,12 @@ How "Beat It"'s guitar parts actually came together: multiple session guitarists
 
 ## Techniques
 
-- **Record multiple players on the same part before committing to one — the "right sound" is a casting decision made by comparison, not assumed in advance.** Several different session guitarists were tracked on "Beat It" before the production settled on Steve Lukather for rhythm/bass; a full track was recorded and reviewed for combination and personality fit, not just individual tone.
-- **A featured soloist can own their own comp**: Eddie Van Halen recorded his "Beat It" solo, then came back later with his own engineer (Don Landee) specifically to comp the final performance together from the original takes — the artist and their trusted engineer chose which sections of which takes made the final edit, rather than the producing team assembling it independently.
-- **A track has to "gel" as a whole ensemble decision, made after the featured performance is already locked** — live drums (Jeff Porcaro) were recorded at a separate session, after the guitar solo was already "in the bag," once the production's overall vision for the song had solidified — arrangement personnel decisions continued sequentially rather than being finalized all at once up front.
+- **Record multiple players on the same part before committing to one — the "right sound" is a casting decision made by comparison, not assumed in advance.** Several different session guitarists were tracked on "Beat It" before the production settled on Steve Lukather for rhythm/bass
+  - A full track was recorded and reviewed for combination and personality fit, not just individual tone.
+- **A featured soloist can own their own comp**: Eddie Van Halen recorded his "Beat It" solo, then came back later with his own engineer (Don Landee) specifically to comp the final performance together from the original takes
+  - The artist and their trusted engineer chose which sections of which takes made the final edit, rather than the producing team assembling it independently.
+- **A track has to "gel" as a whole ensemble decision, made after the featured performance is already locked** — live drums (Jeff Porcaro) were recorded at a separate session, after the guitar solo was already "in the bag," once the production's overall vision for the song had solidified
+  - Arrangement personnel decisions continued sequentially rather than being finalized all at once up front.
 
 ## Routed to
 

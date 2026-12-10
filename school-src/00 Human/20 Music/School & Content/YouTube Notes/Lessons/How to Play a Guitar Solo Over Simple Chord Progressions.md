@@ -32,7 +32,9 @@ A viewer-question response (from "Eric," who found a plain I–vi–IV–V triad
   - (7) full freedom — play any scale/vocabulary you want, zoomed out, but occasionally zoom in to target a specific chord tone, landing on it like "a master plan you had the whole time."
 - **Harmonic-function-aware phrasing structure (AABA), the standout concrete takeaway:** play a short melodic idea, repeat it (near-)identically three times in a row over the I, vi, and IV chords — because in a major key those three chords share the same **tonic-group harmonic function** (see [[Chord Progressions]] § *Harmonic function (T/PD/D)* — I/vi/iii share 2 of 3 scale-degree tones and read as interchangeable) — then deliberately break the pattern and target a chord tone of the V chord specifically, since V is the one harmonically distinct chord in the loop.
   - This gives a phrase structural logic for free: the ear hears "same, same, same, different" mapped directly onto the progression's own tonic-vs-dominant contrast.
-- **Framing for why "limited" harmony isn't actually limited:** there are no wrong notes over a simple progression, only varying amounts of tension/dissonance and resolution — you can play maximally consonant (all chord tones, "very classical"), maximally colorful (pile on 7ths/chromaticism), or anything between; the emotional payoff in music generally comes from *change/contrast* (e.g., overstaying on the blues scale, then resolving onto a plain chord tone) rather than from any single scale choice being inherently better.
+- **Framing for why "limited" harmony isn't actually limited:** there are no wrong notes over a simple progression, only varying amounts of tension/dissonance and resolution
+  - You can play maximally consonant (all chord tones, "very classical"), maximally colorful (pile on 7ths/chromaticism), or anything between
+  - The emotional payoff in music generally comes from *change/contrast* (e.g., overstaying on the blues scale, then resolving onto a plain chord tone) rather than from any single scale choice being inherently better.
 
 ## Routed to
 

@@ -28,7 +28,9 @@ Part of [[Guitar Positions]].
 ## Why it works: the target notes the pentatonics don't have
 **What the arpeggio adds** — notes in neither pentatonic.
 - **Key example: F♯, the major 3rd of D7.** It is in neither G pentatonic, and is a strong target: "a note like that is really strong for driving home the sound of that chord."
-- **Principle** (see [[Chord-Tone Soloing]], [[Blues Scales and Blue Notes]] § *What to play over the I7*) — many arpeggio notes are shared with nearby pentatonic notes, so only a few need conscious targeting. The uncovered ones make the line track the harmony instead of riding one scale.
+- **Principle**
+  - (see [[Chord-Tone Soloing]], [[Blues Scales and Blue Notes]] § *What to play over the I7*) — many arpeggio notes are shared with nearby pentatonic notes, so only a few need conscious targeting.
+  - The uncovered ones make the line track the harmony instead of riding one scale.
 
 ## The four-shape vocabulary per position
 At any one CAGED-anchored position on the neck, four shapes sit close together and get combined:
@@ -48,7 +50,9 @@ At any one CAGED-anchored position on the neck, four shapes sit close together a
 
 ## Practice progression: position by position, then connect horizontally
 1. **Work one CAGED position at a time.** At each of the five positions up the neck, map all four shapes (G major pentatonic, G minor pentatonic, C7 arpeggio, D7 arpeggio) before trying to solo with them.
-2. **Practice creating solos confined to that one position** — limit yourself to just that position's four shapes and build lines: pentatonic phrase over G, pivot into the C7 arpeggio on the IV chord, back to pentatonic, pivot into the D7 arpeggio on the V chord, back to pentatonic. *(mirrors [[One-Position Fretboard Overview Drill]]'s confine-then-troubleshoot method, applied here to the arpeggio-overlay vocabulary specifically)*
+2. **Practice creating solos confined to that one position**
+   - Limit yourself to just that position's four shapes and build lines: pentatonic phrase over G, pivot into the C7 arpeggio on the IV chord, back to pentatonic, pivot into the D7 arpeggio on the V chord, back to pentatonic.
+   - *(mirrors [[One-Position Fretboard Overview Drill]]'s confine-then-troubleshoot method, applied here to the arpeggio-overlay vocabulary specifically)*
 3. **Move up to the next position and repeat** — all five CAGED positions get the same four-shape treatment, including the position built around the "famous BB King box" for the major pentonic, where the same overlay logic applies.
 4. **Once each position is solid individually, connect them horizontally** — move across the fretboard from position to position mid-solo rather than staying boxed in one spot, using the chord tones as landmarks so "you're never going to get lost wherever you are."
 5. **Slow the video down and isolate one position at a time** if the full five-position pass is too much at once — explicitly recommended for players new to arpeggio-over-pentatonic playing, since it "will take you a while to get a grasp on it" the first time through.
@@ -57,7 +61,21 @@ At any one CAGED-anchored position on the neck, four shapes sit close together a
 **V → IV turnaround** (bars 10 → 11, "walk from the five down to the four") — players already play licks that are functionally arpeggio-shape moves. Apply the same idea (arpeggio shapes tying two chords in a short turnaround phrase) wherever similar chord motion occurs.
 
 ## Related
-[[Diagonal Pentatonic Blues Soloing]] (the minimal-footprint sibling — one continuous shape, one note edited per chord change, vs. this page's full arpeggio insert) · [[Single-Note Pentatonic Substitutions Over Changes]] (another minimal-edit sibling, worked over a minor blues) · [[Chromatic Root-to-Third Connector Lick]] (the lightest-weight sibling — same channel, same V7-root/IV7-3rd target-note insight, but a single chromatic-step connector instead of full four-note arpeggios, relocated across four ad hoc positions instead of five CAGED ones) · [[Arpeggio Shapes for Playing Over Changes]] (the fuller CAGED-arpeggio-per-chord system for progressions where every chord needs its own outline, not just IV/V) · [[Chord-Tone Soloing]] · [[CAGE System Scale Shapes]] (the same five-CAGED-position map, scale-layer version) · [[CAGED Chord Shapes by String-Shift]] · [[Blues Form and Harmony]] (the I7-IV7-V7 form this is worked over) · [[Blues Scales and Blue Notes]] · [[Pentatonic Mastery Practice Routine]] · [[One-Position Fretboard Overview Drill]] · [[Guitar Positions]] · [[Song Practice]]
+- [[Diagonal Pentatonic Blues Soloing]] (the minimal-footprint sibling — one continuous shape, one note edited per chord change, vs. this page's full arpeggio insert)
+- [[Single-Note Pentatonic Substitutions Over Changes]] (another minimal-edit sibling, worked over a minor blues)
+- [[Chromatic Root-to-Third Connector Lick]] (the lightest-weight sibling — same channel, same V7-root/IV7-3rd target-note insight, but a single chromatic-step connector instead of full four-note arpeggios, relocated across four ad hoc positions instead of five CAGED ones)
+- [[Arpeggio Shapes for Playing Over Changes]] (the fuller CAGED-arpeggio-per-chord system for progressions where every chord needs its own outline, not just IV/V)
+- [[Chord-Tone Soloing]]
+- [[CAGE System Scale Shapes]] (the same five-CAGED-position map, scale-layer version)
+- [[CAGED Chord Shapes by String-Shift]]
+- [[Blues Form and Harmony]] (the I7-IV7-V7 form this is worked over)
+- [[Blues Scales and Blue Notes]]
+- [[Pentatonic Mastery Practice Routine]]
+- [[One-Position Fretboard Overview Drill]]
+- [[Guitar Positions]]
+- [[Song Practice]]
 
 ## From videos
-- **The whole page** — the G major/minor pentatonic home base, the C7 and D7 dominant-7 arpeggio overlays on the IV and V chords only, the shared-note pivot technique, the five-CAGED-position practice progression, and the turnaround application. 12-bar blues shuffle in G, demonstrated across all five positions with two full solo passes (pentatonic-only, then pentatonic-plus-arpeggio) plus a final performance take. → [[Jack Ruch - Beyond Pentatonics - Add Dominant 7 Arpeggios to Your Blues]] — Jack Ruch, [Beyond Pentatonics: Add Dominant 7 Arpeggios to Your Blues](https://www.youtube.com/watch?v=13tUHaV31yc)
+- **The whole page**
+  - The G major/minor pentatonic home base, the C7 and D7 dominant-7 arpeggio overlays on the IV and V chords only, the shared-note pivot technique, the five-CAGED-position practice progression, and the turnaround application. 12-bar blues shuffle in G, demonstrated across all five positions with two full solo passes (pentatonic-only, then pentatonic-plus-arpeggio) plus a final performance take.
+  - → [[Jack Ruch - Beyond Pentatonics - Add Dominant 7 Arpeggios to Your Blues]] — Jack Ruch, [Beyond Pentatonics: Add Dominant 7 Arpeggios to Your Blues](https://www.youtube.com/watch?v=13tUHaV31yc)

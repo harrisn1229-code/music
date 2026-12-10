@@ -38,9 +38,13 @@ briefed: backlog
 - **EQ low cut → heavy reverb → tape/cassette vintage stage, in that order, for an airy ambient pad.** Cut the low end with EQ first (keeps the pad out of the bass/kick's lane before anything else touches it), then a deliberately heavy reverb for the "super ambient" target sound, then a cassette-tape plugin (clean-tape preset) purely for vintage color. → [[EQ]], [[Reverb]], [[Saturation and Distortion]], [[Cassette]], [[BED Slot]]
 
 **Vocals (two-line stack: main + harmony)**
-- **Same base move (pitch-shift plugin + EQ), one parameter flipped per layer, to build a "ghost double" instead of recording a real second take.** Main vocal: boost the high end with EQ for presence, then Little AlterBoy (auto-captioned "ultraboy" — the same recurring homophone this channel's other videos get right) pitched all the way up, Formant brought down, Mix pulled back to ~50% — the pitched-up layer sits *behind* the untouched lead rather than replacing it, reading as two vocals from one performance. → [[Little AlterBoy]], [[Pitch and Formant]], [[Layering and Stacking]], [[1 Main Vocal Track]]
+- **Same base move (pitch-shift plugin + EQ), one parameter flipped per layer, to build a "ghost double" instead of recording a real second take.** Main vocal: boost the high end with EQ for presence, then Little AlterBoy (auto-captioned "ultraboy" — the same recurring homophone this channel's other videos get right) pitched all the way up, Formant brought down, Mix pulled back to ~50%
+  - The pitched-up layer sits *behind* the untouched lead rather than replacing it, reading as two vocals from one performance.
+  - → [[Little AlterBoy]], [[Pitch and Formant]], [[Layering and Stacking]], [[1 Main Vocal Track]]
 - **Harmony vocal: AlterBoy's built-in "vocal chorus" preset, then EQ, then AlterBoy again with Formant shifted down (same direction as the main vocal, but no pitch shift this time) at full 100% mix and boosted Drive, finished with Valhalla Vintage Verb's dark vocal room preset (size pulled down, mix ~90).**
-  - The distinguishing moves against the main vocal aren't the formant direction (both go down) — it's the absence of a pitch shift, the full 100% mix instead of ~50%, the extra Drive, and the added reverb tail, so the two layers still read as distinct despite sharing a formant direction. → [[Little AlterBoy]], [[ValhallaVintageVerb]], [[Reverb]], [[Pitch and Formant]], [[1 Harmony Vocal Track]]
+  - The distinguishing moves against the main vocal aren't the formant direction (both go down)
+    - It's the absence of a pitch shift, the full 100% mix instead of ~50%, the extra Drive, and the added reverb tail, so the two layers still read as distinct despite sharing a formant direction.
+    - → [[Little AlterBoy]], [[ValhallaVintageVerb]], [[Reverb]], [[Pitch and Formant]], [[1 Harmony Vocal Track]]
 
 **Drums (foundation pass)**
 - **Splice "Oliver Power Tools Vol. 3" kit for a disco-poppy drum character** — named explicitly as the reason for choosing this kit over a trap/hip-hop bank; genre-appropriate kit selection is treated as most of the work before any processing. → [[Sound Selection Guide]]

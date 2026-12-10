@@ -25,7 +25,8 @@ David Bennett reverse-engineers Elton John/Dua Lipa's "Cold Heart" as a 4-song m
 - **Reusing an original vocal performance under an entirely new chord progression**: Sacrifice's 1989 vocal take is used unaltered, but its original I-IV-2-5 progression in D♭ major is replaced with a new B♭ minor (its relative minor) progression looped throughout Cold Heart — same notes, same performance, different harmonic context and mood.
 - **Correcting an unintentional tuning artifact when reusing archival material**: the original Sacrifice master is ~50 cents flat (between D♭ and C major) due to a tape-speed shift after recording; the Cold Heart version is pitch-corrected back to concert D♭ major.
 - **Matching a second sample's key AND tempo by transposition + time adjustment**: Rocket Man's chorus is transposed up a minor 3rd to match Sacrifice's key, reharmonized against the same B♭ minor loop (replacing its original I-IV progression), and slowed ~20 BPM to Cold Heart's 116 BPM tempo.
-- **A single vari-speed move solving both key and tempo at once**: the "Where's the Shoorah" choir sample (E♭ major, 130 BPM) drops to D♭ major (Cold Heart's actual key) automatically when slowed to 116 BPM via vari-speed, since pitch and tempo are coupled when speed-shifting rather than independently time-stretched — described as a "really amazing coincidence" the producers likely found by testing which archival tracks could vari-speed cleanly into the target key/tempo.
+- **A single vari-speed move solving both key and tempo at once**: the "Where's the Shoorah" choir sample (E♭ major, 130 BPM) drops to D♭ major (Cold Heart's actual key) automatically when slowed to 116 BPM via vari-speed, since pitch and tempo are coupled when speed-shifting rather than independently time-stretched
+  - Described as a "really amazing coincidence" the producers likely found by testing which archival tracks could vari-speed cleanly into the target key/tempo.
 
 ## Routed to
 

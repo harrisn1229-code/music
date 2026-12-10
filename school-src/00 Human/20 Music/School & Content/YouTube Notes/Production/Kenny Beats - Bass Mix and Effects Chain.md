@@ -31,7 +31,9 @@ briefed: backlog
   - He does the same on drums — there are presets per drum mic (snare top/bottom, overhead, kick, bus).
   - A dynamic starting point beats a static blank slate. → [[Pro-Q 4]]
 - **Compressor brand doesn't matter — the EQ does** — his is [[Pro-C 2]] (the older FF Pro-C in the video) ("Attack Enhancer DI" lineage preset), but "you just need some kind of compression; the EQ part is probably even more important." Don't buy a plugin to copy a chain. → [[Compression Staging]]
-- **R-Bass ~69 Hz, low amount ("Live Bass Love" preset, edited)** — generates the sub fundamental a vintage passive bass can't ring off; keeps the woody finger-noise character while the bottom punches. Owned lane: [[Saturn 2]] low-band harmonics or [[Bloom Bass Impulse]]; R-Bass itself → [[Plugin Wishlist]] (also endorsed in [[Disclosure - SSL SIX Mixing Al Green Stems]]). → [[1 Electric Bass DI Track|Electric Bass DI Track]], [[SUB Slot]]
+- **R-Bass ~69 Hz, low amount ("Live Bass Love" preset, edited)** — generates the sub fundamental a vintage passive bass can't ring off
+  - Keeps the woody finger-noise character while the bottom punches. Owned lane: [[Saturn 2]] low-band harmonics or [[Bloom Bass Impulse]]; R-Bass itself → [[Plugin Wishlist]] (also endorsed in [[Disclosure - SSL SIX Mixing Al Green Stems]]).
+  - → [[1 Electric Bass DI Track|Electric Bass DI Track]], [[SUB Slot]]
 - **Mid/side: stereo width to ZERO on the bass** — dead-mono bass for anything 60s/70s-feeling ("real old and kind of muddy" on purpose); makes panning + low-end decisions trivial. Stylistic, but his default for vintage lanes. Owned: [[Utility]] width 0% / Pro-Q 4 low band to mid-only. → [[Width and Stereo]], [[1 Electric Bass DI Track|Electric Bass DI Track]]
 
 ## Routed to

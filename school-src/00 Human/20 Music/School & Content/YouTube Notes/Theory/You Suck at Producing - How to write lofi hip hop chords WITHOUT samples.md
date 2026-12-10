@@ -30,7 +30,9 @@ briefed: backlog
 - **Build a ii–V–I progression** — a jazz-borrowed staple that also carries straight over into lofi hip-hop; slow the tempo (halve it) rather than keeping it fast, since a rushed ii–V–I reads as trying too hard for the genre. → [[Chord Progressions]]
 - **Extend 7th chords into 9ths by leapfrogging one note further** — skip and add once more past the 7th to add the 9th on top. → [[Extended Chords]]
 - **Balance voicing density across a progression by trimming, not just adding** — if one chord in a progression has more notes than its neighbors (e.g. a 9th chord next to a plain triad), remove a less-important inner note from the denser chord so the voicings feel more even across the progression. → [[Extended Chords]]
-- **Turn the ii chord into a dominant 7th for extra tension (an applied V7/V)** — the diatonic ii chord is naturally a minor 7th; raising its 3rd a half-step to make it a dominant 7th borrows the "barbershop" tension quality onto a chord that's normally soft — this is the textbook V7/V secondary dominant in practical use. → [[Secondary Dominants]]
+- **Turn the ii chord into a dominant 7th for extra tension (an applied V7/V)** — the diatonic ii chord is naturally a minor 7th; raising its 3rd a half-step to make it a dominant 7th borrows the "barbershop" tension quality onto a chord that's normally soft
+  - This is the textbook V7/V secondary dominant in practical use.
+  - → [[Secondary Dominants]]
 - **Drop root notes down an octave for extra "beefiness"** — after the harmony is set, take just the root note of each chord and move it down an octave to reinforce the low end without touching the voicing above it. → [[Chords]]
 - **Hold a common tone across adjacent chords for smoothness** — when the same pitch (e.g. the 5th of one chord) is also present in the next chord, keep that note sustained across the chord change instead of retriggering it, gluing the two chords together. → [[Chord Inversions]]
 - **Raise the 5th of a chord a half-step (♯5) for extra tension/color** — an altered-dominant move: sharpening the 5th of an otherwise-plain 7th chord adds noticeable extra bite. → [[Altered Chords]]

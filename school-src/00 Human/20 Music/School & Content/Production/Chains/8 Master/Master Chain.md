@@ -20,7 +20,7 @@ Corrective EQ → adaptive clarity → glue → tape → imaging → density →
 
 ## Session Setup
 - 🎬 *From video:* a strong stated preference on which sample rate to work/master in, corroborating and adding nuance to the §3 entry below — **avoid 48 kHz** ("the most digital sounding to me, I hear it every single time... a little strident, a little hard")
-  - **44.1 kHz or 96 kHz preferred** ("so much more musical," "it loves 96")
+  - **44.1 kHz or 96 kHz preferred** ("so much more musical," "it loves 96").
   - **88.2 kHz the weak middle option** ("kind of bland, just kind of sits there").
   - One engineer's consistent ear over a decade of sessions, not a measured claim — full detail on [[Session Templates]].
   - → [[Session Templates]], [[Critical Listening for Mastering]] — Jack Joseph Puig (Mix with the Masters), [Listening to the details with Jack Joseph Puig](https://www.youtube.com/watch?v=20CbTBdY8sk)
@@ -28,7 +28,7 @@ Corrective EQ → adaptive clarity → glue → tape → imaging → density →
   - Since drums are deliberately the loudest element, that reading confirms proper gain structure and guarantees headroom for everything layered in after.
   - Check the 2-bus next: sweet spot **−5 to −6 dB**, leaving ~5 dB of headroom before 0.
   - See [[Gain Staging]] for the full recipe.
-  - — Jaycen Joshua (Mix with the Masters), [Mixing Summits with Jaycen Joshua](https://www.youtube.com/watch?v=L6xx7DWKzng)
+  - *Source:* Jaycen Joshua (Mix with the Masters), [Mixing Summits with Jaycen Joshua](https://www.youtube.com/watch?v=L6xx7DWKzng)
 - 🎬 *From video:* near-master every section/stem individually BEFORE it ever reaches this chain
   - Drums, hats, instrumental, and vocals each get processed (EQ'd, compressed, limited) close to a finished level on their own, so each one barely nudges the 2-bus when it lands, and this chain's own final limiting stage has almost nothing left to do.
   - The limiter used per-stem for this is framed as **adaptive** rather than threshold-hunting (see [[Limiting]] for the full mechanism) — reacts to whatever energy it's given rather than chasing a fixed dB number.
@@ -37,8 +37,8 @@ Corrective EQ → adaptive clarity → glue → tape → imaging → density →
 - 🎬 *From video:* import the stereo mix into a dedicated mastering session at a **minimum of 24-bit / 96 kHz** — even when the mix's own sample rate is lower, mastering at a higher rate reduces the aliasing your own processing (saturation, clipping, limiting) introduces
   - Treat the mix's own settings as a floor, not a ceiling.
   - Before touching any processor, pull in **~5 dB of headroom via clip gain** (not a fader) — a starting point, not a fixed rule — and roughly level-match tracks first if mastering several in one sitting.
-  - Signal routing, plainly stated: **file/waveform → inserts → any aux sends/buses → stereo output** — decide the order deliberately since each stage hits the signal in the order it's placed
-  - — Sage Audio, [How to Setup Your Mastering Chain](https://www.youtube.com/watch?v=Y-5B4kOXUoM)
+  - Signal routing, plainly stated: **file/waveform → inserts → any aux sends/buses → stereo output** — decide the order deliberately since each stage hits the signal in the order it's placed.
+  - *Source:* Sage Audio, [How to Setup Your Mastering Chain](https://www.youtube.com/watch?v=Y-5B4kOXUoM)
 
 ## Signal chain — mix-into-it stages
 
@@ -48,43 +48,43 @@ Corrective EQ → adaptive clarity → glue → tape → imaging → density →
 - 🎬 *From video:* the first insert in a mastering chain is consequential
   - It sets the direction of everything downstream — and there are two valid candidates for it, not just one: **subtractive EQ** (attenuate parts of the spectrum you don't want amplified later — the stated preference, since it "sets me up well for having a successful chain later on," matching this stage's own subtractive-first approach) or a **mastering preamp** (unowned as a hardware/plugin category — see [[Plugin Wishlist]]).
   - Keep the move subtle either way — it's mastering, and it's the first insert.
-  - — Sage Audio, [How to Make a Mastering Chain](https://www.youtube.com/watch?v=WNkkwWh7DJg)
+  - *Source:* Sage Audio, [How to Make a Mastering Chain](https://www.youtube.com/watch?v=WNkkwWh7DJg)
 - 🎬 *From video:* a general ordering discipline for this stage's role
-  - The first EQ insert in a mastering chain is typically **subtractive** (attenuate whatever shouldn't carry forward, stereo L/R or mid-side depending on where the offending content sits), saving **additive** boosts for a later EQ insert once the signal's already been cleaned up
-  - Some engineers combine both moves into one first insert instead, a valid variant on this stage's own approach
-  - — Sage Audio, [How to Setup Your Mastering Chain](https://www.youtube.com/watch?v=Y-5B4kOXUoM)
+  - The first EQ insert in a mastering chain is typically **subtractive** (attenuate whatever shouldn't carry forward, stereo L/R or mid-side depending on where the offending content sits), saving **additive** boosts for a later EQ insert once the signal's already been cleaned up.
+  - Some engineers combine both moves into one first insert instead, a valid variant on this stage's own approach.
+  - *Source:* Sage Audio, [How to Setup Your Mastering Chain](https://www.youtube.com/watch?v=Y-5B4kOXUoM)
 - 🎬 *From video:* on a lo-fi master, keep this stage minimal on purpose
-  - Highpass everything at **20 Hz and below** ("just in case anything got caught," not expected to do much) plus a small dip around **200–250 Hz** to stop the low-mid range congesting once everything sums
-  - Explicitly framed as cleanup, not tone-shaping — the genre's whole appeal is not needing the "fancy mixing techniques" a cleaner style would call for here
-  - — Max Konyi, [Final Mix & Master | Studio One LoFi Tutorial | Part 9](https://www.youtube.com/watch?v=-OKUCuyLBSg)
+  - Highpass everything at **20 Hz and below** ("just in case anything got caught," not expected to do much) plus a small dip around **200–250 Hz** to stop the low-mid range congesting once everything sums.
+  - Explicitly framed as cleanup, not tone-shaping — the genre's whole appeal is not needing the "fancy mixing techniques" a cleaner style would call for here.
+  - *Source:* Max Konyi, [Final Mix & Master | Studio One LoFi Tutorial | Part 9](https://www.youtube.com/watch?v=-OKUCuyLBSg)
 - 🎬 *From video:* treat any master EQ as a **bypassed guide** — do the tiny linear-phase move (mids up, −1 to −1.5 dB super-highs), then screenshot it for the mastering engineer instead of baking it in — Disclosure, [Looking For Love](https://youtu.be/NlJt0pCptGk).
 - 🎬 *From video:* a general-purpose corrective-EQ recipe for this stage
   - Linear phase at a **low-latency** setting (minimal pre-ringing, less transient smear than zero-latency), a **side-image-only HPF** (18–24 dB/oct) placed **between the source's fundamental and its 2nd-order harmonic** (makes everything below identical L/R without touching the fundamental), a small dip ~250 Hz (masking/mud), and a small dip in a resonant high-mid pocket (vocal nasal resonance, busy instruments).
-  - The source video runs a second EQ pass after dynamics (this chain doesn't have one — §5 Ozone 9 Imager plus this stage cover the same ground) that reapplies the same side-image HPF, since downstream dynamics stages reintroduce side-image lows
+  - The source video runs a second EQ pass after dynamics (this chain doesn't have one — §5 Ozone 9 Imager plus this stage cover the same ground) that reapplies the same side-image HPF, since downstream dynamics stages reintroduce side-image lows.
   - Worth a quick recheck here if §2–§4 read wide in the lows.
   - Sage Audio, [The Only Music Mastering Video You'll Ever Need](https://www.youtube.com/watch?v=M88T8jFL2uU)
   - → [[Width and Stereo]]
 - 🎬 *From video:* this stage's own gain-staging ceiling and phase mechanism, stated as a general mastering-EQ rule rather than tied to any one move above
-  - Never move a band more than **±3 dB** here unless fixing a serious mix problem with no access to revise the mix
-  - Normal working range **0.25–2 dB**. Mechanically, this stage's **natural-phase** mode shifts the signal's phase on every boost/cut, and that shift **alters the shape of the curve itself**, not just tone
+  - Never move a band more than **±3 dB** here unless fixing a serious mix problem with no access to revise the mix.
+  - Normal working range **0.25–2 dB**. Mechanically, this stage's **natural-phase** mode shifts the signal's phase on every boost/cut, and that shift **alters the shape of the curve itself**, not just tone.
   - Reach for linear phase (already this stage's own preference at final export, per the top of this section) when precision matters more than a natural feel.
-  - When genuinely unsure what a master needs beyond the moves already logged here: a generic starting point is a small boost **~80 Hz**, a small boost **~2 kHz**, a subtle shelf **~5 kHz and up** — louder kick, more prominent vocal, clearer master
+  - When genuinely unsure what a master needs beyond the moves already logged here: a generic starting point is a small boost **~80 Hz**, a small boost **~2 kHz**, a subtle shelf **~5 kHz and up** — louder kick, more prominent vocal, clearer master.
   - Not a fit for every mix. — Sage Audio, [How to EQ Your Master](https://www.youtube.com/watch?v=GF-XMVa3lW8)
   - → [[EQ]]
 - 🎬 *From video:* two SUBTRACTIVE dynamic-EQ moves that belong right here, at this stage, since dynamic-EQ subtraction is meant to run early in the chain.
   - **Sibilance:** watch the analyzer for high-frequency spikes and match their timing against when an S is actually sung/spoken (confirms it's sibilance, not something else at the same frequency), then center a Dynamic band on the confirmed spot.
-  - **Muddiness:** a Dynamic band around **200 Hz**, using the plugin's Isolate/solo tool to pin the exact culprit frequency inside that bell's bandwidth by ear before attenuating
+  - **Muddiness:** a Dynamic band around **200 Hz**, using the plugin's Isolate/solo tool to pin the exact culprit frequency inside that bell's bandwidth by ear before attenuating.
   - Don't drag it too far down the spectrum chasing it, or it starts eating content unrelated to the mud.
   - → [[EQ]], [[Masking and Carving]], [[De-essing]] — Sage Audio, [How to Use Dynamic Eq During Mastering](https://www.youtube.com/watch?v=tvuBplNrYMs)
 - 🎬 *From video:* a deliberately minimal two-move version of this stage, from a "keep peaks intact" personal chain
   - **side-image HPF at 12 dB/octave** (gentler slope than this stage's existing linear-phase side-HPF entries above, chosen specifically to keep phase rotation to a minimum while still focusing lows into the center) plus a **mid-image bell dip in the highs** for sibilance, center frequency mix-dependent.
-  - Discipline stated alongside it, worth carrying as a general rule for this whole stage: only change the spectrum where it's absolutely needed, since **all EQ types affect transients to some degree**, not just linear-phase
-  - a reason to run this stage's cuts as sparingly as this source does.
+  - Discipline stated alongside it, worth carrying as a general rule for this whole stage: only change the spectrum where it's absolutely needed, since **all EQ types affect transients to some degree**, not just linear-phase.
+  - A reason to run this stage's cuts as sparingly as this source does.
   - → [[EQ]] — Sage Audio, [My Favorite Mastering Chain - Why Simple is Better](https://www.youtube.com/watch?v=bLVMsAwjRPw)
 - 🎬 *From video:* a worked EDM opening mid-side EQ recipe distinct from this stage's other mid/side entries — **side image:** cut lows, boost ~**200 Hz** (where the low-order harmonics that matter sit), high shelf for width
   - **mid image:** amplify the kick's fundamental, dip a small amount ~**250 Hz** (declutters so higher frequencies read louder), boost ~**3 kHz** for the same reason.
-  - Followed immediately in the source by a transient/tonal split-EQ pass (almost certainly Eventide/Soundtheory Split EQ, unowned — see [[Plugin Wishlist]]) with **per-band mid-side panning**: lows centered on transients, high-mids' tonal band subtly widened, highs' transients re-centered *and* tonal band widened a good amount
-  - a genuinely new width move beyond this chain's existing mid/side EQ recipes.
+  - Followed immediately in the source by a transient/tonal split-EQ pass (almost certainly Eventide/Soundtheory Split EQ, unowned — see [[Plugin Wishlist]]) with **per-band mid-side panning**: lows centered on transients, high-mids' tonal band subtly widened, highs' transients re-centered *and* tonal band widened a good amount.
+  - A genuinely new width move beyond this chain's existing mid/side EQ recipes.
   - → [[Width and Stereo]], [[Plugin Wishlist]] — Sage Audio, [Creating an EDM Mastering Chain in 10 Steps](https://www.youtube.com/watch?v=yOJ-EtjFD34)
 
 ### 2. [[Soothe2]] — Dynamic unmasking
@@ -98,30 +98,30 @@ Corrective EQ → adaptive clarity → glue → tape → imaging → density →
   - (The source captions describe this as "reducing phase cancellation" — that doesn't match Gullfoss's documented mechanism; read it as the plugin's ordinary unmasking job.) — Sage Audio, [How to Master a Song Start to Finish](https://www.youtube.com/watch?v=aUygMNRx2yE)
   - → [[Gullfoss]]
 - 🎬 *From video:* resonance reduction reframed as multiband compression with a preset threshold, not a form of EQ — use the **"Bounce to the Grammy Awards"** preset here, which measures the mid and side images separately so suppression can differ between center and sides
-  - Adjust the pre-emphasis EQ bands from there to target whatever's too prevalent (commonly low-mids and the sibilance range, confirm by ear), higher-quality/oversampling settings to reduce phase cancellation, dial the final amount with the mix knob
-  - — Sage Audio, [Mastering Compression Settings](https://www.youtube.com/watch?v=YUn31aE9X_8)
+  - Adjust the pre-emphasis EQ bands from there to target whatever's too prevalent (commonly low-mids and the sibilance range, confirm by ear), higher-quality/oversampling settings to reduce phase cancellation, dial the final amount with the mix knob.
+  - *Source:* Sage Audio, [Mastering Compression Settings](https://www.youtube.com/watch?v=YUn31aE9X_8)
 
 ### 3. [[Glue Compressor]] — The glue
 - **Ratio 2:1** (②) · **Attack 30 ms** (③ — slow, transients pass) · **Release Auto** (④ — breathes with the tempo) · **Threshold for 1.5 dB GR on the beat** (①) · **Makeup** to exact unity (⑤ — level-matched A/B or it always sounds "better") · **Soft Clip OFF** (⑧ — let the dedicated limiter cap peaks) · **Dry/Wet 100%** (⑦)
 - **Why:** The SSL-bus-comp move — 1.5 dB of slow stereo compression is what makes a collection of buses sound like *a record*. More than 2–3 dB here means a bus is too hot upstream — fix it there, not with the glue comp.
 - 🎬 *From video:* BPM-time the release — the actual formula, not just "match the tempo": `60,000 ÷ BPM = one quarter note in ms`, ×4 for a whole note, minus the attack time = the release (140 BPM example: 429 ms → 1,716 ms whole note, minus attack).
   - An out-of-time release makes the return-to-unity land like a rogue transient and can mess up perceived timing.
-  - Pairs with a vari-mu character compressor for tone (not owned, see [[Plugin Wishlist]]) — this stage's Soft Clip is the closest owned stand-in for the harmonic-coloration half
-  - — Sage Audio, [Mastering Compression Settings](https://www.youtube.com/watch?v=YUn31aE9X_8)
+  - Pairs with a vari-mu character compressor for tone (not owned, see [[Plugin Wishlist]]) — this stage's Soft Clip is the closest owned stand-in for the harmonic-coloration half.
+  - *Source:* Sage Audio, [Mastering Compression Settings](https://www.youtube.com/watch?v=YUn31aE9X_8)
 - 🎬 *From video:* when a kick dominates this stage's gain reduction on a kick-heavy mix, filter the compressor's own detector — a **self-sidechain highpass at ~70 Hz** — rather than reaching for an external sidechain track
   - The kick's dominant low end stops driving the compressor by itself while everything above 70 Hz (including the kick's own transient content) still triggers it normally.
-  - Worked settings on a gentle lo-fi glue pass: ratio 2:1, attack ~100 ms, release ~100 ms (slow enough that individual transients pass through), target only 2–3 dB GR max, landing ~2 dB with the self-sidechain filter engaged
+  - Worked settings on a gentle lo-fi glue pass: ratio 2:1, attack ~100 ms, release ~100 ms (slow enough that individual transients pass through), target only 2–3 dB GR max, landing ~2 dB with the self-sidechain filter engaged.
   - Max Konyi, [Final Mix & Master | Studio One LoFi Tutorial | Part 9](https://www.youtube.com/watch?v=-OKUCuyLBSg)
   - → [[Sidechaining]], [[Compression]]
 - 🎬 *From video:* a mastering-specific target for this stage — **1–2 dB total, Peak/RMS switch biased toward RMS with a little Peak blended in**, tuned so it's inaudible as compression, just quieter.
   - The point: keeping this stage this light shrinks §8's job down to a few dB, which is what keeps the limiter itself from sounding noticeable.
-  - — Sage Audio, [The Only Music Mastering Video You'll Ever Need](https://www.youtube.com/watch?v=M88T8jFL2uU)
+  - *Source:* Sage Audio, [The Only Music Mastering Video You'll Ever Need](https://www.youtube.com/watch?v=M88T8jFL2uU)
 - 🎬 *From video:* whether to compress at this stage at all is a real question, not a given — mastering compression is often debated and should be used **only if the master actually needs it**.
-  - When it is warranted, compressor *type* sets the character: **optical** reads smooth/gentle (good for a subtle glue pass, matching this stage's own light-touch settings above), **digital** reads more aggressive (better suited to louder/harder genres)
-  - Pick the type for the genre before dialing in the settings above
-  - — Sage Audio, [How to Setup Your Mastering Chain](https://www.youtube.com/watch?v=Y-5B4kOXUoM)
+  - When it is warranted, compressor *type* sets the character: **optical** reads smooth/gentle (good for a subtle glue pass, matching this stage's own light-touch settings above), **digital** reads more aggressive (better suited to louder/harder genres).
+  - Pick the type for the genre before dialing in the settings above.
+  - *Source:* Sage Audio, [How to Setup Your Mastering Chain](https://www.youtube.com/watch?v=Y-5B4kOXUoM)
 - 🎬 *From video:* an alternative to this stage's plain glue setting — **mid-side processing with de-linked triggering**, so the mid image compresses more than the side (mid usually drives the detector more), reading as stereo expansion without ever isolating processing to the mid alone.
-  - Paired feature on the source unit: **"dual phase rotation"** — mild phase cancellation introduced at higher frequencies, netting a fuller-sounding low end as a side effect
+  - Paired feature on the source unit: **"dual phase rotation"** — mild phase cancellation introduced at higher frequencies, netting a fuller-sounding low end as a side effect.
   - Worth trying on any owned M/S-capable bus compressor even without a name match (source plugin unclear from captions — see [[Plugin Wishlist]]). — Sage Audio, [How to Master a Song Start to Finish](https://www.youtube.com/watch?v=aUygMNRx2yE)
   - → [[Width and Stereo]]
 - 🎬 *From video:* glue isn't only what THIS stage does — it's also a function of which buses/groups get routed together upstream.
@@ -131,8 +131,8 @@ Corrective EQ → adaptive clarity → glue → tape → imaging → density →
   - His own master-stage glue chain (SSL-style comp + a subtractive GML-style EQ cutting ~300 Hz, a small additive Sontec-style "flavor" boost ~1 kHz) runs from EARLY in the mix, the same "mix-into-it" mode this chain documents at the top of this section — not just at export.
   - → [[Session Templates]], [[Masking and Carving]], [[EQ]] — Mix with the Masters (Rafa Sardina), [[Rafa Sardina's mixing workflow]]
 - 🎬 *From video:* the SSL-bus-comp move taken further — as ONE of several parallel stereo buses (a "multibus" setup, not this chain's single-glue-stage default) each doing a little, summed together.
-  - Checked at the loudest chorus, GR reads "barely three [dB]" at **30 ms / 4:1 ratio / 0.1 s release**
-  - Fast enough to never audibly hold the signal
+  - Checked at the loudest chorus, GR reads "barely three [dB]" at **30 ms / 4:1 ratio / 0.1 s release**.
+  - Fast enough to never audibly hold the signal.
   - Paired with a second parallel-blend compressor run mostly dry and a passive tube EQ engaged for its circuit coloration alone, no EQ move dialed in.
   - The driving constraint: an explicit brief to avoid sounding "overly compressed." Full structure (multiple simultaneous parallel buses, doubling via a second bus, the bypassed-vs-engaged A/B demo method) on [[Parallel Processing]].
   - → [[Solid Bus Comp]], [[UAD Pultec EQP-1A]], [[Parallel Processing]], [[Compression]] — Michael Brauer (Mix with the Masters), [[The power of multi-bus processing with Michael Brauer]]
@@ -144,14 +144,14 @@ Corrective EQ → adaptive clarity → glue → tape → imaging → density →
   - Bussing several tracks to a physical tape deck together and consolidating them to a stereo pass produces glue credited specifically to "tape's compression and saturation," the same principle this plugin runs here, just done earlier and on hardware.
   - Also worth remembering: an A/B test found an all-digital mix of the same song read as *more* characterful than the tape-printed version — most of what reads as "warmth" gets decided upstream of this stage, not created by it.
   - See [[Committing and Printing]]
-  - — Zach Scholz, [Using Analog Tape to Glue a Mix Together](https://www.youtube.com/watch?v=Xk0LYE7HGAI) & [Why 70's Records Sound so Warm](https://www.youtube.com/watch?v=s6eGa5NOTYg)
+  - *Source:* Zach Scholz, [Using Analog Tape to Glue a Mix Together](https://www.youtube.com/watch?v=Xk0LYE7HGAI) & [Why 70's Records Sound so Warm](https://www.youtube.com/watch?v=s6eGa5NOTYg)
 
 ### 5. [[Ozone 9 Imager]] — Imaging
 - Band 1 (<120 Hz): width DOWN to 0 (mono low end — punch and vinyl/club safety) · top band: +5–10% width max if the mix needs it
 - **Why:** Frequency-dependent width is the safe kind: mono where power lives, wide where sparkle lives.
 - 🎬 *From video:* measured research puts a hard number on "safe" width
-  - Commercial masters keep L/R RMS within **0.8 dB** of each other, expansion above 200 Hz is fine but small at this stage, and any expansion here should be an M/S-balance/EQ move (this stage), never delay-based
-  - a demonstrated A/B showed a delay-based expander losing focus on centered elements (lead vocal/bass/kick/snare) where an EQ-based side-image boost didn't.
+  - Commercial masters keep L/R RMS within **0.8 dB** of each other, expansion above 200 Hz is fine but small at this stage, and any expansion here should be an M/S-balance/EQ move (this stage), never delay-based.
+  - A demonstrated A/B showed a delay-based expander losing focus on centered elements (lead vocal/bass/kick/snare) where an EQ-based side-image boost didn't.
   - Amplify what's already there in the side image rather than manufacture new inter-channel differences. — Sage Audio, [Audio Mastering Science: Using Research to Make Informed Decisions](https://www.youtube.com/watch?v=21dpmumO4So)
   - → [[Width and Stereo]]
 - 🎬 *From video:* a third additive mid-side EQ recipe for this stage, distinct from the two boost/attenuate recipes below — ear-sensitivity-driven rather than phase-driven.
@@ -159,9 +159,9 @@ Corrective EQ → adaptive clarity → glue → tape → imaging → density →
   - Placed after the corrective/de-essing/dynamics stages, same "additive EQ goes later" sequencing this chain already follows at §1.
   - → [[EQ]] — Sage Audio, [How to Make a Mastering Chain](https://www.youtube.com/watch?v=WNkkwWh7DJg)
 - 🎬 *From video:* a mid/side EQ width recipe pairing a matched boost/attenuate move rather than boosting the side alone
-  - Boost the **mid** image at **~80 Hz** (kick) and **~2 kHz** (vocal), then **attenuate the side image at those same two frequencies** to reduce phase cancellation between the mid and side content
-  - Separately, a **high shelf on the side image** widens perceived top end "more times than not." Distinct from this stage's existing mid/side EQ entries (which pair a side HPF + mid ~2.5 kHz boost, no matching side attenuation)
-  - a genuine alternative recipe, worth A/B'ing rather than a straight replacement.
+  - Boost the **mid** image at **~80 Hz** (kick) and **~2 kHz** (vocal), then **attenuate the side image at those same two frequencies** to reduce phase cancellation between the mid and side content.
+  - Separately, a **high shelf on the side image** widens perceived top end "more times than not." Distinct from this stage's existing mid/side EQ entries (which pair a side HPF + mid ~2.5 kHz boost, no matching side attenuation).
+  - A genuine alternative recipe, worth A/B'ing rather than a straight replacement.
   - → [[Width and Stereo]] — Sage Audio, [How to EQ Your Master](https://www.youtube.com/watch?v=GF-XMVa3lW8)
 - 🎬 *From video:* four ADDITIVE dynamic-EQ moves that belong at this point in the chain — after §3/§4's compression and saturation, per this chain's own additive-dynamic-EQ sequencing rule (§1, and see [[EQ]]).
   - **Kick:** a Dynamic bell centered on the kick's most prominent spectrum frequency, expanded **+3 dB** above the filter.
@@ -177,10 +177,10 @@ Corrective EQ → adaptive clarity → glue → tape → imaging → density →
 - 🎬 *From video:* a developer-recommended operating method for this stage, distinct from its existing Effect-15–30%/Curve-0 setting above — **Effect to 100, then use Input to dial how aggressive the processing reads**, rather than a low fixed Effect amount.
   - Framed as prioritizing signal content with a positive value over content with a negative value, raising the ratio of signal-to-silence — the same upward-processing mechanism this stage already runs, just driven from the opposite end of the Effect knob.
   - Worth A/B'ing against the existing setting rather than a straight swap.
-  - — Sage Audio, [How to Make a Mastering Chain](https://www.youtube.com/watch?v=WNkkwWh7DJg)
+  - *Source:* Sage Audio, [How to Make a Mastering Chain](https://www.youtube.com/watch?v=WNkkwWh7DJg)
 - 🎬 *From video:* Disclosure's current master is basically **just this + a clipper** — Inflator does the upward loudness, no EQ or comp on the bus — Disclosure, [NO CAP](https://youtu.be/kz5dmb3QdI8).
 - 🎬 *From video (optional, rare):* **if — and only if — a mix reads disjointed rather than cohesive** (elements sound like they were recorded in different rooms), a subtle reverb send can go **right here**
-  - After this stage's upward compression, before §7's clipper and §8's peak limiter
+  - After this stage's upward compression, before §7's clipper and §8's peak limiter.
   - Following a mastering-reverb tip: dial the send in with the limiter engaged (its makeup gain exposes tails that seemed subtle unlimited), check both loud and sparse sections and automate the send if no one level covers both, and use a realistic convolution reverb ([[Hybrid Reverb]]) or one with EQ + early/mid/late reflection control ([[ValhallaRoom]]) to boost cohesion only in the specific bands/reflection stages that sound disjointed.
   - Never reach for this if the mix is already too blurred/masked — it will only make that worse. — Sage Audio, [Reverb on a Master: Everything You Need to Know](https://www.youtube.com/watch?v=vzJSKU7kGrU)
   - → [[Reverb]], [[Depth and Space]]
@@ -192,16 +192,19 @@ Corrective EQ → adaptive clarity → glue → tape → imaging → density →
   - Some call it a "soft clipper" but the wave-shaping is far more gradual than a clip's flat-topped squaring — Sage Audio, [Stop Limiting Your Masters](https://www.youtube.com/watch?v=s_LDCzWx20g)
   - → [[Clipping and Loudness]]
 - 🎬 *From video:* whichever saturation source this stage (or a parallel saturator alongside it) uses
-  - Tape, tube, transistor, or otherwise, each with its own harmonic "clarity"/character flavor
-  - Keep it **subtle** at the mastering stage specifically (overdone saturation here reads as unpleasant distortion, not glue), and if the plugin offers it, **enable 2x-or-more oversampling** so the added harmonics don't alias
-  - — Sage Audio, [How to Setup Your Mastering Chain](https://www.youtube.com/watch?v=Y-5B4kOXUoM)
+  - Tape, tube, transistor, or otherwise, each with its own harmonic "clarity"/character flavor.
+  - Keep it **subtle** at the mastering stage specifically (overdone saturation here reads as unpleasant distortion, not glue), and if the plugin offers it, **enable 2x-or-more oversampling** so the added harmonics don't alias.
+  - *Source:* Sage Audio, [How to Setup Your Mastering Chain](https://www.youtube.com/watch?v=Y-5B4kOXUoM)
 - 🎬 *From video:* pair this stage with a frequency-split parallel saturator for a two-tool density move
   - This stage does overall density (increase Effect, adjust Input to compensate), then a parallel valve/tube saturator (PSP per captions, exact model unclear, see [[Plugin Wishlist]]) split so its low section targets the **kick's fundamental** specifically and its high section targets **vocal presence** specifically, not a generic wide low/high split.
   - Result: the whole mix reads fuller from this stage while the kick and vocal specifically get more prominent from the saturator's targeted split. — Sage Audio, [How to Master a Song Start to Finish](https://www.youtube.com/watch?v=aUygMNRx2yE)
   - → [[Saturation and Distortion]]
 - 🎬 *From video:* a direct mechanical comparison between this stage and the (unowned) Sonnox Oxford Limiter's Enhance function, answering a question the source says comes up often
-  - **Enhance is the same processing as this stage with Curve set to 50**
-    - , but the two units land differently: this stage's harmonics run higher in amplitude in the lows and much subtler in the highs, while Enhance reads more balanced overall with extra emphasis on high-frequency harmonics that "tie the high range back in to the song's root note." Sharpens the Inflator-vs-Enhance comparison already logged on [[Plugin Wishlist]] with a concrete parameter match (Curve 50) rather than a general "similar processing" note.
+  - **Enhance is the same processing as this stage with Curve set to 50**.
+    - But the two units land differently:
+      - This stage's harmonics run higher in amplitude in the lows and much subtler in the highs.
+      - Enhance reads more balanced overall, with extra emphasis on high-frequency harmonics that "tie the high range back in to the song's root note."
+    - Sharpens the Inflator-vs-Enhance comparison already on [[Plugin Wishlist]] with a concrete parameter match (Curve 50) rather than a general "similar processing" note.
   - → [[Plugin Wishlist]] — Sage Audio, [My Favorite Mastering Chain - Why Simple is Better](https://www.youtube.com/watch?v=bLVMsAwjRPw)
 
 ### 7. [[kHs Clipper]] — Clip the peaks
@@ -229,17 +232,17 @@ Corrective EQ → adaptive clarity → glue → tape → imaging → density →
   - Aliasing gets the same "why" here too: exceeding the frequency ceiling a low session sample rate (44.1 kHz) can represent reflects the excess back down the spectrum as harsh distortion — the mechanism behind this stage's own oversampling note above.
   - → [[Limiting]], [[Pro-L 2]] — Sage Audio, [How to Master Loud and Clear Without Sounding Harsh](https://www.youtube.com/watch?v=cy-S6YmVe2U)
 - 🎬 *From video:* aggressive limiting is one of the more likely places in the whole chain to introduce aliasing
-  - Since this stage does the most nonlinear work of any stage here, **enable oversampling specifically at this stage** if the limiter offers it, not just as general practice elsewhere in the chain
-  - — Sage Audio, [How to Setup Your Mastering Chain](https://www.youtube.com/watch?v=Y-5B4kOXUoM)
+  - Since this stage does the most nonlinear work of any stage here, **enable oversampling specifically at this stage** if the limiter offers it, not just as general practice elsewhere in the chain.
+  - *Source:* Sage Audio, [How to Setup Your Mastering Chain](https://www.youtube.com/watch?v=Y-5B4kOXUoM)
 - 🎬 *From video:* a concrete release-time ladder for this stage, faster than this chain's own ">100 ms" target above
-  - 50 ms is the sweet spot for a loud master without introducing distortion, faster mildly-to-moderately distorts, 250 ms+ for smoother, 5–10 ms for maximum loudness if some distortion is acceptable
+  - 50 ms is the sweet spot for a loud master without introducing distortion, faster mildly-to-moderately distorts, 250 ms+ for smoother, 5–10 ms for maximum loudness if some distortion is acceptable.
   - And a mechanical note on the Attack control specifically — a limiter's true attack is always near-instant, what the Attack knob actually sets is the time before the release envelope begins (quicker = less distortion, longer = louder).
-  - *Tension flag: the 50 ms figure sits below this chain's own "release above 100 ms" target elsewhere on this stage — worth A/B'ing both, not a default swap.*
+  - *Tension flag: the 50 ms figure sits below this chain's own "release above 100 ms" target elsewhere on this stage — worth A/B'ing both, not a default swap.*.
   - → [[Limiting]], [[Pro-L 2]] — Sage Audio, [How to Limit Your Master](https://www.youtube.com/watch?v=SrFwQqDMJQM)
 - 🎬 *From video:* on a simple lo-fi master with no dedicated clipper stage, push the limiter's **input gain up** until GR on the loudest hits lands ~2–3 dB (matching whatever the glue comp above already targeted), then pull the **ceiling back an extra ~1 dB** below 0 dBTP as insurance against **intersample peaks**
   - True-peak overs that MP3/lossy export can introduce even on a file that measures clean on a sample-peak meter.
-  - If the kick alone is still pushing the loudest reduction, trim the kick's own fader ~1–1.5 dB rather than fighting it purely at the limiter, then add a small amount back at the limiter's input (~1 dB) to recover the lost loudness
-  - a two-knob back-and-forth (source level vs. limiter drive), not a single "crank the limiter" move
+  - If the kick alone is still pushing the loudest reduction, trim the kick's own fader ~1–1.5 dB rather than fighting it purely at the limiter, then add a small amount back at the limiter's input (~1 dB) to recover the lost loudness.
+  - A two-knob back-and-forth (source level vs. limiter drive), not a single "crank the limiter" move.
   - Max Konyi, [Final Mix & Master | Studio One LoFi Tutorial | Part 9](https://www.youtube.com/watch?v=-OKUCuyLBSg)
   - → [[Limiting]], [[Clipping and Loudness]]
 - 🎬 *From video:* keep channels **linked (or mostly linked)** here
@@ -249,21 +252,21 @@ Corrective EQ → adaptive clarity → glue → tape → imaging → density →
 - 🎬 *From video:* a tool-agnostic target for this stage
   - **release above 100 ms, channel link ~60–80%, max 3 dB of attenuation.** If more GR than that is needed to hit an LUFS target, the fix is upstream (more upward processing at §6, more peak attenuation) rather than pushing Threshold harder here.
   - After limiting, re-listen rather than trust a number — if the quiet detail pushed forward doesn't sound right, revisit §1/this-pass's tone EQ, not this device.
-  - — Sage Audio, [The Only Music Mastering Video You'll Ever Need](https://www.youtube.com/watch?v=M88T8jFL2uU)
+  - *Source:* Sage Audio, [The Only Music Mastering Video You'll Ever Need](https://www.youtube.com/watch?v=M88T8jFL2uU)
 - 🎬 *From video:* a named two-limiter-in-series pairing for a specific combined character
-  - The (unowned) Sonnox Oxford Limiter first (credited with a "thick and full" sound, mainly its Enhance function — see [[Plugin Wishlist]]), then [[Pro-L 2]] second ("modern," dynamic algorithm retains impact)
+  - The (unowned) Sonnox Oxford Limiter first (credited with a "thick and full" sound, mainly its Enhance function — see [[Plugin Wishlist]]), then [[Pro-L 2]] second ("modern," dynamic algorithm retains impact).
   - Combined, described as full/aggressive/upfront, corroborating the two-limiters-in-series idea already in this chain's Wolfgang Gartner bullet below with a different named pairing.
   - Paired stance: avoid this stage's true-peak mode specifically, run oversampling + very low lookahead instead.
   - Loudness check on the finished example: **~−10 LUFS integrated**, called good for streaming even accepting some platform turn-down — a touch more moderate than this chain's own −9 to −7 LUFS-I pop/trap target above.
-    - — Sage Audio, [How to Master a Song Start to Finish](https://www.youtube.com/watch?v=aUygMNRx2yE)
+    - *Source:* Sage Audio, [How to Master a Song Start to Finish](https://www.youtube.com/watch?v=aUygMNRx2yE)
   - → [[Limiting]], [[Clipping and Loudness]]
 - 🎬 *From video:* a "maximizer" is mechanically the same device as a limiter — uniform input amplification until the ceiling, look-ahead brick-wall attenuation on peaks — so treating this stage as gentler than "limiting" is a labeling illusion
   - If transient impact matters more than raw loudness here, lean harder on §3 [[Glue Compressor]]'s dry blend or a multiband [[Saturn 2]] pass upstream instead of pushing more GR at this stage — Sage Audio, [Stop Limiting Your Masters](https://www.youtube.com/watch?v=s_LDCzWx20g)
   - → [[Limiting]]
 - 🎬 *From video:* an entry-level version of this stage's anti-distortion recipe
-  - a combination of **oversampling + look-ahead + true-peak detection**, with true-peak detection framed straightforwardly as "reduces the output by the needed amount to avoid clipping." *Tension flag: this stage's own true-peak stance above (skip TP mode, pull the ceiling down + oversample + short lookahead instead) argues the opposite on true-peak specifically
-  - Read this source as the beginner framing of the same three tools, not a reason to re-enable TP mode here.*
-  - Also worth the reminder for lossy export specifically: pull the output **1–2 dB below 0 dBTP**, not just to 0 dBFS, since lossy encoding (MP3/streaming) can push near-0 dB content over on re-encode even when the source measures clean
+  - A combination of **oversampling + look-ahead + true-peak detection**, with true-peak detection framed straightforwardly as "reduces the output by the needed amount to avoid clipping." *Tension flag: this stage's own true-peak stance above (skip TP mode, pull the ceiling down + oversample + short lookahead instead) argues the opposite on true-peak specifically.
+  - Read this source as the beginner framing of the same three tools, not a reason to re-enable TP mode here.*.
+  - Also worth the reminder for lossy export specifically: pull the output **1–2 dB below 0 dBTP**, not just to 0 dBFS, since lossy encoding (MP3/streaming) can push near-0 dB content over on re-encode even when the source measures clean.
   - Sage Audio, [How to Gain Stage Your Master](https://www.youtube.com/watch?v=WW4bnNi4DAA)
   - → [[Limiting]], [[Clipping and Loudness]]
 - 🎬 *From video:* a worked real-mix demonstration of how little this stage should have to do when the upstream stages already build loudness through upward maximization
@@ -277,53 +280,53 @@ Corrective EQ → adaptive clarity → glue → tape → imaging → density →
 - 🎬 *From video:* after limiting, check **LUFS and dB true peak separately** on a metering plugin — they measure different things and neither substitutes for the other
   - LUFS is the master's loudness, dB true peak is its actual ceiling risk.
   - If true peak reads above 0 dBTP, go back and pull the limiter's output ceiling down rather than trusting the LUFS number alone.
-  - General streaming-safe starting range (wider than this chain's own tighter −9 to −7 LUFS-I pop/trap target above): **−14 to −8 LUFS integrated**, **−2 to −0.5 dBTP**
-  - — Sage Audio, [How to Setup Your Mastering Chain](https://www.youtube.com/watch?v=Y-5B4kOXUoM)
+  - General streaming-safe starting range (wider than this chain's own tighter −9 to −7 LUFS-I pop/trap target above): **−14 to −8 LUFS integrated**, **−2 to −0.5 dBTP**.
+  - *Source:* Sage Audio, [How to Setup Your Mastering Chain](https://www.youtube.com/watch?v=Y-5B4kOXUoM)
 
 ## Export
 - 🎬 *From video:* export **three separate versions** rather than one all-purpose file
-  - (1) a **high-resolution version** at the same settings as the mastering session itself (the archival master), (2) a **streaming version** set to the highest bit depth/sample rate each distribution service will accept (services differ — check the spec before exporting), and (3) a **320 kbps file**, useful for sharing and radio promotion where file size matters more than the last bit of fidelity
-  - — Sage Audio, [How to Setup Your Mastering Chain](https://www.youtube.com/watch?v=Y-5B4kOXUoM)
+  - (1) a **high-resolution version** at the same settings as the mastering session itself (the archival master), (2) a **streaming version** set to the highest bit depth/sample rate each distribution service will accept (services differ — check the spec before exporting), and (3) a **320 kbps file**, useful for sharing and radio promotion where file size matters more than the last bit of fidelity.
+  - *Source:* Sage Audio, [How to Setup Your Mastering Chain](https://www.youtube.com/watch?v=Y-5B4kOXUoM)
 
 ## Variations
 - **A minimal 7-stage personal "why simple is better" chain, sourced whole — built entirely around protecting transients, distinct from this chain's own 8-stage default and from the two other condensed models already logged below (the minimal 5-stage and 3-stage lo-fi models).**
-  - In sequence: (1) subtractive EQ only — a side-image HPF at **12 dB/octave** (gentler slope than this chain's other side-HPF entries, chosen to minimize phase rotation while still centering lows) plus a mid-image bell dip for sibilance, minimal changes on principle since all EQ types affect transients to some degree (see §1 inline note above)
-  - (2) multiband [[Saturn 2]], **lows only** — isolate kick/bass/snare fundamentals into one band and saturate that fair amount, leave the highs untouched, which also means no oversampling is needed (no low-band harmonic can alias) and so none of oversampling's own linear-phase transient cost either
-  - (3)/(4) two stacked upward-maximization stages instead of downward compression
-  - **bx_masterdesk Classic** (free, Brainworx/Plugin Alliance — new to [[Plugin Wishlist]]) run near-default for its classic-hardware-like frequency response and dithering-like harmonic character, then **Eventide Omnipressor with compression/expansion both OFF**, simply inserted for the few dB of upward maximization and strong 3rd-order harmonic that inserting it alone produces (both unowned, see [[Plugin Wishlist]])
-  - (5) final mid-side EQ — a light ~6 dB/octave side refocus, a dip of the 3rd-order harmonic the saturation/maximization stages built up, a **stereo expansion isolated to the mid-frequency range specifically** (not a blanket side boost — see [[Width and Stereo]]), and a high-shelf air move
-  - (6) the (unowned) **Sonnox Oxford Limiter run for its Enhance function, not for limiting** (see §6 inline note above for the Curve-50 comparison)
+  - In sequence: (1) subtractive EQ only — a side-image HPF at **12 dB/octave** (gentler slope than this chain's other side-HPF entries, chosen to minimize phase rotation while still centering lows) plus a mid-image bell dip for sibilance, minimal changes on principle since all EQ types affect transients to some degree (see §1 inline note above).
+  - (2) multiband [[Saturn 2]], **lows only** — isolate kick/bass/snare fundamentals into one band and saturate that fair amount, leave the highs untouched, which also means no oversampling is needed (no low-band harmonic can alias) and so none of oversampling's own linear-phase transient cost either.
+  - (3)/(4) two stacked upward-maximization stages instead of downward compression.
+  - **bx_masterdesk Classic** (free, Brainworx/Plugin Alliance — new to [[Plugin Wishlist]]) run near-default for its classic-hardware-like frequency response and dithering-like harmonic character, then **Eventide Omnipressor with compression/expansion both OFF**, simply inserted for the few dB of upward maximization and strong 3rd-order harmonic that inserting it alone produces (both unowned, see [[Plugin Wishlist]]).
+  - (5) final mid-side EQ — a light ~6 dB/octave side refocus, a dip of the 3rd-order harmonic the saturation/maximization stages built up, a **stereo expansion isolated to the mid-frequency range specifically** (not a blanket side boost — see [[Width and Stereo]]), and a high-shelf air move.
+  - (6) the (unowned) **Sonnox Oxford Limiter run for its Enhance function, not for limiting** (see §6 inline note above for the Curve-50 comparison).
   - (7) **Voxengo Elephant** as a nearly-inert final limiter (see §8 inline note above) — by this point in the chain so much loudness has already been built upward that the limiter barely attenuates.
   - The throughline distinguishing this from the chain's other condensed models: minimizing processing stages that reshape peaks (EQ, saturation, brick-wall limiting) in favor of ones that build loudness from the quiet end up.
   - → [[Saturn 2]], [[Oxford Inflator]], [[Width and Stereo]], [[Plugin Wishlist]] — Sage Audio, [My Favorite Mastering Chain - Why Simple is Better](https://www.youtube.com/watch?v=bLVMsAwjRPw)
 - **A milder partial-delink alternative to full dual-mono below: Sage Audio's own stated default is Channel Link ⑥ pulled to only ~30%, not fully unlinked.**
   - 🎬 *From video:* enough link left for some stereo cohesion, loose enough to retain most of the per-channel independent detection/attenuation that a fully-linked limiter gives up — a middle point between §8's 60–80%-linked default below and the full dual-mono variation immediately below this one.
-  - *Tension flag: same direction as the dual-mono entry below, same contradiction with §8's L/R-RMS-within-0.8-dB research target — treat as another A/B point on the same spectrum, not a second, separate default.*
+  - *Tension flag: same direction as the dual-mono entry below, same contradiction with §8's L/R-RMS-within-0.8-dB research target — treat as another A/B point on the same spectrum, not a second, separate default.*.
   - → [[Pro-L 2]], [[Limiting]], [[Width and Stereo]] — Sage Audio, [Limiter Masterclass](https://www.youtube.com/watch?v=LZxglknf3xA)
 - **Dual-mono (unlinked L/R) limiting — a loudness-first alternative to §8's default linked-channel setting, worth A/B'ing rather than adopting outright.**
-  - 🎬 *From video:* split the signal into left and right channels, run identical limiters on each **unlinked** (similar to pulling Channel Link low/off) so each side only attenuates when *its own* channel crosses threshold
-  - a loud hit on one side no longer forces gain reduction on the quieter side too, which pushes the achievable level noticeably higher before attenuation gets aggressive.
+  - 🎬 *From video:* split the signal into left and right channels, run identical limiters on each **unlinked** (similar to pulling Channel Link low/off) so each side only attenuates when *its own* channel crosses threshold.
+  - A loud hit on one side no longer forces gain reduction on the quieter side too, which pushes the achievable level noticeably higher before attenuation gets aggressive.
   - Named specifically effective on the **Sonnox Oxford Limiter**, using its **Enhance** function to amplify quiet detail alongside the peak-down limiting (see [[Plugin Wishlist]] — unowned).
-  - *Tension flag: this directly contradicts §8's existing linked-channel recommendation, sourced from a different Sage Audio video's research finding that commercial masters keep L/R RMS within 0.8 dB of each other
+  - *Tension flag: this directly contradicts §8's existing linked-channel recommendation, sourced from a different Sage Audio video's research finding that commercial masters keep L/R RMS within 0.8 dB of each other.
   - Unlinked limiting is exactly the kind of processing that can push a channel outside that range.
-  - Try it on [[Pro-L 2]] (Channel Link pulled down) as an experiment, not a default swap.*
+  - Try it on [[Pro-L 2]] (Channel Link pulled down) as an experiment, not a default swap.*.
   - → [[Limiting]], [[Pro-L 2]], [[Width and Stereo]] — Sage Audio, [Mastering Loud But Not Squashed](https://www.youtube.com/watch?v=YJVE4_CQ9Ts)
 - **Trap/EDM loud:** kHs Clipper harder (2–3 dB), Maximizer IRC IV Modern, target −7 to −8 LUFS.
 - **Ballad/acoustic:** skip the clipper, Inflator ≤15%, target −11 to −12 LUFS, let it breathe.
 - **Sending out for pro mastering:**
-  - Bypass stages 6–8, export peaking ≤ −6 dBFS, keep stages 1–5 if they're "the sound." 🎬 *From video:* Disclosure send **−10 to −6 dBFS** with the clipper/limiter fully bypassed — a controlled, saturated, quieter file beats a hot one
-  - The mastering house has the vintage gear (a Fairchild) to do the loudness
-  - — Disclosure, [NO CAP](https://youtu.be/kz5dmb3QdI8) & [Looking For Love](https://youtu.be/NlJt0pCptGk).
+  - Bypass stages 6–8, export peaking ≤ −6 dBFS, keep stages 1–5 if they're "the sound." 🎬 *From video:* Disclosure send **−10 to −6 dBFS** with the clipper/limiter fully bypassed — a controlled, saturated, quieter file beats a hot one.
+  - The mastering house has the vintage gear (a Fairchild) to do the loudness.
+  - *Source:* Disclosure, [NO CAP](https://youtu.be/kz5dmb3QdI8) & [Looking For Love](https://youtu.be/NlJt0pCptGk).
 - **New York style upward compression, isolated to a mid frequency band — an alternative or supplement to running §6 Oxford Inflator wide-band.**
-  - 🎬 *From video:* send + aux
-  - Linear-phase EQ high-pass + low-pass on the aux to isolate a mid band (worked example: 400 Hz–4 kHz)
+  - 🎬 *From video:* send + aux.
+  - Linear-phase EQ high-pass + low-pass on the aux to isolate a mid band (worked example: 400 Hz–4 kHz).
   - [[Oxford Inflator]]'s Effect at 100% on that isolated band
   - Blend the processed band back in with the original until balanced.
   - The dynamic range of that band shrinks and previously-masked detail inside it becomes clearly audible — more surgical than the direct-insert §6 approach when only one range (e.g. vocal clarity) needs the upward-compression treatment.
   - Same EQ-drives-the-processor option as the parallel-compression variation below applies for extra emphasis (worked example: a 2 kHz bell for vocal clarity, a ~500 Hz side-image boost).
   - → [[Parallel Processing]], [[Oxford Inflator]] — Sage Audio, [Mastering Compression Settings](https://www.youtube.com/watch?v=YUn31aE9X_8)
 - **Parallel-compression / saturation-driven alternative to stages 6–8 (skip the clip+limit stack entirely).**
-  - 🎬 *From video:* when transient impact matters more than absolute loudness, swap the Inflator→Clipper→Maximizer stack for a parallel-compression pass ([[Pro-C 2]] compressed hard, Dry Gain blended to ~50/50 so peak attenuation only lands on half the output) or a subtle multiband [[Saturn 2]] pass (Subtle Tube/Tape + Dynamic style, per-band amounts)
+  - 🎬 *From video:* when transient impact matters more than absolute loudness, swap the Inflator→Clipper→Maximizer stack for a parallel-compression pass ([[Pro-C 2]] compressed hard, Dry Gain blended to ~50/50 so peak attenuation only lands on half the output) or a subtle multiband [[Saturn 2]] pass (Subtle Tube/Tape + Dynamic style, per-band amounts).
   - Both chase the same "amplify quiet detail" loudness goal this chain's own §6–§8 stack does, without a brick-wall algorithm ever shaving every peak — Sage Audio, [Stop Limiting Your Masters](https://www.youtube.com/watch?v=s_LDCzWx20g)
   - → [[Clipping and Loudness]], [[Parallel Processing]]
 
@@ -342,7 +345,7 @@ Corrective EQ → adaptive clarity → glue → tape → imaging → density →
 - **A deliberately reactive, light-touch Stereo Bus routine — only reach for processing "if I need it," and when it's warranted, two named go-to plugins in a fixed order.**
   - Kaytranada mix engineer Neal Pogue's whole 2-bus philosophy in one line: "I don't reach for the EQ or a compressor until I listen first"
   - Decide by ear whether the bus needs anything before opening a single plugin, corroborating this chain's own §3 "whether to compress at all is a real question" framing with a working engineer's stated habit rather than a tutorial rule.
-  - When he does reach for something: an unowned **Waves L2 Ultramaximizer** first (Threshold −2.6, "very light, but it opens it up a little bit more" — see [[Plugin Wishlist]]), then [[Ozone 9 Equalizer]] (a barely-there +0.3 dB ~80 Hz / +0.8 dB ~8 kHz pass) into [[Ozone 9 Maximizer]] ("give it a little more beef, a little more heaviness")
+  - When he does reach for something: an unowned **Waves L2 Ultramaximizer** first (Threshold −2.6, "very light, but it opens it up a little bit more" — see [[Plugin Wishlist]]), then [[Ozone 9 Equalizer]] (a barely-there +0.3 dB ~80 Hz / +0.8 dB ~8 kHz pass) into [[Ozone 9 Maximizer]] ("give it a little more beef, a little more heaviness").
   - Demoed A/B with each stage bypassed in turn to show how little each one actually does.
   - Self-described lineage: "I come from the VU meter age... I still use my ears first," waveforms reserved for "fixing little things," not for judging whether a sound is good — full ears-first framing on [[Critical Listening for Mastering]].
   - → [[Ozone 9 Equalizer]], [[Ozone 9 Maximizer]], [[Plugin Wishlist]], [[Critical Listening for Mastering]] — Neal Pogue (Mix with the Masters), [[Understanding Kaytranada's vision with Neal Pogue]]
@@ -353,12 +356,17 @@ Corrective EQ → adaptive clarity → glue → tape → imaging → density →
   - Full write-up: [[Parallel Processing]].
   - → [[Solid Bus Comp]], [[UAD Pultec EQP-1A]], [[Parallel Processing]], [[Compression]], [[Referencing and Translation]] — Michael Brauer (Mix with the Masters), [[The power of multi-bus processing with Michael Brauer]]
 - **Master-bus glue applied specifically because the audience hears the mix small, not because it needs to be louder — a stated reason to run this chain even on a low-stakes lesson video.**
-  - "Computer speakers and phone speakers lose nuance and detail — printing loud/glued/mastered audio keeps it legible on small playback systems." Chain named: an **API summing plugin** + an **API bus compressor** ("just kind of use some general default settings and set it in a subtle way to sound nice" — maps onto owned [[API-2500]] and the SSL-style [[Solid Bus Comp]]), a **Waves SSL bus compressor**, and a **Waves 1073 plugin in mid-side** ("that just kind of widens everything out and gives everything a little bit of space" — an M/S EQ-widening move alongside this chain's own §5 [[Ozone 9 Imager]] stage).
+  - "Computer speakers and phone speakers lose nuance and detail — printing loud/glued/mastered audio keeps it legible on small playback systems."
+  - Chain named:
+    - An **API summing plugin**.
+    - An **API bus compressor** ("just kind of use some general default settings and set it in a subtle way to sound nice"); maps onto owned [[API-2500]] and the SSL-style [[Solid Bus Comp]].
+    - A **Waves SSL bus compressor**.
+    - A **Waves 1073 plugin in mid-side** ("that just kind of widens everything out and gives everything a little bit of space"); an M/S EQ-widening move alongside this chain's own §5 [[Ozone 9 Imager]] stage.
   - → [[API-2500]], [[Solid Bus Comp]], [[Width and Stereo]] — Jack Ruch, [My Home Recording Setup for Guitar](https://www.youtube.com/watch?v=KYTGFneEJ2A)
 - **Two distinct uses of a tape-emulation plugin on the SAME finished record: one to fake mic-bleed ambience buried in the mix, a separate straight pass afterward purely for vintage-tape color — plus a whole-mix pitch-shift as a genuinely final step, after everything else including this chain's own tape stage.**
-  - Recreating Marvin Gaye's soul sound: a tape plugin ("Reels") on the master with its noise/mic circuit engaged supplies a pitched-up, buried-low bleed-simulation layer (a texture-generation use, not this chain's own §4 tone-shaping use of [[Kramer Tape]])
-  - The finished sample then gets a second, un-pitched tape pass purely for color, matching this chain's own §4 role
-  - And, as the true last move — after the tape stage, not before it
+  - Recreating Marvin Gaye's soul sound: a tape plugin ("Reels") on the master with its noise/mic circuit engaged supplies a pitched-up, buried-low bleed-simulation layer (a texture-generation use, not this chain's own §4 tone-shaping use of [[Kramer Tape]]).
+  - The finished sample then gets a second, un-pitched tape pass purely for color, matching this chain's own §4 role.
+  - And, as the true last move — after the tape stage, not before it.
   - The entire finished sample is pitched DOWN 4 semitones so a vocal recorded at a different reference pitch lands back at its natural pitch while everything else settles into the target key.
   - Worth remembering as a chain-order edge case: a deliberate global pitch-shift can legitimately sit AFTER the tape/color stage when a source element's original pitch is the constraint being solved for.
   - → [[Kramer Tape]], [[Ambient Texture and Field Recording]], [[Pitch and Formant]], [[Plugin Wishlist]] — loner, [these 1970's soul secrets will change how you make melodies!?](https://www.youtube.com/watch?v=oRLzsshf6yg)
@@ -368,37 +376,37 @@ Corrective EQ → adaptive clarity → glue → tape → imaging → density →
   - → [[Saturn 2]], [[Oxford Inflator]], [[Width and Stereo]], [[Plugin Wishlist]] — Sage Audio, [My Favorite Mastering Chain - Why Simple is Better](https://www.youtube.com/watch?v=bLVMsAwjRPw)
 - **A named general mastering-chain order, corroborating this chain's own stage sequence rather than proposing a new one, plus the critical-listening/genre judgment behind choosing what each stage does.**
   - Stated order: corrective EQ → saturation → stereo imaging → maximization → clipping → limiting — matches this chain's own corrective EQ → glue → tape → imaging → density → clip → limit sequence closely.
-  - The video's real content is upstream of the chain itself: a five-category critical-listening framework (Dynamics, Loudness, Timbre, Width, Depth) and a genre-aware processing example (EDM wants a clipper not tape, jazz wants tape not a clipper)
+  - The video's real content is upstream of the chain itself: a five-category critical-listening framework (Dynamics, Loudness, Timbre, Width, Depth) and a genre-aware processing example (EDM wants a clipper not tape, jazz wants tape not a clipper).
   - Full breakdown on the new [[Critical Listening for Mastering]] note.
   - → [[Critical Listening for Mastering]], [[Saturation and Distortion]], [[Clipping and Loudness]], [[Width and Stereo]], [[Depth and Space]] — Sage Audio, [Before You Master Music, Watch This](https://www.youtube.com/watch?v=tEqcGkgHgqc)
 - **Another stage-by-stage Sage Audio mastering-chain walkthrough, distinct from this chain's other "How to Setup Your Mastering Chain" fundamentals source in naming a specific alternative option at nearly every stage rather than just the tool-agnostic order.**
   - First insert: subtractive EQ (this chain's own approach) OR a mastering preamp (unowned, see [[Plugin Wishlist]]).
   - De-essing: belongs right after the subtractive EQ, because a mix's already-de-essed vocal can still read sibilant once mastering raises overall level — a mixing engineer won't always account for that.
-  - Saturation type: **transformer** (moderate compression, attenuated highs, mellow) vs. **tube** (slight compression, extended transients, emphasizes both lows and highs)
+  - Saturation type: **transformer** (moderate compression, attenuated highs, mellow) vs. **tube** (slight compression, extended transients, emphasizes both lows and highs).
   - Stated preference for warm tube specifically for its 2nd-order harmonic. §6's density stage: a developer-recommended Effect-100/Input-driven operating method, an alternate recipe to this stage's existing setting (see §6 inline note above). §5's additive EQ: a third mid-side recipe (side highs+mids, mid 3–5 kHz, kick fundamental — see §5 inline note above).
   - Limiter: Oxford Limiter + Enhance (folds into [[Plugin Wishlist]]'s existing consolidated entry) plus an unclear-name free option (flagged, see wishlist).
   - New here: **automate mastering-stage saturation/upward-processing amount and limiter Enhance up during choruses or just the last chorus** for a more engaging, differentiated ending — see [[Automation]].
   - Also new: a −14 LUFS target stated as YouTube-normalization-specific rather than a general mastering target — a platform caveat, not a competing loudness recommendation for this chain's own targets above.
   - → [[Pro-Q 4]], [[Ozone 9 Imager]], [[Oxford Inflator]], [[De-essing]], [[Saturation and Distortion]], [[Automation]], [[Plugin Wishlist]] — Sage Audio, [How to Make a Mastering Chain](https://www.youtube.com/watch?v=WNkkwWh7DJg)
 - **A dedicated dynamic-EQ deep dive, organized around one sequencing rule this chain now follows explicitly: subtractive dynamic EQ at §1 (start of chain), additive dynamic EQ at §5 (after §3/§4's compression and saturation).**
-  - Four subtractive techniques (all now inline at §1): sibilance tamed by matching a Dynamic band to an analyzer's spikes
-  - Muddiness tamed with a Dynamic ~200 Hz band using the Isolate/solo tool to pin the exact frequency
-  - a masking-reduction "vocal augment" — a Dynamic side-image bell at 2 kHz, 2 dB range, that makes the mono vocal read louder by cutting what masks it rather than boosting it
+  - Four subtractive techniques (all now inline at §1): sibilance tamed by matching a Dynamic band to an analyzer's spikes.
+  - Muddiness tamed with a Dynamic ~200 Hz band using the Isolate/solo tool to pin the exact frequency.
+  - A masking-reduction "vocal augment" — a Dynamic side-image bell at 2 kHz, 2 dB range, that makes the mono vocal read louder by cutting what masks it rather than boosting it.
   - Hi-hats tamed with a Dynamic shelf ~8 kHz, attack/release pulled to ~2 ms if the EQ allows.
-  - Four additive techniques (all now inline at §5): a Dynamic expansion bell on the kick's fundamental (+3 dB)
-  - a Dynamic expansion bell ~2 kHz on the vocal (mid/stereo channel)
-  - a Dynamic expanding side-image shelf ~7 kHz+ for width that only engages with high-frequency content present
-  - a Dynamic band on the mid frequencies for power/impact, reading differently on the mid image (drums/vocal) vs. the side image (guitar body/reverb).
+  - Four additive techniques (all now inline at §5): a Dynamic expansion bell on the kick's fundamental (+3 dB).
+  - A Dynamic expansion bell ~2 kHz on the vocal (mid/stereo channel).
+  - A Dynamic expanding side-image shelf ~7 kHz+ for width that only engages with high-frequency content present.
+  - A Dynamic band on the mid frequencies for power/impact, reading differently on the mid image (drums/vocal) vs. the side image (guitar body/reverb).
   - The sequencing reason for the additive-after-compression rule: additive dynamic EQ run earlier amplifies the signal ahead of the compressor, provoking more aggressive gain reduction than intended.
   - → [[Pro-Q 4]], [[EQ]], [[Masking and Carving]], [[Width and Stereo]], [[De-essing]], [[Kick Design]] — Sage Audio, [How to Use Dynamic Eq During Mastering](https://www.youtube.com/watch?v=tvuBplNrYMs)
 - **The mechanical "why" behind three numbers this chain already uses at §6/§8, sourced whole from a general loudness-without-harshness explainer.**
   - A worked wavelength/period derivation for §8's ~50 ms release floor (20 Hz's period is `1/20 s = 50 ms`; release shorter than a frequency's period can distort it mid-cycle, so 50 ms is a floor for full-range accuracy, not a target to undercut).
   - The "reflects down the spectrum" mechanism behind aliasing distortion at low session sample rates (44.1 kHz), the reason §8's oversampling note above exists.
-  - And, upstream of §6, **low-level (upward) compression** explained the same way this chain's §6 [[Oxford Inflator]] stage behaves (amplify the quiet parts, leave peaks alone, less dynamic but transients not truncated)
+  - And, upstream of §6, **low-level (upward) compression** explained the same way this chain's §6 [[Oxford Inflator]] stage behaves (amplify the quiet parts, leave peaks alone, less dynamic but transients not truncated).
   - Paired here with a follow-on move this chain doesn't currently run: **transient shaping after low-level compression** specifically for kick/snare clarity (see [[Transient Master]]), worth trying as an additional post-§6 stage when transient definition needs restoring after the density pass.
   - → [[Limiting]], [[Pro-L 2]], [[Clipping and Loudness]], [[Compression]], [[Transient Master]] — Sage Audio, [How to Master Loud and Clear Without Sounding Harsh](https://www.youtube.com/watch?v=cy-S6YmVe2U)
 - **A focused mastering-EQ breakdown, narrower in scope than this chain's other Sage Audio sources — gain-staging discipline, phase mechanism, a fallback starting point, analog-vs-digital EQ selection, and a mid/side width recipe, all specific to just the EQ decision rather than the whole chain.**
-  - Never move a mastering-EQ band more than **±3 dB** outside an emergency mix fix
+  - Never move a mastering-EQ band more than **±3 dB** outside an emergency mix fix.
   - Normal range **0.25–2 dB**. Natural-phase EQ shifts the signal's phase on every boost/cut, which alters the resulting curve itself, not just tone — reach for linear phase when precision beats a natural feel.
   - When stuck on what a master needs: small boosts **~80 Hz** and **~2 kHz**, subtle shelf **~5 kHz up**.
   - EQ type by goal: analog-emulation for broadband/tonal (curves closely modeled off real gear — demoed on the **Maag EQ4**, whose distinguishing trait is reaching into supersonic frequencies most digital EQs don't model), digital for surgical/narrow fixes (sibilance, a confined harsh resonance).
@@ -406,11 +414,11 @@ Corrective EQ → adaptive clarity → glue → tape → imaging → density →
   - See §1 and §5 inline notes above for the full detail.
   - → [[EQ]], [[Width and Stereo]], [[Ozone 9 Vintage EQ]], [[Ozone 9 Equalizer]], [[Plugin Wishlist]] — Sage Audio, [How to EQ Your Master](https://www.youtube.com/watch?v=GF-XMVa3lW8)
 - **A short, fundamentals-level gain-staging pass for the whole mastering session, distinct from this chain's other deep-dive sources: headroom target with the arithmetic behind it, a metering habit, and why processing decisions need re-checking once the limiter's on.**
-  - Keep 3–6 dB of headroom through mastering (peaks −3 to −6 dBFS)
+  - Keep 3–6 dB of headroom through mastering (peaks −3 to −6 dBFS).
   - Worked example: 1 dB of headroom plus a 2 dB gain bump from a saturator/EQ clips, but 6 dB of headroom with the same 2 dB bump still leaves 4 dB in hand.
   - Favor mastering plugins with both input AND output meters so an over-hot handoff between stages gets caught immediately.
   - Most plugins run 64-bit internally (signal can swing above 0 dB inside the plugin without clipping — it only matters at the actual output), which doesn't excuse skipping careful metering.
-  - And once §8's limiter is in the chain, go back and re-judge EQ/saturation calls made earlier (§1, §6, §7)
+  - And once §8's limiter is in the chain, go back and re-judge EQ/saturation calls made earlier (§1, §6, §7).
   - Ears read frequency balance differently at different loudness levels, so a boost or a touch of distortion that sounded fine mastering quiet can read as harsh once the limiter makes the master louder.
   - See §8's inline note above for this source's basic oversampling+lookahead+true-peak recipe and its −1/−2 dBTP lossy-export reminder.
   - → [[Gain Staging]], [[Limiting]], [[Clipping and Loudness]] — Sage Audio, [How to Gain Stage Your Master](https://www.youtube.com/watch?v=WW4bnNi4DAA)
@@ -423,13 +431,13 @@ Corrective EQ → adaptive clarity → glue → tape → imaging → density →
   - New here: **mid-side limiting** — attenuate the mid image harder than the side — as a second stereo-expansion route alongside the already-documented channel-unlinking/dual-mono technique.
   - → [[Limiting]], [[Pro-L 2]], [[Width and Stereo]], [[Plugin Wishlist]] — Sage Audio, [How to Limit Your Master](https://www.youtube.com/watch?v=SrFwQqDMJQM)
 - **A from-scratch mastering-chain setup walkthrough — session prep, routing order, and the four-stage EQ → saturation → compression → limiting flow, sourced whole.**
-  - Distinct from this chain's other Sage Audio sources in being a setup/fundamentals overview rather than a deep-dive on one technique: session at **24-bit/96 kHz minimum** (reduces processing-induced aliasing) with **~5 dB of clip-gain headroom** before any processing
-  - Signal routing stated plainly as file → inserts → aux sends/buses → stereo output
-  - First EQ insert subtractive/corrective, additive EQ later
-  - Saturation kept subtle with 2x+ oversampling
-  - Compression only if the master needs it (optical for smooth/subtle, digital for aggressive genres)
-  - Limiter oversampling flagged as an aliasing-specific concern
-  - Post-limiter, LUFS and dB true peak checked separately (streaming-safe starting range −14 to −8 LUFS, −2 to −0.5 dBTP)
+  - Distinct from this chain's other Sage Audio sources in being a setup/fundamentals overview rather than a deep-dive on one technique: session at **24-bit/96 kHz minimum** (reduces processing-induced aliasing) with **~5 dB of clip-gain headroom** before any processing.
+  - Signal routing stated plainly as file → inserts → aux sends/buses → stereo output.
+  - First EQ insert subtractive/corrective, additive EQ later.
+  - Saturation kept subtle with 2x+ oversampling.
+  - Compression only if the master needs it (optical for smooth/subtle, digital for aggressive genres).
+  - Limiter oversampling flagged as an aliasing-specific concern.
+  - Post-limiter, LUFS and dB true peak checked separately (streaming-safe starting range −14 to −8 LUFS, −2 to −0.5 dBTP).
   - Export as three versions (archival high-res, per-service streaming spec, 320 kbps for sharing/promo).
   - See the inline 🎬 notes on §1, §3, §6, and §8 above, plus the Session Setup, Monitoring, and Export sections.
   - → [[EQ]], [[Saturation and Distortion]], [[Compression]], [[Limiting]], [[Clipping and Loudness]] — Sage Audio, [How to Setup Your Mastering Chain](https://www.youtube.com/watch?v=Y-5B4kOXUoM)
@@ -439,25 +447,25 @@ Corrective EQ → adaptive clarity → glue → tape → imaging → density →
   - → [[Limiting]], [[Pro-L 2]] — Sage Audio, [Limiter Masterclass](https://www.youtube.com/watch?v=LZxglknf3xA)
 - **A complete, single-pass mastering-chain shape sourced whole — de-essing first, then band-linked masking EQ, dynamic-EQ-as-expander, upward processing + targeted split saturation, two optional cohesion sends, de-linked M/S bus comp, adaptive clarity, late tone EQ, then a dual-limiter finish.**
   - Distinct from this chain's own 8-stage default and from the "minimal 5-stage" model already logged below — narrated as one continuous pass rather than a menu, useful as a sanity check on stage order.
-  - In sequence: (1) a mid-side de-esser (shelf+bell, subtle, few dB max — mid gets attenuated more than the side, with an incidental side-image width bump as a byproduct)
-  - (2) a 4-band dynamic EQ where one band's level triggers a *different* band's gain reduction (250 Hz ducked whenever a 2.5 kHz trigger band crosses threshold — 250 Hz masks 2.5 kHz) plus a second de-essing bell
-  - (3) the same dynamic-EQ mechanism run as an *expander* — a mid-image bell over the kick's fundamental and a side-image shelf over the highs, both set to expand instead of attenuate, for more dynamic lows and wider highs
-  - (4) [[Oxford Inflator]] for overall density paired with a frequency-split parallel saturator (kick fundamental low / vocal presence high — see this chain's own §6 note)
-  - (5)/(6) two optional aux sends — a 100%-wet "collective" reverb blended via the aux fader, and a mid-frequency upward-processing aux that *also* feeds that same reverb aux for cohesion
-  - (7) mid-side bus compression with de-linked triggering + a "dual phase rotation" fuller-lows feature (see this chain's own §3 note)
-  - (8) [[Gullfoss]] isolated to mids/highs, Recover-led (see this chain's own §2 note)
-  - (9) late Pultec-style tone shaping — small boosts/dips only, after clarity work is already done (16 kHz air, 700 Hz dip, 3 kHz boost)
-  - (10) two limiters in series (Oxford Limiter → [[Pro-L 2]]) with true-peak mode avoided in favor of oversampling + low lookahead
+  - In sequence: (1) a mid-side de-esser (shelf+bell, subtle, few dB max — mid gets attenuated more than the side, with an incidental side-image width bump as a byproduct).
+  - (2) a 4-band dynamic EQ where one band's level triggers a *different* band's gain reduction (250 Hz ducked whenever a 2.5 kHz trigger band crosses threshold — 250 Hz masks 2.5 kHz) plus a second de-essing bell.
+  - (3) the same dynamic-EQ mechanism run as an *expander* — a mid-image bell over the kick's fundamental and a side-image shelf over the highs, both set to expand instead of attenuate, for more dynamic lows and wider highs.
+  - (4) [[Oxford Inflator]] for overall density paired with a frequency-split parallel saturator (kick fundamental low / vocal presence high — see this chain's own §6 note).
+  - (5)/(6) two optional aux sends — a 100%-wet "collective" reverb blended via the aux fader, and a mid-frequency upward-processing aux that *also* feeds that same reverb aux for cohesion.
+  - (7) mid-side bus compression with de-linked triggering + a "dual phase rotation" fuller-lows feature (see this chain's own §3 note).
+  - (8) [[Gullfoss]] isolated to mids/highs, Recover-led (see this chain's own §2 note).
+  - (9) late Pultec-style tone shaping — small boosts/dips only, after clarity work is already done (16 kHz air, 700 Hz dip, 3 kHz boost).
+  - (10) two limiters in series (Oxford Limiter → [[Pro-L 2]]) with true-peak mode avoided in favor of oversampling + low lookahead.
   - (11) a loudness check landing ~−10 LUFS integrated.
   - → [[De-essing]], [[EQ]], [[Masking and Carving]], [[Width and Stereo]], [[Saturation and Distortion]], [[Reverb]], [[Parallel Processing]], [[Gullfoss]], [[UAD Pultec EQP-1A]], [[Limiting]], [[Clipping and Loudness]] — Sage Audio, [How to Master a Song Start to Finish](https://www.youtube.com/watch?v=aUygMNRx2yE)
 - **Mid/side saturation as a master-bus option distinct from §4's Kramer Tape stage — saturate the mid image's lows for a more centered low end, the side image's highs for expanded stereo highs.**
-  - Not currently a chain stage (§4 tape saturation isn't mid/side-routed)
+  - Not currently a chain stage (§4 tape saturation isn't mid/side-routed).
   - Worth trying as an alternate/additional pass via [[Roar]]'s native mid/side mode or [[Stereo Tool]]'s Mid Sat/Side Sat before or after §4, when a master needs width from harmonics rather than from §5's imager.
   - The manual routing behind this (duplicate the channel, one [[S1 MS Matrix]]/[[Ghz Midside Matrix 3]] instance per image) is also the general mechanism for putting any non-M/S plugin — including a de-esser or transient shaper — into mid/side on this chain.
   - → [[Roar]], [[Stereo Tool]], [[Width and Stereo]], [[Saturation and Distortion]] — Sage Audio, [Mid Side Masterclass](https://www.youtube.com/watch?v=SHxih1xc5yM)
 - **Multiband compression as dynamic EQ, and tuned to mimic how the human ear compresses loud sound.**
-  - Two mastering-EQ-shaped moves, both on [[Pro-MB]]: dynamically duck a problem band only when it's actually loud instead of statically (worked examples: 250 Hz, 1–2 dB on a muddy mix with buried vocals; 2–5 kHz on the side image only when reverb masks the vocal)
-  - And, separately, tune a band below 1 kHz to attack 40 ms/release 150 ms with a soft knee, no lookahead
+  - Two mastering-EQ-shaped moves, both on [[Pro-MB]]: dynamically duck a problem band only when it's actually loud instead of statically (worked examples: 250 Hz, 1–2 dB on a muddy mix with buried vocals; 2–5 kHz on the side image only when reverb masks the vocal).
+  - And, separately, tune a band below 1 kHz to attack 40 ms/release 150 ms with a soft knee, no lookahead.
   - Reproducing how the ear's own compression response works (below 1 kHz, 1–20 dB depending on loudness, ~40 ms to engage, ~150 ms held), which reads as more naturally "compressed" than an arbitrary setting.
   - → [[Pro-MB]], [[Multiband Compression]], [[Masking and Carving]] — Sage Audio, [Mastering Compression Settings](https://www.youtube.com/watch?v=YUn31aE9X_8)
 - **Mastering-stage de-essing — a stage this chain doesn't otherwise carry, since Nate's vocal chains de-ess long before mastering.**
@@ -466,7 +474,7 @@ Corrective EQ → adaptive clarity → glue → tape → imaging → density →
   - Worth a pass here if the mix hand-off carries any residual harshness [[Pro-DS]] on individual vocal tracks didn't catch; multiband compression ([[Pro-MB]]) is a valid substitute for a dedicated de-esser at this stage too.
   - → [[Pro-DS]], [[De-essing]] — Sage Audio, [Mastering Compression Settings](https://www.youtube.com/watch?v=YUn31aE9X_8)
 - **A second, independent Sage Audio video runs mastering-stage de-essing as the very FIRST move in the whole chain, and specifically in mid-side mode.**
-  - Shelf + Bell filters, subtle attenuation (a few dB max)
+  - Shelf + Bell filters, subtle attenuation (a few dB max).
   - Because it's mid-side, the mid image gets attenuated more than the side, giving both more accurate de-essing on centered content and an incidental, subtle expansion of the side image's highs as a byproduct.
   - Corroborates the entry above on *why* this stage matters even though Nate's vocal chains de-ess earlier — worth running first rather than last if a hand-off still carries residual sibilance.
   - → [[Pro-DS]], [[De-essing]], [[Width and Stereo]] — Sage Audio, [How to Master a Song Start to Finish](https://www.youtube.com/watch?v=aUygMNRx2yE)
@@ -476,44 +484,44 @@ Corrective EQ → adaptive clarity → glue → tape → imaging → density →
   - A worthwhile final musicality check once §1–§8 are otherwise settled, not a replacement for any existing stage.
   - → [[Pro-Q 4]], [[EQ]] — Sage Audio, [Mastering Compression Settings](https://www.youtube.com/watch?v=YUn31aE9X_8)
 - **Mid-image-only compression as a stereo-width move — a mechanism distinct from §5 Ozone 9 Imager's EQ-based approach.**
-  - With a mid/side-capable compressor, attenuate only the mid (center) image by 0.5–1.5 dB and skip makeup gain (which would cancel the relative-loudness shift the trick depends on)
+  - With a mid/side-capable compressor, attenuate only the mid (center) image by 0.5–1.5 dB and skip makeup gain (which would cancel the relative-loudness shift the trick depends on).
   - The sides read louder *relative* to the now-quieter center, expanding the stereo image without ever boosting the sides directly.
   - Frequency-specific version on owned [[Pro-MB]] (Stereo Placement set to Mid on the target band) so only certain bands widen.
   - A genuinely different width tool from §5's imager, worth trying when Imager alone isn't giving the width a mix needs.
   - → [[Width and Stereo]], [[Pro-MB]] — Sage Audio, [Mastering Compression Settings](https://www.youtube.com/watch?v=YUn31aE9X_8)
 - **The case against brick-wall limiting as this chain's final stage, and what to reach for instead when transient impact matters more than loudness.**
-  - A limiter's look-ahead lets it see peaks coming and attenuate exactly there
+  - A limiter's look-ahead lets it see peaks coming and attenuate exactly there.
   - Its only real benefit is letting you push more input gain (amplifying quiet detail, the actual "loudness" trick), but it *always* shaves the peak, which is what reads as blurred transients no matter how good the specific algorithm is.
   - See the Variations entry above for a parallel-compression/saturation alternative to §6–§8 built from this video.
   - → [[Clipping and Loudness]], [[Limiting]], [[Parallel Processing]] — Sage Audio, [Stop Limiting Your Masters](https://www.youtube.com/watch?v=s_LDCzWx20g)
 - **A minimal 5-stage mastering-chain model, sourced whole: EQ → RMS-leaning compressor → upward processor (+ optional saturator) → tone EQ → limiter — the same shape as this chain's own corrective-EQ-first/limiter-last structure, condensed to 5 stages instead of 8.**
-  - The stated design principle behind the order: make each stage's setting *effective* on its own so a later stage never has to undo what an earlier one did
+  - The stated design principle behind the order: make each stage's setting *effective* on its own so a later stage never has to undo what an earlier one did.
   - More conflicting processing compounds into more processing needed to fix it, and a more processed, unpleasant sound.
-  - Concrete targets at each stage: EQ pass 1 corrective (linear-phase low-latency, side-image HPF between fundamental and 2nd harmonic, ~250 Hz dip, high-mid resonance dip)
-  - RMS compressor 1–2 dB total, RMS-biased blend (maps onto §3 [[Glue Compressor]]'s Peak/RMS switch)
-  - Upward processor bringing up quiet detail without hitting the limiter hard (maps onto §6 [[Oxford Inflator]])
-  - EQ pass 2 tonal (repeat the side-image HPF, dip/boost as needed, side-image bell for width, side/mid air-frequency choice)
+  - Concrete targets at each stage: EQ pass 1 corrective (linear-phase low-latency, side-image HPF between fundamental and 2nd harmonic, ~250 Hz dip, high-mid resonance dip).
+  - RMS compressor 1–2 dB total, RMS-biased blend (maps onto §3 [[Glue Compressor]]'s Peak/RMS switch).
+  - Upward processor bringing up quiet detail without hitting the limiter hard (maps onto §6 [[Oxford Inflator]]).
+  - EQ pass 2 tonal (repeat the side-image HPF, dip/boost as needed, side-image bell for width, side/mid air-frequency choice).
   - Limiter last and light (release >100 ms, link 60–80%, max 3 dB GR — maps onto §8 [[Ozone 9 Maximizer]]/[[Pro-L 2]]).
   - See the inline 🎬 notes on §1, §3, §6, and §8 above for the full per-stage detail.
   - → [[EQ]], [[Compression]], [[Saturation and Distortion]], [[Limiting]], [[Width and Stereo]] — Sage Audio, [The Only Music Mastering Video You'll Ever Need](https://www.youtube.com/watch?v=M88T8jFL2uU)
 - **A research-driven QC pass to run on a master occasionally (not every session): check dynamic range, stereo width, and reverb level against published/measured targets instead of ear-only judgment.**
-  - Dynamic range: a 2014 AES paper (Pastana & Rice, 928 commercially successful songs) measured peak:RMS crest factor per octave at ~16:1 in the lows up to ~28:1 in the highs
+  - Dynamic range: a 2014 AES paper (Pastana & Rice, 928 commercially successful songs) measured peak:RMS crest factor per octave at ~16:1 in the lows up to ~28:1 in the highs.
   - Split the master into 3 wide bands (a free tool like Isolate), solo each with a peak+RMS meter, and compress a band that's too dynamic or expand one that's over-squashed relative to the target.
   - Stereo width: the same measurement approach on commercial masters found L/R RMS deviates by at most 0.8 dB — keep this stage (§5) and the limiter (§8) channel-linked/non-differential to stay inside that.
-  - Reverb: a blind study (30 listeners) found −9 LU below the dry signal is the most popular reverb level
+  - Reverb: a blind study (30 listeners) found −9 LU below the dry signal is the most popular reverb level.
   - And because this chain's own dynamics stages (glue comp, clipper, limiter makeup gain) amplify quiet detail including reverb tails, reverb should be set a touch low pre-mastering rather than corrected here, since there's no reliable way to isolate and fix it from a finished stereo file.
   - → [[Multiband Compression]], [[Width and Stereo]], [[Reverb]], [[Clipping and Loudness]] — Sage Audio, [Audio Mastering Science: Using Research to Make Informed Decisions](https://www.youtube.com/watch?v=21dpmumO4So)
 - **Reverb-on-master is a rare, conditional cohesion move — a decision spectrum, a chain-position rule, and an EQ reframe.**
   - Only reach for reverb on the master bus when the mix reads *disjointed* (elements sound recorded in different spaces) — never when it's already too blurred/masked (more reverb there only worsens it).
-  - When it's warranted: insert it after upward compression, before peak limiting (§6/§7 boundary above), and dial the level in with the limiter engaged — its makeup gain exposes reverb tails that read as subtle unlimited
+  - When it's warranted: insert it after upward compression, before peak limiting (§6/§7 boundary above), and dial the level in with the limiter engaged — its makeup gain exposes reverb tails that read as subtle unlimited.
   - Check both loud and sparse sections and automate the send if no one level covers both.
-  - Pick a reverb with an EQ section and use it to boost/cut *cohesion* per frequency band (not tone)
-  - e.g. only the specific ranges (worked example: ~1.5 kHz and ~6 kHz) that sound disjointed
+  - Pick a reverb with an EQ section and use it to boost/cut *cohesion* per frequency band (not tone).
+  - e.g. only the specific ranges (worked example: ~1.5 kHz and ~6 kHz) that sound disjointed.
   - And one with controllable early/mid/late reflections to fill gaps in perceived depth rather than adding a generic wash.
   - Keep it very subtle, same "a little goes a long way" discipline as the glue-comp stage.
   - → [[Reverb]], [[ValhallaRoom]], [[Hybrid Reverb]], [[Depth and Space]], [[Automation]], [[Limiting]] — Sage Audio, [Reverb on a Master: Everything You Need to Know](https://www.youtube.com/watch?v=vzJSKU7kGrU)
 - **Automate the master volume to get subliminally louder across the song, and ride the breakdowns down.**
-  - The master fader creeps up through the song (e.g. +0.21 dB by the final drop, a further +0.3-0.5 dB bump into the last drop) so it feels quietly louder as it plays
+  - The master fader creeps up through the song (e.g. +0.21 dB by the final drop, a further +0.3-0.5 dB bump into the last drop) so it feels quietly louder as it plays.
   - Breakdowns get pulled down (roughly −2 dB) and ramped back up in a short automation move right before the drop hits.
   - Final limiter chain: a first limiter doing light gain reduction (~1-2 dB) feeding a second doing more (~1-2 dB more), splitting the loudness push across two limiters instead of one.
   - → [[Automation]], [[Limiting]] — Wolfgang Gartner (Sol State), [7 Music Producer Tricks From Wolfgang Gartner's Deleted Twitch Stream](https://www.youtube.com/watch?v=P-0vQIKHu4k)
@@ -527,17 +535,17 @@ Corrective EQ → adaptive clarity → glue → tape → imaging → density →
   - See inline 🎬 notes on §1, §3, and §8 above for the concrete settings (EQ cleanup numbers, the ~70 Hz self-sidechain filter trick, the limiter's ~1 dB true-peak safety margin for MP3 intersample peaks).
   - → [[Sidechaining]], [[Compression]], [[Limiting]], [[Clipping and Loudness]] — Max Konyi, [Final Mix & Master | Studio One LoFi Tutorial | Part 9](https://www.youtube.com/watch?v=-OKUCuyLBSg)
 - **Bus-to-tape as a glue move, validated on hardware**
-  - Sending several related tracks out to a physical tape deck at once and consolidating them to a stereo pass gets tape's own compression/saturation to do bus-glue duty
+  - Sending several related tracks out to a physical tape deck at once and consolidating them to a stereo pass gets tape's own compression/saturation to do bus-glue duty.
   - The same idea this chain's own Kramer Tape stage runs, applied here earlier (at a guitar group) rather than only at the final master.
   - → [[Kramer Tape]], [[Sony TC-630]] — Zach Scholz, [Using Analog Tape to Glue a Mix Together](https://www.youtube.com/watch?v=Xk0LYE7HGAI)
 - **A/B test: an all-digital mix read as MORE characterful than the same song printed through tape**
-  - Undercuts the assumption that a tape-finish stage is what makes a mix sound "warm." The traits that actually matter (track-count discipline, broad-strokes-by-ear decisions, early commitment) get set well before this chain's tape stage ever runs
+  - Undercuts the assumption that a tape-finish stage is what makes a mix sound "warm." The traits that actually matter (track-count discipline, broad-strokes-by-ear decisions, early commitment) get set well before this chain's tape stage ever runs.
   - Treat §4 as a genuine finishing touch, not a fix for problems decided upstream.
   - → [[Committing and Printing]] — Zach Scholz, [Why 70's Records Sound so Warm (How to Get That Character)](https://www.youtube.com/watch?v=s6eGa5NOTYg)
 - **Produce INTO the limiter**
   - [[Pro-L 2]] (Dubstep style, punchy) stays on the master the whole time you beatmake so drums are judged the way the finished record hits
-  - Then balance by turning everything that isn't drums DOWN — drums should be the loudest thing hitting the limiter
-  - — Lophiile, [Make Your Drums Slap](https://www.youtube.com/watch?v=v4ZhwlhF5yE) & [All About Basslines stream](https://www.youtube.com/watch?v=Tnruvmw_OWc)
+  - Then balance by turning everything that isn't drums DOWN — drums should be the loudest thing hitting the limiter.
+  - *Source:* Lophiile, [Make Your Drums Slap](https://www.youtube.com/watch?v=v4ZhwlhF5yE) & [All About Basslines stream](https://www.youtube.com/watch?v=Tnruvmw_OWc)
 General tips pulled from production breakdowns (via `/music-enrich`), newest-first.
 
 - **Hybrid analog pre-master = a flavor/glue pass, do everything except limiting.**
@@ -545,7 +553,14 @@ General tips pulled from production breakdowns (via `/music-enrich`), newest-fir
   - It's the last 5–10%; conversion loss only bites where there's deep sub, so it's fine on midrange-heavy material and risky on full-range techno/dubstep.
   - → [[Referencing and Translation]] — Disclosure, [SSL SIX Mixing Al Green](https://youtu.be/ZCNX8U6oZmE)
 - **SSL Fusion master-bus stage order**
-  - (a template many mastering chains follow): HPF (skip on a full mix) → **Vintage Drive** (fullness/density — trim output as you drive; density = harmonics↔compression) → **Violet non-linear EQ** (boost highs+lows hard) → **HF Compressor** (sidechained high-frequency comp — controls vocal/snare top without the kick triggering it; hold 5 s for **LMC "trash-mic" mode**, great on drums, not for master) → **Space/Width imager** (space = lows, width = top) → subtle Transistor.
+  - (A template many mastering chains follow.)
+  - HPF (skip on a full mix).
+  - → **Vintage Drive**: fullness and density; trim output as you drive (density = harmonics ↔ compression).
+  - → **Violet non-linear EQ**: boost highs + lows hard.
+  - → **HF Compressor**: sidechained high-frequency comp, controlling vocal/snare top without the kick triggering it.
+    - Hold 5 s for **LMC "trash-mic" mode**: great on drums, not for master.
+  - → **Space/Width imager**: space = lows, width = top.
+  - → subtle Transistor.
   - Ideally *insert* it on the desk (needs a D-sub) rather than print-and-reconvert.
   - → [[Plugin Wishlist]] — Disclosure, [SSL SIX Mixing Al Green](https://youtu.be/ZCNX8U6oZmE)
 - **Two-bus summing: everything → Instrument bus + Vocal bus → master.**
@@ -554,8 +569,8 @@ General tips pulled from production breakdowns (via `/music-enrich`), newest-fir
   - **Keep headroom on the summing buses** — pre-limit the instrument bus a hair, keep a final EQ on the vocal bus — so late fixes are a quick project revisit, not a whole-mix move.
   - → [[Compression Staging]] — Disclosure, [Birthday](https://youtu.be/b-6x_4XRwOQ)
 - **A busier "production" mix bus (older Disclosure) = SSL G-bus comp → tape → Softube multiband → [[Saturn 2]] (clean-tube for top sparkle) → [[Oxford Inflator]] → [[Soothe2]] (low, wet/dry, catches mid-range jumps) → EQ.**
-  - Denser than the current clipper+Inflator master; note it's the *while-producing* bus, not the mastering hand-off
-  - — Disclosure, [Never Enough](https://youtu.be/lGopQwQo9Ag)
+  - Denser than the current clipper+Inflator master; note it's the *while-producing* bus, not the mastering hand-off.
+  - *Source:* Disclosure, [Never Enough](https://youtu.be/lGopQwQo9Ag)
 - **Print through hardware, using a software EQ as a *visual* guide**
   - Set a stock EQ how you want it (e.g. +dB @ 50, cut treble, high-band comp), then dial an SSL Fusion to match, send out the desk → Fusion → record ("SSL return").
   - The plugin is just the target picture.
@@ -563,7 +578,7 @@ General tips pulled from production breakdowns (via `/music-enrich`), newest-fir
 - **Never bounce through a limiter before mastering** — keep the master limiter for the demo bounce only; leave it off for the engineer — Disclosure, [Never Enough](https://youtu.be/lGopQwQo9Ag)
 - **Current Disclosure master = clipper + [[Oxford Inflator]] only**
   - No EQ, no compression; a heavily-oversampled clipper catches peaks (beats the aliasing Oxford Limiter across a full mix), Inflator does upward loudness.
-  - Bypass it all for the mastering engineer; send −10 to −6 dBFS
-  - — Disclosure, [NO CAP](https://youtu.be/kz5dmb3QdI8) & [Waterfall](https://youtu.be/sL5CG444qwQ)
+  - Bypass it all for the mastering engineer; send −10 to −6 dBFS.
+  - *Source:* Disclosure, [NO CAP](https://youtu.be/kz5dmb3QdI8) & [Waterfall](https://youtu.be/sL5CG444qwQ)
 - **Saturation is the loudness, not the limiter** — get enough saturation across the mix, then clip (the clip *is* saturation); keep tape on drums/bass, not the master — Disclosure, [NO CAP](https://youtu.be/kz5dmb3QdI8)
 - **EQ the master as a bypassed guide** — a tiny linear-phase move (mids up, −1 to −1.5 dB super-highs), then screenshot it for the engineer rather than baking it in — Disclosure, [Looking For Love](https://youtu.be/NlJt0pCptGk) & [Waterfall](https://youtu.be/sL5CG444qwQ)

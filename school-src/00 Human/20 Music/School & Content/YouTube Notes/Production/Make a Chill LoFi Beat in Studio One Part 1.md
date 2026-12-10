@@ -26,8 +26,12 @@ briefed: backlog
 ## Techniques
 
 - **Tempo choice for lo-fi: 75 BPM, a deliberate middle ground.** Max notes lo-fi generally runs roughly 60–90 BPM and picks 75 as the center of that range rather than committing to either extreme. Reinforces [[Neo-Soul - Lo-fi]]'s documented 70–95 BPM pocket — this video's number sits at the low end of that window.
-- **Key choice driven by the target bass note's physical character, not by melodic convenience.** Max picks the key of E major specifically because a low E bass note has "good thick cozy resonance" — he wants that note as the track's root/tonic so every return to the I chord lands on a physically satisfying low E. The reasoning: choose the key by asking what the root note of the bass will *feel* like at the bottom of the mix, not just what's easy to write in. → [[Bassline Writing]]
-- **Skill-level-adaptive way to use a build-along tutorial** — beginners should copy every note/decision exactly (hands off creative control, to learn how a track is actually assembled); intermediate producers should follow the same overall process but vary the melody/chords/key/drum pattern; advanced producers can just watch for isolated tricks. A reusable framing for how Nate might use any of this series or similar sequential build-alongs.
+- **Key choice driven by the target bass note's physical character, not by melodic convenience.** Max picks the key of E major specifically because a low E bass note has "good thick cozy resonance"
+  - He wants that note as the track's root/tonic so every return to the I chord lands on a physically satisfying low E. The reasoning: choose the key by asking what the root note of the bass will *feel* like at the bottom of the mix, not just what's easy to write in.
+  - → [[Bassline Writing]]
+- **Skill-level-adaptive way to use a build-along tutorial** — beginners should copy every note/decision exactly (hands off creative control, to learn how a track is actually assembled)
+  - Intermediate producers should follow the same overall process but vary the melody/chords/key/drum pattern
+  - Advanced producers can just watch for isolated tricks. A reusable framing for how Nate might use any of this series or similar sequential build-alongs.
 
 ## Routed to
 

@@ -49,7 +49,11 @@ Alongside other instruments, pick a register and pattern that doesn't collide wi
 
 ## Related
 
-[[Chord Progressions]] · [[Time Signatures & Note Values]] · [[Syncopation and Metric Displacement]] (polyrhythm mnemonics) · [[Chord Inversions]] (Alberti-bass-adjacent voicing) · [[Extended Chords]] (richer arpeggio source material)
+- [[Chord Progressions]]
+- [[Time Signatures & Note Values]]
+- [[Syncopation and Metric Displacement]] (polyrhythm mnemonics)
+- [[Chord Inversions]] (Alberti-bass-adjacent voicing)
+- [[Extended Chords]] (richer arpeggio source material)
 
 ## From videos
 

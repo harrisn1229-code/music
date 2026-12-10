@@ -65,7 +65,7 @@ Unlike step 1, this chain drops the dry signal entirely — everything downstrea
 
 - **Warm-up build only (step 1)** — the simpler chorus-modulated-reverb chain is a complete, useful "pedal" on its own; the fully-wet 6-stage build in step 2 is the fuller expression, not a prerequisite.
 - **Swap the half-time stage's automated engagement**
-  - Elsewhere on this vault, the equivalent half-time stage in a Dez Wright wash-out chain (spring reverb → [[Portal]] → half-time → EQ, see [[Portal]]) has its engagement automated to switch on only in the second half of a loop rather than running constantly
+  - Elsewhere on this vault, the equivalent half-time stage in a Dez Wright wash-out chain (spring reverb → [[Portal]] → half-time → EQ, see [[Portal]]) has its engagement automated to switch on only in the second half of a loop rather than running constantly.
   - The same automation move applies here if a static Half Time macro reads as too committed.
 - **As a send instead of an insert** — the video builds this as a track insert (Patcher on a one-shot's channel); nothing about the macro/chain structure prevents running it on a return if the goal is a shared texture across multiple tracks.
 

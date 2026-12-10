@@ -8,7 +8,10 @@ music_enriched: true
 
 # String-Group Pentatonic Bursts
 
-Part of [[Guitar Positions]]. An advanced-tier way to drill a pentatonic box shape: instead of running the whole box top-to-bottom, break it into overlapping **two-string fragments** and layer them in one string-pair at a time — paired with a "bursting" practice philosophy that trades slow-metronome ramp-up for short, relaxed, full-speed attempts away from any backing track. The two pieces (string groups, and how to practice them) are taught together but are independently useful: string groups reorganize *what* gets drilled, bursting changes *how*.
+- Part of [[Guitar Positions]].
+- An advanced-tier way to drill a pentatonic box shape: instead of running the whole box top-to-bottom, break it into overlapping **two-string fragments** and layer them in one string-pair at a time
+- Paired with a "bursting" practice philosophy that trades slow-metronome ramp-up for short, relaxed, full-speed attempts away from any backing track.
+- The two pieces (string groups, and how to practice them) are taught together but are independently useful: string groups reorganize *what* gets drilled, bursting changes *how*.
 
 ## Two-string groups
 
@@ -21,13 +24,20 @@ Part of [[Guitar Positions]]. An advanced-tier way to drill a pentatonic box sha
 
 ## Bursting — the practice philosophy
 
-- **When a fragment isn't clean, break it down smaller and "burst" it, rather than grinding it slowly with a metronome and nudging the tempo up bit by bit.** A stated reversal of an earlier belief: slow-metronome ramp-up was once considered the correct way to build speed on a passage; the better method is short, full/relaxed-speed attempts ("bursts") repeated many times, without demanding perfect accuracy on any single rep.
-- **Burst away from the backing track, the drum machine, or any click — not against a tempo reference at all.** The point of a burst rep is to "trigger the nervous system" into learning the physical motion, not to nail the notes cleanly in time; removing the tempo reference removes the pressure to be metrically perfect while the motion is still being learned.
-- **Caveat, stated directly: bursting is one aspect of practice, not a replacement for all of it — still practice slowly sometimes, and don't let it turn into consistently sloppy playing.** Pay attention that it doesn't sound like "junk" the whole time; bursting builds the physical motion, slow practice still has a role in cleaning up the result.
+- **When a fragment isn't clean, break it down smaller and "burst" it, rather than grinding it slowly with a metronome and nudging the tempo up bit by bit.**
+  - A stated reversal of an earlier belief: slow-metronome ramp-up was once considered the correct way to build speed on a passage
+  - The better method is short, full/relaxed-speed attempts ("bursts") repeated many times, without demanding perfect accuracy on any single rep.
+- **Burst away from the backing track, the drum machine, or any click — not against a tempo reference at all.**
+  - The point of a burst rep is to "trigger the nervous system" into learning the physical motion, not to nail the notes cleanly in time
+  - Removing the tempo reference removes the pressure to be metrically perfect while the motion is still being learned.
+- **Caveat, stated directly: bursting is one aspect of practice, not a replacement for all of it — still practice slowly sometimes, and don't let it turn into consistently sloppy playing.**
+  - Pay attention that it doesn't sound like "junk" the whole time; bursting builds the physical motion, slow practice still has a role in cleaning up the result.
 
 ## Why this matters
 
-Two-string groups turn "practice the box" into a modular drill — small enough fragments to isolate a weak spot, layerable back into the full shape once each piece is solid. Bursting is the matching practice method for those fragments: because each group is short, it's a natural unit for a quick, relaxed, high-speed attempt rather than a slow build-up. Seriff credits two-string-group practice specifically with improving his own pickslanting technique.
+- Two-string groups turn "practice the box" into a modular drill — small enough fragments to isolate a weak spot, layerable back into the full shape once each piece is solid.
+- Bursting is the matching practice method for those fragments: because each group is short, it's a natural unit for a quick, relaxed, high-speed attempt rather than a slow build-up.
+- Seriff credits two-string-group practice specifically with improving his own pickslanting technique.
 
 ## Related
 
@@ -40,4 +50,7 @@ Two-string groups turn "practice the box" into a modular drill — small enough 
 
 ## From videos
 
-- **The whole page — two-string-group fragment practice (descending and ascending, layered one group at a time, starting from the highest strings), the downward-pickslanting label, and the full "bursting" practice philosophy (relaxed speed bursts away from a tempo reference, contrasted with slow-metronome ramp-up).** Taught as the advanced tier of a lesson otherwise built around a Charlie Puth ("We Don't Talk Anymore") C♯ minor pentatonic backing track. → [[Guitar Soloing Tips We Don't Talk Anymore - Charlie Puth Style Lesson|\[Guitar Soloing Tips\] We Don't Talk Anymore - Charlie Puth Style Lesson]] — Daniel Seriff, [\[Guitar Soloing Tips\] We Don't Talk Anymore - Charlie Puth Style Lesson](https://www.youtube.com/watch?v=TG7VCfJin5U)
+- **The whole page — two-string-group fragment practice (descending and ascending, layered one group at a time, starting from the highest strings), the downward-pickslanting label, and the full "bursting" practice philosophy (relaxed speed bursts away from a tempo reference, contrasted with slow-metronome ramp-up).**
+  - Taught as the advanced tier of a lesson otherwise built around a Charlie Puth ("We Don't Talk Anymore") C♯ minor pentatonic backing track.
+  - → [[Guitar Soloing Tips We Don't Talk Anymore - Charlie Puth Style Lesson|\[Guitar Soloing Tips\] We Don't Talk Anymore - Charlie Puth Style Lesson]]
+    - *Source:* Daniel Seriff, [\[Guitar Soloing Tips\] We Don't Talk Anymore - Charlie Puth Style Lesson](https://www.youtube.com/watch?v=TG7VCfJin5U)

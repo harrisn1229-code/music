@@ -38,20 +38,25 @@ music_enriched: true
 
 ## Chords
 - **Key:** D — a **12-bar jazz blues**, cited directly on [[The Key To Understanding A Jazz Blues]] as the jazz-blues example (alongside Grant Green) contrasted with a plain 1-4-5 blues.
-- A jazz blues keeps the same 12-bar skeleton (I in bars 1-4, IV in bar 5) but plays the tonic bars as **major 7, not dominant**, and closes with a **1-6-2-5 turnaround** rather than a static or dominant-cycled tonic.
+- A jazz blues keeps the same 12-bar skeleton (I in bars 1-4, IV in bar 5) but plays the tonic bars as **major 7, not dominant**, and closes with a **I–VI–ii–V turnaround** rather than a static or dominant-cycled tonic.
 - Transposed to D, that standard jazz-blues form reads:
 
 **Dmaj7 (I)** – G7 (IV) – Dmaj7 (I) – **B7 (VI7)** – **Em7 (ii)** – **A7 (V7)** – (back to Dmaj7)
 
-→ **I – IV – I – VI7 – ii – V7 – I**, the same 1-6-2-5 turnaround worked in B♭ on [[The Key To Understanding A Jazz Blues]] and documented generally on [[Turnarounds]]. Only the **I (D7)** and **IV (G7)** portions are what the source video below actually transcribes solo lines over — the full turnaround above is the vault's standard jazz-blues form applied to this key, not a bar-by-bar transcription of Wes's own comping.
+- → **I – IV – I – VI7 – ii – V7 – I**, the same I–VI–ii–V turnaround worked in B♭ on [[The Key To Understanding A Jazz Blues]] and documented generally on [[Turnarounds]].
+- Only the **I (D7)** and **IV (G7)** portions are what the source video below actually transcribes solo lines over — the full turnaround above is the vault's standard jazz-blues form applied to this key, not a bar-by-bar transcription of Wes's own comping.
 
 ## Solo concepts by passage (Jack Ruch's analysis)
 Four short passages, each reduced to a reusable concept and immediately re-played by Ruch as his own line — see [[Solo Analysis and Concept Extraction]] for the general method.
 
 - **Over D7 (I), passage 1:** D7 scale (D Mixolydian: D major with a ♭7) → on the change to G7 (IV), target chord tones directly (3rd → root → ♭7). → [[Blues Scales and Blue Notes]], [[Chord-Tone Soloing]]
-- **Over D7 (I), passage 1 continued:** a **chromatic walk-down from the 5th to the 3rd** of D7, into a **D7♭9 arpeggio**, then chord-tone targeting of G7 again on the change — the single device Ruch calls out as what "makes this solo special." → [[Chord-Tone Soloing]], [[Arpeggio Shapes for Playing Over Changes]]
+- **Over D7 (I), passage 1 continued:**
+  - A **chromatic walk-down from the 5th to the 3rd** of D7, into a **D7♭9 arpeggio**, then chord-tone targeting of G7 again on the change — the single device Ruch calls out as what "makes this solo special."
+  - → [[Chord-Tone Soloing]], [[Arpeggio Shapes for Playing Over Changes]]
 - **Over G7 (IV), passage 2:** chord tones + chromatic passing tones, followed by the **D tonic diminished scale (whole-half/half-whole diminished, starting on C♯)** used as a connector to bring the line back from G7 into D7. → [[Scale Modes Reference]], [[Diminished Chords]]
-- **Over D7 (I), passage 3:** a **C major 7 arpeggio** played over D7 — gives ♭7-9-11-13, the chord's full upper-extension stack, from one familiar shape a whole step below the root — followed by **D minor pentatonic** as a bluesy cadential move into the IV chord. → [[Arpeggio Shapes for Playing Over Changes]], [[Blues Scales and Blue Notes]], [[Extended Chords]]
+- **Over D7 (I), passage 3:**
+  - A **C major 7 arpeggio** played over D7 — gives ♭7-9-11-13, the chord's full upper-extension stack, from one familiar shape a whole step below the root — followed by **D minor pentatonic** as a bluesy cadential move into the IV chord.
+  - → [[Arpeggio Shapes for Playing Over Changes]], [[Blues Scales and Blue Notes]], [[Extended Chords]]
 - **Over D7 (I), passage 4:** an **A minor 7 ("five minor") arpeggio** over D7 — gives the 5th, ♭7th, 9th and 11th from one shape — decorated with chromatic connective notes. → [[Arpeggio Shapes for Playing Over Changes]], [[Chord-Tone Soloing]]
 
 ## Steal this

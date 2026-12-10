@@ -53,8 +53,8 @@ Rarely needed — texture wants character, not fidelity. If a sample is sterile:
 - Reverses, granular smears ([[Crystallizer]]/[[Echobode]]), pitch drops — this whole track IS the FX lane; go wild, then gain-stage it back down.
 - 🎬 **Drop "womp" one-shots: reverb → OTT → multiband compression** — drown a plain synth zap (or a bass hit) in [[Hybrid Reverb]], run [[OTT]] after it, then a multiband compressor on top — turns a basic zap into a huge-impact drop-transition one-shot
   - Works on sub-bass despite the usual low-end caution.
-  - Native granular smear alternative to the wishlisted [[Portal]]: [[Granulator 3]] on a resampled kit/clip loop (Cloud mode, Variation up)
-  - — dnksaus, [reverb can be POWERFUL](https://www.youtube.com/watch?v=Gi_y81NmoGg) & [granulate EVERYTHING](https://www.youtube.com/watch?v=ZVLM1XMT6Z0)
+  - Native granular smear alternative to the wishlisted [[Portal]]: [[Granulator 3]] on a resampled kit/clip loop (Cloud mode, Variation up).
+  - *Source:* dnksaus, [reverb can be POWERFUL](https://www.youtube.com/watch?v=Gi_y81NmoGg) & [granulate EVERYTHING](https://www.youtube.com/watch?v=ZVLM1XMT6Z0)
 
 ## 6 — Bus / Send FX (optional)
 

@@ -23,10 +23,13 @@ tags: [chain, bass, track]
 **Selection is the real recording step — a great 808 sample needs almost nothing.**
 
 - 🎬 **Juno-emulation synth bass written by following the chord roots + extra bounce notes, written EARLY in the build "so I can make sure it's right," then Decapitator for crunch.** Building an 80s synthwave/pop beat, the bassline doubles the chord progression's own root notes with extra notes layered in purely "to give it a bounce and rhythm," then [[Decapitator]] runs afterward just for crunch (no exact Style/Drive given).
-  - A third confirmed sighting of loner's root-following-plus-embellishment bass-writing pattern on this vault (see the Bryson Tiller reuse logged below)
+  - A third confirmed sighting of loner's root-following-plus-embellishment bass-writing pattern on this vault (see the Bryson Tiller reuse logged below).
   - The explicit "write bass early" ordering and the added Decapitator crunch stage are the new information here.
   - → [[Decapitator]], [[Bass Design]], [[Synthwave]] — loner, [how to make an 80's synthwave/pop beat for the weeknd.](https://www.youtube.com/watch?v=dWhh27UFWhY)
-- 🎬 **CS80 one-shot bass from a personal one-shot kit ("Nami's kit," a repeat go-to bass source), pitched up, then given a ShaperBox volume preset so it pulses instead of sitting flat.** Building a beat around a found a cappella: the bass one-shot's pitch is brought up (and the underlying chord's root note dropped, since it tracked too high otherwise), then a **ShaperBox volume preset ("set to a half")** is added so the bass "pulses a bit more" rather than being constantly present
+- 🎬 **CS80 one-shot bass from a personal one-shot kit ("Nami's kit," a repeat go-to bass source), pitched up, then given a ShaperBox volume preset so it pulses instead of sitting flat.**
+  - Context: building a beat around a found a cappella.
+  - The bass one-shot's pitch is brought up, and the underlying chord's root note dropped (it tracked too high otherwise).
+  - A **ShaperBox volume preset ("set to a half")** is added so the bass "pulses a bit more" rather than being constantly present
   - The closing chord's timing gets nudged slightly afterward because the pulse read as too jolty/in-your-face.
   - Owned-lane mapping for the volume-pulse stage: [[Shaper]].
   - → [[Shaper]], [[Sound Selection Guide]], [[Plugin Wishlist]] — loner, [we made a crazy r&b trapsoul song!? (making a beat from scratch around an acapella)](https://www.youtube.com/watch?v=39aHjEJ5-FU)
@@ -34,7 +37,7 @@ tags: [chain, bass, track]
   - Register came in too high on playback, so the whole recorded take is pitch-shifted down rather than re-tracked lower — paired with an AmpliTube amp preset layered on top for color.
   - → [[Kontakt 7]], [[Bassline Writing]], [[Sound Selection Guide]] — loner, [making a soulful afrobeats beat for rema & wizkid from scratch (use voice notes to start ideas!?)](https://www.youtube.com/watch?v=e-KvnLXHAy4)
 - 🎬 **A two-part bass system: a plucked synth patch filling only the GAPS between chords (never doubling the main line), plus a finger-picked "Moto Bass" (near-certain auto-caption garble of IK Multimedia MODO Bass, unowned — see [[Plugin Wishlist]]) carrying the actual bassline.** A dedicated ending flourish
-  - a run pitched down six semitones — gets its own light [[Decapitator]] drive + EQ pass afterward specifically to make it "stand out a little more" than the rest of the part.
+  - A run pitched down six semitones — gets its own light [[Decapitator]] drive + EQ pass afterward specifically to make it "stand out a little more" than the rest of the part.
   - → [[Bass Design]], [[Decapitator]], [[EQ]], [[Sound Selection Guide]] — loner, [making a billboard number 1 pop beat for post malone's next album from scratch!?](https://www.youtube.com/watch?v=WX_IB6K-xIo)
 
 - **[[Ramzoid 808 Cooker]]** — purpose-built trap 808 design: base tone, drive/character in-instrument, done. → [[Ramzoid 808 Cooker — Trap 808]]
@@ -47,10 +50,10 @@ tags: [chain, bass, track]
 - 🎬 **Tune the reinforcement devices to the note, not just the patch**
   - On an Operator/Serum FM/synth bass, two or three [[Saturator]] instances each tuned (Color section's Freq) to the note's own fundamental (then an octave up), plus [[Corpus]] tuned to the same sub frequency, thickens the fundamental before any EQ/comp stage even runs — a free pre-tuned rack version exists.
   - Full escalation ladder (parallel high-passed harmonic layer, multiband glue, a tuned phase disperser, grit, duplicate) on [[Bass Design]]
-  - — dnksaus, [Tighten Your Sub Bass with CORPUS (Not Clickbait) \[I Swear\]](https://www.youtube.com/watch?v=260MHJtu0pc)
+  - *Source:* dnksaus, [Tighten Your Sub Bass with CORPUS (Not Clickbait) \[I Swear\]](https://www.youtube.com/watch?v=260MHJtu0pc)
 
 - 🎬 **Speed-run alternative to the full sound-design ladder above: one deep-bass one-shot + a simple root-following line, beefed up with just three stock devices.** For a UK garage beat, skip synthesis entirely
-  - Pick a "super deep bass" one-shot (Oliver's Power Tools kit), write the line as the chord roots only, then [[OTT]] (multiband: Depth down from default, low boosted, high cut, some mids cut)
+  - Pick a "super deep bass" one-shot (Oliver's Power Tools kit), write the line as the chord roots only, then [[OTT]] (multiband: Depth down from default, low boosted, high cut, some mids cut).
     - → [[MicroShift]] (light, for chorus-like thickening, not width) → [[EQ Eight]] (cut at 30 Hz).
   - Three devices instead of the tuned-Saturator/Corpus escalation — reach for this when a fast, simple, garage-appropriate bass is the goal rather than a dense sound-design build.
   - → [[Bass Design]] — loner, [i combined r&b melodies with uk garage drums to make an insane beat (crazy bounce!?)](https://www.youtube.com/watch?v=I4-jcoCVdC0)
@@ -76,7 +79,7 @@ Same 1-record/2-process discipline as external sources, minus the Unison impedan
 ### 3. [[UAD Pultec EQP-1A]] — EQ
 - The low-end trick (boost + atten @ 60) if the 808 needs weight · print gently
 - 🎬 Named directly as a go-to low-end EQ for the "sense of bottom" its emulation brings, close to the hardware
-  - Used here right after a distortion pass for grit (see Saturn 2 stage below)
+  - Used here right after a distortion pass for grit (see Saturn 2 stage below).
   - Mix with the Masters (Marcella Araica), [[Blending melodies with Marcella Araica]]
 
 ## 4 — Ableton Initial Processing
@@ -90,11 +93,11 @@ Same 1-record/2-process discipline as external sources, minus the Unison impedan
 - **Heard vs felt:** the sub is *felt*, the mids are *heard*. Turning up the felt costs ~7 dB of headroom; saturating the heard band costs ~1 dB and reads everywhere. Diagnose which is missing first.
 - 🎬 The heard band is where **bass-amp fizz** lives — overdrive + Softube-style saturator on top, "like a real bass amp; you miss it when it's gone" (roll super-lows, boost the ~700 Hz–1.5 kHz click) — Disclosure, [Waterfall](https://youtu.be/sL5CG444qwQ).
   - Sub-only bass vanishing on phones?
-  - **Octave-up layer purely for 100–200 Hz warmth**
-  - — Disclosure, [NO CAP](https://youtu.be/kz5dmb3QdI8) / [You & Me](https://youtu.be/9zsU5Y8r_Ow)
+  - **Octave-up layer purely for 100–200 Hz warmth**.
+  - *Source:* Disclosure, [NO CAP](https://youtu.be/kz5dmb3QdI8) / [You & Me](https://youtu.be/9zsU5Y8r_Ow)
 - **Why:** Distorting the whole 808 turns the sub to mud; driving only the mids gives fundamental *plus* audibility. (Optional soft clip after to claw back the last dB.)
 - 🎬 A qualitative confirmation of this stage's own thesis from a working mixer: "add distortion to the 808s... it just brings it a nice grit... little tricks that I use to kind of cut things through"
-  - Judged primarily on NS-10-style monitors (see [[Referencing and Translation]]), then followed by the Pultec stage above for bottom-end warmth
+  - Judged primarily on NS-10-style monitors (see [[Referencing and Translation]]), then followed by the Pultec stage above for bottom-end warmth.
   - Mix with the Masters (Marcella Araica), [[Blending melodies with Marcella Araica]]
 
 ### 3. [[Pro-C 2]] — Control
@@ -111,7 +114,7 @@ Same 1-record/2-process discipline as external sources, minus the Unison impedan
 - 🎬 **Disclosure's double-sidechain:** gentle wideband (~3–4 dB) + an aggressive **[[Pro-MB]] band on the sub only** (~12 dB) — the [[SUB Slot]] fully clears the kick while the [[BASS Slot]] detail keeps its level — [Deeper](https://youtu.be/SM0FZ58ckVw).
   - Use a **dedicated sidechain trigger track** if extra syncopated kicks would stutter the pump ([[Sidechaining]]).
 - **The hip hop counter-school (Mixed by Ali + Kenny):**
-  - *don't* sidechain — "it pulls the punch out of the 808" / "sidechain as a band-aid is lame." Fix sample pairing + surgical EQ pockets + gate the kick's tail instead
+  - *don't* sidechain — "it pulls the punch out of the 808" / "sidechain as a band-aid is lame." Fix sample pairing + surgical EQ pockets + gate the kick's tail instead.
   - Duck only when you like the sound of ducking.
   - Sparse trap → the Ali way; dense four-on-floor → the duck.
 - 🎬 **A third school, between the two above: duplicate the kick (with its full processing chain) as the trigger, hand-draw the duck instead of letting a live compressor react, then let [[Soothe2]] catch whatever still leaks through.** Bring the duplicated, fully-processed kick down to sit right under this bass, manually dip the bass's volume around each kick hit, then add Soothe2 on top
@@ -162,18 +165,18 @@ Routing: **Digital Bass → [[2 Bass Group|Bass Group]] → [[3 Bass Bus|Bass Bu
 - **A full "chain it over and over" dubstep bass sound-design pass, built entirely on stock tools:**
   - Start from a plain sine wave → drive it through distortion ([[Saturator]]/[[Overdrive]]) until the waveform's character comes entirely from the processing → a 3-band [[Multiband Dynamics]] preset ("Smasher": heavy ratios on low/mid/high) as a faux-OTT stage → automate an EQ band directly for a moving notch/wah character → **bounce/resample the result and keep layering more processing on the printed audio** rather than endlessly tweaking one live chain.
   - Worth knowing: resampling then pitching the bounced tone pitches every baked-in effect (phaser, chorus, distortion) along with the note, not just the pitch — a genuinely different texture than pitching a live synth voice.
-  - Build **3 separate layers** for one composite bass (long fuzzy sustained tone / short plucky hit / high screechy top) rather than one patch doing everything
+  - Build **3 separate layers** for one composite bass (long fuzzy sustained tone / short plucky hit / high screechy top) rather than one patch doing everything.
   - **layer an octave-up duplicate** when the sub feels harmonically thin, and **crank distortion (not EQ) to generate missing harmonics** on a thin sub.
   - → [[Saturation and Distortion]], [[EQ]], [[EDM Subgenres]] (Dubstep) — Max Konyi, [How to Make Dubstep in Studio One with Stock Instruments | Weekly Challenge #10](https://www.youtube.com/watch?v=sD3mE-siI5M)
 - **Tuned dual/triple Saturator + Corpus for a "thick bass" front end**
   - The full recipe: two or three [[Saturator]] instances each tuned to the played note (fundamental, then an octave up), plus [[Corpus]] tuned to the same sub frequency for physically-modeled reinforcement, before any of the usual EQ/comp/duck stages below run.
   - Escalation from there: resample + a parallel high-passed (~150–300 Hz) Saturator layer, [[Multiband Dynamics]] + notch EQ, a harmonically-tuned phase disperser + grit, then a Limiter before anything wilder.
   - Full writeup: [[Bass Design]].
-  - — dnksaus, [Tighten Your Sub Bass with CORPUS (Not Clickbait) \[I Swear\]](https://www.youtube.com/watch?v=260MHJtu0pc)
+  - *Source:* dnksaus, [Tighten Your Sub Bass with CORPUS (Not Clickbait) \[I Swear\]](https://www.youtube.com/watch?v=260MHJtu0pc)
 - **808 tuning + slides workflow**
-  - Tune the 808 UP an octave+ to hear the note center, then drop it back (never guess at sub pitch)
-  - Slides on audio 808s: pitch to the note with warp OFF, then warp mode **Tones** + clip transposition envelope and draw the slides
-  - — Lophiile, [All About Basslines stream](https://www.youtube.com/watch?v=Tnruvmw_OWc)
+  - Tune the 808 UP an octave+ to hear the note center, then drop it back (never guess at sub pitch).
+  - Slides on audio 808s: pitch to the note with warp OFF, then warp mode **Tones** + clip transposition envelope and draw the slides.
+  - *Source:* Lophiile, [All About Basslines stream](https://www.youtube.com/watch?v=Tnruvmw_OWc)
 ## Sources
 
 Disclosure — [Deeper](https://youtu.be/SM0FZ58ckVw) · [Waterfall](https://youtu.be/sL5CG444qwQ) · [NO CAP](https://youtu.be/kz5dmb3QdI8) · [First Twitch Stream](https://youtu.be/IObzp3OugtY) · [Prince Edit + Talk VIP](https://youtu.be/hOvLf9nX500) · Kenny Beats — [808 & Kick + Subtractive EQ](https://youtu.be/4iAKvWWlCvY) · [Beat Mix & Creation](https://youtu.be/FC__hbvnETY) · George T Music (Mixed by Ali) — link in [[FX Chain System]]

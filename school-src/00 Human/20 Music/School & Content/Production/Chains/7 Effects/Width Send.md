@@ -28,8 +28,8 @@ tags: [chain, send, width]
 ## Usage
 - **Lead vocal hooks:** automate the send up in choruses — verse stays intimate/mono-ish, chorus blooms wide. The cheapest "chorus lift" in pop.
 - 🎬 *From video (mono→wide drop):* make a chorus feel bigger **without turning it up** — keep the verse mono, then on the drop fade this send (or a chorus/rotary) up so it opens to full width
-  - The fastest one-knob version is the **[[RC-20 Retro Color]] "Whip"** control, or just switch on a flanger/chorus/phaser for the drop
-  - — Disclosure, [Talk](https://youtu.be/PBbnvElf9ac).
+  - The fastest one-knob version is the **[[RC-20 Retro Color]] "Whip"** control, or just switch on a flanger/chorus/phaser for the drop.
+  - *Source:* Disclosure, [Talk](https://youtu.be/PBbnvElf9ac).
 - **Mono synths/guitars** that need to feel doubled without re-recording.
 - 🎬 *From video:* direct confirmation of the exact hardware this send's "H3000 micro-pitch trick" is modeling — a real Eventide H3000 set to ±4 cents split L/R as a guitar-solo widener, run alongside a second H3000 on a subtle custom flange for character.
   - Full technique on [[MicroShift]] — Chris Lord-Alge (Mix with the Masters), [[Mixing Muse Guitars - Chris Lord-Alge]].

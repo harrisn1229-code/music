@@ -14,7 +14,7 @@ source: "Pocket Operations (Paul Wenzel), book-derived (spec-161)"
 
 - **Four more real, widely-sampled breaks worth knowing by name and by pattern**
   - Not vocabulary to practise, just vocabulary to recognize, sample, or interpolate.
-  - These sit alongside the bigger-name breaks already documented on [[Genre Drum Patterns]] (Amen, Funky Drummer, When the Levee Breaks, Cold Sweat, Synthetic Substitution, Cissy Strut, Boom Bap, Planet Rock, Son Clave)
+  - These sit alongside the bigger-name breaks already documented on [[Genre Drum Patterns]] (Amen, Funky Drummer, When the Levee Breaks, Cold Sweat, Synthetic Substitution, Cissy Strut, Boom Bap, Planet Rock, Son Clave).
   - This note covers the four that were transcribed in [[Pocket Operations - Enrichment|Pocket Operations]]'s curated table but not yet written up on their own.
   - Step patterns below are verified against the book's actual page images (not just its text layer), one correction found and applied (see The Big Beat, below).
 

@@ -22,15 +22,22 @@ tags:
 
 ## Pollack's analysis
 
-**Form:** Intro (**8 bars** — three percussion layers stacking across the first six, the stuttered title question filling the last two) plus the same 24-bar chorus **three times**, with a complete ending. Two passes would be thin, four would outstay it.
+**Form**
+- Intro (**8 bars**: three percussion layers stacking across the first six, the stuttered title question filling the last two).
+- Then the same 24-bar chorus **three times**, with a complete ending. Two passes would be thin, four would outstay it.
+- One of Paul's **"bonsai tree" songs** in Pollack's taxonomy: minimal material, stick-figure form, no interest in disguising either.
+- Compare "Rocky Raccoon" two tracks earlier, which builds a convincing form out of one repeated frame; this makes no such attempt and is the better for it.
 
-One of Paul's **"bonsai tree" songs** in Pollack's taxonomy: minimal material, stick-figure form, and no interest whatsoever in disguising either. The instructive comparison is with "Rocky Raccoon" two tracks earlier, which builds a convincing song form out of one repeated frame; this one makes no such attempt and is the better for it.
+**Harmony**
+- The chorus is a **12-bar blues with every unit doubled** ([[BLU-C01 — The 12-bar form]]): eight bars of I, four of IV, four of I, then two/two/four.
+- Tempo is fast, harmonic rhythm is not (one change every two to eight bars); the gap gives the track its lumbering weight ([[POP-C01 — Harmonic rhythm]]).
 
-The chorus is a **12-bar blues with every unit doubled** ([[BLU-C01 — The 12-bar form]]) — eight bars of I, four of IV, four of I, then two/two/four. The tempo is fast and the harmonic rhythm is not, one change every two to eight bars, and the gap between the two is most of what gives the track its lumbering weight ([[POP-C01 — Harmonic rhythm]]).
-
-The ending is a loud ringing cymbal crash on a downbeat, with the final word of the lyric placed on the beat **just before** it, syncopated so it lands weakly — the crash takes the emphasis the word was supposed to have.
-
-Almost entirely self-played. Two elements are staged rather than constant: the guitar is withheld until bar 13 of the second chorus and then stays, and the bass thumps unvaried roots until switching to jumpy melodic riffing for the final chorus.
+**Notable**
+- Ending: a loud ringing cymbal crash on a downbeat, the last word placed just **before** it and syncopated so it lands weakly; the crash takes the emphasis.
+- Almost entirely self-played.
+- Two elements are staged:
+  - Guitar withheld until bar 13 of the second chorus, then stays.
+  - Bass thumps unvaried roots until switching to jumpy melodic riffing for the final chorus.
 
 ## Why I like it
 - 

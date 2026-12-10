@@ -30,7 +30,10 @@ Four arrangement-level tools for making a slap line work across a **whole song**
 - **Same mechanism as** [[Bass Tone Chain Priority]] Link 1 (digging in harder → growlier, clackier attack), applied to the slap thumb.
 - **Takeaway** — hit force is a deliberate dynamic and tone lever on top of [[Slap Thumb Technique — Angle, Anchoring, and Muting]]. A medium slap and a "beat the hell out of it" slap are two tools, not one technique at two volumes.
 - **"You can't slap too hard"** — the video dismisses this beginner fear. The ceiling is control, not force.
-- **Don't confuse with** his **arm-assisted pop** (extra arm motion layered on the forearm rotation: more muscle and show, less efficiency). That is a *how* variation; this section is *how hard*. Full mechanic: [[Popping Technique — Thumb Up vs Thumb Down, Hook, and Minimum Viable Pressure]].
+- **Don't confuse with**
+  - His **arm-assisted pop** (extra arm motion layered on the forearm rotation: more muscle and show, less efficiency).
+  - That is a *how* variation; this section is *how hard*.
+  - Full mechanic: [[Popping Technique — Thumb Up vs Thumb Down, Hook, and Minimum Viable Pressure]].
 
 ## 3. Slap-to-fingers switching for section contrast (Nate Phillips, "Ear Food," 1979)
 
@@ -70,7 +73,13 @@ Fluent in all four, you have section-level dynamics, a force-based tone control,
 
 ## Related
 
-[[Slap Bass 5-Level Daily Drill]] (the mechanical progression this note's arrangement-level tools sit on top of) · [[Slap Thumb Technique — Angle, Anchoring, and Muting]] (the strike mechanics that #2's hit-force control is applied on top of) · [[Ghost Notes (Slap Bass)]] (the low-density texture #4's restraint often falls back to instead of silence) · [[Melodic Slap Lines — Avoiding Disco Octaves]] (a sibling "make the mechanics sound like music" note — that one covers note choice/phrasing, this one covers arrangement/dynamics) · [[Bass Tone Chain Priority]] (Link 1 — the general fingers/attack-force → tone mechanism #2 is the slap-specific instance of) · [[Pick vs. Fingers on Bass — Tone and Technique Tradeoffs]] (a related but distinct texture-switching tool — pick vs. fingers rather than slap vs. fingers) · [[Song Practice]]
+- [[Slap Bass 5-Level Daily Drill]] (the mechanical progression this note's arrangement-level tools sit on top of)
+- [[Slap Thumb Technique — Angle, Anchoring, and Muting]] (the strike mechanics that #2's hit-force control is applied on top of)
+- [[Ghost Notes (Slap Bass)]] (the low-density texture #4's restraint often falls back to instead of silence)
+- [[Melodic Slap Lines — Avoiding Disco Octaves]] (a sibling "make the mechanics sound like music" note — that one covers note choice/phrasing, this one covers arrangement/dynamics)
+- [[Bass Tone Chain Priority]] (Link 1 — the general fingers/attack-force → tone mechanism #2 is the slap-specific instance of)
+- [[Pick vs. Fingers on Bass — Tone and Technique Tradeoffs]] (a related but distinct texture-switching tool — pick vs. fingers rather than slap vs. fingers)
+- [[Song Practice]]
 
 ## From videos
 
@@ -78,4 +87,9 @@ Fluent in all four, you have section-level dynamics, a force-based tone control,
   - **AC/DC (bassist Cliff Williams)** — withholds the bass entirely until just before the chorus. #1's hold-back taken to total silence. "Sometimes being a good bass player means knowing when to shut up."
   - **The Beatles, "Something" (Paul McCartney)** — active throughout, but **most active exactly when the vocal rests**. Call and response with the singer instead of competing. Same principle as Marcus Miller's, applied to a lead vocal instead of a horn.
   - → [[🎵 THE BEATLES - Something]] — BassBuzz, [[10 Songs that Taught Me Bass (Easy to Effin’ Hard)]]
-- **All four tools above, full detail** — Larry Graham's section-to-section space/volume/tone contrast, Louis Johnson's hit-force-as-tone-control ("you can't slap too hard"), Nate Phillips's slap-to-fingers technique-switching drill (with the four-step practice sequence), and Marcus Miller's ensemble-restraint principle (lay back on roots while the melody has the spotlight, keep listening to the band). → BassBuzz, [[10 Songs That Taught Me SLAP (Easy to Effin’ Hard)]]
+- **All four tools above, full detail**
+  - Larry Graham: section-to-section space/volume/tone contrast.
+  - Louis Johnson: hit force as tone control ("you can't slap too hard").
+  - Nate Phillips: slap-to-fingers switching drill, with its four-step practice sequence.
+  - Marcus Miller: ensemble restraint, laying back on roots while the melody has the spotlight.
+  - → BassBuzz, [[10 Songs That Taught Me SLAP (Easy to Effin’ Hard)]]

@@ -25,10 +25,14 @@ Answering a Patreon student's question ("how do you choose interesting notes for
 - **Root and perfect 5th are the least interesting notes to target, because they're already in the chord.** The "boring" first take used only root + 5th. Not forbidden — root is used plenty in real playing — but leaning on them for melodic emphasis reads as generic.
 - **The "interesting" take favored major 2nd, minor 3rd, minor 7th, and — briefly — major 6th** (the characteristic note of D Dorian, giving a light modal color) over the same D minor vamp. Framed as the actual, sole difference between the two takes — no new scale, no different phrasing, just different target notes.
 - **Visualize intervals chromatically around the root, not as a scale-box shape.**
-  - Practical fretboard map given for a root on the A string (worked from D, 5th fret): perfect 5th is one string lower same fret, or two strings higher two frets down (multiple locations shown); perfect 4th is one string higher same fret; minor 7th is two strings higher, two frets up; major 2nd is one string higher, two frets up; minor/major 3rd and minor/major 6th similarly mapped as fixed string/fret offsets from the root.
+  - Practical fretboard map given for a root on the A string (worked from D, 5th fret): perfect 5th is one string lower same fret, or two strings higher two frets down (multiple locations shown)
+    - Perfect 4th is one string higher same fret
+    - Minor 7th is two strings higher, two frets up
+    - Major 2nd is one string higher, two frets up; minor/major 3rd and minor/major 6th similarly mapped as fixed string/fret offsets from the root.
   - The pitch is: know the offset to each color tone the way you already know the shape of a chord, so during improvisation you can consciously *start* a phrase on (say) the major 2nd instead of defaulting to the root.
 - **Minor 6th flagged as usable but riskier** — technically the "correct" note in natural minor, but can sound dissonant in context; major 6th (borrowed, Dorian-flavored) was BERNTH's actual choice in the demonstrated take, used to slide up into the minor 7th.
-- **Daily practice exercise:** pick a root note on the A string, then locate and play (in order) the octave, the perfect 5th, the major/minor 3rd, the major 2nd, and the minor/major 7th around it — 5-10 minutes a day. The goal isn't memorizing note names but internalizing interval *offsets* on the neck well enough to consciously target a specific color tone (not just "the scale") the instant a chord change happens.
+- **Daily practice exercise:** pick a root note on the A string, then locate and play (in order) the octave, the perfect 5th, the major/minor 3rd, the major 2nd, and the minor/major 7th around it
+  - 5-10 minutes a day. The goal isn't memorizing note names but internalizing interval *offsets* on the neck well enough to consciously target a specific color tone (not just "the scale") the instant a chord change happens.
 
 No production/gear content.
 

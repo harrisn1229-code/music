@@ -29,7 +29,8 @@ briefed: backlog
 ## What's taught
 
 ### Popping essentials, recapped up front
-- Slap technique recap (forearm rotation, don't wiggle the thumb, hit with the outside edge, relax the thumb so it bounces off the string) — already fully covered in [[Slap Thumb Technique — Angle, Anchoring, and Muting]]; the video names an earlier "idiot proof slap" video as the source for this recap, which isn't yet in the vault as its own note.
+- Slap technique recap (forearm rotation, don't wiggle the thumb, hit with the outside edge, relax the thumb so it bounces off the string) — already fully covered in [[Slap Thumb Technique — Angle, Anchoring, and Muting]]
+  - The video names an earlier "idiot proof slap" video as the source for this recap, which isn't yet in the vault as its own note.
 - Popping defined: using a finger hooked under the string, pulled against the fretboard, to create a pop/snap sound.
 
 ### Popping technique — base mechanic, thumb-up, thumb-down, and two variations
@@ -46,7 +47,8 @@ briefed: backlog
 - **Quick-check on action height:** if there's more than **~5 mm of clearance between the E string and the 12th fret wire**, get a setup — a high action forces more finger pressure to get the same pop, which wears the finger out faster. Cross-references the existing [[Bass Setup — Truss Rod, Action, Intonation, and Pickup Height]] procedure (that note's own medium-action starting point is ~2–3 mm on the E string — a tighter target than this video's much looser "you're now hurting your pop finger" ceiling).
 
 ### Teeter-totter technique — full re-teach plus a new drill
-- Core motion restated: if the slap thumb bounces off the string (rather than rotating all the way back up first), the hand is automatically positioned to rotate forward into the pop, then back to slap position — one continuous down/up cycle instead of two separate round trips. Beginners commonly break this by adding an extra rotation cycle (down–up–down–up instead of down–up), which wastes time/energy and makes speed impossible.
+- Core motion restated: if the slap thumb bounces off the string (rather than rotating all the way back up first), the hand is automatically positioned to rotate forward into the pop, then back to slap position
+  - One continuous down/up cycle instead of two separate round trips. Beginners commonly break this by adding an extra rotation cycle (down–up–down–up instead of down–up), which wastes time/energy and makes speed impossible.
 - **New open-string drill, with a tempo ladder:** slap the open E string, pop the open G string — no fretted notes — tab marked `T` (thumb) and `P` (pop).
   - Start at **quarter notes, 70 BPM**, increase gradually, working toward **eighth notes at 100 BPM** as the eventual goal (flagged as realistically taking months of daily practice).
   - Then the same drill with the pop moved from the **G string to the D string** — a harder popping-finger placement since there's no G string to tuck against as a guide, confirming the same difficulty spike this note's existing "From videos" content already flags from an earlier source.

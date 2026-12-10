@@ -25,21 +25,21 @@ tags: [chain, guitar, track]
 - **Guitar:** [[Yamaha FG730S]], fresh-ish strings — dead strings = dull takes no EQ fixes. Decide *before* setting up. **Source rule: instrument > mic > preamp.** No onboard pickup on the FG730S, so there's no DI option — this is a mic-only chain.
 - **Mic 1 (always): [[Neumann TLM 102]] → 12th–14th fret**, 8–12" out, angled ~45° toward the neck/body joint. String detail + air without the soundhole boom (Beato's go-to single-mic spot). Shock mount, 48V on, no pop filter needed.
 - 🎬 *From video:* independent validation of this exact spot
-  - a large-diaphragm cardioid condenser (his Warm Audio WA-87 R2, same mic class as the [[Neumann TLM 102]]) landed by ear at ~45° off-axis, roughly 10" from the end of the fretboard, after physically moving the mic while playing the actual part rather than starting from a formula.
+  - A large-diaphragm cardioid condenser (his Warm Audio WA-87 R2, same mic class as the [[Neumann TLM 102]]) landed by ear at ~45° off-axis, roughly 10" from the end of the fretboard, after physically moving the mic while playing the actual part rather than starting from a formula.
   - His stated philosophy: "most of that is going to come from up here" (the playing), not the mic — don't chase a gear upgrade before the part itself is dialed in.
-  - — Zach Scholz, [Recording Vintage Acoustic Guitar Tones](https://www.youtube.com/watch?v=CQuuXtnyZy8)
+  - *Source:* Zach Scholz, [Recording Vintage Acoustic Guitar Tones](https://www.youtube.com/watch?v=CQuuXtnyZy8)
 - 🎬 *From video:* a second, more aggressive close-mic option when boominess (not detail/air) is the problem
   - Mic right by the **last fret**, not the soundhole, about **2½–3 inches away**: "I like to mic it right by the fretboard... I'm trying to eliminate some of the boominess from the body of the guitar... you're eliminating the possibility of extra boom." Closer and more fretboard-specific than the ~10"-off-the-fretboard-end default above; reach for this variant instead when the ~45°/10" spot is still reading boomy.
   - A modern affordable mic recommended for the job: [[Shure KSM 141]] (~$600, combines an AKG 451's brightness with a Neumann KM 84's vintage voicing, 20 dB pad, switchable omni/cardioid) — "does a very lovely job on recording acoustic guitars, percussion, any of that stuff."
-  - — Eddie Kramer, [Eddie Kramer's story behind "All Along The Watchtower" by Jimi Hendrix](https://www.youtube.com/watch?v=N6m019pawms)
+  - *Source:* Eddie Kramer, [Eddie Kramer's story behind "All Along The Watchtower" by Jimi Hendrix](https://www.youtube.com/watch?v=N6m019pawms)
 - **Mic 2 (optional, for the stereo-pair variation): [[Shure SM57]] → body/bridge**, aimed at or slightly behind the bridge — NOT straight at the soundhole (that's where the boom lives). Adds warmth under the TLM's detail.
 - **Mic 3 (optional, room): [[Neumann TLM 102]] or [[Shure SM57]] at 2–3 ft**
-  - , for natural room tone rather than detail.
+  - For natural room tone rather than detail.
   - Only worth it in a room you actually like — in an untreated space this captures the boxiness the close-mic advice above is designed to avoid, and reverb is cheaper.
   - Blend under the close mic and add [[Reverb Send Room]] for depth.
   - *(From Nate's own tracking notes, filed 2026-08-09.)*
 - **Fake stereo without a second mic:**
-  - Duplicate the mono close-mic take, hard-pan the copies L/R and delay one by **~10 ms**. Cheap width when only one mic was available — but it is a Haas trick, so **mono-check it**
+  - Duplicate the mono close-mic take, hard-pan the copies L/R and delay one by **~10 ms**. Cheap width when only one mic was available — but it is a Haas trick, so **mono-check it**.
   - See [[Artificial Double Tracking (ADT)]] for the version that survives a fold-down.
 - **3:1 rule** when both mics are up: mics ~3× as far from each other as each is from the guitar. Polarity-check anyway (flip ø, keep the fuller low end) — see [[Phase Alignment]].
 - **Room:** phone silenced, fan/HVAC off, window closed. If a scratch take sounds boxy, move 2–4" *closer* and thin the proximity warmth later with a low cut — don't back off into the bad room.
@@ -66,13 +66,13 @@ The decisions that shape the mix later — pick the variation *before* pressing 
 4. **Mono center (sparse/folk):** one take, one mic, dead center. If the arrangement is voice + guitar, mono is *more* intimate — pan "like you're looking at a stage," not for width's own sake ([[Disclosure - SSL SIX Mixing Al Green Stems]]).
 5. **Tape character layer (optional, any of the above):** print one extra take through the [[Sony TC-630]] loop (line out → tape → back in) — a hardware [[RC-20 Retro Color]] double to tuck under the clean takes.
    - 🎬 *From video:* treat this as a distinct, LATER, more consequential step than any in-the-box tape-modeling plugin already on the track — not a redundant extra.
-     - One documented session ran a deliberately "wonky" pre-EQ (mid scoop + shelf boosts, there specifically to provoke a bigger reaction out of the plugin stage) into an ITB tape-saturation plugin first, and only THEN moved to the physical tape print
+     - One documented session ran a deliberately "wonky" pre-EQ (mid scoop + shelf boosts, there specifically to provoke a bigger reaction out of the plugin stage) into an ITB tape-saturation plugin first, and only THEN moved to the physical tape print.
      - Described as "we are ready for tape" only once the plugin pass was already dialed in.
      - The tape pass itself was praised for how it *compresses* the signal, on top of whatever the plugin stage did.
      - His framing: "tape is commitment" — the plugin stage is like shooting flat log footage, the physical print is the color grade.
      - **Budget time to manually realign the return** — tape bounces don't land back sample-accurately — and consider a match-EQ pass afterward ([[Ozone 9 Match EQ]]) if a pre-tape balance you liked needs to survive the print.
      - See [[Committing and Printing]].
-     - — Zach Scholz, [Recording Vintage Acoustic Guitar Tones](https://www.youtube.com/watch?v=CQuuXtnyZy8)
+     - *Source:* Zach Scholz, [Recording Vintage Acoustic Guitar Tones](https://www.youtube.com/watch?v=CQuuXtnyZy8)
 
 ## 3 — Source → Ableton (UAD Console)
 
@@ -157,16 +157,21 @@ Routing: **Acoustic Guitar → [[2 Guitar Group|Guitar Group]] → [[3 Guitar Bu
 ## From videos
 
 - **Close-mic right by the last fret (not the soundhole), ~2½–3" away, specifically to eliminate body boominess — a second, more aggressive close-mic option than this chain's default §1 spot, for when boominess itself (not detail/air) is the problem.**
-  - Eddie Kramer: "I like to mic it right by the fretboard... I'm trying to eliminate some of the boominess from the body of the guitar... get up away from the hole of the actual guitar, right by the last fret — you're eliminating the possibility of extra boom." Also the story behind a famous track's guitar blend: two guitarists' live parts (12-string + 6-string) printed to one blended stereo track with drum bleed, bass rolled off one part to clear the other's low end, kept dry to preserve crispness — see [[Layering and Stacking]], [[Masking and Carving]].
+  - Eddie Kramer: "I like to mic it right by the fretboard... I'm trying to eliminate some of the boominess from the body of the guitar... get up away from the hole of the actual guitar, right by the last fret — you're eliminating the possibility of extra boom."
+  - Also the story behind a famous track's guitar blend:
+    - Two guitarists' live parts (12-string + 6-string) printed to one blended stereo track with drum bleed.
+    - Bass rolled off one part to clear the other's low end.
+    - Kept dry to preserve crispness.
+  - See [[Layering and Stacking]], [[Masking and Carving]].
   - Modern mic recommendation for this close-mic role: [[Shure KSM 141]].
   - → [[Shure KSM 141]], [[Layering and Stacking]], [[Masking and Carving]] — Mix with the Masters (Eddie Kramer), [[Eddie Kramer's story behind "All Along The Watchtower" by Jimi Hendrix]]
 - **A structural width-automation move: the mono/narrower demo acoustic guitar runs from the top of the song through the first pre-chorus, then the recording switches to a newly re-tracked, deliberately WIDER acoustic guitar performance from the pre-chorus onward.**
-  - Paul Epworth, on Adele's "Rolling in the Deep": "we've actually got the original... acoustic from the Logic demo on the front up to the first pre-chorus, and from then on it switches to... a new acoustic performance which we recorded to make it a bit wider... so you get this nice change of width of image." The wider re-track uses a **binaural head** specifically for its width
+  - Paul Epworth, on Adele's "Rolling in the Deep": "we've actually got the original... acoustic from the Logic demo on the front up to the first pre-chorus, and from then on it switches to... a new acoustic performance which we recorded to make it a bit wider... so you get this nice change of width of image." The wider re-track uses a **binaural head** specifically for its width.
   - Muting the close mic "scoops a lot of room-y-ness out," confirming the binaural signal carries most of the perceived width, with the close mic filling in detail on top.
   - A concrete, real-record example of width as an *arrangement* device (narrower verse → wider pre-chorus arrival) rather than a fixed per-song setting — same family as this vault's other section-staged width/effects builds (see [[Arrangement and Song Form]]).
   - → [[Width and Stereo]], [[Arrangement and Song Form]] — Mix with the Masters (Paul Epworth), [[Paul Epworth opens up the session for Adele's "Rolling In The Deep"]]
 - **Mic placement found by ear, physically moving the mic while playing, lands on almost this exact spot**
-  - a large-diaphragm cardioid condenser at ~45° off-axis, ~10" from the end of the fretboard — direct validation of this chain's §1 default.
+  - A large-diaphragm cardioid condenser at ~45° off-axis, ~10" from the end of the fretboard — direct validation of this chain's §1 default.
   - → [[Neumann TLM 102]] — Zach Scholz, [Recording Vintage Acoustic Guitar Tones](https://www.youtube.com/watch?v=CQuuXtnyZy8)
 - **A vintage-era "wonky" pre-EQ move: broad mid scoop + low-shelf and high-shelf boosts, sounds thin soloed on purpose**
   - Exists specifically to provoke a bigger reaction out of a following saturation/tape stage, not to sound good dry.

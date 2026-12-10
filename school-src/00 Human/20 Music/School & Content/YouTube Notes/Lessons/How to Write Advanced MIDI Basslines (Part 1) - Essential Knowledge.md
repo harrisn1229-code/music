@@ -19,7 +19,8 @@ briefed: backlog
 
 ## Synopsis
 
-- Part 1 of a 3-part series (→ [[Creating the Perfect Bass Groove - Advanced MIDI Bass (Part 2)]], [[Techniques for Complex Funky Lines - Advanced MIDI Bass (Part 3)]]) laying out the analytical framework Max Konyi uses for every bassline he writes: **Tone, Note Choice, Groove** — the sound of the instrument, the notes chosen against the chords, and how the part locks into the drums.
+- Part 1 of a 3-part series (→ [[Creating the Perfect Bass Groove - Advanced MIDI Bass (Part 2)]], [[Techniques for Complex Funky Lines - Advanced MIDI Bass (Part 3)]]) laying out the analytical framework Max Konyi uses for every bassline he writes: **Tone, Note Choice, Groove**
+  - The sound of the instrument, the notes chosen against the chords, and how the part locks into the drums.
   - This video is the foundation; parts 2 and 3 apply the same three-part lens to progressively busier, more syncopated examples.
   - Before any theory, he leads with listening — training the ear on bass specifically, the same way you'd train it on melody or drums — because feel doesn't come from the framework, it comes from imitation.
   - The worked example is a relaxed lo-fi-ish chill track in C major over an 8-bar ii-V/vi-style progression, analyzed bar by bar for how the line connects each chord to the next.

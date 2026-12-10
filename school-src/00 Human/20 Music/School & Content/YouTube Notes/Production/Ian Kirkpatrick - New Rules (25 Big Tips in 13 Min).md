@@ -28,7 +28,9 @@ briefed: backlog
 ## Techniques
 
 - **Half-speed vocal tracking** — kept a copy of the whole track at half speed and had Dua sing to it; recording it felt "so slow and dumb," but sped back up the vibratos come out fast and tight. Figure the part out, halve the session, record, speed up. → [[Pitch and Formant]], [[Dua Lipa Vocal Chain]]
-- **Percussion from found sound** — tapped the back of a guitar and tapped the desk for the rhythmic layer; **left Emily and Caroline's background talking in** on purpose ("the more talking the better, it sounds natural"), then **gated the whole thing**. Pitch it down an octave for weight, or up an octave to expose the room-talk texture. → [[Ambient Texture and Field Recording]], [[TEXTURE Slot]], [[TRANSIENT Slot]]
+- **Percussion from found sound** — tapped the back of a guitar and tapped the desk for the rhythmic layer
+  - **left Emily and Caroline's background talking in** on purpose ("the more talking the better, it sounds natural"), then **gated the whole thing**. Pitch it down an octave for weight, or up an octave to expose the room-talk texture.
+  - → [[Ambient Texture and Field Recording]], [[TEXTURE Slot]], [[TRANSIENT Slot]]
 - **Found-sound processing chain** — pitch down an octave → **BigCrusher (Reason) used *as a gate*** → **SoundToys Crystallizer to blur/smear the sound** → **stereo image knocked fully to mono** → **UAD Cambridge EQ ("Camera GQ")** last. → [[Crystallizer]], [[Stereo Field]], [[EQ]]
 - **The main synth is 8 layers, and layer 1 is a pitched 808 tom** — "I thought this was Reason, surprise surprise it's an 808 tom with a ton of OTT on it" (808 from the "808 Warfare" pack).
   - Clean sine-wave 808 underneath for body; **Sausage Fattener** doing the "awesomeness" (light compression/color).

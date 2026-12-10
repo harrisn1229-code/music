@@ -21,7 +21,7 @@ briefed: backlog
 ## What makes the sound
 - **Every voice is an analog circuit, not a sample** — bridged-T oscillators, filtered noise, and VCAs, which is why 808 sounds are so tweakable and so clean at the bottom.
 - **The kick is a self-oscillating bridged-T resonant circuit**
-  - a trigger pings the filter, which rings down as a decaying sine.
+  - A trigger pings the filter, which rings down as a decaying sine.
   - Long decay + high resonance = a *pitched sub bass note*, not a drum hit — the entire "808 bass" concept (the [[SUB Slot]] as an instrument) comes from this one circuit.
   - Tune it and it's your bassline → [[Kick Design]].
 - **Snare** = two bridged-T oscillators (~180/330 Hz "snappy" body) + filtered white noise; **claves/cowbell** = square-wave oscillators through band-passes (the cowbell's two detuned squares are why it's so iconic); **hats/cymbal** = six detuned square oscillators mixed and band-passed — metallic but obviously synthetic.
@@ -31,7 +31,7 @@ briefed: backlog
 ## Digital versions
 - **Owned:** [[Kick 3]] (synthesize/tune 808-style kicks per key), [[Serum 2]] (808 recipe — see [[Sound Palette]]), [[Operator]] (sine + pitch-envelope 808 from scratch), [[Analog]], [[Microtonic]] (analog-style drum synthesis), [[Drum Rack]]/[[Impulse]] for the thousand free 808 sample packs, [[Ramzoid 808 Cooker]] for saturating/tuning 808 samples into modern trap weight.
 - **Paid:**
-  - Roland Cloud TR-808 (official ACB model), D16 Nepheton 2, Softube Heartbeat, 808 Studio / 808 Studio 2 (deep parametric 808-synthesis plugin — many independent envelope parameters per voice, favored specifically over the "find a sample, pitch it" workflow, see [[Plugin Wishlist]])
+  - Roland Cloud TR-808 (official ACB model), D16 Nepheton 2, Softube Heartbeat, 808 Studio / 808 Studio 2 (deep parametric 808-synthesis plugin — many independent envelope parameters per voice, favored specifically over the "find a sample, pitch it" workflow, see [[Plugin Wishlist]]).
   - Behringer RD-8 in hardware.
 - **Free:** sample packs everywhere (the 808 is the most-sampled instrument on earth); AudioThing things aside, honestly samples + [[Ramzoid 808 Cooker]] cover the modern use case.
 

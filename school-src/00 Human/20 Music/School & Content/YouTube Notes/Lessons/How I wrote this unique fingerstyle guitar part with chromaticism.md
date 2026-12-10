@@ -20,7 +20,8 @@ briefed: backlog
 
 ## Synopsis
 - Jared Borowski (Sound Guitar Lessons With Jared) walks through the actual thought process behind an original fingerstyle chorus/intro part — recorded in the key of G for the lesson (his real version uses a capo/partial capo in a different key).
-  - This is explicitly a **process video, not a technique showcase**: he states up front that the part came together "totally intuitively, totally in a creative playful way," and the video's real subject is how his theory/vocabulary knowledge lets him *find and extend* intuitive ideas fast rather than generate them from theory in the first place — "I'm not necessarily starting with something like chord vocabulary... but by knowing all that stuff I can just quickly find things that sound really nice, and then after the fact analyze more of it."
+  - This is explicitly a **process video, not a technique showcase**: he states up front that the part came together "totally intuitively, totally in a creative playful way," and the video's real subject is how his theory/vocabulary knowledge lets him *find and extend* intuitive ideas fast rather than generate them from theory in the first place
+    - "I'm not necessarily starting with something like chord vocabulary... but by knowing all that stuff I can just quickly find things that sound really nice, and then after the fact analyze more of it."
   - Three concrete, transferable pieces come out of it, all fully extracted onto their own notes:
     - (1) a **compositional device** — diatonic 10ths walked over an open-string drone, recognized as kin to both the Beatles' "Blackbird" intro and the opening of Tárrega's classical piece "Lágrima"
     - (2) a **fingerstyle execution pattern** for that device (thumb on the drone, index on the moving voice)

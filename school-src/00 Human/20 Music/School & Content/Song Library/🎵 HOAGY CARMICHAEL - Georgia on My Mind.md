@@ -69,7 +69,10 @@ A section repeats with the same chord menu (2nd verse).
 - **C6** — Jared's own arrangement choice (C shape + added note, 3rd string/2nd fret); steps down a half step for smooth bass motion
 - **B7** — hard fingering (pinky on the 5th string), give it extra practice time. Many charts insert a chord before it (same device as Bm7♭5→E7); this arrangement goes straight to B7.
 - **E minor → A7** — a ii–V in the key
-- **D minor 7** — deliberately correct even though it does **not** contain the sung melody note (E) — stated exception to the "melody note should be in the chord" rule. Alt: plain Dm. Alt: **D minor 9** (adds open high-E, restores the melody note to the voicing)
+- **D minor 7**
+  - Deliberately correct even though it does **not** contain the sung melody note (E) — stated exception to the "melody note should be in the chord" rule.
+  - Alt: plain Dm.
+  - Alt: **D minor 9** (adds open high-E, restores the melody note to the voicing)
 - **G13** (preferred) or plain G7
 
 A section repeats to the end.
@@ -83,7 +86,9 @@ A section repeats to the end.
 - **Passing-chord insertion** — a chord placed in front of the "real" chord for extra harmonic motion (Bm7♭5 before E7; a chord before B7) → [[Passing Chords]].
 - **Chromatic altered pre-chord** — G7♯5 / G augmented before Dm, an out-of-key color tone resolving into the target → [[Passing Chords]] · [[Altered Chords]].
 - **Slash-chord bass walks** — Am/G and D/F♯ keep the chord identity fixed while the bass descends stepwise underneath → [[Slash Chords]].
-- **Melody-note-in-the-chord substitution rule** — any chord containing the sung melody note is a legal reharmonization at that spot, whether or not it's the "obvious" chord (stated explicitly, then also shown broken once on purpose at the D minor 7 in the B section) → [[Reharmonization]].
+- **Melody-note-in-the-chord substitution rule**
+  - Any chord containing the sung melody note is a legal reharmonization at that spot, whether or not it's the "obvious" chord (stated explicitly, then also shown broken once on purpose at the D minor 7 in the B section)
+  - → [[Reharmonization]].
 - **Turnaround color choice** — E♭dim7 (jazz) vs. Am (classic) at the repeat point → [[Turnarounds]].
 
 ## Fingerstyle arrangement

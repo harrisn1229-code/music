@@ -25,7 +25,9 @@ briefed: backlog
     - (2) using a diatonic scale (D Dorian, over the ii chord) as connective tissue to walk from one lick's ending area into the next lick's starting note
     - (3) editing a lick's own rhythm (triplets simplified to straight eighths) specifically to make the walk-up land more cleanly
     - (4) using a chord arpeggio (F major 7 or A minor 7, both over the ii chord) as an "on-ramp" that leads into a memorized dominant phrase by walking up or down the arpeggio until landing near the phrase's own starting note.
-  - The last section goes a level deeper: fragments of a lick can be **reharmonized and moved to a different chord of the 2-5-1** entirely, because they're built from notes shared across all three chords — Wes's major "tag" (built from C major 7 tones) works equally over G7 and Dm7 because those tones are common to all three; a dominant fragment built mostly from an E minor 7 arpeggio works over any of the three 2-5-1 chords for the same reason.
+  - The last section goes a level deeper: fragments of a lick can be **reharmonized and moved to a different chord of the 2-5-1** entirely, because they're built from notes shared across all three chords
+    - Wes's major "tag" (built from C major 7 tones) works equally over G7 and Dm7 because those tones are common to all three
+    - A dominant fragment built mostly from an E minor 7 arpeggio works over any of the three 2-5-1 chords for the same reason.
   - Most valuable idea in the video: **licks aren't fixed objects, they're raw material** — the actual skill being taught is the connective mechanism (proximity, scale walk-up, rhythm edit, arpeggio on-ramp, shared-note reharmonization), not any one of the five specific Wes licks.
   - This is a genuinely new addition to the vault's vocabulary-connecting material — [[Bebop Vocabulary]] and [[Arpeggio Shapes for Playing Over Changes]] cover related ground (enclosures, CAGED-position arpeggio splicing) but neither documents this specific toolkit of proximity-linking + scale-connective-tissue + rhythm-editing + arpeggio-on-ramp + shared-note fragment reharmonization as one coherent method — see the new [[Connecting Licks Into Longer Lines]] technique note this video seeded.
 
@@ -57,7 +59,8 @@ briefed: backlog
 - **Overall philosophy, stated as the closing takeaway: "steal his licks, mix them like Legos, and then bend the rules to make them your own."** Explicitly framed as generalizable beyond Wes Montgomery — the video references a companion lesson applying the identical method to Pat Martino's vocabulary. → [[Connecting Licks Into Longer Lines]], [[Solo Analysis and Concept Extraction]]
 
 ## Song-specific (not routed further)
-- The five source licks themselves are tied to specific Wes Montgomery recordings ("Airegin," "Four on Six," "Gone With the Wind," "Canadian Sunset") but the video only ever plays short fragments in isolation to demonstrate the connecting method — it doesn't transcribe or analyze a full passage of any one recording the way [[🎵 WES MONTGOMERY - D Natural Blues]] does, so no new `20 Music/Library/` song-ref note is warranted from this video alone.
+- The five source licks themselves are tied to specific Wes Montgomery recordings ("Airegin," "Four on Six," "Gone With the Wind," "Canadian Sunset") but the video only ever plays short fragments in isolation to demonstrate the connecting method
+  - It doesn't transcribe or analyze a full passage of any one recording the way [[🎵 WES MONTGOMERY - D Natural Blues]] does, so no new `20 Music/Library/` song-ref note is warranted from this video alone.
   - Nathan Borton mentions a forthcoming Patreon exclusive using this same method over "Four on Six" in full — worth checking back if that ever gets folded into the free channel.
 
 ## Routed to

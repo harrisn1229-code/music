@@ -40,14 +40,14 @@ tags: [chain, vocal, bus]
 - Compress mode (Limit rarely sounds good on vocals) · **1–3 dB GR** on the loudest phrases (up to ~5 on dense material) · gain to match unity
 - **Why:**
   - The LA-2A's optical release "stomps on the brakes" — fast at first, slowing as it approaches zero — so it rides the performance like a fader without audible letting-go.
-  - With the [[UAD Tube-Tech CL 1B mkII|CL 1B]] as the opto leveler on the way in, the chain now rides gently at *both* ends
+  - With the [[UAD Tube-Tech CL 1B mkII|CL 1B]] as the opto leveler on the way in, the chain now rides gently at *both* ends.
   - CL 1B in, LA-2A on the bus — and the fast peak-precision work sits in the middle on [[Pro-C 2]] (§4.3 of the track chains).
   - Two smooth opto stages bracketing one fast stage: no single comp does all the work, which is the point.
   - Three gentle stages always beat one deep one — an LA-2A asked to do all the work alone clamps hard on peaks and recovers too slowly.
 - 🎬 *From video:* the point of a leveler here is to **glue a stacked vocal** (one lead + doubles) into one voice
   - Disclosure follow it with a character pass (even a flat Neve, "not done unless it's been through a Neve").
   - A subtle [[OTT]] at ~23% can stand in for the glue and "sounds like a G-bus comp"
-  - — Disclosure, [You've Got To Let Go](https://youtu.be/1iRPvK1gaOI) & [NO CAP](https://youtu.be/kz5dmb3QdI8).
+  - *Source:* Disclosure, [You've Got To Let Go](https://youtu.be/1iRPvK1gaOI) & [NO CAP](https://youtu.be/kz5dmb3QdI8).
 
 ### 2. [[Decapitator]] — Saturation
 - Style A (tape-ish) or E (aggressive) · Drive 2–4 · Mix 20–35% · Punish off
@@ -67,16 +67,16 @@ tags: [chain, vocal, bus]
 - Split-band · range 3–6 dB
 - **Why:** Decapitator + Inflator both push sibilance back up — catch it after them, not before.
 - 🎬 *From video:* on a committed track, **manual de-essing beats this** — chop and lower each harsh S by hand to dodge the lisp/phasing a de-esser adds
-  - a bus de-esser is the safety net, not the whole job.
-  - And add air *before* the harshness stages with a boost-type de-esser ([[Gem Dopamine]]) so the top stays breathy
-  - — Disclosure, [Higher Than Ever Before](https://youtu.be/9XkHSronZck) & [NO CAP](https://youtu.be/kz5dmb3QdI8).
+  - A bus de-esser is the safety net, not the whole job.
+  - And add air *before* the harshness stages with a boost-type de-esser ([[Gem Dopamine]]) so the top stays breathy.
+  - *Source:* Disclosure, [Higher Than Ever Before](https://youtu.be/9XkHSronZck) & [NO CAP](https://youtu.be/kz5dmb3QdI8).
 
 ### 6. [[Soothe2]] — Final resonance tame
 - Depth moderate (start ~30%, raise until audible, back off) · sharpness medium-high · focus 1–8 kHz
 - **Why:** The last safety net: dynamic, frequency-specific control over whatever harshness survived — far more transparent than carving static EQ dips.
 - 🎬 *From video:* keep **one Soothe on the bus rather than per track** — it's CPU-heavy and one instance on the sum tames harshness across the whole stack.
-  - Same plugin also works keyed off the vocal to duck *other* instruments out of its way (see [[Sidechaining]])
-  - — Disclosure, [Waterfall](https://youtu.be/sL5CG444qwQ) & [Looking For Love](https://youtu.be/NlJt0pCptGk).
+  - Same plugin also works keyed off the vocal to duck *other* instruments out of its way (see [[Sidechaining]]).
+  - *Source:* Disclosure, [Waterfall](https://youtu.be/sL5CG444qwQ) & [Looking For Love](https://youtu.be/NlJt0pCptGk).
 
 ## Meters & gain staging
 Meter sandwich per [[FX Chain System]] — ~0 VU in, unity out. Every device's output gain set so bypassing it doesn't change level (otherwise "louder = better" fools you on every knob).
@@ -90,8 +90,8 @@ Meter sandwich per [[FX Chain System]] — ~0 VU in, unity out. Every device's o
 
 - **The "sound-good-izer" stays OFF until the song is done**
   - Kenny's chain ends in a CLA Vocals-style lift (bass module a touch + light compress) that he never enables while tracking: it adds latency, adds character artists get used to, and hides real problems.
-  - Owned lane: treat [[Oxford Inflator]]/[[Saturn 2]] here the same way — toggle on when the record is finished, then re-trim levels
-  - — Kenny Beats, [Vocal Template](https://youtu.be/X_iDENABLmk)
+  - Owned lane: treat [[Oxford Inflator]]/[[Saturn 2]] here the same way — toggle on when the record is finished, then re-trim levels.
+  - *Source:* Kenny Beats, [Vocal Template](https://youtu.be/X_iDENABLmk)
 General tips pulled from production breakdowns (via `/music-enrich`), newest-first.
 
 - **Subtle [[OTT]] (~23% depth) glues a stack like a G-bus comp** without the pumped sound — Disclosure, [NO CAP](https://youtu.be/kz5dmb3QdI8)

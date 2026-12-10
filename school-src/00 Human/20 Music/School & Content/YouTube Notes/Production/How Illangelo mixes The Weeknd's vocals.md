@@ -27,8 +27,10 @@ briefed: backlog
 
 ## Techniques
 
-- **A doubler as a lead-vocal insert, not just a double-track fallback** — Illangelo runs iZotope Vocal Doubler directly on the *lead* vocal track (not on a separate double take) to generate the widened, layered "3D" texture heard across *After Hours*. This is a different use-case than the usual "fake the missing double" application — here the doubler is a permanent color/width stage on the main vocal itself.
-- **Automate the wet % across the song for a widening arc, not a static setting** — starts the doubler at 50% wet for the first half of the song, then rides it up to 90% for the second half so the vocal noticeably opens up/thickens as the song progresses; pushed to 100% only to demonstrate the extreme end on camera. The takeaway is the *automation move* (low → high wet over the arrangement), not a single fixed number.
+- **A doubler as a lead-vocal insert, not just a double-track fallback** — Illangelo runs iZotope Vocal Doubler directly on the *lead* vocal track (not on a separate double take) to generate the widened, layered "3D" texture heard across *After Hours*. This is a different use-case than the usual "fake the missing double" application
+  - Here the doubler is a permanent color/width stage on the main vocal itself.
+- **Automate the wet % across the song for a widening arc, not a static setting** — starts the doubler at 50% wet for the first half of the song, then rides it up to 90% for the second half so the vocal noticeably opens up/thickens as the song progresses
+  - Pushed to 100% only to demonstrate the extreme end on camera. The takeaway is the *automation move* (low → high wet over the arrangement), not a single fixed number.
 - **A/B with the effect fully bypassed** to confirm how much of the "sound" is actually coming from the doubler before committing to the automation curve — same audition discipline as any parallel/synth layer.
 
 ## Routed to

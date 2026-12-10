@@ -27,7 +27,8 @@ Part of [[Music Theory]] → [[Jazz Harmony]]. The dominant shape of the pre-beb
 
 ### Recurring devices, by structural slot
 
-The practical value of this form isn't memorizing any one chart — it's recognizing that unrelated standards by different composers keep reusing the same move in the same *position*. Once the slot is familiar, a new chart in this form reduces to "which variant of the usual devices is this one using," not 32 bars of arbitrary chords.
+- The practical value of this form isn't memorizing any one chart — it's recognizing that unrelated standards by different composers keep reusing the same move in the same *position*.
+- Once the slot is familiar, a new chart in this form reduces to "which variant of the usual devices is this one using," not 32 bars of arbitrary chords.
 
 | Slot | Device | Notes |
 |---|---|---|
@@ -41,9 +42,13 @@ The practical value of this form isn't memorizing any one chart — it's recogni
 
 ## The 8+8 (asymmetric) variant
 
-Not every tune in this family splits its 16-bar half evenly. Some ("Out of Nowhere," "Just Friends") read more like an 8-bar phrase followed by a contrasting 8-bar phrase, rather than one continuous 16-bar idea — and the slot-devices above show up **inconsistently** in these looser tunes: the IV-minor cadence or the dominant-of-the-dominant may be missing from a slot where the strict 16+16 tunes would place it.
+- Not every tune in this family splits its 16-bar half evenly.
+- Some ("Out of Nowhere," "Just Friends") read more like an 8-bar phrase followed by a contrasting 8-bar phrase, rather than one continuous 16-bar idea
+- And the slot-devices above show up **inconsistently** in these looser tunes: the IV-minor cadence or the dominant-of-the-dominant may be missing from a slot where the strict 16+16 tunes would place it.
 
-- **The reason traces to the melody, not an independent harmonic rule.** In the documented examples, the harmony moves less in the phrase where the melody itself is more static, and moves more where the melody is more active — the harmonic slot devices above are really a description of what tends to happen *under a certain kind of melodic phrase*, and a tune whose melody is built differently legitimately skips them.
+- **The reason traces to the melody, not an independent harmonic rule.**
+  - In the documented examples, the harmony moves less in the phrase where the melody itself is more static, and moves more where the melody is more active
+  - The harmonic slot devices above are really a description of what tends to happen *under a certain kind of melodic phrase*, and a tune whose melody is built differently legitimately skips them.
 - **Practical implication: learn the melody alongside the harmony** — the "why" behind a form deviation is usually sitting in the tune, not a harmony rule being broken.
 
 ## Learning method: form first, chords second
@@ -55,16 +60,32 @@ The efficient way to internalize a tune in this form (or transcribe one by ear) 
 3. Fill in chords while listening, leaving anything unclear open rather than guessing.
 4. **Exploit repetition** — once a section has been worked out, a later repeat of the same section (or a whole standard sharing this form's shape) usually confirms rather than re-derives.
 
-Directly analogous to the 12-bar blues shortcut: knowing just one binary fact ("does it go to IV in bar 2 or not") is often enough to play a new blues immediately, because the rest is shared vocabulary. The same logic scales up to the 32-bar standard form via the slot table above. → [[Transcribing and Playing by Ear]]
+- Directly analogous to the 12-bar blues shortcut: knowing just one binary fact ("does it go to IV in bar 2 or not") is often enough to play a new blues immediately, because the rest is shared vocabulary.
+- The same logic scales up to the 32-bar standard form via the slot table above.
+- → [[Transcribing and Playing by Ear]]
 
 ## Related
 
-[[Jazz Harmony]] · [[Rhythm Changes]] · [[Blues Form and Harmony]] · [[The ii-V-I]] · [[Secondary Dominants]] · [[Turnarounds]] · [[Borrowed Chords]] · [[Diminished Chords]] · [[Musical Form]] (the classical-repertoire form catalog — this note is the jazz-standard-repertoire counterpart) · [[Chord Substitution]] · [[Reharmonization]] · [[Memorizing Jazz Standards by Harmonic Chunking]] (this table used as a memorization tool, not just an analysis catalog)
+- [[Jazz Harmony]] · [[Rhythm Changes]] · [[Blues Form and Harmony]] · [[The ii-V-I]] · [[Secondary Dominants]] · [[Turnarounds]] · [[Borrowed Chords]] · [[Diminished Chords]] · [[Musical Form]]
+  - (the classical-repertoire form catalog — this note is the jazz-standard-repertoire counterpart) · [[Chord Substitution]] · [[Reharmonization]] · [[Memorizing Jazz Standards by Harmonic Chunking]]
+  - (this table used as a memorization tool, not just an analysis catalog)
 
 ## From videos
 
-- **A sixth worked tune confirming the same slot table, framed for memorization rather than harmonic labeling — "There'll Never Be Another You" (Harry Warren, E♭ major, ABAC).** All the slot-devices land in the same positions as the five-tune comparison below: secondary ii–V to vi and to IV inside the A section; B opens on IV; IV→IV-minor→I; V7/V ("5 of 5") for two bars at the end of the first half; B and C share their first three bars verbatim (so the "different" second half is mostly a repeat with a new ending); a ♯4-diminished in the C section reharmonized as a minor ii–V (post-bebop convention, credited — with a stated "could be wrong" caveat — to "Embraceable You" as one of the earliest examples → [[Diminished Chords]]); and the closing turnaround-flavored progression, cross-referenced against "Pennies from Heaven" (substitutes a ♭III° for the plain dominant in the same slot) and "It Could Happen to You." The video's explicit framing device — chunk the chart the way you'd memorize a phone number (form → cadences → functional units), not chord by chord — generalizes the whole slot-table approach into a standalone memorization method. Full chunk map and chord chart → [[🎵 HARRY WARREN - There Will Never Be Another You]], [[Memorizing Jazz Standards by Harmonic Chunking]]. — Jens Larsen, [[Memorizing Chord Progressions and Jazz Standards - Jazz Theory and Analysis put to use!]]
-- **The full slot table above, built from a comparative analysis of five 32-bar standards** — "All The Things You Are" and "It Could Happen to You" and "But Not for Me" (three different composers, deliberately analyzed in the same key, E♭ major, specifically to isolate the form's recurring devices from any one tune's transposition) confirm the strict 16+16 shape and all five slot-devices; "Out of Nowhere" (G major) and "Just Friends" (F major) are introduced explicitly as **looser variations** that skip one or more slot-devices, traced to differences in how their melodies are phrased rather than to a broken rule.
+- **A sixth worked tune confirming the same slot table, framed for memorization rather than harmonic labeling — "There'll Never Be Another You" (Harry Warren, E♭ major, ABAC).**
+  - All the slot-devices land in the same positions as the five-tune comparison below: secondary ii–V to vi and to IV inside the A section
+  - B opens on IV
+  - IV→IV-minor→I
+  - V7/V ("5 of 5") for two bars at the end of the first half
+  - B and C share their first three bars verbatim (so the "different" second half is mostly a repeat with a new ending)
+  - A ♯4-diminished in the C section reharmonized as a minor ii–V (post-bebop convention, credited — with a stated "could be wrong" caveat — to "Embraceable You" as one of the earliest examples → [[Diminished Chords]])
+  - And the closing turnaround-flavored progression, cross-referenced against "Pennies from Heaven" (substitutes a ♭III° for the plain dominant in the same slot) and "It Could Happen to You." The video's explicit framing device
+  - Chunk the chart the way you'd memorize a phone number (form → cadences → functional units), not chord by chord
+  - Generalizes the whole slot-table approach into a standalone memorization method.
+  - Full chunk map and chord chart → [[🎵 HARRY WARREN - There Will Never Be Another You]], [[Memorizing Jazz Standards by Harmonic Chunking]]. — Jens Larsen, [[Memorizing Chord Progressions and Jazz Standards - Jazz Theory and Analysis put to use!]]
+- **The full slot table above, built from a comparative analysis of five 32-bar standards**
+  - "All The Things You Are" and "It Could Happen to You" and "But Not for Me" (three different composers, deliberately analyzed in the same key, E♭ major, specifically to isolate the form's recurring devices from any one tune's transposition) confirm the strict 16+16 shape and all five slot-devices
+  - "Out of Nowhere" (G major) and "Just Friends" (F major) are introduced explicitly as **looser variations** that skip one or more slot-devices, traced to differences in how their melodies are phrased rather than to a broken rule.
   - The "IV → IV-minor → I" slot is independently corroborated as showing up in the exact same relative position across three unrelated tunes by three different composers — framed on-camera as evidence of a genuine shared songwriting tradition, not coincidence.
   - Full tune-by-tune breakdown, including where each device is realized differently (plain vs. ii–V-fronted, plain vs. tritone-subbed) → [[Jens Larsen - Learn Jazz Standards - Get The Most of What You Already Know]].
-  - — Jens Larsen, [[Jens Larsen - Learn Jazz Standards - Get The Most of What You Already Know]]
+  - *Source:* Jens Larsen, [[Jens Larsen - Learn Jazz Standards - Get The Most of What You Already Know]]

@@ -21,8 +21,10 @@ briefed: 2026-W34
 
 - A short Mix with the Masters session walkthrough with Andrew Scheps (Red Hot Chili Peppers, Metallica, Adele) capturing two overdubs before handing a song off to another engineer to mix.
   - The first is a quick, almost throwaway experiment: reamping a bass DI through a guitar fuzz/synth pedal just to see if it works.
-  - The second and more developed piece is a live drum overdub built specifically to capture room/character rather than clean hits — Scheps busses the kit's existing close mics into a keyboard amp (a flat-response driver, not a guitar amp meant to color the sound) and then re-mics that amp's room with a single distant ribbon mic, so every mic that's "live" on the session is only feeding the amp, and the only signal that actually gets recorded is the one room capture.
-  - He directs the drummer through a build (simple, slow hits at the start of the take, progressively busier toward the end) rather than a fixed part, then cleans the resulting crushed, ambient track up with light EQ and a gate before sending it off — explicit that the gate's job here is shaping the release/decay of an already-distorted room signal, not just floor cleanup.
+  - The second and more developed piece is a live drum overdub built specifically to capture room/character rather than clean hits
+    - Scheps busses the kit's existing close mics into a keyboard amp (a flat-response driver, not a guitar amp meant to color the sound) and then re-mics that amp's room with a single distant ribbon mic, so every mic that's "live" on the session is only feeding the amp, and the only signal that actually gets recorded is the one room capture.
+  - He directs the drummer through a build (simple, slow hits at the start of the take, progressively busier toward the end) rather than a fixed part, then cleans the resulting crushed, ambient track up with light EQ and a gate before sending it off
+    - Explicit that the gate's job here is shaping the release/decay of an already-distorted room signal, not just floor cleanup.
 
 ## Techniques
 

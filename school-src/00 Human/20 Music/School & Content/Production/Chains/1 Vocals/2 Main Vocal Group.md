@@ -57,5 +57,5 @@ One send bank, shared by **every** vocal lane (mains and ad-libs through the *sa
   - → [[Gate]] — David Bennett Music Theory, [[15 facts you didn't know about classic songs]]
 - **"The group has the chain"**
   - Kenny's mantra (via Alex Tumay's Young Thug template, ~150 released songs): every comp/verse/hook track stays 100% empty, the one chain lives here on the group, so takes punched in 30 minutes apart sound identical and every settings change happens in exactly one place.
-  - Exception: [[Auto-Tune Pro]] goes on individual tracks when parts need different keys/retunes
-  - — Kenny Beats, [Vocal Template](https://youtu.be/X_iDENABLmk) + [New Vocal Chain 2022](https://youtu.be/-SvBNOBWJ_8)
+  - Exception: [[Auto-Tune Pro]] goes on individual tracks when parts need different keys/retunes.
+  - *Source:* Kenny Beats, [Vocal Template](https://youtu.be/X_iDENABLmk) + [New Vocal Chain 2022](https://youtu.be/-SvBNOBWJ_8)

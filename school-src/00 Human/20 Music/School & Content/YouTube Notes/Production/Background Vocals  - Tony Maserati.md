@@ -20,7 +20,9 @@ briefed: 2026-W34
 ## Synopsis
 
 - Tony Maserati works on K.Flay's "Dreamers," demonstrating how he blends background vocal doubles to raise a track's energy without competing with the lead.
-  - His core ideas: keep background parts a supportive role rather than a competing one; vary the blend across sections (a phrase before the chorus drops, or the end of a chorus) so repetition doesn't get boring; de-ess doubles aggressively since the ear can't distinguish multiple simultaneous S sounds anyway, only out-of-time ones; and repurpose a double that isn't earning its place (too much low end, redundant body) into a distinct textural layer — in this case EQing the bottom out of a third double and compressing it hard to turn it into a "breathy" high-frequency energy-lift layer rather than muting it.
+  - His core ideas: keep background parts a supportive role rather than a competing one
+    - Vary the blend across sections (a phrase before the chorus drops, or the end of a chorus) so repetition doesn't get boring
+    - De-ess doubles aggressively since the ear can't distinguish multiple simultaneous S sounds anyway, only out-of-time ones; and repurpose a double that isn't earning its place (too much low end, redundant body) into a distinct textural layer — in this case EQing the bottom out of a third double and compressing it hard to turn it into a "breathy" high-frequency energy-lift layer rather than muting it.
 
 ## Techniques
 

@@ -30,7 +30,9 @@ tags: [yt-note, music, guitar, rhythm, timing, alternate-picking, practice-metho
 - **4 rotational variations, each starting one note earlier than the previous.**
   - Variation 2 starts the 4-note pattern one note into the previous cycle; variation 3 starts one note earlier again; variation 4 the same.
   - Each rotation changes which string the pattern lands its extra/short group on, which in turn **flips the alternate-picking string-transition pattern** each time (e.g. 3 notes on the high string before moving down instead of 4) — so the drill forces adaptation to a genuinely new picking pattern on every variation, not just a new rhythm.
-- **Technique requirements while running the drill:** strict alternate picking throughout (down-up-down-up, never two same-direction strokes in a row) even as the string-transition pattern keeps changing underneath; move fretting-hand fingers independently rather than leaving the index finger barred down the whole time (develops per-finger control and hand sync as a side effect); keep fingers close to the fretboard and motion small/economical/relaxed (avoid a "flying pinky").
+- **Technique requirements while running the drill:** strict alternate picking throughout (down-up-down-up, never two same-direction strokes in a row) even as the string-transition pattern keeps changing underneath
+  - Move fretting-hand fingers independently rather than leaving the index finger barred down the whole time (develops per-finger control and hand sync as a side effect)
+  - Keep fingers close to the fretboard and motion small/economical/relaxed (avoid a "flying pinky").
 - **Explicitly not a speed exercise** — the entire point is accuracy and control while tracking a genuinely disorienting shifting pattern; practice slow.
 
 No production/gear content.

@@ -44,9 +44,9 @@ Generate → Transform → Pitch and Time (Extend, add scale intervals, humanize
 ## From videos
 
 - **Resample a Free-Rate Arpeggiator's live MIDI output to a new track — a second instance of "record generative MIDI to lock it in"**
-  - With [[Arpeggiator]] set to Rate Mode = Free driving a sample/instrument, create a new MIDI track, arm it, set its input/MIDI From to the arpeggiated track, and record
+  - With [[Arpeggiator]] set to Rate Mode = Free driving a sample/instrument, create a new MIDI track, arm it, set its input/MIDI From to the arpeggiated track, and record.
   - Every arp hit becomes a distinct, permanently editable MIDI note event (stretch/compress/chop in the new clip's note editor) instead of a live-only modulation effect.
-  - Used to build a song's central rhythm: an arpeggiated hi-hat track was resampled this way, then the resulting MIDI clip was reused to drive bass, strings, and vocal rhythms elsewhere in the same track
+  - Used to build a song's central rhythm: an arpeggiated hi-hat track was resampled this way, then the resulting MIDI clip was reused to drive bass, strings, and vocal rhythms elsewhere in the same track.
   - The same underlying pattern as the "record generative MIDI back out" entry below, applied to an arpeggiator's rhythm output rather than a randomization rack's pitch output.
   - → [[Arpeggiator]], [[Randomized Rack Design]] — asd, [EXPONENTIAL RHYTHMS \[1/5\] Free Rate Arpeggiator](https://www.youtube.com/watch?v=WXzDesXWA3I)
 - **Record generative MIDI back out to a fixed clip — the missing half of every randomisation technique.**
@@ -58,15 +58,15 @@ Generate → Transform → Pitch and Time (Extend, add scale intervals, humanize
   - → [[Randomized Rack Design]] — Tom Casey Music, [[Tom Casey Music - This One Ableton Hack Makes Drums Sound Insane]]
 
 - **Stacks: browse voicings per generated chord, read the name/notes/degrees Ableton labels underneath, and offset chords for legato feel**
-  - With a Stacks-generated chord selected, the up-arrow cycles through alternate voicings for that same chord while Ableton displays the chord name, its notes, and its scale degrees directly below the piano roll (no manual identification needed)
+  - With a Stacks-generated chord selected, the up-arrow cycles through alternate voicings for that same chord while Ableton displays the chord name, its notes, and its scale degrees directly below the piano roll (no manual identification needed).
   - After generating several chords in a row via the **+** button, resizing/overlapping their boundaries slightly (rather than leaving them as blunt back-to-back blocks) gives a more legato progression.
   - → [[Chord]], [[Chord Progressions]] — You Suck at Producing, [UNLOCK Music Theory with New Tools in Ableton Live 12](https://www.youtube.com/watch?v=Br2a6XxMZ5M)
 - **Notes generator, under its earlier Live-12.0 name "Seed": Voices/Density/pitch-range/Duration for a quick melodic sketch**
-  - Set **Voices** to 1 for a monophonic line, dial **Density** down to thin the result, constrain the **pitch range** to a useful register for the current key (e.g. an octave-plus band around the tonic), and adjust note **Duration**
-  - a fast way to sketch a new melody without playing anything in. → You Suck at Producing, [UNLOCK Music Theory with New Tools in Ableton Live 12](https://www.youtube.com/watch?v=Br2a6XxMZ5M)
+  - Set **Voices** to 1 for a monophonic line, dial **Density** down to thin the result, constrain the **pitch range** to a useful register for the current key (e.g. an octave-plus band around the tonic), and adjust note **Duration**.
+  - A fast way to sketch a new melody without playing anything in. → You Suck at Producing, [UNLOCK Music Theory with New Tools in Ableton Live 12](https://www.youtube.com/watch?v=Br2a6XxMZ5M)
 - **Shape: draw the melodic contour directly instead of only using rate/randomness/presets**
   - Beyond the rate + random-variation + preset-shape controls already documented above, Shape also accepts a hand-drawn contour: literally draw the up/down melodic line in the piano roll, then dial in Density, tie notes together, and adjust Range (highest/lowest note) and Rate to taste.
-  - — You Suck at Producing, [UNLOCK Music Theory with New Tools in Ableton Live 12](https://www.youtube.com/watch?v=Br2a6XxMZ5M)
+  - *Source:* You Suck at Producing, [UNLOCK Music Theory with New Tools in Ableton Live 12](https://www.youtube.com/watch?v=Br2a6XxMZ5M)
 - **Generate (Rhythm/Notes/Shape/Stacks/Max for Live) and Transform (Arpeggiate/Connect/Ornament/Quant/Recombine/Span/Strum/Time Warp) — Live 12's new piano-roll MIDI-generation system**
   - Full mechanics documented above, including the layered hi-hat-pattern build from stacked Rhythm generators and the suggested Generate → Transform → Pitch and Time workflow order.
   - → [[Chord]], [[Arpeggiator]] — dnksaus, [Live 12 has more features than you think...](https://www.youtube.com/watch?v=TwkIhzIqho8)

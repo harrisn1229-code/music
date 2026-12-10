@@ -25,7 +25,8 @@ No caption track available for this one (watch-only page). Per the description, 
 ## What to watch for
 
 - "15 Step" is already documented from a different angle in [[How Radiohead use Modes]] (the vocal-only intro's minor-pentatonic Dorian ambiguity) — this video presumably covers the same song's actual 5/4 meter, worth cross-checking once watched.
-- "Paranoid Android" is a multi-section song (famously stitched from separate musical ideas) — watch for whether any section changes meter mid-song rather than just using one odd time signature throughout, matching the kind of multi-section meter analysis already done for "Happiness Is a Warm Gun" in [[Syncopation and Metric Displacement]] and for "Good Morning, Good Morning" elsewhere in the vault.
+- "Paranoid Android" is a multi-section song (famously stitched from separate musical ideas)
+  - Watch for whether any section changes meter mid-song rather than just using one odd time signature throughout, matching the kind of multi-section meter analysis already done for "Happiness Is a Warm Gun" in [[Syncopation and Metric Displacement]] and for "Good Morning, Good Morning" elsewhere in the vault.
 - The Dave Brubeck "Take Five" reference suggests a direct comparison being drawn between Radiohead's odd-meter usage and jazz's earlier odd-meter tradition (5/4 specifically) — worth noting whether the video argues direct influence or just a structural parallel.
 - "Everything In Its Right Place" and "Morning Bell" are less commonly discussed for meter than "Paranoid Android" — likely the two examples with the most new information for this vault, since the well-known Radiohead odd-meter cases are already covered elsewhere.
 

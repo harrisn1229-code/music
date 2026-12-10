@@ -25,7 +25,9 @@ briefed: backlog
 
 ## Techniques
 - **Get an out-of-genre vocalist by writing in *their* comfort zone first, then remix the acapella.** Gregory Porter had never sung on a house/garage tune, so they wrote a great piano ballad with him (Howard + Jimmy Napes), then took the acapella and built the remix around it — re-chorded, restructured, sped up. → workflow / [[Sampling and Sound Selection]].
-- **Delayed drop: bring the kick in on beat 3, not beat 1** — leave the kick out until the vocal hook lands ("shake it — *bang*") so the drop makes space for the singer and hits harder; it also syncs to the chord rhythm. A signature Disclosure move, great live ("the crowd counts 1-2-3-4… then it drops"). → [[House - EDM]] arrangement.
+- **Delayed drop: bring the kick in on beat 3, not beat 1** — leave the kick out until the vocal hook lands ("shake it — *bang*") so the drop makes space for the singer and hits harder
+  - It also syncs to the chord rhythm. A signature Disclosure move, great live ("the crowd counts 1-2-3-4… then it drops").
+  - → [[House - EDM]] arrangement.
 - **Resonance-tame a powerful vocal recorded through analog hardware.**
   - A big sustained note through "nice uneven hardware" throws strong harmonics/resonances — you get the richness *and* a harsh peak you must notch out.
   - The 2015 mix left it in and it was "killer" loud in a club; the 2019 fix is a single notch.

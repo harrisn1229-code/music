@@ -47,7 +47,7 @@ enrich_note: "album/cover left blank — first commercial recording (Sammy Kaye 
 | V7/V | B, late | 2-bar "5 of 5," a very common ABAC-form first-half-ending device |
 | ♯4°→ii minor cadence | C, mid | Historically a bare ♯4-diminished, reharmonized post-bebop into a minor ii–V — see [[Diminished Chords]] |
 | Cadence to C minor | C, closing (4 bars) | Bracket-grouped as one chunk |
-| 2-5-1 to the 6th degree | C, closing (4 bars) | Bracket-grouped as one chunk |
+| ii–V–I to the 6th degree | C, closing (4 bars) | Bracket-grouped as one chunk |
 | "4-minor back to 1" | C, closing (4 bars) | Reusable shape across many standards in this form |
 | "5-of-5 to 2-5" | C, closing (4 bars) | Also common at the END OF A BRIDGE in AABA tunes (Ellington-style), not unique to this form |
 

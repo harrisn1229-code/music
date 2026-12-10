@@ -7,7 +7,10 @@ source: Jens Larsen (music_enrich 2026-08-11)
 
 # Triad Pairs
 
-A **fourth** distinct triad-soloing device alongside the vault's other three: [[Triads as a Fretboard Map]] takes one triad and maps its three close-position zones; [[Upper Structure Triads from Seventh Chords]] extracts one triad from inside a single seventh chord's 3rd-5th-7th; [[Harmonized Scale Triads for Soloing]] harmonizes a whole scale into seven separate triads used one at a time. This page instead
+- A **fourth** distinct triad-soloing device alongside the vault's other three: [[Triads as a Fretboard Map]] takes one triad and maps its three close-position zones
+- [[Upper Structure Triads from Seventh Chords]] extracts one triad from inside a single seventh chord's 3rd-5th-7th
+- [[Harmonized Scale Triads for Soloing]] harmonizes a whole scale into seven separate triads used one at a time.
+- This page instead
 combines **two triads at once** — a "triad pair" — played together as a compound source of line
 material over a single chord, associated with modern/modal jazz phrasing. Worked entirely over a **C
 minor blues**.
@@ -75,11 +78,16 @@ notes at a time instead of scale-tone at a time.)*
   span, distinct from staying inside one scale position.
 
 ## Worked over a jazz standard: Out of Nowhere's altered dominants (E7alt, D7alt)
-A second worked application, over the secondary-dominant E7 altered and D7 altered chords in [[🎵 JOHNNY GREEN - Out of Nowhere]] rather than a minor blues — see that note for the tune's full harmonic analysis. Same melodic-minor-derived pair logic as above, with a new device (**deliberate omission for effect**) added:
+- A second worked application, over the secondary-dominant E7 altered and D7 altered chords in [[🎵 JOHNNY GREEN - Out of Nowhere]] rather than a minor blues — see that note for the tune's full harmonic analysis.
+- Same melodic-minor-derived pair logic as above, with a new device (**deliberate omission for effect**) added
 - **Favorite pair on E7alt (from F melodic minor): A♭ augmented + B♭ major** — praised specifically for contrast: the augmented sound is strongly present on the first triad, then genuinely absent on the second, giving the pair a real before/after quality rather than just two adjacent shapes.
 - **F minor + G minor**, also strong on E7alt — F minor works especially well here because it's already the top part of a lot of common E7alt voicings, so the pair feels voicing-connected rather than arbitrary.
-- **B♭ major + C major** — "the one everybody always uses," but it **omits the A♭** (the chord's ♭9), leaving the pair's harmonic identity a little ambiguous on its own. **New device: the omission itself is a usable effect, not just a compromise** — you get some of the altered color but miss the ♭9 specifically, and that partial-information sound is worth choosing on purpose sometimes rather than always reaching for the "complete" pair.
-- **Same devices transposed onto D7alt:** **F♯ augmented + A♭(G♯) major** and **A♭ major + B♭ major**; also **E♭ minor + F minor** (the same "chord-tone triad + adjacent minor" logic as the F minor/G minor pair above). Deliberately **leaving out the F♯** while playing A♭-major-triad-heavy material over D7 is called out as its own intentionally-incomplete dominant color — omission used as a compositional choice, the same idea as the B♭/C pair above.
+- **B♭ major + C major**
+  - "the one everybody always uses," but it **omits the A♭** (the chord's ♭9), leaving the pair's harmonic identity a little ambiguous on its own.
+  - **New device: the omission itself is a usable effect, not just a compromise** — you get some of the altered color but miss the ♭9 specifically, and that partial-information sound is worth choosing on purpose sometimes rather than always reaching for the "complete" pair.
+- **Same devices transposed onto D7alt:**
+  - **F♯ augmented + A♭(G♯) major** and **A♭ major + B♭ major**; also **E♭ minor + F minor** (the same "chord-tone triad + adjacent minor" logic as the F minor/G minor pair above).
+  - Deliberately **leaving out the F♯** while playing A♭-major-triad-heavy material over D7 is called out as its own intentionally-incomplete dominant color — omission used as a compositional choice, the same idea as the B♭/C pair above.
 
 ## Practice sequence
 
@@ -99,7 +107,10 @@ A second worked application, over the secondary-dominant E7 altered and D7 alter
 ## Related
 
 [[Harmonized Scale Triads for Soloing]] (same skip-a-note harmonization, one triad at a time instead of
-paired) · [[Triads as a Fretboard Map]] (single-triad, three-zone version) · [[Upper Structure Triads from Seventh Chords]] (triad from inside one chord rather than the whole scale) · [[Scale Modes Reference]] § Melodic Minor (the altered-scale and Lydian-dominant relationships this page's pairs are
+- paired)
+- [[Triads as a Fretboard Map]] (single-triad, three-zone version)
+- [[Upper Structure Triads from Seventh Chords]] (triad from inside one chord rather than the whole scale)
+- [[Scale Modes Reference]] § Melodic Minor (the altered-scale and Lydian-dominant relationships this page's pairs are
 built from) · [[Blues Form and Harmony]] (the C minor blues progression this page is worked over) ·
 [[Chord-Tone Soloing]] · [[Modal Jazz]] · [[Jazz Harmony]] · [[Triad Melodic Devices for Jazz Soloing]] ·
 [[🎵 JOHNNY GREEN - Out of Nowhere]]
@@ -126,8 +137,18 @@ built from) · [[Blues Form and Harmony]] (the C minor blues progression this pa
   (no concrete voicings given for that part — visual-only example, not captured in the transcript). →
   [[Triad Pairs! The Sound of Modes!]] — Nathan Borton, [Triad Pairs! The Sound of
   Modes!](https://www.youtube.com/watch?v=0UkXvZayrsM)
-- **Two more worked triad pairs over a standard's dominant-of-the-dominant and closing-turnaround chords, one of an unusual "the two triads DO share a note but still work" flavor, the other a genuinely different diminished-family pair type.** Over Am7–D7 in [[🎵 TADD DAMERON - Lady Bird|"Lady Bird"]], the **D and E major triad pair** is used, deliberately mixed and alternated rather than played low-to-high in order — noted directly as still sounding good together *despite* sharing a common tone, contrasting with this page's usual "no common notes" derivation rule (a looser, ear-first application of the concept rather than the strict scale-harmonization method above). Over the closing G7, a **diminished-family triad pair** (drawn from the whole-tone-adjacent dominant/diminished scale rather than melodic minor) is flagged explicitly as a genuinely different type from the augmented/major pairs used earlier in the same lesson. Full chord-by-chord soloing vocabulary → [[Analysis and Jazz Guitar Solo ideas for a Jazz Standard - Lady Bird - Pentatonic, Lydian Dominant]]. → [[🎵 TADD DAMERON - Lady Bird]], [[Diminished Chords]] — Jens Larsen, [[Analysis and Jazz Guitar Solo ideas for a Jazz Standard - Lady Bird - Pentatonic, Lydian Dominant]]
-- **A second, independent Jens Larsen video confirming the exact same tonic-minor triad pair as this page's table row 1 (C melodic minor, E♭ augmented + F major), plus two further alternative pairs the main worked example doesn't cover.** Names the "everybody reaches for it first" default as the scale's two adjacent **major** triads (F + G in C melodic minor), flags it as missing the chord's 3rd, and states his own preferred substitute is **C major + E♭ augmented** — matching this page's row 1 pair exactly, offered independently as evidence for "find your own favorite pair" rather than defaulting to F+G. Two further alternatives given, not in this page's table: **G major + A half-diminished/A diminished triad** over the tonic, and **E♭ + F major triads** as a second option over the iv chord (Fm) alongside this page's existing F-minor + G-minor pair. → [[Blues Form and Harmony]], [[Scale Modes Reference]] — Jens Larsen, [[The Modern Modal Approach - Minor Blues - Jazz Scales, Exotic Scales - Guitar Lesson]]
+- **Two more worked triad pairs over a standard's dominant-of-the-dominant and closing-turnaround chords**
+  - One of an unusual "the two triads DO share a note but still work" flavor, the other a genuinely different diminished-family pair type.
+  - Over Am7–D7 in [[🎵 TADD DAMERON - Lady Bird|"Lady Bird"]], the **D and E major triad pair** is used, deliberately mixed and alternated rather than played low-to-high in order
+  - Noted directly as still sounding good together *despite* sharing a common tone, contrasting with this page's usual "no common notes" derivation rule (a looser, ear-first application of the concept rather than the strict scale-harmonization method above).
+  - Over the closing G7, a **diminished-family triad pair** (drawn from the whole-tone-adjacent dominant/diminished scale rather than melodic minor) is flagged explicitly as a genuinely different type from the augmented/major pairs used earlier in the same lesson.
+  - Full chord-by-chord soloing vocabulary → [[Analysis and Jazz Guitar Solo ideas for a Jazz Standard - Lady Bird - Pentatonic, Lydian Dominant]].
+  - → [[🎵 TADD DAMERON - Lady Bird]], [[Diminished Chords]] — Jens Larsen, [[Analysis and Jazz Guitar Solo ideas for a Jazz Standard - Lady Bird - Pentatonic, Lydian Dominant]]
+- **A second, independent Jens Larsen video confirming the exact same tonic-minor triad pair as this page's table row 1 (C melodic minor, E♭ augmented + F major), plus two further alternative pairs the main worked example doesn't cover.**
+  - Names the "everybody reaches for it first" default as the scale's two adjacent **major** triads (F + G in C melodic minor), flags it as missing the chord's 3rd, and states his own preferred substitute is **C major + E♭ augmented**
+  - Matching this page's row 1 pair exactly, offered independently as evidence for "find your own favorite pair" rather than defaulting to F+G.
+  - Two further alternatives given, not in this page's table: **G major + A half-diminished/A diminished triad** over the tonic, and **E♭ + F major triads** as a second option over the iv chord (Fm) alongside this page's existing F-minor + G-minor pair.
+  - → [[Blues Form and Harmony]], [[Scale Modes Reference]] — Jens Larsen, [[The Modern Modal Approach - Minor Blues - Jazz Scales, Exotic Scales - Guitar Lesson]]
 - **The full triad-pair mechanic (harmonize-the-scale / no-common-notes / remove-one-note shortcut), the
   complete chord-by-chord worked mapping over a C minor blues (tonic, V7 altered, iv, and both
   turnarounds across two choruses), and all four line-construction patterns (combined line, 4+3

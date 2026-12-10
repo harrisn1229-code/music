@@ -56,14 +56,14 @@ DI or mic'd through the [[Fender Blues Junior]]; flatwound-style thump loves lig
 ## Techniques
 
 - **A real 1960s Höfner used to play actual chord voicings instead of root notes, then distorted along with the rest of the mix specifically to shrink its low-end footprint.**
-  - Myles Smith / Peter Fenn's *Dying Day* bridge: Peter plays chords (not a root-note bassline) on a genuine 60s Höfner, distorts it alongside the electric guitars
+  - Myles Smith / Peter Fenn's *Dying Day* bridge: Peter plays chords (not a root-note bassline) on a genuine 60s Höfner, distorts it alongside the electric guitars.
   - Confirmed by A/B mute/solo that the distortion audibly thins the low end, freeing up room for the vocal to sit on top rather than fight the bass for space.
   - → [[Compression]], [[EQ]] — Myles Smith / Peter Fenn (Tape Notes), [[TN 184 Myles Smith & Peter Fenn - Full Video Episode]]
 - **This is the exact bass silhouette demonstrated in a from-scratch 60s/70s psych-rock sample-flip build**
   - (the video used a plugin replica since a hardware Höfner wasn't tracked live for that session — the real instrument, owned here, is a direct substitute).
-  - Recipe: finger-picking play style with the part **muted 100%**
-  - The damped/muted setting specifically read as period-correct (short, thumpy McCartney decay rather than a ringing sustain)
-  - Through a Fender Bassman amp replica, then heavily compressed (Waves CLA-76 in the source; owned equivalents [[UAD UA 1176LN]] / [[UAD Tube-Tech CL 1B mkII]]), with a ~100 Hz high-pass applied to match the natural roll-off of period microphones
+  - Recipe: finger-picking play style with the part **muted 100%**.
+  - The damped/muted setting specifically read as period-correct (short, thumpy McCartney decay rather than a ringing sustain).
+  - Through a Fender Bassman amp replica, then heavily compressed (Waves CLA-76 in the source; owned equivalents [[UAD UA 1176LN]] / [[UAD Tube-Tech CL 1B mkII]]), with a ~100 Hz high-pass applied to match the natural roll-off of period microphones.
   - Singled out as giving the bass "so much more of a natural feel." Full chain note: [[Beatles Psych-Rock Sample Chain]].
   - → [[Compression]], [[EQ]], [[Vintage Gear Worklist]] — loner, [these 1960's production secrets will change the way you make samples!?](https://www.youtube.com/watch?v=Ngz_fZraTP4)
 
@@ -91,4 +91,4 @@ DI or mic'd through the [[Fender Blues Junior]]; flatwound-style thump loves lig
 - Playing this instrument: [[Bass Fretboard Note Memorization System]] — fretboard note-naming/navigation system (money notes, octave/unison relocation shapes, dot-marker mnemonics), directly applicable to this instrument's neck
 - Maintenance: [[Bass Setup — Truss Rod, Action, Intonation, and Pickup Height]] — the 5-step DIY setup procedure (truss rod, bridge saddle action, nut check, intonation, pickup height) this instrument's vintage-style violin bass neck/bridge should be run through periodically
 - Tone-chain priority: [[Bass Tone Chain Priority]] — blind-test ranking of what actually matters for bass tone (fingers/technique > strings/pickups/amp/cab > tone wood/electronics/cable, which barely register when the gear is functional)
-  - This bass's staple-style pickups and flatwound strings are exactly the two links (pickup type/position and string type) the ranking calls out as genuinely tone-defining
+  - This bass's staple-style pickups and flatwound strings are exactly the two links (pickup type/position and string type) the ranking calls out as genuinely tone-defining.

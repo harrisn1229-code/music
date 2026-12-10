@@ -19,7 +19,8 @@ briefed: backlog
 
 ## Synopsis
 
-- A short Mix with the Masters console demo with Bob Clearmountain (Bruce Springsteen, The Rolling Stones, David Bowie's *Let's Dance*, Roxy Music's *Avalon*), working a studio recording of Squeeze's "The Knowledge" (from the same-titled album) rather than one of his many live mixes — deliberately chosen, per Bob, because a studio track shows off processing more usefully than a live one.
+- A short Mix with the Masters console demo with Bob Clearmountain (Bruce Springsteen, The Rolling Stones, David Bowie's *Let's Dance*, Roxy Music's *Avalon*), working a studio recording of Squeeze's "The Knowledge" (from the same-titled album) rather than one of his many live mixes
+  - Deliberately chosen, per Bob, because a studio track shows off processing more usefully than a live one.
   - Two threads run through the video: a tour of the reverb/delay tool he co-designed with Apogee — a real hardware/software hybrid built from a curated library of both algorithmic spaces and physically-captured real-world rooms — and a hands-on A/B/C demo of parallel compression + EQ on a snare drum, plus quick before/after moves on the kick and overheads.
   - It's short and demo-driven rather than settings-heavy, but every move shown is concrete: named reverb presets and what's actually inside each one, an explicit parallel-compression signal path (1176 + Pultec EQP-1A blended under the dry snare), a sample layered onto a dull kick, and a genuinely reusable aux-send trick (crossing a mono source's send into the opposite side of a stereo effect for a bouncing delay) that Bob states explicitly works identically in the box.
 
@@ -33,7 +34,8 @@ briefed: backlog
   - Confirms this vault's existing convolution-IR advice (record a transient in any real space, load it as an impulse response) with a working mixer's actual habit: build a permanent personal library of odd/interesting captured rooms, not just the "good" ones — a mediocre-sounding shower still earns a place because it's *distinctive*. → [[Hybrid Reverb]], [[Reverb]] (effect), [[Sampling and Sound Selection]]
 - **A dedicated GATED PLATE preset — a chamber deliberately gated — built specifically to recreate the "Born in the U.S.A." snare sound, and reused on the horns for David Bowie's "Let's Dance."**
   - Bob frames gated reverb as an '80s-defining move that's fallen out of fashion but "might come back."
-  - Same underlying mechanism this vault already documents from the origin-story side (a talkback mic's built-in compressor + noise gate, accidentally left on during a Phil Collins drum take — see [[Zach Scholz - How the 80's Sound Was Built (And How to Recreate it Today)]]) — here confirmed as a still-in-use, named preset on a working mixer's own reverb unit decades later, reused across two completely different sources (snare AND horns), not a one-off drum trick.
+  - Same underlying mechanism this vault already documents from the origin-story side (a talkback mic's built-in compressor + noise gate, accidentally left on during a Phil Collins drum take — see [[Zach Scholz - How the 80's Sound Was Built (And How to Recreate it Today)]])
+    - Here confirmed as a still-in-use, named preset on a working mixer's own reverb unit decades later, reused across two completely different sources (snare AND horns), not a one-off drum trick.
   - The real hardware unit behind this era of gated-reverb sound (AMS RMX16) is already queued, unbuilt, on [[Vintage Gear Worklist]]. → [[Reverb]] (effect), [[Compression]] (effect), [[Vintage Gear Worklist]]
 - **Parallel compression on a snare, demonstrated as a genuine A/B/C: dry snare → EQ-only pass (a bit of top end, boost ~700 Hz, a bit of low end — "what I usually kind of do") → compressed pass (1176-family FET compressor + Pultec EQP-1A EQ) → the two blended together.**
   - Explicit framing: "you get a little bit of the natural sound but you get that compression" — textbook parallel comp, not a serial insert.
@@ -43,7 +45,9 @@ briefed: backlog
 - **A small "add a little top end to the overhead" move**, mentioned in passing as part of the same drum pass — no further detail given. → [[EQ]] (effect)
 - **Instrumentation note for context (song-specific, not a reusable rule): tenor guitar plus two acoustic guitars panned hard left/right, and a pedal steel.** → (no processing detail beyond the reverb/delay trick below)
 - **A stereo "bounce" trick on the pedal steel: send the (panned-left) pedal steel into the RIGHT side of "the Domain" reverb/delay, with a bit of "Spin" added — crossing which side of a stereo effect a mono/panned source feeds produces a delay that bounces audibly left-to-right rather than sitting still on one side.**
-  - Stated explicitly as workflow-agnostic: "that's the advantage, it makes it easier if you're sending it off an aux send, and including In The Box. If I was mixing In The Box I'd do it the same way" — the same crosswired-send routing works identically whether the reverb/delay is outboard hardware fed by a physical aux send or a plugin fed by an Ableton send, confirming sends vs. inserts doesn't change how this specific stereo trick is built. → [[Delay]] (effect), [[Width and Stereo]], [[Stereo Field]]
+  - Stated explicitly as workflow-agnostic: "that's the advantage, it makes it easier if you're sending it off an aux send, and including In The Box. If I was mixing In The Box I'd do it the same way"
+    - The same crosswired-send routing works identically whether the reverb/delay is outboard hardware fed by a physical aux send or a plugin fed by an Ableton send, confirming sends vs. inserts doesn't change how this specific stereo trick is built.
+    - → [[Delay]] (effect), [[Width and Stereo]], [[Stereo Field]]
 
 ## Routed to
 

@@ -33,7 +33,7 @@ briefed: backlog
 ## Used on
 - Overmono — "Barum" (*Pure Devotion*): run loud, dry and unapologetically classic-sounding as a deliberate anti-cliché choice
   - Rather than disguising the familiar acid character (their normal instinct with well-known sounds), they leaned into it hard as the track's driving "call to arms" element, introduced fairly late in the arrangement.
-  - → [[TN 187 Overmono - Full Video Episode]] — Tape Notes
+  - → [[TN 187 Overmono - Full Video Episode]] — Tape Notes.
 - Overmono — in their studio gear list (no specific technique given). → [[TN 187 Overmono - Gear List]] — Tape Notes
 - Charanjit Singh — *Ten Ragas to a Disco Beat* (1982): accidental proto-acid five years early, rediscovered and canonized.
 - Phuture — "Acid Tracks" (1987): the record that named acid house, built on a resonance-tortured 303.

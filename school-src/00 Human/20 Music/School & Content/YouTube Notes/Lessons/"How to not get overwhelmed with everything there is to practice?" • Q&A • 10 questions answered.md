@@ -22,7 +22,8 @@ Full transcript: [["How to not get overwhelmed with everything there is to pract
 ## Synopsis
 
 - Jared Borkowski's first attempt at a rapid-fire Q&A format — 10 viewer questions grabbed semi-randomly and answered back to back, most pulled from email/comments.
-  - It's a genuine grab-bag: two questions are narrow music-theory clarifications (chord-symbol enharmonic equivalence, why the circle of fourths), two are pure physical-technique fixes (fretting-hand tension, which fingers to strum with), and the remaining six all orbit the same underlying theme — practice philosophy, goal-orientation, and how to stop being overwhelmed by the sheer amount of material a guitarist could work on.
+  - It's a genuine grab-bag: two questions are narrow music-theory clarifications (chord-symbol enharmonic equivalence, why the circle of fourths), two are pure physical-technique fixes (fretting-hand tension, which fingers to strum with), and the remaining six all orbit the same underlying theme
+    - Practice philosophy, goal-orientation, and how to stop being overwhelmed by the sheer amount of material a guitarist could work on.
   - Jared repeatedly circles back to one core idea across multiple answers: there is nothing objectively required to practice, only things that serve a genuinely felt goal ("vision"), and the discipline of managing overwhelm is itself a skill to practice rather than a problem to solve once and be done with.
   - The theory/technique answers are concrete and immediately actionable (the ♭9/♭13 equivalence rule, the root-of-the-key-center drill, the arm-weight-plus-breathing fix for tension, the down-with-nails/up-with-thumbnail strum).
   - The philosophy answers are more abstract but still land on genuinely portable, nameable ideas — Scott Young's "directness" from *Ultra Learning*, the "rotate and come back right before you forget it" interleaving logic, and "practice not getting overwhelmed" as its own trainable muscle.

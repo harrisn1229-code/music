@@ -37,7 +37,7 @@ Load a Drum Rack with a handful of drum one-shots (impact/kick/snare/hat charact
 Map one pad's Simpler **Length** parameter to a rack macro; right-click → **map to all siblings** so the same macro now drives every other pad's Length parameter simultaneously. One knob rides loop length across the whole kit.
 - 🎬 *From video:* fine-tune each pad's individual **Start/End** afterward so every sample's "sweet spot" for the shared macro range still lands right — not every one-shot loops musically across the exact same macro range without this per-pad correction.
 - **Why it's free polyrhythm:**
-  - Simpler's Length is a **percentage of each individual sample's own Start–End span, not a time value**
+  - Simpler's Length is a **percentage of each individual sample's own Start–End span, not a time value**.
   - So the identical macro position produces a genuinely different loop rate on every pad (a short sample and a long sample never sync to the same rate at the same macro value).
   - See [[Rhythm and Groove]] (Polyrhythms) for the general mechanism.
   - → [[Simpler]], [[Rhythm and Groove]]

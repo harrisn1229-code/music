@@ -29,7 +29,8 @@ An informal listener-perception experiment: BERNTH plays 7 shred licks for his n
   - Legato-heavy line (pull-offs generating most of the notes, minimal right-hand work) — rated genuinely difficult (7-9/10) specifically because the **left hand visibly does almost all the work while the right hand looks passive** — correctly intuited as hard despite looking "easy" on the picking side, a rare case where the non-player's read matched the technical reality closely.
   - Odd note-grouping lick (pentatonic scale, notes grouped 3+5+3+5+3 rather than an even count) — rated "sounds odd/weird" and NOT correctly attributed to note choice; she guessed it wasn't the notes (right) but couldn't identify the grouping/rhythm as the actual source of the odd sound.
   - Tapping + slide combination — rated as the hardest-looking (9/10) and also highly rated for sound (8/10) — one case where visual difficulty, ear rating, and actual technical difficulty roughly agreed.
-- **Stated creator takeaway:** useful information for **which techniques to lean on for audience impact vs. which ones are just for personal challenge** — a chromatic scale run is genuinely difficult to execute cleanly but reads as "just an exercise" to a general listener, while a single repeated sweep shape looks impressive despite being comparatively easy once the shape is learned.
+- **Stated creator takeaway:** useful information for **which techniques to lean on for audience impact vs. which ones are just for personal challenge**
+  - A chromatic scale run is genuinely difficult to execute cleanly but reads as "just an exercise" to a general listener, while a single repeated sweep shape looks impressive despite being comparatively easy once the shape is learned.
 
 ## Routed to
 

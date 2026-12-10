@@ -34,30 +34,30 @@ swept: 2026-07-19
 
 ## From videos
 - **Blend a straight (unprocessed) copy of a signal back in alongside a heavily wah/filter-processed copy, specifically to keep the fundamental/pitch audible under a moving effect.**
-  - Edgar Winter's "Frankenstein" lead: the ARP 2600's filter output run through a preamp into a Crybaby wah loses pitch clarity as the wah sweeps if left alone
+  - Edgar Winter's "Frankenstein" lead: the ARP 2600's filter output run through a preamp into a Crybaby wah loses pitch clarity as the wah sweeps if left alone.
   - Adding an untouched, unprocessed copy of the same signal back in keeps a constant fundamental reference under the wah's moving color, reading as fuller and more like a real instrument than either signal alone.
   - General principle behind the specific case: process a sound, then reintroduce a straight copy alongside it rather than replacing the source entirely — useful whenever an effect's own character (filtering, distortion, wah) threatens to obscure the pitch/fundamental it's applied to.
   - → [[Filters and Resonance]] — Anthony Marinelli, [[How to Make Edgar Winter's Frankenstein on Synth]]
 - **Split a MONO synth signal hard left/right — dry on one side, through a resonant filter/effect on the other — and the resulting phantom-panning movement comes free, without any pan automation.**
   - Not the usual "stereo effect on both sides" setup: send the same mono source to two separate paths, one untouched, one through a resonant filter (demonstrated with a triple-resonator module emulating a Korg PS-3100), then hard-pan each path to opposite sides.
-  - Because the filtered path's harmonic content shifts and moves independently of the dry path, the two sides develop real volume/phase differences from each other as the filter moves
+  - Because the filtered path's harmonic content shifts and moves independently of the dry path, the two sides develop real volume/phase differences from each other as the filter moves.
   - The ear perceives that as movement between the speakers (a phantom-panning illusion from frequency-dependent cancellation), which a single filtered stereo signal (filter applied identically to both channels) never produces.
   - **Side benefit**: the dimensionality this creates can reduce how much reverb is needed for a sense of depth — the phantom-panning movement itself reads as a kind of natural small-room depth.
   - Also demonstrated with a second dry/wet pairing: run a synth's own filter dry on one signal path and a pedal's independent filter (a Waldorf-style two-pole, in this case) on a parallel path from the same source, sweeping each independently by hand/foot simultaneously — one performer, two live-swept filters, one instrument.
   - → [[Bass Design]], [[Width and Stereo]] — Anthony Marinelli, [[How to Supercharge Your Tracks with Filter Pedals]]
 - **A clock-derived envelope patched straight into a filter's cutoff CV, for rhythmic filter modulation that's adjustable live in real time rather than a fixed LFO rate.**
   - Route a MIDI/analog clock into a small utility module that converts clock pulses into an envelope shape (rate directly tied to tempo), then patch that envelope's output into a filter's cutoff frequency input — the filter now pumps/chops in time automatically.
-  - Because the utility module's own rate control can double, triple, or quadruple the base clock division live, the resulting rhythmic filter movement can be sped up or slowed down on the fly during a performance/take without touching a DAW automation lane or LFO sync setting
+  - Because the utility module's own rate control can double, triple, or quadruple the base clock division live, the resulting rhythmic filter movement can be sped up or slowed down on the fly during a performance/take without touching a DAW automation lane or LFO sync setting.
   - Unplug the one cable and the effect is instantly gone, useful for a live on/off toggle.
   - Same trick reused to drive an arpeggiator's rate directly instead of a filter, letting the arpeggio's sweep range (e.g. 2 octaves vs. 4) and rhythmic density change live mid-performance rather than being locked to a fixed note-value setting on the instrument's back panel.
   - → [[Modulation]], [[Automation]] — Anthony Marinelli, [[How to Supercharge Your Tracks with Filter Pedals]]
 - **Hardware framing for this note's own "parallel dirty bass" recipe (above): a physical mult splits one signal to N identical outputs — run one straight to the desk, the other through an effects-pedal loop (distortion/phase/etc.), and blend.**
-  - The reasoning generalizes past hardware: keeping a straight/dry path alongside the effected one restores definition, punch and high end that a fully-wet effected bass loses, and mixing the phase relationship between the two paths adds width/character beyond what either path gives alone
+  - The reasoning generalizes past hardware: keeping a straight/dry path alongside the effected one restores definition, punch and high end that a fully-wet effected bass loses, and mixing the phase relationship between the two paths adds width/character beyond what either path gives alone.
   - Balance ranges from mostly-dry-with-a-touch-of-effect to mostly-effected-with-a-touch-of-dry-for-definition, both valid depending on how much character is wanted.
   - In Ableton this is just a send/return (see this note's own [[Parallel Comp Send]]-style mechanics above) rather than a physical mult — same principle, no extra hardware needed.
   - → [[Bass Design]] — Anthony Marinelli, [[10 Tips For Synth Bass]]
 - **"Parallel harmonic compression" — boost the song's root note and its perfect fifth before heavy parallel compression, so the resulting distortion harmonics land in-key, then pull them back down after.**
-  - On a parallel/aux track, insert a linear-phase EQ FIRST and find the song's fundamental (its key's root note — read off an analyzer as the highest-amplitude low frequency if unsure)
+  - On a parallel/aux track, insert a linear-phase EQ FIRST and find the song's fundamental (its key's root note — read off an analyzer as the highest-amplitude low frequency if unsure).
   - Boost it aggressively with a bell filter (the boost gets compensated later, so don't hold back).
   - Also find and boost the **perfect fifth** of that root (ratio trick: root Hz × 3 ÷ 2 = the fifth — e.g. 55 Hz root → 165 ÷ 2 = 82.5 Hz).
   - THEN insert the parallel compressor and compress heavily — because the boosted content is now in-key, the compressor's wave-shaping distortion is far more likely to generate harmonics that are musically related to the song, instead of harmonics keyed off an arbitrary transient/sibilant peak.
@@ -73,24 +73,31 @@ swept: 2026-07-19
   - Direct owned match: [[UAD Teletronix LA-2A]].
   - → [[UAD Teletronix LA-2A]], [[Compression]], [[Drum Mic Technique]] — Sylvia Massy (Mix with the Masters), [[Analog Recording workflow - Sylvia Massy]]
 - **A shared parallel "kick-snare crush" bus: both dry kick and snare tracks (plus any parallel processing already built into their own tracks) get sent to ONE additional shared parallel compressor.**
-  - Andrew Scheps' recipe: a DBX-160-style compressor, **~4:1 to 4.5:1 ratio**, transient-triggered (not a large amount of GR)
+  - Andrew Scheps' recipe: a DBX-160-style compressor, **~4:1 to 4.5:1 ratio**, transient-triggered (not a large amount of GR).
   - "it just adds a little bit of length and it changes the shape of the attack a little bit," taking "that entire kick sound as a whole" (dry + its own upstream processing) and pumping it up together rather than treating kick and snare as fully separate parallel chains.
   - Stacked with TWO further stereo parallel drum-bus compressors on the same drum bus: a Fatso-style unit (heavy peak limiting, triggered hard by the kit's transients) and a Fairchild-670-style "drum crush" plugin run as **two mono instances, deliberately UNLINKED left/right** rather than stereo-linked, so each side compresses independently.
   - All three run in parallel with the dry kit; removing all of them together "drains the excitement" even though none is individually drastic.
   - → [[3 Drums Bus]], [[Plugin Wishlist]], [[Vintage Gear Worklist]] — Mix with the Masters (Andrew Scheps), [[Mix buss & drum processing with Andrew Scheps]]
 - **A four-aux subtractive-then-additive drum-bus system: crush the bus hard with compression/limiting, then rebuild only the SPECIFIC qualities that crushing removed, via dedicated purpose-built parallel sends rather than backing off the crush itself.**
-  - Jaycen Joshua's full drum-bus recovery system: "with these four, I'm making up what I'm losing by hitting the compression and the limiter and the Black Box super, super hard." Aux 1 ("Transformer") rebuilds transient life: [[Decapitator]] (dark tone, mid-aggressive drive) → an SSL-style "Cross-Eyed" comp (Attack 30, Release 1, Ratio 2:1, ~8 dB GR) → low end stripped so only top-end "spark" returns — see [[Glue Compressor]].
+  - Jaycen Joshua's full drum-bus recovery system: "with these four, I'm making up what I'm losing by hitting the compression and the limiter and the Black Box super, super hard."
+  - Aux 1 ("Transformer") rebuilds transient life:
+    - [[Decapitator]]: dark tone, mid-aggressive drive.
+    - → an SSL-style "Cross-Eyed" comp: Attack 30, Release 1, Ratio 2:1, ~8 dB GR (see [[Glue Compressor]]).
+    - → low end stripped, so only top-end "spark" returns.
   - Aux 2 is an MV2-style low-level enhancer run as a front-to-back "attention" panner rather than a volume trick (unowned — see [[Plugin Wishlist]]).
   - Aux 3 ("Transformer 2") runs the same Decapitator+comp recipe on the KICK specifically, with a Chandler-style ([[Decapitator]] Style E) distortion character deliberately emulating a blown-out Fruity-Loops-style hip-hop kick — subtle here, explicitly pushable to full aggression on harder records.
   - → [[Decapitator]], [[Glue Compressor]], [[3 Drums Bus]], [[Parallel Comp Send]], [[TRANSIENT Slot]], [[Kick Design]], [[Plugin Wishlist]] — Mix with the Masters (Jaycen Joshua), [[Jaycen Joshua on creative drum mixing]]
 - **Add master/summing-stage parallel compression MIDWAY through the mix, once the track's full energy is present, because its impact depends heavily on how much is already happening — and re-check the kick/snare/vocal afterward, since it measurably widens the stereo field and shifts the center.**
-  - Rafa Sardina: "my parallel compression, because it's so [dependent] on my program... midway through the mixing process, when I have all of the energy of the mix happening... then I experiment a little bit with the parallel compression." His own LA-2A-style parallel stage widened the stereo field enough that kick/snare/vocal levels needed re-cueing afterward
-  - a concrete warning that a late parallel-comp pass isn't a free lunch.
+  - Rafa Sardina: "my parallel compression, because it's so [dependent] on my program... midway through the mixing process, when I have all of the energy of the mix happening... then I experiment a little bit with the parallel compression." His own LA-2A-style parallel stage widened the stereo field enough that kick/snare/vocal levels needed re-cueing afterward.
+  - A concrete warning that a late parallel-comp pass isn't a free lunch.
   - Contrast: broad tonal EQ moves (his example, boosting ~1 kHz on a mastering EQ) go in EARLY instead, since they change every subsequent mix decision.
   - → [[Compression Staging]], [[Width and Stereo]], [[Master Chain]] — Mix with the Masters (Rafa Sardina), [[Rafa Sardina's mixing workflow]]
 - **A clean, textbook A/B/C demonstration of parallel compression on a snare — dry, then EQ-only, then EQ+compression, then the compressed pass blended back under the dry original.**
   - Bob Clearmountain: dry snare → EQ-only pass ([[UAD Pultec EQP-1A]]: top end, ~700 Hz boost, a bit of low end) → the same signal additionally hit with [[UAD UA 1176LN]] → blended with the untouched dry snare.
-  - "You get a little bit of the natural sound but you get that compression." A specific reason to reach for parallel over serial here, beyond the usual density/punch: on a rolled/rudimented passage, the parallel-compressed layer pulls up the quieter in-between/ghost notes along with the main accents, which a straight insert compressor set for the loud hits would otherwise leave buried.
+  - "You get a little bit of the natural sound but you get that compression."
+  - A specific reason to reach for parallel over serial, beyond density and punch.
+  - On a rolled/rudimented passage, the parallel-compressed layer pulls up the quieter in-between ghost notes along with the main accents.
+  - A straight insert compressor set for the loud hits would leave them buried.
   - → [[UAD UA 1176LN]], [[UAD Pultec EQP-1A]], [[1 Drums Snare-Clap Track|Drums Snare-Clap Track]] — Mix with the Masters (Bob Clearmountain), [[Bob Clearmountain's mixing techniques]]
 - **A "duplicate twice" parallel kick recipe: duplicate the channel, drive the copy through one aggressive plugin printed without a dry/wet blend, THEN duplicate that already-processed copy a second time purely for extra body — two stacked duplicates of the processed layer, not the dry one.**
   - Distinct from this note's usual send-based or single-duplicate patterns: here the second duplication happens AFTER processing, compounding the effect's body/attack rather than adding a second independent flavor.
@@ -98,18 +105,21 @@ swept: 2026-07-19
   - *(transcript low-confidence — machine-translated, no exact plugin/dB given)*
   - → [[Kick Design]], [[Phase Alignment]] — Mosty (Mix with the Masters), [[Mosty mixing a reggaeton track]]
 - **A "duplicate your aux and blend to taste" parallel vocal trick, framed as the general fix any time a client revision asks for a vocal "fuller/louder" — beats simply raising the fader.**
-  - "Duplicate the aux and just put these plug-ins on here and blended it to taste... on my lead vocals here, I'm doing some light parallel. So this is a duplicated master aux, just getting out some low and high [via a default Pro-Q filter pass]. Then it's smashing an 1176, well I guess not a whole smash, but it's hitting an 1176... Then I just blend that up to taste into my mix... it's a little darker, kind of just opens it up for me." Blended back in at roughly **−33 dB**. Stated general recipe: "duplicate your aux and put some different plug-ins on there. Filter out frequencies that you don't need, and accentuate those that you do or take out the ones that are bothering you, and hit it with some compression, and turn it up or down to taste." Sometimes reads as better than turning up the volume, sometimes worse — dial by ear, not by rule.
+  - "Duplicate the aux and just put these plug-ins on here and blended it to taste... on my lead vocals here, I'm doing some light parallel. So this is a duplicated master aux, just getting out some low and high [via a default Pro-Q filter pass]. Then it's smashing an 1176, well I guess not a whole smash, but it's hitting an 1176... Then I just blend that up to taste into my mix... it's a little darker, kind of just opens it up for me."
+  - Blended back in at roughly **−33 dB**.
+  - Stated general recipe: "duplicate your aux and put some different plug-ins on there. Filter out frequencies that you don't need, and accentuate those that you do or take out the ones that are bothering you, and hit it with some compression, and turn it up or down to taste."
+  - Sometimes reads better than turning up the volume, sometimes worse: dial by ear, not by rule.
   - → [[Pro-Q 4]], [[UAD UA 1176LN]], [[Dua Lipa Vocal Chain]] — Mix with the Masters (Josh Gudwin), [[Mixing Dua Lipa's vocals with Josh Gudwin]]
 - **Parallel-compress the WHOLE STEM as a unit — the fix for why "compress the overall mix, not individual elements" (Andrew Scheps' pop-mixing philosophy) doesn't transfer directly to film/game scoring.**
   - Scheps' approach works when you're delivering one finished mix.
-  - Film/game/media music delivers **separate stems**, so a single mix-bus compressor can't be used the same way
+  - Film/game/media music delivers **separate stems**, so a single mix-bus compressor can't be used the same way.
   - "the threshold is being controlled by, say, a piece of percussion that isn't there in that stem." The workaround sits between the two extremes (per-element vs. whole-mix): apply parallel compression to **an entire stem as one unit**
   - "congeal the whole stem together" — here, the whole percussion stem run through a blended 1176 + top-end EQ.
   - Reusable any time the deliverable is stems rather than a locked mix (remix stems, game audio, film/TV cues).
   - → [[UAD UA 1176LN]], [[UAD Pultec EQP-1A]], [[Parallel Comp Send]], [[TRANSIENT Slot]] — Mix with the Masters (Alan Meyerson), [[Adding impact to percussions with Alan Meyerson]]
 - **Two distinct parallel-distortion recipes on the same live-drum session, one per drum — a guitar distortion pedal on the kick, a driven compressor's low end only on the snare.**
   - Nick Launay: kick = direct/close mic blended under a second kick signal run through a **guitar distortion pedal (a SansAmp)**, "that trick I've explained before on other Mix with the Masters sessions" — a repeatable go-to, not a one-off.
-  - Snare = a direct **57** blended under a second snare channel run through a **Distressor compressor "hitting it hard,"** used specifically for the snare's **low end only**
+  - Snare = a direct **57** blended under a second snare channel run through a **Distressor compressor "hitting it hard,"** used specifically for the snare's **low end only**.
   - EQ'd top rolled way off, low boosted, so the parallel channel on its own is just a thuddy low-end layer, not a full distorted snare.
   - Both recipes share this note's core shape (a heavily-processed copy under the clean original) but split differently from the send-based Ableton pattern above: each is a full duplicated tracking channel, printed alongside the direct mic rather than a shared return.
   - Two further drum layers (room mics, overdub brushes) stack on top of both direct+parallel pairs.
@@ -117,22 +127,27 @@ swept: 2026-07-19
 - **"Multibus" processing — a fourth distinct parallel-adjacent structure alongside this note's send-based, single-device-blend, and Omnipressor approaches: route the SAME stereo signal to MULTIPLE parallel buses at once (Brauer names four — A/B/C/D), each carrying different processing, then sum them all back together, rather than one send/return pair.**
   - Demonstrated live by toggling whole buses on/off ("I'll take B off, take C off, take D off, and then we'll just send stuff to here").
   - Doubling folds into the same structure: a source needing extra weight (his example: the guitar solo) gets sent to *two* parallel buses at once instead of gain-boosted on one.
-  - Every individual bus stays almost inaudible on its own (an SSL-style bus comp barely hitting 3 dB GR at the loudest chorus; a second unit's Wet/Dry blend parked mostly dry)
+  - Every individual bus stays almost inaudible on its own (an SSL-style bus comp barely hitting 3 dB GR at the loudest chorus; a second unit's Wet/Dry blend parked mostly dry).
   - The philosophy stated outright: "just doing a little bit on a lot of places, and it adds up and it feels natural," building perceived loudness/punch from many small stacked moves instead of one heavier move on one path, specifically to avoid an "overly compressed" complaint from the artist.
-  - Also carries a live A/B teaching method: play a section fully bypassed (straight to the stereo bus) then the identical section with the buses engaged, listening for **openness and excitement** rather than raw level
+  - Also carries a live A/B teaching method: play a section fully bypassed (straight to the stereo bus) then the identical section with the buses engaged, listening for **openness and excitement** rather than raw level.
   - With the caveat that bypassing buses also changes the summed gain, so the "off" pass isn't level-matched by default.
   - → [[Solid Bus Comp]], [[UAD Pultec EQP-1A]], [[Compression]], [[Master Chain]], [[Stereo Field]] — Michael Brauer (Mix with the Masters), [[The power of multi-bus processing with Michael Brauer]]
 - **Parallel compression withheld until a single structural landmark (the outro-chorus lift), then engaged across THREE separate signal groups simultaneously — kit close mics, room mics, AND stomp tracks all at once, not one drum-bus send.**
   - Tom Elmhirst, mixing Adele's "Rolling in the Deep": "for the outro chorus of this song I bring in some parallel compression on the drums, out of the middle and into the last chorus, and I have that set up on the kit tracks, the room mics, and I also have it on stomp tracks"
-  - Demoed by simply toggling the whole parallel path in/out, audibly adding "a lot more drive... for that last chorus." The reusable idea beyond the timing (already covered by [[Parallel Comp Send]]'s "automate the crush return up +1 dB in choruses" move): running the SAME crush moment across multiple distinct signal groups at once, so the whole kit's character shifts together at one landmark rather than one bus creeping up gradually.
+  - Demoed by toggling the whole parallel path in and out, audibly adding "a lot more drive... for that last chorus."
+  - The timing idea is already covered by [[Parallel Comp Send]] ("automate the crush return up +1 dB in choruses").
+  - The reusable extra: run the SAME crush moment across multiple signal groups at once.
+    - The whole kit's character shifts together at one landmark.
+    - No single bus creeps up gradually.
   - → [[Parallel Comp Send]], [[Arrangement and Song Form]], [[UAD UA 1176LN]] — Mix with the Masters (Tom Elmhirst), [[Tom Elmhirst breaks down his mix of 'Rolling in the Deep' by Adele]]
 - **Parallel as the ONLY compression on a lead vocal, specifically to keep a delivered take's dynamics intact rather than the usual "add density" motivation.**
-  - "The only compression I've got going on is parallel. It's tucked in, so I'm keeping all the dynamics of their song, but all I'm doing is tucking in, just a bit of a nicer version." Worth flagging as a distinct reason to reach for parallel: not for glue or character, but specifically *because* serial compression would flatten a performance that's already good
+  - "The only compression I've got going on is parallel. It's tucked in, so I'm keeping all the dynamics of their song, but all I'm doing is tucking in, just a bit of a nicer version."
+  - A distinct reason to reach for parallel: not glue or character, but because serial compression would flatten a performance that's already good
   - Here, a wet/pre-mixed vocal delivered by the artist.
   - → [[Pro-C 2]], [[Compression]], [[James Blake Vocal Chain]] — Mix with the Masters, [[MSM Mixing James Blake's Vocals]]
 - **A driven, hard-limited parallel duplicate — thinned aggressively then squashed of all peaks — blended under an untouched original to build a stable character bed without sacrificing the original's dynamics.**
-  - More extreme than a typical parallel-comp send: duplicate the source, run the copy through distortion/thinning (iZotope Trash, plus a second distortion plugin with an unclear/garbled auto-caption name) then a limiter set to "take off any of the peaks really really hard." The untouched original still carries full natural dynamic range
-  - The driven-and-limited copy just fills in a dense, stable mid-range underneath it
+  - More extreme than a typical parallel-comp send: duplicate the source, run the copy through distortion/thinning (iZotope Trash, plus a second distortion plugin with an unclear/garbled auto-caption name) then a limiter set to "take off any of the peaks really really hard." The untouched original still carries full natural dynamic range.
+  - The driven-and-limited copy just fills in a dense, stable mid-range underneath it.
   - Described as "creating a box for him to sit in." A second, milder version of the same duplicate feeds a compressor and EQ ahead of the main chain instead, for a subtler push.
   - Watch phase/sample-rate consistency between the parallel paths when several plugins run simultaneously — see [[Phase Alignment]].
   - → [[Saturation and Distortion]], [[Phase Alignment]], [[UAD Pultec EQP-1A]], [[MIDS Slot]] — Mix with the Masters (Ben Baptie), [[Julian Casablancas' vocal sound with Ben Baptie]]
@@ -142,15 +157,15 @@ swept: 2026-07-19
   - Default for the dry path and most other EQ moves: zero-latency natural phase or plain low-latency linear phase.
   - → [[Pro-Q 4]], [[EQ]], [[Phase Alignment]] — Sage Audio, [EQ Masterclass](https://www.youtube.com/watch?v=iPBnL6mx9c0)
 - **A mid-frequency upward-processing aux that also feeds a SEPARATE reverb aux — chaining two parallel sends rather than running them independently.**
-  - A variant of this note's mid-band-isolated upward-compression recipe below: send + aux, linear-phase EQ isolates just the mids, upward processing on that isolated band brings quieter mid detail forward, blend back via the aux's fader
+  - A variant of this note's mid-band-isolated upward-compression recipe below: send + aux, linear-phase EQ isolates just the mids, upward processing on that isolated band brings quieter mid detail forward, blend back via the aux's fader.
   - Same shape as the Oxford Inflator mid-band recipe already logged here.
-  - The addition: that mid-focused aux's output is *also* routed into a separate "collective reverb" aux (see [[Reverb]]) rather than staying isolated, so the recovered mid detail shares the same reverb space as the rest of the mix instead of sitting apart from it
+  - The addition: that mid-focused aux's output is *also* routed into a separate "collective reverb" aux (see [[Reverb]]) rather than staying isolated, so the recovered mid detail shares the same reverb space as the rest of the mix instead of sitting apart from it.
   - Cohesion as a routing decision, not just a processing one.
   - → [[Reverb]], [[Oxford Inflator]], [[Master Chain]] — Sage Audio, [How to Master a Song Start to Finish](https://www.youtube.com/watch?v=aUygMNRx2yE)
 - **New York style parallel compression, full recipe — plus a "drive the compressor harder" character move.**
-  - Send + aux track
+  - Send + aux track.
   - On the aux, a compressor (glue-style or transparent, pushed to heavy attenuation since it's blended in rather than replacing the signal) followed by a linear-phase EQ (avoids phase cancellation against the dry channel) to amplify whatever ranges should stick out.
-  - To make the compression itself more audible/characterful: insert a *second* EQ **before** the compressor and drive specific frequencies into it
+  - To make the compression itself more audible/characterful: insert a *second* EQ **before** the compressor and drive specific frequencies into it.
   - The compressor works harder on those bands, so compression on those frequencies reads as more apparent, and the aux fader becomes a single-knob automation target for the whole effect's intensity.
   - → [[Pro-C 2]], [[Master Chain]] — Sage Audio, [Mastering Compression Settings](https://www.youtube.com/watch?v=YUn31aE9X_8)
 - **The same New York recipe run as *upward* compression instead of downward, isolated to one mid frequency band.**
@@ -168,7 +183,7 @@ swept: 2026-07-19
   - Vary Knee/Threshold/Ratio/Style to control exactly what the wet half catches, and — since a parallel blend doesn't risk clipping and doesn't need an instant attack — open Attack/Release up for transient retention instead of defaulting fast.
   - → [[Clipping and Loudness]], [[Master Chain]], [[Limiting]] — Sage Audio, [Stop Limiting Your Masters](https://www.youtube.com/watch?v=s_LDCzWx20g)
 - **A two-chain Audio Effect Rack (dry chain + a pitched-delay wet chain) instead of a device's own Dry/Wet, for more control over the blend**
-  - Split a synth into an Audio Effect Rack with the dry signal on one chain and [[Grain Delay]] (pitched up an octave) on the other, filtering the wet chain's extreme highs/lows with [[Auto Filter]] before it rejoins the dry
+  - Split a synth into an Audio Effect Rack with the dry signal on one chain and [[Grain Delay]] (pitched up an octave) on the other, filtering the wet chain's extreme highs/lows with [[Auto Filter]] before it rejoins the dry.
   - Separating the two into full chains (rather than relying on Grain Delay's own Dry/Wet knob) makes it easy to process the wet half further (filtering, EQ) without touching the dry signal at all.
   - → [[Grain Delay]], [[Auto Filter]] — You Suck at Producing (Underbelly ft. Pixelwax), [Sound Design walkthrough of my new song with Pixelwax!](https://www.youtube.com/watch?v=IOc-lDT6_ZA)
 - **A single device can do the whole parallel-comp blend — no separate send required**

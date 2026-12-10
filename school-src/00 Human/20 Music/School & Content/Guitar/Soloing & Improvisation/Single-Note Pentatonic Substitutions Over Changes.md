@@ -68,4 +68,6 @@ G7 is **G – B – D – F** (1, 3, 5, ♭7). Rather than adding one note on to
 - [[Minor 6 Pentatonic Scale]] — same one-note edit (♭7 down a half step to major 6) as a static colour over one chord, not triggered by a change.
 
 ## From videos
-- **The whole page** — the C minor pentatonic base over Cm7, the A♭-half-step-above-the-three-note-set move over Fm7, the G♭-blue-note substitution over Ab7, and the three-notes-plus-leading-tone simplification over G7, all worked over a C minor 12-bar minor blues on the diagonal pentatonic fingering. → [[Dorian from the Minor Pentatonic Box]], [[Blues Form and Harmony]], [[Blues Scales and Blue Notes]] — Daniel Seriff, [[The EASIEST Way To Play Over ANY Chord Changes]]
+- **The whole page**
+  - The C minor pentatonic base over Cm7, the A♭-half-step-above-the-three-note-set move over Fm7, the G♭-blue-note substitution over Ab7, and the three-notes-plus-leading-tone simplification over G7, all worked over a C minor 12-bar minor blues on the diagonal pentatonic fingering.
+  - → [[Dorian from the Minor Pentatonic Box]], [[Blues Form and Harmony]], [[Blues Scales and Blue Notes]] — Daniel Seriff, [[The EASIEST Way To Play Over ANY Chord Changes]]

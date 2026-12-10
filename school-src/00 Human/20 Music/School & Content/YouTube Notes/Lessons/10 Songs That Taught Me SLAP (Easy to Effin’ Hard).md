@@ -20,7 +20,8 @@ briefed: backlog
 ## Synopsis
 
 - The slap-specific entry in BassBuzz's "10 Songs That Taught Me [style]" series (sibling to the vault's already-enriched [[10 Songs That Taught Me Punk (Easy to Effin’ Hard)]] and [[10 Songs That Taught Me Metal (Easy to Effin’ Hard)]]) — Josh runs a personal, chronological countdown of the ten songs that actually built his slap technique, ordered easy-to-brutally-hard, each contributing one specific "aha moment" rather than a full note-for-note tutorial.
-  - Unlike the punk/metal entries, which are mostly mindset/arrangement commentary, this video is dense with **transferable slap-hand mechanics** — it's effectively a second, song-anchored curriculum for the same skill BassBuzz's dedicated exercise videos ([[Slap... Practice THIS Daily (10 Mins)]], [[Fix Your Slap in 5 Minutes]]) already teach in isolation, but here each technique is tied to a specific bassist, riff, and "why it clicked" story: Flea's 12/8 triplet feel, Les Claypool's thumb-hammer pattern for melody, Larry Graham's whole-song dynamic contrast, Louis Johnson's hit-harder tone control, Nate Phillips's slap-to-fingers switching, Marcus Miller's ensemble restraint, Mark King's start-slow speed advice, a Squarepusher speed benchmark, and Victor Wooten's thumb-hammer-pluck technique from "Classical Thump."
+  - Unlike the punk/metal entries, which are mostly mindset/arrangement commentary, this video is dense with **transferable slap-hand mechanics**
+    - It's effectively a second, song-anchored curriculum for the same skill BassBuzz's dedicated exercise videos ([[Slap... Practice THIS Daily (10 Mins)]], [[Fix Your Slap in 5 Minutes]]) already teach in isolation, but here each technique is tied to a specific bassist, riff, and "why it clicked" story: Flea's 12/8 triplet feel, Les Claypool's thumb-hammer pattern for melody, Larry Graham's whole-song dynamic contrast, Louis Johnson's hit-harder tone control, Nate Phillips's slap-to-fingers switching, Marcus Miller's ensemble restraint, Mark King's start-slow speed advice, a Squarepusher speed benchmark, and Victor Wooten's thumb-hammer-pluck technique from "Classical Thump."
   - The throughline across all ten: slap isn't just a hand-speed technique, it's a vocabulary of contrast (space vs. density, soft vs. hard, fingers vs. slap, restraint vs. showcase) that has to be *arranged* across a song, not just executed cleanly in isolation.
   - **Confidence note:** this is a commentary/highlights video — Josh plays snippets of each song and narrates the lesson, but doesn't teach a full note-for-note tab for any of them, so no complete chart exists for any of the ten songs here (same call as the punk/metal siblings).
   - Manual/auto captions transcribed cleanly (spoken narration throughout, no on-screen text overlays for song titles) — a few song titles below are inferred from context (album year, artist named, or a distinctive detail) rather than stated aloud, flagged individually.
@@ -62,7 +63,10 @@ briefed: backlog
 - **[~10:15–12:20] Song 6 — unnamed 1979 funk track (bassist Nate Phillips; Josh originally thought it was a Victor Wooten original because he'd heard Wooten quote it in a solo — near-certainly "Ear Food," per the description's period/style match, but not stated aloud in the transcript, so treated as inferred).**
   - Lesson: a **slap-fingers hybrid technique** for less-predictable, contrast-driven lines.
   - The first half of the riff is played fingerstyle (soft, mellow, "not really any slap going on") and the second half switches to slap (edgy, percussive) — described as another variation on Larry Graham's contrast principle, but achieved by switching *technique* rather than dynamics.
-  - Flagged as awkward at first regardless of thumb orientation (up or down); drilling sequence given: (1) practice just the position switch, slowly, with no notes; (2) add simple content (root-octave fingerstyle, then the same idea slap-pop); (3) practice switching back and forth; (4) get fancier with the notes and gradually speed up the transition. → [[Slap Bass Dynamics — Contrast, Force, and Restraint]], tool #3.
+  - Flagged as awkward at first regardless of thumb orientation (up or down); drilling sequence given: (1) practice just the position switch, slowly, with no notes
+    - (2) add simple content (root-octave fingerstyle, then the same idea slap-pop); (3) practice switching back and forth
+    - (4) get fancier with the notes and gradually speed up the transition.
+    - → [[Slap Bass Dynamics — Contrast, Force, and Restraint]], tool #3.
 
 - **[~12:20–14:00] Song 7 — unnamed (Marcus Miller, with saxophonist Hiram Bullock; Josh learned it in his parents' garage using a Tascam CD slow-downer).**
   - Lesson, framed as "how to slap without getting fired": **ensemble restraint.**
@@ -73,7 +77,9 @@ briefed: backlog
 
 - **[~14:00–15:40] Song 8 — unnamed (Mark King, Level 42; "the classic Mark King machine-gun triplet"; Josh covered this same riff in an earlier video "10 years ago" per the transcript).**
   - The riff itself is fast, dense hand-slapping — but the video's actual payload is a **practice-methodology quote from a Mark King interview**: *"playing fast really is — start very slow, and get faster."*
-  - Mechanism: playing a phrase ridiculously slow gives enough time to notice and correct small inefficiencies in the motion, and those small efficiency gains compound into real speed over time — framed as the real secret behind "impressive-sounding" fast patterns that "aren't actually that hard" once played correctly and gradually sped up. → [[Goal-Tiered Practice and the Self-Taught Bass Commandments]] (new "From videos" bullet, third independent case study for the start-slow checklist).
+  - Mechanism: playing a phrase ridiculously slow gives enough time to notice and correct small inefficiencies in the motion, and those small efficiency gains compound into real speed over time
+    - Framed as the real secret behind "impressive-sounding" fast patterns that "aren't actually that hard" once played correctly and gradually sped up.
+    - → [[Goal-Tiered Practice and the Self-Taught Bass Commandments]] (new "From videos" bullet, third independent case study for the start-slow checklist).
 
 - **[~15:40–17:15] Song 9 — unnamed drum-and-bass track (Squarepusher; Josh first heard it in college).**
   - Framed as a pure **speed benchmark/self-test**: quarter-note tempo of 190 BPM, with bursts of 16th notes in the slap line — too fast for most slappers to manage even at eighth notes, per the video.
@@ -84,7 +90,9 @@ briefed: backlog
   - The video's climax and Josh's most personally formative song: an étude ("a piece specifically designed for practicing something") built from a smorgasbord of advanced slap patterns well outside the slap-pop-octave vocabulary the video started with.
   - The single most important pattern to learn from it, per the video: **thumb-hammer-pluck**, demonstrated at bar 17 — a three-motion cycle (slap, hammer-on, pop) that never has to repeat the same motion back-to-back.
   - Because none of the three motions needs to immediately recur, interleaving them creates the effect of far greater speed and complexity than any single motion is actually playing at — demoed live, layer by layer: slap-only eighth notes, then add pops (doubles the apparent speed), then add hammer-ons (faster again), with no individual motion actually sped up.
-  - Josh credits the song directly with shaping who he became as a bassist, and describes spending roughly eight hours straight with Wooten's transcription book as a teenager, "without eating or peeing," to learn it — offered as his own case study for how genuinely inspiring material sustains practice motivation. → [[Hammer-Ons and Pull-Offs (Bass)]] (new "From videos" bullet, full mechanics) and [[Goal-Tiered Practice and the Self-Taught Bass Commandments]] (the motivation anecdote, same bullet as songs 8–9).
+  - Josh credits the song directly with shaping who he became as a bassist, and describes spending roughly eight hours straight with Wooten's transcription book as a teenager, "without eating or peeing," to learn it
+    - Offered as his own case study for how genuinely inspiring material sustains practice motivation.
+    - → [[Hammer-Ons and Pull-Offs (Bass)]] (new "From videos" bullet, full mechanics) and [[Goal-Tiered Practice and the Self-Taught Bass Commandments]] (the motivation anecdote, same bullet as songs 8–9).
 
 ## Routed to
 

@@ -61,7 +61,7 @@ Different weighting to a sung vocal, not different tools.
 ## From videos
 
 - **Strip the kit down to leave maximum room for the artist on outside pop-hit productions.**
-  - A stripped-down DJ Mustard beat built for Rihanna: a reverbed rim, jittery/irregular hi-hats, a basic kick, and a distorted/tinny bass carrying the hook
+  - A stripped-down DJ Mustard beat built for Rihanna: a reverbed rim, jittery/irregular hi-hats, a basic kick, and a distorted/tinny bass carrying the hook.
   - Deliberately sparse specifically because "this song is super simple, leaving all the room for the artist." A direct, concrete instance of "produce for the pocket/space the vocal needs, not maximum arrangement density."
   - → [[Genre Drum Patterns]] — loner, [the secrets behind DJ Mustard's ICONIC beats!?](https://www.youtube.com/watch?v=bID1-whdYB0)
 - **Kanye's James Brown vocal-chop habit: fill the rhythmic gaps a chop leaves with a DIFFERENT layer, not silence or a repeated groove.**

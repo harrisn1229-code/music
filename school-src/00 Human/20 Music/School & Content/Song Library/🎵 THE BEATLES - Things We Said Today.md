@@ -22,17 +22,23 @@ tags:
 
 ## Pollack's analysis
 
-- **Form:** the standard two-bridge model with one verse between and **no instrumental solo**.
-- Intro (2) · Verse (16, four even phrases) · Verse · Bridge (8) · Verse · Bridge · Verse · Outro (a reprise of the intro material into a fade).
+**Form**
+- Standard two-bridge model, one verse between, **no instrumental solo**.
+- Intro (2) · Verse (16, four even phrases) · Verse · Bridge (8) · Verse · Bridge · Verse · Outro (reprise of the intro material into a fade).
 - Verses 2 and 3 end on A **major** instead of the expected minor, and the bridge's noisier texture starts in their final bar.
 
-One of the earliest big harmonic stunts in the catalogue: a **♭II (Neapolitan) resolved directly to i**, skipping the V that classical practice requires, used in both verse and bridge and reused later in "You're Going To Lose That Girl". It is also one of very few early originals pervasively in a minor key — natural minor, using minor v7 rather than a functional major V ([[SCL-C01 — Natural minor]]), with the bridges shifting to the parallel major ([[HAR-C08 — Borrowed chords and modal interchange]]).
+**Harmony**
+- One of the earliest big stunts: a **♭II (Neapolitan) resolved directly to i**, skipping the V classical practice requires.
+  - Used in verse and bridge; reused in "You're Going To Lose That Girl".
+- One of very few early originals pervasively in minor: natural minor with minor v7, not a functional major V ([[SCL-C01 — Natural minor]]); the bridges shift to the parallel major ([[HAR-C08 — Borrowed chords and modal interchange]]).
+- Verse phrase 3 is where the mood turns: you know it is leaving home, not where it is going, and at peak uncertainty ♭II drops straight to i.
+- The bridge develops the gambit: two phrases with an identical melodic backbone, the second substituting ♭II for the dominant (the source of their irony).
+- ♭II implies Phrygian throughout ([[SCL-C05 — Characteristic notes]]), in the inner voices though never in the top-voice melody.
 
-- The verse's third phrase is where the mood turns: you know immediately it is leaving home, you do not know where it is going, and at peak uncertainty the ♭II drops straight back to i.
-- The bridge develops the same gambit — two phrases with an identical melodic backbone, the second substituting ♭II for the dominant, which is the source of their irony.
-- That ♭II implies Phrygian throughout ([[SCL-C05 — Characteristic notes]]), running in the inner voices even though the figure never appears in the top-voice melody.
-
-**Only Paul, on every vocal part**, and the variation is in the *tracking*: single-tracked verse 1 except for a parallel-thirds phrase and a sudden switch to double-tracking mid-phrase, with the title line harmonised in open fourths.
+**Notable**
+- **Only Paul, on every vocal part**; the variation is in the *tracking*:
+  - Verse 1 is single-tracked except for a parallel-thirds phrase and a sudden mid-phrase switch to double-tracking.
+  - The title line is harmonised in open fourths.
 
 ## Why I like it
 - 

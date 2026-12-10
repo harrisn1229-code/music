@@ -62,7 +62,7 @@ tags: [chain, vocal, style, kenny-beats]
 - **Delays: ALL [[EchoBoy]]** — 1/4, 1/8, 1/16, slap, 1/2 returns share one EchoBoy setting varied only by subdivision; **band-limit with EchoBoy's internal high/low cut**, no EQ after (one plugin per return, one tone family). → [[Delay Send Slap]], [[Delay Send Other]]
 - **Delays sidechain-duck to the lead** — compressor on the returns keyed from the vocal: tails tuck under words, bloom in gaps. → [[Sidechaining]]
 - **Reverb tiers:**
-  - Short = [[Pro-R 2]] "Vocal Backings Bright" (tweaked; Kenny used the original Pro-R in 2022)
+  - Short = [[Pro-R 2]] "Vocal Backings Bright" (tweaked; Kenny used the original Pro-R in 2022).
   - Body only, "you don't really hear it" · long + super-long = [[ValhallaVintageVerb]] ("just sounds right on vocals"). 2020 alt-recipe: [[ValhallaRoom]] 3.0 s, 100% wet, ~90% depth, EQ on the return.
   - → [[Reverb Send Room]], [[Reverb Send Long]]
 - **Doubler:** dropped from the 2022 chain. 2020 mode: [[Doubler2]] at ~20% on everybody — "a little bigger," never audibly doubled.

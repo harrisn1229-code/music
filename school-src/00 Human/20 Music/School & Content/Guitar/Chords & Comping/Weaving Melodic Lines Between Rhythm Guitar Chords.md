@@ -62,7 +62,18 @@ A triad is root – 3rd – 5th. One open chord grip holds three, stacked at dif
 
 ## Related
 
-[[Layering Rhythm Guitar Parts with Triads]] (same author, same channel, same "triad fragments inside a chord shape" raw material — but stacks three separate guitar *parts* rather than this page's one part that alternates chords/triads/melody) · [[Triads as a Fretboard Map]] (same author, same triad-shape-relocation instinct applied to soloing across fixed neck zones rather than connecting chord changes) · [[CAGE System Scale Shapes]] (the pentatonic/major-scale-across-five-CAGE-positions system this page's Step 4 relocation is a chord-and-triad-flavored instance of) · [[CAGED Chord Shapes by String-Shift]] (a different derivation of the same CAGE chord shapes, by string-shift rather than up-the-neck walking) · [[Adding Chords to Single-Note Lines]] (the mechanical inverse — starts from a solo line and drops chords under it, rather than starting from chords and threading a line between them) · [[Chord Voicings]] · [[Chord Inversions]] (root position / 1st inversion / 2nd inversion terminology used throughout this page) · [[9th and 13th Chord Voicings for Blues Rhythm]] (same channel, sibling rhythm-guitar note — extended-chord comping vocabulary rather than triad-and-connecting-line vocabulary) · [[Guide-Tone Diads for Blues Rhythm Guitar]] (same channel, sibling rhythm-guitar note — a leaner guide-tone diad system rather than triad-inside-a-chord-plus-connecting-line vocabulary) · [[Guitar Positions]] · [[Song Practice]] · [[Learn These Simple Triads to Improve Your Rhythm Guitar Skills!]] (same author, same "connect diatonic chords using notes of their shared parent scale" mechanism as this page's Step 2 — but applied to bare closed triads on one string set across three neck positions, rather than triads extracted from full open chords)
+- [[Layering Rhythm Guitar Parts with Triads]] (same author, same channel, same "triad fragments inside a chord shape" raw material — but stacks three separate guitar *parts* rather than this page's one part that alternates chords/triads/melody)
+- [[Triads as a Fretboard Map]] (same author, same triad-shape-relocation instinct applied to soloing across fixed neck zones rather than connecting chord changes)
+- [[CAGE System Scale Shapes]] (the pentatonic/major-scale-across-five-CAGE-positions system this page's Step 4 relocation is a chord-and-triad-flavored instance of)
+- [[CAGED Chord Shapes by String-Shift]] (a different derivation of the same CAGE chord shapes, by string-shift rather than up-the-neck walking)
+- [[Adding Chords to Single-Note Lines]] (the mechanical inverse — starts from a solo line and drops chords under it, rather than starting from chords and threading a line between them)
+- [[Chord Voicings]]
+- [[Chord Inversions]] (root position / 1st inversion / 2nd inversion terminology used throughout this page)
+- [[9th and 13th Chord Voicings for Blues Rhythm]] (same channel, sibling rhythm-guitar note — extended-chord comping vocabulary rather than triad-and-connecting-line vocabulary)
+- [[Guide-Tone Diads for Blues Rhythm Guitar]] (same channel, sibling rhythm-guitar note — a leaner guide-tone diad system rather than triad-inside-a-chord-plus-connecting-line vocabulary)
+- [[Guitar Positions]]
+- [[Song Practice]]
+- [[Learn These Simple Triads to Improve Your Rhythm Guitar Skills!]] (same author, same "connect diatonic chords using notes of their shared parent scale" mechanism as this page's Step 2 — but applied to bare closed triads on one string set across three neck positions, rather than triads extracted from full open chords)
 
 ## From videos
 

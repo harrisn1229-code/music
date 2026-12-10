@@ -27,7 +27,8 @@ briefed: backlog
 ## Techniques
 
 **Workflow — beatbox the groove before programming it**
-- **Beatbox the target groove into the track first, then program drums to match** — used specifically for beat-based music because "your voice and body can groove better than your fingers can" (unless you're a very strong player); vocalizing a rhythm generates far more usable groove ideas, much faster, than programming directly. The beatboxed take also reveals the song's swing/feel before a single MIDI note is placed — this pass was clearly swung ("we're swinging, swanging"), which then got dialed in on the actual drum grid.
+- **Beatbox the target groove into the track first, then program drums to match** — used specifically for beat-based music because "your voice and body can groove better than your fingers can" (unless you're a very strong player); vocalizing a rhythm generates far more usable groove ideas, much faster, than programming directly. The beatboxed take also reveals the song's swing/feel before a single MIDI note is placed
+  - This pass was clearly swung ("we're swinging, swanging"), which then got dialed in on the actual drum grid.
 - **Duplicate a section, strip the melodic parts, and let the drums alone carry a breakdown/build** — for a fill/drop section, duplicate the whole arrangement, delete the melody parts, quantize the bass, and lean on the drums (described as feeling "heavy," with "the slug" on two specific hits) before bringing the rest back in — a simple subtractive arrangement move for a beat-tape-style breakdown.
 - **End on a single sustained note ("a Max ending")** — a personal signature: rather than a full outro section, the track just resolves to one held note and stops — noted as a favorite, low-effort but effective way to close a beat.
 

@@ -23,7 +23,7 @@ tags: [chain, guitar, track]
 
 - **Clean signal in > expensive guitar**
   - "a really cheap guitar with a really, really clean signal — processing it and making it sound great doesn't even matter." Fresh-ish strings, **tune BEFORE the effects**, direct into the [[Universal Audio Apollo Twin MkII]] Hi-Z input
-  - — Kenny Beats, [How to Make a Guitar Sample](https://youtu.be/i86bG2OsOSQ).
+  - *Source:* Kenny Beats, [How to Make a Guitar Sample](https://youtu.be/i86bG2OsOSQ).
 - **Pedals-into-DI is a legit lane:** comp pedal first (Dyna Comp-style squash, "very slept on") → dirt → straight into the preamp. **Fuzz straight DI, no amp** — a Big Muff-family fuzz ([[Big Muff Pi]]) direct into the preamp "sounds amazing" — [Guitar Recording Process](https://youtu.be/VruZ-A0_aZk).
 - **Latency:** buffer ~128 while tracking; if monitoring through the sim in Ableton, arm a ghost latency track ([[Latency-Free Tracking]]).
 - Levels: peaks −12 dBFS, ~−18 average ([[Gain Staging]]).
@@ -78,8 +78,8 @@ tags: [chain, guitar, track]
   - → [[ValhallaDelay]], [[Depth and Space]] — loner, [the production secrets behind the weeknd's evolving sound!?](https://www.youtube.com/watch?v=GMeZtNImaT0)
 - **The "Jai Paul" guitar-sample chain**
   - Swap stages 1–5 for: [[Guitar Rig 7 FX|Guitar Rig]] funky patch → [[RC-20 Retro Color]] (variant: + very short room verb, Flux-chorus preset with wobble pulled down, widener — [[Doubler4]]/[[Width Send]]).
-  - The instant lo-fi-funk loop tone
-  - — Kenny Beats, [How to Make a Guitar Sample](https://youtu.be/i86bG2OsOSQ)
+  - The instant lo-fi-funk loop tone.
+  - *Source:* Kenny Beats, [How to Make a Guitar Sample](https://youtu.be/i86bG2OsOSQ)
 - **[[Chorus-Ensemble]]** low-mix on clean funk parts.
 
 ## 6 — Bus / Send FX (optional)
@@ -101,10 +101,10 @@ Routing: **Electric Guitar DI → [[2 Guitar Group|Guitar Group]] → [[3 Guitar
 
 - **Interface gain-staging rule for guitar DI: avoid clipping the input, but don't set gain so low the amp sim/modeler is starved of signal**
   - An amp-sim stage expects a certain input level to "function properly," so under-gaining changes its behavior, not just its loudness.
-  - **Always record the DI in parallel with the amp/Kemper signal**, via an active DI box (20 dB pad used here) with a link/thru output feeding the amp sim/Kemper simultaneously onto a second interface channel
+  - **Always record the DI in parallel with the amp/Kemper signal**, via an active DI box (20 dB pad used here) with a link/thru output feeding the amp sim/Kemper simultaneously onto a second interface channel.
   - Two stated reasons: full re-ampability if the chosen tone doesn't work out later, and a high-gain amp tone obscures exactly where a note's timing/accent falls, so the clean DI makes rhythmic mistakes far easier to hear and fix.
-  - **Tone-dialing workflow, zero-up not high-down:** start amp-sim/Kemper gain at zero and work up until it suits the playing, rather than starting hot and pulling back
-  - Named mistakes to avoid are too much gain ("just mud") and scooping all the mids (mids are "where all the meat is" of a guitar tone and scooping undermines sitting in a mix)
+  - **Tone-dialing workflow, zero-up not high-down:** start amp-sim/Kemper gain at zero and work up until it suits the playing, rather than starting hot and pulling back.
+  - Named mistakes to avoid are too much gain ("just mud") and scooping all the mids (mids are "where all the meat is" of a guitar tone and scooping undermines sitting in a mix).
   - Keep every knob move small — "if you have to do really big moves, probably something in the chain isn't suited for the sound you're after." An overdrive pedal run with its OWN gain at zero works as a pre-EQ stage (tightens/compacts the DI signal before the amp sim) rather than as added distortion.
   - → [[Gain Staging]] — BERNTH feat. Daniel Fellner, [[4 BEST HOME RECORDING TRICKS! - Dialing In Your Perfect Guitar Tone]]
 
@@ -117,12 +117,12 @@ Routing: **Electric Guitar DI → [[2 Guitar Group|Guitar Group]] → [[3 Guitar
   - → [[UAD Tube-Tech CL 1B mkII]], [[Cassette]], [[Reverb]] — loner, [making a soulful afrobeats beat for rema & wizkid from scratch (use voice notes to start ideas!?)](https://www.youtube.com/watch?v=e-KvnLXHAy4)
 - **Reverse-guitar intro swell + ValhallaDelay Pitch mode for extra high-end texture, sourced** — see the inline 🎬 note in §5 above. → [[ValhallaDelay]] — loner, [the production secrets behind the weeknd's evolving sound!?](https://www.youtube.com/watch?v=GMeZtNImaT0)
 - **Lead-guitar chain: analog mixer drive → [[Guitar Rig 7 FX|Guitar Rig]] amp sim → a tape plugin for breakup, A/B'd with/without to show how much of the "amp" character was actually coming from the tape stage, not the sim alone**
-  - a concrete demonstration that a tape/saturation stage after an amp sim isn't optional coloring, it's doing real character work
+  - A concrete demonstration that a tape/saturation stage after an amp sim isn't optional coloring, it's doing real character work.
   - Worth A/B'ing the tape stage on/off on any amp-sim lead to hear how much it's actually contributing.
   - → [[Ghz Tupe 3]], [[Saturation and Distortion]] — Zach Scholz, [I Tried Recording a Song Like It's 1976](https://www.youtube.com/watch?v=6kA1mWeTiZc)
 - **Mid-song effect switch as an arrangement move, not a whole-song setting**
-  - Switching a pedal/effects unit on specifically for one section (a guitar swell mid-tune) then back off, rather than committing an effect to the whole part
-  - a reminder that a track FX stage can be automated per-section rather than fixed to a single choice for the entire take.
+  - Switching a pedal/effects unit on specifically for one section (a guitar swell mid-tune) then back off, rather than committing an effect to the whole part.
+  - A reminder that a track FX stage can be automated per-section rather than fixed to a single choice for the entire take.
   - Also stacked a touch of tape echo on the same lead part.
   - → [[Automation]] — Zach Scholz, [I Tried Recording a Song Like It's 1976](https://www.youtube.com/watch?v=6kA1mWeTiZc)
 - **Chromeo's own account confirms the "Nile Rodgers lane" above is the real Chic/Bob Clearmountain technique**

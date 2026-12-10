@@ -31,11 +31,18 @@ briefed: backlog
 ### Vamp 1 — C major with one altered tritone-sub dominant: Cmaj7 – Bm11 – D6 – D♭7alt
 
 - The only one of the three vamps with a dominant chord in it, deliberately — Larsen states dominants are rare in vague/modern vamps *because they give too much direction* ("as soon as you have a dominant, that's a dominant that wants to resolve somewhere"), so including one at all is a choice worth explaining.
-  - The dominant used is **D♭7, the tritone substitute of the "expected" G7/G7alt** — not far out on its own (§2 tritone sub is standard vocabulary), but he **alters it (D♭7alt)**, and states directly that alteration *weakens* the tritone sub's pull to C: "it doesn't really sound like it wants to go to C, but it still does" — the alteration is chosen specifically to make an already-functional device sound less functional, not for its own color. → routed to [[Chord Substitution]]
+  - The dominant used is **D♭7, the tritone substitute of the "expected" G7/G7alt**
+    - Not far out on its own (§2 tritone sub is standard vocabulary)
+    - But he **alters it (D♭7alt)**
+    - States directly that alteration *weakens* the tritone sub's pull to C.
+    - "it doesn't really sound like it wants to go to C, but it still does"
+    - The alteration is chosen specifically to make an already-functional device sound less functional, not for its own color. → routed to [[Chord Substitution]]
 
 - **Chord-by-chord:** Cmaj7 (tonic, established quickly) → Bm11 (no ♯9/♯4 sounded but "implied," so it already leans Lydian-toward-D) → D6 (the Lydian lean resolves — Larsen frames this stretch as "a completely gradual shift from C up to something that's really a D") → D♭7alt (back toward C).
   - **A local-functional-fragment analysis method, stated as a general personal tool, not a claim about "real" function:** to make sense of the D→D♭7 move, Larsen invents a small fictional ii–V — hearing D major as if it were "a D-major/D-minor-ish sound you'd find in the key of A major" moving to a G7-type dominant, purely so he has *a* functional relationship (however invented) to reference for scale choice.
-  - This gives two usable soloing scales over D♭7alt, both worked out from that invented fragment: (a) **A♭ melodic minor** (the standard altered-scale source for G7, carried over via the tritone-sub relationship — matches [[Chord Substitution]] §2's stated pairing of D♭7♯11/altered with its tritone-sub logic); (b) a **diminished-dominant (half-whole) reading**, arrived at because he "heard an A♭ in there as a note" and went looking for a scale that would contain it — an ear-led choice, not a rule. → [[Scale Modes Reference]], [[Altered Chords]], [[Diminished Chords]]
+  - This gives two usable soloing scales over D♭7alt, both worked out from that invented fragment: (a) **A♭ melodic minor** (the standard altered-scale source for G7, carried over via the tritone-sub relationship — matches [[Chord Substitution]] §2's stated pairing of D♭7♯11/altered with its tritone-sub logic)
+    - (b) a **diminished-dominant (half-whole) reading**, arrived at because he "heard an A♭ in there as a note" and went looking for a scale that would contain it — an ear-led choice, not a rule.
+    - → [[Scale Modes Reference]], [[Altered Chords]], [[Diminished Chords]]
 
 - **Where the "vagueness" is deliberately placed:** Bm11 and D6 use *the same scale* (D major) — no real shift happens on that strong internal move.
   - The actual scale shifts happen on the weaker transitions instead: C→Bm11, and D6→D♭7alt.
@@ -60,7 +67,12 @@ briefed: backlog
   - **The stated principle, generalized:** avoiding dominant-to-tonic (5th) and predominant-to-tonic (4th) root motion — "we don't have like a 5-1 or a 1-4... moving in thirds like this is a little bit more vague" — is specifically what keeps each chord sounding like a self-contained island rather than part of a functional chain. → routed to [[Chromatic Mediants and Pop Modulation]]
 
 - **Soloing:** straightforward by comparison — Ionian or Lydian on every chord (all are plain major-7 voicings), with an explicit caution that **most of the voicings include the 5th**, so a full Lydian ♯11 line risks clashing with the voiced 5th underneath it.
-  - **A concrete melodic-targeting device, stated as the actual practical tool used (not scale theory):** identify which notes literally *change* between one chord's voicing and the next, and target those specifically — worked example, the G (of E♭maj7) moving to G♭/F♯ (of Bmaj7), and the C moving to B. Landing deliberately on a **newly-introduced note** (one that wasn't in the previous chord's scale) is what makes a harmonic change audible to the listener without any functional cue to rely on — this is offered as the general solution to melody-writing over non-functional chords.
+  - **A concrete melodic-targeting device, stated as the actual practical tool used (not scale theory):** identify which notes literally *change* between one chord's voicing and the next.
+    - Target those specifically.
+    - Worked example.
+    - The G (of E♭maj7) moving to G♭/F♯ (of Bmaj7)
+    - The C moving to B. Landing deliberately on a **newly-introduced note** (one that wasn't in the previous chord's scale) is what makes a harmonic change audible to the listener without any functional cue to rely on.
+    - This is offered as the general solution to melody-writing over non-functional chords.
 
 ### Vamp 3 — C minor, folk-influenced, the most tonal of the three: Cm11 – A♭maj7 – Gm11 – G♭(D♭/G♭)
 
@@ -75,7 +87,12 @@ briefed: backlog
 - **A folk-derived minor-dominant-to-minor-tonic cadence, named directly as an influence outside the jazz tradition:** Gm11 resolving toward Cm (i.e., a **minor v → minor i**, not the standard dominant V7 → i) is credited to Danish and Swedish folk music, which Larsen says routinely uses this cadence type — no leading tone, no dominant pull, a genuinely different cadential shape from anything functional harmony provides.
   - He states this is **rare-to-absent in the standard jazz repertoire** ("I don't think there are any standards that has that, really — maybe one bossa") but common in "more modern" jazz composition, and something he personally uses often. → routed to [[Borrowed Chords]]
 
-**Two competing "as-if" functional-fragment readings offered for the weak G♭→Cm resolution**, both explicitly local, invented tools rather than claimed real analysis — the same method as Vamp 1's D→D♭7 fragment: (a) hear G♭ as **Lydian** (G♭ Lydian = D♭ major's note collection, which is audibly present in the voicing) and the D♭ triad inside it as a **Neapolitan-predominant-type** relationship resolving to C minor — see [[Neapolitan Sixth]] for the borrowed-♭II mechanism this echoes, applied here in a minor rather than major context; (b) hear the whole Gm11→G♭ move as a **transposed IV→iv shape** — "B♭ major to B♭ minor," a four-major-to-four-minor cliché (see [[Borrowed Chords]] § *IV → iv → I*) mapped onto this pair of chords a step away from where it "actually" belongs, resolved in a genuinely different place than the cliché normally resolves.
+- **Two competing "as-if" functional-fragment readings offered for the weak G♭→Cm resolution**, both explicitly local, invented tools rather than claimed real analysis.
+  - The same method as Vamp 1's D→D♭7 fragment.
+  - (a) hear G♭ as **Lydian** (G♭ Lydian = D♭ major's note collection, which is audibly present in the voicing) and the D♭ triad inside it as a **Neapolitan-predominant-type** relationship resolving to C minor.
+  - See [[Neapolitan Sixth]] for the borrowed-♭II mechanism this echoes, applied here in a minor rather than major context.
+  - (b) hear the whole Gm11→G♭ move as a **transposed IV→iv shape**
+  - "B♭ major to B♭ minor," a four-major-to-four-minor cliché (see [[Borrowed Chords]] § *IV → iv → I*) mapped onto this pair of chords a step away from where it "actually" belongs, resolved in a genuinely different place than the cliché normally resolves.
 
 - **Soloing:** Cm11 as C Dorian (natural 6 present via the A♭maj7 relationship).
   - A♭maj7 heard with a Lydian-leaning color relative to the Cm tonic even though not played strictly Lydian.
@@ -96,7 +113,8 @@ briefed: backlog
 
 ### Pop-music parallel: ambiguous tonic loops stay listenable on repeat
 
-- Named as directly related, not just an aside: **Coldplay's** four-chord songs, and **Daft Punk's "Get Lucky"** (Dorian-tinged, arguably tonic on the first chord but not clearly so), both stay interesting through dozens of loops specifically *because* it stays unclear which chord is home — "you don't really have the idea that you're just vamping to a 1 all the time."
+- Named as directly related, not just an aside: **Coldplay's** four-chord songs, and **Daft Punk's "Get Lucky"** (Dorian-tinged, arguably tonic on the first chord but not clearly so), both stay interesting through dozens of loops specifically *because* it stays unclear which chord is home
+  - "you don't really have the idea that you're just vamping to a 1 all the time."
   - Larsen frames this as the same principle his own vamps use, independently arrived at by pop songwriters solving the identical "how do I loop four chords for a whole song without it getting boring" problem.
   - Explicitly generalized to "a lot of other pop music... for the last 10 years" relying on short repeated progressions that need to stay a little vague to survive the repetition. → routed to [[The Axis Progression]]
 

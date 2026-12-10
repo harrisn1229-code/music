@@ -23,7 +23,8 @@ briefed: backlog
   - It's built entirely around a single idea the narrator attributes to a published interview with Brian Eno: the difference between working with an **architect's mindset** and a **gardener's mindset** as two ways of approaching any creative process, including making music in Ableton.
   - The architect plans a complete idea to the last dimension before laying the first brick — knows the whole shape before starting.
   - The gardener plants a seed and waters it, with no control over how it grows, when it blooms, or what color the flowers are — persistence and care are the only inputs, not a blueprint.
-  - The essay argues that the architect mindset, applied to creative work, produces only frustration and fear of failure, because it tries to eliminate surprise; the gardener mindset embraces uncertainty as the actual source of the most defining, interesting parts of finished work, since — on reflection — many of a piece's best traits trace back to a mistake or happy accident the maker didn't plan for.
+  - The essay argues that the architect mindset, applied to creative work, produces only frustration and fear of failure, because it tries to eliminate surprise
+    - The gardener mindset embraces uncertainty as the actual source of the most defining, interesting parts of finished work, since — on reflection — many of a piece's best traits trace back to a mistake or happy accident the maker didn't plan for.
   - The video closes by directly telling the viewer to let go of the need to know the outcome in advance and just keep working ("keep watering the plant").
 
 ## What's taught
@@ -31,7 +32,9 @@ briefed: backlog
   - Architect mindset = have the complete idea start to finish before you touch the tool (the brush, the pen, or — explicitly named — the Ableton arrangement); know the exact dimensions before laying the first brick.
   - Gardener mindset = plant a seed and water it, accepting you can't control exactly how it grows, when it blooms, or what it ends up looking like; the only job is staying persistent enough that the thing doesn't wilt and die, then recognizing when it's ready to be shown to others.
 - **Why the architect mindset backfires on creative work.** Planning to eliminate the possibility of being surprised, then applying that standard to music/art-making specifically, produces frustration and a fear of failure — because creative work doesn't actually unfold the way a construction project does, so holding it to architect-style certainty just sets up disappointment.
-- **Reframe: finished work only *looks* fully planned in hindsight.** It's easy to experience a finished song/video/artwork (including your own past work) and assume the maker knew exactly what they were doing at every step — the essay's claim is that this is essentially never true; finished work is the result of persistence through uncertainty, not execution of a predetermined plan.
+- **Reframe: finished work only *looks* fully planned in hindsight.** It's easy to experience a finished song/video/artwork (including your own past work) and assume the maker knew exactly what they were doing at every step
+  - The essay's claim is that this is essentially never true
+  - Finished work is the result of persistence through uncertainty, not execution of a predetermined plan.
 - **Happy accidents are structurally unplannable, and that's the point.**
   - Many of the traits that end up defining a finished piece trace back to a mistake or an unplanned/"happy" accident.
   - Accidents only have the power to surprise, bewilder, and shape the work *because* they weren't expected — so deliberately trying to engineer them defeats the purpose.

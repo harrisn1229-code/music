@@ -28,7 +28,8 @@ briefed: backlog
 **What's taught — a beginner amp-buying checklist, verdict by verdict:**
 
 - **Speaker size is a hard floor, not a preference.** 8" speakers are "bad news" — wimpy, they do not reproduce bass. **Look for a 10" speaker minimum** on any beginner combo amp; this was Josh's explicit reason for including the Acoustic B15 at all, since it was the only amp he could find that cheap with a 10".
-- **Wattage sets the "feeling of being in the room," separate from tone quality.** The Acoustic B15 (15W, 10" speaker) had a fine tone but did not drive a real low-end *feeling* in the room — described as "thin," missing "the feeling of a bigger amp," even though the recorded tone itself was fine. Takeaway: tone-through-a-mic and felt bass-in-the-room are two different things a beginner should weigh separately, and low wattage caps the second one regardless of speaker size.
+- **Wattage sets the "feeling of being in the room," separate from tone quality.** The Acoustic B15 (15W, 10" speaker) had a fine tone but did not drive a real low-end *feeling* in the room
+  - Described as "thin," missing "the feeling of a bigger amp," even though the recorded tone itself was fine. Takeaway: tone-through-a-mic and felt bass-in-the-room are two different things a beginner should weigh separately, and low wattage caps the second one regardless of speaker size.
 - **A cranked bass knob that makes the speaker distort ("fart out") is a real failure mode, not just a taste issue.**
   - On the Eden EC10, pushing the bass EQ up past flat caused audible speaker breakup — meaning the amp's *usable* bass output is whatever it gives you flat, not whatever the knob's range implies.
   - Worth listening for specifically when amp-shopping: turn the bass knob up and listen for breakup, not just "does it get louder."
@@ -40,7 +41,8 @@ briefed: backlog
 
 **Per-amp verdicts (five amps, all reamped through the same recorded riffs, price-ordered as tested):**
 
-1. **Acoustic B15** — 15W, 10" speaker, the cheapest of the five. Tone is fine but the amp lacks room-filling low-end feel at only 15 watts. Roll low up + mid/highs down = nice vintagey tone; opposite (mids/highs up) = clicky, aggressive tone. Built-in overdrive sounds cool (more fuzz-like, Larry Graham-ish). Shape knob gives a nice slap contour. **Verdict: well-designed and made, but 15 watts is a real ceiling** — fine as a cheap starter, not as good as the Rumble 40.
+1. **Acoustic B15** — 15W, 10" speaker, the cheapest of the five. Tone is fine but the amp lacks room-filling low-end feel at only 15 watts. Roll low up + mid/highs down = nice vintagey tone
+   - Opposite (mids/highs up) = clicky, aggressive tone. Built-in overdrive sounds cool (more fuzz-like, Larry Graham-ish). Shape knob gives a nice slap contour. **Verdict: well-designed and made, but 15 watts is a real ceiling** — fine as a cheap starter, not as good as the Rumble 40.
 2. **Eden EC10** — 10" speaker combo. Despite Josh's positive experience with pricier Eden amps historically, this one disappointed — thin, not meaningfully more bass output than the cheaper Acoustic. Cranking the bass EQ makes the speaker "fart out" rather than deliver more usable low end. **Verdict: bummer, not recommended.**
 3. **Ampeg BA110** — from a brand with a legendary bass-rig pedigree, but "this is not one of them." Nice natural tone flat, works okay for slap, but wanting more presence/body for its size and weight; enclosure felt cheaper than the others. Built-in "Scrambler" distortion disliked. **Verdict: not a great score.**
 4. **Hartke HD75** — deliberately tested slightly over the $300 ceiling to check whether spending more buys more; it didn't.
@@ -49,7 +51,9 @@ briefed: backlog
 5. **Fender Rumble 40 — the winner, no caveats.**
    - Not to Josh's taste lookwise, and he "hasn't always liked Fender amps," but it "blew him away" for the money.
    - Good enough to practice with *and* take to a rehearsal or a low-volume gig, not just a bedroom toy.
-   - Detail: flat EQ + gain down already sounds like "a good solid tone"; three built-in EQ-shift buttons (**bright**, **contour**, **vintage**) give one-push tonal shifts without dialing in EQ from scratch — vintage button (enhanced further by rolling treble/high-mids down) turns the modern active-bass voicing into a convincing vintage feel for a cheap amp; contour gives a modern scooped slap tone at a push; bright adds trebly aggression.
+   - Detail: flat EQ + gain down already sounds like "a good solid tone"; three built-in EQ-shift buttons (**bright**, **contour**, **vintage**) give one-push tonal shifts without dialing in EQ from scratch
+     - Vintage button (enhanced further by rolling treble/high-mids down) turns the modern active-bass voicing into a convincing vintage feel for a cheap amp
+     - Contour gives a modern scooped slap tone at a push; bright adds trebly aggression.
    - **All EQ knobs have a center detent**, making it easy to find flat by feel without looking.
    - **4-band EQ** (bass/low-mid/high-mid/treble) — low-mid dials up punchiness, high-mid dials up (or, per Josh's own taste, cuts) crispy finger-clack noise — called out as more useful than a basic 3-band (bass/mid/treble) amp where "the mid doesn't do what you want it to do."
    - Built-in **drive** (distortion) sounds good, more distortion-like than the Acoustic's fuzzier overdrive, stacks well with the bright button; same "fun for a beginner exploring sounds before buying pedals" framing as the Acoustic's overdrive.

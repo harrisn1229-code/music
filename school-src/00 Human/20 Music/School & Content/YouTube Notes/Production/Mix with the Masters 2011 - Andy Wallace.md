@@ -20,7 +20,9 @@ tags: [yt-note, music, production, mixing, workflow, delay, reverb, automation, 
 ## Synopsis
 
 - Andy Wallace's closing remarks at his 2011 Mix with the Masters seminar (Nirvana's *Nevermind*, Slayer, Rage Against the Machine — see also his later session on [[Mixing Avenged Sevenfold - Andy Wallace]]).
-  - Shorter and more reflective than a full session walkthrough, but it packs in several concrete, reusable habits: he corrects a persistent rumor that he replaces all the drums on *Nevermind* with samples (he doesn't — he occasionally augments with production samples, and separately uses "ambient samples" purely to drive reverbs, a different use case entirely); he names a always-ready PCM 42 "throw" setup (a single delay tap with little or no regeneration) as a go-to quick effect; he gives a specific, simple kick mic setup (Sennheiser 421, sometimes doubled); and he lays out his mix workflow in two clean stages — a fast, reference-guided rough pass (3–4 hours) followed by a much longer fine-tuning pass where the real subtlety happens.
+  - Shorter and more reflective than a full session walkthrough, but it packs in several concrete, reusable habits: he corrects a persistent rumor that he replaces all the drums on *Nevermind* with samples (he doesn't — he occasionally augments with production samples, and separately uses "ambient samples" purely to drive reverbs, a different use case entirely)
+    - He names a always-ready PCM 42 "throw" setup (a single delay tap with little or no regeneration) as a go-to quick effect
+    - He gives a specific, simple kick mic setup (Sennheiser 421, sometimes doubled); and he lays out his mix workflow in two clean stages — a fast, reference-guided rough pass (3–4 hours) followed by a much longer fine-tuning pass where the real subtlety happens.
   - He also states plainly that he rides faders heavily rather than leaning on compression, which several people are apparently surprised by.
 
 ## Techniques
@@ -37,7 +39,9 @@ tags: [yt-note, music, production, mixing, workflow, delay, reverb, automation, 
   - Guitar rides specifically are written down (automated) and sometimes done loud/exaggerated on purpose "because I want to feel that impact" while riding them in. → [[Automation]], [[Compression Staging]]
 - **Two-stage mix workflow: a fast reference-guided rough pass (3–4 hours, ~80% there), then a much longer fine-fine-tuning pass where the real work happens.**
   - Before touching faders: listen to a reference mix when one's provided (not always given), and make a simple chart of the song's sections (Verse/Chorus/etc.) to orient quickly, especially useful since he's often hearing the song for the first time.
-  - The initial pass moves fast to a "sounds pretty good" state; the much longer second stage is deliberately granular — changes so subtle that "most people would sit and say, what is he doing, this sounded like this five hours ago" — and is where he says the genuinely hard-to-name details actually get resolved. → [[Referencing and Translation]], [[Arrangement and Song Form]]
+  - The initial pass moves fast to a "sounds pretty good" state
+    - The much longer second stage is deliberately granular — changes so subtle that "most people would sit and say, what is he doing, this sounded like this five hours ago" — and is where he says the genuinely hard-to-name details actually get resolved.
+    - → [[Referencing and Translation]], [[Arrangement and Song Form]]
 
 ## Routed to
 

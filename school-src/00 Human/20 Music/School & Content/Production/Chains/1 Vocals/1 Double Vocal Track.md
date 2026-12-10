@@ -29,16 +29,19 @@ tags: [chain, vocal, track]
 
 - **Record a real L+R pair, panned hard (35–50 L/R)** — the doubles are the vocal's width layer; a single mono double sits ~10–15 off-center instead.
 - 🎬 **Pan hard the instant a stack is tracked, and judge the FIRST take in mono before anything else**
-  - Kuk Harrell tracks the first stack, immediately pans it hard, and specifically checks tightness *in mono* first ("I'll start panning left and right away so I can tell if it's tight in mono... it's definitely there, so it's so tight")
+  - Kuk Harrell tracks the first stack, immediately pans it hard, and specifically checks tightness *in mono* first ("I'll start panning left and right away so I can tell if it's tight in mono... it's definitely there, so it's so tight").
   - The wide image only comes after the mono check confirms the take is genuinely tight, since looseness that reads as "fine" in mono can still be barely-there once split — Kuk Harrell (Mix with the Masters), [[Creating vocal stacks with Kuk Harrell]]
   - → [[Width and Stereo]].
 - 🎬 **Keep every added stack's level EXACTLY the same as the one before it while tracking, specifically to judge whether the vibe is matching**
   - "I keep the levels exactly the same because if I start pulling down what they did now I can't really tell if the vibe is matching"
   - Level-match during the tracking pass, not after, so blend problems get caught rather than hidden — Kuk Harrell (Mix with the Masters), [[Creating vocal stacks with Kuk Harrell]].
 - **On big hooks, stack in FOURS**
-  - Two per side, never two total ("if you stack something you always want to do four, don't do two — because if you do two you've just got three there and it really doesn't create anything special. So always just do an even number of four" — Kuk Harrell (Mix with the Masters), [[Creating vocal stacks with Kuk Harrell]]; two sounds like three voices, four becomes a texture). 🎬 Kenny's stepped-pan version: duplicate the hard pair at ~25L/25R, again at ~15L/15R
-  - One harmony per slot, a big stack with zero wideners
-  - — [New Vocal Chain 2022](https://youtu.be/-SvBNOBWJ_8).
+  - **Two per side, never two total.**
+    - "if you stack something you always want to do four, don't do two — because if you do two you've just got three there and it really doesn't create anything special. So always just do an even number of four" (Kuk Harrell, Mix with the Masters; [[Creating vocal stacks with Kuk Harrell]]).
+    - Two sounds like three voices; four becomes a texture.
+  - 🎬 Kenny's stepped-pan version: duplicate the hard pair at ~25L/25R, again at ~15L/15R.
+  - One harmony per slot, a big stack with zero wideners.
+  - *Source:* [New Vocal Chain 2022](https://youtu.be/-SvBNOBWJ_8).
 - **Real doubles beat doublers**
   - Kenny ran a ~20% [[Doubler2]]-style on everything for years ("bigger, not doubled"), then dropped it entirely for real takes — [Vocal Template](https://youtu.be/X_iDENABLmk).
   - When you *do* want a fake double, that's **[[Artificial Double Tracking (ADT)]]** — the Beatles/Lennon trick ([[MicroShift]] or [[Doubler2]] with detune + delay + modulation on).

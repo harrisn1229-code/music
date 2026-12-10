@@ -23,7 +23,10 @@ A short but genuinely clever technique: chaining TWO vocoders in series to turn 
 
 ## Techniques
 
-- **Double-vocoder chain: one for texture, a second (External carrier) to impose real pitch** — warp a vocal's timing aggressively and run it through OTT + a first Vocoder for menacing texture/tone (still just distorted speech at this point, not musical notes); add a SECOND Vocoder after it with Carrier set to External, fed from a separately-played pitched bass instrument — the second vocoder maps that instrument's actual note-to-note pitch onto the already-textured vocal, producing a genuinely playable "vocal bass" that follows real chord changes. → [[Vocoder]], [[Bass Design]]
+- **Double-vocoder chain: one for texture, a second (External carrier) to impose real pitch** — warp a vocal's timing aggressively and run it through OTT + a first Vocoder for menacing texture/tone (still just distorted speech at this point, not musical notes)
+  - Add a SECOND Vocoder after it with Carrier set to External, fed from a separately-played pitched bass instrument
+  - The second vocoder maps that instrument's actual note-to-note pitch onto the already-textured vocal, producing a genuinely playable "vocal bass" that follows real chord changes.
+  - → [[Vocoder]], [[Bass Design]]
 
 ## Routed to
 

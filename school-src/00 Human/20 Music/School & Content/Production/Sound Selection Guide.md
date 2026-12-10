@@ -39,18 +39,19 @@ sample_library_linked: false
   - → [[Mix Handoff]], [[2 Drums Group]], [[Dua Lipa Vocal Chain]] — Mix with the Masters (Josh Gudwin), [[Mixing Dua Lipa's vocals with Josh Gudwin]]
 - **A deliberately "crappy"-toned tom sound, coupled onto one snare hit and reserved for a specific section (chorus) rather than run through the whole track — chosen because it amused/reminded him of a "20th Century Fox"-style fanfare stab, not for a clean tone.**
   - Full kit: sparse "one and one" (downbeat) kick + a second "1-and-3" kick pattern, claps layered onto the 2-and-4 backbeat snare, and the character tom doubled onto a second snare.
-  - Reached for consciously against a simplicity/minimalism preference — "anything that's just a wonderful foundation for other things to develop is really exciting to me." *(auto-captioning is ambiguous on whether the tom is chorus-exclusive or chorus-absent)*
+  - Reached for consciously against a simplicity/minimalism preference — "anything that's just a wonderful foundation for other things to develop is really exciting to me." *(auto-captioning is ambiguous on whether the tom is chorus-exclusive or chorus-absent)*.
   - → [[Layering and Stacking]], [[Kick Design]], [[Snare Design]], [[Finneas Drum Sampling Chain]] — Finneas (Mix with the Masters), [[Creative drum sampling with Finneas]]
 - **Section-staged drum sample reinforcement on a hit record: a bass drum sample runs the whole song, but every other reinforcement layer (snare, claps, tambourine) is chorus-only.**
-  - Tom Elmhirst, mixing Adele's "Rolling in the Deep," reviewing what's layered under the mic'd kit: a bass drum sample under the entire song
-  - a **snare sample only in the chorus** (the verse is a bare stomp with no snare hit to reinforce at all)
-  - An extra clap layer bounced up **specifically in the chorus**
+  - Tom Elmhirst, mixing Adele's "Rolling in the Deep," reviewing what's layered under the mic'd kit: a bass drum sample under the entire song.
+  - A **snare sample only in the chorus** (the verse is a bare stomp with no snare hit to reinforce at all).
+  - An extra clap layer bounced up **specifically in the chorus**.
   - And TWO tambourine layers, also chorus-only — a **dry/close** tambourine and a separate, **wider tambourine carrying its own effects** (reverb/width).
   - Everything else is one single mic'd kit — a small, deliberately section-specific set of reinforcement samples rather than a blanket drum-replacement pass.
   - Worth reaching for whenever a chorus needs more weight/size than the verse's kit alone provides: don't reinforce every hit type everywhere, only reinforce what the chorus actually needs, and only there.
   - → [[Layering and Stacking]], [[2 Drums Group|Drums Group]], [[Arrangement and Song Form]] — Mix with the Masters (Tom Elmhirst), [[Tom Elmhirst breaks down his mix of 'Rolling in the Deep' by Adele]]
 - **A live percussion part played on an actual glass beer bottle instead of the demo's triangle — suggested by the drummer himself.**
-  - "Every time you hear live drums on this record, it's Vincent Taeger playing. On the demo, we made this with a triangle. And when we played it to him, we asked him 'can you play the triangle part' — he listened to this part, and he told us: 'no, we're going to make it with a bottle.' So he asked for a beer to be served to him. So we gave him a beer, and once he drank it, he played it — so that's this part." A found-object percussion substitution volunteered by the player when a placeholder demo sound was close but not quite right
+  - "Every time you hear live drums on this record, it's Vincent Taeger playing. On the demo, we made this with a triangle. And when we played it to him, we asked him 'can you play the triangle part' — he listened to this part, and he told us: 'no, we're going to make it with a bottle.' So he asked for a beer to be served to him. So we gave him a beer, and once he drank it, he played it — so that's this part."
+  - A found-object percussion substitution volunteered by the player when a placeholder demo sound was close but not quite right
   - Worth trying an adjacent real-world object before auditioning more samples/synth patches.
   - → [[Sampling and Sound Selection]] — Justice x Kevin Parker (Mix with the Masters), [Behind the Track｜'Neverender' by Justice & Tame Impala](https://www.youtube.com/watch?v=emP9EWcqss4)
 - **An accidental, deliberately minimal drum recording — two mics (recalled as SM58s) on a bare hat/kick/snare setup in a vocal booth — kept as the foundation of a whole song specifically because it sounded "like some bedroom recording," not despite it.**
@@ -59,45 +60,45 @@ sample_library_linked: false
   - No specific mic distances or placement given.
   - → [[Arrangement and Song Form]], [[Vocal Comping and Takes]] — Mix with the Masters (Jack Antonoff), [Behind the Track｜'Modern Girl' by Bleachers](https://www.youtube.com/watch?v=5Y1PQt5imXo)
 - **Oliver's Power Tools pack two + a kit auto-captioned "Medicine Hyper Color" — two Splice kits picked specifically for "unique," 80s-pop-style drum character, over a generic trap/hip-hop bank, for a Weeknd-style synthwave/pop beat.**
-  - A third confirmed use of the "Oliver Power Tools" family on this vault (distinct from the already-logged "Vol. 3" disco-pop kit and the garage-focused "Power Tools" kit below)
+  - A third confirmed use of the "Oliver Power Tools" family on this vault (distinct from the already-logged "Vol. 3" disco-pop kit and the garage-focused "Power Tools" kit below).
   - Build: simple kick + snare (velocity varied by hand on individual hits) → hi-hat (shortened, pitched down, nudged off the kick — full recipe on [[Genre Drum Patterns]]/[[Pocket and Microtiming]]) → several small percussion layers, plus a further percussion layer pulled from the same Juno-emulation instrument carrying the melodic parts.
   - → [[Genre Drum Patterns]], [[Pocket and Microtiming]], [[Synthwave]] — loner, [how to make an 80's synthwave/pop beat for the weeknd.](https://www.youtube.com/watch?v=dWhh27UFWhY)
 - **Two percussion/texture layers for a bouncy/melodic Playboi Carti/Lil Keed-style sample flip: a "perk" one-shot from a drum-kit pack (high AND low cut, then heavy reverb, for pure texture) and an Analog Lab combined shaker + bowl sound, found by clicking through presets until one had "a really cool cool sound, a cool texture."**
   - Both layers are chosen for character rather than rhythmic weight — auditioned by ear rather than searched by name.
   - → [[EQ]], [[Reverb]], [[Plugin Wishlist]], [[Jetsonmade Bouncy Melodic Sample Chain]] — loner, [how jetsonmade makes bouncy/melodic beats for playboi carti & lil keed (from scratch)](https://www.youtube.com/watch?v=OQZbvASWIQE)
 - **Layers Volume One (loner's own kit) — official launch/product video, direct confirmation of contents: 151 vintage-effects/guitar-pedal-processed one-shots, 50 Analog Lab R&B presets, 50 MIDI chord progressions + counter-melodies (key-labeled), 10 flippable samples, 200+ sound drum kit, ~$50 bundle.**
-  - Full build demoed live: rim → layered snare → hats → percs → kick → a new subby 808 pattern kept alongside the sample's existing hard guitar bass
+  - Full build demoed live: rim → layered snare → hats → percs → kick → a new subby 808 pattern kept alongside the sample's existing hard guitar bass.
   - On the melodic side, a pad-under-lead-fills-gaps stack plus a key-matched vocal loop chopped to sit only in the gaps between chords.
   - → [[Sampling and Sound Selection]], [[Layering and Stacking]], [[Bass Design]], [[Genre Drum Patterns]], [[Plugin Wishlist]] — loner, [my step by step process for making crazy r&b beats from scratch (using the best r&b sound kit ever!)](https://www.youtube.com/watch?v=NPn4Jj8kA04)
 - **Kill September "Mercury 2" one-shot kit — the chord/melody source for an airy R&B-meets-garage beat, reused three times for three different tonal jobs.**
   - "Unstable Sign" (airy ambient chord one-shot, low-end EQ cut + medium reverb) for the main R&B chord voicings
-  - a second one-shot from the same kit for a "grittier and distorted" two-note counter-melody, deliberately contrasting the airy chord sound
-  - a third one-shot (also from the kit) for a simple panned-right melodic line pushed through a maxed-Wet delay.
+  - A second one-shot from the same kit for a "grittier and distorted" two-note counter-melody, deliberately contrasting the airy chord sound.
+  - A third one-shot (also from the kit) for a simple panned-right melodic line pushed through a maxed-Wet delay.
   - Same kit, three different characters pulled out of it rather than three separate sources.
   - → [[EQ Eight]], [[Reverb]], [[Delay]] — loner, [i combined r&b melodies with uk garage drums to make an insane beat (crazy bounce!?)](https://www.youtube.com/watch?v=I4-jcoCVdC0)
 - **Oliver's Power Tools kit (Splice) — recommended by name for "unique sounding" UK garage drums; also the source of a "super deep bass" one-shot used as the whole bass patch.**
-  - Explicit pack recommendation for garage-specific drum character (distinct from the earlier "Oliver Power Tools Vol. 3" disco-pop kick/hat use logged below)
+  - Explicit pack recommendation for garage-specific drum character (distinct from the earlier "Oliver Power Tools Vol. 3" disco-pop kick/hat use logged below).
   - The deep-bass one-shot from the same brand became a full bass patch after an OTT → MicroShift → EQ beef-up pass (see [[Bass Design]]).
   - A second, unnamed kit supplied the snare and some percussion for the same build.
   - → [[Bass Design]], [[Genre Drum Patterns]] — loner, [i combined r&b melodies with uk garage drums to make an insane beat (crazy bounce!?)](https://www.youtube.com/watch?v=I4-jcoCVdC0)
 - **Splice "Afrodancer" — a purpose-built afrobeat drum kit, reached for specifically because it's genre-matched, not a generic trap/hip-hop kit.**
-  - Layered with a groove-reinforcing drum loop ("that bounce is really nice") and a strong drum fill explicitly called the actual level-up move for the genre ("if you can find good drum fills... it's going to help take your afrobeats to a different level")
-  - a rim shot is layered into the percussion purely for texture, kept even though it wasn't audibly cutting through.
+  - Layered with a groove-reinforcing drum loop ("that bounce is really nice") and a strong drum fill explicitly called the actual level-up move for the genre ("if you can find good drum fills... it's going to help take your afrobeats to a different level").
+  - A rim shot is layered into the percussion purely for texture, kept even though it wasn't audibly cutting through.
   - → [[Rhythm and Groove]] — loner, [making a soulful afrobeats beat for rema & wizkid from scratch (use voice notes to start ideas!?)](https://www.youtube.com/watch?v=e-KvnLXHAy4)
 - **"Only Ones" perc kit — third confirmed use, a chopped perc loop (bandpass EQ + medium reverb) kept deliberately subtle, named directly as "the key to Frank Ocean's beats... they're all very simple, some of them are literally just one instrument and him singing over the top."**
   - → [[EQ]], [[Reverb]], [[Ambient Texture and Field Recording]], [[Frank Ocean Chill Ambient Chain]]
-  - — loner, [how to make chill ambient beats for frank ocean (sad/melodic chord technique)](https://www.youtube.com/watch?v=whI75NJcom8)
+  - *Source:* loner, [how to make chill ambient beats for frank ocean (sad/melodic chord technique)](https://www.youtube.com/watch?v=whI75NJcom8)
 - **"Only Ones — Balenciaga Volume 8" for a chopped percussion-loop underlay beneath a guitar-VST sample.**
   - A loop pulled from the pack, chopped so it doesn't hit continuously (rhythmic variation against the guitar layers above it), then filtered with a bandpass EQ to sit inside the mix and pushed through a slow auto-pan (see [[Modulation]], [[Plugin Wishlist]]) for side-to-side movement.
   - → [[EQ]], [[Modulation]] — loner, [i found the best acoustic guitar vst for making samples!? (hidden gem)](https://www.youtube.com/watch?v=bCrmhzATbiM)
-  - **Second confirmed use, this time for a hi-hat**
+  - **Second confirmed use, this time for a hi-hat**.
     - Same pack ("New Balenciaga Vol 8"), a different element (hi-hat rather than a perc loop), on a build that also uses a deliberately off-the-one kick pattern referencing Boi Wonder's kick on Jack Harlow's "Nail Tech" (song-specific reference, not a reusable rule).
     - → [[Ambient Texture and Field Recording]] — loner, [easy ambient sound design technique!? | making a melodic r&b synth beat for drake from scratch](https://www.youtube.com/watch?v=I5nYK1mCmW4)
 - **"Oliver Power Tools Vol. 3" (Splice) for a disco-poppy foundation — genre-matched kit choice named explicitly as the reason for reaching for it over a trap/hip-hop bank.**
   - Used for the entire drum foundation of a Post Malone-style pop beat: layered hi-hat patterns, a 4-step kick fill, plus a return trip later in the build to the kit's "80 snares" for a lighter secondary snare layer (hitting every few bars) and an added open hat.
   - → [[Rhythm and Groove]], [[Layering and Stacking]], [[2 Drums/1 Drums Kick Track|Drums Kick Track]] — loner, [making a billboard number 1 pop beat for post malone's next album from scratch!?](https://www.youtube.com/watch?v=WX_IB6K-xIo)
 - **Ludwig Oyster Black Pearl kit replica (Addictive Drums 2) for a 60s/70s psych-rock recreation**
-  - The Beatles' actual kit, sourced via a replica bank in Addictive Drums 2 (unowned, see [[Plugin Wishlist]])
+  - The Beatles' actual kit, sourced via a replica bank in Addictive Drums 2 (unowned, see [[Plugin Wishlist]]).
   - Pattern kept simple (snares normal, kicks spaced out) with individual notes randomly pushed back off-grid for a natural feel, finished with two EQ passes cutting highs and lows.
   - → [[Pocket and Microtiming]], [[Beatles Psych-Rock Sample Chain]] — loner, [these 1960's production secrets will change the way you make samples!?](https://www.youtube.com/watch?v=Ngz_fZraTP4)
 - **Percussion matched to a sample's actual audible instruments (bongos, tambourine, a very light rim shot) rather than a generic kit, plus a kick borrowed from a companion track's outro.**
@@ -110,13 +111,17 @@ sample_library_linked: false
   - After reversing/time-stretching/half-timing a chord chop and EQing off its highs, the beat needs deliberate low-end and rhythmic contrast: hard, punchy kicks on a simple spaced-out pattern restore the low end, and alternating every other snare hit with an ambient percussion sound (snare, perc, snare, perc…) breaks up the repetition without a second snare sample.
   - → [[Kick Design]], [[Snare Design]] — loner, [these sampling secrets will instantly elevate your beats!?](https://www.youtube.com/watch?v=_97dAWKhLv0)
 - **Southside's drum signature: snare + clap layered as one hit, reverb specifically on the hi-hats, rolls placed to complement the rest of the kit, and a distorted 808.**
-  - Reverse-engineered across two Future samples (*Percocet and Stripper Joint*, *Looking Exotic*): snare+clap layered together (standard trap composite), hi-hat reverb as a recurring Southside move (named example: *Married to the Game*), hi-hat rolls arranged deliberately around the other drum hits rather than dropped in generically, and a closing "Spinz 808" (unresolved name, cross-confirmed from a separate loner *Rodeo* breakdown) run with distortion "to make it sound a little bit different."
+  - Reverse-engineered across two Future samples (*Percocet and Stripper Joint*, *Looking Exotic*):
+    - Snare + clap layered together (the standard trap composite).
+    - Hi-hat reverb as a recurring Southside move (named example: *Married to the Game*).
+    - Hi-hat rolls arranged deliberately around the other drum hits rather than dropped in generically.
+    - A closing "Spinz 808" (unresolved name, cross-confirmed from a separate loner *Rodeo* breakdown), run with distortion "to make it sound a little bit different."
   - → [[2 Drums Hats Group]], [[Reverb]], [[Saturation and Distortion]], [[Rhythm and Groove]], [[Plugin Wishlist]] — loner, [the secret samplemaker behind Southside's best beats!?](https://www.youtube.com/watch?v=WLOHe9CJChY)
 - **The West Coast "Mustard bounce" kit, built in a specific order: snap + cowbell + rim (verse) → tom for transitions → hi-hat + clap layered in for the hook → spaced kick → deep synth bass or 808.**
   - Full build order (plus a doubled-hat-rate darker/uptempo variant and a stripped-way-down pop-hit variant) on [[Genre Drum Patterns]].
   - → [[Genre Drum Patterns]], [[Rap Subgenres]] — loner, [the secrets behind DJ Mustard's ICONIC beats!?](https://www.youtube.com/watch?v=bID1-whdYB0)
 - **Gritty synth-key main sound + two derived leads (clean/distorted), then chopped for call-and-response**
-  - a single recorded synth patch split into differently-processed layers rather than multiple different patches, built for a hard/dark/synthy Drake-adjacent beat.
+  - A single recorded synth patch split into differently-processed layers rather than multiple different patches, built for a hard/dark/synthy Drake-adjacent beat.
   - → [[Layering and Stacking]], [[Genre Drum Patterns]] — loner, [these '100 GIGS' production tricks are INSANE!?](https://www.youtube.com/watch?v=IF0K7RVi_rk)
 - **A velocity-sensitive multi-sampled kit for "play light, then push it hard" — Mk.gee's own drum-sound philosophy.**
   - Play/program hits softly for a genuinely different TONE (not just quieter), then boost level afterward for the punch — impossible on a static one-shot kit, whose tone doesn't change with velocity.
@@ -124,21 +129,21 @@ sample_library_linked: false
   - Group the whole kit to one bus and compress + saturate together.
   - → [[Kontakt 7]], [[Saturation and Distortion]] — loner, [the secrets behind Mk.gee's HYPNOTIC production!?](https://www.youtube.com/watch?v=969p5Q4JSZU)
 - **A free modular drum-machine VST, used for its TONAL (pitched) sounds rather than its noise/percussive ones**
-  - a glitchy-but-still-vintage character (Mk.gee's "New Low" as the reference) built by leaning on a modular drum machine's tuned drum sounds specifically, not the harsher noise patches.
-  - — loner, [the secrets behind Mk.gee's HYPNOTIC production!?](https://www.youtube.com/watch?v=969p5Q4JSZU)
+  - A glitchy-but-still-vintage character (Mk.gee's "New Low" as the reference) built by leaning on a modular drum machine's tuned drum sounds specifically, not the harsher noise patches.
+  - *Source:* loner, [the secrets behind Mk.gee's HYPNOTIC production!?](https://www.youtube.com/watch?v=969p5Q4JSZU)
 - **Craft, don't dig** — if a hit is close, saturate + pitch it into what you hear instead of searching packs forever — Lophiile, [drum mixing short](https://www.youtube.com/shorts/d4LB06VC1G8)
 - **Lophiile's pack shortlist**
-  - Maxwell pack kicks (his always-default: "it doesn't matter that much and I hate looking for kicks"), Monty Booker pack snares/hats, Boi-1da pack, Fred's pack (sticks/jingle-bell percussion, "I use it over and over"), "blap kit" vocal grunts as ear candy, **Pro Tools stock loops** ("don't sleep on them")
-  - — Lophiile, [All About Basslines stream](https://www.youtube.com/watch?v=Tnruvmw_OWc) & [Maria Isabel breakdown](https://www.youtube.com/watch?v=RXrF27xqogg)
+  - Maxwell pack kicks (his always-default: "it doesn't matter that much and I hate looking for kicks"), Monty Booker pack snares/hats, Boi-1da pack, Fred's pack (sticks/jingle-bell percussion, "I use it over and over"), "blap kit" vocal grunts as ear candy, **Pro Tools stock loops** ("don't sleep on them").
+  - *Source:* Lophiile, [All About Basslines stream](https://www.youtube.com/watch?v=Tnruvmw_OWc) & [Maria Isabel breakdown](https://www.youtube.com/watch?v=RXrF27xqogg)
 - **UVI Falcon "Beat Box Anthology" for retro drum-machine sounds** — the budget path to SP-1200/LinnDrum/Mini Pops character ([[Vintage Gear Index]] covers the originals) — Dahi, [SZA "Used" breakdown](https://youtu.be/SPyDimvPNb0)
 - **Budget dynamics as first-choice kit mics** — Telefunken M80 (snare) / M82 (kick), ~$200 each, beat his $6k vintage options: "my favorite kick mic by far." Pick by result, not price — Kenny Beats, [Drum Recording Process 2023](https://youtu.be/HTbdB6rWHNI)
 ### Kick
 - **A blown-out, Fruity-Loops-style distorted hip-hop kick character, built as a dedicated parallel aux rather than an insert — subtle for a "seductive" record, but explicitly pushable to full aggression for harder hip-hop.**
-  - Jaycen Joshua's "Transformer 2" aux: [[Decapitator]] (Style E, Chandler-style character) → an SSL-style "Cross-Eyed" comp (Attack 30, Release 1, Ratio 2:1)
+  - Jaycen Joshua's "Transformer 2" aux: [[Decapitator]] (Style E, Chandler-style character) → an SSL-style "Cross-Eyed" comp (Attack 30, Release 1, Ratio 2:1).
   - "my attempt of emulating Fruity Loops and the distortion of Fruity Loops that that kick has... you can get real aggressive with it like most hip-hop tracks that are done on Fruity Loops and go really, really, really aggressive." Full aux system on [[3 Drums Bus]].
   - → [[Decapitator]], [[Kick Design]], [[Parallel Processing]], [[TRANSIENT Slot]] — Mix with the Masters (Jaycen Joshua), [[Jaycen Joshua on creative drum mixing]]
 - **A dull, "cardboard"-sounding raw bass drum fixed with a single layered sample — plain reinforcement rather than heavier processing.**
-  - Mixing Squeeze's "The Knowledge," Bob Clearmountain A/B's the original live bass drum ("a bit dull, it sort of sounds like cardboard") against the same take with a sample layered in
+  - Mixing Squeeze's "The Knowledge," Bob Clearmountain A/B's the original live bass drum ("a bit dull, it sort of sounds like cardboard") against the same take with a sample layered in.
   - "it just adds a bit of punch to it... a little point to the bass which is nice." No EQ/compression chain shown, just the added layer.
   - → [[Kick Design]], [[Layering and Stacking]] — Mix with the Masters (Bob Clearmountain), [[Bob Clearmountain's mixing techniques]]
 - **A physical second kick drum — a 28" marching band bass drum — set up in front of the main kit kick and damped with blankets, purely for character/vibe.**
@@ -151,7 +156,7 @@ sample_library_linked: false
   - Recreating a vintage beat's drums, the kick layer was built from two separate kick samples stacked rather than a single sample, alongside a percussion loop + two hats + a snare for the rest of the kit.
   - → [[Layering and Stacking]], [[Kick Design]] — loner, [how Kanye West changed sampling FOREVER!?](https://www.youtube.com/watch?v=AwtJV33IWPA)
 - **A whole acoustic drum kit imported and mapped across the keyboard, for a playable-not-programmed feel**
-  - a self-built acoustic drum loop "can often sound unrealistic," so import a full acoustic kit sample folder into a multisample instrument (drag-folder-in mapping works in owned [[Sampler]]/[[Simpler]]/Drum Rack too) and play it live rather than hand-placing one-shots
+  - A self-built acoustic drum loop "can often sound unrealistic," so import a full acoustic kit sample folder into a multisample instrument (drag-folder-in mapping works in owned [[Sampler]]/[[Simpler]]/Drum Rack too) and play it live rather than hand-placing one-shots.
   - Then chop the resulting loop on its transients and re-trigger the chops for a tighter bounce (the MPC move) — Travis Scott's *Hell of a Night* / *Utopia* intro acoustic-drum sound.
   - → [[Sampling and Sound Selection]], [[Sampler]] — loner, [Travis Scott's 'OWL PHARAOH' techniques are CRAZY!?](https://www.youtube.com/watch?v=16Uuczs3wKw)
 - **Two-part layered drum programming: a sample-drum layer for the core hits + a separate "realistic" kit layer for hats/fills**
@@ -174,7 +179,7 @@ sample_library_linked: false
   - Drums are all pulled from loner's own "Essentials" sample pack.
   - → [[Genre Drum Patterns]], [[Bass Design]], [[2000s R&B Piano Sample Chain]] — loner, [how to make a 2000's r&b sample & flip it into a beat for tory lanez/bryson tiller](https://www.youtube.com/watch?v=sPqBmZLaDM4)
 - **A "classic Wheezy" clap, placed off its usual backbeat spot for a different bounce**
-  - Reached for a Wheezy-style clap specifically, then deliberately moved it off the normal clap position rather than leaving it on the expected beat, changing the groove's bounce
+  - Reached for a Wheezy-style clap specifically, then deliberately moved it off the normal clap position rather than leaving it on the expected beat, changing the groove's bounce.
   - Drums were built hats-first for the main bounce, then kick, with percs added just before the final kick.
   - → [[Rhythm and Groove]] — loner, [do you need pedals to make industry level melodies!?](https://www.youtube.com/watch?v=H-3SmPmGJOg)
 - **A second kick sample, pitched way up, repurposed as the snare**
@@ -213,19 +218,19 @@ sample_library_linked: false
   - Toms don't have to come from a dedicated tom sample; any found/odd sound with the right transient can be filtered and automated into usable tom character.
   - → [[Neo-Soul - Lo-fi]] (Chill-Hop section) — Max Konyi, [How I Make Chill-Hop in Studio One](https://www.youtube.com/watch?v=C9hcFfEOLhI)
 - **Ride Maker: turn a hi-hat sample into ride-cymbal-like character, now rebuilt from pure stock plugins**
-  - a Dank Sauces Rack Pack rack that reshapes a hi-hat into a ride-like sound; a free-download version existed earlier and this Rack Pack version rebuilds the same idea using only stock Ableton devices.
+  - A Dank Sauces Rack Pack rack that reshapes a hi-hat into a ride-like sound; a free-download version existed earlier and this Rack Pack version rebuilds the same idea using only stock Ableton devices.
   - → [[Plugin Wishlist]] — dnksaus, [Dank Sauces Rack Pack - Demoing Every Rack!](https://www.youtube.com/watch?v=xuKc_a6xxjk)
 - **Korg Mini Pops** — delicate cowbell/ride/cabasa (Howard's favourite); **Dilla-pack chops** + a 909 hi-hat → [[Sampling and Sound Selection]] — Disclosure, [Help Me Lose My Mind](https://youtu.be/FPgLRkgKoMU)
 - **Bit-crushed swung hats** for swing; **top-loops** (shakers/tambourines) over full loops → [[Sampling and Sound Selection]] — Disclosure, [You've Got To Let Go](https://youtu.be/1iRPvK1gaOI)
 - **Monotron / Monotribe** for LFO/dub-siren risers and buildups; **four tambourines** layered — Disclosure, [Looking For Love](https://youtu.be/NlJt0pCptGk) / [Deeper](https://youtu.be/SM0FZ58ckVw)
 - **909 hats programmed with *no loop**
-  - * — every note a different length, velocity = volume, notes overlapping the bar so it sounds live/jammed (Battery); + **varispeed tambourines** (record the same tambourine at different speeds so they lock when pitched together)
+  - * — every note a different length, velocity = volume, notes overlapping the bar so it sounds live/jammed (Battery); + **varispeed tambourines** (record the same tambourine at different speeds so they lock when pitched together).
   - → [[Sampling and Sound Selection]] — Disclosure, [Never Enough](https://youtu.be/lGopQwQo9Ag)
 - **Break-first drums** — build the whole track on a chopped breakbeat (Overdrive → Transient Master → EQ → limiter), automating transient *sustain* for builds → [[Kick Design]] / [[Sampling and Sound Selection]] — Disclosure, [Never Enough](https://youtu.be/lGopQwQo9Ag)
 
 ## 🔊 Bass ([[BASS Slot]] / [[SUB Slot]])
 - **A Splice one-shot ("Dip Bass") kept as a recurring go-to specifically for a transient that "punches through" alongside the kick.**
-  - Myles Smith / Peter Fenn reuse the same one-shot bass across multiple songs on the same album, chosen for how its attack sits against their specific kick sound rather than for tone alone
+  - Myles Smith / Peter Fenn reuse the same one-shot bass across multiple songs on the same album, chosen for how its attack sits against their specific kick sound rather than for tone alone.
   - Paired live with a sustained sidechain-pulsed sub (see [[Sidechaining]]) for a two-bass system (transient one-shot for punch, sustained sub for movement).
   - → [[Layering and Stacking]] — Myles Smith / Peter Fenn (Tape Notes), [[TN 184 Myles Smith & Peter Fenn - Full Video Episode]]
 - **"Nasty and gritty" bass tone: a clean DI blended in parallel with a heavily-distorted amp-sim layer run from a personal saved preset, added as a creative remix upgrade over the original mix of the same song.**
@@ -238,7 +243,7 @@ sample_library_linked: false
   - → [[Plugin Wishlist]], [[Saturation and Distortion]], [[1 Electric Bass DI Track|Electric Bass DI Track]], [[Dua Lipa Vocal Chain]] — Mix with the Masters (Josh Gudwin), [[Mixing Dua Lipa's vocals with Josh Gudwin]]
 - **A great bass sound is revealed by mic placement, not manufactured by it — "if you have a good bass player and he's got a good sound, you should get a great bass sound."**
   - Al Schmitt's upright-bass setup: two Neumann M149s, one at the f-hole (body/resonance) and one near the plucking hand (attack/pluck detail), cardioid, 6–8 inches off (pulled back further for bowed passages), into a Neve preamp then a tube compressor tapped for only ~1 dB — color, not control.
-  - Boominess diagnosed as almost always a player/instrument issue, not a mic-placement one: "most good bass players get a good tight sound." Isolation scales with the ensemble
+  - Boominess diagnosed as almost always a player/instrument issue, not a mic-placement one: "most good bass players get a good tight sound." Isolation scales with the ensemble.
   - Tight in the room with gobos for a jazz trio, a full-size iso booth for a big band, letting the tone "expand."
   - → [[Bass Tone Chain Priority]], [[1 Electric Bass DI Track]], [[UAD Neve 1073]], [[UAD Teletronix LA-2A]] — Al Schmitt (Mix with the Masters), [[Recording techniques with Al Schmitt]]
 - **808 Studio (and its sequel, 808 Studio 2) — a deep parametric 808-synthesis plugin, chosen over the more common "find an 808 sample, pitch it on the keyboard" route specifically for its per-envelope tweakability.**
@@ -246,7 +251,10 @@ sample_library_linked: false
   - Closest owned lanes for building an 808 from scratch are [[Operator]] (sine + pitch-envelope) or [[Ramzoid 808 Cooker]] (tuning/saturating an existing 808 sample rather than synthesizing one).
   - → [[Roland TR-808]], [[Bass Design]], [[Plugin Wishlist]], [[Finneas Drum Sampling Chain]] — Finneas (Mix with the Masters), [[Creative drum sampling with Finneas]]
 - **A Moog run through [[RBass]] for a "perfectly beautiful sub," layered against a deliberately mangled bass part and a "completely deranged" arp for contrast.**
-  - Jack Antonoff's 'Modern Girl' (Bleachers): "my one tool to really lift things is my sub, which is a Moog with an RBass on it... a totally f***ed up bass, mixed with a perfectly beautiful sub, mixed with a completely deranged arp — put the three together and you get a really interesting quality." The clean/controlled RBass'd sub is the anchor; the interest comes from pairing it against two much wilder companion layers. *(qualitative — no specific RBass settings given)* → [[RBass]], [[Bass Design]], [[Layering and Stacking]] — Mix with the Masters (Jack Antonoff), [Behind the Track｜'Modern Girl' by Bleachers](https://www.youtube.com/watch?v=5Y1PQt5imXo)
+  - Jack Antonoff's 'Modern Girl' (Bleachers): "my one tool to really lift things is my sub, which is a Moog with an RBass on it... a totally f***ed up bass, mixed with a perfectly beautiful sub, mixed with a completely deranged arp — put the three together and you get a really interesting quality."
+  - The clean, controlled RBass'd sub is the anchor; the interest comes from pairing it against two much wilder companion layers.
+  - *(Qualitative; no specific RBass settings given.)*
+  - → [[RBass]], [[Bass Design]], [[Layering and Stacking]]; Mix with the Masters (Jack Antonoff), [Behind the Track｜'Modern Girl' by Bleachers](https://www.youtube.com/watch?v=5Y1PQt5imXo)
 - **A frequently-reused stab-bass preset (auto-captioned "knits her base"/"knitter bass," exact plugin/vendor unconfirmed), release brought down for a short, stabby character rather than sustained.**
   - One of two bass-adjacent elements in the same build — the OTHER is a felt-not-heard sub-fill layer added under the mallet lead purely to fill low/low-mid frequencies (see [[Layering and Stacking]]).
   - No separate kick or 808 needed elsewhere in the beat since the sample's own embedded bass has enough front-end attack (see [[Bass Design]]).
@@ -257,7 +265,7 @@ sample_library_linked: false
   - → [[Kontakt 7]], [[Guitar Rig 7 FX]], [[Soulful Sample Stacking Chain]] — loner, [use this easy technique to take your samples to the next level!? (making a soulful sample)](https://www.youtube.com/watch?v=vN0fgGDxp6E)
 - **An envelope filter for a "wow wow," talking-voice bass character, plus layering multiple simultaneous bass tracks with distinct effect chains instead of one shared tone.**
   - Thundercat's tone-shapeshifting approach (BassBuzz artist study): an envelope filter is named directly as the source of the "wow wow" sound behind "It Is What It Is" — a talking-voice character tied to the same vocal-thinking theme as his sing-first bassline-writing habit (see [[Bassline Writing]]).
-  - Separately, effects also let him stack multiple bass tracks in one song (reportedly 4+ on "Oh Sheit It's X," Apocalypse album) without them clashing — normally a mud risk, avoided here because each layer gets its own distinct effect treatment rather than sharing one tone
+  - Separately, effects also let him stack multiple bass tracks in one song (reportedly 4+ on "Oh Sheit It's X," Apocalypse album) without them clashing — normally a mud risk, avoided here because each layer gets its own distinct effect treatment rather than sharing one tone.
   - BassBuzz demonstrates the failure mode directly by recreating the passage with all four layers on the same plain tone, and it collapses into mud.
   - Named budget starting gear for exploring bass effects: a Boss ME-50B multi-effects unit, old Zoom multi-units (a BassBuzz-forum favorite), or free DAW effects plugins.
   - Full tone-chain framing → [[Bass Tone Chain Priority]] (Link 7 — Pedals).
@@ -272,13 +280,13 @@ sample_library_linked: false
   - On a from-scratch jazzy R&B sample (PARTYNEXTDOOR "Joy"-inspired): no compressor, no EQ, just the pre-amp — later Melodyned in a separate flip demo to extract its bass notes (B♭–C–B♭–C–A♭) and write a new bass part against the sample pitched up 2–3 semitones.
   - → [[Kontakt 7]], [[UAD Century Tube Channel Strip]], [[Bass Design]], [[Sampling and Sound Selection]] — loner, [how to make moody vintage r&b samples for partynextdoor (sounds like a real jazz sample)](https://www.youtube.com/watch?v=wD4RzEKo7vU)
 - **Oliver's Power Tools "super deep bass" one-shot — the entire bass patch for a UK garage beat, root-following line plus a 3-device beef-up.**
-  - No synthesis, no layering: one deep-bass one-shot, a simple line following the chord roots, then [[OTT]] (multiband Depth/low-boost/high-cut) → [[MicroShift]] (chorus thickening)
+  - No synthesis, no layering: one deep-bass one-shot, a simple line following the chord roots, then [[OTT]] (multiband Depth/low-boost/high-cut) → [[MicroShift]] (chorus thickening).
   - → [[EQ Eight]] (30 Hz cut). Full recipe on [[Bass Design]]; drum-kit source note on [[Sound Selection Guide]] (Drums, above). → [[Bass Design]], [[OTT]], [[MicroShift]], [[EQ Eight]] — loner, [i combined r&b melodies with uk garage drums to make an insane beat (crazy bounce!?)](https://www.youtube.com/watch?v=I4-jcoCVdC0)
 - **Kontakt Scarbee Rickenbacker ("scary rickenbacker" auto-captioned), written by literally following the chord progression's root notes plus added licks, then pitch-shifted DOWN as a whole after tracking too high — third confirmed use of this library on this vault, see [[Kontakt 7]].**
   - Paired with an AmpliTube amp preset layered on top of the DI for color.
   - → [[Kontakt 7]], [[Bassline Writing]], [[1 Digital Bass Track]], [[Plugin Wishlist]] — loner, [making a soulful afrobeats beat for rema & wizkid from scratch (use voice notes to start ideas!?)](https://www.youtube.com/watch?v=e-KvnLXHAy4)
 - **Two-part bass system: a Layers Volume 2 plucked bass filling only the GAPS between chords, plus a finger-picked "Moto Bass" (MODO Bass, already tracked from a Höfner recreation) carrying the actual line.**
-  - Building a Post Malone-style pop beat: the plucked bass never doubles the main part, it fills the space between chord hits specifically
+  - Building a Post Malone-style pop beat: the plucked bass never doubles the main part, it fills the space between chord hits specifically.
   - The finger-style patch does all the actual bassline work, with a six-semitone-down pitch run added purely as an ending flourish, pushed through light Decapitator drive + EQ to make it stand out.
   - → [[Bass Design]], [[Layering and Stacking]], [[Plugin Wishlist]], [[4 Bass/1 Digital Bass Track|Digital Bass Track]] — loner, [making a billboard number 1 pop beat for post malone's next album from scratch!?](https://www.youtube.com/watch?v=WX_IB6K-xIo)
 - **"Bass Bass" preset, from the Prophet model inside Arturia Analog Lab, introduced only at a late arrangement switch-up alongside a vocal-chop change**
@@ -303,7 +311,7 @@ sample_library_linked: false
   - Added alongside a Rhodes/Roads lick and a vintage percussion loop to fill out a "Parking Lot"-style horn/vocal sample flip once the AI-converted lead melody (guitar→sax) was in place.
   - → [[Bassline Writing]], [[Layering and Stacking]] — loner, [the secrets behind DJ Mustard's ICONIC beats!?](https://www.youtube.com/watch?v=bID1-whdYB0)
 - **Layers Legacy acoustic bass one-shot, written with runs/glides as a melodic part, not just a root line**
-  - a 70s-soul-flavored acoustic bass one-shot used to seed the soul-chop layer, with deliberate passing notes/runs/glides added on top of the plain root pattern
+  - A 70s-soul-flavored acoustic bass one-shot used to seed the soul-chop layer, with deliberate passing notes/runs/glides added on top of the plain root pattern.
   - Called out because in 70s soul the bassline itself frequently doubled as a melody.
   - → [[Bassline Writing]], [[Sampling and Sound Selection]] — loner, [how Kanye West changed sampling FOREVER!?](https://www.youtube.com/watch?v=AwtJV33IWPA)
 - **Dark synth-bass one-shot, reused from a different reference-track patch**
@@ -311,27 +319,27 @@ sample_library_linked: false
   - Synth heard as "Eternal synth" in the auto-captions — not confidently identified; closest owned dark-synth-bass territory is [[Serum 2]] or [[DUNE 3]].
   - → [[Bass Design]] — loner, [these '100 GIGS' production tricks are INSANE!?](https://www.youtube.com/watch?v=IF0K7RVi_rk)
 - **70s-style bass tone: period-correct instrument through an analog mixer's channel drive, EQ'd to the mix rather than a fixed curve**
-  - a violin/hollow-body bass (his own — same instrument family as the owned [[Hofner B-Bass H-Series]]) run through a driven mixer channel
+  - A violin/hollow-body bass (his own — same instrument family as the owned [[Hofner B-Bass H-Series]]) run through a driven mixer channel.
   - Overdriving the channel strip doubles as both saturation and light dynamics control, and the mixer's own fuzz was rated above every dedicated fuzz pedal tried on bass.
   - → [[Saturation and Distortion]] — Zach Scholz, [How To Record 70's Style Bass Tones](https://www.youtube.com/watch?v=c4EPtO-Jgj0)
 - **Tune the reinforcement, not just the patch**
   - Dual/triple Saturators plus Corpus, each tuned to the bass note's own fundamental, for a "thick bass" built from tuned resonance rather than broadband drive → [[Bass Design]]
-  - — dnksaus, [Tighten Your Sub Bass with CORPUS (Not Clickbait) \[I Swear\]](https://www.youtube.com/watch?v=260MHJtu0pc)
+  - *Source:* dnksaus, [Tighten Your Sub Bass with CORPUS (Not Clickbait) \[I Swear\]](https://www.youtube.com/watch?v=260MHJtu0pc)
 - **NI Scarbee Rickenbacker Pure Neck DI** — "one of the best bass VSTs" (in [[Kontakt 7]]); NI Motown bass the alternate; chain: [[Saturator]] "A Bit Warmer" → comp → Ampeg-style amp — Lophiile, [All About Basslines stream](https://www.youtube.com/watch?v=Tnruvmw_OWc)
-  - **Second confirmed use, same instrument ("Scarby Rickenbacker" in auto-captions):**
-    - a walk-down fill and a short connective phrase, credited directly as what sells the part as "realistic" (not the tone alone)
-    - Tracked in a deliberately HIGHER-than-usual octave, then pitched down afterward
+  - **Second confirmed use, same instrument ("Scarby Rickenbacker" in auto-captions):**.
+    - A walk-down fill and a short connective phrase, credited directly as what sells the part as "realistic" (not the tone alone).
+    - Tracked in a deliberately HIGHER-than-usual octave, then pitched down afterward.
     - The register move itself, not just the final pitch, is what shapes the texture ("when I have things high up I love the textures of it... then when I pitch it down it sounds even better").
     - → [[Bassline Writing]], [[Bass Design]], [[Pitch and Formant]], [[Future-Style Vintage Sample Chain]] — loner, [this is how frank dukes & cubeatz make vintage samples in 2022!?](https://www.youtube.com/watch?v=Nak-TAIPQ-c)
 - **No fixed formula for bass sound *type* — audition across categories, not just patches within one instrument**
-  - Try an 808/bassline-style hit, a short punchy bass, a long subby synth bass, and a real bass against each other before committing
+  - Try an 808/bassline-style hit, a short punchy bass, a long subby synth bass, and a real bass against each other before committing.
   - Expect several misses ("I often don't get the sound exactly right") before one feels right.
   - → [[Bass Design]], [[Bassline Writing]] — Lophiile (Sol State), [New 8 Step Method for GRAMMY-LEVEL Bass Lines](https://www.youtube.com/watch?v=oYZecKE8a4U)
 - **Click + sub two-layer bass** — a "classy clicking" bass patch (his Drake "How About Now" tone) over a dedicated sub layer; click reads on phones, sub owns the [[SUB Slot]] — Lophiile, [Paradise breakdown](https://www.youtube.com/watch?v=L968H6x2sBY)
 - **Acoustic guitar → [[Little AlterBoy]] −12 st + distortion** — the lophiile "No Bus" woozy bass texture — [Alina Baraz breakdown](https://www.youtube.com/watch?v=mdfdbKBmY_A)
 - **James Jamerson's Motown bass tone: Fender Precision Bass (P-bass), flatwound strings, high action, plucked with one finger.**
   - Named directly as the gear/technique recipe behind Jamerson's Funk Brothers-era Motown basslines before a from-scratch writing demo — pairs with the vault's other flatwound-bass entry below (same string choice, different player/genre).
-  - Full technique context (root-fifth-octave + chromatic approach + syncopation)
+  - Full technique context (root-fifth-octave + chromatic approach + syncopation).
   - → [[Jamerson's Root-Fifth-Octave Exercise]]. → [[Bassline Writing]] — BassBuzz, [[Jamerson's Stupidly Simple Exercise (for Killer Bass Lines)]]
 - **Flatwound bass, dry** — old-school tone with pocket, no processing needed ([[Hofner B-Bass H-Series]] with flats) — Dahi, [SZA "Used" breakdown](https://youtu.be/SPyDimvPNb0)
 - **Repro-1 (u-he)** — best front-end *attack* on a soft-synth bass (moog VSTs miss the first transient); preset "CK late" — Disclosure, [Waterfall](https://youtu.be/sL5CG444qwQ) / [Deeper](https://youtu.be/SM0FZ58ckVw)
@@ -356,21 +364,21 @@ sample_library_linked: false
   - → [[EQ]] — Mix with the Masters (Tom Lord-Alge), [[Bass and Guitar sound with Tom Lord-Alge]]
 - **An ambiguous guitar/synth-hybrid source judged good enough that its exact identity didn't matter — a mix-engineer's-eye endorsement of a producer's already-committed sound choice.**
   - "Is that a guitar or is that a synth thing? Synth guitar. Either way, it sounds pretty rad." Left with only light compression control and an inactive EQ stage
-  - a case where a distinctive, well-chosen source needs almost nothing done to it on the mix side.
+  - A case where a distinctive, well-chosen source needs almost nothing done to it on the mix side.
   - → [[1 Electric Guitar DI Track]], [[Dua Lipa Vocal Chain]] — Mix with the Masters (Josh Gudwin), [[Mixing Dua Lipa's vocals with Josh Gudwin]]
 - **A pickle (later a light bulb) wired into the speaker-output stage of the amp rig, for a feedback/solo tone no plugin recreates.**
   - Sylvia Massy tracking guitar overdubs: guitar → splitter → bass amp used as preamp → power amp → the power amp's speaker output run through a pair of dill pickles (sodium content = conductive, and a strong-enough signal can make them glow like household AC does) → power soak (load box, keeps the actual return speaker's volume controlled while full energy drives the pickles) → isolated return speaker.
   - Lower frequencies and a sustained held note worked best; a bass tuned near a low B (~60 Hz, matching AC mains frequency) was tried specifically to chase the light-up effect.
-  - The light-bulb variant (same signal position) got a full guitar solo recorded and doubled through it — "a nice distortion... pretty freaking awesome sound." No owned equivalent rig
+  - The light-bulb variant (same signal position) got a full guitar solo recorded and doubled through it — "a nice distortion... pretty freaking awesome sound." No owned equivalent rig.
   - The reusable idea is treating the power-amp-to-speaker leg as an insertable point for any conductive found object.
   - Full chain + reasoning: [[Saturation and Distortion]].
   - → [[TEXTURE Slot]], [[Saturation and Distortion]] — Mix with the Masters (Sylvia Massy), [[Recording guitar through a pickle with Sylvia Massy]]
 - **Panned-hard 12-string acoustics as a whole-album "sparkle" touchpoint, reserved for the stereo edges rather than the harmonic center.**
-  - Building Lana Del Rey's "The Greatest," Jack Antonoff: "a lot of it lived with 12 strings... panned hard, 12-strings just for this album... they just sort of lived on the outsides and just made everything sparkle." A texture/width decision applied consistently across an entire record, not a one-song choice
+  - Building Lana Del Rey's "The Greatest," Jack Antonoff: "a lot of it lived with 12 strings... panned hard, 12-strings just for this album... they just sort of lived on the outsides and just made everything sparkle." A texture/width decision applied consistently across an entire record, not a one-song choice.
   - 6-string acoustics were layered in afterward for a deliberately "sloppy Jeff Lynne wall of sound" density.
   - → [[Stereo Field]], [[AIR Slot]], [[Layering and Stacking]], [[Arrangement and Song Form]] — Mix with the Masters (Jack Antonoff), [[How Jack Antonoff creates songs from small ideas]]
 - **Electric sitar through a Space Echo, reached for purely because it sounds "special and odd" — became the song's production backbone despite not being harmonically necessary.**
-  - Same build: "I had this electric sitar going through a Space Echo... that just kind of made it a little special and odd. That kind of became the backbone." No owned hardware Space Echo
+  - Same build: "I had this electric sitar going through a Space Echo... that just kind of made it a little special and odd. That kind of became the backbone." No owned hardware Space Echo.
   - Closest owned tape-echo lane is [[EchoBoy]].
   - → [[Vintage Gear Worklist]], [[EchoBoy]] — Mix with the Masters (Jack Antonoff), [[How Jack Antonoff creates songs from small ideas]]
 - **A "wire guitar" Splice sample, named as loner's favorite single element of the whole video — searched by that exact term, auditioned until a melody fit, then dropped in and reshaped.**
@@ -413,18 +421,18 @@ sample_library_linked: false
   - Processing kept deliberately simple (single AmpliTube stage on both bass and guitar) because 70s studios "didn't have such a wide range of equipment" and mostly just ran things through amps.
   - → [[Layering and Stacking]], [[Bassline Writing]], [[Saturation and Distortion]], [[Plugin Wishlist]] — loner, [these 1970's soul secrets will change how you make melodies!?](https://www.youtube.com/watch?v=oRLzsshf6yg)
 - **A guitar sample chord-progression flip: write blind, match the chords via a website, record real guitar, then run a 6-stage color chain.**
-  - Recreating Dez Wright's *Numbers* (A Boogie): click in a chord progression on a placeholder sound, identify the chords, look them up on a chord/tab website (unnamed in the source), then record a real guitar (a C minor / G minor voicing) playing those chords
+  - Recreating Dez Wright's *Numbers* (A Boogie): click in a chord progression on a placeholder sound, identify the chords, look them up on a chord/tab website (unnamed in the source), then record a real guitar (a C minor / G minor voicing) playing those chords.
   - "the biggest cheat code for making guitar samples." Processing: preamp → amp → cassette (tape saturation) → flanger → spring reverb → EQ, with a perc loop + texture layered underneath for ambience.
   - Full recipe: [[Dez Wright Guitar Sample Chain]].
   - Owned chain: [[UAD Century Tube Channel Strip]]
   - → [[Morgan Amps Suite]] → [[Cassette]] → [[Phaser-Flanger]] → [[Ghz DC19 3]] → [[EQ Eight]]. → [[Sampling and Sound Selection]] — loner, [dez wright's synth secrets will elevate your melodies!?](https://www.youtube.com/watch?v=_8vOz54DTiY)
 - **Two unequal guitar layers for one sample: dry + low-octave + minimal processing (amp + EQ only) for foundation, vs. bright + preamp → amp → spring reverb → EQ for high-end contrast.**
-  - Jake One's *Percocet and Stripper Joint* (Future) guitar accents: the low guitar stays deliberately dry so it reads live against the more heavily processed Rhodes sample it sits under
+  - Jake One's *Percocet and Stripper Joint* (Future) guitar accents: the low guitar stays deliberately dry so it reads live against the more heavily processed Rhodes sample it sits under.
   - The second, brighter guitar gets the fuller chain purely to add register/character the first layer lacks.
   - Owned equivalents: amp → [[Morgan Amps Suite]]; preamp → [[UAD Century Tube Channel Strip]]; spring reverb → [[Ghz DC19 3]] (built-in spring section); EQ → [[EQ Eight]].
   - → [[Layering and Stacking]] — loner, [the secret samplemaker behind Southside's best beats!?](https://www.youtube.com/watch?v=WLOHe9CJChY)
 - **A free ukulele instrument for a thin mandolin-like string lead, melody copied from a guitar part with notes thinned out.**
-  - HYENA's main instrument on *UTOPIA* is a very thin string sound "like a mandolin or ukulele," sourced from a free ukulele VST (name not given)
+  - HYENA's main instrument on *UTOPIA* is a very thin string sound "like a mandolin or ukulele," sourced from a free ukulele VST (name not given).
   - The melody is the same one written for the accompanying guitar part, with a few notes removed for a sparser read rather than composed fresh.
   - Sample source: the beat overall flips a 1970s Zambian record.
   - No ukulele/mandolin instrument currently owned or tracked.
@@ -443,13 +451,13 @@ sample_library_linked: false
   - Inspired by Mk.gee's "DNM" intro.
   - → [[Arrangement and Song Form]] — loner, [the secrets behind Mk.gee's HYPNOTIC production!?](https://www.youtube.com/watch?v=969p5Q4JSZU)
 - **Blend a performer's live vocalizing/singing into the guitar signal itself as a deliberate tone element, not noise to eliminate.**
-  - Kurt Rosenwinkel's signature tone turned out to include the sympathetic singing he does while playing
+  - Kurt Rosenwinkel's signature tone turned out to include the sympathetic singing he does while playing.
   - Invisible in a standard DI/amp-mic capture, but audibly part of "his sound" once heard live, to the point that studio takes felt unmistakably wrong to people who knew his playing until the voice was captured too.
-  - Fix: a small clip-on mic on the performer, run into its own small effects unit, blended in alongside the guitar signal live and in the studio
-  - a repeatable capture technique for any instrumentalist whose vocalizing is genuinely part of their sound (hummed/sung guitar or bass lines, breath on a wind instrument).
+  - Fix: a small clip-on mic on the performer, run into its own small effects unit, blended in alongside the guitar signal live and in the studio.
+  - A repeatable capture technique for any instrumentalist whose vocalizing is genuinely part of their sound (hummed/sung guitar or bass lines, breath on a wind instrument).
   - → [[LEAD Slot]], [[Stereo Field]] — Daniel Seriff, [[Kurt Rosenwinkel Audio Masterclass]]
 - **Vintage/period-correct acoustic tone: mic found by ear (not formula) + a deliberately "wonky" pre-saturation EQ + a physical tape print as two separate, later stages**
-  - Large-diaphragm cardioid condenser at ~45° off-axis, ~10" off the fretboard end (validates this vault's own [[Neumann TLM 102]] spec on [[1 Acoustic Guitar Track|Acoustic Guitar Track]])
+  - Large-diaphragm cardioid condenser at ~45° off-axis, ~10" off the fretboard end (validates this vault's own [[Neumann TLM 102]] spec on [[1 Acoustic Guitar Track|Acoustic Guitar Track]]).
   - The EQ move (mid scoop + shelf boosts, sounds thin solo) exists purely to provoke a bigger reaction from the saturation stage after it — not a tone in its own right.
   - → [[BED Slot]], [[MIDS Slot]], [[AIR Slot]], [[Committing and Printing]] — Zach Scholz, [Recording Vintage Acoustic Guitar Tones](https://www.youtube.com/watch?v=CQuuXtnyZy8)
 - **The "Jai Paul" guitar-sample tone** — DI → Guitar Rig funky patch → [[RC-20 Retro Color]] (+ short room verb + subtle chorus + widener); stack panned takes, pitch/chop like a sample — Kenny Beats, [How to Make a Guitar Sample](https://youtu.be/i86bG2OsOSQ)
@@ -460,17 +468,17 @@ sample_library_linked: false
 
 ## 🎷 Woodwinds ([[MIDS Slot]] / [[LEAD Slot]])
 - **Which orchestral woodwind voice to actually reach for, by character — the eight-instrument timbre cheat sheet.**
-  - Flute light and breathy
-  - Oboe richer but still pure
-  - Clarinet more rounded and warm with less high-frequency information
-  - Bassoon rounded and deep, sometimes honky, and easy to mistake for a clarinet in its upper register
-  - Cor anglais is the alto oboe — deeper, richer, melancholic
+  - Flute light and breathy.
+  - Oboe richer but still pure.
+  - Clarinet more rounded and warm with less high-frequency information.
+  - Bassoon rounded and deep, sometimes honky, and easy to mistake for a clarinet in its upper register.
+  - Cor anglais is the alto oboe — deeper, richer, melancholic.
   - Saxophone reads jazzy/poppy rather than orchestral because it isn't in the standard lineup, reedy like a clarinet.
   - The two reliable shortcuts are the extremes: unusually *high* → piccolo (whistling, shrill), unusually *low* → contrabassoon.
   - Useful both for picking a patch and for identifying what a reference track is using.
   - → [[Woodwind Section Arranging]] — David Bennett Music Theory, [[Beginner's guide to WOODWIND instruments]]
 - **Live horns and flute added deliberately RARE for the whole album, chosen because the specific song's lyric called for a "regal," funereal mood — instrumentation picked to match lyric meaning, not genre habit.**
-  - Jack Antonoff on Lana Del Rey's "The Greatest": "the idea for the flute and the horns for this song, which were actually pretty rare on this album, was just... there was a regalness to it. It sounded like a death march to the end of culture." Tied directly to the lyric ("the culture is lit and I had a ball," "if this is it, I'm signing off")
+  - Jack Antonoff on Lana Del Rey's "The Greatest": "the idea for the flute and the horns for this song, which were actually pretty rare on this album, was just... there was a regalness to it. It sounded like a death march to the end of culture." Tied directly to the lyric ("the culture is lit and I had a ball," "if this is it, I'm signing off").
   - Described as "a lament of a time gone," pushing the arrangement toward "almost like a funeral procession."
   - → [[Arrangement and Song Form]] — Mix with the Masters (Jack Antonoff), [[How Jack Antonoff creates songs from small ideas]]
 - **Kontakt Session Horns — called out directly as "super fire, like realistic horns" — with velocities deliberately pulled DOWN because higher velocity read as "more harsh" and didn't complement a soft, smooth 6/8 R&B beat.**
@@ -490,11 +498,11 @@ sample_library_linked: false
   - → [[Kontakt 7]], [[Plugin Wishlist]] — loner, [making a soulful afrobeats beat for rema & wizkid from scratch (use voice notes to start ideas!?)](https://www.youtube.com/watch?v=e-KvnLXHAy4)
 - **A flute one-shot from a personal one-shot kit, added late specifically to strengthen a weak hook, run through a massive reverb and a really big delay.**
   - After the base beat (synth pad + vocal chop + drums) felt like "the hook just needs something else," a flute one-shot is dropped in and pushed hard on space effects to help it "set off the hook"
-  - a quick, low-effort hook-rescue move rather than reworking existing elements.
+  - A quick, low-effort hook-rescue move rather than reworking existing elements.
   - A counter-melody was added alongside it for the same reason.
   - → [[Reverb]], [[Delay]], [[Arrangement and Song Form]], [[Tory Lanez Underwater Synth Chain]] — loner, [how to make melodic r&b beats for tory lanez & chris brown (underwater synth/vocal sample)](https://www.youtube.com/watch?v=7JCup6FVW5o)
 - **A long silver concert flute as a lead voice, sourced via genre research (Jethro Tull) rather than a generic "flute" preset.**
-  - For a psych-rock recreation, researching the genre surfaced Jethro Tull as the reference for flute-led rock
+  - For a psych-rock recreation, researching the genre surfaced Jethro Tull as the reference for flute-led rock.
   - The "Passion Flutes" Kontakt bank (Orange Tree Samples, unowned, see [[Plugin Wishlist]]) supplied the specific concert-flute timbre, loaded in owned [[Kontakt 7]].
   - Processing: heavy compression, a very short reverb, EQ cutting a little low and high end; panned hard opposite the guitar and collapsed almost to mono.
   - → [[Sound Palette]], [[Beatles Psych-Rock Sample Chain]] — loner, [these 1960's production secrets will change the way you make samples!?](https://www.youtube.com/watch?v=Ngz_fZraTP4)
@@ -506,8 +514,10 @@ sample_library_linked: false
   - Named (with the baritone guitar) as one of the two defining textural "hero" choices of the whole record — his stated principle is that his best takes come from playing gear he's unfamiliar with, since familiarity produces safer, more "tasteful" (i.e. generic) results.
   - → [[Jack Antonoff Vocal Chain]], [[Reverb]] — Jack Antonoff / Bleachers (Tape Notes), [[TN 182 Bleachers (Jack Antonoff) - Full Video Episode]]
 - **A one-main-synth palette across a whole album, plus a single deliberately "primitive" mono synth reached for specifically for its noodling-solo character.**
-  - Kevin Parker (Tame Impala), *Deadbeat*: [[Sequential Prophet-5]] carries ~70% of the album's synth sounds by his own estimate
-  - "only a handful of synths… that one just got, it was the one next to me the whole time." Separately, a **Roland SH-1** (single-oscillator mono synth, distinct from the more common SH-101) was chosen for a solo on "My Old Ways" specifically for its simple/primitive tone, framed as a deliberate callback to 60s/organ-style noodling solos (The Doors' "Light My Fire" cited as the reference feel) largely absent from tightly-sequenced modern electronic music.
+  - Kevin Parker (Tame Impala), *Deadbeat*: [[Sequential Prophet-5]] carries ~70% of the album's synth sounds by his own estimate.
+  - "only a handful of synths… that one just got, it was the one next to me the whole time."
+  - Separately, a **Roland SH-1** (single-oscillator mono synth, distinct from the more common SH-101) was chosen for a solo on "My Old Ways" for its simple, primitive tone.
+  - Framed as a deliberate callback to 60s/organ-style noodling solos (The Doors' "Light My Fire" as the reference feel), largely absent from tightly sequenced modern electronic music.
   - *(Roland SH-1 not yet in [[Vintage Gear Index]] — added to worklist.)*
   - → [[Vintage Gear Worklist]] — Kevin Parker (Tape Notes), [[TN 188 Tame Impala - Full Video Episode (Part 1)]]
 - **A punchy, detuned, resonance-free synth stab — Van Halen's "Jump" intro.**
@@ -515,23 +525,23 @@ sample_library_linked: false
   - The character comes from correctly-tuned detune, not PWM.
   - → [[Voice Architecture]] — Anthony Marinelli, [[Van Halen Jump Intro Breakdown]]
 - **A toy/novelty preset layered against an EXISTING bass line, as a deliberate second "edgy" voice — the "frog" sound in Michael Jackson's Thriller breakdown.**
-  - A cheap home Casiotone's one-button "Frog" preset enters mid-breakdown while the real ARP 2600 bass keeps playing underneath
+  - A cheap home Casiotone's one-button "Frog" preset enters mid-breakdown while the real ARP 2600 bass keeps playing underneath.
   - Orchestration logic (like adding contrabassoon under a string bass) applied to pop production, deliberately held back from the intro/first bars so it reads as something genuinely new arriving.
   - Used completely plain, no processing or harmonies — the reasoning given for reaching for toy-grade gear in the first place was wanting something odd that nobody else would use, not budget.
   - → [[Layering and Stacking]] — Anthony Marinelli (feat. Stephen Ray), [[MJ's Thriller Frog Bass - The Search]]
 - **The bright, resonant, "wiggling" PWM-and-vibrato lead behind Prince's "1999" — full patch recipe, and the ear-first process for spotting it in any similar reference.**
-  - Two oscillators an octave apart, both full volume, both a pulse wave (not sawtooth) so pulse-width modulation and vibrato (sine-shaped, medium rate) can drive them together in sync
+  - Two oscillators an octave apart, both full volume, both a pulse wave (not sawtooth) so pulse-width modulation and vibrato (sine-shaped, medium rate) can drive them together in sync.
   - Filter closed at rest, opened by the envelope to a bright but not fully-open point with real resonance and keyboard tracking on.
   - → [[Voice Architecture]], [[Filters and Resonance]] — Anthony Marinelli, [[How To Program The Synth Riff From Prince's 1999]]
 - **Guitar FX pedals on a piano source — settings and a technique fix for the one thing that goes wrong.**
-  - Whammy pedal interval choice matters: octave setting gives a dramatic, easy-to-use jump (both extremes land on the same chord)
-  - a major 2nd instead allows subtle expressive pitch nudges
+  - Whammy pedal interval choice matters: octave setting gives a dramatic, easy-to-use jump (both extremes land on the same chord).
+  - A major 2nd instead allows subtle expressive pitch nudges.
   - "dive bomb" mode drops 5-6 octaves for a dying-machine effect.
-  - **Fuzz on a dense chordal source (piano, full synth chords) needs a technique change, not just a settings change** — distortion emphasizes overtones, and a full chord already stacks overtones from every note, so fuzzed block chords collapse into mud
+  - **Fuzz on a dense chordal source (piano, full synth chords) needs a technique change, not just a settings change** — distortion emphasizes overtones, and a full chord already stacks overtones from every note, so fuzzed block chords collapse into mud.
   - Fix is playing fewer notes at once (alternating single notes hand-to-hand) rather than full chords, keeping the distorted signal legible — a transferable fix for any dense source going into heavy distortion.
   - → [[Chord Naming by Context]] — David Bennett Music Theory, [[What does piano sound like with guitar FX pedals]]
 - **A Prophet-style analog synth arpeggiating a minor-♭6 chord voicing = the horror/suspense scoring go-to, confirmed by direct composer quote.**
-  - Stranger Things and The X-Files themes share the identical trick: arpeggiate a chord voicing where the ♭6 sits a semitone from the 5th (Cmaj7/Em♭6 enharmonic pair, full mechanism → [[Chord Naming by Context]])
+  - Stranger Things and The X-Files themes share the identical trick: arpeggiate a chord voicing where the ♭6 sits a semitone from the 5th (Cmaj7/Em♭6 enharmonic pair, full mechanism → [[Chord Naming by Context]]).
   - Dissonant if struck as a block chord, atmospheric when staggered as an arpeggio.
   - Kyle Dixon (Survive/Stranger Things), quoted directly from an NPR interview: they chose a Prophet-style synth specifically "to get a very mysterious, X-Files-like sound." Wider reference points for the same late-70s/80s synth-scoring palette: Tangerine Dream, John Carpenter.
   - → [[Chord Naming by Context]] — David Bennett Music Theory, [[Why Stranger Things & The X-Files sound similar]]
@@ -541,19 +551,19 @@ sample_library_linked: false
   - Full signal-path and mic-choice writeup on [[Piano Recording]].
   - → [[Piano Recording]], [[Gefell UMT70S]] — Mix with the Masters (Greg Wells), [[Producing and recording piano with Greg Wells]]
 - **A go-to ensemble combo for a string-heavy cinematic opening: upright piano, Mellotron horns, and a Prophet synth, alongside the full orchestral string session.**
-  - Emile Haynie, opening a Florence + the Machine-style track's end section: real upright piano + vintage-sampled Mellotron horns + a classic analog Prophet pad, layered under a massive strings-and-brass session cut at AIR Studios London
+  - Emile Haynie, opening a Florence + the Machine-style track's end section: real upright piano + vintage-sampled Mellotron horns + a classic analog Prophet pad, layered under a massive strings-and-brass session cut at AIR Studios London.
   - Real piano for grounding, sampled brass for vintage color, an analog synth pad for bed/glue.
   - → [[Arrangement and Song Form]] — Emile Haynie (Mix with the Masters), [[Arrangement & Processing with Emile Haynie]]
 - **Track piano to a click but deliberately let the room dominate the recorded tone — "what's really driving it is the room."**
   - Jack Antonoff on Lana Del Rey's "The Greatest": piano takes ("these Beatles runs," trial overdubs) recorded so the room ambience audibly carries the sound rather than a close, dry capture — called the point "the song, really production-wise, started to come to life."
   - → [[Depth and Space]] — Mix with the Masters (Jack Antonoff), [[How Jack Antonoff creates songs from small ideas]]
 - **Build a Mellotron string/orchestral stack first as a placeholder, then have a friend overdub real violins and cellos ON TOP of it rather than replacing it, deliberately for the fake+real hybrid texture.**
-  - Same build: "one thing I love to do is mix the Mellotron with the real strings because then you kind of get this odd space where everything's existing." No owned Mellotron emulation
+  - Same build: "one thing I love to do is mix the Mellotron with the real strings because then you kind of get this odd space where everything's existing." No owned Mellotron emulation.
   - See [[Plugin Wishlist]]'s existing Mellotron V (Arturia) entry as the nearest owned-software substitute.
   - → [[Layering and Stacking]], [[Vintage Gear Worklist]], [[Plugin Wishlist]] — Mix with the Masters (Jack Antonoff), [[How Jack Antonoff creates songs from small ideas]]
 - **Output Analog Strings, dressed up into "crazy kind of messed up old sounding" cinematic strings via a five-effect chain rather than sourced already-aged — praised specifically for its own onboard Dirt/Delay/Pitch faders doing real "imaging" work before any outboard FX.**
   - "These faders of Dirt and Delay and Pitch is so satisfying, and they add such a good image to the whole thing." Chain: Analog Strings → sample delay → clip distortion → [[ValhallaRoom]] → a channel EQ → [[Little AlterBoy]], landing on something he compares to "Hans Zimmer type things." A worked example of this page's companion philosophy
-  - a plain patch is a starting place, not a ceiling (see [[Sampling and Sound Selection]]).
+  - A plain patch is a starting place, not a ceiling (see [[Sampling and Sound Selection]]).
   - → [[ValhallaRoom]], [[Little AlterBoy]], [[Plugin Wishlist]], [[Sampling and Sound Selection]], [[Finneas Drum Sampling Chain]] — Finneas (Mix with the Masters), [[Creative drum sampling with Finneas]]
 - **Deliberately reach for a "wrong"/bad-sounding or unfamiliar patch — his named example is horrible-sounding brass samples — specifically to write melodies you'd never get on an instrument you already play fluently.**
   - "One of my favorites is bad brass sounds, especially for vocal lines, because when you write melodies with these kind of samples and sounds, you end up coming up with lines that you would never sing, and when you actually sing those melodies they sound usually kind of quite surprising and kind of fun." The unfamiliar/unpleasant sound source is the point, not a compromise
@@ -564,9 +574,9 @@ sample_library_linked: false
   - → [[Reverb]] (effect), [[Vintage Gear Worklist]] — Mix with the Masters (Lola Young, Jared Solomon), [Behind the Track｜'Messy' by Lola Young](https://www.youtube.com/watch?v=02QKFlkbmYY)
 - **A Wurlitzer reserved specifically for one section (the bridge) purely for its warmth and presence, singled out on replay as the standout part of the whole record.**
   - "It's just really warm, it's a really nice part... it just gives that warmth and that kind of like presence." A single-section instrument choice used for tone/feel rather than harmonic necessity.
-  - — Mix with the Masters (Lola Young, Jared Solomon), [Behind the Track｜'Messy' by Lola Young](https://www.youtube.com/watch?v=02QKFlkbmYY)
+  - *Source:* Mix with the Masters (Lola Young, Jared Solomon), [Behind the Track｜'Messy' by Lola Young](https://www.youtube.com/watch?v=02QKFlkbmYY)
 - **Analog, dark, and grungy synth coloring chosen specifically to suit a vocal's mood, anchored by a vintage hardware synth bought secondhand off Reverb from Billy Corgan (Smashing Pumpkins) — he doesn't know he sold it to them.**
-  - For "Elephant," the overall synth direction was picked to match what the vocal was saying rather than a genre default
+  - For "Elephant," the overall synth direction was picked to match what the vocal was saying rather than a genre default.
   - The main hardware voice is described on camera as "a Code 8" (garbled auto-caption — likely a mis-hearing of a real vintage polysynth name, low confidence; flagged rather than guessed further, see [[Vintage Gear Worklist]]), sourced from a Reverb listing that happened to be Corgan's own unit.
   - → [[Vintage Gear Worklist]] — Mix with the Masters (070 Shake & Dave), [Behind the Track｜'Elephant' by 070 Shake](https://www.youtube.com/watch?v=OKBT8-0l9AI)
 - **A FabFilter Twin pad as one of only four founding elements of a hit song, laid down within the first five to ten minutes of the build.**
@@ -596,7 +606,7 @@ sample_library_linked: false
   - The same engine's "air string" preset is reused for the hook — the exact same chords, additionally half-timed, run through ShaperBox's basic pulse preset, with a heavier low-cut EQ specifically so it doesn't clash with the first pad (see [[Masking and Carving]]).
   - → [[Shaper]], [[Plugin Wishlist]], [[Masking and Carving]], [[Genre Drum Patterns]] — loner, [how to make hard drill beats with synths from scratch (headie one, drake etc.)](https://www.youtube.com/watch?v=rcJ-j6X9bAU)
 - **AAS Lounge Lizard reused a further time as the foundation of an entire soulful sample, reached for directly after watching another producer's ("K1") Rhodes-led breakdown.**
-  - Chain: short mono spring reverb → [[Ghz Vulf Compressor 3]] (tight) → EQ (cut lows, boost highs)
+  - Chain: short mono spring reverb → [[Ghz Vulf Compressor 3]] (tight) → EQ (cut lows, boost highs).
   - → [[ValhallaDelay]] (short, high feedback, Wow/Flutter on, for a chorus-like read). → [[Ghz Vulf Compressor 3]], [[ValhallaDelay]], [[EQ]], [[Reverb]], [[Plugin Wishlist]], [[Soulful Sample Stacking Chain]] — loner, [use this easy technique to take your samples to the next level!? (making a soulful sample)](https://www.youtube.com/watch?v=vN0fgGDxp6E)
 - **Kontakt's "Gentleman" patch, second confirmed use — a fuller, more-processed treatment than its other logged "super clean, no vintage stage" use, closing out a six-element instrumental bed.**
   - Chain: [[Ghz Vulf Compressor 3]] (dialed gentler than the same build's Rhodes) → EQ (cut lows ~200 Hz) → spring reverb (mix pushed higher than the rest of the bed), mixer track pushed near-mono for its own pocket.
@@ -621,7 +631,7 @@ sample_library_linked: false
   - Deliberately no tape/vintage stage — "these types of songs often have really clean sounds... not too vintage."
   - → [[Kontakt 7]], [[Melody Writing]], [[Compressor]], [[Little Plate]], [[Pro-Q 4]], [[2000s R&B Piano Sample Chain]] — loner, [how to make a 2000's r&b sample & flip it into a beat for tory lanez/bryson tiller](https://www.youtube.com/watch?v=sPqBmZLaDM4)
 - **Arturia Analog Lab, "softy lead" preset from the Layers bank, for a super simple counter-melody — twelfth-plus tracked reuse of Analog Lab (see [[Plugin Wishlist]]).**
-  - Chain: EQ (low cut)
+  - Chain: EQ (low cut).
   - → [[Cassette]] "Crushed" preset → light reverb. → [[Cassette]], [[EQ]], [[Plugin Wishlist]], [[2000s R&B Piano Sample Chain]] — loner, [how to make a 2000's r&b sample & flip it into a beat for tory lanez/bryson tiller](https://www.youtube.com/watch?v=sPqBmZLaDM4)
 - **A Splice string loop, chopped and layered on top of a piano bed, reached for specifically when NO VST string sound "sounded really good."**
   - A reminder that Splice loops are a legitimate first-class string source, not just a fallback for one-shots/vocals.
@@ -636,7 +646,7 @@ sample_library_linked: false
   - → [[Chord Progressions]], [[EQ]], [[Plugin Wishlist]], [[Frank Ocean Chill Ambient Chain]] — loner, [how to make chill ambient beats for frank ocean (sad/melodic chord technique)](https://www.youtube.com/watch?v=whI75NJcom8)
 - **A bell one-shot from an unnamed kit (auto-captioned "5 and xyz one shot kit," matching an existing "5ive and XYZ" garble already logged on this page), run through a heavy delay and a medium-sized spring reverb — an organic-plus-synthy combination alongside real flute/violin/piano layers on the same beat.**
   - → [[ValhallaDelay]], [[Sampling and Sound Selection]], [[Frank Ocean Chill Ambient Chain]]
-  - — loner, [how to make chill ambient beats for frank ocean (sad/melodic chord technique)](https://www.youtube.com/watch?v=whI75NJcom8)
+  - *Source:* loner, [how to make chill ambient beats for frank ocean (sad/melodic chord technique)](https://www.youtube.com/watch?v=whI75NJcom8)
 - **Free Pianobook Kontakt violin bank, played as a simple counter-melody, then EQ'd to "drown the sound out," heavily reverbed, and collapsed almost to mono + hard-panned right for its own pocket.**
   - A second confirmed Piano Book (free-bank) source on this vault.
   - → [[Kontakt 7]], [[ValhallaVintageVerb]], [[EQ]], [[Width and Stereo]], [[Plugin Wishlist]], [[Frank Ocean Chill Ambient Chain]] — loner, [how to make chill ambient beats for frank ocean (sad/melodic chord technique)](https://www.youtube.com/watch?v=whI75NJcom8)
@@ -644,7 +654,7 @@ sample_library_linked: false
   - "It doesn't sound too clean, it's got some character to it — you can mess around with the age so it detunes it, you can turn it mono or stereo, you can add noise, pedal noise, distortion, stuff like that."
   - → [[EQ]], [[UAD Tube-Tech CL 1B mkII]], [[ValhallaVintageVerb]], [[ValhallaDelay]], [[Plugin Wishlist]], [[Frank Ocean Chill Ambient Chain]] — loner, [how to make chill ambient beats for frank ocean (sad/melodic chord technique)](https://www.youtube.com/watch?v=whI75NJcom8)
 - **Teletone Audio "Postcard Piano" — second confirmed use, this time chosen specifically for vintage character/imperfection on a jazzy R&B sample, with the chord's bass note rolled slightly ahead of the rest for a natural bounce.**
-  - Voiced a Bm9–C♯m7–Amaj9 vamp in 6/8 (see [[Chord Progressions]]), then pushed toward "gritty and dark" with a "Reels" tape stage (Baked preset, hiss/motor down)
+  - Voiced a Bm9–C♯m7–Amaj9 vamp in 6/8 (see [[Chord Progressions]]), then pushed toward "gritty and dark" with a "Reels" tape stage (Baked preset, hiss/motor down).
   - → [[Ghz Vulf Compressor 3]] → EQ cutting low end. → [[Kramer Tape]], [[Chord Progressions]], [[Chord Inversions]], [[Plugin Wishlist]] — loner, [how to make moody vintage r&b samples for partynextdoor (sounds like a real jazz sample)](https://www.youtube.com/watch?v=wD4RzEKo7vU)
 - **Arturia Wurli V ("Worley V2" auto-captioned — third confirmed use, see [[Plugin Wishlist]]), "Plain Roads" preset, named as the explicit go-to default electric-piano sound for R&B-soulful chords.**
   - The whole chord progression started as a phone voice-memo hum away from the DAW, then rebuilt on this patch, played in freely and quantized after.
@@ -654,11 +664,11 @@ sample_library_linked: false
   - "Very soft, simple" pad chosen purely as a bed, not a featured element; [[Shaper]] added afterward specifically so it "pulses a little bit" rather than sitting static.
   - → [[Shaper]], [[Plugin Wishlist]] — loner, [making a soulful afrobeats beat for rema & wizkid from scratch (use voice notes to start ideas!?)](https://www.youtube.com/watch?v=e-KvnLXHAy4)
 - **A reversed, hand-trimmed ambient one-shot from a personal one-shot kit as an "underwater synth" pad — pulse comes from the reversed tail's own swell plus a 4-hits-per-bar chord pattern, not from any modulation device.**
-  - Reconstructing the "watered down synth" heard in a Tory Lanez reference track: reverse the one-shot, trim start/length by ear until it pulses naturally, play a simple 4-chord loop (Dm7 → D♯maj7 → Gm7 alt-voiced → Fmaj alt-voiced, see [[Chord Progressions]]) four times per bar on top, then process with a low cut → a long always-on reverb ("intensity"/"infinity" preset, unconfirmed product, see [[Plugin Wishlist]])
+  - Reconstructing the "watered down synth" heard in a Tory Lanez reference track: reverse the one-shot, trim start/length by ear until it pulses naturally, play a simple 4-chord loop (Dm7 → D♯maj7 → Gm7 alt-voiced → Fmaj alt-voiced, see [[Chord Progressions]]) four times per bar on top, then process with a low cut → a long always-on reverb ("intensity"/"infinity" preset, unconfirmed product, see [[Plugin Wishlist]]).
     - → [[Ghz Loh1 3]] HI-cut → [[Shaper]] at Mix ~50% for a filtered, choppy, underwater finish.
   - → [[Chord Progressions]], [[Ghz Loh1 3]], [[Shaper]], [[Reverb]], [[Sampling and Sound Selection]], [[Tory Lanez Underwater Synth Chain]] — loner, [how to make melodic r&b beats for tory lanez & chris brown (underwater synth/vocal sample)](https://www.youtube.com/watch?v=7JCup6FVW5o)
 - **A repeating chord shape re-voiced so the top line moves in semitone steps, for a "creepy, eerie, mysterious" vibe — Arturia Wurli V, "funky cat" preset (second confirmed use, see [[Plugin Wishlist]]).**
-  - All three chords in a vintage sample's progression are re-voicings of ONE chord (D♯m, then a closing G♯m) — only the top note changes each time, always landing a semitone from an adjacent chord tone
+  - All three chords in a vintage sample's progression are re-voicings of ONE chord (D♯m, then a closing G♯m) — only the top note changes each time, always landing a semitone from an adjacent chord tone.
   - The tension comes purely from how close together the top-line notes sit, not from the harmony itself changing.
   - → [[Chord Inversions]], [[Chord Progressions]], [[Future-Style Vintage Sample Chain]] — loner, [this is how frank dukes & cubeatz make vintage samples in 2022!?](https://www.youtube.com/watch?v=Nak-TAIPQ-c)
 - **"SSS Vintage Upright" piano (second confirmed use, see [[Plugin Wishlist]]), doubling a chord part an octave up specifically for its imperfect/old character, velocities pulled down, pushed toward mono, panned to one side.**
@@ -669,7 +679,7 @@ sample_library_linked: false
   - No owned equivalent — see [[Plugin Wishlist]].
   - → [[Melody Writing]], [[Future-Style Vintage Sample Chain]] — loner, [this is how frank dukes & cubeatz make vintage samples in 2022!?](https://www.youtube.com/watch?v=Nak-TAIPQ-c)
 - **A pad built from ANY sample via loop-point + granular engine, layered with a plain sine body and a low-level noise texture, rather than a dedicated pad patch.**
-  - In Pigments (used purely as a sampler): loop a sample past its transient, flip on the granular engine, and it reads as an instant, unique pad (grain size ~80 = choppier, ~700 = smoother)
+  - In Pigments (used purely as a sampler): loop a sample past its transient, flip on the granular engine, and it reads as an instant, unique pad (grain size ~80 = choppier, ~700 = smoother).
   - Reinforced with a plain sine Wavetable layer underneath (slight Phase Distortion for extra top end) and a Utility-engine texture-bank layer ("fake rain," volume low, filtered) for a complete 3-engine patch, finished with the engine's own reverb + chorus.
   - → [[Ambient Texture and Field Recording]], [[Layering and Stacking]], [[Plugin Wishlist]] — loner, [easy ambient sound design technique!? | making a melodic r&b synth beat for drake from scratch](https://www.youtube.com/watch?v=I5nYK1mCmW4)
 - **Teletone Audio "Scarborough" for a simple root-note pad layer under a guitar-led sample, drowned in delay and reverb then half-timed to sit back in the mix.**
@@ -677,7 +687,7 @@ sample_library_linked: false
   - No owned equivalent tracked.
   - → [[Delay]], [[Reverb]], [[Plugin Wishlist]] — loner, [i found the best acoustic guitar vst for making samples!? (hidden gem)](https://www.youtube.com/watch?v=bCrmhzATbiM)
 - **"Layers Volume 2" preset bank, "Burning Desire" swapped mid-build to "Night Sky," for an airy, ambient, "very Post Malone" synth pad — chords hand-revoiced after being played, then EQ low-cut → heavy reverb → clean-tape finishing stage.**
-  - Tenth tracked reuse of Analog Lab's Layers content overall (see [[Plugin Wishlist]])
+  - Tenth tracked reuse of Analog Lab's Layers content overall (see [[Plugin Wishlist]]).
   - The preset SWAP mid-build (not a new patch, the same instrument slot) is the notable move — genre-match first, revise once the arrangement clarifies the target artist.
   - → [[Melody Writing]], [[EQ]], [[Reverb]], [[Cassette]], [[Plugin Wishlist]], [[5 Inst & Synth/1 Synth Bed Track|Synth Bed Track]] — loner, [making a billboard number 1 pop beat for post malone's next album from scratch!?](https://www.youtube.com/watch?v=WX_IB6K-xIo)
 - **Arturia Piano V2 for a bridge/breakdown built by copying in existing chords and vocals, then manually "strummed" for a human feel — chain: J37 tape → Abbey Road Chambers reverb.**
@@ -692,7 +702,7 @@ sample_library_linked: false
   - Some piano notes deliberately hit early/off-grid for a natural, "old sample" feel.
   - → [[Chord Progressions]], [[Pocket and Microtiming]], [[EQ]], [[Plugin Wishlist]], [[Prof Jam Trouble Now Sample Chain]] — loner, [how i made the sample that got me a platinum song!?](https://www.youtube.com/watch?v=6aHjhniTOnk)
 - **AAS Lounge Lizard EP-3, two different presets in the same build: "blues comp" for a dry, simple 4-chord bed, and "broken" (a repeated go-to preset) deliberately manipulated into a pad.**
-  - Second confirmed use of Lounge Lizard EP-3 (see [[Plugin Wishlist]])
+  - Second confirmed use of Lounge Lizard EP-3 (see [[Plugin Wishlist]]).
   - The "broken" preset gets reverb → EQ → chorus → [[ValhallaDelay]] → bounce-and-chop → [[Kickstart 2]] pulse → second reverb → EQ, specifically to turn a keys sound into a pad rather than leaving it as-is.
   - → [[ValhallaDelay]], [[Kickstart 2]], [[Chorus-Ensemble]], [[Sampling and Sound Selection]], [[Afro Sample Chain]] — loner, [how i made the sample that got a 1 million stream placement (it's easier than you think!?)](https://www.youtube.com/watch?v=atjGOpxBzag)
 - **Cinesamples Blue (Contact bank) — "probably my favorite piano vst," reached for specifically because a lot of Kendrick Lamar's newer material is piano-led rather than the usual chopped-loop starting point.**
@@ -707,7 +717,7 @@ sample_library_linked: false
   - Owned-lane equivalent for the stretch trick: [[Simpler]] Complex/Complex Pro Warp mode.
   - → [[Simpler]], [[Sampling and Sound Selection]], [[Kendrick Lamar Soul Sample Chain]] — loner, [how to make the most realistic vintage soul samples for kendrick lamar!?](https://www.youtube.com/watch?v=oMbeATqXOww)
 - **Teletone Audio "Postcard Piano"**
-  - a sample-library electric-piano/keys instrument, chords auditioned directly from its own preset progressions rather than programmed from scratch, used as the harmonic base of an R&B community-stem flip.
+  - A sample-library electric-piano/keys instrument, chords auditioned directly from its own preset progressions rather than programmed from scratch, used as the harmonic base of an R&B community-stem flip.
   - No owned equivalent tracked yet.
   - → [[Sampling and Sound Selection]], [[Plugin Wishlist]] — loner, [turning your melodies into crazy full samples!?](https://www.youtube.com/watch?v=M8saMeKUdTE)
 - **AAS Lounge Lizard EP-3 electric piano, layered under a strings part copying the same chords plus a few extra notes**
@@ -727,44 +737,44 @@ sample_library_linked: false
   - Stated explicitly as a repeatable default piano chain — no owned equivalent tracked for the mic-character-emulation stage specifically.
   - → [[Sampling and Sound Selection]], [[Plugin Wishlist]] — loner, [instantly make your melodies sound like vintage samples with this secret trick!?](https://www.youtube.com/watch?v=amvSl5ACFeo)
 - **A "dirty lead" patch from Analog Lab's Impulse bank, arpeggiated with the SAME notes as the underlying piano chords but run in the opposite (descending) direction**
-  - a mirror-image arpeggiation move credited on screen to Louis of Loophole; processed through a 3-stage lead chain (crush → EQ → two layered delays at different note subdivisions, see [[Cassette]]/[[ValhallaDelay]]).
+  - A mirror-image arpeggiation move credited on screen to Louis of Loophole; processed through a 3-stage lead chain (crush → EQ → two layered delays at different note subdivisions, see [[Cassette]]/[[ValhallaDelay]]).
   - → [[Plugin Wishlist]], [[Sampling and Sound Selection]] — loner, [instantly make your melodies sound like vintage samples with this secret trick!?](https://www.youtube.com/watch?v=amvSl5ACFeo)
 - **Spitfire Audio Augmented Strings' "Space Granules" preset layered with a second, different Augmented Strings preset**
-  - , for a string texture in a vintage-sample-style flip — two presets from the same instrument stacked rather than one string patch doing the whole job.
+  - For a string texture in a vintage-sample-style flip — two presets from the same instrument stacked rather than one string patch doing the whole job.
   - → [[Layering and Stacking]], [[Plugin Wishlist]] — loner, [instantly make your melodies sound like vintage samples with this secret trick!?](https://www.youtube.com/watch?v=amvSl5ACFeo)
 - **A pluck (from an unnamed sample kit, auto-captioned "5ive and XYZ kit" — vendor unconfirmed) pushed through a super-heavy full-mix reverb + heavy delay + EQ (cut low, cut high), voiced by copying the progression's first chord and re-voicing it slightly differently**
   - Rather than writing a new pluck line from scratch — reusing the harmony already established in the piano part, just recoloured.
   - → [[Sampling and Sound Selection]] — loner, [instantly make your melodies sound like vintage samples with this secret trick!?](https://www.youtube.com/watch?v=amvSl5ACFeo)
-  - **Second confirmed use of the 5ive & XYZ kit, three roles in one build: a live-feel bass one-shot, a perc loop chopped into a panned drum fill, and a melodic synth patch.**
-    - On a Brent Faiyaz-style ambient beat: a "technical bass" one-shot supplies the whole bass part (played with pitch slides — see [[Bass Design]])
-    - a separate perc loop is chopped into a textural drum fill and run through an auto-pan for stereo width (see [[Width and Stereo]])
+  - **Second confirmed use of the 5ive & XYZ kit, three roles in one build: a live-feel bass one-shot, a perc loop chopped into a panned drum fill, and a melodic synth patch.**.
+    - On a Brent Faiyaz-style ambient beat: a "technical bass" one-shot supplies the whole bass part (played with pitch slides — see [[Bass Design]]).
+    - A separate perc loop is chopped into a textural drum fill and run through an auto-pan for stereo width (see [[Width and Stereo]]).
     - And a synth patch from the same kit carries a simple end-of-loop melody, processed through [[Portal]]'s "Echoes" preset + half-time for a delayed/reversed accent.
     - → [[Bass Design]], [[Width and Stereo]], [[Portal]], [[Brent Faiyaz Ambient Synth Chain]] — loner, [how to make ambient synth beats for brent faiyaz (r&b music theory trick!?)](https://www.youtube.com/watch?v=ugup5iVzGYY)
 - **Arturia Analog Lab, Aperture bank — "Pluck Heaven" preset (a pluck/pad hybrid) for a strummed chord-doubling layer, and an unnamed perc loop from the same bank for texture.**
-  - Sixth confirmed Analog Lab reuse (unowned, see [[Plugin Wishlist]]) — the chord-doubling layer reuses the progression's own chords, strummed rather than block-triggered, then EQ low-cut
+  - Sixth confirmed Analog Lab reuse (unowned, see [[Plugin Wishlist]]) — the chord-doubling layer reuses the progression's own chords, strummed rather than block-triggered, then EQ low-cut.
   - The perc loop is layered in purely as an additional texture pass.
   - → [[Plugin Wishlist]], [[Chord Progressions]], [[Brent Faiyaz Ambient Synth Chain]] — loner, [how to make ambient synth beats for brent faiyaz (r&b music theory trick!?)](https://www.youtube.com/watch?v=ugup5iVzGYY)
 - **Layers kit ("my bundle"), a loop called "Talk to Me" — picked for a tempo already close to the track's, then time-stretched and pitch-fit into the song's key for a hook-section vocal-chop texture.**
   - A further confirmed reuse of the Layers kit already tracked on this page, this time for a vocal-chop role rather than a synth/bass patch.
   - → [[Sampling and Sound Selection]], [[Brent Faiyaz Ambient Synth Chain]] — loner, [how to make ambient synth beats for brent faiyaz (r&b music theory trick!?)](https://www.youtube.com/watch?v=ugup5iVzGYY)
 - **"SSS Vintage Upright" piano tone, chosen for its character, then EQ'd and compressed to compensate for that same character.**
-  - Recreating Marvin Gaye's upright-piano chord bed on "Ain't No Mountain High Enough": vintage-voiced piano source, a compressor to bring the level back up (the vintage tone reads quiet/soft), and an EQ cut on the low end (the tone runs boomy)
-  - a "keep the character, fix what it costs you" pairing rather than reaching for a different piano.
+  - Recreating Marvin Gaye's upright-piano chord bed on "Ain't No Mountain High Enough": vintage-voiced piano source, a compressor to bring the level back up (the vintage tone reads quiet/soft), and an EQ cut on the low end (the tone runs boomy).
+  - A "keep the character, fix what it costs you" pairing rather than reaching for a different piano.
   - → [[EQ]], [[Compression]], [[Plugin Wishlist]] — loner, [these 1970's soul secrets will change how you make melodies!?](https://www.youtube.com/watch?v=oRLzsshf6yg)
 - **A vibraphone carrying the catchy top-line, written with a repeated, almost-percussive note pattern instead of a sustained melodic phrase — plus a staccato/sustained string pair layered under it.**
   - The vibraphone's rhythmic repetition is what gives the sample its "bounce"
   - Two string layers finish the arrangement — a staccato line following the BASSLINE's melody (chosen by ear as catchier than following the chords) and a plain sustained string layer just tracking the chord progression.
   - → [[Melody Writing]], [[Layering and Stacking]] — loner, [these 1970's soul secrets will change how you make melodies!?](https://www.youtube.com/watch?v=oRLzsshf6yg)
 - **A dissonant pluck, a one-chord brass bed, and a soft-pad switch-up chord layer — three roles from one Dez Wright-inspired one-shot kit ("Synth Diaries," a sponsor-plugged product from the video's own channel).**
-  - On Drake's *Wants and Needs* flip: a pluck patch for a semitone-dissonant counter-melody, washed with spring reverb → Portal → half-time → EQ (see [[Dez Wright Guitar Sample Chain]]'s sibling techniques on [[Portal]]/[[Ghz DC19 3]])
-  - a low synth-brass patch voicing one chord's inversions as the harmonic bed
-  - a batch of synth accent one-shots layered purely for depth
+  - On Drake's *Wants and Needs* flip: a pluck patch for a semitone-dissonant counter-melody, washed with spring reverb → Portal → half-time → EQ (see [[Dez Wright Guitar Sample Chain]]'s sibling techniques on [[Portal]]/[[Ghz DC19 3]]).
+  - A low synth-brass patch voicing one chord's inversions as the harmonic bed.
+  - A batch of synth accent one-shots layered purely for depth.
   - And, for the mid-song melodic switch-up, a soft pad patch carrying new chords under the reused counter-melody.
   - On "7 a.m. on Bridal Path," the same kit supplies a thick emotional synth pad, an inverted-chord second layer, a synth string-type layer (captioned "synth wory" — garbled, unconfirmed), and a synth flute inspired directly by Baby Keem's "Patience" interlude flute.
   - No owned equivalent for the kit itself — Ableton's Sampler/Simpler covers the one-shot-playback mechanism; sponsor-plug caveat applies same as other loner sample-kit mentions on this page.
   - → [[Melody Writing]], [[Layering and Stacking]], [[Plugin Wishlist]] — loner, [dez wright's synth secrets will elevate your melodies!?](https://www.youtube.com/watch?v=_8vOz54DTiY)
 - **A single flexible pad sound treated as the connective texture element across an entire multi-day beat series, and — on its own "one VST allowed" day — Arturia Analog Lab's "Technicolor" preset bank pulled specifically for a pad part.**
-  - A 10-sound-only, no-VST-instruments constraint challenge leans on one pad for chord beds, half-time layers, a stand-in riser when no dedicated riser sample exists, and general texture across the week
+  - A 10-sound-only, no-VST-instruments constraint challenge leans on one pad for chord beds, half-time layers, a stand-in riser when no dedicated riser sample exists, and general texture across the week.
   - The single day a VST was permitted (a combined-handicap round), the one exception spent was Analog Lab's Technicolor bank, again for a pad role rather than a lead.
   - → [[Layering and Stacking]], [[Arrangement and Song Form]], [[Plugin Wishlist]] — loner, [i made beats WITHOUT VSTs for an entire week!?](https://www.youtube.com/watch?v=gZMSr8CjqOc)
 - **A synth pad run through a guitar amp for a distorted, grittier "hard"/"wire" texture — explicitly a first-time move for the producer.**
@@ -778,8 +788,8 @@ sample_library_linked: false
   - Confirms Piano Book as a repeat-use free source, not a one-off.
   - → [[Kontakt 7]], [[Layering and Stacking]] — loner, [making a soulful/emotional gospel sample for lil durk & lil baby (turning my vocals into a choir)](https://www.youtube.com/watch?v=nHBEE-uvq4M)
 - **Oberheim SEM: bright, unorthodox chords meant to stand out, attack-automated per chord, then run through a wah preset borrowed off a guitar part.**
-  - Jake One's signature synth sound (Travis Scott, *A Man*): source cited as the Oberheim SEM (no owned SEM emulation — closest owned Oberheim-family reference: [[Oberheim OB-Xa]]; SEM itself queued on [[Vintage Gear Worklist]])
-  - Chords voiced deliberately bright/unusual, attack time automated per-chord for a mix of short stabs and longer sustains, then processed with a Guitar Rig wah preset reused directly from a different Jake One production (*Out of Time*, guitar chords through wah)
+  - Jake One's signature synth sound (Travis Scott, *A Man*): source cited as the Oberheim SEM (no owned SEM emulation — closest owned Oberheim-family reference: [[Oberheim OB-Xa]]; SEM itself queued on [[Vintage Gear Worklist]]).
+  - Chords voiced deliberately bright/unusual, attack time automated per-chord for a mix of short stabs and longer sustains, then processed with a Guitar Rig wah preset reused directly from a different Jake One production (*Out of Time*, guitar chords through wah).
   - "no reason we can't use this technique on a synth." A second, thicker layer of pulsating chords fills out the frequencies underneath (source captioned "the CS-50 to Russ's Sheep," unresolved/not confidently identified).
   - → [[Guitar Rig 7 FX]], [[Automation]], [[Vintage Gear Worklist]] — loner, [the secret samplemaker behind Southside's best beats!?](https://www.youtube.com/watch?v=WLOHe9CJChY)
 - **Arturia CS-80 V4, stabby attack manually chopped out for a smoother texture layer — a second independent confirmation of real use.**
@@ -788,7 +798,7 @@ sample_library_linked: false
   - → [[Plugin Wishlist]] — loner, [the secret samplemaker behind Southside's best beats!?](https://www.youtube.com/watch?v=WLOHe9CJChY)
 - **A plain sine wave for a very soft, quiet background melody** — the simplest possible synth source, used deliberately for a barely-there layer rather than a designed patch. Owned sine sources: [[Operator]], [[Analog]]. — loner, [the secret samplemaker behind Southside's best beats!?](https://www.youtube.com/watch?v=WLOHe9CJChY)
 - **A one-shot gliding pad with portamento turned up, used as a dedicated "switch" sound for a section transition**
-  - a single specific patch, not a generic pad, deliberately reused as a transition cue whenever the beat needs to signal a switch into a new section (the "Ballin'" glide sound).
+  - A single specific patch, not a generic pad, deliberately reused as a transition cue whenever the beat needs to signal a switch into a new section (the "Ballin'" glide sound).
   - → [[1 Synth Bed Track|Synth Bed Track]], [[Arrangement and Song Form]] — loner, [the secrets behind DJ Mustard's ICONIC beats!?](https://www.youtube.com/watch?v=bID1-whdYB0)
 - **A textured pulsating pad from a plain one-shot, run through Reverb → guitar amp → shaper box → EQ — the guitar-amp stage specifically is what turns a clean one-shot into "textured."**
   - Rebuilt twice with different attack/shaper settings for two different Mustard beats (a darker two-note power-chord pad for a Rihanna-style hook, and a glossier, more-attack version for a Post Malone-style beat) — same signal-chain recipe, two variants purely from parameter changes.
@@ -806,12 +816,12 @@ sample_library_linked: false
   - Paired with heavy compression + chorus on the source one-shot for a "dirty texture," and a separate distorted counter-melody layer.
   - → [[Pitch and Formant]], [[Modulation]] — loner, [how Frank Dukes changed sample-making forever!?](https://www.youtube.com/watch?v=mKA2Ldh-19U)
 - **Two pad one-shots layered as the harmonic bed for an ambient/melodic flip**
-  - , filled out afterward with a chopped, spring-reverb'd vocal loop and a washed-out distorted-synth counter-melody.
+  - Filled out afterward with a chopped, spring-reverb'd vocal loop and a washed-out distorted-synth counter-melody.
   - Recreating Frank Dukes' post-Kingsway, *House of Balloons*-era sound.
   - → [[Reverb]], [[Sampling and Sound Selection]] — loner, [how Frank Dukes changed sample-making forever!?](https://www.youtube.com/watch?v=mKA2Ldh-19U)
 - **A Casio CZ-5000-style vintage synth, rebuilt by layering two DIFFERENT CZ-emulation VSTs and processing them hard.**
-  - Mk.gee's song "CZ" uses a real Casio CZ-5000
-  - Recreated with "Virtual CZ" (preset **"Sharp Angle"**) layered under a second, different CZ emulation (Arturia's)
+  - Mk.gee's song "CZ" uses a real Casio CZ-5000.
+  - Recreated with "Virtual CZ" (preset **"Sharp Angle"**) layered under a second, different CZ emulation (Arturia's).
   - The two emulations alone don't approach the real synth's richness, so the character comes from the chain after: **flanger → chorus → tape (envelope-mode noise) → plate reverb → distortion → heavy compression at the very end** (the compression is what reveals the texture the earlier noise/flanger stages add).
   - Leave the first note of each bar silent (room for the bass to enter).
   - No CZ hardware/plugin owned → [[Vintage Gear Worklist]] (Casio CZ-101 already queued, closest tracked unit).
@@ -822,16 +832,16 @@ sample_library_linked: false
   - → [[Ear Candy and Hiding Synths]], [[Plugin Wishlist]] — loner, [the secrets behind Mk.gee's HYPNOTIC production!?](https://www.youtube.com/watch?v=969p5Q4JSZU)
 - **Tonal (pitched) synth percussion for an intro, browsed from a "memory mode" preset bank** — inspired by the pitched synth-percussion intro on "How Many Miles." → [[Arrangement and Song Form]] — loner, [the secrets behind Mk.gee's HYPNOTIC production!?](https://www.youtube.com/watch?v=969p5Q4JSZU)
 - **Layers Legacy ("Vintage Upright Warped" preset) as the go-to vintage soul-chop piano, room-reverb'd for a "small vintage studio" feel**
-  - Confirms and re-identifies the sample library heard/captioned elsewhere on this page as "layer's/L's/Leia's Legacy" (line below): a separate video spells the sponsor tool consistently across four different mishears ("lers/Le's/Leia's/L's Legacy"), read here as **Layers Legacy**
-  - a vintage-vst-and-one-shot bundle with its own Roads-style piano, synth VSTs, and drum/bass/vocal/string one-shot kits (see [[Plugin Wishlist]]).
+  - Confirms and re-identifies the sample library heard/captioned elsewhere on this page as "layer's/L's/Leia's Legacy" (line below): a separate video spells the sponsor tool consistently across four different mishears ("lers/Le's/Leia's/L's Legacy"), read here as **Layers Legacy**.
+  - A vintage-vst-and-one-shot bundle with its own Roads-style piano, synth VSTs, and drum/bass/vocal/string one-shot kits (see [[Plugin Wishlist]]).
   - The core soul-chop piano recipe: "Vintage Upright Warped" preset piano + a MIDI performance, run through a single room reverb — that one-reverb-and-nothing-else constraint is deliberately simple, standing in for the era's limited studio gear.
   - → [[Sampling and Sound Selection]], [[Reverb]] — loner, [how Kanye West changed sampling FOREVER!?](https://www.youtube.com/watch?v=AwtJV33IWPA)
 - **Layers Legacy "Retro Roads" preset pair for a stabby modern key sound: the plain "Room" preset for ambient chords, the "Warped" preset (more crunchy/detuned) run through an amp for a stabby lead**
-  - Recreating Hotline Bling's stabby key: Retro Roads' Warped preset (more crunchy/detuned-sounding than the plain vintage preset) run through a guitar-style amp, "which a lot of instruments will run through," for the character
+  - Recreating Hotline Bling's stabby key: Retro Roads' Warped preset (more crunchy/detuned-sounding than the plain vintage preset) run through a guitar-style amp, "which a lot of instruments will run through," for the character.
   - The plain Room preset is the separate go-to for ambient chord beds (used for the Pound Cake-style vocal treatment, see Vocals section below).
   - → [[Sound Palette]] — loner, [how Kanye West changed sampling FOREVER!?](https://www.youtube.com/watch?v=AwtJV33IWPA)
 - **"Vintage Upright" room piano preset layered with an organ one-shot, a vocal loop, and an acoustic bass one-shot, then real piano/string phrases on top**
-  - a mid-song switch-up bed built entirely from one sample library (heard in auto-captions as "layer's/L's/Leia's Legacy" — name not confidently identified).
+  - A mid-song switch-up bed built entirely from one sample library (heard in auto-captions as "layer's/L's/Leia's Legacy" — name not confidently identified).
   - Stack a preset + one-shots + real-instrument phrases from the same library rather than one sound doing all the work.
   - → [[Sampling and Sound Selection]], [[Layering and Stacking]] — loner, [these '100 GIGS' production tricks are INSANE!?](https://www.youtube.com/watch?v=IF0K7RVi_rk)
 - **Ableton's stock Upright Piano, pushed through a heavily-flattened compressor + stacked chorus + a velocity-linked filter + reverb-before-comp, for a distressed, "haunted" Arca-style piano.**
@@ -839,7 +849,7 @@ sample_library_linked: false
   - Full recipe: [[Arca Piano]].
   - → [[Arca Piano]], [[Glue Compressor]], [[Chorus-Ensemble]], [[Auto Filter]] — asd, [ableton sound design | DECONSTRUCTION STUDY [ver. 1] Arca Inspired Piano](https://www.youtube.com/watch?v=equNWJvGVio)
 - **A soft synth voiced to read as an organ, for sad/wintery melodic chords**
-  - The Weeknd's "Snow Child" (*After Hours*) uses a soft synth patch deliberately voiced with an organ-like character (rounder, less brassy than a typical pad) rather than an obviously synthetic tone, adding to a cold/dark emotional read
+  - The Weeknd's "Snow Child" (*After Hours*) uses a soft synth patch deliberately voiced with an organ-like character (rounder, less brassy than a typical pad) rather than an obviously synthetic tone, adding to a cold/dark emotional read.
   - Pair with a descending chord progression + descending counter-melody, see [[Melody Writing]].
   - → [[BED Slot]] — loner, [the production secrets behind the weeknd's evolving sound!?](https://www.youtube.com/watch?v=GMeZtNImaT0)
 - **Dawn FM synth-pop pad build: saw + square blended ~70/30, one oscillator tuned a major-key interval above the other (not unison), then Chorus → Reverb → Overdrive**
@@ -860,9 +870,9 @@ sample_library_linked: false
   - → [[Ear Candy and Hiding Synths]] — loner, [the secrets behind mike dean's 'rodeo' production!?](https://www.youtube.com/watch?v=V9FhndW8t74)
 - **"Cage Beast" preset (Analog Lab) for an aggressive outro synth bass**
   - Chosen specifically for its aggressive character to anchor a Mike Dean-style outro synth stack, paired with a synth brass that tracks the top chord note.
-  - — loner, [the secrets behind mike dean's 'rodeo' production!?](https://www.youtube.com/watch?v=V9FhndW8t74)
+  - *Source:* loner, [the secrets behind mike dean's 'rodeo' production!?](https://www.youtube.com/watch?v=V9FhndW8t74)
 - **A from-scratch textured bell one-shot**
-  - Sine oscillator, short attack/decay with sustain pulled to zero and release raised (the bell envelope shape), a pre-existing bell one-shot layered in via a second sampler engine with its attack stripped for extra texture, then a built-in FX chain (short un-synced delay, mono-width long-pre-delay reverb, near-maxed detuned chorus)
+  - Sine oscillator, short attack/decay with sustain pulled to zero and release raised (the bell envelope shape), a pre-existing bell one-shot layered in via a second sampler engine with its attack stripped for extra texture, then a built-in FX chain (short un-synced delay, mono-width long-pre-delay reverb, near-maxed detuned chorus).
   - Optionally deepened with an LFO-modulated pitch-shift delay for an evolving "guitar pedal" texture.
   - Recipe on [[Serum 2]] (Pigments-equivalent build).
   - → [[Serum 2]], [[Sound Palette]] — loner, [these one shot secrets will transform your melodies!?](https://www.youtube.com/watch?v=TNLIX3Z4Ohk)
@@ -874,18 +884,18 @@ sample_library_linked: false
   - (no Matriarch VST exists) — deliberately loose, un-gridded timing even from a sampled source, "that's how Mike Dean does it."
   - → [[Sampling and Sound Selection]], [[Rhythm and Groove]] — loner, [mike dean's secret 'astroworld' synth techniques!?](https://www.youtube.com/watch?v=2bJGXDlSFdY)
 - **A "synth key bell" lead with a fast up/down melodic contour chosen for its shape, not just its tone**
-  - a bell-toned synth whose melody rises and falls quickly, picked specifically because the contour reads as a "roller coaster" to match an *Astroworld*-themed track.
+  - A bell-toned synth whose melody rises and falls quickly, picked specifically because the contour reads as a "roller coaster" to match an *Astroworld*-themed track.
   - → [[Melody Writing]] — loner, [mike dean's secret 'astroworld' synth techniques!?](https://www.youtube.com/watch?v=2bJGXDlSFdY)
 - **Rhodes-preset electric piano (Arturia Wurli V, heard/captioned as "Whirly V2") + reverb + heavy compression + tremolo, for a "Stop Trying to Be God"-style outro**
   - Chose the Rhodes preset within Wurli V specifically, then stacked reverb, noticeably heavy compression, and clearly audible tremolo on top.
   - → [[Modulation]] — loner, [mike dean's secret 'astroworld' synth techniques!?](https://www.youtube.com/watch?v=2bJGXDlSFdY)
 - **A "woozy" synth-organ preset as a stand-in for a scarcely-used real organ layer** — used in place of sourcing an actual organ patch, for the same semi-detuned, unusual organ character. — loner, [mike dean's secret 'astroworld' synth techniques!?](https://www.youtube.com/watch?v=2bJGXDlSFdY)
 - **Kill September's one-shot kit**
-  - a producer sample kit (arp runs, glitchy chopped chords, textures, melodies) used repeatedly as a substitute source when no VST exists for the target hardware (the Moog Matriarch here) and as a general texture-layer source.
+  - A producer sample kit (arp runs, glitchy chopped chords, textures, melodies) used repeatedly as a substitute source when no VST exists for the target hardware (the Moog Matriarch here) and as a general texture-layer source.
   - → [[Sampling and Sound Selection]] — loner, [mike dean's secret 'astroworld' synth techniques!?](https://www.youtube.com/watch?v=2bJGXDlSFdY)
 - **An organ patch with its harmonics stripped away, for a soft, dark, almost-synth-like pad**
-  - Inspired by classical pipe-organ registration stops that remove most of an organ's harmonic content, leaving a very soft, gorgeous, low-harmonic tone that reads closer to a synth than a traditional organ
-  - a deliberate "start from an organ, then subtract" sound-design move rather than starting from a synth patch directly.
+  - Inspired by classical pipe-organ registration stops that remove most of an organ's harmonic content, leaving a very soft, gorgeous, low-harmonic tone that reads closer to a synth than a traditional organ.
+  - A deliberate "start from an organ, then subtract" sound-design move rather than starting from a synth patch directly.
   - → [[House - EDM]] — Max Konyi, [House Music Tutorial in Studio One in 15 Minutes | Weekly Challenge #04](https://www.youtube.com/watch?v=CIO3Z_a0gaA)
 - **8-bit/chiptune lead + harmony patches for a "video gamey" genre-fusion aesthetic**
   - Square/triangle-wave-style leads and arpeggiated chip harmonies mixed alongside "real"/sampled instrument sources in the same track, not a pure retro pastiche.
@@ -927,9 +937,9 @@ sample_library_linked: false
 - **The "Disclosure sine" = Logic Vocoder in synth mode** (mode 49, top knob 0) with the **white↔blue noise blend** for a Prophet-ish character; the day-one signature bleep → [[Decimort 2]] for top sizzle — Disclosure, [Birthday](https://youtu.be/b-6x_4XRwOQ)
 - **Keyscape toy-piano with the *tone* knob fully down** — leaves just the mechanical clatter as a clunky texture layer under a synth; **Omnisphere "coin-plucked kalimba"** for a phased pluck; **Poly6 "garage string"** as a subtle counter-melody → [[Keyscape]] / [[Omnisphere]] — Disclosure, [Birthday](https://youtu.be/b-6x_4XRwOQ)
 - **Self-made bit-crushed sub sample**
-  - One nice sub note (+ noise) bounced to a sampler so the crush moves with the note
+  - One nice sub note (+ noise) bounced to a sampler so the crush moves with the note.
   - Layer octave-ups + a bass-guitar sampler to make a low sub *audible*, not just felt → [[1 Digital Bass Track|Digital Bass Track]]
-  - — Disclosure, [Birthday](https://youtu.be/b-6x_4XRwOQ)
+  - *Source:* Disclosure, [Birthday](https://youtu.be/b-6x_4XRwOQ)
 - **The origin "beeps" = a Juno square wave, rising/falling, velocity-controlled** — dead simple, sits great with drums; became a signature on nearly every track → [[1 Digital Bass Track|Digital Bass Track]] — Disclosure, [F For You](https://youtu.be/z8oFLozPtbg)
 - **Sylenth1 square-wave bass through a phaser, bounced to audio** — the phaser setting *is* the movement; print it to lock it → [[1 Digital Bass Track|Digital Bass Track]] — Disclosure, [F For You](https://youtu.be/z8oFLozPtbg)
 - **[[Poly6]] (pads) + [[Monark]] (bass) = "the blueprint of ENERGY"** — the two most-used plugins on the album; make them breathe by performing the filter live off mapped MIDI knobs → [[Automation]] — Disclosure, [Who Knew](https://youtu.be/e9d7KYEG3VM)
@@ -942,7 +952,8 @@ sample_library_linked: false
 
 ## 🎙 Lo-fi / character mics
 - **A passive speaker used as a THIRD mic on a snare drum (alongside a close dynamic + a condenser), specifically to fill the 200–400 Hz lower-mid pocket and add ambience/tail — the snare-specific companion to the NS10-on-kick trick below.**
-  - "545, add the 64, then add a speaker — you can hear how it fills in that lower mid-range area, that two-three-four-hundred area, and actually adds a little bit of ambience to the snare, a little bit tail. So without it, it gets really tight... you want to use it to taste." Same speaker was also used as a third kick mic in the same session (switched on/off to demonstrate its contribution, no frequency target given for that use).
+  - "545, add the 64, then add a speaker — you can hear how it fills in that lower mid-range area, that two-three-four-hundred area, and actually adds a little bit of ambience to the snare, a little bit tail. So without it, it gets really tight... you want to use it to taste."
+  - The same speaker was also used as a third kick mic in the same session (switched on and off to demonstrate its contribution; no frequency target given for that use).
   - → [[SUB Slot]], [[BASS Slot]], [[Drum Mic Technique]] — Mix with the Masters (Jack Joseph Puig), [[Tracking drums with Jack Joseph Puig]]
 - **A deliberately bad-sounding "birdcage" mic run through its own distortion-flavored processing, layered on a full drum kit purely for attitude, contrasted against a cleaner "American" mic that picks up the kick/snare's front end well.**
   - "Obviously not great sound, but a [good] sound you can add for attitude." Switchable as a pair — the kit reads "very natural" with them off, "much cooler" with them on.
@@ -969,15 +980,27 @@ sample_library_linked: false
   - Not owned — see [[Neumann U47]], comparison point to the owned [[Neumann TLM 102]].
   - → [[Vocal Mic Technique]] — Al Schmitt (Mix with the Masters), [[Recording techniques with Al Schmitt]]
 - **Sony C800 or Elam 251 for a warm, rich tracking-vocal sound on a genuinely good singer**
-  - Go-to mic pair for capturing warmth rather than correcting a problem voice
+  - Go-to mic pair for capturing warmth rather than correcting a problem voice.
   - The Elam 251 specifically chosen on one session "because it has warmth to it," to catch already-strong singers' full richness rather than adding brightness.
   - → [[Vocal Mic Technique]] — Kuk Harrell, [[Radio-ready vocal effects with Kuk Harrell]]
 - **A Splice search for "middle eastern vocals," picked specifically for a dark, airy character — pitched down to fit the song's key, time-stretched, and chopped down to only the wanted portion of the phrase, for a dark UK drill build's second melodic element.**
-  - Chain: a gating ShaperBox "basic" preset (pulses in and out, stop-start) → a half-time device's "quarter" preset → EQ cutting both highs and lows → a "Sound Shifter" pitched up a full octave with its on/off state automated (only engaging at chosen points, then automated ON for the whole hook — see [[Pitch and Formant]], [[Plugin Wishlist]]) → a big, heavy-mix reverb → a tremolo control panning it side to side (see [[Modulation]]).
+  - Chain:
+    - A gating ShaperBox "basic" preset (pulses in and out, stop-start).
+    - → a half-time device's "quarter" preset.
+    - → EQ cutting both highs and lows.
+    - → a "Sound Shifter" pitched up a full octave, its on/off state automated (engages at chosen points, then ON for the whole hook; see [[Pitch and Formant]], [[Plugin Wishlist]]).
+    - → a big, heavy-mix reverb.
+    - → a tremolo control panning it side to side (see [[Modulation]]).
   - → [[Sampling and Sound Selection]], [[Pitch and Formant]], [[Modulation]], [[Reverb]] (effect), [[Plugin Wishlist]] — loner, [how to make hard drill beats with synths from scratch (headie one, drake etc.)](https://www.youtube.com/watch?v=rcJ-j6X9bAU)
-- **A 6-stage 2000s R&B lead-vocal chain, reused identically on the harmonies (which land only at the end of each 4 bars): octave-up pitch → [[Little AlterBoy]] → [[Pro-Q 4|Pro-Q 3]] (highs+lows cut) → [[Decapitator]] ("mild tube vox" preset, reached for ONLY when the vocal isn't cutting through) → an unconfirmed "Intensity" reverb ("vocal distance sci-fi" preset, near-full wet — third confirmed sighting, see [[Plugin Wishlist]]) → a super light delay.**
+- **A 6-stage 2000s R&B lead-vocal chain**, reused identically on the harmonies (which land only at the end of each 4 bars):
+  - Octave-up pitch.
+  - → [[Little AlterBoy]].
+  - → [[Pro-Q 4|Pro-Q 3]] (highs + lows cut).
+  - → [[Decapitator]] ("mild tube vox" preset; reached for ONLY when the vocal isn't cutting through).
+  - → an unconfirmed "Intensity" reverb ("vocal distance sci-fi" preset, near-full wet; third confirmed sighting, see [[Plugin Wishlist]]).
+  - → a super light delay.
   - → [[Little AlterBoy]], [[Decapitator]], [[Pro-Q 4]], [[Reverb]] (effect), [[Delay]] (effect), [[Vocal Stacks and Ad-libs]], [[Plugin Wishlist]], [[2000s R&B Piano Sample Chain]]
-  - — loner, [how to make a 2000's r&b sample & flip it into a beat for tory lanez/bryson tiller](https://www.youtube.com/watch?v=sPqBmZLaDM4)
+  - *Source:* loner, [how to make a 2000's r&b sample & flip it into a beat for tory lanez/bryson tiller](https://www.youtube.com/watch?v=sPqBmZLaDM4)
 - **A melodic Splice vocal chop, time-stretched + pitched into key, then edited down to just the good gap/phrase — filtered, drowned in reverb, forced mono, and panned right for a "super far" placement, with a matching ambient guitar layer doubled into the same stereo spot.**
   - Searched Splice specifically for a melodic chop after the core instrumental layers (chords, guitar) were built, so the vocal candidates could be judged against an existing vibe.
   - → [[Sampling and Sound Selection]], [[Reverb]] (effect), [[EQ]], [[Depth and Space]] — loner, [making a soulful afrobeats beat for rema & wizkid from scratch (use voice notes to start ideas!?)](https://www.youtube.com/watch?v=e-KvnLXHAy4)
@@ -991,13 +1014,16 @@ sample_library_linked: false
   - Full writeup: [[Vocal Stacks and Ad-libs]] § From videos, [[Sampling and Sound Selection]].
   - → [[Delay]], [[Reverb]], [[EQ]], [[Future-Style Vintage Sample Chain]] — loner, [this is how frank dukes & cubeatz make vintage samples in 2022!?](https://www.youtube.com/watch?v=Nak-TAIPQ-c)
 - **A 4-layer "choir from one voice" recipe — main/low/high/mid-different-tone takes, each given a different [[Little AlterBoy]] pitch/formant setting and reverb length, bounced to one stem.**
-  - No external singers needed for a convincing gospel-style choir texture: main = lightest touch
-  - a second layer pitched up a full octave (formant down, paired with main's reverb to fuse)
-  - a third layer sharing that pitch/formant setting but a longer, heavier reverb since it reads more exposed
-  - a low layer skipping AlterBoy for EQ + [[Decapitator]] crunch instead.
+  - No external singers needed for a convincing gospel-style choir texture: main = lightest touch.
+  - A second layer pitched up a full octave (formant down, paired with main's reverb to fuse).
+  - A third layer sharing that pitch/formant setting but a longer, heavier reverb since it reads more exposed.
+  - A low layer skipping AlterBoy for EQ + [[Decapitator]] crunch instead.
   - Full breakdown: [[Vocal Stacks and Ad-libs]] § From videos, [[2 Ensemble Stack Group|Ensemble Stack Group]].
   - → [[Little AlterBoy]], [[Decapitator]], [[Reverb]] — loner, [making a soulful/emotional gospel sample for lil durk & lil baby (turning my vocals into a choir)](https://www.youtube.com/watch?v=nHBEE-uvq4M)
-- **Spitfire Augmented Voices (VST instrument, not a sampled recording) as an actual vocal-melody substitute — a "real choirs" preset for a big, realistic topline melody, ShaperBox's filter preset "Half" for rhythmic pulse, plus two more distinct roles from the same instrument in one build: a layered textural companion sound as an accent (run through an unconfirmed "Eternity" delay's "broken tape player" preset for detune/distortion), and a Lead-section preset for a counter-melody finished with a long, high-feedback ping-pong delay.**
+- **Spitfire Augmented Voices (a VST instrument, not a sampled recording) as an actual vocal-melody substitute.** Three roles from one instrument in one build:
+  - A "real choirs" preset for a big, realistic topline melody, with ShaperBox's filter preset "Half" for rhythmic pulse.
+  - A layered textural companion sound as an accent, run through an unconfirmed "Eternity" delay's "broken tape player" preset for detune and distortion.
+  - A Lead-section preset for a counter-melody, finished with a long, high-feedback ping-pong delay.
   - The video's explicit premise is testing whether this instrument is "the next best thing for adding vocals to your samples" without a real take.
   - → [[Shaper]], [[Delay]], [[Plugin Wishlist]] — loner, [is this the best new vst for adding vocals to your melodies!?](https://www.youtube.com/watch?v=uQyDT0NEfTE)
 - **A vocal hook sourced from Output Arcade (unowned, see [[Plugin Wishlist]]) back in 2019 — today's preference has shifted to Splice or the producer's own recorded vocals for the same role.**
@@ -1012,9 +1038,9 @@ sample_library_linked: false
   - "This is what takes a sample from good to great."
   - → [[Auto-Tune Pro]], [[Little AlterBoy]], [[ValhallaVintageVerb]], [[Vocal Stacks and Ad-libs]], [[Kendrick Lamar Soul Sample Chain]] — loner, [how to make the most realistic vintage soul samples for kendrick lamar!?](https://www.youtube.com/watch?v=oMbeATqXOww)
 - **Real double takes, pushed back in the mix, plus a direct recreation of the Beatles' "Blue Jay Way" reverse-vocal-through-a-Leslie trick.**
-  - Record the vocal twice, matched as closely as possible (a real double, not an ADT fake)
-  - EQ cutting both low and high end
-  - Reverb (Abbey Road Chambers) + compression + a speaker/mic-sim plugin ("Speakers," unowned, see [[Plugin Wishlist]])
+  - Record the vocal twice, matched as closely as possible (a real double, not an ADT fake).
+  - EQ cutting both low and high end.
+  - Reverb (Abbey Road Chambers) + compression + a speaker/mic-sim plugin ("Speakers," unowned, see [[Plugin Wishlist]]).
   - Then bounce, reverse, and chop two short sections back in as lead-ins, finished with a phaser + vintage reverb.
   - → [[Artificial Double Tracking (ADT)]], [[Reverb]], [[Beatles Psych-Rock Sample Chain]] — loner, [these 1960's production secrets will change the way you make samples!?](https://www.youtube.com/watch?v=Ngz_fZraTP4)
 - **Search Splice explicitly for MINIMALLY-processed vocal samples, and reject anything with auto-tune or delay baked in, for period accuracy.**
@@ -1037,7 +1063,7 @@ sample_library_linked: false
   - For a "huge soundscape" ging-alias vocal treatment, inspired by Frank Ocean's "Ivy": compressing after the reverbs brings the reverb tail's texture forward, where compressing first would only tame the dry input.
   - → [[Reverb]], [[Compression]], [[PanMan]] — loner, [how Frank Dukes changed sample-making forever!?](https://www.youtube.com/watch?v=mKA2Ldh-19U)
 - **Layers Legacy vocal riff, room-reverb'd, for a vintage soul-sample vocal layer OR heavy reverb+delay'd for a modern "Pound Cake"-style flip**
-  - Two distinct treatments of the same source-library vocal phrase: for the vintage soul-chop recreation, a single room reverb (matching the piano/bass treatment above, for a consistent "small vintage studio" character)
+  - Two distinct treatments of the same source-library vocal phrase: for the vintage soul-chop recreation, a single room reverb (matching the piano/bass treatment above, for a consistent "small vintage studio" character).
   - For the modern comparison case, the same kind of wet vocal phrase instead gets heavy reverb AND delay stacked together, plus ambient chords underneath (Retro Roads "Room" preset) — the modern era's fancier reverb/delay units doing what the vintage single-reverb constraint couldn't.
   - → [[Reverb]], [[Delay]], [[Sampling and Sound Selection]] — loner, [how Kanye West changed sampling FOREVER!?](https://www.youtube.com/watch?v=AwtJV33IWPA)
 - **A glitched-out lossy vocal chop, then a separate pitched-up texture loop layered on top — two distinct vocal-texture moves stacked, not one.**
@@ -1051,7 +1077,7 @@ sample_library_linked: false
   - "Nothing Without You" (The Weeknd) carries low, pulsing ambient vocal layers behind the main elements; recreated from **Splice vocal one-shots/loops** rather than original takes — a fast route to that texture without tracking vocals.
   - → [[Ambient Texture and Field Recording]] — loner, [the production secrets behind the weeknd's evolving sound!?](https://www.youtube.com/watch?v=GMeZtNImaT0)
 - **Choir sample as an intro seed layer**
-  - a choir sample pulled from The Weeknd's "All I Know" seeded the intro of a Starboy-inspired beat, under a heavier synth bass and a distorted tom.
+  - A choir sample pulled from The Weeknd's "All I Know" seeded the intro of a Starboy-inspired beat, under a heavier synth bass and a distorted tom.
   - → [[Layering and Stacking]] — loner, [the production secrets behind the weeknd's evolving sound!?](https://www.youtube.com/watch?v=GMeZtNImaT0)
 - **Phone-filter track for cut-through ad-libs** — a band-limited center ad-lib lane slices between the mains without being louder — Kenny Beats, [New Vocal Chain 2022](https://youtu.be/-SvBNOBWJ_8)
 - **Whisper layer** for air; record through a bright chain (U87 / Sony C100 / Telefunken → Neve → Tube-Tech / LA-2A) and tame after → [[De-essing]] — Disclosure, [Latch](https://youtu.be/u-0Q41XB7U4) / [Deeper](https://youtu.be/SM0FZ58ckVw)
@@ -1067,7 +1093,7 @@ sample_library_linked: false
   - The general principle: an ambient texture (continuous, low-attention) and an accent hit (placed, high-attention) inside the same "weather"/environmental sound are two different production decisions, not one layer treated uniformly.
   - → [[Ambient Texture and Field Recording]] — David Bennett Music Theory, [I recreated "Riders On The Storm" by The Doors from scratch](https://www.youtube.com/watch?v=0PSLvxH21B8)
 - **A chorus-2-only synth built by pitching a single sound into chords until it sounds like it's "falling apart" — a deliberately degraded texture landing somewhere between accordion and a lo-fi phone recording, without that being the intent.**
-  - Built the same way as an earlier synth in the song (one core sound, pitched to form chords) but pushed further into degradation for a distinct chorus-2 identity when blended against the first synth
+  - Built the same way as an earlier synth in the song (one core sound, pitched to form chords) but pushed further into degradation for a distinct chorus-2 identity when blended against the first synth.
   - Colored with UAD Ampex (Warmth) + UAD Studer A800 (Vintage) with hum/hiss deliberately left on for grit.
   - → [[Ambient Texture and Field Recording]], [[Saturation and Distortion]], [[Vintage Gear Worklist]] — Mix with the Masters (Stelios), [[Vocal and synth production with Stelios]]
 - **A marimba with light effects, deliberately kept structurally simple and low-sitting in the verses — not the lead part, but described as playing "an incredibly important role" purely because of where it fits into the arrangement puzzle.**
@@ -1079,13 +1105,13 @@ sample_library_linked: false
   - → [[Layering and Stacking]] — Mix with the Masters (Jack Antonoff), [[How Jack Antonoff creates songs from small ideas]]
 - **A rubber band and a cardboard box, sampled with imagination, over a bought library you never really explore.**
   - Hans Zimmer's closing thesis on where great custom sounds actually come from: "you don't have to go out and sample a huge orchestra... but if you have a rubber band and a cardboard box, and you can think of a really cool way of using that, and sampling that, and making a score out of that"
-  - a found-object starting point worth trying before reaching for a preset library, full context on [[Sampling and Sound Selection]].
+  - A found-object starting point worth trying before reaching for a preset library, full context on [[Sampling and Sound Selection]].
   - → [[Ambient Texture and Field Recording]], [[Sampling and Sound Selection]] — Hans Zimmer, [[Hans Zimmer's use of computers and samples in orchestral music]]
 - **A literal bird-sound layer, deliberately on-the-nose given the song's own title, mixed low and in the background throughout.**
   - Billie Eilish's "Birds of a Feather" — Finneas and the interviewer both call out the literalism directly ("a little on the nose and literal") but kept it anyway "because they sounded nice." Companion texture on the same build: a stereo mellotron pair, kept deliberately delicate and quiet, fading in over the second half of the first verse and living through the pre-chorus.
   - → [[Ambient Texture and Field Recording]] — Finneas, [[Behind the Track - 'BIRDS OF A FEATHER' by Billie Eilish]]
 - **A pitched-down, filtered Battery 4 drum pass used purely as background nostalgia, not a functioning drum part.**
-  - On a from-scratch '90s R&B sample: a very basic pattern in Battery 4 (unowned — see [[Plugin Wishlist]]) is bounced to audio, pitched down, filtered (highs and lows cut), and buried well down in the mix
+  - On a from-scratch '90s R&B sample: a very basic pattern in Battery 4 (unowned — see [[Plugin Wishlist]]) is bounced to audio, pitched down, filtered (highs and lows cut), and buried well down in the mix.
   - "just so you can have this extra level of texture and nostalgic feeling." A texture-only role for a drum-machine source, distinct from Battery 4's more usual full-kit uses logged elsewhere on this page.
   - → [[Plugin Wishlist]], [[90s R&B Sample Chain]] — loner, [how to make your own 90's rnb samples](https://www.youtube.com/watch?v=PQjIBDgJehQ)
 - **A water-stream sound effect, volume pulled way down and low end cut, purely for atmosphere on a chill/ambient Frank Ocean-style beat.**
@@ -1093,7 +1119,7 @@ sample_library_linked: false
   - → [[EQ]], [[Ambient Texture and Field Recording]], [[Frank Ocean Chill Ambient Chain]] — loner, [how to make chill ambient beats for frank ocean (sad/melodic chord technique)](https://www.youtube.com/watch?v=whI75NJcom8)
 - **Arturia Analog Lab's Impulse bank, fifth confirmed reuse — the "Louis and XY" (Louis of Loophole) bank again, this time for a minimal glittery high-end texture layer built around a found a cappella.**
   - Kept extremely minimal — just the last three notes of a chord progression, played once, purely for a textural high-end element rather than a melodic part.
-  - Chain: heavy reverb (low end cut from the return)
+  - Chain: heavy reverb (low end cut from the return).
   - → [[Ghz Loh1 3]] high-cut filter. → [[Ghz Loh1 3]], [[Chains/5 Inst & Synth/1 Electric Piano Track|Electric Piano Track]], [[Plugin Wishlist]] — loner, [we made a crazy r&b trapsoul song!? (making a beat from scratch around an acapella)](https://www.youtube.com/watch?v=39aHjEJ5-FU)
 - **An unprocessed percussion loop (owned-lane match: [[XO]]) and a rain-noise one-shot, both from a personal one-shot kit, stacked under an underwater synth pad with no further processing.**
   - Both layers were used exactly as pulled — the perc loop "sounded really good as it is" — a reminder that texture layers don't always need a processing chain when the source already fits.
@@ -1102,14 +1128,14 @@ sample_library_linked: false
   - Mellotron V ("the melotron"): loop the old one-shot, move the start, pitch down an octave, add flutter + the instrument's own tape saturation/noise, then bit crusher → flanger → reverb → rotary speaker.
   - → [[Ambient Texture and Field Recording]], [[Sampling and Sound Selection]], [[Plugin Wishlist]] — loner, [easy ambient sound design technique!? | making a melodic r&b synth beat for drake from scratch](https://www.youtube.com/watch?v=I5nYK1mCmW4)
 - **Kill September's one-shot kit, reused again as a melody source — with a Stretch-mode tip explicitly credited to a different creator's video, not presented as loner's own find.**
-  - A recurring go-to on this channel for texture/melody one-shots
+  - A recurring go-to on this channel for texture/melody one-shots.
   - This pass set the one-shots to Stretch mode first (so pitch changes don't shorten playback length), then ran the melody through heavy reverb, an octave-down pitch move, and a tight/heavy delay.
   - → [[Sampling and Sound Selection]], [[Simpler]], [[Reverb]], [[Delay]] — loner, [making a billboard number 1 pop beat for post malone's next album from scratch!?](https://www.youtube.com/watch?v=WX_IB6K-xIo)
 - **A "seaside" ambient texture + a separately chopped percussion loop, as two distinct finishing layers on a sample.**
   - Closing out a *Blind*-inspired ("SOS") R&B beat: a seaside/ocean-adjacent ambient texture for place/mood, plus a separately chopped perc loop for rhythmic ear candy — two different textural jobs, not one catch-all pass.
   - → [[Ambient Texture and Field Recording]] — loner, [the secrets behind sza's 'sos' production!?](https://www.youtube.com/watch?v=qbkFwpExtVQ)
 - **Simulated cross-mic bleed as a texture layer: tape hiss (mic circuit on, hiss up) bounced to audio, pitched up an octave, buried quietly under the mix — plus a separate Splice crowd-noise layer.**
-  - Recreating the audible bleed on every stem of the reference Marvin Gaye tracks (a byproduct of tracking everything live together in one room): print a pass through a tape-emulation plugin ("Reels") with its mic-noise button engaged and hiss turned up, bounce that to audio, pitch the bounce up an octave, and lay it quietly in the background
+  - Recreating the audible bleed on every stem of the reference Marvin Gaye tracks (a byproduct of tracking everything live together in one room): print a pass through a tape-emulation plugin ("Reels") with its mic-noise button engaged and hiss turned up, bounce that to audio, pitch the bounce up an octave, and lay it quietly in the background.
   - Plus a distinct crowd-noise sample from Splice layered alongside it to finish the "live room" illusion.
   - → [[Ambient Texture and Field Recording]], [[Layering and Stacking]], [[Plugin Wishlist]] — loner, [these 1970's soul secrets will change how you make melodies!?](https://www.youtube.com/watch?v=oRLzsshf6yg)
 - **A near-constant low-level background texture layer, present in "basically all" of a producer's work, not just an occasional accent.**
@@ -1130,16 +1156,16 @@ sample_library_linked: false
   - Rather than a lead instrument, a nylon guitar sample is treated as a percussion-family texture, sent to a small room reverb which itself also feeds a larger hall reverb — a scaled-down version of the tiered small→large reverb-layering system documented on [[Reverb]].
   - → [[Reverb]] — Max Konyi, [House Music Tutorial in Studio One in 15 Minutes | Weekly Challenge #04](https://www.youtube.com/watch?v=CIO3Z_a0gaA)
 - **Bolt-on thematic signifiers can flip a track's read without touching the arrangement**
-  - a handful of sourced, non-melodic layers (worked example: tubular/church bells for overtone-rich simple melodies, glockenspiel doubling the lead line, sleigh bells as pure non-melodic percussion, choir "oohs" as atmosphere) stacked onto an otherwise-normal track can make it read as an entirely different theme/season
+  - A handful of sourced, non-melodic layers (worked example: tubular/church bells for overtone-rich simple melodies, glockenspiel doubling the lead line, sleigh bells as pure non-melodic percussion, choir "oohs" as atmosphere) stacked onto an otherwise-normal track can make it read as an entirely different theme/season.
   - The same logic as vinyl crackle for "vintage" below, just genre/theme-agnostic.
   - Full breakdown (Christmas-specific) on [[Synthet - How to Make Every Christmas Song Ever]].
-  - — Synthet, [how to make every christmas song ever](https://www.youtube.com/watch?v=VUBH9u8Gx2g)
+  - *Source:* Synthet, [how to make every christmas song ever](https://www.youtube.com/watch?v=VUBH9u8Gx2g)
 - **Real cassette deck as a per-element color pass, tested head-to-head as an actual A/B (does it add texture, or is it just too lo-fi?)**
-  - An early-80s cassette deck routed individual song elements through it one at a time rather than a whole mix
+  - An early-80s cassette deck routed individual song elements through it one at a time rather than a whole mix.
   - The answer leaned positive enough to call it "one of my favorite things to send tracks through." A hardware analog for owned [[Cassette]] (Wavesfactory).
   - → [[Cassette]] — Zach Scholz, [This 1981 Cassette Deck Became My Favorite Plugin](https://www.youtube.com/watch?v=mIO8b3Eahbw)
 - **A "hot iron sizzle" rack whose character shifts with the played octave**
-  - a metallic/sizzling texture layer designed to sit in the background of a mix, deliberately voiced so it sounds meaningfully different depending on which octave it's played in — one sound source doing double duty as multiple textures just by transposing where it's triggered.
+  - A metallic/sizzling texture layer designed to sit in the background of a mix, deliberately voiced so it sounds meaningfully different depending on which octave it's played in — one sound source doing double duty as multiple textures just by transposing where it's triggered.
   - A "water starter" rack is the same idea applied to water/liquid-type ambience — a base patch built specifically to be the jumping-off point for any water sound rather than a single finished one.
   - → [[Plugin Wishlist]], [[Ambient Texture and Field Recording]] — dnksaus, [Instrument Racks + Dank Sauces Updates](https://www.youtube.com/watch?v=Kd16qh8_h4g)
 - **Found sound: tapping a guitar/desk with the room-talk left in (gated)**

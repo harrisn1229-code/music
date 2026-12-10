@@ -117,4 +117,6 @@ Jack Ruch lifted these from a Robin Ford performance video.
 
 ## From videos
 
-- **The complete vocabulary above: the rootless-9 base shape, the whole-step-to-major-6 fill, the half-step-up altered-V slide, the down-up chromatic neighbor + root stab, inserting functioning 2-5-1's into the blues rhythm part with both ♯9/♭9 altered-V voicing options, three borrowed Robin Ford voice-leading sequences (credited explicitly), the high-position 9th-chord cluster voicing with its own half-step altered move, and the interval-relationships-over-note-names practice philosophy.** — Jack Ruch, [[Advanced Blues Rhythm Guitar Lesson!]]
+- **The complete vocabulary above: the rootless-9 base shape, the whole-step-to-major-6 fill, the half-step-up altered-V slide**
+  - The down-up chromatic neighbor + root stab, inserting functioning 2-5-1's into the blues rhythm part with both ♯9/♭9 altered-V voicing options, three borrowed Robin Ford voice-leading sequences (credited explicitly), the high-position 9th-chord cluster voicing with its own half-step altered move, and the interval-relationships-over-note-names practice philosophy.
+  - Jack Ruch, [[Advanced Blues Rhythm Guitar Lesson!]]

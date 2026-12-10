@@ -44,7 +44,9 @@ Reconstructed from that summary plus the step-by-step build order he narrates:
 - **Bar 1:** chord lands **together with the bass on beat 1** (the *only* point in the whole 2-bar pattern where bass and chord attack simultaneously), then alone on **beat 2**, then on the **offbeat after beat 3** (the "&" of 3), then on the **offbeat right before the next bar's downbeat** (the "&" of 4 — an anticipation, arriving early into bar 2).
 - **Bar 2:** chord hits continue landing on offbeats through the bar (an "&" partway through, then the offbeat just before the last beat — the "&" of 3), with one final **on-the-beat** chord hit on **beat 4**, the last beat of the two-bar cycle, before the whole thing loops.
 - **Net feel: only 2 of the ~6 chord attacks in the whole two-bar cycle land on the beat** (bar 1 beat 1 — with the bass — and bar 2 beat 4); everything else is syncopated onto the "&"s. Jared calls this out directly as *"a lot of offbeats — that's what makes this so syncopated, it makes it so groovy."*
-- ⚠️ *Confidence note:* the individual offbeat slots in bar 2 are the least precisely stated part of the transcript (he demonstrates them musically rather than counting every one aloud) — the beats-1/2/4-on-the-beat-only rule above is a direct quote and solid; the exact 8th-note position of each bar-2 upbeat is a best reconstruction from the build sequence, not a verbatim count.
+- ⚠️ *Confidence note:* the individual offbeat slots in bar 2 are the least precisely stated part of the transcript (he demonstrates them musically rather than counting every one aloud)
+  - The beats-1/2/4-on-the-beat-only rule above is a direct quote and solid
+  - The exact 8th-note position of each bar-2 upbeat is a best reconstruction from the build sequence, not a verbatim count.
 
 **Right-hand touch:**
 - **"Planting"** — pre-place/prepare the plucking fingers on the strings just before the attack, which is what produces the characteristic rhythmic "bounce" rather than a flat pluck.

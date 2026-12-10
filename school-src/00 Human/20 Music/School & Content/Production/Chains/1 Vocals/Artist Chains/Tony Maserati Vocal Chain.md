@@ -44,7 +44,7 @@ Parallel vocal (intelligibility, automated up in dense sections) → BV chain (c
 Deliberately minimal — "he's meant to be part of the overall background sound, so I am doing very little":
 
 1. **Tape-based de-ess/thinning**
-   - Studer A800 tape machine (unowned — see [[Plugin Wishlist]]), **"Pop" preset/formula**, chosen specifically to make the voice thinner while adding analog character
+   - Studer A800 tape machine (unowned — see [[Plugin Wishlist]]), **"Pop" preset/formula**, chosen specifically to make the voice thinner while adding analog character.
    - The de-essing is a side effect of the tape stage, not a dedicated de-esser.
    - Owned best-match: [[Kramer Tape]], dialed toward thin/bright rather than warm/full.
 2. **Dynamic EQ dipping the ATTACKS** — [[Pro-Q 4|Pro-Q 3]], a dynamic band tuned to the transient/attack energy of the voice rather than a static frequency or sibilance. Owned equivalent: [[Pro-Q 4]].

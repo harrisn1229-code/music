@@ -43,7 +43,9 @@ briefed: backlog
 - Pad bus = dynamic-EQ the low-mids (they boost when 2–3 synths overlap) + Saturn clean-tube glue. Bass bus = heavier (two bit-crushers, two Saturns — tape + amp). Most delay/reverb/overdrive/pan/tremolo happens on each synth *before* the bus. → [[Multiband Compression]].
 
 ### The lo-fi "megaphone" post-chorus vocal (signature move)
-- **Record the vocal through the *worst mic in the building* — a Shure 520DX "Green Bullet" harmonica mic** — it captures no low-mids and no harsh super-highs (and has a built-in gain/preamp), giving the megaphone/telephone base tone *before* any plugins. Tracked **right in front of the speakers, no booth**, so the kick bleeds in. → [[Sound Selection Guide]], [[Saturation and Distortion]].
+- **Record the vocal through the *worst mic in the building* — a Shure 520DX "Green Bullet" harmonica mic**
+  - It captures no low-mids and no harsh super-highs (and has a built-in gain/preamp), giving the megaphone/telephone base tone *before* any plugins. Tracked **right in front of the speakers, no booth**, so the kick bleeds in.
+  - → [[Sound Selection Guide]], [[Saturation and Distortion]].
 - **Processing chain to "1940s gramophone":** cut rumble → hard comp → lots of overdrive → de-ess → **[[Decapitator]] taking the lead** → extra crackle/distortion → more comp → **brutal EQ (boost ~1 kHz for the "little old radio" sound**, lift the distorted crackle up top) → [[Oxford Inflator]] (driven into distortion) → de-ess + **[[Soothe2]]** (keeps it from being painful) → delays → reverb → bit-crusher (demonic finish). The plosive P's breaking up *are* the character. → [[Saturation and Distortion]].
 - **Pre-grit the clean vocal toward the distorted section** — on the main vocal bus, push a distortion (CamelPhat) hard but at ~20% mix so a little lo-fi radio grit sits under the clean verses, easing the ear toward the fully-crushed post-chorus (a "halfway house," not clean→distorted with no bridge). → [[Saturation and Distortion]].
 

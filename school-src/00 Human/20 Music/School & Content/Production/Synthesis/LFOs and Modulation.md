@@ -105,27 +105,27 @@ Sources aren't just LFOs — velocity, aftertouch, mod wheel, note number, rando
   - → [[Bass Design]] — Anthony Marinelli, [[How to Make Huge Sounds with 1 Oscillator]]
 
 - **Route filtered white noise into the OSCILLATOR's pitch input (not amplitude) for a subtle "breath" character on a whistle/wind-instrument patch — the Mort Garson/Plantasia lead.**
-  - Noise through a bandpass-style fixed filter bank (thinning broad white noise down to a narrower band) patched into the pitch/frequency driver adds a barely-audible flutter that reads as breathiness rather than obvious noise
-  - Described via a violin-rosin analogy: up close the bow noise is ugly and obvious, but at a normal listening distance (or with reverb) it just reads as tone with "bite" and personality
+  - Noise through a bandpass-style fixed filter bank (thinning broad white noise down to a narrower band) patched into the pitch/frequency driver adds a barely-audible flutter that reads as breathiness rather than obvious noise.
+  - Described via a violin-rosin analogy: up close the bow noise is ugly and obvious, but at a normal listening distance (or with reverb) it just reads as tone with "bite" and personality.
   - Dial the noise amount low enough that removing it entirely is what reveals how much it was doing.
   - Full patch is otherwise minimal: one triangle oscillator → mixer (for saturation) → filter (envelope-controlled cutoff, no resonance) → VCA (same envelope, normal-connected), plus glide and a fast, always-on vibrato for expression.
   - → [[Filters and Resonance]] — Anthony Marinelli, [[The Secret Behind Plantasias Iconic Whistle Sound]]
 
 - **The mod wheel is a routing choice (shape + destination), not a fixed vibrato control.**
-  - Swap the LFO shape feeding it — square instead of triangle/sine gives a rhythmic, "steppy" modulation rather than smooth vibrato
+  - Swap the LFO shape feeding it — square instead of triangle/sine gives a rhythmic, "steppy" modulation rather than smooth vibrato.
   - And swap the destination: routed to the filter instead of oscillator pitch, a fast LFO with a low static cutoff produces a sample-and-hold-like stepped texture without ever touching the wheel live.
-  - **Noise as an overlooked modulation/character source**: a small, subtle noise blend into a saw oscillator adds "personality" that reads as flat/bland without it — too much just reads as duller, not more textured, so a little goes a long way
+  - **Noise as an overlooked modulation/character source**: a small, subtle noise blend into a saw oscillator adds "personality" that reads as flat/bland without it — too much just reads as duller, not more textured, so a little goes a long way.
   - Layering a slow triangle LFO on top of a light noise blend gives a cassette-style wow-and-flutter warble.
-  - **PWM register gotcha**: pulse-width-modulation depth/rate that sounds fine in a high register can read as audibly out of tune in a low register at the identical settings — slow the rate (or reduce the pulse-width excursion) specifically for low notes
-  - a faster PWM rate works fine in the high register, including full chords.
+  - **PWM register gotcha**: pulse-width-modulation depth/rate that sounds fine in a high register can read as audibly out of tune in a low register at the identical settings — slow the rate (or reduce the pulse-width excursion) specifically for low notes.
+  - A faster PWM rate works fine in the high register, including full chords.
   - → [[Voice Architecture]] — Anthony Marinelli, [[Get MORE EXPRESSION Without Spending Money]]
 
 - **Sample a slow sine LFO instead of noise for a non-random, "trending" stepped modulation shape.**
-  - Sample & hold's usual input is noise (fully random stepped voltages)
-  - Feeding it a slow sine wave instead produces a stepped output that still follows the sine's overall rise-and-fall shape rather than jumping unpredictably
-  - a middle ground between a smooth LFO and full random, useful whenever a "stepped" character is wanted without giving up predictable direction.
-  - A separate general-purpose AR (attack/release only) envelope WITH a delay stage before it starts is worth having alongside the main ADSR specifically for effects that shouldn't begin the instant a note is struck
-  - a delayed vibrato onset, or a pad's filter that stays dull for a beat before blooming open.
+  - Sample & hold's usual input is noise (fully random stepped voltages).
+  - Feeding it a slow sine wave instead produces a stepped output that still follows the sine's overall rise-and-fall shape rather than jumping unpredictably.
+  - A middle ground between a smooth LFO and full random, useful whenever a "stepped" character is wanted without giving up predictable direction.
+  - A separate general-purpose AR (attack/release only) envelope WITH a delay stage before it starts is worth having alongside the main ADSR specifically for effects that shouldn't begin the instant a note is struck.
+  - A delayed vibrato onset, or a pad's filter that stays dull for a beat before blooming open.
   - Korg PS-3300 FS.
   - → [[Vintage Gear Worklist]] — Anthony Marinelli (feat. Korg's Luke), [[New Korg PS-3300 FS Deep Dive at NAMM 2024]]
 - **Clock-sync a sample & hold generator via its EXTERNAL clock input (not its own free-running internal clock) for random modulation that's genuinely locked to the track, not just near-tempo.**
@@ -135,16 +135,16 @@ Sources aren't just LFOs — velocity, aftertouch, mod wheel, note number, rando
   - Michael Jackson's "Beat It" hidden machine-gun texture.
   - → [[Filters and Resonance]] — Anthony Marinelli, [[MJ's Beat It - Hidden Machine Gun Sound]]
 - **Repoint a step sequencer's pitch-CV output at the FILTER instead of oscillator pitch, turning "pitch steps" into a rhythmic accent/gate pattern — then play the actual notes/chords live on the keyboard on top.**
-  - The sequencer's per-step voltages (normally read as a melody) instead open/close the filter step by step for a rhythmic pulse, while pitch is played spontaneously in real time rather than programmed
+  - The sequencer's per-step voltages (normally read as a melody) instead open/close the filter step by step for a rhythmic pulse, while pitch is played spontaneously in real time rather than programmed.
   - Same patch can hold a bassline, chord, or melodic phrase while the sequencer drives an independent groove underneath.
-  - Any pitched CV source works as the modulation input, not just a dedicated sequencer
+  - Any pitched CV source works as the modulation input, not just a dedicated sequencer.
   - Demonstrated by patching a second polyphonic synth's own output into the first synth's filter, so playing chords on the second instrument drives complex, chord-dependent rhythmic filter patterns on the first. → Anthony Marinelli, [[Why Most People Use Sequencers Wrong]]
 - **A shared "driver" oscillator, itself LFO-modulated, sends the SAME vibrato to multiple VCOs simultaneously — keeping them detuning together in sync, rather than drifting independently the way separate per-oscillator LFO routing would.**
-  - On a Moog modular (recreating The Beatles' "Here Comes the Sun" synth line): a sine LFO feeds an attenuator into the "driver" module, which controls the frequency of both audio oscillators at once
+  - On a Moog modular (recreating The Beatles' "Here Comes the Sun" synth line): a sine LFO feeds an attenuator into the "driver" module, which controls the frequency of both audio oscillators at once.
   - The mechanism behind the part's whistle-like top line and its vibrato-out ending.
   - Worth reaching for whenever multiple oscillators need to move together as one voice rather than spread apart.
   - → [[Filters and Resonance]] — Anthony Marinelli, [[The Beatles Here Comes the Sun - Synth Parts]]
 - **Clock-synced gate-fired envelope as a hardware-native alternative to LFO/automation-drawn wobble**
-  - a tempo-synced clock/sync unit generates a subdivided gate pulse (quarter/eighth/eighth-triplet/16th, switchable live), and each pulse fires an envelope generator that modulates a filter directly — producing a dubstep-style rhythmic wobble without ever drawing automation or syncing a plugin LFO.
+  - A tempo-synced clock/sync unit generates a subdivided gate pulse (quarter/eighth/eighth-triplet/16th, switchable live), and each pulse fires an envelope generator that modulates a filter directly — producing a dubstep-style rhythmic wobble without ever drawing automation or syncing a plugin LFO.
   - The subdivision being a physical selector means the wobble feel can change live while playing.
   - → [[Filters and Resonance]] — Anthony Marinelli Music, [[How I Create Dubstep on Analog Synths (without a computer)]]

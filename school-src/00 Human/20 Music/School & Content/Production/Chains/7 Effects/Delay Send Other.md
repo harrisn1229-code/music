@@ -34,19 +34,19 @@ tags: [chain, send, delay]
 - **It contains a chorus and a reverb** (in the style presets) — in a pinch, EchoBoy alone covers delay + chorus + verb on one return.
 - **Section automation:** shorter delay in verses, longer in choruses; or build an Audio Effect Rack with chains (slap / 1/8 / 1/4 / ping-pong) and switch per section.
 - **Throw track workflow:**
-  - For big word-throws, copy the word to a dedicated throw *track* (half-note ping-pong + reverb + a little distortion, 100% wet) instead of automating the send
-  - More control, reusable. 🎬 *From video:* a working pro example of this exact pairing
-  - EchoBoy delay throw + a hall reverb riding directly behind it, printed only on select verse lines rather than run continuously
-  - — Kevin Davis (Mix with the Masters), [Mixing Vocals from 'Dancing With A Stranger' with Kevin Davis](https://www.youtube.com/watch?v=bQIZONdZvk8)
+  - For big word-throws, copy the word to a dedicated throw *track* (half-note ping-pong + reverb + a little distortion, 100% wet) instead of automating the send.
+  - More control, reusable. 🎬 *From video:* a working pro example of this exact pairing.
+  - EchoBoy delay throw + a hall reverb riding directly behind it, printed only on select verse lines rather than run continuously.
+  - *Source:* Kevin Davis (Mix with the Masters), [Mixing Vocals from 'Dancing With A Stranger' with Kevin Davis](https://www.youtube.com/watch?v=bQIZONdZvk8)
 - 🎬 *From video:* Disclosure keep a **second, quick out-of-time stereo delay** just for throws (separate from the main synced delay) — Disclosure, [NO CAP](https://youtu.be/kz5dmb3QdI8)
-  - And a **feedback delay ridden to self-oscillation** makes a DJ-friendly extended outro / transition
-  - — Disclosure, [Help Me Lose My Mind](https://youtu.be/FPgLRkgKoMU).
+  - And a **feedback delay ridden to self-oscillation** makes a DJ-friendly extended outro / transition.
+  - *Source:* Disclosure, [Help Me Lose My Mind](https://youtu.be/FPgLRkgKoMU).
 
 ## Usage
 - Hook vocals · **ad-lib throws:** automate the send up on the last word of a line (the classic rap throw) · synth leads (this send is their main space) · guitar solos.
 - 🎬 *From video:* run TWO instances of this send together at the chorus
-  - a standard synced eighth-note delay (as documented above) PLUS a second, wider eighth-note delay panned hard to the extremes for a panoramic left-right spread
-  - Elmhirst's own description: "there's two different delays, there's an eighth note just doing standard eighth note, and then there's this other eighth note going off to the canyon... so it's much more panoramic, left and right." Both are introduced at the SAME structural moment (the chorus), on top of a reverb send already brought in one section earlier at the bridge
+  - A standard synced eighth-note delay (as documented above) PLUS a second, wider eighth-note delay panned hard to the extremes for a panoramic left-right spread.
+  - Elmhirst's own description: "there's two different delays, there's an eighth note just doing standard eighth note, and then there's this other eighth note going off to the canyon... so it's much more panoramic, left and right." Both are introduced at the SAME structural moment (the chorus), on top of a reverb send already brought in one section earlier at the bridge.
   - See [[Arrangement and Song Form]] for the full staged build.
   - The wide pair reads as "a bed of lovely atmospherics behind her vocal" without eating up room in the mix, despite being two simultaneous delay returns.
   - → [[Arrangement and Song Form]], [[Reverb Send Long]], [[1 Main Vocal Track]], [[Width and Stereo]] — Mix with the Masters (Tom Elmhirst), [[Tom Elmhirst breaks down his mix of 'Rolling in the Deep' by Adele]]
@@ -72,9 +72,9 @@ tags: [chain, send, delay]
   - Confirms this send's throw-track workflow as a real pro recipe, with the specific addendum that the reverb rides the same selected words as the throw for a bigger accent than either alone.
   - → [[ValhallaRoom]], [[Reverb]] (effect) — Kevin Davis (Mix with the Masters), [Mixing Vocals from 'Dancing With A Stranger' with Kevin Davis](https://www.youtube.com/watch?v=bQIZONdZvk8)
 - **One EchoBoy setting, five subdivisions**
-  - His 1/4, 1/8, 1/16, slap and 1/2 sends are the *same* [[EchoBoy]] patch varied only by note value, band-limited with EchoBoy's internal high/low cut — every delay in the song shares one tone family
-  - — Kenny Beats, [New Vocal Chain 2022](https://youtu.be/-SvBNOBWJ_8)
+  - His 1/4, 1/8, 1/16, slap and 1/2 sends are the *same* [[EchoBoy]] patch varied only by note value, band-limited with EchoBoy's internal high/low cut — every delay in the song shares one tone family.
+  - *Source:* Kenny Beats, [New Vocal Chain 2022](https://youtu.be/-SvBNOBWJ_8)
 - **The throw/effects track**
-  - Drag the last word of a line onto a dedicated track with a loud **insert** EchoBoy (high end cut, subdivision changed per throw) + a ducked long-reverb send: the delay throw as an arrangement event, not an always-on send
-    - — Kenny Beats, [New Vocal Chain 2022](https://youtu.be/-SvBNOBWJ_8)
+  - Drag the last word of a line onto a dedicated track with a loud **insert** EchoBoy (high end cut, subdivision changed per throw) + a ducked long-reverb send: the delay throw as an arrangement event, not an always-on send.
+    - *Source:* Kenny Beats, [New Vocal Chain 2022](https://youtu.be/-SvBNOBWJ_8)
   - → [[Automation]]

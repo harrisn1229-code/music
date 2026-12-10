@@ -34,7 +34,9 @@ tags: [yt-note, music, production, synthwave, retrowave, sound-design, compositi
 
 **Synths — bass pluck & chords**
 - **Mod wheel mapped to filter cutoff** on the bass pluck patch, for a performable brightness control.
-- **"Red light" (Studio One's stock distortion, → Ableton [[Saturator]]/[[Overdrive]]) generates unwanted low-frequency content that needs to be EQ'd back out** — a specific, actionable caution: driving distortion on a bass/low element often adds new low-end junk below what was there before; follow with an EQ cut to remove it rather than assuming the distortion stage is "done." → [[EQ]], [[Saturation and Distortion]]
+- **"Red light" (Studio One's stock distortion, → Ableton [[Saturator]]/[[Overdrive]]) generates unwanted low-frequency content that needs to be EQ'd back out** — a specific, actionable caution: driving distortion on a bass/low element often adds new low-end junk below what was there before
+  - Follow with an EQ cut to remove it rather than assuming the distortion stage is "done."
+  - → [[EQ]], [[Saturation and Distortion]]
 - **A little sidechaining locks a bass pluck into the mix even when it "could be done" as-is** — noted as the one thing separating an already-good bass tone from a mix-ready one.
 - **Global saturation on the entire track/bus ("red light on the entire track")** — pushing the stock distortion device across a full track/group, not just individual elements, for overall grit.
 - **Develop a chord progression by playing through a basic patch first, without committing to that patch as the final sound** — use a simple placeholder patch purely to audition and refine the progression itself; the sound design comes after the harmony is settled.

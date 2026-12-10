@@ -17,7 +17,7 @@ Dynamics per frequency band — so you can duck only the sub, tame only the low-
 
 ## From videos
 - **A fixed dB of attenuation moves a track's perceived loudness (LUFS) far more when targeted at ~3.5 kHz than at ~30 Hz — a mastering-relevant multiband lever for reducing loudness with minimal audible change.**
-  - LUFS metering already weights frequencies by perceptual sensitivity
+  - LUFS metering already weights frequencies by perceptual sensitivity.
   - On a complex full track, cutting a mid-high band (2–5 kHz, a major loudness contributor) drops overall LUFS far more than cutting the same dB amount from a sub-heavy band, since sub content contributes far less to perceived loudness in the first place.
   - A multiband compressor with a band centered in the 2–5 kHz zone is a targeted way to pull loudness down without an audible change to the low end.
   - → [[Compression]], [[Clipping and Loudness]] — Sage Audio, [The Science of Perfect Compression](https://www.youtube.com/watch?v=L_MSH8_HCek)
@@ -27,12 +27,13 @@ Dynamics per frequency band — so you can duck only the sub, tame only the low-
   - → [[Masking and Carving]], [[MIDS Slot]] — Sage Audio, [Mids - the Most Important Frequency Range](https://www.youtube.com/watch?v=23pezFNXW_4)
 - **Three-tool division of labor across one lead-vocal chain: a resonance suppressor for dynamic harshness, a subtractive multiband EQ for static problem zones, and a plain EQ for the only boosting.**
   - [[Soothe2]] (Mix 38%) chases harsh frequencies as they occur
-  - a McDSP C6-style ALL-subtractive multiband stage (owned stand-in [[Pro-MB]]) then does low/high shelving, problem-frequency notches, and de-essing
+  - A McDSP C6-style ALL-subtractive multiband stage (owned stand-in [[Pro-MB]]) then does low/high shelving, problem-frequency notches, and de-essing.
   - "I'm not doing any boosting with this multiband, I'm doing all subtractive work getting rid of what I don't like." Boosting is reserved entirely for a separate SSL-style EQ upstream.
   - A narrow multiband-cut sweep on the lead vocal, 2.5–4.5 kHz, targets where "her voice hits certain frequencies, they pop out a lot." Stated rule of thumb: never run a resonance-suppressor-style plugin near 100% Mix on vocals.
   - → [[Soothe2]], [[Pro-MB]], [[Pro-Q 4]], [[De-essing]], [[Masking and Carving]], [[Dua Lipa Vocal Chain]] — Mix with the Masters (Josh Gudwin), [[Mixing Dua Lipa's vocals with Josh Gudwin]]
 - **Reactive multiband dynamics as a spectral-balancing alternative to static EQ on a lead vocal — most reduction kept on the low end, top end left almost fully open except at moments that trigger it.**
-  - Illangelo (The Weeknd), on [[Pro-MB]] late in his lead-vocal chain: "the most of the reduction is happening on the low end. In the top end, it's allowing almost all of it in except for some moments of the audio will trigger it and that's good, we want that... if you were to do this just with a standard EQ, it's not going to sound as alive as when you're doing it with something that reacts instantly in the moment as needed." Describes the underlying approach as something he developed himself years ago "out of necessity," not a plugin default.
+  - Illangelo (The Weeknd), on [[Pro-MB]] late in his lead-vocal chain: "the most of the reduction is happening on the low end. In the top end, it's allowing almost all of it in except for some moments of the audio will trigger it and that's good, we want that... if you were to do this just with a standard EQ, it's not going to sound as alive as when you're doing it with something that reacts instantly in the moment as needed."
+  - He developed the approach himself years ago "out of necessity"; it is not a plugin default.
   - → [[Pro-MB]], [[The Weeknd Vocal Chain]], [[1 Main Vocal Track]] — Illangelo (Mix with the Masters), [[Producing The Weeknd's vocals with Illangelo]]
 - **Multiband compression called out by name (slightly garbled in captions) as doing "good work" on a vocal, mid-way through a staged, many-small-plugins chain.**
   - "Amazing on vocals — yeah, that's the money right there. C4 is doing good work, I really like that." Almost certainly **Waves C4 Multiband Compressor**, a long-standing industry-standard vocal/mix-bus multiband tool — no settings given, just a strong positive endorsement in passing.
@@ -45,12 +46,12 @@ Dynamics per frequency band — so you can duck only the sub, tame only the low-
   - Want pinpoint control over *which frequency* and *how narrowly* → dynamic EQ; want control over *how the dynamics themselves behave* → multiband compression.
   - → [[Pro-Q 4]], [[Pro-MB]], [[EQ]] — Sage Audio, [EQ Masterclass](https://www.youtube.com/watch?v=iPBnL6mx9c0)
 - **Multiband compression as dynamic EQ — duck a problem band only when it's actually too loud, not statically.**
-  - Two mastering examples: on a muddy mix with buried vocals, center a band on **250 Hz, attenuate 1–2 dB**
+  - Two mastering examples: on a muddy mix with buried vocals, center a band on **250 Hz, attenuate 1–2 dB**.
   - When reverb masks the vocal, dynamically attenuate **2–5 kHz on the side image only** so the mid-image vocal cuts through whenever it's present, without a static cut dulling the reverb tail the rest of the time.
   - The highest band can run fast attack/release safely — the harmonic-distortion risk from quick settings is mainly a low-frequency artifact.
   - → [[Pro-MB]], [[Masking and Carving]], [[Master Chain]] — Sage Audio, [Mastering Compression Settings](https://www.youtube.com/watch?v=YUn31aE9X_8)
 - **Tune multiband compression to mimic how the human ear itself compresses loud sound.**
-  - The ear attenuates frequencies **below 1 kHz** by 1–20 dB depending on loudness, and the physical structures responsible can't react instantly
+  - The ear attenuates frequencies **below 1 kHz** by 1–20 dB depending on loudness, and the physical structures responsible can't react instantly.
   - ~**40 ms** to contract, staying contracted ~**150 ms**. Recipe: a band below 1 kHz, a couple dB of attenuation, **Attack 40 ms, Release 150 ms**, a softer knee for gradual compression, no lookahead.
   - Reads as more naturally "compressed" than an arbitrary setting because it reproduces the ear's own response curve rather than fighting it.
   - → [[Pro-MB]] — Sage Audio, [Mastering Compression Settings](https://www.youtube.com/watch?v=YUn31aE9X_8)
@@ -61,7 +62,7 @@ Dynamics per frequency band — so you can duck only the sub, tame only the low-
 - **Research-backed dynamic-range target by octave, and a way to measure your own master against it.**
   - A 2014 AES paper (Pastana & Rice, 53rd AES convention, 928 commercially successful songs) measured peak-to-RMS crest factor per octave: ~16:1 in the lowest octave (most compressed/controlled) up to ~28:1 in the highest (least controlled).
   - For mastering, collapse the 8 measured octaves into 3 wider bands so corrections spread more naturally rather than targeting one narrow octave.
-  - Method: split into those 3 bands with a free multiband splitter (**Isolate**, not owned — see [[Plugin Wishlist]]), insert a peak meter + RMS meter, solo each band, play the track, and compare the measured ratio to the study's figures
+  - Method: split into those 3 bands with a free multiband splitter (**Isolate**, not owned — see [[Plugin Wishlist]]), insert a peak meter + RMS meter, solo each band, play the track, and compare the measured ratio to the study's figures.
   - Compress a band that's too dynamic relative to the target, expand one that's over-squashed, then re-check overall tonal balance.
   - Too slow for every session, but worth doing once to calibrate what "standard" actually measures like, then deviate deliberately rather than by accident.
   - → [[Clipping and Loudness]], [[SUB Slot]], [[BASS Slot]], [[MIDS Slot]], [[AIR Slot]] — Sage Audio, [Audio Mastering Science: Using Research to Make Informed Decisions](https://www.youtube.com/watch?v=21dpmumO4So)
@@ -69,8 +70,8 @@ Dynamics per frequency band — so you can duck only the sub, tame only the low-
   - On a Juno bass, multiband-sidechain ~100 Hz-and-down to the kick and leave the upper bands unducked: the high harmonics don't clash with the kick, so keeping them un-pumped preserves the note's life while the sub still gets out of the kick's way.
   - → [[Sidechaining]], [[SUB Slot]] — Disclosure, [Never Enough](https://youtu.be/lGopQwQo9Ag)
 - **Double-sidechain: gentle wideband + aggressive lows-only.**
-  - A wideband ducker (~3–4 dB) plus a [[Pro-MB]] band ducking *only* the sub (~12 dB) off the kick keeps a bass present while its low end gets fully out of the kick's way
-  - — Disclosure, [Deeper (with Leon Thomas)](https://youtu.be/SM0FZ58ckVw)
+  - A wideband ducker (~3–4 dB) plus a [[Pro-MB]] band ducking *only* the sub (~12 dB) off the kick keeps a bass present while its low end gets fully out of the kick's way.
+  - *Source:* Disclosure, [Deeper (with Leon Thomas)](https://youtu.be/SM0FZ58ckVw)
 - **[[OTT]] to tighten a wide bass's mono center** — on a chorus-heavy synth bass, a touch of upward OTT makes the mono low end punchier without squashing ("a push, not a squash") — Disclosure, [Deeper (with Leon Thomas)](https://youtu.be/SM0FZ58ckVw)
 - **Frequency-specific sidechain: duck only the sub, keep the detail.** With [[Pro-MB]], trigger from the kick (or vocal) and compress *only* the bass's sub band — leave everything above it untouched, instead of ducking the whole bassline's volume — Disclosure, [Higher Than Ever Before](https://youtu.be/9XkHSronZck)
 - **Dip a single problem band on a bus** — [[Pro-MB]] slightly pulling the low-mids on a drum bus is cleaner than a static EQ cut because it only acts when they get loud — Disclosure, [Higher Than Ever Before](https://youtu.be/9XkHSronZck)
@@ -79,4 +80,4 @@ Dynamics per frequency band — so you can duck only the sub, tame only the low-
 - **[[Soothe2]] as a precise dynamic sidechain**
   - (a multiband cousin): key it off the vocal on the synth bus so the synths give up *exactly* the frequencies the vocal occupies — sharper and more surgical than a wideband ducker like Trackspacer.
   - See [[Sidechaining]]
-  - — Disclosure, [Looking For Love](https://youtu.be/NlJt0pCptGk)
+  - *Source:* Disclosure, [Looking For Love](https://youtu.be/NlJt0pCptGk)

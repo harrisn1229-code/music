@@ -36,7 +36,8 @@ swept: 2026-07-19
 > From Blonde (2016). Built around a detuned guitar riff, produced with Rostam Batmanglij and Om'Mas Keith.
 
 ## Chords
-- _Chart on file: `![[Frank Ocean - Ivy - Chords.pdf]]`._ **Unverified (AI analysis) — to confirm against the chart:** an A-minor-centered loop where the bright, slightly-detuned guitar arpeggiates the changes rather than strumming block chords; the wistful pull comes from major-chord color over the minor tonic (a IV/♭VI brightness against the Am).
+- _Chart on file: `![[Frank Ocean - Ivy - Chords.pdf]]`._ **Unverified (AI analysis) — to confirm against the chart:** an A-minor-centered loop where the bright, slightly-detuned guitar arpeggiates the changes rather than strumming block chords
+  - The wistful pull comes from major-chord color over the minor tonic (a IV/♭VI brightness against the Am).
 - Fill the verified Roman-numeral read here.
 - See [[Chord Progressions]] · [[Keys]].
 

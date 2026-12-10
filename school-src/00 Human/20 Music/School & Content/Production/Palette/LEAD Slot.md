@@ -39,15 +39,15 @@ The thing the listener is listening *to*. Mix priority #1 by default — every o
 
 - **Drum presence/crack lives across 2.5–6 kHz — and this is the slot the vocal wants.**
   - Kick snap **2–4 kHz** · snare crisp/crack **5–7 kHz** · toms stick punch **5–10 kHz** (both running up into [[AIR Slot]]).
-  - Three drum lanes boosting into the vocal's presence range at once is the most common reason a mix's drums and lead vocal fight
+  - Three drum lanes boosting into the vocal's presence range at once is the most common reason a mix's drums and lead vocal fight.
   - Stagger them (kick low in the range, snare/toms high) rather than boosting all three at the same frequency.
   - → [[EQ]], [[Masking and Carving]], [[Snare Design]] — Whipped Cream Sounds, [[Drum Mixing EQ Guide - Enrichment|Drum Mixing EQ Guide]]
 
 ## Bass tone lanes in this slot (from videos)
 
 - **"Edgy the dwarf" — ~3 kHz clank + ~5 kHz+ hiss, two separate sub-problems in the same slot.**
-  - A stock amp treble knob is often the wrong tool (centered as high as 10 kHz on some amps — reduces hiss but not clank)
-  - a graphic EQ splits it into two moves, a 3 kHz cut for clankiness and a separate 5 kHz+ cut for hiss.
+  - A stock amp treble knob is often the wrong tool (centered as high as 10 kHz on some amps — reduces hiss but not clank).
+  - A graphic EQ splits it into two moves, a 3 kHz cut for clankiness and a separate 5 kHz+ cut for hiss.
   - Boost it (plus fresh strings and a high-mids nudge) to chase Tim Commerford's metallic cut-through-the-mix tone on Rage Against the Machine's "Bombtrack"
   - Push further into modern-metal territory (Nolly/Periphery) with a pick instead of fingers (more natural energy in this range) plus distortion.
   - Full breakdown: [[Bass EQ Frequency Zones — The Five Dwarves]].

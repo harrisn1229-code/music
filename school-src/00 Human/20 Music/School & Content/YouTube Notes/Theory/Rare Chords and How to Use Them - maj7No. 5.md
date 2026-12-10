@@ -32,8 +32,10 @@ briefed: backlog
 - **Use 3 — the generalizable applied-dominant trick: go up 3 half steps (a major 3rd) from any target chord's root and build a major 7♯5 there.**
   - The resulting chord functions as an approach/applied-dominant chord into that target (effectively a rootless V7♭13 — the target's own 5th sits inside the shape as its top triad, with the target's ♭13/♭6 in the bass), even though it doesn't look like a dominant chord on paper.
   - Demonstrated resolving into a minor i, a IV (via a Neapolitan-adjacent chord), and a minor i again — same mechanic each time.
-- **A bass-note-held variant of the same trick**: instead of the whole shape sliding as a block, keep the bass note fixed while the chord above it functions as an applied dominant built 3 half steps above a DIFFERENT target — the "root" of the chord (conceptually its own 3rd) silently changes identity mid-progression from acting as part of one chord to acting as the 5th of the next target.
-- **Core conceptual takeaway: rootless voicings and shifting chord identity** — the same notes can perform entirely different harmonic functions (and even sound different) depending on context; most of these maj7♯5 uses are best understood as rootless voicings of some OTHER chord rather than as a chord built on its own literal root. Rootless voicings generally are flagged as a deeper topic for a future video.
+- **A bass-note-held variant of the same trick**: instead of the whole shape sliding as a block, keep the bass note fixed while the chord above it functions as an applied dominant built 3 half steps above a DIFFERENT target
+  - The "root" of the chord (conceptually its own 3rd) silently changes identity mid-progression from acting as part of one chord to acting as the 5th of the next target.
+- **Core conceptual takeaway: rootless voicings and shifting chord identity** — the same notes can perform entirely different harmonic functions (and even sound different) depending on context
+  - Most of these maj7♯5 uses are best understood as rootless voicings of some OTHER chord rather than as a chord built on its own literal root. Rootless voicings generally are flagged as a deeper topic for a future video.
 
 ## Routed to
 

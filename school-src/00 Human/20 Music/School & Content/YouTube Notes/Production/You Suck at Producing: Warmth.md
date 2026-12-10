@@ -31,8 +31,12 @@ briefed: backlog
 - **Pushed makeup gain after parallel comp produces deliberate soft clipping — a wanted "crunch," not an accident** — turning up the compressor's makeup/output gain hot enough to soft-clip is A/B'd directly against the same signal with the clipping bypassed; the un-clipped version is flatly worse — the crunch is the point. → [[Glue Compressor]], [[Clipping and Loudness]]
 - **Loop a white-noise sample to fill silence between sparse drum hits** — pull a short noise sample (from the same drum sample/kit) and loop it under the gaps between hits so there's no dead air between them, reading as a warmer, more continuous drum bed. → [[Ambient Texture and Field Recording]]
 - **A very light touch of Overdrive (~5% dry/wet) on a melodic/keys part for subtle warmth** — a much stronger Overdrive setting was tried first and rejected as too much for a "sensitive" part; pulled back to roughly 5% wet it adds just a touch of crunch without becoming an obvious distortion effect. → [[Overdrive]]
-- **Sidechain the keys/pad to the kick for movement-based warmth, not just tone-based warmth** — a compressor on the melodic track, sidechained from the kick drum, makes that part duck slightly on every kick hit; audibly, the part is heard "ducking out of the way" of the kick, and that rhythmic interaction reads as extra warmth/glue on top of the EQ/saturation moves. → [[Sidechaining]]
-- **Blanket the whole mix with a soft ambient/vinyl-crackle texture sample for cohesion** — a single sample combining vinyl crackle with soft ambient/nature sound (birds) is dragged under the entire mix at a low level; the "blanket" framing is literal — one shared texture layer gluing the separate elements into something that reads as one cohesive, worn recording rather than a pile of clean digital parts. → [[Ambient Texture and Field Recording]]
+- **Sidechain the keys/pad to the kick for movement-based warmth, not just tone-based warmth** — a compressor on the melodic track, sidechained from the kick drum, makes that part duck slightly on every kick hit
+  - Audibly, the part is heard "ducking out of the way" of the kick, and that rhythmic interaction reads as extra warmth/glue on top of the EQ/saturation moves.
+  - → [[Sidechaining]]
+- **Blanket the whole mix with a soft ambient/vinyl-crackle texture sample for cohesion** — a single sample combining vinyl crackle with soft ambient/nature sound (birds) is dragged under the entire mix at a low level; the "blanket" framing is literal
+  - One shared texture layer gluing the separate elements into something that reads as one cohesive, worn recording rather than a pile of clean digital parts.
+  - → [[Ambient Texture and Field Recording]]
 
 ## Routed to
 - [[Glue Compressor]] — created the Techniques section, added the Drum Full Parallel preset + threshold/gain-match + soft-clip-crunch bullets

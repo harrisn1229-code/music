@@ -41,7 +41,8 @@ progressions: [axis]
 
 The verses ride a simple D – Bm – A loop → **I – vi – V**, with Em stepping in as a passing ii chord (Em – A, **ii – V**) on the way back around each time — pleasant, unresolved pop motion, no hard cadence.
 
-The chorus opens it up into G – D – A – Bm → **IV – I – V – vi** — one of the four rotations of the **axis progression** (the I–V–vi–IV family), entered on the IV instead of the I. Same four core pop chords as the verse (D, A, Bm) plus G, just reordered into the classic axis shape for the hook, before dropping back to the verse's I–vi–V loop.
+- The chorus opens it up into G – D – A – Bm → **IV – I – V – vi**
+- One of the four rotations of the **axis progression** (the I–V–vi–IV family), entered on the IV instead of the I. Same four core pop chords as the verse (D, A, Bm) plus G, just reordered into the classic axis shape for the hook, before dropping back to the verse's I–vi–V loop.
 
 progressions: [axis]
 

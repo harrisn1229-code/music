@@ -30,11 +30,13 @@ tags: [yt-note, music, guitar, jazz, chord-melody, voicings, wes-montgomery]
   - Do this for every chord quality, and for both drop 2 and drop 3 voicing families (video demonstrates drop 2 only "for time's sake").
 - **The chord-melody harmonization method, step by step:**
   1. Play the melody note as the top note, with the chord's own root in the bass, for each melody note over its underlying chord.
-  2. Check whether the melody note is a chord tone (part of that chord's arpeggio). If yes, fill in the middle notes with the matching inversion of the drop-2 (or drop-3) voicing found via the cycling method above — worked example: melody note A♭ over an Fm7 chord is the ♭3rd of Fm7, so it gets the root-position Fm7 drop-2 voicing.
+  2. Check whether the melody note is a chord tone (part of that chord's arpeggio). If yes, fill in the middle notes with the matching inversion of the drop-2 (or drop-3) voicing found via the cycling method above
+     - Worked example: melody note A♭ over an Fm7 chord is the ♭3rd of Fm7, so it gets the root-position Fm7 drop-2 voicing.
   3. **If the melody note is NOT a chord tone of the underlying chord, harmonize it with a diminished chord instead** (voiced with roots available on the low E, A, and D strings — learn all three root positions). This is the video's explicit fallback rule for "orphan" melody notes.
   4. Not every note needs to be harmonized — if a melody note sits too low on the neck to voice comfortably under a full chord, it's fine to leave it un-harmonized (single note only).
   5. **Add musical flair with a call-and-response device**: after harmonizing a melody note, insert an additional voicing of the *same* underlying chord right after it (a second voicing "answering" the first), and/or approach the next chord with a chromatic passing chord — described explicitly as "the melody is the call and the other chords are the answer."
-- **Worked over "All The Things You Are"** (A section first, then the bridge, which has more melody notes and more non-chord-tones requiring the diminished-chord fallback) — full harmonization walkthrough demonstrated in real time in the video, not reproduced note-by-note here (see the video itself or [[🎵 JEROME KERN - All The Things You Are]] for the tune's own chord changes).
+- **Worked over "All The Things You Are"** (A section first, then the bridge, which has more melody notes and more non-chord-tones requiring the diminished-chord fallback)
+  - Full harmonization walkthrough demonstrated in real time in the video, not reproduced note-by-note here (see the video itself or [[🎵 JEROME KERN - All The Things You Are]] for the tune's own chord changes).
 
 ## Routed to
 

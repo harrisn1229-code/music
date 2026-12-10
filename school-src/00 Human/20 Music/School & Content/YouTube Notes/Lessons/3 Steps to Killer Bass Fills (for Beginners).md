@@ -43,7 +43,9 @@ briefed: backlog
 ## Techniques
 
 ### Shape 1 — Root-fifth-octave (works on ANY chord, major or minor)
-- The video's recommended default when you're not sure whether the chord under the fill is major or minor — the shape is quality-blind, so it's "pretty foolproof." Full theory/derivation of this shape already lives on [[Jamerson's Root-Fifth-Octave Exercise]] (ingredient 1) and [[Root-Fifth Bass Lines and the 3-Step Style Rhythm Formula]] (the plain root-fifth acoustic case); this video's contribution is specifically *how to use it as a fill*, not new theory about the shape itself.
+- The video's recommended default when you're not sure whether the chord under the fill is major or minor
+  - The shape is quality-blind, so it's "pretty foolproof." Full theory/derivation of this shape already lives on [[Jamerson's Root-Fifth-Octave Exercise]] (ingredient 1) and [[Root-Fifth Bass Lines and the 3-Step Style Rhythm Formula]] (the plain root-fifth acoustic case)
+  - This video's contribution is specifically *how to use it as a fill*, not new theory about the shape itself.
 - **Finding the root for a fill:** identify the chord the fill leads OUT of / resolves toward — typically the **last chord of the phrase**, since that's the chord the fill is decorating on its way into the next section.
 - **Worked example — G major (1 bar) → E minor (1 bar) → D major (2 bars) progression, 2-beat fill at the phrase end, four-eighth-note rhythm.**
   - The fill leads into/sits on the D chord (last chord in the phrase), so **root = D**; shape = D (root), A (fifth), D (octave).

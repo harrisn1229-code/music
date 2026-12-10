@@ -25,24 +25,24 @@ created: 2026-08-30
 ## What the technical argument does NOT settle
 
 - **A hard limit on available voices/tracks forced an "arrange as you build" workflow in the pre-DAW era — and it produced records without ever doing a mute-mix pass.**
-  - On scoring 1983's *War Games*, a Synclavier's limited polyphony (32 voices for a long stretch) meant the arrangement had to be more or less decided WHILE building/sequencing the sounds
+  - On scoring 1983's *War Games*, a Synclavier's limited polyphony (32 voices for a long stretch) meant the arrangement had to be more or less decided WHILE building/sequencing the sounds.
   - Sounds were bounced to multitrack tape in stages (bass first, then the next figure, etc.), with EQ/effects and even reverb printed at bounce time rather than deferred, because there was only one hardware reverb unit in the room.
-  - Contrasted directly with a modern DAW's ability to defer every decision to a later mute-mix pass: "we weren't really arranging after the fact like today... we kind of knew the arrangement and developed it inside here." The claim isn't that infinite recall is bad
+  - Contrasted directly with a modern DAW's ability to defer every decision to a later mute-mix pass: "we weren't really arranging after the fact like today... we kind of knew the arrangement and developed it inside here." The claim isn't that infinite recall is bad.
   - It's that having *some* real constraint pushes toward committing to an arrangement early, which is a genuine creative discipline worth deliberately reintroducing even when the tool no longer forces it.
   - → [[Committing and Printing]] — Anthony Marinelli, [[War Games - The Sounds I Made For The Film]]
 - **The listener doesn't care whether a knob is real or a mouse-driven virtual one — but the performer's experience still matters, and current interfaces (digital or analog) haven't caught up to a truly expressive instrument.**
-  - The comparison drawn: a fine violin or a well-built piano lets a skilled player not have to "fight" the instrument to get expression out of it
+  - The comparison drawn: a fine violin or a well-built piano lets a skilled player not have to "fight" the instrument to get expression out of it.
   - No synthesizer interface, analog or digital, is there yet — MPE and polyphonic aftertouch are real steps, but the field is still fundamentally keyboard-shaped.
   - A performer fighting an instrument's limitations (cited example: a real vintage Moog Modular's genuine intonation drift) reads through to the listener even when the listener can't articulate why.
 - **A synthesizer being DEFINED BY ITS LIMITATIONS is a real creative virtue, not a deficiency to engineer away.**
-  - Counter-framed against "digital lets you have unlimited filters/modules/anything you can imagine": more available options isn't automatically better music, any more than an orchestrator needing 8 French horns when 4 (or fewer) would say the same thing
+  - Counter-framed against "digital lets you have unlimited filters/modules/anything you can imagine": more available options isn't automatically better music, any more than an orchestrator needing 8 French horns when 4 (or fewer) would say the same thing.
   - "give me one good filter and one good knob, I don't need five... I can only think about one at a time." A tool with hard boundaries forces a decision instead of deferring one.
 - **Deliberately tapping an analog system's natural unpredictability is a real, ongoing creative source — not nostalgia.**
-  - Genuine analog quirks (drift, a mixer that grinds and overdrives just from being turned up too far, subtle differences between two "identical" knob positions) produce accidents a player can notice and lean into
+  - Genuine analog quirks (drift, a mixer that grinds and overdrives just from being turned up too far, subtle differences between two "identical" knob positions) produce accidents a player can notice and lean into.
   - Digital, by contrast, has to have unpredictability deliberately programmed in rather than it emerging from imperfect components.
   - Both are legitimate creative resources, but they're not interchangeable — a digital emulation that perfectly nails the *sound* doesn't automatically reproduce this.
 - **Excess choice is a real creative cost, independent of the analog/digital question.**
-  - With effectively unlimited plugin/preset/module options now available, composers/producers still have to actively narrow their own choices to finish a piece of music — "you get liberated by narrowing the field down." More available tools doesn't remove that discipline
+  - With effectively unlimited plugin/preset/module options now available, composers/producers still have to actively narrow their own choices to finish a piece of music — "you get liberated by narrowing the field down." More available tools doesn't remove that discipline.
   - If anything it makes it more necessary.
 
 ## Even "digital" instruments are analog at both ends

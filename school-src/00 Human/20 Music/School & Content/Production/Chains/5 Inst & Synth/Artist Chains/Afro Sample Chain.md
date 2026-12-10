@@ -44,7 +44,7 @@ tags: [chain, keys, guitar, style, sampling, afro, restraint]
 
 - **Instrument:** Kontakt 7, "Evolution Strawberry" bank, "wire" preset. Played dry first to establish tone. → [[Kontakt 7]]
 - **FX chain:**
-  - Bias FX guitar-amp plugin ("between us" preset, unowned — see [[Plugin Wishlist]])
+  - Bias FX guitar-amp plugin ("between us" preset, unowned — see [[Plugin Wishlist]]).
   - → [[EQ Eight]] cutting low + mid-range → [[Chorus-Ensemble]] with BOTH factory chorus presets stacked ("to make it super wide") → light ping-pong-mode delay (width tool, not an audible echo) → room reverb closing the chain. → [[Saturation and Distortion]], [[Delay]], [[Width and Stereo]]
 
 ## 4. What got cut (the headline lesson)

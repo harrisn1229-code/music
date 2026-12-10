@@ -20,7 +20,8 @@ briefed: backlog
 ## Synopsis
 
 - Alan Meyerson (score mixer, also behind [[Using reverb to create space with Alan Meyerson]]) takes an already-solid percussion stem from the Gears of War cue "Raid Action" and walks through a short, concrete before/after pass to squeeze more impact out of it.
-  - The video is compact (under 8 minutes) but structurally dense: it opens with a genuinely useful piece of theory borrowed from Andrew Scheps — pop mixing can get away with compressing the whole mix instead of individual elements, but film/game scoring can't, because the deliverable is separate stems rather than a finished mix, so a single mix-bus compressor would react to material that isn't present in every stem.
+  - The video is compact (under 8 minutes) but structurally dense: it opens with a genuinely useful piece of theory borrowed from Andrew Scheps
+    - Pop mixing can get away with compressing the whole mix instead of individual elements, but film/game scoring can't, because the deliverable is separate stems rather than a finished mix, so a single mix-bus compressor would react to material that isn't present in every stem.
   - The workaround is to run parallel compression **per stem** (here, the whole percussion stem treated as one unit) rather than per element or per finished mix — a middle ground between the two extremes.
   - From there it's two concrete processing moves: (1) build a parallel percussion bus using a Chris Lord-Alge-style 1176 plus a Puig Tec-style EQ for top-end snap, with PSP Vintage Warmer 2 auditioned as an alternate/additional color source; (2) revisit an aux bus the percussion was already routed through, which carries a restrained compressor and a Sonnox Oxford Envolution transient designer, nudging the transient designer's attack up and sustain down slightly and blending only a small amount back in.
   - It closes with a quick critical-listening pass across individual elements, catching a specific frequency that's dulling the new snap — flagged as a fix but not executed on screen.
@@ -42,12 +43,15 @@ briefed: backlog
   - Worth two things: the plugin choice itself (unowned — see [[Plugin Wishlist]]), and the workflow habit of naming latency as a real risk when stacking another device on a parallel bus rather than assuming Ableton's automatic PDC makes it a non-issue. → [[Plugin Wishlist]], [[Saturation and Distortion]], [[Parallel Comp Send]] — Mix with the Masters (Alan Meyerson)
 - **On the percussion's EXISTING aux/insert bus (separate from the new parallel send above): keep the resident compressor restrained ("don't quite want to hit it as hard as that"), then push a transient designer's attack up and trim sustain down before blending only a small amount back in.**
   - The bus already carries a compressor with a fairly fast setting, deliberately not driven hard, and a Sonnox Oxford Envolution — described as having "really, really good sensitivity, a really good threshold" for grabbing internal transients "a little bit better than some of the other ones can," plus sustain control.
-  - Pushed "a little bit over the top" it "adds a nice amount of attack" while cutting sustain, but reads "a little bit process sounding" at full strength — the fix is blending in "just a tiny bit" of that processed signal rather than committing to it 100% wet, i.e. treating the transient designer itself as a parallel/blend stage, not a straight insert.
+  - Pushed "a little bit over the top" it "adds a nice amount of attack" while cutting sustain, but reads "a little bit process sounding" at full strength
+    - The fix is blending in "just a tiny bit" of that processed signal rather than committing to it 100% wet, i.e. treating the transient designer itself as a parallel/blend stage, not a straight insert.
   - Owned best-match: [[Transient Shaper]] (Softube) — its own Key Parameters table already documents a "Mode/Sensitivity" control matching the exact language used here.
   - *(General starting point: Attack pushed noticeably up, Sustain trimmed down slightly, then the device's own mix/blend brought back to roughly 15–25% rather than fully wet.)* → [[Transient Shaper]], [[3 Drums Bus|Drums Bus]], [[TRANSIENT Slot]], [[Compression Staging]] — Mix with the Masters (Alan Meyerson)
 - **Close every processing pass with a critical-listening check on individual elements — the goal is catching a specific frequency that's undermining the new snap, not just approving the blend by ear on the full mix.**
   - After building both the parallel bus and the transient-designer blend, a final listen to individual elements turns up "a bit of a frequency in there I don't like... it's taken away a little bit of the snappiness of it."
-  - The fix (a targeted EQ cut at that frequency) is named as the next step but not executed on screen — a reminder that a processing chain built for "more snap" can introduce its own masking frequency that only shows up once you solo/isolate elements again. → [[Masking and Carving]], [[EQ]] (effect), [[Critical Listening for Mastering]] — Mix with the Masters (Alan Meyerson)
+  - The fix (a targeted EQ cut at that frequency) is named as the next step but not executed on screen
+    - A reminder that a processing chain built for "more snap" can introduce its own masking frequency that only shows up once you solo/isolate elements again.
+    - → [[Masking and Carving]], [[EQ]] (effect), [[Critical Listening for Mastering]] — Mix with the Masters (Alan Meyerson)
 
 ## Routed to
 

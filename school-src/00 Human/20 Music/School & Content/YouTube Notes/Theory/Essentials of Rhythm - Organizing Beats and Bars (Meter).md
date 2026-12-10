@@ -37,7 +37,8 @@ Part 3 (closing part) of Max Konyi's "Essentials of Rhythm" series (← Part 1: 
   - Practical takeaway: "whole note = one bar" is a quadruple-meter-specific shortcut, not a universal rule.
 - **Studio One (and DAWs generally) display time in bars-and-beats, driven by the active meter** — the timeline's bar numbers and the beat subdivisions shown underneath them are literally counting through whatever meter is active; changing the quantize/grid value changes how finely beats are subdivided for editing, independent of the meter itself.
 - **Recommendation: stick with quadruple meter until you've genuinely exhausted its possibilities before branching into other meters** — not a rule against other meters, but a sequencing suggestion: quadruple is deep enough to spend a long time in productively before other organizations become necessary or interesting.
-- **A drum pattern needs *some* internal variation or it collapses back into feeling like duple meter.** Demonstrated: a 4-beat pattern where beats 1–2 sound identical to beats 3–4 risks sounding like a repeated 2-beat idea rather than a real 4-beat one; a single differentiating hit (his example: a sixteenth-note hit added at the very end of the bar) is enough to make the ear register the full 4-beat cycle distinctly.
+- **A drum pattern needs *some* internal variation or it collapses back into feeling like duple meter.** Demonstrated: a 4-beat pattern where beats 1–2 sound identical to beats 3–4 risks sounding like a repeated 2-beat idea rather than a real 4-beat one
+  - A single differentiating hit (his example: a sixteenth-note hit added at the very end of the bar) is enough to make the ear register the full 4-beat cycle distinctly.
 
 ## Routed to
 

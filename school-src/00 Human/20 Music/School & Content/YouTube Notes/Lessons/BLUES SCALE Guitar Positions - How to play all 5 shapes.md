@@ -19,8 +19,10 @@ briefed: backlog
 
 ## Synopsis
 
-- Jared Borkowski (Sound Guitar Lessons With Jared) covers the **five movable blues-scale shapes** (minor pentatonic + ♭5 blue note, all written with root C so they transpose to any key/root) as part of an ongoing series walking through every scale type "in this unique way" — the video is really a vehicle for one specific, reusable practice method rather than a shape-by-shape tour.
-  - The headline device is the **[[Root-to-Root Scale-Form Mapping Method]]**: a 5-rule exercise (start on root, play the whole shape, double-hit every root you land on, never repeat any other note, end on the same root) built to solve a guitar-specific problem — a fixed-position scale shape almost never has the root as its lowest or highest note, so playing lowest-to-highest (the default) never actually plants the root as the ear's home base.
+- Jared Borkowski (Sound Guitar Lessons With Jared) covers the **five movable blues-scale shapes** (minor pentatonic + ♭5 blue note, all written with root C so they transpose to any key/root) as part of an ongoing series walking through every scale type "in this unique way"
+  - The video is really a vehicle for one specific, reusable practice method rather than a shape-by-shape tour.
+  - The headline device is the **[[Root-to-Root Scale-Form Mapping Method]]**: a 5-rule exercise (start on root, play the whole shape, double-hit every root you land on, never repeat any other note, end on the same root) built to solve a guitar-specific problem
+    - A fixed-position scale shape almost never has the root as its lowest or highest note, so playing lowest-to-highest (the default) never actually plants the root as the ear's home base.
   - That distinction matters concretely for the blues scale because the **minor blues scale and major blues scale are the exact same notes/shapes** — only which note gets treated as "home" makes one sound minor and the other major, which is why a root-targeting exercise (not just fingering drill) is the fix.
   - On top of the core method, the video adds a rule for handling the blues scale's ♭5 "blue note" specifically (it sits outside the box shape on the left or right depending on direction, and should be slid/slurred into from the same string), plus three follow-on steps once root-to-root is solid: every-root/every-key transposition, two melodic patterns (a "skip up, come down one" thirds-style pattern and a referenced "every other note" pattern), then metronome-locked root-to-root and finally applying it while improvising.
   - Three general playing-quality reminders close it out: alternate picking, tone/tension awareness, and working toward legato.
@@ -50,7 +52,8 @@ briefed: backlog
 
 ## Routed to
 
-- [[Root-to-Root Scale-Form Mapping Method]] — a sibling video ("HARMONIC MINOR SCALE Guitar Positions") from the same channel/series had already created this technique note as the master extraction of the method; this video's blue-note slide/slur rule and fuller 5-step practice progression (every-root/every-key, melodic patterns, metronome pass, improvise-targeting-root) were merged in as a second worked example rather than duplicated into a new note.
+- [[Root-to-Root Scale-Form Mapping Method]] — a sibling video ("HARMONIC MINOR SCALE Guitar Positions") from the same channel/series had already created this technique note as the master extraction of the method
+  - This video's blue-note slide/slur rule and fuller 5-step practice progression (every-root/every-key, melodic patterns, metronome pass, improvise-targeting-root) were merged in as a second worked example rather than duplicated into a new note.
 - [[Guitar Positions]] — related-list entry updated to note the blues-scale worked example alongside the existing harmonic-minor one.
 - [[Blues Scales and Blue Notes]] — blue-note placement/slide rule added to § From videos (concrete guitar-mechanical instance of that page's ♭5-is-a-passing-tone point).
 

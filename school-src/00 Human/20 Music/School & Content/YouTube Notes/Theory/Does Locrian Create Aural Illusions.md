@@ -30,7 +30,8 @@ A direct follow-up to [[A Song That Actually Uses Locrian]], responding to viewe
   - (1) **Never voice the note a perfect 5th above the root** — for B Locrian, that means never using G (the perfect 5th of C major, the "gravity well" key Locrian naturally wants to slip into); hearing G would start pulling the ear toward C major and away from B Locrian, so the composer avoids it entirely as "avoiding an important piece of C major."
   - (2) **No chords at all — harmony emerges purely from the interaction of independent melodic lines**, deliberately sidestepping the fact that Locrian's tonic triad (B diminished) itself wants to resolve to C major; voicing an actual B° chord would likely pull the piece out of Locrian on its own.
   - Thematically apt: the song is about grave-digging/death, and the unresolved, "spooky" Locrian sound is used deliberately to match the lyric.
-- **A useful category-clarifying framing for Locrian's place among the modes**: still a genuine mode meeting every technical criterion, but functionally the outlier of the set (a commenter's analogy, endorsed by the presenter: "Locrian is to the other modes what Pluto is to the planets") — useful shorthand for why Locrian gets disproportionate attention despite being the least usable mode in practice.
+- **A useful category-clarifying framing for Locrian's place among the modes**: still a genuine mode meeting every technical criterion, but functionally the outlier of the set (a commenter's analogy, endorsed by the presenter: "Locrian is to the other modes what Pluto is to the planets")
+  - Useful shorthand for why Locrian gets disproportionate attention despite being the least usable mode in practice.
 
 ## Routed to
 

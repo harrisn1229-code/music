@@ -23,14 +23,21 @@ tags:
 
 ## Pollack's analysis
 
-**Form:** Verse-A ×2 · Verse-B ×3 · Verse-C (guitar solo) ×2 · Outro (a Verse-A) into a fade. **Every section in the track is the same twelve-bar frame** ([[BLU-C01 — The 12-bar form]]), and all the variety comes from re-parsing and re-feeling it in the foreground — which puts it in surprising company with "Rocky Raccoon".
+**Form**
+- Verse-A ×2 · Verse-B ×3 · Verse-C (guitar solo) ×2 · Outro (a Verse-A) into a fade.
+- **Every section is the same twelve-bar frame** ([[BLU-C01 — The 12-bar form]]); variety comes from re-parsing and re-feeling it (surprising company for "Rocky Raccoon").
+- Device: **splitting the same twelve bars two ways**: Verse-A as **8 + 4**, Verse-B as **4 + 8**, the opening phrase declaimed over dramatic pauses.
+  - The same music fills phrases 2 and 3 of every section; the structure changes purely by where you cut it.
 
-The device is **splitting the same twelve bars two different ways**: Verse-A as **8 + 4**, Verse-B as **4 + 8**, with the opening phrase declaimed over dramatic pauses. The joke is that the same music fills the second and third phrases of every section regardless — the structure changes purely from where you cut it.
+**Harmony**
+- The blues trio plus **♭III**, sitting where the approach to V would normally be ([[HAR-C08 — Borrowed chords and modal interchange]]).
+- The tune is genuinely blues, ♭3 and ♭7 throughout, with no stylisation.
 
-Harmonically it is the blues trio plus **♭III**, sitting where the approach to V would normally be ([[HAR-C08 — Borrowed chords and modal interchange]]); the tune is genuinely blues, ♭3 and ♭7 throughout, with no stylisation there.
-
-- Pollack parses the meter as **6/8**, which contradicts the numbers Ringo counts in but is what makes the form come out right ([[RHY-C01 — Compound meter is felt in dotted beats]]).
-- Two metric games run on top: most sections carry **one deliberately spastic extra beat in bar 10**, and the last Verse-B drops it, which is what lets the backbeat shift while the bar lengths stay put; and the instrumental sections run their eighth-note triplets at **double speed**, flipping the feel from ternary to four-square with no tempo change.
+**Rhythm**
+- Pollack parses **6/8**, contradicting the numbers Ringo counts in but making the form come out right ([[RHY-C01 — Compound meter is felt in dotted beats]]).
+- Two metric games on top:
+  - Most sections carry **one deliberately spastic extra beat in bar 10**; the last Verse-B drops it, letting the backbeat shift while bar lengths stay put.
+  - Instrumental sections run their eighth-note triplets at **double speed**, flipping ternary to four-square with no tempo change.
 - The counterweight comes late, in a deliberately rough splice.
 
 ## Why I like it

@@ -30,7 +30,9 @@ A complete taxonomy of every named 3-note triad type — the core four (major/mi
 - **Ten total** under this counting: major, minor, diminished, augmented, sus4, sus2, Lydian, Phrygian, Locrian, major♭5.
 - **What doesn't count, and why**: a 3-note chord missing its 3rd but keeping a 7th and 9th (e.g. a "no-3rd" dominant 7 shape) is conventionally read as an incomplete 7th chord (a "7 omitting the 5th"), not a distinct triad type.
   - A minor triad with a raised 5th is not a new triad — it's just an inversion of a major triad already on the list (moving the ♭5-raised note to the bottom reveals a plain major triad).
-  - **Chord vs. cluster**: the naming convention for "chord" implicitly requires *some* form of 3rd-and-5th relationship (even heavily altered); a 3-note stack that's really just a 3rd + a 2nd with no 5th-like relationship is better called a **cluster**, not a chord — chords are a human labeling *construct* for describing harmony, not a natural category; harmony (notes interacting) exists regardless of whether a stack of notes has an agreed name.
+  - **Chord vs. cluster**: the naming convention for "chord" implicitly requires *some* form of 3rd-and-5th relationship (even heavily altered); a 3-note stack that's really just a 3rd + a 2nd with no 5th-like relationship is better called a **cluster**, not a chord
+    - Chords are a human labeling *construct* for describing harmony, not a natural category
+    - Harmony (notes interacting) exists regardless of whether a stack of notes has an agreed name.
   - **Quartal harmony**: triads stacked in 4ths instead of 3rds (all the chords above are "tertiary" harmony, built from 3rds) don't fit the conventional tertiary-based Western naming system at all, and trying to force a "triad" label onto them (e.g. calling one an "11th triad") starts to break down.
 
 ## Routed to

@@ -22,7 +22,8 @@ Four David Bowie songs analyzed as a compact tour through different flavors of m
 
 ## Techniques
 
-- **A fully committed Mixolydian vamp, not just a borrowed chord**: "Golden Years" is built entirely on an F♯ Mixolydian I–♭VII vamp (F♯ to E major); the vocal melody itself lands on the ♭7 scale degree, confirming the mode is structural rather than a passing color chord. Contrasted directly against "Heroes" below as the "real mode vs. borrowed chord" test case.
+- **A fully committed Mixolydian vamp, not just a borrowed chord**: "Golden Years" is built entirely on an F♯ Mixolydian I–♭VII vamp (F♯ to E major)
+  - The vocal melody itself lands on the ♭7 scale degree, confirming the mode is structural rather than a passing color chord. Contrasted directly against "Heroes" below as the "real mode vs. borrowed chord" test case.
 - **Modal interchange test: does the melody follow the borrowed chord's altered note, or stay diatonic?**
   - "Heroes" verse is plain D major; the chorus lands on a C major chord and an A minor chord, both borrowed from D Mixolydian (C is the ♭VII).
   - But the vocal melody never touches the borrowed C♮ — it stays inside D major throughout — which is the evidence used to call this modal interchange (a borrow) rather than a genuine key-wide Mixolydian passage like "Golden Years." → [[Modal Interchange]] (a clean second example of the melody-stays-diatonic-while-harmony-borrows mechanism the page's opener already describes).

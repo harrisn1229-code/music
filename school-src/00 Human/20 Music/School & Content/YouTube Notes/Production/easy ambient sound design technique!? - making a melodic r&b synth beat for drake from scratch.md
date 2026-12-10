@@ -32,7 +32,8 @@ briefed: backlog
   - Named A/B: grain size 80 vs. 700 — at 700 "the grains are moving more smoothly," reading as a smoother pad; lower settings keep more audible grain texture.
   - *(general starting point — no single "right" value; pick by ear for the desired smoothness)* → [[Ambient Texture and Field Recording]]
 - **Push the granular pad further toward "pad" with envelope + pitch moves**: raise the amplitude envelope's Attack (softens the onset further) and pitch the whole sample down a full octave. → [[Ambient Texture and Field Recording]]
-- **Pigments' 3-layer patch-build pattern for one synth sound**: Engine 1 = the granular sample/pad; Engine 2 = a plain sine wave (Wavetable engine) underneath for body/low-end reinforcement, with Phase Distortion pushed up "very slightly" purely to add a touch of high end to the sine; Utility engine = a noise/texture layer from Pigments' built-in texture bank ("fake rain" preset picked here), volume brought down low and filtered to tame excess high end.
+- **Pigments' 3-layer patch-build pattern for one synth sound**: Engine 1 = the granular sample/pad; Engine 2 = a plain sine wave (Wavetable engine) underneath for body/low-end reinforcement, with Phase Distortion pushed up "very slightly" purely to add a touch of high end to the sine
+  - Utility engine = a noise/texture layer from Pigments' built-in texture bank ("fake rain" preset picked here), volume brought down low and filtered to tame excess high end.
   - Finished with the engine's own reverb (dry/wet pushed up, "quite a big reverb") and a chorus. → [[Layering and Stacking]], [[Ambient Texture and Field Recording]], [[Sound Selection Guide]], [[BED Slot]]
 
 ### Chords

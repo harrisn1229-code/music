@@ -28,9 +28,13 @@ tags: [yt-note, music, production, myles-smith, peter-fenn, vocal-production, mo
 ### Mobile writing/production rig (applies across the whole album)
 - **Bare-bones road setup, deliberately:** a desk, a small [[Universal Audio Apollo Twin MkII]], a Neumann U87 (not owned) for Miles' vocal, "a bunch of guitars," a MIDI controller, some speakers — chosen specifically to keep the room feeling like a living room, not a studio, because pressure kills the writing. Peter: "90% of our songs are written in Airbnbs." → [[Creative Process and Idea Capture]].
 - **[[UAD Spark]] (unowned, added to Wishlist from the Gear List page) is the workhorse that makes this possible** — a native plugin-subscription suite that needs only an internet connection, no Apollo/DSP hardware, so the exact same chains travel from the anchor studio to a hotel room. Named favorites: Decapitator, the Lexicon Reverb, Capitol Chambers, the X 1176 compressor, Hitsville EQ, NS1.
-- **Remote co-writing over FaceTime** is the default when apart (Peter in LA, Miles in London) — described as "we're always in the studio together somehow." For live-streamed audio specifically (not just video call), Peter uses **[[Audiomovers LISTENTO]] (unowned, added to Wishlist)**, "sound movers," to hear what's happening in the room in real time from anywhere, including guitar takes recorded on tour buses. → [[Creative Process and Idea Capture]].
+- **Remote co-writing over FaceTime** is the default when apart (Peter in LA, Miles in London)
+  - Described as "we're always in the studio together somehow." For live-streamed audio specifically (not just video call), Peter uses **[[Audiomovers LISTENTO]] (unowned, added to Wishlist)**, "sound movers," to hear what's happening in the room in real time from anywhere, including guitar takes recorded on tour buses.
+  - → [[Creative Process and Idea Capture]].
 - **Mixing happens live, all the way through — no separate mix stage.**
-  - Peter keeps a running master-bus chain on as he produces (see Master bus below) specifically so what he hears while writing is close to the final master; final mix engineer Michael Freeman works from **a frozen session Peter sends**, not printed stems — a deliberate choice ("the mix is such a part of it as we go along... we don't need someone to recreate it").
+  - Peter keeps a running master-bus chain on as he produces (see Master bus below) specifically so what he hears while writing is close to the final master
+    - Final mix engineer Michael Freeman works from **a frozen session Peter sends**, not printed stems
+    - A deliberate choice ("the mix is such a part of it as we go along... we don't need someone to recreate it").
   - Reference-checked by day-bouncing to his car. → [[Creative Process and Idea Capture]].
 - **Vocal mic choice is a raw-texture decision, not a fidelity one.**
   - They tried "clean" mics early on and rejected them for polishing away the grit they want; a lot of ad-libs/BVs specifically go through the (unowned) [[Shure SM7]] "just because it sounds raw," and one full song ("Solo") was tracked on an iPhone for the same reason.
@@ -38,7 +42,9 @@ tags: [yt-note, music, production, myles-smith, peter-fenn, vocal-production, mo
 - **The guitar that starts 90% of their songs is a single, unmaintained Fender-style acoustic** Peter bought at a shop in Santa Cruz in 2011 and has never restrung — "someday kids are gonna be like that's the guitar."
 
 ### Stargazing — arrangement/motif
-- **Motifs are built from repurposed post-choruses, not written fresh for the intro.** Their recurring trick, named explicitly as "our thing": take the song's post-chorus hook and move it to the front of the arrangement so the first thing a listener hears is the most memorable part — reasoned from both having live backgrounds (imagining "the front of Wembley" the moment the lights go off and the song starts). → [[Arrangement and Song Form]].
+- **Motifs are built from repurposed post-choruses, not written fresh for the intro.** Their recurring trick, named explicitly as "our thing": take the song's post-chorus hook and move it to the front of the arrangement so the first thing a listener hears is the most memorable part
+  - Reasoned from both having live backgrounds (imagining "the front of Wembley" the moment the lights go off and the song starts).
+  - → [[Arrangement and Song Form]].
 - **Every chorus repeat is deliberately different**, on this song and as a rule across the album: chorus 1 drops the kick out entirely and lets the piano/vocal breathe, chorus 2 is full production (all elements in), the final chorus strips back down again. Rationale: repeating an identical chorus reads as lazy to a listener even though the melody/lyrics have to repeat — vary the production instead. → [[Arrangement and Song Form]].
 - **A doubled kick was removed from the pre-chorus on purpose** ("we wanted it to be felt more than heard") specifically so reintroducing the double in the chorus makes the song audibly widen — a deliberate held-back element as a arrangement lever, not just a mix choice.
 - Reverse piano + reverse crash used as the transition device out of the intro into the first verse, for a "suction" pull into the next section. → [[Arrangement and Song Form]].
@@ -91,7 +97,9 @@ tags: [yt-note, music, production, myles-smith, peter-fenn, vocal-production, mo
 
 ### My Mess — bridge (EBow layer)
 - **A stack of multiple EBow passes builds the entire bridge atmosphere**, inspired directly by Bon Iver's use of the instrument — described as wanting "atmospherical" more than any specific note content. Layered with tremolo-heavy live strings from a guest string player (credited as "Lily" in the transcript) for the same emotional/atmospheric build. → [[EBow]], [[Ambient Texture and Field Recording]].
-- Vocals in the bridge are one continuous take from Miles, deliberately unpolished — the "rawest" vocal on the album by Peter's own description, made possible because it was recorded at the tail end of a multi-day writing camp when Miles' voice was genuinely worn out, which matched the song's emotional content. They tried re-cutting in a different key and reverted back to the original take both times specifically to preserve that vocal exhaustion. → [[Vocal Comping and Takes]].
+- Vocals in the bridge are one continuous take from Miles, deliberately unpolished
+  - The "rawest" vocal on the album by Peter's own description, made possible because it was recorded at the tail end of a multi-day writing camp when Miles' voice was genuinely worn out, which matched the song's emotional content. They tried re-cutting in a different key and reverted back to the original take both times specifically to preserve that vocal exhaustion.
+  - → [[Vocal Comping and Takes]].
 
 ### Dying Day — vocals & arrangement
 - **Miles' entire lead vocal was tracked on the (unowned) [[Shure SM7]] instead of their usual U87**, purely because it let him sit back and relax into a more natural performance — a repeatable "performability beats fidelity" mic-choice rule, not a tonal preference. → [[Vocal Mic Technique]].

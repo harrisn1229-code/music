@@ -25,7 +25,8 @@ BERNTH brings in producer Daniel Fellner for a 4-part home guitar-recording clin
 - **Gain staging on the interface (~0:54–1:38).** Two failure modes to avoid: clipping the input (audible obvious distortion, not the wanted kind) and setting gain too low so the amp/amp-sim doesn't receive enough signal to "function properly" — the amp modeling stage has an expected input level and starving it changes its behavior, not just its loudness.
 - **Record a DI signal in parallel with the amp/Kemper signal, always (~1:38–3:53).**
   - Setup: an active DI box with a pad (20 dB pad used here) between guitar and interface, with a link/thru output feeding the amp/Kemper simultaneously — two interface channels, one from the DI box's direct out, one from the Kemper.
-  - Two concrete reasons given: (1) **re-ampability** — if the chosen amp tone doesn't work out later, the clean DI can be re-amped through a different sim/pedal chain without re-tracking; (2) **timing/mistake audibility** — high-gain amp tones obscure exactly where a note's attack/accent falls rhythmically; the clean DI makes it much easier to hear whether playing is actually on the grid.
+  - Two concrete reasons given: (1) **re-ampability** — if the chosen amp tone doesn't work out later, the clean DI can be re-amped through a different sim/pedal chain without re-tracking; (2) **timing/mistake audibility** — high-gain amp tones obscure exactly where a note's attack/accent falls rhythmically
+    - The clean DI makes it much easier to hear whether playing is actually on the grid.
 - **Dialing in an amp-sim/Kemper tone (~3:53–7:09).**
   - Named mistakes:
     - (1) too much gain — "just mud," obscures what's actually happening on the guitar
@@ -38,7 +39,9 @@ BERNTH brings in producer Daniel Fellner for a 4-part home guitar-recording clin
   - (1) **Double, don't duplicate:** record the same rhythm part twice (two separate takes) rather than duplicating one recording, for a genuinely wider stereo image — a duplicated single take does not produce the same result as two independently-played takes.
   - (2) **High-pass rhythm guitars** around ~90 Hz — that low end isn't usable for rhythm guitar tone anyway.
   - (3) **Ear-first EQ correction:** find a boxy/spiky resonance by ear (using a narrow sweep to audition the isolated frequency, then cut a few dB) rather than trusting the visual EQ curve alone — visually alarming curves are often necessary for the actual sound.
-  - (4) **"Mirror EQ" — a named technique for separating lead and rhythm guitar in a mix:** find the frequency where lead guitar naturally "speaks" (cited as ~900 Hz–1.5 kHz, the same range human speech intelligibility lives in) and boost it slightly on the lead guitar for extra bite/cut-through; do the **opposite** (a cut) at a nearby but distinct frequency (~1.2 kHz cited) on the rhythm guitar — complementary EQ moves on the two parts so they carve space for each other instead of competing in the same band.
+  - (4) **"Mirror EQ" — a named technique for separating lead and rhythm guitar in a mix:** find the frequency where lead guitar naturally "speaks" (cited as ~900 Hz–1.5 kHz, the same range human speech intelligibility lives in) and boost it slightly on the lead guitar for extra bite/cut-through
+    - Do the **opposite** (a cut) at a nearby but distinct frequency (~1.2 kHz cited) on the rhythm guitar
+    - Complementary EQ moves on the two parts so they carve space for each other instead of competing in the same band.
   - Lead guitars are also commonly given a delay to help them sit apart from the drier rhythm parts.
 
 ## Routed to

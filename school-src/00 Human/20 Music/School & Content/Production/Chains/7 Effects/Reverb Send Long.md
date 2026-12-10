@@ -23,8 +23,8 @@ tags: [chain, send, reverb]
 ### 2. [[Pro-Q 4]] — Filter
 - HPF 250–350 Hz · LPF 6–8 kHz (slightly brighter than the room — plate sparkle is the point) — same band-limiting logic as the room send.
 - 🎬 *From video (clarity):* a narrow dip around **1.5–3.5 kHz** on top of the HPF/LPF keeps a long, audible tail from burying the lyric
-  - Pair with pre-delay in the **10–50 ms** range (this send already runs 35 ms) so the transient clears before the tail arrives
-  - — Sage Audio, [Reverb Masterclass](https://www.youtube.com/watch?v=9G1ME30K2ro)
+  - Pair with pre-delay in the **10–50 ms** range (this send already runs 35 ms) so the transient clears before the tail arrives.
+  - *Source:* Sage Audio, [Reverb Masterclass](https://www.youtube.com/watch?v=9G1ME30K2ro)
 
 ### 3. [[Pro-C 2]] — Duck the tail (sidechain from lead vocal)
 - 2:1 · **2–3 dB GR** keyed from the dry lead · slow release
@@ -36,8 +36,8 @@ tags: [chain, send, reverb]
 ## Usage
 - Lead vocal on hooks (automate the send up for choruses) · harmonies · featured guitar/piano moments · risers.
 - 🎬 *From video:* introduce this send at a SPECIFIC section rather than leaving it running from the top
-  - On Adele's "Rolling in the Deep," the verse runs a tape delay only (no reverb at all), and this send is switched on for the first time at the bridge, one section before the chorus's delays arrive
-  - a clean three-step example of staging each vocal-effect send to a different structural landmark.
+  - On Adele's "Rolling in the Deep," the verse runs a tape delay only (no reverb at all), and this send is switched on for the first time at the bridge, one section before the chorus's delays arrive.
+  - A clean three-step example of staging each vocal-effect send to a different structural landmark.
   - → [[Arrangement and Song Form]], [[Delay Send Other]], [[1 Main Vocal Track]] — Mix with the Masters (Tom Elmhirst), [[Tom Elmhirst breaks down his mix of 'Rolling in the Deep' by Adele]]
 
 ## Variations
@@ -51,7 +51,7 @@ tags: [chain, send, reverb]
 - **Reverb held back until the bridge, one section before delays arrive at the chorus — see the inline 🎬 note in Usage above for the full three-step build.**
   - → [[Arrangement and Song Form]], [[Delay Send Other]], [[1 Main Vocal Track]] — Mix with the Masters (Tom Elmhirst), [[Tom Elmhirst breaks down his mix of 'Rolling in the Deep' by Adele]]
 - **Clarity move for a long, audible tail: dip ~1.5–3.5 kHz on the return EQ, keep pre-delay in the 10–50 ms window**
-  - This send's existing 35 ms pre-delay and Pro-Q 4 band-limiting already follow the general principle
+  - This send's existing 35 ms pre-delay and Pro-Q 4 band-limiting already follow the general principle.
   - The added specific is a narrow attenuation around 1.5–3.5 kHz so the lyric-intelligibility band stays drier under a long tail, worth reaching for whenever a hook-moment reverb is fighting the vocal for clarity.
   - → [[Pro-R 2]] — Sage Audio, [Reverb Masterclass](https://www.youtube.com/watch?v=9G1ME30K2ro)
 - **The Kenny long-verb recipe: [[ValhallaRoom]] 3.0 s decay · 100% wet on the return · depth ~90% · EQ on the return channel** — send-level scale from his template: Travis-style washed ad-libs = heavy send, wet main vocal = moderate, "pretty much dry" = barely cracked open — Kenny Beats, [Vocal Template](https://youtu.be/X_iDENABLmk)

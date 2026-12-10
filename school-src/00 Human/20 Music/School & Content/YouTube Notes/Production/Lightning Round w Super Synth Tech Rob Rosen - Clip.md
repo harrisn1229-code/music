@@ -37,7 +37,8 @@ Mostly opinion/ranking, not technique — Rob Rosen's rapid-fire answers, for re
   - Favorite vintage drum machine: Oberheim DMX.
   - Best-looking: the Oberheim Eight Voice ("the white tux of synths").
 - Anthony Marinelli's answers: favorite synth overall: ARP 2600 (easiest to program, self-contained with built-in speakers — no engineer needed to patch in). Favorite polysynths: Jupiter-8 and Prophet-5 (reliable enough to gig with repeatedly). Desert-island synth: ARP 2600 (accepting its monophonic limits). Best-looking: the Moog Modular (childhood association with hearing *Switched-On Bach* in 1968).
-- **Guitar pedal technique** (the one genuinely reusable production tip, routed in full to [[Modulation]]): run guitar pedals on synths, keeping a parallel dry signal alongside the pedal path rather than going fully wet, and don't worry about impedance-matching a synth's hotter signal into a guitar pedal — it works and sounds good regardless. Named pedals: Maestro Phase Shifter, Mu-Tron III.
+- **Guitar pedal technique** (the one genuinely reusable production tip, routed in full to [[Modulation]]): run guitar pedals on synths, keeping a parallel dry signal alongside the pedal path rather than going fully wet, and don't worry about impedance-matching a synth's hotter signal into a guitar pedal
+  - It works and sounds good regardless. Named pedals: Maestro Phase Shifter, Mu-Tron III.
 - Career-history aside from Anthony: spent a long stretch focused on film scoring via the Synclavier system (FM synthesis → mono sampling → poly sampling → MIDI → direct-to-disk digital recording), including creating orchestral mock-ups for Steven Spielberg on *The Color Purple* with Quincy Jones (Jones nicknamed the mock-up process "Polaroiding," after the photos he used to take of console settings before recall was possible) — before returning to hands-on analog synth programming.
 
 ## Routed to

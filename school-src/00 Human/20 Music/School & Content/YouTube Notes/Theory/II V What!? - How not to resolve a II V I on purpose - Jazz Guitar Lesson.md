@@ -28,7 +28,8 @@ briefed: backlog
     - (4) an altered dominant sustained straight through the bar line with no resolution at all
     - (5) Larsen's own device — hearing the Dm7–G7 as a iv-minor cadence *in A major* and resolving there instead of C, playing clean A major lines over what the bass still calls a C chord.
   - This sits squarely alongside the vault's existing [[The ii-V-I]] § *When the I doesn't arrive* and extends several already-documented substitution families (tonic diminished, borrowed iv, altered-dominant sustain) with concrete comping-viability rules per device.
-  - **Transcript confidence: medium-good** — auto-generated captions are largely clean spoken-word English with some homophone/parsing errors on musical terms ("occassions"→cadence, "shar for"/"shop or"→sharp-4, "e diminished"→F♯ diminished, "still of our satellites"→Stella by Starlight, "bye house"→likely a proper noun garbled, "sol aido"-type fragments) — deciphered from harmonic context where the meaning was clear; anything left genuinely ambiguous is flagged inline below rather than guessed.
+  - **Transcript confidence: medium-good** — auto-generated captions are largely clean spoken-word English with some homophone/parsing errors on musical terms ("occassions"→cadence, "shar for"/"shop or"→sharp-4, "e diminished"→F♯ diminished, "still of our satellites"→Stella by Starlight, "bye house"→likely a proper noun garbled, "sol aido"-type fragments)
+    - Deciphered from harmonic context where the meaning was clear; anything left genuinely ambiguous is flagged inline below rather than guessed.
 
 ## What's taught
 
@@ -51,7 +52,9 @@ briefed: backlog
   - A plain major-seven-sharp-five chord standing in for the arrival of Cmaj7.
   - **Scale choices, ranked from "closest to home" outward:** **A melodic minor / Lydian augmented** (named as the most straight-ahead option, "closest to C major"); further out, **augmented scales** and **E harmonic major**.
   - Practical soloing vocabulary: **melodic-minor triad pairs** — described as simply "such a nice thing to work with," no elaborate scale-running needed.
-  - **Melody-note rules for comping/arranging — the most specific of any device on this page:** the **5th is the one chord tone that flatly does NOT work** in the melody over this chord (use §1's diminished or §2's iv-minor instead when the 5th is the melody note); the **root** in the melody is possible but not the first choice; **major 7th and 3rd both work well**; the **9th also works well** — and it's offered as a direct substitute for §1's diminished chord over the same "Stella by Starlight" spot. → [[Augmented Chords]], [[Altered Chords]], [[Scale Modes Reference]]
+  - **Melody-note rules for comping/arranging — the most specific of any device on this page:** the **5th is the one chord tone that flatly does NOT work** in the melody over this chord (use §1's diminished or §2's iv-minor instead when the 5th is the melody note)
+    - The **root** in the melody is possible but not the first choice; **major 7th and 3rd both work well**; the **9th also works well** — and it's offered as a direct substitute for §1's diminished chord over the same "Stella by Starlight" spot.
+    - → [[Augmented Chords]], [[Altered Chords]], [[Scale Modes Reference]]
 - **4. Sustained altered dominant — suspend by simply not resolving at all.**
   - No substitute chord — just keep playing the altered-dominant sound (G7alt) straight across the bar line where the resolution to Cmaj7 would normally land, for a half bar, one bar, two bars, or longer depending on the tune.
   - **Soloing-only, not comping** — "hard to fit with the melody most of the time," so this is stated as a device Larsen reaches for almost exclusively while soloing.

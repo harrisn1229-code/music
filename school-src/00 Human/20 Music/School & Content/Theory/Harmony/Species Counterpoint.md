@@ -54,15 +54,24 @@ Adding a 3rd voice bridges toward Bach's full 4-voice chorale style ([[Part-Writ
 
 ## From videos
 
-- **A direct classical-to-pop counterpoint lift, then a worked expansion from 2 voices to 4.** McCartney and Harrison's teenage arrangement of Bach's Bourrée in E minor (pure 2-voice counterpoint — melody on top, independent bass line underneath, harmony emerging only from how the two lines relate, no chordal support) became the basis for "Blackbird." McCartney's extension technique: keep the borrowed top line and bass line, add a third guitar voice, and add a fourth (his own sung melody) — critically, one of the added voices is a **pedal tone on the root note**, whose specific job is gluing the outer voices together harmonically now that there are more of them to reconcile. — David Bennett Music Theory, [[Songs Inspired By Bach]]
+- **A direct classical-to-pop counterpoint lift, then a worked expansion from 2 voices to 4.**
+  - McCartney and Harrison's teenage arrangement of Bach's Bourrée in E minor (pure 2-voice counterpoint — melody on top, independent bass line underneath, harmony emerging only from how the two lines relate, no chordal support) became the basis for "Blackbird."
+    - McCartney's extension technique: keep the borrowed top line and bass line, add a third guitar voice, and add a fourth (his own sung melody)
+  - Critically, one of the added voices is a **pedal tone on the root note**, whose specific job is gluing the outer voices together harmonically now that there are more of them to reconcile.
+  - David Bennett Music Theory, [[Songs Inspired By Bach]]
 - **Pop/rock counterpoint usage, contrasted against homophony (the texture most pop/rock actually uses) — a survey of how the technique shows up outside a classical setting, plus a fugue explainer**
   - Real pop counterpoint is usually "diluted" by an underlying chordal accompaniment rather than pure (demonstrated on "God Only Knows," Beach Boys — the vocal counterpoint stripped of its chordal support becomes far more exposed).
   - **Most common pop-song device: introduce two melodies separately earlier in the song, then layer them together later** — "For No One" (Beatles, verse melody + French horn line), "Supermassive Black Hole" (Muse, one of the two layered melodies is itself a 4-part homophonic vocal harmony that still reads as one voice against the other).
   - **Escalating layered counterpoint**: "Paranoid Android" (Radiohead) middle section builds 2→4 simultaneous vocal lines; "Country House" (Blur) adds one new counter-melody per chorus.
   - **Textual/dramatic use**: Simon & Garfunkel's "Scarborough Fair/Canticle" weaves an anti-war lyric into the traditional tune for deliberate irony; "One Day More" (*Les Misérables*) builds dense multi-character counterpoint that suddenly resolves to unison on one shared line, dramatizing what the characters have in common.
-  - **Fugue**: one voice states a subject, a second voice enters with the same subject while the first continues independently, more voices progressively join (worked on Bach's Fugue in G minor, 4 voices) — described as "a much more complicated round." Full parallel-5ths/octaves convention worked example → this page's own rule above, independently corroborated.
+  - **Fugue**
+    - One voice states a subject, a second voice enters with the same subject while the first continues independently, more voices progressively join (worked on Bach's Fugue in G minor, 4 voices)
+    - Described as "a much more complicated round." Full parallel-5ths/octaves convention worked example → this page's own rule above, independently corroborated.
   - → [[Chord Voicings]] — David Bennett Music Theory, [[Songs that use Counterpoint]]
 - **The parallel-perfect-intervals prohibition, reframed from a guitarist's perspective, plus its modern rehabilitation and a practical guitar use case**
-  - Parallel 5ths/4ths (the same interval shape sliding across different roots) trace to medieval music, were formally prohibited starting in 14th-century counterpoint pedagogy (matching this page's "parallel perfect intervals still forbidden" rule above), fell out of favor for centuries, and were rehabilitated with full compositional consent starting in the early 20th century — now common throughout Western music in every style.
+  - Parallel 5ths/4ths (the same interval shape sliding across different roots) trace to medieval music, were formally prohibited starting in 14th-century counterpoint pedagogy (matching this page's "parallel perfect intervals still forbidden" rule above), fell out of favor for centuries, and were rehabilitated with full compositional consent starting in the early 20th century
+    - Now common throughout Western music in every style.
   - **Modern guitar-specific application:** doubling a riff in parallel 4ths or 5ths produces a thicker, darker sound — a direct, practical use of the historically-taboo device. — QJamTracks, [[INTERVALS for Guitar –crystal clear and ultimate guide]]
-- **Fux's 5-species system, the melodic rules that apply throughout, and the 3-voice extension** — full breakdown above; the whole system builds incrementally, each species adding exactly one new rhythmic/dissonance complication on top of the last. — Toby W. Rush, [[Music Theory for Musicians and Normal People - Enrichment|Music Theory for Musicians and Normal People]], p.47–54
+- **Fux's 5-species system, the melodic rules that apply throughout, and the 3-voice extension**
+  - Full breakdown above
+  - The whole system builds incrementally, each species adding exactly one new rhythmic/dissonance complication on top of the last. — Toby W. Rush, [[Music Theory for Musicians and Normal People - Enrichment|Music Theory for Musicians and Normal People]], p.47–54

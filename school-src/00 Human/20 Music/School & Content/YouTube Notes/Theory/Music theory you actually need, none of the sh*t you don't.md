@@ -54,7 +54,9 @@ The complete five-level framework, per-tier theory checklists, worked examples, 
 
 - No production/plugin/effect/chain content — pure instrument-theory prioritization video, so Steps 4 (plugin notes), 6 (wishlist), and 7 (chains) of the enrichment workflow have nothing to do here.
   - No specific song was taught in playable detail (Seven Nation Army, Roxanne, Sunshine of Your Love, Feel Good Inc.-adjacent examples are all named only as one-line illustrations, never broken down), so no Library song note was created or touched.
-  - Level five's topic list ([[Diatonic Modes]], [[Scale Modes Reference]], [[Extended Chords]], [[Chord Substitution]], [[Secondary Dominants]], [[Borrowed Chords]], [[Time Signatures & Note Values]], [[Syncopation and Metric Displacement]]) is *named* but never taught in this video beyond the name itself — every one of those topics already has a real reference page in the vault at genuine depth, so nothing here clears the bar for a new bullet on any of them; the level-five list is captured in full on [[The Five-Tier Bass Theory Curriculum]] instead, as a curriculum-sequencing pointer rather than content to route piecemeal.
+  - Level five's topic list ([[Diatonic Modes]], [[Scale Modes Reference]], [[Extended Chords]], [[Chord Substitution]], [[Secondary Dominants]], [[Borrowed Chords]], [[Time Signatures & Note Values]], [[Syncopation and Metric Displacement]]) is *named* but never taught in this video beyond the name itself
+    - Every one of those topics already has a real reference page in the vault at genuine depth, so nothing here clears the bar for a new bullet on any of them
+    - The level-five list is captured in full on [[The Five-Tier Bass Theory Curriculum]] instead, as a curriculum-sequencing pointer rather than content to route piecemeal.
   - [[Intervals]] and [[Harmonic Ear Training]]/[[Scale Degree Ear Training]] are named as level-three requirements but with no concrete method given (just "learn intervals and ear training") — linked from the new tier note as *what* to learn, not enriched with a new technique bullet, since there's no actual technique in this video to add.
 
 ## Source

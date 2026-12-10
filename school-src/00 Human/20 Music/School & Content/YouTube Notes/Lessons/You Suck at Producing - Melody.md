@@ -26,7 +26,8 @@ tags: [yt-note, music, composition, melody, theory]
 ## Techniques
 
 - **Constrain the range with an explicit top and bottom note before writing anything** — an unbounded improvisation tends to wander in both pitch and phrase length; picking a top and bottom note (roughly an octave-plus-a-third apart) and staying inside that band does most of the work of preventing an aimless melody.
-- **Balance melodic contour (what goes up comes back down) and motion (stepwise vs. leaps)** — a melody that climbs for a while should eventually descend, and vice versa; a melody moving stepwise for a stretch should eventually leap (often back the other direction) rather than staying uniformly stepwise or uniformly leap-based. Combined with the range constraint, this naturally produces an arc shape with one clear peak note.
+- **Balance melodic contour (what goes up comes back down) and motion (stepwise vs. leaps)** — a melody that climbs for a while should eventually descend, and vice versa
+  - A melody moving stepwise for a stretch should eventually leap (often back the other direction) rather than staying uniformly stepwise or uniformly leap-based. Combined with the range constraint, this naturally produces an arc shape with one clear peak note.
 - **Antecedent/consequent phrasing: same first half, different second half** — write a phrase, then write a second phrase whose first half exactly repeats the first phrase's first half (the "question") while its second half differs (the "answer") — this call-and-response repetition-with-variation is what makes a melody read as cohesive and memorable rather than an unstructured stream of notes.
 
 ## Routed to

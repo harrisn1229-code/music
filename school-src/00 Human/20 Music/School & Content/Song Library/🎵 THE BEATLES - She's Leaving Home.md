@@ -24,15 +24,22 @@ tags:
 
 ## Pollack's analysis
 
-**Form:** barred as a slow-spun **12/8**, where one long measure absorbs four bars of what would otherwise read as fast 3/4. Intro (a single measure of arpeggiation over I) · Verse (4 measures, phrased ABB) · Verse · Refrain (4 measures plus a **truncated quarter-measure**, so it ends short) · Verse · Verse · Refrain · Verse · Refrain · Outro, which restores the missing quarter measure.
+**Form**
+- Barred as a slow-spun **12/8**; one long measure absorbs four bars of what would otherwise read as fast 3/4.
+- Intro (one measure of arpeggiation over I) · Verse (4 measures, ABB) · Verse · Refrain (4 measures plus a **truncated quarter-measure**, so it ends short) · Verse · Verse · Refrain · Verse · Refrain · Outro, which restores the missing quarter measure.
 
-Paul in **mimicry mode rather than blend mode** — a stylised send-up of turn-of-the-century drawing-room semi-classical, pointed at the parents. Pollack's defence is technical rather than sentimental: the modal ♭VII and the minor v are deliberate tells that mark it as parody ([[POP-C09 — Mixolydian ♭VII]]), and the harmony under the strings-and-harp gloss is stranger than the surface suggests.
+**Harmony**
+- Paul in **mimicry mode, not blend mode**: a stylised send-up of turn-of-the-century drawing-room semi-classical, pointed at the parents.
+- Pollack's defence is technical: the modal ♭VII and minor v are deliberate tells that mark it as parody ([[POP-C09 — Mixolydian ♭VII]]), and the harmony under the strings-and-harp gloss is stranger than it looks.
+- Sevenths and ninths run nearly wall to wall: the source of the overlush quality.
+- **Harmonic rhythm decelerates across every verse** ([[POP-C01 — Harmonic rhythm]]): dense at the top, parked by the end.
+  - The parked dominant carries an appoggiatura and a ninth *simultaneously*: the most extreme single-chord elaboration Pollack can name in the catalogue to that point.
+- The refrain's closing V/V resolves **straight into the next verse's I with no V between** ([[HAR-C07 — Secondary dominants]]).
+- The outro's plagal `IV – I` ([[HAR-C03 — Plagal cadence]]) has a churchy sentimentality that is plainly the joke.
 
-- Sevenths and ninths run nearly wall to wall, which is where the overlush quality comes from.
-- **The harmonic rhythm decelerates across every verse** ([[POP-C01 — Harmonic rhythm]]), dense at the top and parked by the end — and the parked dominant is embellished with an appoggiatura and a ninth *simultaneously*, the most extreme single-chord elaboration Pollack can name in the catalogue to that point.
-- The refrain's closing V-of-V resolves **straight into the next verse's I with no V intervening** ([[HAR-C07 — Secondary dominants]]), and the outro's plagal IV–I ([[HAR-C03 — Plagal cadence]]) has a churchy sentimentality that is plainly the joke.
-
-Strings and harp were scored by Mike Leander, not George Martin, and are more restrained for it. The stereo master sits a half step lower and slower than the mono.
+**Notable**
+- Strings and harp scored by Mike Leander, not George Martin, and more restrained for it.
+- The stereo master sits a half step lower and slower than the mono.
 
 ## Why I like it
 - 

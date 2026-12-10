@@ -20,7 +20,8 @@ briefed: backlog
 ## Synopsis
 
 - Series intro to Max Konyi's "Beat Making 101" beginner playlist — a total-beginner overview naming the six "primary elements" the series covers one by one: melody, chords, bass, drums, percussion, and effects/ear candy.
-  - This entry is purely definitional (what "beat" and "track" mean colloquially, a checklist framing for the elements) with no production technique yet — it sets up [[Beat Making 101 - Primary Elements (Drums & Percussion)|Drums & Percussion]], [[Beat Making 101 - Primary Elements (Bass)|Bass]], [[Beat Making 101 - Primary Elements (Chords-Harmony)|Chords/Harmony]], and [[Beat Making 101 - Primary Elements (Melody)|Melody]] (all queued in this pass).
+  - This entry is purely definitional (what "beat" and "track" mean colloquially, a checklist framing for the elements) with no production technique yet
+    - It sets up [[Beat Making 101 - Primary Elements (Drums & Percussion)|Drums & Percussion]], [[Beat Making 101 - Primary Elements (Bass)|Bass]], [[Beat Making 101 - Primary Elements (Chords-Harmony)|Chords/Harmony]], and [[Beat Making 101 - Primary Elements (Melody)|Melody]] (all queued in this pass).
   - **Note for Nate:** this whole video is aimed at someone who has never made a beat before — there is no concrete technique here beyond a mental checklist and the "busyness" caution, both of which are already covered in more depth on [[Arrangement and Song Form]] (the "simplicity referee" section).
   - Kept as a page for completeness/series-linking, not because it adds new material.
 

@@ -36,7 +36,8 @@ briefed: backlog
 **Discipline rule: if you're going to slip, slip on the melody, never the bass.** The drone is the non-negotiable part of the exercise; treat the top line as expendable and the bass as sacred — this is the whole point of the drill, so protect it over everything else. *(~3:40)*
 
 - **The 9-step rhythmic-duration ladder** — the systematic "break it down from the ground up" method he says he actually used ~10 years ago to build this coordination, and recommends over just trying to improvise cold (which he says will just be frustrating since the hands aren't ready yet).
-  - Work through each duration on the melody voice, over the same steady drone bass, until it's solid before moving to the next — same idea as leveling up in a method book (define your own pass bar per level: "can I do this for 30 seconds straight," "can I play up and down a scale form without messing up," etc.):
+  - Work through each duration on the melody voice, over the same steady drone bass, until it's solid before moving to the next
+    - Same idea as leveling up in a method book (define your own pass bar per level: "can I do this for 30 seconds straight," "can I play up and down a scale form without messing up," etc.):
 1. **Whole notes** — bass notes felt as quarter notes 2-3-4 under one long melody note; deliberately slow down and let it "sink in," described as sounding "haunting," like a movie soundtrack.
 2. **Dotted half notes** — every 3 beats (1-2-3, 1-2-3…).
 3. **Half notes** — every 2 beats; any notes, not necessarily in the scale — pure separation/coordination training at this stage, "like what a drummer has to do," rubbing-your-tummy-patting-your-head territory.
