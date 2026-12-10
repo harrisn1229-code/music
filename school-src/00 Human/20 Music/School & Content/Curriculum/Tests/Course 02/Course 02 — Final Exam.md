@@ -159,13 +159,13 @@ The full key is in the collapsed block below, but grading writes the answers inl
 ---
 
 > [!danger]- 🔒 Answer key — do not open until you have answered every question
-> **Q1.** **Tonic I, vi, iii · subdominant IV, ii · dominant V, vii°**
+> **Q1.** **Tonic I, vi, iii · predominant IV, ii · dominant V, vii°**
 > vi and iii substitute for I because they share notes with it.
 >
-> **Q2.** **T → SD → D → T — home, departure, tension, return**
+> **Q2.** **T → PD → D → T — home, departure, tension, return**
 > Most of Western popular music in four symbols.
 >
-> **Q3.** **SD – D – T – T**
+> **Q3.** **PD – D – T – T**
 > F is IV, G is V, Em is iii and Am is vi — the last two are both tonic substitutes.
 >
 > **Q4.** **The authentic cadence — the dominant holds the key's maximum tension and the tonic answers all of it**
@@ -210,7 +210,7 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q17.** **Secondary dominants add pull; borrowed chords add colour**
 > *Rubric (5):* states the pull-versus-colour distinction (2) · gives a correct secondary-dominant example in C with its target (1) · gives a correct borrowed-chord example in C (1) · says one creates motion and the other mood (1)
-> A secondary dominant inserts tension aimed at a specific chord: E7 in front of Am pulls into it, because the G♯ is a borrowed leading tone. A borrowed chord recolours a slot without redirecting anything: swapping F for Fm keeps the same subdominant job and the same destination, and only the shade changes. One acts horizontally, on where the progression is going; the other vertically, on how a moment feels.
+> A secondary dominant inserts tension aimed at a specific chord: E7 in front of Am pulls into it, because the G♯ is a borrowed leading tone. A borrowed chord recolours a slot without redirecting anything: swapping F for Fm keeps the same predominant job and the same destination, and only the shade changes. One acts horizontally, on where the progression is going; the other vertically, on how a moment feels.
 >
 > **Q18.** **Approached by step, left by step, same direction — and they're what lifts a melody past arpeggio**
 > A line of chord tones only outlines the harmony; the notes in between create the momentary friction that reads as melodic motion.

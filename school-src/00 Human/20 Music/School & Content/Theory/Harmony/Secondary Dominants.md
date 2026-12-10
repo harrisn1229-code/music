@@ -16,6 +16,7 @@ Part of [[Music Theory]] → [[Chords]] / [[Chord Progressions]]. A **secondary 
 
 ## The idea
 - Any major or minor chord can be treated, for a moment, as a temporary "I" — and you approach it with **its own V7**.
+- Label: **SD** (secondary dominant), written SD → target; in the school's function vocabulary this is *not* PD (predominant).
 - Notation: **V7/x** ("five-seven of x") = the dominant of the chord x. E.g. **V7/vi** = the dominant that resolves to the vi chord.
 - In **C major**, the diatonic chords are `C Dm Em F G Am Bdim` (I ii iii IV V vi vii°). The secondary dominants are the V7 of each:
   - **V7/ii** = A7 → Dm
@@ -34,7 +35,7 @@ Part of [[Music Theory]] → [[Chords]] / [[Chord Progressions]]. A **secondary 
 - "Five Foot Two, Eyes of Blue" and countless jazz standards ride a chain of secondary dominants (V7/V → V7 → I).
 
 ## Related
-- [[Seventh Chords]] · [[Chord Progressions]] · [[Chords by Key]] · [[Circle of Fifths]] · [[Borrowed Chords]] · [[Keys]] · [[Secondary Subdominants]] (the same borrowing logic applied to predominant chords instead) · [[Diminished Chords]] (the applied/secondary diminished 7th chord tonicizes the exact same way, diminished-family version)
+- [[Seventh Chords]] · [[Chord Progressions]] · [[Chords by Key]] · [[Circle of Fifths]] · [[Borrowed Chords]] · [[Keys]] · [[Secondary Predominants]] (the same borrowing logic applied to predominant chords instead) · [[Diminished Chords]] (the applied/secondary diminished 7th chord tonicizes the exact same way, diminished-family version)
 
 ## The full dominant-function roster
 V7/x is only the most common case — there are actually **5** dominant-function chords usable as secondary dominants: **V/x, V7/x, vii°/x, vii°ø7/x, vii°7/x**, all approached/resolved with the same root-movement rules as any other chord. In major keys, "x" can be any diatonic chord except tonic and the leading-tone triad itself; in minor keys, composers generally restricted secondary dominants to only "of iv" and "of V." — Toby W. Rush, [[Music Theory for Musicians and Normal People - Enrichment|Music Theory for Musicians and Normal People]], p.42

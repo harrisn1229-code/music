@@ -225,7 +225,7 @@ The full key is in the collapsed block below, but grading writes the answers inl
 > The pitch content is identical across all four. Whichever chord the loop starts on and returns to becomes the tonic.
 >
 > **Q14.** **All three functions present · IV–I plagal at the loop point · the chords share notes**
-> I and vi are tonic, IV is subdominant, V is dominant, so the full cycle fits in four chords. The plagal seam closes gently enough to repeat, and the shared notes give smooth voice leading around the loop.
+> I and vi are tonic, IV is predominant, V is dominant, so the full cycle fits in four chords. The plagal seam closes gently enough to repeat, and the shared notes give smooth voice leading around the loop.
 >
 > **Q15.** **Relative major and minor — no pivot chord, no new material, no modulation machinery**
 > The relative minor of C major is A minor. They share a key signature, so the same seven notes are available and only the resolution target moves.

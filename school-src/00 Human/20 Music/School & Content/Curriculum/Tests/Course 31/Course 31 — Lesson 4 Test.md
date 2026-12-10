@@ -123,7 +123,7 @@ The full key is in the collapsed block below, but grading writes the answers inl
 > **Q4.** **I–vi–ii–V twice — a turnaround, looped**
 > *Also accepted:* a looped turnaround · I vi ii V, twice
 >
-> **Q5.** **They move to the subdominant and back — the borrowed minor iv is the moment**
+> **Q5.** **They move to the predominant and back — the borrowed minor iv is the moment**
 > The shape is I → I7 → IV → iv → I → V/ii → ii → V.
 >
 > **Q6.** **Because four bars of real harmonic movement answer them**

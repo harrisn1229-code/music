@@ -8,6 +8,7 @@
   --text:#14171F; --text2:#5F6675; --text3:#8A91A0;
   --accent:#2C7BD6; --on-accent:#FFFFFF; --focus:#2C7BD6; --bad:#B3261E; --opt-bg:#FFFFFF;
   --d-r:#C46A00; --d-3:#0072B2; --d-5:#00805D; --d-7:#B5528A; --d-n:#6E7584;
+  --fn-T:#0F766E; --fn-PD:#2563EB; --fn-D:#B45309; --fn-SD:#9333EA;
   --r:1.25rem; --r-md:.875rem;
   --display:"Big Shoulders Display","Arial Narrow","Helvetica Neue",system-ui,sans-serif;
   --font:-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,Roboto,"Segoe UI",sans-serif;
@@ -24,6 +25,7 @@
     --text:#ECEEF4; --text2:#A3A8BD; --text3:#6E748A;
     --accent:#5AA2EC; --on-accent:#0D0E12; --focus:#9CC8F5; --bad:#FF7070; --opt-bg:#1B1E2B;
     --d-r:#E69F00; --d-3:#56B4E9; --d-5:#19B087; --d-7:#D98DB8; --d-n:#A3A8BD;
+    --fn-T:#4FD1BE; --fn-PD:#7FA8FF; --fn-D:#FFB547; --fn-SD:#C792FF;
     color-scheme:dark;
   }
 }
@@ -34,6 +36,7 @@
   --text:#ECEEF4; --text2:#A3A8BD; --text3:#6E748A;
   --accent:#5AA2EC; --on-accent:#0D0E12; --focus:#9CC8F5; --bad:#FF7070; --opt-bg:#1B1E2B;
   --d-r:#E69F00; --d-3:#56B4E9; --d-5:#19B087; --d-7:#D98DB8; --d-n:#A3A8BD;
+  --fn-T:#4FD1BE; --fn-PD:#7FA8FF; --fn-D:#FFB547; --fn-SD:#C792FF;
   color-scheme:dark;
 }
 @media (prefers-reduced-motion: no-preference){ @view-transition{navigation:auto} }
@@ -247,3 +250,30 @@ input[type=range]::-moz-range-thumb{width:1.625rem;height:1.625rem;border:0;bord
 #s-tsel{align-items:center}
 #s-tsel:empty{display:none}
 .shown .nchip.tg.on{box-shadow:none}
+
+/* Melody | Progressions */
+.modes{padding-top:.25rem}
+.modes .seg{max-width:22rem;margin:0 auto}
+
+/* Progressions: one tile per chord — numeral, function (T, PD, D, SD), chord name, why it's outside the key */
+.ptiles{display:grid;grid-template-columns:repeat(4, minmax(0, 1fr));gap:.4rem}
+.ptile{--fc:var(--text3);min-width:0;padding:.55rem .25rem .5rem;border-radius:var(--r-md);background:color-mix(in srgb, var(--fc) 9%, var(--raise));box-shadow:inset 0 3px 0 var(--fc);display:grid;justify-items:center;gap:.15rem;text-align:center;transition:transform .12s var(--ease),background-color .12s var(--ease)}
+.ptile:active{transform:scale(.96)}
+.fn-T,.ptile.fn-T{--fc:var(--fn-T)} .fn-PD,.ptile.fn-PD{--fc:var(--fn-PD)} .fn-D,.ptile.fn-D{--fc:var(--fn-D)} .fn-SD,.ptile.fn-SD{--fc:var(--fn-SD)}
+.ptile.on{background:color-mix(in srgb, var(--fc) 30%, var(--raise));transform:scale(1.04)}
+.prn{font-family:var(--display);font-size:1.5rem;font-weight:800;line-height:1.05;letter-spacing:.01em;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.ptile.long .prn{font-size:1.15rem;line-height:1.35}
+.pfn{font-size:.75rem;font-weight:800;letter-spacing:.03em;color:var(--fc);white-space:nowrap}
+.psym{font-size:.9375rem;font-weight:700;color:var(--text);white-space:nowrap;min-height:1.3em}
+.ptag{font-size:.6875rem;font-weight:600;color:var(--text2);white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.prate{display:grid;grid-template-columns:repeat(3, 1fr);gap:.4rem}
+.prate .chip{width:100%}
+.prate .r-rusty{color:var(--d-r)} .prate .r-solid{color:var(--d-3)} .prate .r-nailed{color:var(--d-5)}
+.plines{display:grid;gap:.5rem}
+.plines li{display:flex;flex-wrap:wrap;column-gap:.55rem;row-gap:.1rem;align-items:baseline;font-size:.9375rem;line-height:1.4;color:var(--text2)}
+.plines .k{font-weight:800;color:var(--text);white-space:nowrap}
+.plines .nn{color:var(--text);font-weight:700}
+.plines .hint{color:var(--text3)} .plines .hint .k{color:var(--text3);font-weight:600}
+.pshape b{color:var(--fc);font-weight:800}
+.trow{display:flex;align-items:center;gap:.6rem}
+.trow b{min-width:2.2rem;text-align:right;font-variant-numeric:tabular-nums}

@@ -26,7 +26,7 @@ Jazz guitarist Jens Larsen works through a full 12-bar minor blues in C minor tw
 **The minor blues form used (C minor), matching [[Blues Form and Harmony]]'s documented minor-blues shape (`i7 iv7 v7`, ♭VI at bar 9, V stays dominant) with one extra structural detail not yet on that page:**
 - Bars 1–3: **Cm7** (i, tonic).
 - Bar 4: **C7 altered** (C7♭9) — a **secondary dominant, V7/iv**, used specifically to pull from the tonic minor chord into the iv chord, not just a passing color tone.
-- Bars 5–6: **Fm7** (iv, subdominant).
+- Bars 5–6: **Fm7** (iv, predominant).
 - Bars 7–8: **Cm7** (i again).
 - Bar 9: **A♭7** (♭VI, substituting for the "two" chord of a normal ii–V — i.e. the minor-key turnaround runs ♭VI7 instead of a ii chord).
 - Bar 10: **G7♭5♭13** (V, altered dominant) — the "five" of the closing two-five, confirming this page's rule that the V stays dominant even though the ii slot goes to ♭VI7.

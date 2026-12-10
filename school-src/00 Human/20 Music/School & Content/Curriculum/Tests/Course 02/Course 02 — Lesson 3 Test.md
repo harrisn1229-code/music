@@ -115,7 +115,7 @@ The full key is in the collapsed block below, but grading writes the answers inl
 > **Q5.** **Fm (iv) · A♭ (♭VI) · B♭ (♭VII) · E♭ (♭III)**
 > *Also accepted:* any four of the parallel-minor triads with correct numerals
 >
-> **Q6.** **IV → iv → I — the major subdominant darkening before it resolves home**
+> **Q6.** **IV → iv → I — the major predominant darkening before it resolves home**
 > The same chord heard twice, once bright and once shaded, which is why the move is so recognisable.
 >
 > **Q7.** **Secondary dominants add pull; borrowed chords add colour**
@@ -130,5 +130,5 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q10.** **The Fm changes the mood of the bar; the E7 changes where the bar is going**
 > *Rubric (5):* says the borrowed Fm adds colour without redirecting the progression (2) · says E7 creates pull toward Am, adding motion (2) · notes that one is a vertical/mood change and the other a horizontal/directional one (1)
-> Swapping F for Fm leaves the progression's shape untouched — the chord occupies the same slot, does the same subdominant job, and just arrives darker. Putting E7 in front of Am doesn't recolour anything; it inserts tension aimed at the next chord, so the loop gains a direction it didn't have. One is a change to how a moment feels, the other to how the moments connect. That's why "both leave the key" is the least informative thing you can say about them.
+> Swapping F for Fm leaves the progression's shape untouched — the chord occupies the same slot, does the same predominant job, and just arrives darker. Putting E7 in front of Am doesn't recolour anything; it inserts tension aimed at the next chord, so the loop gains a direction it didn't have. One is a change to how a moment feels, the other to how the moments connect. That's why "both leave the key" is the least informative thing you can say about them.
 ## ✅ End of test

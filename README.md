@@ -20,7 +20,7 @@ Live at <https://harrisn1229-code.github.io/music/> (GitHub Pages, deployed from
 | Library | `library/` | No tile of its own: its shelves (Modes, Chords, Arpeggios, Chains, Drills, My files) are each a line in the Library tab's menu |
 | Bookshelf | `library/books.html`, `library/books/` | Books written from School's classes and the notes, read a chapter at a time; each book is a line in the Library tab's Bookshelf section |
 | School | `school/` | The curriculum and your progress: classes, lessons, quizzes and tests |
-| Melody & Harmony | `melody/` | Melodies over your chords, a second voice in thirds, sixths or counterpoint, and what each line is doing |
+| Melody & Harmony | `melody/` | Melodies over your chords, a second voice in thirds, sixths or counterpoint, and a progressions routine (T / PD / D / SD) in every key |
 | Ear Training | `ear/` | Scale degrees over a drone: degrees, melodies, singing and hands-free listening |
 | Tuner | `tuner/` | Microphone tuner for guitar, bass and ukulele, with reference tones |
 | Metronome | `metronome/` | Click with accents, subdivisions, swing, speed trainer, gap click, presets, and Library's drills to practise with it |
@@ -59,7 +59,7 @@ barline/               Barline, self-contained
 note-cards/            Note Cards (reads shared/theory.js)
 library/               Library (reads shared/theory.js; chains.json is built from the vault); books.html, books.js and books/ are Bookshelf
 ear/                   Ear Training (index.html, app.js, app.css; synthesizes all its sound)
-melody/                Melody & Harmony (index.html, app.js, app.css; gen.js, harmony.js and learn.js are pure; sound from playalong/samples.js)
+melody/                Melody & Harmony (index.html, app.js, app.css; gen.js, harmony.js, learn.js and prog.js are pure; routine.js is the Progressions page; sound from playalong/samples.js)
 tuner/                 Tuner (index.html, app.js, app.css; pitch detection in the browser)
 metronome/             Metronome (index.html, app.js, app.css; look-ahead Web Audio scheduler; drills.js reads Library's drills)
 timer/                 Timer (index.html, app.js, app.css; the timing itself is shared/timer.js)
@@ -490,6 +490,31 @@ of hearing a line and then playing it on guitar in one position, another positio
   links found by `MusicFocus` (`calendar/focus.js`, which now finds Music's root from its own script address so it works from this folder). The words are written for this app, not taken from a book.
 - Saved and Recent keep the progression (`over`) and the harmony, and reload them.
 - Sound comes from Transcribe's sample packs (`playalong/samples.js`), with a small synth until a pack has loaded. Practice Log: `MusicLog.playing("melody")` while it sounds, `MusicLog.event("melody")` for each new melody.
+
+### Progressions (Melody & Harmony)
+
+A Melody | Progressions switch sits under the header (`melody:tab`; `melody/#progressions` opens it). Progressions is a routine for
+playing functional progressions in every key and building the habit of the moves.
+
+- Function labels, the same everywhere in Music: **T** tonic (**(T)** for vi, iii, ♭III), **PD** predominant, **D** dominant
+  (**(D)** for ♭VII), **SD** secondary dominant, shown with its target (`SD → ii`). A ii of a secondary ii–V is `PD → x`.
+- `prog.js` is pure (also runs in node). `MelodyProg.generate({ minor, len, inc, sev })` walks the key's chords by function
+  (T → PD → D → T, weighted) into a cadence (authentic, half, deceptive, plagal; in minor also ♭VII–i), then applies the moves
+  switched on: Secondary V (V/x, inserted or replacing the chord before x), ii–V of, °7 of (vii°7/x), Parallel (major key: iv,
+  ♭VI, ♭VII, iiø, ♭III, backdoor ♭VII7–I, ♭VI–♭VII–I; minor key: Picardy I, Dorian IV, ii), Relative (tonicize or end in vi /
+  ♭III, with V/x or ii–V), Tritone sub (♭II of the target replaces a dominant 7th). A progression is kept only if every
+  secondary chord still resolves the way it should. Numerals are relative to the major scale of the key, as in Library.
+- Each chord is a tile: numeral, function, chord name (Numerals | Chords hides or shows names), and why it is outside the key
+  (borrowed, rel. minor, harm. minor, tritone sub). Tap a tile to hear it. Under it: the T/PD/D/SD shape, the cadence, and with
+  Chords on, one line per move naming the notes (`F♯7 → Bm7 · A♯ leads up to B`, `Fm · A♭ (♭6) · from C minor`).
+- Play | Stop is one button; Loop repeats. Voicings keep the root in the bass and move the upper voices as little as they can.
+  Sound is Melody's (`window.MelodyApp.Snd`).
+- Next moves to the next key: Circle (round the circle in 4ths, with a 1/12 count), Random, or One key. Rusty / Solid / Nailed
+  counts the day (`n today · n days`), logs `MusicLog.event("melody", …)` and moves on. Rusty progressions come back now and then
+  in a new key (marked Again) until rated Solid or Nailed.
+- Melody over it writes the progression into Melody's Chords mode (Roman, in the same key) and makes a melody over it.
+- Settings (`melody:prog`): keys (Major, Minor, Both), order, moves (or All), Triads | 7ths, length 4/6/8, 2 or 4 beats per
+  chord, tempo, sound.
 
 ## Metronome: what's being practised
 

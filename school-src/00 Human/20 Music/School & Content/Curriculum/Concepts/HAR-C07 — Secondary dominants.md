@@ -14,6 +14,8 @@ lesson: 3
 > [!question]- Answer
 > A dominant chord built on the **V of a chord other than the tonic**, temporarily treating that chord as a tonic. **V/V in C = D7** (V of G). In that progression **A7 is V/ii** — diatonically the chord on A is Am; raising the 3rd to **C♯** makes it a dominant pointing at Dm, tonicizing it before the fall through G7 to C.
 
+Label: **SD** (secondary dominant), written SD → target (V/ii → ii). Not to be confused with **PD**, the predominant function.
+
 ## Why it matters
 
 Both questions blank. This is the single most common way popular music leaves the key for a moment, and the tell is always a **chromatic leading tone** — the C♯ that isn't in C major.

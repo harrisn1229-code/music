@@ -30,7 +30,7 @@ Underbelly explains WHERE consonance and dissonance actually come from, using a 
 ## Routed to
 - [[Intervals]] — added a "Why some intervals sound consonant" section documenting the overtone-series demo and the consonance gradient
 - [[Suspended Chords]] — added a third usage pattern (keep the suspension + add the resolution together) to "How sus4 chords get used"
-- [[Chord Progressions]] — added a "From videos" section citing the interval-resolution tension/release mechanic as the physical engine behind the page's tonic/subdominant/dominant tension framework
+- [[Chord Progressions]] — added a "From videos" section citing the interval-resolution tension/release mechanic as the physical engine behind the page's tonic/predominant/dominant tension framework
 
 ## Source
 [You Suck at Music Theory No. 2: Creating Tension](https://www.youtube.com/watch?v=9eTRtWcuzWc) · You Suck at Producing · 00:07:43 · captions (high) · transcript: [[You Suck at Music Theory No. 2: Creating Tension (transcript)]]

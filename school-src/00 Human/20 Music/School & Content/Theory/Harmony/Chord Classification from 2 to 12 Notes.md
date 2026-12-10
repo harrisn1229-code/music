@@ -116,8 +116,8 @@ has four strings.** He worked out fingerings for 30 of the 43 tetrads in all 12 
 voicings.
 
 And the closing frame, borrowed from the Tao Te Ching: one → two → three → ten thousand. One is the
-root; two is major/minor (Ernst Levy) or bright/dark (George Russell); three is T/SD/D
-([[HAR-C01 — The three functions: T, SD, D]]) *or* relating every chord to one of the three fully
+root; two is major/minor (Ernst Levy) or bright/dark (George Russell); three is T/PD/D
+([[HAR-C01 — The three functions: T, PD, D]]) *or* relating every chord to one of the three fully
 diminished sevenths (Barry Harris — the mechanism behind
 [[Dominant Chord Movement and Flexibility]]).
 

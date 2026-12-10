@@ -13,7 +13,7 @@ and technique notes.
 
 - [[Chords]] · [[Chord Progressions]] · [[Ten Essential Progressions]] · [[Chords by Key]] · [[Chord Inversions]] · [[Chord Naming by Context]]
 - [[Song Dex Twin Chord Chart]]
-- [[Secondary Dominants]] · [[Secondary Subdominants]] · [[Borrowed Chords]] · [[Altered Chords]]
+- [[Secondary Dominants]] · [[Secondary Predominants]] · [[Borrowed Chords]] · [[Altered Chords]]
 - [[Extended Chords]] · [[Suspended Chords]] · [[Add Chords]] · [[Augmented Chords]] · [[Augmented Sixth Chords]]
 - [[Seventh Chords]] · [[Diminished Chords]] · [[Unlimited Minor Chords]]
 - [[Neapolitan Sixth]] · [[Chromatic Mediants and Pop Modulation]] · [[Chromatic Bass Lines]] · [[Upper Structure Chords]] · [[Line Cliché]] · [[Picardy Third]] · [[Power Chords]] · [[Sixth Chords]] · [[Subtonic Chord]]

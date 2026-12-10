@@ -38,7 +38,7 @@ In B♭ (the standard key), two bars compressed to two chords each:
 
 Bars 1–4 are **I–vi–ii–V twice** — a turnaround, looped. That's it. → [[Turnarounds]]
 
-Bars 5–8 move to the subdominant and back: `I → I7 → IV → iv → I → V/ii → ii → V`. The `E♭ → E♭m6` is a **borrowed iv**, and it's the moment the A section actually goes somewhere. → [[Borrowed Chords]]
+Bars 5–8 move to the predominant and back: `I → I7 → IV → iv → I → V/ii → ii → V`. The `E♭ → E♭m6` is a **borrowed iv**, and it's the moment the A section actually goes somewhere. → [[Borrowed Chords]]
 
 The last A gets a different ending (an *ending* rather than a turnaround) so the tune can stop.
 

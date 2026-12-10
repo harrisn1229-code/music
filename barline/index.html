@@ -300,27 +300,49 @@
   .hints b{color:var(--muted);font-weight:600}
 
   /* theory view */
-  .th-key{margin:4px 0 18px}
-  .th-keyname{font-family:var(--disp);font-size:clamp(24px,6vw,30px);font-weight:700;letter-spacing:-.02em}
-  .th-keysub{font-size:13px;color:var(--faint);margin-top:2px}
-  .th-block{margin-bottom:22px}
+  :root{--fn-T:#0F766E;--fn-PD:#2563EB;--fn-D:#B45309;--fn-SD:#9333EA;--fn-C:#8B919C}
+  :root[data-scheme="dark"]{--fn-T:#4FD1BE;--fn-PD:#7FA8FF;--fn-D:#FFB547;--fn-SD:#C792FF;--fn-C:#8D939D}
+  .fn-T{--fc:var(--fn-T)} .fn-PD{--fc:var(--fn-PD)} .fn-D{--fc:var(--fn-D)} .fn-SD{--fc:var(--fn-SD)} .fn-C{--fc:var(--fn-C)}
+  .th-block{margin-bottom:20px}
   .th-h{margin:0 2px 8px;font-size:12.5px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
-  .th-list{margin:0;padding:0 0 0 18px;display:flex;flex-direction:column;gap:7px;font-size:15px;line-height:1.45}
-  .th-chords{background:var(--surface);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
-  .th-chord{display:flex;gap:12px;padding:11px 14px;border-top:.5px solid var(--rule)}
-  .th-chord:first-child{border-top:0}
-  .th-cl{flex:0 0 74px;display:flex;flex-direction:column;gap:3px}
-  .th-sym{font-family:var(--mono);font-size:16px;color:var(--chord)}
-  .th-rn{align-self:flex-start;font-family:var(--mono);font-size:12.5px;font-weight:600;padding:1px 7px;border-radius:6px;background:var(--surface-2)}
-  .th-rn.fn-tonic{background:var(--chord-soft);color:var(--chord)}
-  .th-rn.fn-dominant{background:var(--beat-soft);color:var(--beat)}
-  .th-cr{flex:1;min-width:0}
-  .th-cr p{margin:2px 0 0;font-size:14.5px;line-height:1.4}
-  .th-tag{font-size:11.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--faint)}
-  .th-lines{background:var(--surface);border-radius:14px;box-shadow:var(--shadow);padding:8px 12px;margin-bottom:10px}
-  .th-line{display:flex;gap:10px;align-items:baseline;padding:5px 0;overflow-x:auto}
-  .th-line code{font-family:var(--mono);font-size:14px;white-space:pre;color:var(--ink)}
-  .th-ln{flex:none;min-width:2.4em;font-size:11.5px;color:var(--faint);font-variant-numeric:tabular-nums}
+  .th-card{background:var(--surface);border-radius:14px;box-shadow:var(--shadow);padding:6px 14px}
+  .th-row{display:flex;gap:12px;align-items:center;padding:8px 0;border-top:.5px solid var(--rule);min-height:36px}
+  .th-row:first-child{border-top:0}
+  .th-lab{flex:0 0 58px;font-size:12px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--faint)}
+  .th-val{flex:1;min-width:0;font-size:15px}
+  .th-keyname{font-family:var(--disp);font-size:20px;font-weight:700;letter-spacing:-.01em}
+  .th-faint{font-size:13px;color:var(--faint)}
+  .th-chips{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+  .th-chip{font-family:var(--mono);font-size:13.5px;font-weight:600;padding:2px 8px;border-radius:7px;color:var(--fc);background:color-mix(in oklab,var(--fc) 15%,transparent)}
+  .th-split{display:flex;height:10px;border-radius:5px;overflow:hidden;gap:2px}
+  .th-split span{flex-basis:0;background:var(--fc);min-width:4px}
+  .th-legend{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:6px;font-size:12.5px;color:var(--muted)}
+  .th-lg b{color:var(--fc)}
+  .th-fn{font-size:11.5px;font-weight:700;letter-spacing:.03em;padding:1px 7px;border-radius:6px;color:var(--fc);background:color-mix(in oklab,var(--fc) 16%,transparent);white-space:nowrap}
+  .th-fn-none{background:none;color:var(--faint);font-weight:500}
+  .th-tag{font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--faint);border:.5px solid var(--rule-strong);border-radius:6px;padding:0 6px}
+  .th-chords{display:flex;flex-direction:column;gap:8px}
+  .th-chord{background:var(--surface);border-radius:14px;box-shadow:var(--shadow);padding:10px 14px 11px;border-left:3px solid var(--fc)}
+  .th-ct{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;margin-bottom:4px}
+  .th-sym{font-family:var(--mono);font-size:17px;color:var(--ink)}
+  .th-rn{font-family:var(--mono);font-size:12.5px;font-weight:600;color:var(--muted)}
+  .th-l{font-size:14px;line-height:1.5;color:var(--muted)}
+  .th-l b{color:var(--ink);font-weight:700}
+  .th-notes{display:flex;flex-direction:column;gap:3px;padding:10px 14px;margin-top:8px}
+  .th-same{font-size:14px;color:var(--muted);padding:10px 14px}
+  .th-same b{color:var(--ink)}
+  .th-lines{padding:10px 12px;display:flex;flex-direction:column;gap:8px}
+  .th-line{display:flex;gap:8px;align-items:flex-start}
+  .th-ln{flex:0 0 2.2em;padding-top:6px;font-size:11.5px;color:var(--faint);font-variant-numeric:tabular-nums}
+  .th-bars{flex:1;min-width:0;display:flex;flex-wrap:wrap;gap:6px}
+  .th-bar{flex:1 1 62px;min-width:0;display:flex;border:.5px solid var(--rule-strong);border-radius:9px;background:var(--surface-2);overflow:hidden}
+  .th-bar.multi{flex-grow:2;flex-basis:110px}
+  .th-bc{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 3px 5px;border-top:3px solid var(--fc)}
+  .th-bc+.th-bc{border-left:.5px solid var(--rule-strong)}
+  .th-bs{font-family:var(--mono);font-size:15px;font-weight:600;color:var(--ink)}
+  .th-br{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
+  .th-bc .th-fn{font-size:10.5px;padding:0 5px}
+  .th-empty-bar{flex:1;text-align:center;padding:12px 0;color:var(--faint)}
   .th-ask{margin:4px 0 24px}
   .th-ask svg{width:18px;height:18px}
   .th-empty{color:var(--faint);font-size:15px}
@@ -2319,8 +2341,8 @@
 
     const hints = h("ul", "hints");
     hints.innerHTML = prefs.zoom === "bar"
-      ? "<li>Type a chord, then <b>return</b> to jump to the next bar.</li><li>Two chords in one box, like <b>D G</b>, split the bar in half. <b>D - - G</b> puts G on beat 4.</li><li>Switch to <b>Beats</b> to place chords on exact beats.</li>"
-      : "<li>Each box is one beat. <b>Return</b> moves to the next box.</li><li>Leave a beat empty to hold the chord before it.</li>";
+      ? "<li>Type a chord, <b>return</b> for the next bar.</li><li><b>D G</b> splits the bar in half. <b>D - - G</b> puts G on beat 4.</li><li><b>Beats</b> view places chords exactly.</li>"
+      : "<li>One box per beat. <b>Return</b> for the next box.</li><li>An empty beat holds the previous chord.</li>";
     root.appendChild(hints);
     root.style.minHeight = "";
     if (Math.abs(window.scrollY - keepY) > 1) window.scrollTo(0, keepY);
@@ -4280,63 +4302,136 @@
     return n;
   }
   const baseRn = (e, K) => romanOf(e, K).replace(/\/.*$/, "").replace(/(?:°7|ø7|°|\+|sus|maj7|\(maj7\)|7|6)+$/, "");
-  // What one chord does in the key: { fn, kind, text }.
-  function chordRole(e, K){
-    const rel = (e.ch.root - K.t + 12) % 12, tri = e.q.tri, rn = baseRn(e, K), lt = leadingTone(K);
+  // ---- Note spelling: the notes of a chord, spelled from its root letter (B♭7 gives B♭ D F A♭).
+  const accOf = (a) => a > 0 ? "♯".repeat(a) : "♭".repeat(-a);
+  function spellAt(letter, pc){
+    const li = LETTERS.indexOf(letter), a = (((pc - NAT[li]) % 12) + 18) % 12 - 6;
+    return LETTERS[li] + accOf(a);
+  }
+  const DEG_OF = [1, 2, 2, 3, 3, 4, 5, 5, 5, 6, 7, 7];
+  const DEG = ["R", "♭9", "9", "♭3", "3", "4", "♭5", "5", "♯5", "6", "♭7", "7"];
+  const DEG_HI = { 1: "♭9", 2: "9", 3: "♯9", 5: "11", 6: "♯11", 8: "♭13", 9: "13" };
+  function chordNotes(e){
+    const li = LETTERS.indexOf(e.sym.trim()[0]);
+    return e.ch.iv.map((iv) => {
+      const s = iv % 12, hi = iv >= 12;
+      let d = DEG_OF[s];
+      if (hi && ({ 1: 1, 3: 1, 6: 1, 8: 1 })[s]) d = { 1: 2, 3: 2, 6: 4, 8: 6 }[s];
+      if (s === 9 && !hi && e.q.sev === 9) d = 7;
+      const pc = (e.ch.root + s) % 12;
+      return { pc: pc, n: spellAt(LETTERS[(li + d - 1) % 7], pc), s: s, hi: hi };
+    });
+  }
+  const degLabel = (nt, q) => nt.s === 9 && !nt.hi && q.sev === 9 ? "♭♭7" : nt.hi ? (DEG_HI[nt.s] || DEG[nt.s]) : DEG[nt.s];
+  // The seven notes of the key, spelled (A minor: A B C D E F G).
+  function keyScaleNotes(K){
+    const name = (K.minor ? MIN_KEY : MAJ_KEY)[K.t][0].replace(/m$/, ""), ti = LETTERS.indexOf(name[0]);
+    return (K.minor ? SCALE_MIN : SCALE_MAJ).map((s, i) => ({ pc: (K.t + s) % 12, n: spellAt(LETTERS[(ti + i) % 7], (K.t + s) % 12) }));
+  }
+  // Which notes change from chord a to chord b: "**G** → **G♯** (3, leading tone) · adds **D** (♭7)".
+  function noteDiff(a, b, K){
+    const na = chordNotes(a), nb = chordNotes(b), pa = na.map((x) => x.pc), pb = nb.map((x) => x.pc), ltPc = (K.t + 11) % 12;
+    const gone = na.filter((x) => pb.indexOf(x.pc) === -1), came = nb.filter((x) => pa.indexOf(x.pc) === -1), parts = [], dropped = [];
+    const tag = (y) => " (" + degLabel(y, b.q) + (y.pc === ltPc ? ", leading tone" : "") + ")";
+    gone.forEach((x) => {
+      const j = came.findIndex((y) => { const d = Math.abs(y.pc - x.pc); return d === 1 || d === 11; });
+      if (j !== -1){ const y = came.splice(j, 1)[0]; parts.push("**" + x.n + "** → **" + y.n + "**" + tag(y)); }
+      else dropped.push(x);
+    });
+    if (came.length) parts.push("adds " + came.map((y) => "**" + y.n + "**" + tag(y)).join(", "));
+    if (dropped.length) parts.push("drops " + dropped.map((x) => "**" + x.n + "**").join(", "));
+    return parts.join(" · ") || "same notes, new bass";
+  }
+  // What one chord does in the key. f: T tonic, PD predominant, D dominant, SD secondary dominant,
+  // C colour (none of those). sub marks a substitute, shown in brackets: (T), (D).
+  function roleCore(e, K, ks){
+    const rel = (e.ch.root - K.t + 12) % 12, tri = e.q.tri, rn = baseRn(e, K);
     const scale = K.minor ? SCALE_MIN : SCALE_MAJ, i = scale.indexOf(rel), want = i === -1 ? null : (K.minor ? TRI_MIN : TRI_MAJ)[i];
-    const other = K.minor ? "major" : "minor";
-    const R = (fn, kind, text) => ({ fn: fn, kind: kind, text: text });
+    const R = (f, kind, why, sub) => ({ f: f, kind: kind, why: why, sub: !!sub, tgt: null });
+    const dom = tri === "maj" || tri === "sus";
     if (K.minor){
-      if (rel === 0 && tri === "min") return R("tonic", "in key", "The tonic. Home base; everything else is heard against it.");
-      if (rel === 0 && tri === "maj") return R("tonic", "borrowed", "A major tonic in a minor key (a Picardy third), a bright, final-sounding home.");
-      if (rel === 2 && tri === "dim") return R("predominant", "in key", "ii°: a tense predominant that leads to the dominant, as in the minor ii°–V–i.");
-      if (rel === 2 && tri === "min") return R("predominant", "borrowed", "ii borrowed from the major key; a softer predominant.");
-      if (rel === 3 && tri === "maj") return R("tonic", "in key", "III, the relative major. A brief brighter home in the same key signature.");
-      if (rel === 5 && tri === "min") return R("predominant", "in key", "iv, the predominant. Moves away from home and sets up the dominant.");
-      if (rel === 5 && tri === "maj") return R("predominant", "borrowed", "A major IV in a minor key, the Dorian colour, often heard in soul and rock.");
-      if (rel === 7 && tri === "min") return R("dominant", "in key", "v, the natural-minor dominant: a soft pull home without a leading tone.");
-      if (rel === 7 && (tri === "maj" || tri === "sus")) return R("dominant", "harmonic minor", "V" + (e.q.sev === 10 ? "7" : "") + ", the dominant from harmonic minor. Its 3rd is the leading tone " + lt + ", a half step under the tonic, which gives the strongest pull home.");
-      if (rel === 8 && tri === "maj") return R("predominant", "in key", "VI: a warm predominant, also a stand-in for the tonic.");
-      if (rel === 10 && tri === "maj") return R("dominant", "in key", "VII, the subtonic, a whole step under home. A softer, modal-sounding dominant; it also leads to III.");
-      if (rel === 11 && tri === "dim") return R("dominant", "harmonic minor", "vii°, built on the leading tone " + lt + ". Works like a dominant.");
+      if (rel === 0 && tri === "min") return R("T", "in key", "Home");
+      if (rel === 0 && tri === "maj") return R("T", "borrowed", "Picardy third: a major home");
+      if (rel === 2 && tri === "dim") return R("PD", "in key", "Leads to V");
+      if (rel === 2 && tri === "min") return R("PD", "borrowed", "Softer lead to V");
+      if (rel === 3 && tri === "maj") return R("T", "in key", "Relative major: a brighter home", true);
+      if (rel === 5 && tri === "min") return R("PD", "in key", "Leaves home, sets up V");
+      if (rel === 5 && tri === "maj") return R("PD", "borrowed", "Dorian colour");
+      if (rel === 7 && tri === "min") return R("D", "in key", "Soft pull home, no leading tone");
+      if (rel === 7 && dom) return R("D", "harmonic minor", "Strongest pull home");
+      if (rel === 8 && tri === "maj") return R("PD", "in key", "Warm lift away from home");
+      if (rel === 10 && tri === "maj") return R("D", "in key", "Subtonic, a whole step under home · also leads to III", true);
+      if (rel === 11 && tri === "dim") return R("D", "harmonic minor", "Works like V");
     } else {
-      if (rel === 0 && tri === "maj") return R("tonic", "in key", "The tonic. Home base; everything else is heard against it.");
-      if (rel === 2 && tri === "min") return R("predominant", "in key", "ii, the predominant that most often leads to V (the ii–V–I).");
-      if (rel === 4 && tri === "min") return R("tonic", "in key", "iii: shares two notes with I, so it reads as a softer tonic colour.");
-      if (rel === 5 && tri === "maj") return R("predominant", "in key", "IV, the predominant. Moves away from home and sets up the dominant.");
-      if (rel === 7 && (tri === "maj" || tri === "sus")) return R("dominant", "in key", "V" + (e.q.sev === 10 ? "7" : "") + ", the dominant. Its 3rd is the leading tone " + lt + ", which pulls up to the tonic.");
-      if (rel === 9 && tri === "min") return R("tonic", "in key", "vi, the relative minor. Shares two notes with I, so it works as a darker stand-in for home.");
-      if (rel === 11 && tri === "dim") return R("dominant", "in key", "vii°, built on the leading tone. Works like a dominant.");
-      if (rel === 5 && tri === "min") return R("predominant", "borrowed", "iv borrowed from the parallel minor: a bittersweet predominant.");
-      if (rel === 8 && tri === "maj") return R("predominant", "borrowed", "♭VI borrowed from the parallel minor; a big, dark lift.");
-      if (rel === 10 && tri === "maj") return R("dominant", "borrowed", "♭VII borrowed from the parallel minor (Mixolydian colour); a rock-style way back home.");
-      if (rel === 3 && tri === "maj") return R("tonic", "borrowed", "♭III borrowed from the parallel minor.");
-      if (rel === 7 && tri === "min") return R("dominant", "borrowed", "v borrowed from minor: a dominant with no leading tone, so it barely pulls.");
-      if (rel === 0 && tri === "min") return R("tonic", "borrowed", "i, the tonic borrowed from the parallel minor.");
+      if (rel === 0 && tri === "maj") return R("T", "in key", e.q.sev === 10 ? "Home as a 7th chord: blues, never settles" : "Home");
+      if (rel === 2 && tri === "min") return R("PD", "in key", "Leads to V");
+      if (rel === 4 && tri === "min") return R("T", "in key", "Soft stand-in for I", true);
+      if (rel === 5 && tri === "maj") return R("PD", "in key", "Leaves home, sets up V");
+      if (rel === 7 && dom) return R("D", "in key", "Pulls to I");
+      if (rel === 9 && tri === "min") return R("T", "in key", "Relative minor: a darker stand-in for I", true);
+      if (rel === 11 && tri === "dim") return R("D", "in key", "Works like V");
+      if (rel === 5 && tri === "min") return R("PD", "borrowed", "Bittersweet lead to V");
+      if (rel === 8 && tri === "maj") return R("PD", "borrowed", "Big, dark lift");
+      if (rel === 10 && tri === "maj") return R("D", "borrowed", "Mixolydian, the rock way home", true);
+      if (rel === 3 && tri === "maj") return R("T", "borrowed", "From the parallel minor", true);
+      if (rel === 7 && tri === "min") return R("D", "borrowed", "No leading tone, weak pull");
+      if (rel === 0 && tri === "min") return R("T", "borrowed", "Home from the parallel minor");
     }
-    if (rel === 1 && tri === "maj") return R("predominant", "chromatic", "♭II, the Neapolitan: a dramatic predominant a half step above home.");
-    // Secondary dominants and leading-tone chords: they point at another chord in the key.
+    if (rel === 1 && tri === "maj") return R("PD", "chromatic", "Neapolitan: a half step above home");
+    // Secondary dominants and leading-tone chords point at another chord in the key.
     const tgtOf = (r) => { const x = (r - K.t + 12) % 12, j = scale.indexOf(x); return j === -1 || x === 0 ? null : j; };
-    if ((tri === "maj" || tri === "sus") && (e.q.sev === 10 || e.q.sev === null)){
+    const tgtName = (j) => { const tq = (K.minor ? TRI_MIN : TRI_MAJ)[j], tr = (K.minor ? RN_MIN : RN_MAJ)[scale[j]]; return tq === "maj" ? tr : tr.toLowerCase() + (tq === "dim" ? "°" : ""); };
+    const li = LETTERS.indexOf(e.sym.trim()[0]);
+    if (dom && (e.q.sev === 10 || e.q.sev === null)){
       const j = tgtOf((e.ch.root + 5) % 12);
       if (j !== null){
-        const tq = (K.minor ? TRI_MIN : TRI_MAJ)[j], tr = (K.minor ? RN_MIN : RN_MAJ)[scale[j]];
-        const name = tq === "maj" ? tr : tr.toLowerCase() + (tq === "dim" ? "°" : "");
-        return R("dominant", "secondary", "V" + (e.q.sev === 10 ? "7" : "") + "/" + name + ", a secondary dominant: it acts as the V of " + name + " and briefly makes it feel like home.");
+        const r = R("SD", "secondary", "Briefly makes **" + tgtName(j) + "** feel like home");
+        r.tgt = tgtName(j); r.ltOf = spellAt(LETTERS[(li + 3) % 7], (e.ch.root + 5) % 12); r.ltPc = (e.ch.root + 4) % 12;
+        return r;
       }
     }
     if (tri === "dim"){
       const j = tgtOf((e.ch.root + 1) % 12);
       if (j !== null){
-        const tq = (K.minor ? TRI_MIN : TRI_MAJ)[j], tr = (K.minor ? RN_MIN : RN_MAJ)[scale[j]];
-        const name = tq === "maj" ? tr : tr.toLowerCase();
-        return R("dominant", "secondary", "A leading-tone chord to " + name + " (vii°/" + name + "); it pushes up a half step into it.");
+        const r = R("SD", "secondary", "Pushes up a half step into **" + tgtName(j) + "**");
+        r.tgt = tgtName(j); r.ltOf = spellAt(LETTERS[(li + 1) % 7], (e.ch.root + 1) % 12); r.ltPc = e.ch.root;
+        return r;
       }
     }
-    if (i !== -1) return R("colour", "in key", rn + " with a changed quality (the key expects " + (want === "maj" ? "major" : want === "min" ? "minor" : "diminished") + "), a chromatic colour.");
-    return R("colour", "chromatic", rn + " sits outside " + keyLabel(K) + " and the parallel " + other + "; a chromatic colour chord.");
+    if (i !== -1) return R("C", "chromatic", "Key expects **" + (want === "maj" ? "major" : want === "min" ? "minor" : "diminished") + "** here");
+    return R("C", "chromatic", "Outside the key and its parallel " + (K.minor ? "major" : "minor"));
   }
-  // How a stretch of harmony ends: the last two different chords.
+  function chordRole(e, K){
+    const ks = keyScaleNotes(K), r = roleCore(e, K, ks), notes = chordNotes(e), ton = ks[0].n, ltPc = (K.t + 11) % 12;
+    const inKey = (pc) => ks.some((k) => k.pc === pc);
+    const lines = [], first = r.why;
+    let why = first;
+    if (r.f === "T" && r.sub){
+      const tri = [ks[0].pc, ks[2].pc, ks[4].pc], sh = notes.filter((n) => tri.indexOf(n.pc) !== -1);
+      if (sh.length) why += " · shares **" + sh.map((n) => n.n).join(" ") + "** with " + (K.minor ? "i" : "I");
+    }
+    lines.push(why);
+    lines.push("Notes **" + notes.map((n) => n.n).join(" ") + "**");
+    const alts = [];
+    let ltShown = false;
+    notes.forEach((n) => {
+      const rep = ks.find((k) => k.n[0] === n.n[0]), isSD = r.f === "SD" && n.pc === r.ltPc;
+      if (isSD){ alts.push("**" + n.n + "** is **" + r.ltOf + "**'s leading tone" + (!inKey(n.pc) && rep ? ", instead of " + rep.n : "")); return; }
+      if (inKey(n.pc)) return;
+      const lt = n.pc === ltPc;
+      if (lt) ltShown = true;
+      alts.push("**" + n.n + "**" + (rep ? " instead of " + rep.n : " (outside key)") + (lt ? ", leading tone → **" + ton + "**" : ""));
+    });
+    if (r.f === "D" && !r.sub && !ltShown){
+      const lt = notes.find((n) => n.pc === ltPc);
+      if (lt) alts.push("**" + lt.n + "** is the leading tone → **" + ton + "**");
+    }
+    alts.forEach((t) => lines.push(t));
+    r.lines = lines; r.notes = notes;
+    return r;
+  }
+  const fnText = (r) => r.f === "C" ? "" : r.f === "SD" ? "SD → " + r.tgt : r.sub ? "(" + r.f + ")" : r.f;
+  // How a stretch of harmony ends: the last two different chords. Returns a short marked-up line.
   function cadenceOf(list, K){
     const ev = list.filter((e, k) => k === 0 || e.sym !== list[k - 1].sym);
     const z = ev[ev.length - 1], y = ev[ev.length - 2];
@@ -4344,25 +4439,26 @@
     const rz = (z.ch.root - K.t + 12) % 12, ry = y ? (y.ch.root - K.t + 12) % 12 : null;
     const tonic = rz === 0;
     const dom = (e, r) => (r === 7 && e.q.tri !== "min") || (r === 11 && e.q.tri === "dim");
-    if (tonic && y && dom(y, ry)) return "Ends on an authentic cadence (" + romanOf(y, K) + " → " + romanOf(z, K) + "), a full stop at home.";
-    if (tonic && y && ry === 5) return "Ends on a plagal cadence (" + romanOf(y, K) + " → " + romanOf(z, K) + "), the soft “amen” close.";
-    if (tonic && y && ry === 10) return "Comes home from " + romanOf(y, K) + ", a modal, rock-style close.";
-    if (tonic) return "Lands on the tonic.";
-    if (dom(z, rz)) return "Ends on the dominant (" + romanOf(z, K) + "), a half cadence that leaves it open and leaning into what comes next.";
-    if (y && dom(y, ry) && ((K.minor && rz === 8) || (!K.minor && rz === 9))) return "Ends on a deceptive cadence (" + romanOf(y, K) + " → " + romanOf(z, K) + "): the ear expects home and gets a stand-in.";
-    return "Ends on " + romanOf(z, K) + " without going home, so it hands off to the next section.";
+    const mv = y ? romanOf(y, K) + " → " + romanOf(z, K) : romanOf(z, K);
+    if (tonic && y && dom(y, ry)) return "**Cadence** " + mv + " · authentic";
+    if (tonic && y && ry === 5) return "**Cadence** " + mv + " · plagal";
+    if (tonic && y && ry === 10) return "**Cadence** " + mv + " · modal";
+    if (tonic) return "**Ends** on " + romanOf(z, K);
+    if (dom(z, rz)) return "**Cadence** " + romanOf(z, K) + " · half, left open";
+    if (y && dom(y, ry) && ((K.minor && rz === 8) || (!K.minor && rz === 9))) return "**Cadence** " + mv + " · deceptive";
+    return "**Ends** on " + romanOf(z, K) + " · open";
   }
   const NAMED = [
-    { min: false, seq: ["I", "V", "vi", "IV"], name: "the I–V–vi–IV pop progression" },
-    { min: false, seq: ["vi", "IV", "I", "V"], name: "the vi–IV–I–V loop (the pop progression starting on the relative minor)" },
-    { min: false, seq: ["I", "vi", "IV", "V"], name: "the '50s I–vi–IV–V progression" },
-    { min: false, seq: ["ii", "V", "I"], name: "a ii–V–I, the most common cadence in jazz" },
-    { min: true, seq: ["ii", "V", "I"], name: "a minor ii°–V–i, the minor-key version of jazz's ii–V–I", minorDim: true },
-    { min: true, seq: ["I", "VII", "VI", "V"], name: "the Andalusian cadence (i–VII–VI–V), a descending minor line" },
-    { min: true, seq: ["I", "VI", "III", "VII"], name: "the i–VI–III–VII loop, the minor-key form of the pop progression" },
-    { min: true, seq: ["IV", "V", "I"], name: "iv–V–i, the classic minor-key predominant → dominant → tonic" },
-    { min: true, seq: ["IV", "VII", "I"], name: "iv–VII–i, a modal way home through the subtonic" },
-    { min: false, seq: ["IV", "V", "I"], name: "IV–V–I, the plainest predominant → dominant → tonic" }
+    { min: false, seq: ["I", "V", "vi", "IV"], name: "I–V–vi–IV, the pop progression" },
+    { min: false, seq: ["vi", "IV", "I", "V"], name: "vi–IV–I–V, the pop loop" },
+    { min: false, seq: ["I", "vi", "IV", "V"], name: "I–vi–IV–V, the ’50s progression" },
+    { min: false, seq: ["ii", "V", "I"], name: "ii–V–I, the jazz cadence" },
+    { min: true, seq: ["ii", "V", "I"], name: "ii°–V–i, the minor ii–V–i", minorDim: true },
+    { min: true, seq: ["I", "VII", "VI", "V"], name: "i–VII–VI–V, the Andalusian cadence" },
+    { min: true, seq: ["I", "VI", "III", "VII"], name: "i–VI–III–VII, the minor pop loop" },
+    { min: true, seq: ["IV", "V", "I"], name: "iv–V–i" },
+    { min: true, seq: ["IV", "VII", "I"], name: "iv–VII–i, home via the subtonic" },
+    { min: false, seq: ["IV", "V", "I"], name: "IV–V–I" }
   ];
   function namedPatterns(list, K){
     const ev = list.filter((e, k) => k === 0 || e.sym !== list[k - 1].sym);
@@ -4384,26 +4480,25 @@
     });
     return found;
   }
-  // Notable moves inside a section, each described once.
-  function sectionMoves(list, K, named){
+  // Notable moves inside a section. `seen` is shared across sections so each fact is said once.
+  function sectionMoves(list, K, named, seen){
     named = named || [];
     const isNamed = (evs) => named.some((p) => p.syms.join() === evs.map((e) => e.sym).join());
-    const out = [], seen = {};
+    const out = [];
     const add = (key, text) => { if (!seen[key]){ seen[key] = 1; out.push(text); } };
     const ev = list.filter((e, k) => k === 0 || e.sym !== list[k - 1].sym);
+    const chain = (evs) => evs.map((e) => pretty(e.sym)).join(" → ");
     for (let k = 0; k + 1 < ev.length; k++){
-      const a = ev[k], b = ev[k + 1], ra = (a.ch.root - K.t + 12) % 12;
-      if (a.ch.root === b.ch.root && a.q.tri !== b.q.tri && K.minor && ra === 7 && a.q.tri === "min" && b.q.tri !== "min")
-        add("v-V", pretty(a.sym) + " → " + pretty(b.sym) + ": the minor v turns into a major V" + (b.q.sev === 10 ? "7" : "") + " on the way home, raising the 7th degree to the leading tone " + leadingTone(K) + " so the resolution lands harder.");
-      else if (a.ch.root === b.ch.root && a.q.tri === b.q.tri && a.sym !== b.sym)
-        add("col-" + a.sym + b.sym, pretty(a.sym) + " → " + pretty(b.sym) + ": same chord, different colour. The harmony holds still while one note moves, which adds motion inside the bar.");
+      const a = ev[k], b = ev[k + 1];
+      if (a.ch.root === b.ch.root && a.sym !== b.sym && a.ch.bass === a.ch.root && b.ch.bass === b.ch.root)
+        add("mv-" + a.sym + ">" + b.sym, "**" + pretty(a.sym) + " → " + pretty(b.sym) + "** · " + noteDiff(a, b, K));
     }
     // Roots falling by fifths three or more times in a row.
     let run = 1;
     for (let k = 1; k <= ev.length; k++){
       const ok = k < ev.length && (ev[k - 1].ch.root - ev[k].ch.root + 12) % 12 === 7;
       if (ok) run++;
-      else { if (run >= 3 && !isNamed(ev.slice(k - run, k))) add("fifths" + ev.slice(k - run, k).map((e) => e.sym).join(), ev.slice(k - run, k).map((e) => pretty(e.sym)).join(" → ") + ": the roots fall by fifths, circle-of-fifths motion, the strongest pull in tonal harmony."); run = 1; }
+      else { if (run >= 3 && !isNamed(ev.slice(k - run, k))) add("fifths" + chain(ev.slice(k - run, k)), "**Falling fifths** " + chain(ev.slice(k - run, k))); run = 1; }
     }
     // Bass walking down (or up) by step for four or more chords.
     [-1, 1].forEach((dir) => {
@@ -4411,17 +4506,9 @@
       for (let k = 1; k <= ev.length; k++){
         const d = k < ev.length ? ((ev[k].ch.bass - ev[k - 1].ch.bass) * dir + 12) % 12 : 0;
         if (k < ev.length && (d === 1 || d === 2)) n++;
-        else { if (n >= 4) add("bass" + dir + ev.slice(k - n, k).map((e) => e.sym).join(), "The bass walks " + (dir < 0 ? "down" : "up") + " by step (" + ev.slice(k - n, k).map((e) => pretty(e.sym)).join(" → ") + "), a line that ties the chords together."); n = 1; }
+        else { if (n >= 4) add("bass" + dir + chain(ev.slice(k - n, k)), "**Bass walks " + (dir < 0 ? "down" : "up") + "** " + chain(ev.slice(k - n, k))); n = 1; }
       }
     });
-    // Predominant → dominant → tonic, the basic engine of tonal music.
-    for (let k = 0; k + 2 < ev.length; k++){
-      const f = ev.slice(k, k + 3).map((e) => chordRole(e, K).fn);
-      if (!named.length && f[0] === "predominant" && f[1] === "dominant" && f[2] === "tonic" && (ev[k + 2].ch.root === K.t)){
-        add("pdt", ev.slice(k, k + 3).map((e) => pretty(e.sym) + " (" + romanOf(e, K) + ")").join(" → ") + ": predominant → dominant → tonic, the basic away-tension-home motion of tonal music.");
-        break;
-      }
-    }
     return out;
   }
   function analyzeChart(c){
@@ -4432,9 +4519,7 @@
     const roles = {}, order = [];
     evs.forEach((e) => {
       if (!roles[e.sym]){
-        const role = chordRole(e, K);
-        if (e.q.six) role.text += " The added 6th is extra colour on top.";
-        roles[e.sym] = { e: e, role: role, rn: romanOf(e, K), beats: 0 }; order.push(e.sym);
+        roles[e.sym] = { e: e, role: chordRole(e, K), rn: romanOf(e, K), beats: 0 }; order.push(e.sym);
       }
       roles[e.sym].beats += e.len * e.rep;
     });
@@ -4444,110 +4529,144 @@
       const lines = [];
       for (let start = 0; start < sec.bars.length; start += bpl){
         const bars = [];
-        for (let bi = start; bi < Math.min(start + bpl, sec.bars.length); bi++){
-          const inBar = list.filter((e) => e.bi === bi);
-          bars.push(inBar.length ? inBar.map((e) => romanOf(e, K)).join(" ") : "·");
-        }
+        for (let bi = start; bi < Math.min(start + bpl, sec.bars.length); bi++) bars.push(list.filter((e) => e.bi === bi));
         const lev = list.filter((e) => e.bi >= start && e.bi < start + bpl);
-        lines.push({ text: bars.join("  |  "), sig: lev.map((e) => e.sym + "@" + (e.bi - start) + "." + e.beat).join(" "), syms: lev.map((e) => e.sym) });
+        lines.push({ bars: bars, sig: lev.map((e) => e.sym + "@" + (e.bi - start) + "." + e.beat).join(" "), syms: lev.map((e) => e.sym) });
       }
       return { name: sec.name || "Section", list: list, lines: lines, sig: sig(list), repeat: sec.repeat || 1 };
     });
     return { K: K, evs: evs, roles: roles, order: order, sections: sections, beats: beats };
   }
-  function theoryOverview(A){
-    const K = A.K, out = [];
-    const diat = A.order.filter((s) => A.roles[s].role.kind === "in key");
+  // Marked-up text: **bold** becomes <b>.
+  function rich(el, text){
+    String(text).split("**").forEach((s, i) => { if (s) el.appendChild(i % 2 ? h("b", "", s) : document.createTextNode(s)); });
+    return el;
+  }
+  const FNS = ["T", "PD", "D", "SD", "C"];
+  const FN_FULL = { T: "tonic", PD: "predominant", D: "dominant", SD: "secondary dom.", C: "colour" };
+  function symChip(A, sym){
+    const r = A.roles[sym].role;
+    return h("span", "th-chip fn-" + r.f, pretty(sym));
+  }
+  function theoryRow(label, ...kids){
+    const row = h("div", "th-row");
+    row.appendChild(h("span", "th-lab", label));
+    const val = h("div", "th-val");
+    kids.forEach((k) => { if (k) val.appendChild(typeof k === "string" ? document.createTextNode(k) : k); });
+    row.appendChild(val);
+    return row;
+  }
+  function renderOverview(A, box){
+    const K = A.K;
+    const card = h("div", "th-card");
+    const keyVal = h("b", "th-keyname", keyLabel(K));
+    card.appendChild(theoryRow("Key", keyVal, h("span", "th-faint", K.set ? " · set in chart" : " · guessed")));
+    const chips = (syms) => { const w = h("div", "th-chips"); syms.forEach((s) => w.appendChild(symChip(A, s))); return w; };
+    const inKey = A.order.filter((s) => A.roles[s].role.kind === "in key");
     const outside = A.order.filter((s) => A.roles[s].role.kind !== "in key");
-    out.push("Centred on " + keyLabel(K) + ". " + (A.order.length === 1 ? "One chord." : A.order.length + " different chords, " +
-      (outside.length ? diat.length + " straight from the key and " + outside.length + " from outside it: " + outside.map((s) => pretty(s) + " (" + A.roles[s].rn + ", " + A.roles[s].role.kind + ")").join(", ") + "." : "all of them straight from the key.")));
+    if (inKey.length) card.appendChild(theoryRow("In key", chips(inKey)));
+    if (outside.length) card.appendChild(theoryRow("Outside", chips(outside)));
+    // Time split by function.
+    const fns = { T: 0, PD: 0, D: 0, SD: 0, C: 0 };
+    A.order.forEach((s) => { fns[A.roles[s].role.f] += A.roles[s].beats; });
+    const tot = FNS.reduce((a, f) => a + fns[f], 0) || 1;
+    const bar = h("div", "th-split");
+    FNS.forEach((f) => { if (fns[f]) { const seg = h("span", "fn-" + f); seg.style.flexGrow = fns[f]; bar.appendChild(seg); } });
+    const leg = h("div", "th-legend");
+    FNS.forEach((f) => { if (fns[f]) leg.appendChild(rich(h("span", "th-lg fn-" + f), "**" + (f === "C" ? "colour" : f) + "** " + Math.round(100 * fns[f] / tot) + "%")); });
+    const tv = h("div", "th-timev"); tv.appendChild(bar); tv.appendChild(leg);
+    card.appendChild(theoryRow("Time", tv));
     // The line heard most often (counting section repeats).
     const count = {}, sample = {};
     A.sections.forEach((S) => S.lines.forEach((L) => { if (L.syms.length > 1){ count[L.sig] = (count[L.sig] || 0) + S.repeat; sample[L.sig] = sample[L.sig] || L; } }));
-    const top = Object.keys(count).sort((a, b) => count[b] - count[a] || sample[b].syms.length - sample[a].syms.length)[0];
-    if (top && count[top] > 1) out.push("The main move is " + sample[top].text.replace(/\s+\|\s+/g, " | ") + " (" + sample[top].syms.map(pretty).join(" – ") + "), heard " + count[top] + " times.");
-    if (!K.minor && A.order.some((s) => { const e = A.roles[s].e; return e.ch.root === K.t && e.q.tri === "maj" && e.q.sev === 10; }))
-      out.push("The tonic itself is a dominant 7th (" + A.roles[A.order.find((s) => { const e = A.roles[s].e; return e.ch.root === K.t && e.q.sev === 10; })].rn + "), the signature blues sound: home never fully settles.");
-    const fns = { tonic: 0, predominant: 0, dominant: 0, colour: 0 };
-    A.order.forEach((s) => { fns[A.roles[s].role.fn] += A.roles[s].beats; });
-    const tot = fns.tonic + fns.predominant + fns.dominant + fns.colour || 1;
-    const pct = (n) => Math.round(100 * n / tot) + "%";
-    out.push("Time spent: home (tonic) " + pct(fns.tonic) + ", moving away (predominant) " + pct(fns.predominant) + ", tension (dominant) " + pct(fns.dominant) + (fns.colour ? ", colour " + pct(fns.colour) : "") + ".");
-    // Sections that share their changes.
-    const same = [];
-    A.sections.forEach((S, i) => { for (let j = 0; j < i; j++) if (S.sig && S.sig === A.sections[j].sig){ same.push(S.name + " uses the same changes as " + A.sections[j].name); break; } });
-    if (same.length) out.push(same.join("; ") + ".");
-    return out;
+    const top = Object.keys(count).sort((a, b) => count[b] - count[a])[0];
+    if (top && count[top] > 1){
+      const w = chips(sample[top].syms.filter((s, k, a) => k === 0 || s !== a[k - 1]));
+      w.appendChild(h("span", "th-faint", "×" + count[top]));
+      card.appendChild(theoryRow("Loop", w));
+    }
+    box.appendChild(card);
+  }
+  function chordCell(A, e){
+    const r = A.roles[e.sym], role = r.role, cell = h("div", "th-bc fn-" + role.f);
+    cell.appendChild(h("span", "th-bs", pretty(e.sym)));
+    cell.appendChild(h("span", "th-br", r.rn));
+    cell.appendChild(h("span", "th-fn" + (role.f === "C" ? " th-fn-none" : ""), role.f === "C" ? "–" : fnText(role)));
+    return cell;
   }
   function renderTheory(){
     const c = cur();
     const root = $("vTheory");
     root.innerHTML = "";
     const A = analyzeChart(c);
-    if (!A){ root.appendChild(h("p", "th-empty", "Add some chords and their breakdown shows up here.")); return; }
+    if (!A){ root.appendChild(h("p", "th-empty", "Add chords to see the analysis.")); return; }
     const K = A.K;
 
-    const head = h("div", "th-key");
-    head.appendChild(h("div", "th-keyname", keyLabel(K)));
-    head.appendChild(h("div", "th-keysub", K.set ? "Key from the chart's settings" : "Guessed from the chords. Set a key in the transport's settings to override it"));
-    root.appendChild(head);
-
+    root.appendChild(h("h3", "th-h", "Overview"));
     const ov = h("section", "th-block");
-    ov.appendChild(h("h3", "th-h", "Overview"));
-    const ul = h("ul", "th-list");
-    theoryOverview(A).forEach((t) => ul.appendChild(h("li", "", t)));
-    const allNamed = namedPatterns(A.evs, K);
-    allNamed.forEach((p) => ul.appendChild(h("li", "", "Uses " + p.name + ": " + p.syms.map(pretty).join(" – ") + ".")));
-    ov.appendChild(ul);
+    renderOverview(A, ov);
     root.appendChild(ov);
 
     const cb = h("section", "th-block");
     cb.appendChild(h("h3", "th-h", "Chords"));
     const rows = h("div", "th-chords");
     A.order.forEach((sym) => {
-      const r = A.roles[sym];
-      const row = h("div", "th-chord");
-      const left = h("div", "th-cl");
-      left.appendChild(h("b", "th-sym", pretty(sym)));
-      left.appendChild(h("span", "th-rn fn-" + r.role.fn, r.rn));
-      row.appendChild(left);
-      const right = h("div", "th-cr");
-      right.appendChild(h("span", "th-tag", r.role.fn + (r.role.kind !== "in key" ? " · " + r.role.kind : "")));
-      right.appendChild(h("p", "", r.role.text));
-      row.appendChild(right);
+      const r = A.roles[sym], role = r.role;
+      const row = h("div", "th-chord fn-" + role.f);
+      const top = h("div", "th-ct");
+      top.appendChild(h("b", "th-sym", pretty(sym)));
+      top.appendChild(h("span", "th-rn", r.rn));
+      if (role.f !== "C") top.appendChild(h("span", "th-fn", fnText(role)));
+      if (role.kind !== "in key" && role.kind !== "secondary") top.appendChild(h("span", "th-tag", role.kind));
+      row.appendChild(top);
+      role.lines.forEach((t) => row.appendChild(rich(h("div", "th-l"), t)));
       rows.appendChild(row);
     });
     cb.appendChild(rows);
     root.appendChild(cb);
 
+    const seen = {}, seenPat = {};
     A.sections.forEach((S, si) => {
       if (!S.list.length) return;
       const box = h("section", "th-block");
       box.appendChild(h("h3", "th-h", S.name + (S.repeat > 1 ? " ×" + S.repeat : "")));
-      const pre = h("div", "th-lines");
+      const sameAs = A.sections.slice(0, si).find((o) => o.sig === S.sig);
+      if (sameAs){
+        box.appendChild(rich(h("div", "th-card th-same"), "**Same as** " + sameAs.name));
+        root.appendChild(box);
+        return;
+      }
+      const pre = h("div", "th-card th-lines");
       let prev = null, runFrom = 0;
       const flush = (to) => {
         if (prev === null) return;
         const L = S.lines[runFrom];
         const line = h("div", "th-line");
         line.appendChild(h("span", "th-ln", to > runFrom ? (runFrom + 1) + "–" + (to + 1) : String(runFrom + 1)));
-        line.appendChild(h("code", "", L.text));
+        const bars = h("div", "th-bars");
+        L.bars.forEach((b) => {
+          const bx = h("div", "th-bar" + (b.length > 1 ? " multi" : ""));
+          if (!b.length) bx.appendChild(h("span", "th-empty-bar", "·"));
+          b.forEach((e) => bx.appendChild(chordCell(A, e)));
+          bars.appendChild(bx);
+        });
+        line.appendChild(bars);
         pre.appendChild(line);
       };
       S.lines.forEach((L, li) => { if (L.sig !== prev){ flush(li - 1); prev = L.sig; runFrom = li; } });
       flush(S.lines.length - 1);
       box.appendChild(pre);
-      const notes = h("ul", "th-list");
-      const sameAs = A.sections.slice(0, si).find((o) => o.sig === S.sig);
-      if (sameAs) notes.appendChild(h("li", "", "Same changes as " + sameAs.name + "."));
-      else {
-        const named = namedPatterns(S.list, K);
-        sectionMoves(S.list, K, named).forEach((t) => notes.appendChild(h("li", "", t)));
-        named.forEach((p) => notes.appendChild(h("li", "", "Contains " + p.name + " (" + p.syms.map(pretty).join(" – ") + ").")));
-        const cad = cadenceOf(S.list, K);
-        if (cad) notes.appendChild(h("li", "", cad));
+      const notes = [];
+      const named = namedPatterns(S.list, K).filter((p) => !seenPat[p.name]);
+      named.forEach((p) => { seenPat[p.name] = 1; notes.push("**Pattern** " + p.name + " · " + p.syms.map(pretty).join(" ")); });
+      sectionMoves(S.list, K, named, seen).forEach((t) => notes.push(t));
+      const cad = cadenceOf(S.list, K);
+      if (cad && !seen[cad]){ seen[cad] = 1; notes.push(cad); }
+      if (notes.length){
+        const nb = h("div", "th-card th-notes");
+        notes.forEach((t) => nb.appendChild(rich(h("div", "th-l"), t)));
+        box.appendChild(nb);
       }
-      if (notes.children.length) box.appendChild(notes);
       root.appendChild(box);
     });
 

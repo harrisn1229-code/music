@@ -41,7 +41,7 @@ Jazz guitarist Jens Larsen analyzes the recurring **E♭7** in the jazz standard
 ## Related
 - [[Neapolitan Sixth]] — the other named altered pre-dominant chord.
 - [[Modulation (Key Change)]] — enharmonic modulation via the Ger.6/dominant-7th equivalence.
-- [[Secondary Dominants]] · [[Secondary Subdominants]] · [[Altered Chords]] · [[Music Theory]] · [[🎵 JOHNNY GREEN - Out of Nowhere]]
+- [[Secondary Dominants]] · [[Secondary Predominants]] · [[Altered Chords]] · [[Music Theory]] · [[🎵 JOHNNY GREEN - Out of Nowhere]]
 
 ## From videos
 

@@ -72,7 +72,7 @@ Full chord-by-chord and bar-by-bar breakdown (modulation reasoning, chord-scale 
 
 ## See also
 
-- Concepts: [[Modulation (Key Change)]] · [[Diminished Chords]] · [[Turnarounds]] · [[Musical Form]] · [[Secondary Dominants]] · [[Secondary Subdominants]] · [[Borrowed Chords]]
+- Concepts: [[Modulation (Key Change)]] · [[Diminished Chords]] · [[Turnarounds]] · [[Musical Form]] · [[Secondary Dominants]] · [[Secondary Predominants]] · [[Borrowed Chords]]
 - Video: [[Jens Larsen - All The Things You Are - Harmonic Analysis]]
 
 ## From videos

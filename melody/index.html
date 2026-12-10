@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Melody &amp; Harmony</title>
-<meta name="description" content="Melodies and harmony: write over chords, add thirds, sixths or counterpoint, and learn how the lines fit together. Works offline.">
+<meta name="description" content="Melodies and harmony: write over chords, add thirds, sixths or counterpoint, drill functional progressions in every key. Works offline.">
 <meta name="theme-color" content="#F2F3F6" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0D0E12" media="(prefers-color-scheme: dark)">
 <meta name="mobile-web-app-capable" content="yes">
@@ -34,7 +34,9 @@
   </div>
 </header>
 
+<div class="wrap modes" id="modes"></div>
 <main class="wrap" id="view"></main>
+<main class="wrap" id="pview" hidden></main>
 <noscript><p class="wrap">Melody &amp; Harmony needs JavaScript turned on.</p></noscript>
 
 <script src="../shared/theory.js"></script>
@@ -49,5 +51,7 @@
 <script src="analyze.js"></script>
 <script src="gen.js"></script>
 <script src="app.js"></script>
+<script src="prog.js"></script>
+<script src="routine.js"></script>
 </body>
 </html>

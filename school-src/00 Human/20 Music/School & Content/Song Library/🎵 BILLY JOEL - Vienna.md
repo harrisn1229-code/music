@@ -38,7 +38,7 @@ swept: 2026-07-19
 > From The Stranger (1977, prod. Phil Ramone). The "slow down, you crazy child" ballad — patience and mortality over jazzy, chord-nerd piano.
 
 ## Chords
-**Key:** B♭ major. **Unverified (AI analysis) — to confirm:** Vienna is a **chord-nerd song** — dense with **[[Seventh Chords|7th]] and extended voicings** and **[[Secondary Dominants|secondary dominants]]** that briefly tonicize non-tonic chords (the source of its restless, jazzy pull), plus a signature descending bass line under the verses. Fill the verified Roman-numeral read against a chart; the analytic point is *function* (T → SD → D with chromatic secondary-dominant detours), not just letters. See [[Chord Progressions]] · [[Chords by Key]].
+**Key:** B♭ major. **Unverified (AI analysis) — to confirm:** Vienna is a **chord-nerd song** — dense with **[[Seventh Chords|7th]] and extended voicings** and **[[Secondary Dominants|secondary dominants]]** that briefly tonicize non-tonic chords (the source of its restless, jazzy pull), plus a signature descending bass line under the verses. Fill the verified Roman-numeral read against a chart; the analytic point is *function* (T → PD → D with chromatic secondary-dominant detours), not just letters. See [[Chord Progressions]] · [[Chords by Key]].
 
 ## Production & Arrangement
 Phil Ramone's clean, uncluttered late-'70s production — the arrangement is **built around Billy Joel's solo piano**, which does most of the harmonic and rhythmic work; everything else supports it:

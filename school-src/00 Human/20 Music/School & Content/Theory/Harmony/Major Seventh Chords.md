@@ -55,7 +55,7 @@ Three rules, and the third is the one people skip:
 | **IIImaj7** | distant | shares two notes with Imaj7; arriving on it usually means a modulation, and it usually becomes the new tonic |
 | **♯IV / ♭Vmaj7** | Locrian (as ♭V) | the rarest. He found **no** example that justified spelling it ♯IV |
 | **Vmaj7** | one non-diatonic note (its 7th is the ♯4) | Lydian brightness; mostly in sequences |
-| **♭VImaj7** | minor-key diatonic | minor-subdominant substitute, and a strong modulation pivot — V7 can resolve deceptively **up** a half step into it |
+| **♭VImaj7** | minor-key diatonic | minor-predominant substitute, and a strong modulation pivot — V7 can resolve deceptively **up** a half step into it |
 | **VImaj7** | no common mode (needs ♯1 and ♯5) | commoner than it should be: it is the **parallel major of the diatonic vi7**, so it turns up as a deceptive-cadence target that then takes over as tonic |
 | **♭VIImaj7** | Mixolydian **and** Dorian | so it works in major *and* minor — "probably the third most popular." Cf. [[POP-C09 — Mixolydian ♭VII]] |
 | **VIImaj7 / ♭Imaj7** | — | rarest with ♭Vmaj7, and usually really ♭Imaj7 (its ♭3 and ♭6 are minor-scale notes) |

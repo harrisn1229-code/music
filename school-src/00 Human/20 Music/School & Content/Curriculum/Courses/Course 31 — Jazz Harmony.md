@@ -20,7 +20,7 @@ Teaches the four ideas jazz harmony actually runs on — the ii–V–I as its b
 
 - [[Course 29 — Chord Vocabulary]] — jazz harmony is chord vocabulary moving fast. You cannot substitute a chord you cannot spell, and the sevenths, extensions and alterations that course installs are the raw material here.
 - [[Course 30 — Voicings & Comping]] — a guide tone is a voicing decision before it is a theory one, and half of this course is choosing which notes to leave out.
-- [[Course 02 — Chord Function]] — substitution is defined in terms of function. Without tonic, subdominant and dominant, "shares the same function" is not a usable rule.
+- [[Course 02 — Chord Function]] — substitution is defined in terms of function. Without tonic, predominant and dominant, "shares the same function" is not a usable rule.
 
 | Lesson | Title | Concepts | Test |
 |-----|---|---|---|

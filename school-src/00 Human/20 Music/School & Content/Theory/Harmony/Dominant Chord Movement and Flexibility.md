@@ -33,7 +33,7 @@ them are where most confusion about dominants lives:
 1. **The V chord of a key**, with or without a 7th.
 2. **Any chord spelled root–maj3–P5–♭7**, at any scale degree.
 3. **Any chord whose tension resolves like a dominant** — i.e. dominant *function*, regardless of
-   spelling. ([[HAR-C01 — The three functions: T, SD, D]])
+   spelling. ([[HAR-C01 — The three functions: T, PD, D]])
 
 > "What it comes down to the most is if the chord in question is able to trick the brain into
 > searching for some type of resolution or movement, and how that resolution or movement is carried
@@ -79,7 +79,7 @@ of any target key — which means one dim7 can broker a modulation between **any
 [[Modulation (Key Change)]] and [[HAR-C10 — Tonicization vs modulation]].
 
 He also splits destinations three ways rather than two: **resolution** (to something stable),
-**retrogression** (to a subdominant), and **prolongation** (to another unstable chord).
+**retrogression** (to a predominant), and **prolongation** (to another unstable chord).
 
 ## Secondary and substitute dominants, made systematic
 
@@ -214,7 +214,7 @@ dim7-brokered modulation trick; a compact working account of negative harmony; t
 
 ## Related
 
-[[Music Theory]] · [[Secondary Dominants]] · [[Secondary Subdominants]] · [[Tritone Substitution]] ·
+[[Music Theory]] · [[Secondary Dominants]] · [[Secondary Predominants]] · [[Tritone Substitution]] ·
 [[Backdoor Progression]] · [[Augmented Sixth Chords]] · [[Altered Chords]] · [[Diminished Chords]] ·
 [[Passing Chords]] · [[Chord Substitution]] · [[Cadences]] · [[Modulation (Key Change)]] ·
 [[Major Seventh Chords]] · [[The Harmonic Lattice]] · [[Nick Clark — Music Theory Documents]]

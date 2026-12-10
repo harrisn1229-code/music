@@ -7,12 +7,12 @@ source: "[[Chord Progressions]]"
 lesson: 1
 ---
 
-# HAR-C01 — The three functions: T, SD, D
+# HAR-C01 — The three functions: T, PD, D
 
 **Q.** What are the three harmonic functions, which chords carry each in a major key, and what's the normal cycle?
 
 > [!question]- Answer
-> **Tonic (T)** — I, vi, iii — home, at rest. **Subdominant (SD)** — IV, ii — departure. **Dominant (D)** — V, vii° — tension wanting to resolve. The normal cycle is **T → SD → D → T**.
+> **Tonic (T)** — I, vi, iii — home, at rest. **Predominant (PD)** — IV, ii — departure. **Dominant (D)** — V, vii° — tension wanting to resolve. The normal cycle is **T → PD → D → T**.
 
 ## Why it matters
 
@@ -20,7 +20,7 @@ The idea the whole course rests on. It is almost never tested directly, which is
 
 ## Drill
 
-Label every chord in four of your own progressions T, SD or D. Find the ones that break T→SD→D→T.
+Label every chord in four of your own progressions T, PD or D. Find the ones that break T→PD→D→T.
 
 ## Source
 

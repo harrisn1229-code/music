@@ -49,7 +49,7 @@ Hub for the theory reference library. Built from four crawled sources; everythin
 - [[Vocal Harmony]] — interval choice (3rds/6ths/5ths), the four motion types (parallel/similar/oblique/contrary), reharmonizing via Auto-Tune
 - [[Writing for Voice]] — text setting/scansion, melisma & vocal notation, accompaniment "room to breathe"
 - [[Secondary Dominants]] — borrowed V7/x chords that add pull and color, full dominant-function roster
-- [[Secondary Subdominants]] — borrowed predominant-function chords (ii∅7/V, of IV/of V only)
+- [[Secondary Predominants]] — borrowed predominant-function chords (ii∅7/V, of IV/of V only)
 - [[Borrowed Chords]] — modal interchange (iv, ♭VI, ♭VII…) from the parallel key
 - [[Neapolitan Sixth]] — the ♭II chord, almost always in first inversion
 - [[Augmented Sixth Chords]] — Italian/French/German 6ths, predominant tension chords

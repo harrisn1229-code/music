@@ -39,21 +39,21 @@ Teaches what chords **do**, not how to spell them. Every diatonic chord has one 
 ### Lesson 1 — Function
 
 **Read**
-- [ ] [[Chord Progressions]] → *Roman numeral analysis*, *Harmonic function (T / SD / D)*
+- [ ] [[Chord Progressions]] → *Roman numeral analysis*, *Harmonic function (T / PD / D)*
 - [ ] [[Chords by Key]]
 
 **The material**
-- The idea the whole course rests on: **every diatonic chord does one of [[HAR-C01 — The three functions: T, SD, D|three jobs]]** — tonic, subdominant or dominant.
-- **Tonic** is home: I, plus its substitutes vi and iii. **Subdominant** is departure: IV and ii. **Dominant** is tension that wants to resolve: V and vii°.
-- The normal cycle is **T → SD → D → T** — most of Western popular music in four symbols.
+- The idea the whole course rests on: **every diatonic chord does one of [[HAR-C01 — The three functions: T, PD, D|three jobs]]** — tonic, predominant or dominant.
+- **Tonic** is home: I, plus its substitutes vi and iii. **Predominant** is departure: IV and ii. **Dominant** is tension that wants to resolve: V and vii°.
+- The normal cycle is **T → PD → D → T** — most of Western popular music in four symbols.
 - Hearing chords as *functions* rather than letters turns a progression from a list into a shape. It also makes substitution obvious: **chords sharing a function can stand in for each other**, which is why I → vi barely disturbs a loop while I → V transforms it.
 - The payoff is transposition-proof. "vi" behaves the same way in every key; "Am" only tells you which key you happen to be in.
 
 **Concepts**
-- [[HAR-C01 — The three functions: T, SD, D]]
+- [[HAR-C01 — The three functions: T, PD, D]]
 
 **Homework**
-- [ ] **Review** — take four progressions you've written. Label every chord T, SD or D. Find the ones that don't follow T→SD→D→T and work out what they do instead.
+- [ ] **Review** — take four progressions you've written. Label every chord T, PD or D. Find the ones that don't follow T→PD→D→T and work out what they do instead.
 - [ ] **Apply** (~15 min) — play a four-chord loop you know on piano, then re-voice it so every T chord is root position and every D chord is first inversion. Hear how much of "function" your hands were already doing by ear.
 - [ ] **Test** — [[Course 02 — Lesson 1 Test]]
 
@@ -94,6 +94,7 @@ Teaches what chords **do**, not how to spell them. Every diatonic chord has one 
 - Two ways to use a chord from outside the key, and they do opposite things.
 - **[[HAR-C07 — Secondary dominants|Secondary dominants]] borrow tension.** Any diatonic chord can be treated as a temporary tonic by putting *its* dominant in front of it. In C major the chord on A is Am; raise its 3rd to C♯ and you get A7, which now points at Dm. That's **V/ii**, and the C♯ is a borrowed leading tone.
 - **[[HAR-C08 — Borrowed chords and modal interchange|Borrowed chords]] borrow colour.** Keep the tonic, raid the parallel minor: Fm (iv), A♭ (♭VI), B♭ (♭VII), E♭ (♭III) in C major. The key centre never moves, so it reads as shade rather than a key change. The classic move is **IV → iv → I**.
+- Label: **SD** (secondary dominant), written SD → target, e.g. A7 is an SD → Dm. (**PD** is the predominant function from Lesson 1, a different thing.)
 - The distinction is the whole lesson: **secondary dominants add pull, borrowed chords add colour.** One creates motion, the other creates mood.
 - A useful tell: a secondary dominant is nearly always a *dominant 7th* that isn't diatonic, and it resolves down a fifth. A borrowed chord usually isn't a dominant at all, and it resolves to the tonic or simply sits there.
 
@@ -141,5 +142,5 @@ Passing completes the course and seeds its concepts to `maintenance`. Failing ke
 ## Related
 
 - [[Class 1 — Music Fundamentals]]
-- [[Chord Progressions]] · [[Cadences]] · [[Secondary Dominants]] · [[Borrowed Chords]] · [[Modulation (Key Change)]] · [[Non-Harmonic Tones]] · [[Chords by Key]] · [[Parallel Minor]] · [[Secondary Subdominants]]
+- [[Chord Progressions]] · [[Cadences]] · [[Secondary Dominants]] · [[Borrowed Chords]] · [[Modulation (Key Change)]] · [[Non-Harmonic Tones]] · [[Chords by Key]] · [[Parallel Minor]] · [[Secondary Predominants]]
 - [[Machine/Workflows/school]] · [[Music Theory]]

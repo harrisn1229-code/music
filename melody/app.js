@@ -945,7 +945,7 @@
     if (b.dataset.k !== undefined && cur) { if (ui.edit && cur.src === "yours") { ui.esel = +b.dataset.k; renderPlayer(); } const n = cur.notes[+b.dataset.k]; Snd.note(n.m, Snd.ensure() ? Snd.now() + 0.01 : 0, 0.9, 0.85, prefs.sound); b.classList.add("on"); setTimeout(() => { if (!Play.playing()) b.classList.remove("on"); }, 350); return; }
     if (a === "random") randomize();
     else if (a === "new") { const m = makeMelody(); if (m) setCur(m); }
-    else if (a === "play") Play.start();
+    else if (a === "play") { if (window.MelodyRoutine) MelodyRoutine.stop(); Play.start(); }
     else if (a === "slow") Play.start(true);
     else if (a === "stop") Play.stop();
     else if (a === "star") toggleSave();
@@ -1025,6 +1025,20 @@
   window.addEventListener("storage", (e) => { if (e.key === K.prefs) { prefs = cleanPrefs(lsGet(K.prefs)); renderSettings(); renderChords(); renderPlayer(); renderHarm(); } });
 
   renderPlayer(); renderSettings(); renderChords(); renderYours(); renderHarm(); renderAna(); renderNeck(); renderLearn(); renderLib();
+
+  /* Progressions (routine.js) plays through this sound, stops this page's playback, and can hand its progression to Chords mode. */
+  window.MelodyApp = {
+    Snd: Snd,
+    stop: () => { Play.stop(true); stopEx(true); },
+    useProgression: (text, pc, minor) => {
+      Play.stop(true);
+      prefs.kind = "chords"; prefs.src = "roman"; prefs.romanText = text; prefs.key = String(pc); prefs.mode = minor ? "aeolian" : "ionian";
+      prefs.keyTouched = true; prefs.modeTouched = true; prefs.drone = false; ui.err = "";
+      prefs = cleanPrefs(prefs); savePrefs();
+      renderSettings(); renderChords(); updateChordView(false);
+      const m = makeMelody(); if (m) setCur(m);
+    }
+  };
 
   if (window.MusicAssistant) MusicAssistant.mount({
     app: "melody", button: $("b-ai"),

@@ -24,7 +24,7 @@ A song-anchor system (same method as the interval videos, applied to chord funct
 
 - **The core idea — relative not absolute pitch**: hearing "I" and "V" instead of "C" and "G" lets the same function be recognized transposed into any key (D–Bm–G sounds like the same progression as C–Am–F because both are I–vi–IV).
 - **V (dominant)** — "Summer of '69" (Bryan Adams), verse and post-chorus riff both move I→V. Also any I–V–vi–IV "Axis of Awesome" song, most famously "Let It Be" (Beatles).
-- **IV (subdominant)** — "Born in the U.S.A." (Springsteen) — the whole song oscillates between I and IV.
+- **IV (predominant)** — "Born in the U.S.A." (Springsteen) — the whole song oscillates between I and IV.
 - **vi** — "Stand By Me" (Ben E. King), I→vi. "Send My Love" (Adele) — oscillates I↔vi for its entire duration.
 - **ii (minor)** — "I'd Rather Go Blind" (Etta James) — oscillates I↔ii throughout.
 - **iii (minor)** — "Help!" (Beatles) verse, I→iii — described as a "halfway house" feel, neither resolved nor tense.

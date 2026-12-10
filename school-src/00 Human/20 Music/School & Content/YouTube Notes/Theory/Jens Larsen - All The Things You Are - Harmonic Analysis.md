@@ -41,7 +41,7 @@ A full chord-by-chord harmonic analysis of the Jerome Kern jazz standard "All Th
 ### Chords / turnaround structure
 - **A♭ A-section skeleton:** `Fm7 – B♭m7 – E♭7 – A♭maj7` (vi–ii–V–I in A♭, i.e. a plain [[Turnarounds|1-6-2-5]] starting from the vi) `– G7 (pivot, V7/iii reinterpreted) – Cmaj7 (new I)`.
 - **An unusual turnaround variant — the strong cadence lands on the WEAK bar (bar 4), not the expected bar 3.** Named explicitly as a quirk worth knowing: this A section's opening 1-6-2-5-style turnaround resolves its first real cadence on a metrically weak 4th bar rather than the more typical 3rd-bar resolution (contrasted with the bridge's own 2-5-1, which resolves on the expected strong bar) — Larsen frames the vagueness of that early resolution as deliberate, tied to the same "disguise the key with triads" device below. → [[Turnarounds]]
-- **The "real book" chord symbol for the pre-cadence chord in the coda (D♭m7) is flagged as simply wrong, with a correction and the reasoning for it.** Larsen argues it should read as **D♭m6** or, functionally equivalent, **G♭7** — both readings point to the same underlying device: **"IV minor" as a way back to the tonic**, the same minor-subdominant family already documented on [[Secondary Subdominants]] and [[Borrowed Chords]] (Fm/Fm6/Fm-maj7/B♭7-backdoor/F°/A♭maj7/D♭maj7 in the key of C — here transposed, D♭ is the IV of A♭). Explicitly generalized: real-book chord symbols for this family of chord are frequently written wrong/simplified, and it's worth re-deriving the "actual" harmony by ear rather than trusting the page. → [[Secondary Subdominants]], [[Borrowed Chords]]
+- **The "real book" chord symbol for the pre-cadence chord in the coda (D♭m7) is flagged as simply wrong, with a correction and the reasoning for it.** Larsen argues it should read as **D♭m6** or, functionally equivalent, **G♭7** — both readings point to the same underlying device: **"IV minor" as a way back to the tonic**, the same minor-predominant family already documented on [[Secondary Predominants]] and [[Borrowed Chords]] (Fm/Fm6/Fm-maj7/B♭7-backdoor/F°/A♭maj7/D♭maj7 in the key of C — here transposed, D♭ is the IV of A♭). Explicitly generalized: real-book chord symbols for this family of chord are frequently written wrong/simplified, and it's worth re-deriving the "actual" harmony by ear rather than trusting the page. → [[Secondary Predominants]], [[Borrowed Chords]]
 - **Coda tail (the extended 4 bars of the last A):** `D♭maj7 (IV) → D♭m6/G♭7 (iv-minor, "the way back to the tonic") → Cm7 (iii, also tonic-function) → B♭m7♭5 (ii half-diminished) → E♭7alt (V, delayed resolution) → A♭maj7 (I)`.
 
 ### The closing ♭3° / ♯4° diminished chord (the tune's signature "quirk" chord)
@@ -67,7 +67,7 @@ A full chord-by-chord harmonic analysis of the Jerome Kern jazz standard "All Th
 - [[Diminished Chords]] — the ♭3°/♯4° derivation (rootless 7♭9 off the tune's own dominant), the "melody always carries the leading tone" reason for the substitution, and the Keith Jarrett/Kurt Rosenwinkel parallel-minor pre-announcement trick.
 - [[Musical Form]] — the melody-first method for confirming ABA form when the A sections share shape but not key.
 - [[Turnarounds]] — the weak-bar-resolution 1-6-2-5 quirk in the A section.
-- [[Secondary Subdominants]] / [[Borrowed Chords]] — the D♭m7-should-be-D♭m6/G♭7 "IV minor" correction.
+- [[Secondary Predominants]] / [[Borrowed Chords]] — the D♭m7-should-be-D♭m6/G♭7 "IV minor" correction.
 
 ## Source
 

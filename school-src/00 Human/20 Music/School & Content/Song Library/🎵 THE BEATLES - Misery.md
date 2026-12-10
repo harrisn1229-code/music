@@ -28,7 +28,7 @@ tags:
 
 **Form:** Intro (4) · Verse (8) · Verse · Bridge (8, slower harmonic rhythm) · Verse · Bridge · Verse · Outro (the verse's last two bars looped to a fade). Standard two-bridge model with **no instrumental verse** — the verses are so closed and chord-poor that a solo chorus would have felt airless.
 
-A four-chord song (IV, V, I, vi) that gets its variety from how **one** chord is used: the vi works as subdominant, as dominant substitute, and as plain relative minor at different points ([[HAR-C01 — The three functions: T, SD, D]]). The intro starts away from the tonic and converges fast, pre-stating almost everything — unison singing opening into harmony, decorative piano, the I–vi–V cell.
+A four-chord song (IV, V, I, vi) that gets its variety from how **one** chord is used: the vi works as predominant, as dominant substitute, and as plain relative minor at different points ([[HAR-C01 — The three functions: T, PD, D]]). The intro starts away from the tonic and converges fast, pre-stating almost everything — unison singing opening into harmony, decorative piano, the I–vi–V cell.
 
 The verse's best move is rhythmic: the IV is held across the bar 4–5 divide so the chord change **straddles the phrase boundary instead of marking it**, which is harmonic-rhythm syncopation wrung out of a progression with nothing else going on ([[POP-C01 — Harmonic rhythm]]). One formula worth noting — the verse's last bar goes to vi when another verse follows, and stays on I when a bridge follows.
 

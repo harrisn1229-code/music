@@ -423,7 +423,7 @@ Course 01 says letter distance fixes an interval's number and the accidentals fi
 
 #### Q66
 <!-- concept: VOI-C07 · type: free-text -->
-Course 02 says a chord's function is tonic, subdominant or dominant. Course 30 says hold the common tone and move the least. Voice-lead C – Am – F – G that way with the bass on each root, and say why moving the least doesn't blur the functions.
+Course 02 says a chord's function is tonic, predominant or dominant. Course 30 says hold the common tone and move the least. Voice-lead C – Am – F – G that way with the bass on each root, and say why moving the least doesn't blur the functions.
 
 **A:** 
 
@@ -514,7 +514,7 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q8.** ♯11 → **augmented 4th** · ♭13 → **minor 6th**
 >
-> **Q9.** **Tonic** (C, Am, Em) · **Subdominant** (F, Dm) · **Dominant** (G, B°).
+> **Q9.** **Tonic** (C, Am, Em) · **Predominant** (F, Dm) · **Dominant** (G, B°).
 >
 > **Q10.** **Authentic (perfect) cadence.** Maximum resolution — the default ending of most phrases in Western music.
 >
@@ -683,12 +683,12 @@ The full key is in the collapsed block below, but grading writes the answers inl
 > *Rubric (5):* the stacking rule fixes the letters and they don't change across the four qualities (2) · the accidentals supply M3/m3 and therefore the quality (2) · at least three of the four spelled correctly (1)
 >
 > **Q66.** **The bass keeps the roots, so the function is never in doubt; only the upper voices move minimally**
-> C as E-G-C, then Am holds C and E and moves G to A (E-A-C), then F holds A and C and moves E to F (F-A-C), then G has no common tone so each voice steps to the nearest: F-A-C becomes G-B-D. Function is a property of the chord and its root, not of which inversion the upper voices happen to land in — and the bass, the one voice the common-tone rule exempts, is exactly the voice that carries the root. So T–T–SD–D is unchanged while the top three voices barely move.
+> C as E-G-C, then Am holds C and E and moves G to A (E-A-C), then F holds A and C and moves E to F (F-A-C), then G has no common tone so each voice steps to the nearest: F-A-C becomes G-B-D. Function is a property of the chord and its root, not of which inversion the upper voices happen to land in — and the bass, the one voice the common-tone rule exempts, is exactly the voice that carries the root. So T–T–PD–D is unchanged while the top three voices barely move.
 > *Rubric (5):* a worked voice leading with common tones actually held (2) · the bass exempted and left on the roots (1) · argues function comes from the chord and its root rather than the inversion (2)
 >
 > **Q67.** **Rootless Am7 is a C triad and rootless Dm7 is an F triad — the loop is now I–I–IV–V, not I–vi–ii–V**
-> Am7 is A C E G, so dropping the root leaves C E G, a plain C major triad. Dm7 is D F A C, so dropping the root leaves F A C, a plain F. The ii survives the treatment because IV and ii are both subdominant — the function is intact and only the colour changed. The vi does not: with no bass player to supply the A, the tonic substitute collapses into the literal tonic and the loop loses a chord change. That is the condition hiding inside the drop-the-root rule — the root goes *because the bass has it*, and here nobody does.
-> *Rubric (5):* identifies both rootless chords as C and F triads (2) · gives the new numerals (1) · distinguishes the ii→IV swap keeping subdominant function from the vi→I collapse (2)
+> Am7 is A C E G, so dropping the root leaves C E G, a plain C major triad. Dm7 is D F A C, so dropping the root leaves F A C, a plain F. The ii survives the treatment because IV and ii are both predominant — the function is intact and only the colour changed. The vi does not: with no bass player to supply the A, the tonic substitute collapses into the literal tonic and the loop loses a chord change. That is the condition hiding inside the drop-the-root rule — the root goes *because the bass has it*, and here nobody does.
+> *Rubric (5):* identifies both rootless chords as C and F triads (2) · gives the new numerals (1) · distinguishes the ii→IV swap keeping predominant function from the vi→I collapse (2)
 >
 > **Q68.** Grade against `school-eartrain-render.py --list` for `ear-03`
 > Never against a pitch written here — a second copy of the answer can drift from the audio.

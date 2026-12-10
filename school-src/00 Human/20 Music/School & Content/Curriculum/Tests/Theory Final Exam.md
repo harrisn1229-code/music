@@ -523,7 +523,7 @@ The full key is in the collapsed block below, but grading writes the answers inl
 >
 > **Q32.** Perfect: **unison, 4th, 5th, octave.** Major or minor: **2nd, 3rd, 6th, 7th.**
 >
-> **Q33.** **Tonic** (C, Am, Em) · **Subdominant** (F, Dm) · **Dominant** (G, B°)
+> **Q33.** **Tonic** (C, Am, Em) · **Predominant** (F, Dm) · **Dominant** (G, B°)
 >
 > **Q34.** **The plagal cadence**
 > Gentler because IV contains no leading tone — there's no semitone pulling up to the tonic, so it settles rather than resolves. Hence its use in gospel and rock.

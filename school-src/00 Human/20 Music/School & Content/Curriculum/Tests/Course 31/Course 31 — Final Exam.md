@@ -234,7 +234,7 @@ The full key is in the collapsed block below, but grading writes the answers inl
 > **Q12.** **I – vi – ii – V, to point back at the top — write it in four chords, then compress**
 > Compressing a good turnaround gives a good short one; expanding a bare ii–V gives nothing.
 >
-> **Q13.** **1–4 are a looped I–vi–ii–V; 5–8 go to the subdominant and back through a borrowed minor iv**
+> **Q13.** **1–4 are a looped I–vi–ii–V; 5–8 go to the predominant and back through a borrowed minor iv**
 > The loop does not get boring because real harmonic movement answers it.
 >
 > **Q14.** **Harmonic rhythm drops 4× — two chords per bar becomes one per two bars**

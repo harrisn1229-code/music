@@ -25,7 +25,7 @@ The song-anchor method applied to scale degrees — a melody's exact key/note na
 - **Tonic (1st degree)** — "Mr. Brightside" (The Killers) verse sits almost entirely on the tonic note. "Baby You're a Rich Man" (Beatles) chorus, mostly tonic.
 - **Supertonic (2nd degree)** — "Can't Stop the Feeling!" (Justin Timberlake) chorus, largely on the 2nd degree.
 - **Mediant (3rd degree)** — "Lucy in the Sky with Diamonds" (Beatles) pre-chorus, drones on the 3rd degree.
-- **Subdominant (4th degree)** — "Purple Rain" (Prince), just before the chorus.
+- **Predominant (4th degree)** — "Purple Rain" (Prince), just before the chorus.
 - **Dominant (5th degree)** — "Don't Look Back in Anger" (Oasis) chorus opens on it; "Julia" (Beatles) verse sits on it for most of its length; "Swan Lake" (Tchaikovsky) — a minor-key example, since scale degrees can sound different in minor vs. major context, famous melody opens on the 5th degree.
 - **Submediant (6th degree)** — named for being a 3rd *below* tonic (mirroring the mediant's 3rd *above*). "Bohemian Rhapsody" (Queen) piano riff, the high note it jumps to is the 6th degree, then resolves to the 5th.
 - **Leading tone (7th degree)** — resolves up to the octave. "Wherever You Will Go" (The Calling); "Let It Go" (Disney's *Frozen*) — same underlying melodic device, 7th degree resolving to the octave.

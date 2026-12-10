@@ -35,7 +35,7 @@ briefed: 2026-W36
 | 2:36 | Notes | [[FND-C01 — Enharmonic equivalents]] — why the same pitch has two names |
 | 10:12 | Chords | stacked thirds, the ground under Course 02 |
 | 11:58 | Major and Minor | [[SCL-C01 — Natural minor]] |
-| 15:36 | The Number System | [[HAR-C01 — The three functions: T, SD, D]] — chords as numbers, which is what makes a progression portable between keys |
+| 15:36 | The Number System | [[HAR-C01 — The three functions: T, PD, D]] — chords as numbers, which is what makes a progression portable between keys |
 | 20:29 | Inversions | the voicing question CHD/VOI splits apart |
 | 23:59 | Melodies | [[MEL-C01 — Melodic contour]] · [[MEL-C02 — Landing on the 3rd vs the root]] |
 | 27:26 | Rhythm | [[RHY-C02 — Syncopation]] · [[RHY-C09 — Meter ranks every position strong to weak]] |

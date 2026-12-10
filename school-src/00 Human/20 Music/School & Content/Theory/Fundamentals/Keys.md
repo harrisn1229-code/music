@@ -16,7 +16,7 @@ Part of [[Music Theory]]. A **key** = the pitch that feels like "home" in a song
 ## What makes a song sound "in a key"
 A song is in C when it gives the listener these clues:
 - Phrases start/end on the C (or Cm) chord
-- Chord motion follows tonic → subdominant → dominant patterns ([[Chord Progressions]])
+- Chord motion follows tonic → predominant → dominant patterns ([[Chord Progressions]])
 - Most notes come from the C major (or minor) scale
 - The melody emphasizes C at important points
 

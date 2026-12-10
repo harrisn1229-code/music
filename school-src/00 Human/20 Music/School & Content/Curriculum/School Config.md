@@ -37,7 +37,7 @@ theory_strands:                 # the theory subject taxonomy, in display order
   - key: HAR
     label: Harmony
     emoji: 🧩
-    sources: Chord Progressions, Chords by Key, Cadences, Non-Harmonic Tones, Secondary Dominants, Secondary Subdominants, Borrowed Chords, Parallel Minor, Modulation, Neapolitan Sixth, Augmented Sixth Chords, Chromatic Bass Lines
+    sources: Chord Progressions, Chords by Key, Cadences, Non-Harmonic Tones, Secondary Dominants, Secondary Predominants, Borrowed Chords, Parallel Minor, Modulation, Neapolitan Sixth, Augmented Sixth Chords, Chromatic Bass Lines
   - key: MEL
     label: Melody Writing
     emoji: 🎶

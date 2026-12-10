@@ -25,7 +25,7 @@ A deeper, "how it feels" companion to the presenter's song-anchor videos — rat
 - **Core method restated**: train relative pitch (hearing "that's the I chord") rather than absolute pitch (hearing "that's a C chord") — the same progression transposed to any key produces the identical functional relationships and feeling.
 - **I (tonic)** — completely resolved, "could it go anywhere else?" test: if a chord sounds fully at rest with nowhere left to go, it's probably I. Example: the ending of "Imagine" (John Lennon).
 - **V (dominant)** — maximum tension in the key, strongly wants to resolve back to I. Example: the tension-building section of "Twist and Shout."
-- **IV (subdominant)** — a "subdued version of V" — some sense of wanting to move eventually, but in no hurry, more relief-on-arrival than urgency. Example: "Walk on the Wild Side" (Lou Reed), largely built on I↔IV.
+- **IV (predominant)** — a "subdued version of V" — some sense of wanting to move eventually, but in no hurry, more relief-on-arrival than urgency. Example: "Walk on the Wild Side" (Lou Reed), largely built on I↔IV.
 - **vi** — an alternative resting point to I, but darker/minor in color — "the song could end here, just a darker ending." Example: "Stand By Me."
 - **ii** — the "minor-feeling version of IV" — similarly patient/unhurried resolution. Example: "Time After Time" (Cyndi Lauper) verse, oscillates ii↔I.
 - **iii** — a genuine tension/rest midpoint: not fully at rest but not tense either, "balancing on the edge in the middle" — could resolve back to I for a nice payoff, or the song could just end on it for a less satisfying but still valid ending. Example: "Space Oddity" (Bowie) verse, I→iii.

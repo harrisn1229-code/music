@@ -29,7 +29,7 @@ swept: 2026-08-11
 | Section | Bars (approx.) | What happens |
 |---|---|---|
 | Opening statement | ~16 | Develops/expands rather than repeating a fixed 8-bar block; wanders through a chain of secondary/auxiliary cadences before B♭ major is finally confirmed at bar 9; a brief true modulation up to F major (the tune's fifth degree) happens near the end of this section, just before the bridge |
-| Bridge | 8 | Moves to the subdominant (ii, Cm, treated as a plain subdominant not part of a ii-V); harmonic rhythm and melodic pacing shift from the rest of the tune — the two cues used to identify it as a bridge even though the form isn't a clean, literal AABA |
+| Bridge | 8 | Moves to the predominant (ii, Cm, treated as a plain predominant not part of a ii-V); harmonic rhythm and melodic pacing shift from the rest of the tune — the two cues used to identify it as a bridge even though the form isn't a clean, literal AABA |
 | Return ("A3") | remainder | Restates the opening statement's idea but "turns into something else" rather than a literal repeat; closes with a descending ii-V sequence and a final cadence borrowed wholesale from the parallel minor (B♭ minor) |
 
 ## The opening — reharmonized diminished, not a broken cadence
@@ -45,7 +45,7 @@ The tune's famous opening (Em7♭5–A7 resolving into Cm7–F7) *looks* non-fun
 
 **The one real modulation, just before the bridge:** `Fm (iv) → B♭m7 (heard as iv of the visiting key) → E♭7 → F major (brief true tonic, up a 5th from B♭)` — falls back toward B♭/D minor almost immediately after arriving.
 
-**Bridge:** `G7 (looks augmented on the chart, but the melody's natural 5th confirms it's a plain auxiliary dominant to ii, not whole-tone) → Cm7 (ii, plain subdominant, not part of a ii-V) → E♭m6/A♭7 (iv-minor "backdoor," the way home from a bare subdominant)`
+**Bridge:** `G7 (looks augmented on the chart, but the melody's natural 5th confirms it's a plain auxiliary dominant to ii, not whole-tone) → Cm7 (ii, plain predominant, not part of a ii-V) → E♭m6/A♭7 (iv-minor "backdoor," the way home from a bare predominant)`
 
 **Closing sequence (last A):** `Em7♭5–A7 → Dø7–D7 → Cm7♭5–F7 (a single ii-V shape restated as a descending sequence before the true resolution) → Cm7♭5–F7♭9 (final cadence, both chords borrowed from the parallel minor, B♭ minor) → B♭maj7 (I)`
 
@@ -81,6 +81,6 @@ Full chord-by-chord and bar-by-bar breakdown (the opening's reharmonized-diminis
 
 ## See also
 
-- Concepts: [[Diminished Chords]] · [[Modulation (Key Change)]] · [[Secondary Dominants]] · [[Secondary Subdominants]] · [[Borrowed Chords]] · [[Parallel Minor]] · [[Cadences]] · [[Musical Form]] · [[Chord Progressions]]
+- Concepts: [[Diminished Chords]] · [[Modulation (Key Change)]] · [[Secondary Dominants]] · [[Secondary Predominants]] · [[Borrowed Chords]] · [[Parallel Minor]] · [[Cadences]] · [[Musical Form]] · [[Chord Progressions]]
 - Video: [[Analyzing a Standard - Stella By Starlight - Functional Harmony in Jazz -  Jazz Guitar Lesson]]
 - Related standard: [[🎵 JEROME KERN - All The Things You Are]] — the two tunes are directly contrasted in Larsen's own videos (ATTYA's four real modulations vs. Stella's one real modulation buried in a lot of secondary-dominant traffic)

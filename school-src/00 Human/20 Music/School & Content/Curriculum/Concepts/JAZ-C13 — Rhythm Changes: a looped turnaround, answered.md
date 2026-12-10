@@ -12,7 +12,7 @@ lesson: 4
 **Q.** What happens in bars 1–4 and bars 5–8 of a Rhythm Changes A section, and what makes the pair worth stealing for a verse?
 
 > [!question]- Answer
-> Bars 1–4 are **I–vi–ii–V twice** — a turnaround, looped, and nothing else. Bars 5–8 answer it by going to the subdominant and back: **I → I7 → IV → iv → I → V/ii → ii → V**, with the borrowed **iv** (in B♭, `E♭ → E♭m6`) as the moment the section actually goes somewhere.
+> Bars 1–4 are **I–vi–ii–V twice** — a turnaround, looped, and nothing else. Bars 5–8 answer it by going to the predominant and back: **I → I7 → IV → iv → I → V/ii → ii → V**, with the borrowed **iv** (in B♭, `E♭ → E♭m6`) as the moment the section actually goes somewhere.
 >
 > Four bars of a static loop do not get boring because four bars of real harmonic movement answer them. That question-and-answer structure inside one eight-bar unit is the transferable part.
 
