@@ -125,6 +125,27 @@ main{flex:1;padding-top:1rem;padding-bottom:1.5rem}
 .tile-name{font-size:.8125rem;font-weight:600;line-height:1.2;text-align:center;
   max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 
+/* ---------- week card: last week (or this week) against the plan, above the tiles ----------
+   Drawn by MusicPlan.recapHtml (calendar/plan.js); its bars are the Calendar's .pl-cat rows. */
+.wk{max-width:36rem;margin:0 0 1.75rem;padding:.85rem 1rem 1rem;border-radius:1.25rem;background:var(--surface);box-shadow:var(--sh)}
+.wk-h{display:flex;align-items:center;justify-content:space-between;gap:.75rem;margin-bottom:.85rem}
+.wk-seg{display:flex;gap:.2rem;padding:.2rem;border-radius:999px;background:var(--paper);box-shadow:inset 0 0 0 1px var(--rule)}
+.wk-seg button{height:1.875rem;padding:0 .75rem;border-radius:999px;font-size:.8125rem;font-weight:700;color:var(--muted);white-space:nowrap}
+.wk-seg button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.wk-tot{display:flex;align-items:baseline;gap:.45rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.wk-tot b{font-size:1.125rem;font-weight:800}
+.wk-d{font-size:.8125rem;font-weight:700;color:var(--muted)}
+.wk-d.up{color:var(--ok)}
+.wk-open{display:block;color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent;border-radius:.75rem}
+.wk-open:active{opacity:.7}
+.wk-miss{display:flex;flex-wrap:wrap;align-items:baseline;gap:.35rem .9rem;margin-top:.85rem;padding-top:.75rem;border-top:1px solid var(--rule);font-size:.875rem}
+.wk-miss .lbl{font-size:.75rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.wk-miss .m{display:inline-flex;align-items:baseline;gap:.35rem;font-weight:600;white-space:nowrap}
+.wk-miss .m i{width:.5rem;height:.5rem;border-radius:50%;background:var(--c);align-self:center}
+.wk-miss em{font-style:normal;font-weight:400;color:var(--muted)}
+.wk-miss.none{color:var(--muted);font-weight:600}
+@media (max-width:22rem){ .wk-seg button{padding:0 .55rem} }
+
 /* ---------- Library tab: a plain menu, one line per shelf ---------- */
 .rows{list-style:none;margin:0;padding:0;background:var(--surface);border-radius:1rem;box-shadow:var(--sh);overflow:hidden}
 .rows li + li .row{box-shadow:inset 0 1px 0 var(--rule)}
@@ -239,6 +260,7 @@ dialog h2{margin:0 0 .75rem;font:800 1.75rem/1 var(--display)}
 
 <div class="view" id="view-home">
 <main class="wrap">
+  <div id="week"></div>
   <div id="tiles"></div>
   <noscript>Music needs JavaScript turned on to list its apps.</noscript>
 </main>
@@ -312,6 +334,19 @@ dialog h2{margin:0 0 .75rem;font:800 1.75rem/1 var(--display)}
     return new Date(t).toLocaleDateString(undefined, { month: "short", day: "numeric" });
   }
 
+  /* ---------- week card ----------
+     Above the tiles: last week (or this week, remembered) kind by kind against the practice plan, and
+     what was missed (calendar/plan.js draws it). It needs the practice log, which shared/log.js
+     brings a moment after the page; tapping its body opens the Calendar's Schedule on that week. */
+  const WEEK = "music:week";
+  function renderWeek() {
+    const box = $("week");
+    if (!box) return;
+    let which = "last";
+    try { if (localStorage.getItem(WEEK) === "this") which = "this"; } catch (e) {}
+    box.innerHTML = self.MusicPlan && MusicPlan.recapHtml && self.MusicLog && MusicLog.read ? MusicPlan.recapHtml(which) : "";
+  }
+
   /* ---------- tiles ----------
      Each section in apps.js is drawn on its tab: Home's in #tiles, the Library tab's in #lib-tiles. */
   const BOXES = { home: "tiles", library: "lib-tiles" };
@@ -373,6 +408,7 @@ dialog h2{margin:0 0 .75rem;font:800 1.75rem/1 var(--display)}
       box.appendChild(wrap);
     });
     $("version").textContent = REG.version ? "Music " + REG.version : "";
+    renderWeek();
   }
   render();
   // Coming back from an app (Home button, back gesture) can restore this page as it was; refresh what it shows.
@@ -423,6 +459,25 @@ dialog h2{margin:0 0 .75rem;font:800 1.75rem/1 var(--display)}
   document.addEventListener("click", (e) => {
     if (e.target.closest && e.target.closest(".tile-open, .row")) try { sessionStorage.setItem(BACK, tab); } catch (err) {}
   });
+  // The week card: pick last or this week; its body opens that week in the Calendar (no history step).
+  $("week").addEventListener("click", (e) => {
+    const pick = e.target.closest("[data-week-pick]");
+    if (pick) { try { localStorage.setItem(WEEK, pick.dataset.weekPick); } catch (err) {} renderWeek(); return; }
+    const open = e.target.closest("[data-week-open]");
+    if (open && cal) { e.preventDefault(); cal.route("#calendar=" + open.dataset.weekOpen); showTab("calendar"); }
+  });
+  // Draw it once the practice log is here, and again when it or the plan changes. Signed in, bring
+  // in time logged on other devices (at most every 5 minutes) and the plan's latest copy.
+  (function waitLog(n) {
+    if (self.MusicLog && MusicLog.read && MusicLog.onChange) {
+      MusicLog.onChange(renderWeek);
+      renderWeek();
+      let at = 0;
+      try { at = +localStorage.getItem("log:syncedAt") || 0; } catch (err) {}
+      if (Date.now() - at > 5 * 60e3 && MusicLog.sync) MusicLog.sync().catch(() => {});
+    } else if (n < 200) setTimeout(() => waitLog(n + 1), 50);
+  })(0);
+  if (self.MusicPlan) { MusicPlan.onChange(renderWeek); MusicPlan.pull(); }
   // Back here with the page as it was (back gesture): it is already on the right tab.
   window.addEventListener("pageshow", (e) => { if (e.persisted) try { sessionStorage.removeItem(BACK); } catch (err) {} });
   // Back on this page (from an app, or the phone woke up): Calendar checks whether School or the day moved on.

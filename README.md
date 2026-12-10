@@ -1,7 +1,7 @@
 # Music
 
 One music app with several tools inside it. Open Music, pick a tool. Along the bottom of the
-home screen and School is a bar of four tabs: Home (the tools, in two sections: Apps, then Tools),
+home screen and School is a bar of four tabs: Home (a week card, then the tools in two sections: Apps, then Tools),
 School, Calendar and Library (Songs, Reference, then Bookshelf).
 
 Live at <https://harrisn1229-code.github.io/music/> (GitHub Pages, deployed from
@@ -157,7 +157,7 @@ Overview is the week band and Today.
 The home screen's second tab (`calendar/app.js`, `calendar/app.css`; listed under `tabs` in
 `apps.js` so they are kept offline). Three views, picked under the heading: Schedule, Timeline or
 Activity (remembered in `calendar:prefs`, and in the address: `#calendar`, `#timeline` or
-`#activity`). Schedule and Activity are a month at a time, Sunday first. Times are written short
+`#activity`; `#calendar=YYYY-MM-DD` opens Schedule on that day). Schedule and Activity are a month at a time, Sunday first. Times are written short
 everywhere in the tab: minutes under an hour, then hours to one decimal (45m, 1.5h).
 
 **Schedule** is School's: the School term tinted, its
@@ -243,6 +243,12 @@ bars filling toward each kind's target, with done/target beside them (`1.5/6h`).
   wins), read when the Calendar opens and at most every 5 minutes. The Calendar's Schedule view also
   fetches other devices' practice (`MusicLog.sync`), so time logged on the Mac ticks the phone's list.
 - The Timer takes `timer/#tag=Guitar` to pick an activity (not while a block runs).
+- **The week card** sits at the top of Home (`MusicPlan.recapHtml`, drawn by `index.html`): Last week or This
+  week (the pick is kept in `music:week`), the same same-length bars by kind and total as the Schedule
+  view's week, what was missed grouped by kind (`Production Wed Fri`), and for last week how its total
+  moved on the week before (▲/▼). Its body opens the Calendar's Schedule on that week
+  (`#calendar=<Monday>`). Home draws it once the log has loaded, again when the log or plan changes,
+  and signed in it syncs the log (at most every 5 minutes) and pulls the plan.
 - **Working on:** an opened block has a line for what you're working on in that kind (one per kind,
   kept until changed, shown under the block's name, saved in the plan). As it is typed,
   `calendar/focus.js` (`MusicFocus`) lists what would help: Library's drills, routines, videos and

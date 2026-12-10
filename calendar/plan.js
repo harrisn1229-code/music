@@ -359,6 +359,42 @@
       '<div class="pl-foot"><button type="button" class="cal-pill" data-plan="edit" data-mon="' + mon + '">Edit plan</button>' +
       (W.changed ? '<button type="button" class="cal-pill" data-plan="reset" data-mon="' + mon + '">Reset week</button>' : "") + "</div></section>";
   }
+  // The Home screen's week card: last week (or this week) kind by kind against the plan, and the
+  // blocks missed, grouped by kind. Last week also shows how its total moved on the week before.
+  // The body links to the Calendar's Schedule view on that week (#calendar=<Monday>).
+  function totals(W) {
+    var want = 0, got = 0;
+    W.cats.forEach(function (c) { want += c.target; got += Math.min(c.got, c.target || c.got); });
+    return { want: want, got: got };
+  }
+  function recapHtml(which) {
+    var t = today(), last = which !== "this", mon = last ? monday(add(t, -7)) : monday(t);
+    begin();
+    var W = weekOf(mon);
+    if (!W.cats.length) return "";
+    var T = totals(W), delta = "";
+    if (last) {
+      var d = T.got - totals(weekOf(add(mon, -7))).got;
+      if (Math.abs(d) >= 360) delta = '<span class="wk-d ' + (d > 0 ? "up" : "down") + '">' + (d > 0 ? "▲" : "▼") + dur(Math.abs(d)) + "</span>";
+    }
+    var seg = '<div class="wk-seg" role="group" aria-label="Week">' + [["last", "Last week"], ["this", "This week"]].map(function (o) {
+      return '<button type="button" data-week-pick="' + o[0] + '" aria-pressed="' + ((o[0] === "last") === last) + '">' + o[1] + "</button>";
+    }).join("") + "</div>";
+    var rows = W.cats.map(function (c) {
+      var f = c.target ? Math.min(1, c.got / c.target) : 1;
+      return '<div class="pl-cat"><span class="n">' + esc(c.name) + '</span><span class="b"><i style="width:' + (100 * f).toFixed(1) + "%;background:" + c.color + '"></i></span>' +
+        '<span class="t">' + (c.target ? frac(c.got, c.target) : dur(c.got)) + "</span></div>";
+    }).join("");
+    var gone = {}, any = false;
+    W.list.forEach(function (b) { if (b.state === "missed") { (gone[b.cat] || (gone[b.cat] = [])).push(short(b.day)); any = true; } });
+    var miss = any ? '<div class="wk-miss"><span class="lbl">Missed</span>' + CATS.filter(function (c) { return gone[c.id]; }).map(function (c) {
+      return '<span class="m"><i style="--c:' + c.color + '"></i>' + esc(c.name) + " <em>" + esc(gone[c.id].filter(function (x, i, a) { return a.indexOf(x) === i; }).join(" ")) + "</em></span>";
+    }).join("") + "</div>" : (last && W.list.length ? '<div class="wk-miss none">Nothing missed</div>' : "");
+    return '<section class="wk">' +
+      '<div class="wk-h">' + seg + '<span class="wk-tot">' + delta + "<b>" + (T.want ? frac(T.got, T.want) : dur(T.got)) + "</b></span></div>" +
+      '<a class="wk-open" href="#calendar=' + mon + '" data-week-open="' + mon + '" aria-label="Open ' + (last ? "last" : "this") + ' week in the Calendar">' +
+        '<div class="pl-cats">' + rows + "</div>" + miss + "</a></section>";
+  }
   // For the month grid: "done" when every block of the day is done, "part" when some are, "" otherwise.
   function dayState(s) {
     if (s > today()) return "";
@@ -639,7 +675,7 @@
   self.MusicPlan = {
     CATS: CATS,
     read: read, week: function (s) { return week(monday(s)); },
-    begin: begin, dayHtml: dayHtml, weekHtml: weekHtml, dayState: dayState,
+    begin: begin, dayHtml: dayHtml, weekHtml: weekHtml, dayState: dayState, recapHtml: recapHtml,
     click: click, context: context, pull: pull, edit: openSheet, mount: mount, busy: busy,
     onChange: function (f) { listeners.push(f); }
   };

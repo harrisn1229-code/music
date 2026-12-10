@@ -777,13 +777,19 @@
     if (S.mode !== "activity") refresh();
   }
   function hide() { S.shown = false; }
-  // Links into the tab: #calendar (Schedule), #timeline, #activity, #activity=2026-11-21 (that day's practice).
+  // Links into the tab: #calendar (Schedule), #calendar=2026-11-30 (Schedule on that day), #timeline,
+  // #activity, #activity=2026-11-21 (that day's practice).
   function route(h) {
     var m = /^#activity(?:=(\d{4}-\d\d-\d\d))?$/.exec(h || "");
     if (m) {
       S.mode = "activity"; S.picking = null;
       if (m[1]) { S.sel = m[1]; S.scope = "day"; setMonth(monthOf(m[1])); S.openedDay = today(); }
-    } else if (h === "#calendar") S.mode = "schedule";
+    } else if (/^#calendar(=\d{4}-\d\d-\d\d)?$/.test(h || "")) {
+      // #calendar=2026-11-30: Schedule on that day (the Home screen's week card opens its week this way).
+      S.mode = "schedule";
+      var d = (h.split("=")[1]) || "";
+      if (d) { S.sel = d; setMonth(monthOf(d)); S.openedDay = today(); }
+    }
     else if (h === "#timeline") S.mode = "timeline";
     savePrefs();
   }
