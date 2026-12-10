@@ -87,7 +87,6 @@
       deg: i, qid: qid, rpc: rpc,
       name: rootName(root) + SUFFIX[qid],
       notes: tones.map(function (t) { return spell(root, t[0], t[1]); }),
-      ncls: tones.map(function (t) { return ["d-r", "d-n", "d-3", "d-n", "d-5", "d-n", "d-7"][t[0]] || "d-n"; }),
       midis: tones.map(function (t) { return rootMidi + t[1]; }),
       numeral: (LOWER[qid] ? rn.toLowerCase() : rn) + NUM_SUFFIX[qid]
     };
@@ -109,7 +108,11 @@
       ? [["maj", p], ["min", P(p - 1)], ["min", P(p + 1)], ["maj", P(p - 1)], ["maj", P(p + 1)], ["min", p], ["min", P(p + 2)]]
       : [["min", p], ["min", P(p + 2)], ["maj", p], ["min", P(p - 1)], ["min", P(p + 1)], ["maj", P(p - 1)], ["maj", P(p + 1)]];
   }
-  var DEGCLS = ["d-r", "d-n", "d-3", "d-n", "d-5", "d-n", "d-7"];   // colour of the degree the chord's root is on
+  var DEGCLS = ["d-r", "d-n", "d-3", "d-n", "d-5", "d-n", "d-7"];   // Classic: colour of the degree the chord's root is on
+  // A chord's job in the key (same as Progressions): T, (T), PD, D, (D); coloured --fn-t / --fn-pd / --fn-d.
+  var FN_MAJ = ["T", "PD", "(T)", "PD", "D", "(T)", "D"], FN_MIN = ["T", "PD", "(T)", "PD", "D", "PD", "(D)"];
+  var fnOf = function (i) { return (K.major ? FN_MAJ : FN_MIN)[i]; };
+  var fnCls = function (i) { return "f-" + fnOf(i).replace(/[()]/g, "").toLowerCase() + " " + DEGCLS[i]; };
 
   var PROGS = {
     major: [
@@ -225,7 +228,7 @@
       if (ui.active === d) cls += " on";
       el.setAttribute("class", cls);
       if (tonic) el.setAttribute("aria-pressed", "true");
-      setPill(el, c.numeral, DEGCLS[d]);
+      setPill(el, c.numeral, fnCls(d));
       hl.push({ ring: dm[d][0], pos: dm[d][1], deg: d, numeral: c.numeral, dim: c.qid === "dim", rootPc: c.rpc });
     }
     var cur = segEl("maj", K.pos); cur.classList.add("cursig");
@@ -332,7 +335,7 @@
   var ARROW = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3h7v7M13 3 5.500 10.500" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   var SPEAKER = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.500 6h2.500L8.500 3v10L5 10H2.500z" fill="currentColor"/><path d="M11 5.200a4 4 0 0 1 0 5.600M12.900 3.400a6.500 6.500 0 0 1 0 9.200" fill="none" stroke="currentColor" stroke-width="1.400" stroke-linecap="round"/></svg>';
   var STOPI = '<svg viewBox="0 0 16 16" aria-hidden="true"><rect x="3.500" y="3.500" width="9" height="9" rx="1.500" fill="currentColor"/></svg>';
-  var degBadge = function (deg) { return '<span class="deg ' + degClass(deg) + '">' + esc(deg) + "</span>"; };
+  var degBadge = function (deg) { return '<span class="deg k' + String(deg).replace(/[^1-7]/g, "") + '">' + esc(deg) + "</span>"; };
   var lib = function (path) { return "../library/#/" + path; };
 
   // The key signature on a treble staff: sharps and flats in the standard places.
@@ -374,7 +377,7 @@
     return '<section class="card" aria-label="Chords"><div class="card-head"><h2>Chords</h2>' +
       '<div class="seg-c" role="radiogroup" aria-label="Triads or sevenths"><button type="button" role="radio" data-sev="0" aria-checked="' + !st.sev + '">Triads</button><button type="button" role="radio" data-sev="1" aria-checked="' + st.sev + '">7ths</button></div></div>' +
       '<div class="tiles" id="tiles">' + cs.map(function (c, i) {
-        return '<div class="ct ' + DEGCLS[c.deg] + '" data-deg="' + i + '"><button class="ct-main" type="button" data-chord="' + i + '" aria-label="Play ' + esc(c.name) + '"><span class="ct-n">' + esc(c.numeral) + '</span><span class="ct-c">' + esc(c.name) + '</span><span class="ct-s">' + c.notes.map(function (n, k) { return '<span class="nt ' + c.ncls[k] + '">' + esc(n) + "</span>"; }).join(" ") + "</span></button>" +
+        return '<div class="ct ' + fnCls(c.deg) + '" data-deg="' + i + '"><button class="ct-main" type="button" data-chord="' + i + '" aria-label="Play ' + esc(c.name) + '"><span class="ct-n">' + esc(c.numeral) + "<small>" + esc(fnOf(c.deg)) + '</small></span><span class="ct-c">' + esc(c.name) + '</span><span class="ct-s">' + c.notes.map(function (n, k) { return '<span class="nt">' + esc(n) + "</span>"; }).join(" ") + "</span></button>" +
           '<a class="ct-lib" href="' + lib("chord/" + c.rpc + "/" + c.qid) + '" aria-label="' + esc(c.name) + ' in Library">' + ARROW + "</a></div>";
       }).join("") + "</div></section>";
   }
@@ -428,7 +431,7 @@
     var playing = !ui.prog.done;
     el.hidden = false;
     el.innerHTML = '<div class="steps" id="steps">' + ui.prog.chords.map(function (c, i) {
-      return '<div class="step" data-i="' + i + '"><b>' + esc(c.name) + "</b><small>" + esc(c.numeral) + "</small></div>";
+      return '<div class="step ' + fnCls(c.deg) + '" data-i="' + i + '"><b>' + esc(c.name) + "</b><small>" + esc(c.numeral) + "</small></div>";
     }).join("") + "</div>" +
       (playing ? '<div><button class="play stop" type="button" data-act="stop">' + STOPI + "<span>Stop</span></button></div>" : "");
   }

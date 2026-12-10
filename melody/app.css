@@ -1,5 +1,5 @@
 /* Melody: light or dark with the rest of Music (theme from shared/settings.js), one blue accent.
-   Degree colours are Library's: root orange, 3rd blue, 5th bluish green, 7th pink (Okabe-Ito); everything else neutral. */
+   Note colours come from ../shared/colors.css: chord tones (--ct-*) or key degrees (--kd-*), switched on the Neck card. */
 @font-face{font-family:"Big Shoulders Display";font-style:normal;font-weight:100 900;font-display:swap;src:url(../fonts/big-shoulders-display.woff2) format("woff2")}
 :root{
   --bg:#F2F3F6; --glow:rgb(255 255 255 / .9);
@@ -7,7 +7,7 @@
   --hl:20 23 31; --hair:0 0 0 1px rgb(20 24 44 / .07), 0 1px 2px rgb(22 26 52 / .05);
   --text:#14171F; --text2:#5F6675; --text3:#8A91A0;
   --accent:#2C7BD6; --on-accent:#FFFFFF; --focus:#2C7BD6; --bad:#B3261E; --opt-bg:#FFFFFF;
-  --d-r:#C46A00; --d-3:#0072B2; --d-5:#00805D; --d-7:#B5528A; --d-n:#6E7584;
+  --d-r:var(--ct-r); --d-3:var(--ct-3); --d-5:var(--ct-5); --d-7:var(--ct-7); --d-n:var(--ct-n);
   --r:1.25rem; --r-md:.875rem;
   --display:"Big Shoulders Display","Arial Narrow","Helvetica Neue",system-ui,sans-serif;
   --font:-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,Roboto,"Segoe UI",sans-serif;
@@ -23,7 +23,6 @@
     --hl:255 255 255; --hair:inset 0 0 0 1px rgb(255 255 255 / .07);
     --text:#ECEEF4; --text2:#A3A8BD; --text3:#6E748A;
     --accent:#5AA2EC; --on-accent:#0D0E12; --focus:#9CC8F5; --bad:#FF7070; --opt-bg:#1B1E2B;
-    --d-r:#E69F00; --d-3:#56B4E9; --d-5:#19B087; --d-7:#D98DB8; --d-n:#A3A8BD;
     color-scheme:dark;
   }
 }
@@ -33,7 +32,6 @@
   --hl:255 255 255; --hair:inset 0 0 0 1px rgb(255 255 255 / .07);
   --text:#ECEEF4; --text2:#A3A8BD; --text3:#6E748A;
   --accent:#5AA2EC; --on-accent:#0D0E12; --focus:#9CC8F5; --bad:#FF7070; --opt-bg:#1B1E2B;
-  --d-r:#E69F00; --d-3:#56B4E9; --d-5:#19B087; --d-7:#D98DB8; --d-n:#A3A8BD;
   color-scheme:dark;
 }
 @media (prefers-reduced-motion: no-preference){ @view-transition{navigation:auto} }
@@ -111,12 +109,14 @@ input[type=range]::-moz-range-thumb{width:1.625rem;height:1.625rem;border:0;bord
 .notes{display:flex;flex-wrap:wrap;gap:.4rem;min-height:2.75rem;align-content:flex-start}
 .nchip{--s:1;min-width:calc(1.9rem + var(--s) * 1.2rem);height:2.75rem;padding:0 .3rem;border-radius:.875rem;background:var(--raise);display:inline-flex;align-items:center;justify-content:center;font-size:.9375rem;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap;transition:background-color .12s var(--ease),color .12s var(--ease),transform .12s var(--ease)}
 .nchip .dot{width:.5rem;height:.5rem;border-radius:50%;background:var(--text3)}
-.nchip.d-r{--dc:var(--d-r)} .nchip.d-3{--dc:var(--d-3)} .nchip.d-5{--dc:var(--d-5)} .nchip.d-7{--dc:var(--d-7)} .nchip.d-n{--dc:var(--d-n)}
-.shown .nchip{color:var(--dc)}
-.shown .nchip:not(.d-n){background:color-mix(in srgb, var(--dc) 16%, var(--raise))}
-.shown .nchip.alt:not(.d-n){box-shadow:inset 0 0 0 2px var(--dc);background:var(--raise)}
-.nchip.on,.shown .nchip.on{background:var(--accent);color:var(--on-accent);transform:scale(1.07);box-shadow:none}
-.nchip.on .dot{background:var(--on-accent)}
+.nchip.d-r,.neck .cell.d-r{--dc:var(--ct-r);--dt:var(--ct-r-text)} .nchip.d-3,.neck .cell.d-3{--dc:var(--ct-3);--dt:var(--ct-3-text)} .nchip.d-5,.neck .cell.d-5{--dc:var(--ct-5);--dt:var(--ct-5-text)} .nchip.d-7,.neck .cell.d-7{--dc:var(--ct-7);--dt:var(--ct-7-text)} .nchip.d-n,.neck .cell.d-n{--dc:var(--ct-n);--dt:var(--ct-n-text)}
+.nchip.k1,.neck .cell.k1{--dc:var(--kd-1);--dt:var(--kd-1-text)} .nchip.k2,.neck .cell.k2{--dc:var(--kd-2);--dt:var(--kd-2-text)} .nchip.k3,.neck .cell.k3{--dc:var(--kd-3);--dt:var(--kd-3-text)} .nchip.k4,.neck .cell.k4{--dc:var(--kd-4);--dt:var(--kd-4-text)}
+.nchip.k5,.neck .cell.k5{--dc:var(--kd-5);--dt:var(--kd-5-text)} .nchip.k6,.neck .cell.k6{--dc:var(--kd-6);--dt:var(--kd-6-text)} .nchip.k7,.neck .cell.k7{--dc:var(--kd-7);--dt:var(--kd-7-text)}
+.shown .nchip:not(.d-n){background:var(--dc);color:var(--dt)}
+.shown .nchip.d-n{color:var(--text)}
+.shown .nchip.alt:not(.d-n){box-shadow:inset 0 0 0 2px var(--dc);background:var(--raise);color:var(--text)}
+.nchip.on,.shown .nchip.on{transform:scale(1.07);box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--text)}
+.nchip.on .dot{background:var(--text)}
 .nempty{align-self:center;color:var(--text3);font-size:.9375rem}
 .ctl{display:flex;gap:.5rem}
 .ctl .big{flex:1.5}
@@ -145,10 +145,8 @@ input[type=range]::-moz-range-thumb{width:1.625rem;height:1.625rem;border:0;bord
 .neck .cell circle{fill:var(--bg);stroke:var(--dc);stroke-width:2.5}
 .neck .cell.fill circle{fill:var(--dc)}
 .neck .cell text{fill:var(--text);font-size:12px;font-weight:700}
-.neck .cell.fill text{fill:var(--on-accent)}
-.neck .cell.d-r{--dc:var(--d-r)} .neck .cell.d-3{--dc:var(--d-3)} .neck .cell.d-5{--dc:var(--d-5)} .neck .cell.d-7{--dc:var(--d-7)} .neck .cell.d-n{--dc:var(--d-n)}
-.neck .cell.on circle{stroke:var(--accent);stroke-width:4}
-.neck .cell.on{filter:drop-shadow(0 0 4px var(--accent))}
+.neck .cell.fill text{fill:var(--dt)}
+.neck .cell.on circle{stroke:var(--text);stroke-width:4}
 .oct{display:flex;align-items:center;gap:.5rem}
 .oct .chip{flex:1}
 .oct .pill{flex:none}
@@ -178,7 +176,7 @@ input[type=range]::-moz-range-thumb{width:1.625rem;height:1.625rem;border:0;bord
 
 /* chords, yours, breakdown */
 .over{margin-top:-.5rem;color:var(--text2);font-size:.875rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.nchip.sel{box-shadow:0 0 0 2px var(--accent)}
+.nchip.sel{box-shadow:0 0 0 2px var(--text)}
 .ed{display:flex;flex-wrap:wrap;gap:.4rem}
 .txt{width:100%;min-height:3.5rem;resize:vertical;padding:.7rem .9rem;border:0;border-radius:var(--r-md);background:var(--well);box-shadow:var(--hair);color:var(--text);font:inherit;font-size:1rem;line-height:1.4}
 .txt::placeholder{color:var(--text3)}
@@ -196,11 +194,12 @@ input[type=range]::-moz-range-thumb{width:1.625rem;height:1.625rem;border:0;bord
 .summ{display:grid;gap:.4rem}
 .sl{display:grid;grid-template-columns:5.5rem minmax(0, 1fr);gap:.5rem;font-size:.9375rem;align-items:baseline}
 .arows{display:grid}
-.arow{display:flex;gap:.6rem;padding:.5rem 0 .5rem .6rem;border-left:3px solid var(--d-n);margin-top:.35rem;background:linear-gradient(90deg, color-mix(in srgb, var(--rc, var(--d-n)) 8%, transparent), transparent 60%);border-radius:.25rem}
-.arow[data-role="ct"]{--rc:var(--d-5);border-left-color:var(--d-5)}
-.arow[data-role="tension"]{--rc:var(--d-r);border-left-color:var(--d-r)}
-.arow[data-role="nct"]{--rc:var(--d-7);border-left-color:var(--d-7)}
-.arow[data-role="out"]{--rc:var(--bad);border-left-color:var(--bad)}
+/* role marks are ink, never hues: chord tone solid · tension double · non-chord tone dashed · out/flagged --bad */
+.arow{--rc:var(--text2);display:flex;gap:.6rem;padding:.5rem 0 .5rem .6rem;border-left:3px solid var(--text3);margin-top:.35rem;background:linear-gradient(90deg, rgb(var(--hl) / .05), transparent 60%);border-radius:.25rem}
+.arow[data-role="ct"]{--rc:var(--text);border-left:4px solid var(--text)}
+.arow[data-role="tension"]{--rc:var(--text);border-left:5px double var(--text)}
+.arow[data-role="nct"]{--rc:var(--text);border-left:3px dashed var(--text)}
+.arow[data-role="out"]{--rc:var(--bad);border-left:4px solid var(--bad)}
 .an{flex:none;width:1.5rem;color:var(--text3);font-weight:700;font-variant-numeric:tabular-nums;text-align:right}
 .ab{min-width:0;display:grid;gap:.1rem}
 .l1{display:flex;align-items:baseline;gap:.5rem;flex-wrap:wrap}
@@ -215,12 +214,11 @@ input[type=range]::-moz-range-thumb{width:1.625rem;height:1.625rem;border:0;bord
 @media (max-width:26rem){ .brand{font-size:1.5rem} }
 .col{display:grid;gap:.25rem;align-content:start;justify-items:stretch}
 .hcell{display:flex;gap:.2rem;justify-content:stretch;min-height:2.25rem}
-.nchip.h{flex:1 1 auto;min-width:1.7rem;height:2.25rem;padding:0 .2rem;border-radius:.7rem;font-size:.8125rem;background:color-mix(in srgb, var(--accent) 12%, var(--raise))}
-.shown .nchip.h:not(.d-n){background:color-mix(in srgb, var(--dc) 16%, var(--raise))}
+.nchip.h{flex:1 1 auto;min-width:1.7rem;height:2.25rem;padding:0 .2rem;border-radius:.7rem;font-size:.8125rem;background:var(--raise)}
 .nchip.h .dot{width:.4rem;height:.4rem}
 .hcell .rest{flex:1}
 .hnote{color:var(--text2);font-size:.875rem;line-height:1.4}
-.hnote.warn{color:var(--d-r);font-weight:600}
+.hnote.warn{color:var(--bad);font-weight:600}
 .hh{font-family:var(--display);font-size:1.125rem;font-weight:700;letter-spacing:.03em;color:var(--text2);margin-top:.25rem}
 .lt{display:grid;gap:.5rem}
 .lt + .lt{padding-top:.25rem;box-shadow:inset 0 1px 0 rgb(var(--hl) / .06)}
@@ -240,35 +238,51 @@ input[type=range]::-moz-range-thumb{width:1.625rem;height:1.625rem;border:0;bord
 
 /* target */
 .nchip{position:relative}
-.shown .nchip.tg{box-shadow:0 0 0 2px var(--accent)}
-.shown .nchip.tg::after{content:"";position:absolute;top:.25rem;right:.3rem;width:.4rem;height:.4rem;border-radius:50%;background:var(--accent)}
-.shown .nchip.tg.on::after{background:var(--on-accent)}
+.shown .nchip.tg{box-shadow:0 0 0 2px var(--text)}
+.shown .nchip.tg::after{content:"";position:absolute;top:.25rem;right:.3rem;width:.4rem;height:.4rem;border-radius:50%;background:var(--text)}
 .tgl > span{display:contents}
 #s-tsel{align-items:center}
 #s-tsel:empty{display:none}
-.shown .nchip.tg.on{box-shadow:none}
+.shown .nchip.tg.on{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--text)}
 
 /* Melody | Progressions */
 .modes{padding-top:.25rem}
 .modes .seg{max-width:22rem;margin:0 auto}
 
-/* Progressions: one tile per chord — numeral, function (T, PD, D, SD), chord name, why it's outside the key */
-.ptiles{display:grid;grid-template-columns:repeat(4, minmax(0, 1fr));gap:.4rem}
-.ptile{min-width:0;padding:.55rem .25rem .5rem;border-radius:var(--r-md);background:var(--raise);display:grid;justify-items:center;gap:.2rem;text-align:center;transition:transform .12s var(--ease),background-color .12s var(--ease),box-shadow .12s var(--ease)}
+/* Progressions: three lanes (T, PD, D), the chords left to right, each in its job's lane (SD sits in D).
+   A tile is filled with its job's colour; SD is dashed in the colour of the job it points at; no job = grey outline.
+   Playing and tapped tiles get an ink ring, never the accent. Classic key colours: neutral tiles with ink-shape chips. */
+.lanebox{overflow-x:auto;border-radius:var(--r-md);scrollbar-width:thin}
+.lanes{display:grid;grid-template-columns:1.6rem repeat(var(--n), minmax(3.6rem, 1fr));grid-auto-rows:minmax(2.75rem, auto);gap:.3rem .25rem;min-width:min-content;padding:.3rem .3rem .3rem 0;position:relative}
+.lband{grid-column:1 / -1;border-radius:var(--r-md);display:flex;align-items:flex-start;padding:.35rem 0 0 .45rem;background:var(--soft);color:var(--ink)}
+.lb-T{--soft:var(--fn-t-soft);--ink:var(--fn-t-ink)} .lb-PD{--soft:var(--fn-pd-soft);--ink:var(--fn-pd-ink)} .lb-D{--soft:var(--fn-d-soft);--ink:var(--fn-d-ink)}
+.llab{position:sticky;left:.45rem;font-size:.6875rem;font-weight:800;letter-spacing:.04em}
+.ptile{--tc:var(--fn-out);--tx:var(--text);min-width:0;align-self:center;margin:.2rem 0;padding:.4rem .15rem .35rem;border-radius:.7rem;border:2px solid transparent;background:var(--tc);color:var(--tx);display:grid;justify-items:center;gap:.1rem;text-align:center;position:relative;z-index:1;transition:transform .12s var(--ease),box-shadow .12s var(--ease)}
 .ptile:active{transform:scale(.96)}
-/* Function marks are shapes in ink, never hues, so they can't be mistaken for the degree colours:
-   T filled · PD tinted · D outlined · SD dashed outline. Same marks as Barline's Theory tab. */
-.pfn,.pshape b{display:inline-block;padding:0 .35rem;border-radius:.375rem;border:1.5px solid transparent;color:var(--text);font-weight:800}
-.fn-T .pfn,.pshape b.fn-T{background:var(--text);color:var(--bg)}
-.fn-PD .pfn,.pshape b.fn-PD{background:color-mix(in srgb, var(--text) 16%, transparent)}
-.fn-D .pfn,.pshape b.fn-D{border-color:var(--text)}
-.fn-SD .pfn,.pshape b.fn-SD{border-style:dashed;border-color:var(--text)}
-.ptile.on{background:color-mix(in srgb, var(--accent) 22%, var(--raise));box-shadow:inset 0 0 0 2px var(--accent);transform:scale(1.04)}
-.prn{font-family:var(--display);font-size:1.5rem;font-weight:800;line-height:1.05;letter-spacing:.01em;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}
-.ptile.long .prn{font-size:1.15rem;line-height:1.35}
-.pfn{font-size:.75rem;letter-spacing:.03em;white-space:nowrap}
-.psym{font-size:.9375rem;font-weight:700;color:var(--text);white-space:nowrap;min-height:1.3em}
-.ptag{font-size:.6875rem;font-weight:600;color:var(--text2);white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.ptile.fn-T{--tc:var(--fn-t);--tx:var(--fn-t-text)} .ptile.fn-PD{--tc:var(--fn-pd);--tx:var(--fn-pd-text)} .ptile.fn-D{--tc:var(--fn-d);--tx:var(--fn-d-text)}
+.ptile.fn-SD,.ptile.fn-out{background:var(--bg);color:var(--text);border-color:var(--tc)}
+.ptile.fn-SD{border-style:dashed}
+.ptile.fn-SD.to-T{--tc:var(--fn-t)} .ptile.fn-SD.to-PD{--tc:var(--fn-pd)} .ptile.fn-SD.to-D{--tc:var(--fn-d)}
+.ptile.on{transform:scale(1.07);box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--text);z-index:2}
+.pfn,.pshape b{display:inline-block;font-weight:800}
+.pshape b{padding:0 .35rem;border-radius:.375rem;border:1.5px solid transparent;background:var(--tc);color:var(--tx);--tc:var(--fn-out);--tx:var(--text)}
+.pshape b.fn-T{--tc:var(--fn-t);--tx:var(--fn-t-text)} .pshape b.fn-PD{--tc:var(--fn-pd);--tx:var(--fn-pd-text)} .pshape b.fn-D{--tc:var(--fn-d);--tx:var(--fn-d-text)}
+.pshape b.fn-SD,.pshape b.fn-out{background:transparent;color:var(--text);border-color:var(--tc)}
+.pshape b.fn-SD{border-style:dashed}
+.pshape b.fn-SD.to-T{--tc:var(--fn-t)} .pshape b.fn-SD.to-PD{--tc:var(--fn-pd)} .pshape b.fn-SD.to-D{--tc:var(--fn-d)}
+/* Classic: the previous neutral tiles, functions as ink shapes (T filled, PD tinted, D outlined, SD dashed) */
+:root[data-keycolours="classic"] .ptile,:root[data-keycolours="classic"] .ptile.fn-SD,:root[data-keycolours="classic"] .ptile.fn-out{background:var(--raise);color:var(--text);border-color:transparent}
+:root[data-keycolours="classic"] .pfn,:root[data-keycolours="classic"] .pshape b{padding:0 .35rem;border-radius:.375rem;border:1.5px solid transparent;background:transparent;color:var(--text)}
+:root[data-keycolours="classic"] .fn-T .pfn,:root[data-keycolours="classic"] .pshape b.fn-T,:root[data-keycolours="classic"] .ptile.fn-T .pfn{background:var(--text);color:var(--bg)}
+:root[data-keycolours="classic"] .ptile.fn-PD .pfn,:root[data-keycolours="classic"] .pshape b.fn-PD{background:color-mix(in srgb, var(--text) 16%, transparent)}
+:root[data-keycolours="classic"] .ptile.fn-D .pfn,:root[data-keycolours="classic"] .pshape b.fn-D{border-color:var(--text)}
+:root[data-keycolours="classic"] .ptile.fn-SD .pfn,:root[data-keycolours="classic"] .pshape b.fn-SD{border-style:dashed;border-color:var(--text)}
+:root[data-keycolours="classic"] .pshape b.fn-out{border-color:var(--text3)}
+.prn{font-family:var(--display);font-size:1.3rem;font-weight:800;line-height:1.05;letter-spacing:.01em;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+.ptile.long .prn{font-size:1.05rem;line-height:1.35}
+.pfn{font-size:.625rem;letter-spacing:.02em;white-space:nowrap}
+.psym{font-size:.8125rem;font-weight:700;color:inherit;white-space:nowrap;min-height:1.3em}
+.ptag{font-size:.625rem;font-weight:600;opacity:.85;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}
 .prate{display:grid;grid-template-columns:repeat(3, 1fr);gap:.4rem}
 .prate .chip{width:100%}
 .prate .chip{font-weight:700}

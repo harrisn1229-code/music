@@ -1,14 +1,16 @@
-/* Circle of Fifths: tokens, top bar, cards and degree colours follow Library. */
+/* Circle of Fifths: tokens, top bar and cards follow Library; colours come from ../shared/colors.css.
+   Scale degrees are key degrees (--kd-*); the chords of the key are coloured by their job (--fn-*),
+   and in Classic by the degree their root is on (the .d-* classes). */
 :root{
   --bg:#F2F3F6; --surface:#FFFFFF; --surface-2:#F0F1F5; --surface-3:#E3E6EE;
   --text:#14171F; --muted:#5F6675; --line:#E3E6EC;
   --sel:#14171F; --on-sel:#FFFFFF; --focus:#9F2D3F;
-  --d-r:#E69F00; --d-r-text:#1F1305;
-  --d-3:#0072B2; --d-3-text:#FFFFFF;
-  --d-5:#009E73; --d-5-text:#04140E; --ct-5:#009E73;
-  --d-7:#CC79A7; --d-7-text:#2A0A1C;
-  --tx-r:#B86200; --tx-3:#0072B2; --tx-5:#00805D; --tx-7:#B04F86;
-  --d-nk:#BAC1D1; --dot-edge:rgb(20 24 40 / .22);
+  --dot-edge:rgb(20 24 40 / .22);
+  --d-r:var(--ct-r); --d-r-text:var(--ct-r-text);
+  --d-3:var(--ct-3); --d-3-text:var(--ct-3-text);
+  --d-5:var(--ct-5); --d-5-text:var(--ct-5-text);
+  --d-7:var(--ct-7); --d-7-text:var(--ct-7-text);
+  --d-nk:var(--ct-n);
   --mark:#FFFFFF; --mark-edge:#14161B;
   --key-w:#FFFFFF; --key-b:#1E2128; --key-edge:#B7BECB; --fretline:#9AA2B1;
   --sh:0 0 0 1px rgb(20 24 44 / .07), 0 1px 2px rgb(22 26 52 / .05);
@@ -23,11 +25,7 @@
     --bg:#0D0E12; --surface:#181A20; --surface-2:#21242C; --surface-3:#2E323D;
     --text:#ECEEF4; --muted:#9BA1B0; --line:#292D38;
     --sel:#ECEEF4; --on-sel:#14171F; --focus:#F08A9B;
-    --d-r:#E69F00; --d-r-text:#1F1305;
-    --d-3:#56B4E9; --d-3-text:#0A1A26;
-    --d-5:#19B087; --d-5-text:#04140E; --ct-5:#19B087;
-    --d-7:#D98DB8; --d-7-text:#2A0A1C; --tx-r:#E69F00; --tx-3:#56B4E9; --tx-5:#19B087; --tx-7:#D98DB8;
-    --d-nk:#78829A; --dot-edge:rgb(0 0 0 / .4);
+    --dot-edge:rgb(0 0 0 / .4);
     --mark:#FFFFFF; --mark-edge:#0B0C0F;
     --key-w:#D8DCE4; --key-b:#0B0C0F; --key-edge:#5B6271; --fretline:#4E5666;
     --sh:0 0 0 1px rgb(255 255 255 / .06);
@@ -38,11 +36,7 @@
   --bg:#0D0E12; --surface:#181A20; --surface-2:#21242C; --surface-3:#2E323D;
   --text:#ECEEF4; --muted:#9BA1B0; --line:#292D38;
   --sel:#ECEEF4; --on-sel:#14171F; --focus:#F08A9B;
-  --d-r:#E69F00; --d-r-text:#1F1305;
-  --d-3:#56B4E9; --d-3-text:#0A1A26;
-  --d-5:#19B087; --d-5-text:#04140E; --ct-5:#19B087;
-  --d-7:#D98DB8; --d-7-text:#2A0A1C; --tx-r:#E69F00; --tx-3:#56B4E9; --tx-5:#19B087; --tx-7:#D98DB8;
-  --d-nk:#78829A; --dot-edge:rgb(0 0 0 / .4);
+  --dot-edge:rgb(0 0 0 / .4);
   --mark:#FFFFFF; --mark-edge:#0B0C0F;
   --key-w:#D8DCE4; --key-b:#0B0C0F; --key-edge:#5B6271; --fretline:#4E5666;
   --sh:0 0 0 1px rgb(255 255 255 / .06);
@@ -104,7 +98,7 @@ main{padding-top:.25rem;padding-bottom:calc(2.5rem + env(safe-area-inset-bottom,
 .seg.dia .w{fill:var(--surface-3)}
 .seg.vii .w{fill:var(--surface);stroke:var(--muted);stroke-dasharray:4 3;stroke-width:1.5}
 .seg.sel .w{fill:var(--sel)}
-.seg.on .w{fill:var(--d-r)}
+.seg.on .w{fill:var(--text)}
 .seg:active .w{filter:brightness(.94)}
 .seg:focus-visible .w{stroke:var(--focus);stroke-width:3}
 .seg text{font-family:var(--ui);text-anchor:middle;dominant-baseline:central;pointer-events:none;fill:var(--text)}
@@ -114,7 +108,7 @@ main{padding-top:.25rem;padding-bottom:calc(2.5rem + env(safe-area-inset-bottom,
 .seg.min .nm{font-size:15px;font-weight:700}
 .seg.min .nm.s{font-size:14px}
 .seg.sel .nm{fill:var(--on-sel)}
-.seg.on .nm{fill:var(--d-r-text)}
+.seg.on .nm{fill:var(--bg)}
 .seg.vii .nm{fill:var(--muted)}
 .seg .wb{fill:var(--surface-2);stroke:var(--bg);stroke-width:2}
 .seg .bt{font-size:13px;font-weight:700;fill:var(--muted)}
@@ -123,17 +117,23 @@ main{padding-top:.25rem;padding-bottom:calc(2.5rem + env(safe-area-inset-bottom,
 .pill rect{fill:var(--dc);stroke:var(--db, transparent);stroke-width:1.5}
 .pill text{font-size:13px;font-weight:800;fill:var(--dt)}
 .seg.vii .pill{opacity:.8}
-.seg.on .pill rect{stroke:var(--d-r-text)}
+.seg.on .pill rect{stroke:var(--bg)}
 .hub{fill:var(--surface);stroke:var(--bg);stroke-width:2}
 .hub-n{font-family:var(--ui);font-size:30px;font-weight:800;fill:var(--text);text-anchor:middle;dominant-baseline:central;letter-spacing:-.02em}
 .hub-m{font-family:var(--ui);font-size:14px;font-weight:700;fill:var(--muted);text-anchor:middle;dominant-baseline:central}
 
-/* degree colours: root orange, 3rd blue, 5th green, 7th pink (Okabe-Ito hues), other tones outlined (as Library) */
+/* chords of the key: coloured by their job (T PD D), in Classic by the degree their root is on */
 .d-r{--dc:var(--d-r);--dt:var(--d-r-text)}
 .d-3{--dc:var(--d-3);--dt:var(--d-3-text)}
 .d-5{--dc:var(--d-5);--dt:var(--d-5-text)}
 .d-7{--dc:var(--d-7);--dt:var(--d-7-text)}
 .d-n{--dc:transparent;--dt:var(--text);--db:var(--text)}
+:root:not([data-keycolours="classic"]) .f-t{--dc:var(--fn-t);--dt:var(--fn-t-text);--db:transparent}
+:root:not([data-keycolours="classic"]) .f-pd{--dc:var(--fn-pd);--dt:var(--fn-pd-text);--db:transparent}
+:root:not([data-keycolours="classic"]) .f-d{--dc:var(--fn-d);--dt:var(--fn-d-text);--db:transparent}
+/* scale degrees: key degrees, 1-7 */
+.k1{--dc:var(--kd-1);--dt:var(--kd-1-text)} .k2{--dc:var(--kd-2);--dt:var(--kd-2-text)} .k3{--dc:var(--kd-3);--dt:var(--kd-3-text)}
+.k4{--dc:var(--kd-4);--dt:var(--kd-4-text)} .k5{--dc:var(--kd-5);--dt:var(--kd-5-text)} .k6{--dc:var(--kd-6);--dt:var(--kd-6-text)} .k7{--dc:var(--kd-7);--dt:var(--kd-7-text)}
 .deg{display:inline-grid;place-items:center;min-width:1.7rem;height:1.45rem;padding:0 .35rem;border-radius:999px;font-size:.8125rem;font-weight:800;line-height:1;background:var(--dc);color:var(--dt);border:1.5px solid var(--db, transparent)}
 
 /* ---------- cards ---------- */
@@ -167,7 +167,7 @@ main{padding-top:.25rem;padding-bottom:calc(2.5rem + env(safe-area-inset-bottom,
 .note{display:grid;justify-items:center;gap:.35rem}
 .note b{font-size:clamp(1.1875rem, 1rem + 1vw, 1.5rem);font-weight:800;line-height:1.1}
 .note .deg{min-width:1.45rem;padding:0 .2rem;font-size:.8125rem}
-.note.on b{color:var(--d-r)}
+.note.on b{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}
 
 .tiles{display:grid;grid-template-columns:repeat(3, minmax(0, 1fr));gap:.5rem}
 @media (min-width:30rem){ .tiles{grid-template-columns:repeat(4, minmax(0, 1fr))} }
@@ -175,17 +175,19 @@ main{padding-top:.25rem;padding-bottom:calc(2.5rem + env(safe-area-inset-bottom,
 .ct-main{display:grid;gap:.1rem;justify-items:start;align-content:start;width:100%;min-height:6.25rem;padding:.6rem .6rem .5rem;border-radius:var(--r-md);text-align:left}
 .ct-main:active{transform:scale(.97)}
 .ct-n{font-size:.9375rem;font-weight:800}
+.ct-n small{font-size:.75rem;font-weight:800;margin-left:.3rem;opacity:.85}
+:root[data-keycolours="classic"] .ct-n small{display:none}
 .ct-c{font-size:1.1875rem;font-weight:800;letter-spacing:-.01em;line-height:1.15}
 .ct-s{font-size:.8125rem;font-weight:700;line-height:1.25}
 .ct-lib{position:absolute;top:.1rem;right:.1rem;width:2.25rem;height:2.25rem;border-radius:50%;display:grid;place-items:center;color:inherit}
 .ct-lib::after{content:"";position:absolute;inset:-.25rem}
 .ct-lib svg{width:.9rem;height:.9rem}
 .ct.on{outline:3px solid var(--text);outline-offset:2px}
-.ct.d-5{--dc:var(--ct-5)}
 .ct-s .nt{font-weight:800;color:inherit}
 
 .chips{display:flex;flex-wrap:wrap;gap:.4rem}
 .chips .chip{background:var(--surface-2);box-shadow:none;height:2.75rem}
+.chips .chip[aria-pressed="true"]{background:var(--sel);color:var(--on-sel)}
 .chips .chip small{font-size:.8125rem;font-weight:700;color:var(--muted)}
 .chips .chip[aria-pressed="true"] small{color:inherit;opacity:.75}
 a.chip{text-decoration:none}
@@ -194,6 +196,7 @@ a.chip{text-decoration:none}
 .step{display:grid;gap:.05rem;justify-items:center;min-width:3.4rem;padding:.4rem .6rem;border-radius:.75rem;background:var(--surface-2)}
 .step b{font-size:1.0625rem;font-weight:800;line-height:1.2}
 .step small{font-size:.8125rem;font-weight:700;color:var(--muted)}
-.step.on{background:var(--d-r);color:var(--d-r-text)}
-.step.on small{color:var(--d-r-text)}
+:root:not([data-keycolours="classic"]) .step{box-shadow:inset 0 -3px 0 var(--dc, transparent)}
+.step.on{background:var(--sel);color:var(--on-sel);box-shadow:none !important}
+.step.on small{color:var(--on-sel)}
 .label{font-size:.8125rem;font-weight:700;color:var(--muted)}

@@ -1,0 +1,96 @@
+/* Music's note colours: one palette for every tool. Load with
+   <link rel="stylesheet" href="../shared/colors.css"> before the tool's own stylesheet.
+
+   The rule: chords are coloured by their job, single notes by their degree.
+
+   Two systems, never mixed in one view:
+   - Chord tones (--ct-*): a note's place in ITS chord (root, 3rd, 5th, 7th). For shapes on an
+     instrument (chords, arpeggios, scale and mode shapes, voicings), so a shape keeps its colours
+     wherever it moves. Always labelled R 3 5 ♭7.
+   - Key degrees (--kd-1 … --kd-7): a note's place in the KEY, coloured by the job of its family:
+     T (1 3 6) orange, PD (4 2) violet, D (5 7) green; the anchor of each family (1, 4, 5) is the
+     strongest shade. Flat and sharp degrees take their number's colour (♭3 = 3, ♯4 = 4, ♭7 = 7).
+     Always labelled 1–7 with the accidental.
+   - Functions (--fn-*): a CHORD's job in the key, from the analysis, not from its root note:
+     T, (T) orange; PD violet; D, (D) green; SD = a dashed outline in the colour of its target's job.
+     --fn-*-soft is the tint for a function's lane or band, --fn-*-ink the text on that tint.
+
+   Key colours setting (shared/settings.js, Settings on the home screen): "function" (default)
+   or "classic" = data-keycolours="classic" on <html>, which puts back the old key colours
+   (1 orange, 3 blue, 5 green, 7 pink, 2 4 6 greys) and draws functions in ink.
+   Chord-tone colours are the same in both. */
+
+:root {
+  /* chord tones */
+  --ct-r: #C46A00; --ct-r-text: #FFFFFF;
+  --ct-3: #0072B2; --ct-3-text: #FFFFFF;
+  --ct-5: #00805D; --ct-5-text: #FFFFFF;
+  --ct-7: #B5528A; --ct-7-text: #FFFFFF;
+  --ct-n: #BAC1D1; --ct-n-text: #14171F;   /* other notes (2nds, 4ths, 6ths, tensions) */
+  /* key degrees, by function family */
+  --kd-1: #C46A00; --kd-1-text: #FFFFFF;
+  --kd-3: #E8923A; --kd-3-text: #3D1F00;
+  --kd-6: #F8D3A8; --kd-6-text: #4A2500;
+  --kd-4: #6A4BC4; --kd-4-text: #FFFFFF;
+  --kd-2: #CBBEF3; --kd-2-text: #2E1F66;
+  --kd-5: #00805D; --kd-5-text: #FFFFFF;
+  --kd-7: #86D6B8; --kd-7-text: #053B2A;
+  /* chord functions */
+  --fn-t: #C46A00;  --fn-t-text: #FFFFFF;  --fn-t-soft: #FBEAD8;  --fn-t-ink: #8A4A00;
+  --fn-pd: #6A4BC4; --fn-pd-text: #FFFFFF; --fn-pd-soft: #EDE8FB; --fn-pd-ink: #4B33A0;
+  --fn-d: #00805D;  --fn-d-text: #FFFFFF;  --fn-d-soft: #D8F0E7;  --fn-d-ink: #005A41;
+  --fn-out: #8A91A0;   /* a chord with no job in the key (colour, chromatic) */
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ct-r: #E69F00; --ct-r-text: #1F1305;
+    --ct-3: #56B4E9; --ct-3-text: #0A1A26;
+    --ct-5: #19B087; --ct-5-text: #04140E;
+    --ct-7: #D98DB8; --ct-7-text: #2A0A1C;
+    --ct-n: #78829A; --ct-n-text: #0D0E12;
+    --kd-1: #E69F00; --kd-1-text: #1F1305;
+    --kd-3: #B86E1F; --kd-3-text: #FFF3E3;
+    --kd-6: #6E4319; --kd-6-text: #F8D3A8;
+    --kd-4: #9B83F0; --kd-4-text: #160B3A;
+    --kd-2: #4E3A96; --kd-2-text: #E2DAFF;
+    --kd-5: #19B087; --kd-5-text: #04140E;
+    --kd-7: #146B52; --kd-7-text: #C9F2E2;
+    --fn-t: #E69F00;  --fn-t-text: #1F1305;  --fn-t-soft: rgb(230 159 0 / .14);   --fn-t-ink: #F2B266;
+    --fn-pd: #9B83F0; --fn-pd-text: #160B3A; --fn-pd-soft: rgb(155 131 240 / .16); --fn-pd-ink: #C9BBFA;
+    --fn-d: #19B087;  --fn-d-text: #04140E;  --fn-d-soft: rgb(25 176 135 / .14);   --fn-d-ink: #6FD9B5;
+    --fn-out: #78829A;
+  }
+}
+:root[data-theme="dark"] {
+  --ct-r: #E69F00; --ct-r-text: #1F1305;
+  --ct-3: #56B4E9; --ct-3-text: #0A1A26;
+  --ct-5: #19B087; --ct-5-text: #04140E;
+  --ct-7: #D98DB8; --ct-7-text: #2A0A1C;
+  --ct-n: #78829A; --ct-n-text: #0D0E12;
+  --kd-1: #E69F00; --kd-1-text: #1F1305;
+  --kd-3: #B86E1F; --kd-3-text: #FFF3E3;
+  --kd-6: #6E4319; --kd-6-text: #F8D3A8;
+  --kd-4: #9B83F0; --kd-4-text: #160B3A;
+  --kd-2: #4E3A96; --kd-2-text: #E2DAFF;
+  --kd-5: #19B087; --kd-5-text: #04140E;
+  --kd-7: #146B52; --kd-7-text: #C9F2E2;
+  --fn-t: #E69F00;  --fn-t-text: #1F1305;  --fn-t-soft: rgb(230 159 0 / .14);   --fn-t-ink: #F2B266;
+  --fn-pd: #9B83F0; --fn-pd-text: #160B3A; --fn-pd-soft: rgb(155 131 240 / .16); --fn-pd-ink: #C9BBFA;
+  --fn-d: #19B087;  --fn-d-text: #04140E;  --fn-d-soft: rgb(25 176 135 / .14);   --fn-d-ink: #6FD9B5;
+  --fn-out: #78829A;
+}
+
+/* Classic key colours: degrees as before (1 3 5 7 coloured, 2 4 6 greys); functions in ink. */
+:root[data-keycolours="classic"] {
+  --kd-1: var(--ct-r); --kd-1-text: var(--ct-r-text);
+  --kd-3: var(--ct-3); --kd-3-text: var(--ct-3-text);
+  --kd-5: var(--ct-5); --kd-5-text: var(--ct-5-text);
+  --kd-7: var(--ct-7); --kd-7-text: var(--ct-7-text);
+  --kd-2: #8A91A0; --kd-2-text: #14171F;
+  --kd-4: #5F6675; --kd-4-text: #FFFFFF;
+  --kd-6: #B4B9C6; --kd-6-text: #14171F;
+  --fn-t: currentColor; --fn-pd: currentColor; --fn-d: currentColor;
+  --fn-t-text: Canvas; --fn-pd-text: Canvas; --fn-d-text: Canvas;
+  --fn-t-soft: rgb(127 127 127 / .10); --fn-pd-soft: rgb(127 127 127 / .10); --fn-d-soft: rgb(127 127 127 / .10);
+  --fn-t-ink: currentColor; --fn-pd-ink: currentColor; --fn-d-ink: currentColor;
+}

@@ -1,25 +1,26 @@
 /* Music settings: the choices that apply to the whole of Music, not one tool.
 
-   For now that is the theme (System, Light or Dark). It is kept on this device under
-   "music:settings" and applied to every tool as data-theme="light|dark" on <html>
-   (no attribute = follow the device). Each tool's stylesheet reads that attribute.
+   The theme (System, Light or Dark), applied to every tool as data-theme="light|dark" on <html>
+   (no attribute = follow the device), and the key colours ("function", the default, or
+   "classic"), applied as data-keycolours="classic" on <html> (no attribute = function colours;
+   shared/colors.css reads it). Both are kept on this device under "music:settings".
 
    Load with a plain <script src="../shared/settings.js"></script> in <head>, after the
    theme-color <meta> tags and before the stylesheet-dependent first paint, so the theme
    is in place before anything is drawn. Every tool loads it, Ear Training included.
 
-   MusicSettings.get()         the settings, {theme}
+   MusicSettings.get()         the settings, {theme, keyColours}
    MusicSettings.set(patch)    save a change and apply it
    MusicSettings.apply()       put the saved theme on this page
    MusicSettings.onChange(fn)  fn(settings) after any change, here or in another tab */
 (function () {
   "use strict";
-  var KEY = "music:settings", THEMES = ["system", "light", "dark"];
+  var KEY = "music:settings", THEMES = ["system", "light", "dark"], KEYCOLS = ["function", "classic"];
   function read(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function parse(s) { try { var v = JSON.parse(s); return v && typeof v === "object" ? v : null; } catch (e) { return null; } }
   function clean(v) {
     v = v || {};
-    return { theme: THEMES.indexOf(v.theme) >= 0 ? v.theme : "system" };
+    return { theme: THEMES.indexOf(v.theme) >= 0 ? v.theme : "system", keyColours: KEYCOLS.indexOf(v.keyColours) >= 0 ? v.keyColours : "function" };
   }
   var cache = null, listeners = [];
 
@@ -32,7 +33,7 @@
     try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) {}
     return s;
   }
-  function get() { if (!cache) cache = load(); return { theme: cache.theme }; }
+  function get() { if (!cache) cache = load(); return { theme: cache.theme, keyColours: cache.keyColours }; }
 
   // Pages that give a colour per scheme for the browser bar: a forced theme shows its own colour.
   function bar(theme) {
@@ -50,6 +51,7 @@
   function apply() {
     var theme = get().theme, root = document.documentElement;
     if (theme === "light" || theme === "dark") root.setAttribute("data-theme", theme); else root.removeAttribute("data-theme");
+    if (get().keyColours === "classic") root.setAttribute("data-keycolours", "classic"); else root.removeAttribute("data-keycolours");
     if (document.head) bar(theme);
   }
   function emit() {

@@ -114,6 +114,11 @@
     chev: '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg>'
   };
   const FN_CLS = { T: "fn-T", "(T)": "fn-T", PD: "fn-PD", D: "fn-D", "(D)": "fn-D", SD: "fn-SD" };
+  const LANE = { T: "T", "(T)": "T", PD: "PD", D: "D", "(D)": "D" };
+  /* The lane a chord sits in: its job; SD sits in the D lane and takes its colour from the job of the chord it points at. */
+  function target(a, i) { for (let j = i + 1; j < a.length; j++) if (a[j].fn !== "SD") return LANE[a[j].fn] || "out"; return "D"; }
+  const laneOf = (c) => (c.fn === "SD" ? "D" : LANE[c.fn] || "PD");
+  const LANES = ["T", "PD", "D"];
   const TAG = { "parallel minor": "borrowed", "parallel major": "borrowed", "relative minor": "rel. minor", "relative major": "rel. major", "harmonic minor": "harm. minor", "tritone sub": "tritone sub", "leading-tone": "" };
   const seg = (items, key, cur2, name) => '<div class="seg" role="group" aria-label="' + name + '">' + items.map((x) => '<button type="button" class="sg" data-ps="' + key + '" data-v="' + x[0] + '" aria-pressed="' + (String(cur2) === String(x[0])) + '">' + x[1] + "</button>").join("") + "</div>";
   const fld = (label, body) => '<div class="fld"><span class="lbl">' + label + "</span>" + body + "</div>";
@@ -124,19 +129,23 @@
     const el = $("p-player");
     if (!prog) { el.innerHTML = '<div class="ctl"><button type="button" class="btn big" data-pa="next">' + ICON.next + "Start</button></div>"; return; }
     const Tn = T(), sev = prefs.sev, a = prog.chords, showSym = prefs.show === "sym";
-    const tiles = a.map((c, i) => {
+    const cols = a.length, grid = [];
+    LANES.forEach((L, r) => grid.push('<div class="lband lb-' + L + '" style="grid-row:' + (r + 1) + '"><span class="llab">' + L + "</span></div>"));
+    a.forEach((c, i) => {
       const lab = P.label(c, sev, a[i + 1]), fn = c.fn + ((c.fn === "SD" || (c.ins && c.fn === "PD")) && c.to ? " → " + c.to : ""), tag = TAG[c.tag] !== undefined ? TAG[c.tag] : c.tag;
-      return '<button type="button" class="ptile ' + (FN_CLS[c.fn] || "") + (lab.length > 6 ? " long" : "") + '" data-ci="' + i + '">' +
+      const cls = FN_CLS[c.fn] || "fn-out", tg = c.fn === "SD" ? " to-" + target(a, i) : "";
+      grid.push('<button type="button" class="ptile ' + cls + tg + (lab.length > 6 ? " long" : "") + '" data-ci="' + i + '" style="grid-row:' + (LANES.indexOf(laneOf(c)) + 1) + ";grid-column:" + (i + 2) + '">' +
         '<span class="prn">' + esc(lab) + '</span><span class="pfn">' + esc(fn) + "</span>" +
         '<span class="psym">' + (showSym ? esc(P.sym(c, Tn, sev).show) : "·") + "</span>" +
-        (tag ? '<span class="ptag">' + esc(tag) + "</span>" : "") + "</button>";
-    }).join("");
+        (tag ? '<span class="ptag">' + esc(tag) + "</span>" : "") + "</button>");
+    });
+    const tiles = '<div class="lanes" style="--n:' + cols + '">' + grid.join("") + "</div>";
     const n = rec.days[today()] || 0, sk = streak();
     el.innerHTML =
       '<div class="phead"><h2 class="mname">' + esc(P.keyName(Tn, prog.minor)) + "</h2>" +
       (cur.again ? '<span class="pill hot">Again</span>' : "") +
       (prefs.order === "circle" ? '<span class="pill">' + (ci + 1) + "/12</span>" : "") + "</div>" +
-      '<div class="ptiles">' + tiles + "</div>" +
+      '<div class="lanebox">' + tiles + "</div>" +
       seg([["rn", "Numerals"], ["sym", "Chords"]], "show", prefs.show, "Show") +
       '<div class="ctl"><button type="button" class="btn big quiet" data-pa="play" id="p-play"></button>' +
       '<button type="button" class="btn big" data-pa="next">' + ICON.next + "Next</button></div>" +
@@ -156,7 +165,7 @@
     if (!prog) { el.hidden = true; return; }
     el.hidden = false;
     const all = P.notes(prog, T(), prefs.sev), lines = prefs.show === "sym" ? all : all.slice(0, 1);
-    const fns = prog.chords.map((c) => '<b class="' + (FN_CLS[c.fn] || "") + '">' + esc(c.fn) + "</b>").join(" → ");
+    const fns = prog.chords.map((c, i) => '<b class="' + (FN_CLS[c.fn] || "fn-out") + (c.fn === "SD" ? " to-" + target(prog.chords, i) : "") + '">' + esc(c.fn) + "</b>").join(" → ");
     el.innerHTML = '<ul class="plines"><li><span class="k">Shape</span><span class="pshape">' + fns + "</span></li>" +
       lines.map((l) => '<li><span class="k">' + esc(l.b) + "</span><span>" + hiNotes(l.t) + "</span></li>").join("") +
       (prefs.show === "sym" || all.length < 2 ? "" : '<li class="hint"><span class="k">Notes</span><span>shown with Chords</span></li>') + "</ul>";

@@ -48,6 +48,8 @@
   var S = {
     // Modes: a scale climbing step by step
     modes: '<path d="M3 20h4v-3.5h4V13h4V9.5h4V6h3"/>',
+    // Colours: three dots in a row, one per chord job (T, PD, D)
+    colours: '<circle cx="5.5" cy="12" r="3"/><circle cx="12" cy="12" r="3"/><circle cx="18.5" cy="12" r="3" stroke-dasharray="2 2"/>',
     // Chords: three notes stacked on one stem
     chords: '<ellipse cx="9" cy="18" rx="2.6" ry="2"/><ellipse cx="9" cy="13" rx="2.6" ry="2"/><ellipse cx="9" cy="8" rx="2.6" ry="2"/><path d="M11.6 18V3"/><path d="M15 6h5M15 11h5M15 16h5"/>',
     // Arpeggios: the same notes, one after another

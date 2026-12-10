@@ -15,9 +15,9 @@
    See README.md for what an app's own page needs (home button, shared
    install and offline files). */
 self.MUSIC = {
-  version: "1.69.0",
+  version: "1.70.0",
   // Files more than one app uses. Kept available offline like everything else.
-  shared: ["shared/theory.js", "shared/icons.js", "shared/feelings.js", "shared/account.js", "shared/ai.js", "shared/assistant.js", "shared/settings.js", "shared/log.js", "shared/timer.js", "shared/tabbar.js", "shared/cloud-config.js", "shared/cloud.js", "shared/vendor/supabase.js", "shared/vendor/marked.min.js"],
+  shared: ["shared/colors.css", "shared/theory.js", "shared/icons.js", "shared/feelings.js", "shared/account.js", "shared/ai.js", "shared/assistant.js", "shared/settings.js", "shared/log.js", "shared/timer.js", "shared/tabbar.js", "shared/cloud-config.js", "shared/cloud.js", "shared/vendor/supabase.js", "shared/vendor/marked.min.js"],
   // The home screen's own tabs along the bottom, besides Home itself (the bar is shared/tabbar.js: Home,
   // School, Calendar, Library; School is its own page). A tab here is part of the home page, not an app:
   // index.html loads its files and draws it in place of the tiles. Saved for offline like everything else.
@@ -33,7 +33,7 @@ self.MUSIC = {
     { id: "apps", name: "Apps", order: ["looper", "playalong", "note-cards", "ear", "melody", "scratchpad", "barline"] },
     { id: "practice", name: "Tools" },
     { id: "songs", name: "Songs", tab: "library", order: ["originals", "covers"] },
-    { id: "reference", name: "Reference", tab: "library", order: ["circle", "modes", "chords", "arps", "chains", "drills", "files"] },
+    { id: "reference", name: "Reference", tab: "library", order: ["circle", "colours", "modes", "chords", "arps", "chains", "drills", "files"] },
     // One line per book, from library/books/index.js (written by library/build-books.py), not listed here.
     { id: "bookshelf", name: "Bookshelf", tab: "library", books: true }
   ],
@@ -42,6 +42,7 @@ self.MUSIC = {
   shortcuts: [
     { id: "covers", name: "Covers", href: "school/library.html#songs", section: "songs", color: "#2C7BD6", icon: "covers" },
     // Library's shelves, each a line of its own in the Library tab's menu (library/ itself has no front page).
+    { id: "colours", name: "Colours", href: "library/#colours", section: "reference", color: "#6A4BC4", icon: "colours" },
     { id: "modes", name: "Modes", href: "library/#/modes", section: "reference", color: "#1E8A5A", icon: "modes" },
     { id: "chords", name: "Chords", href: "library/#/chords", section: "reference", color: "#0D9488", icon: "chords" },
     { id: "arps", name: "Arpeggios", href: "library/#/arps", section: "reference", color: "#C2417A", icon: "arps" },

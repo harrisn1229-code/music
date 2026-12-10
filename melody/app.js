@@ -27,7 +27,7 @@
   ];
   const DEFAULTS = { key: "2", mode: "dorian", len: 8, rhythm: "even", motion: "mixed", range: "1.5", tempo: 80, sound: "guitar",
     startChord: false, endRoot: true, drone: false, countIn: false, loop: false, show: "hidden",
-    kind: "scale", rep: 1, src: "type", typeText: "", romanText: "", bl: null, comp: true, keyTouched: false, modeTouched: false, ytab: "type", yq: "8", ytext: "" };
+    ncol: "ct", kind: "scale", rep: 1, src: "type", typeText: "", romanText: "", bl: null, comp: true, keyTouched: false, modeTouched: false, ytab: "type", yq: "8", ytext: "" };
   function cleanPrefs(p) {
     p = p && typeof p === "object" ? p : {};
     return {
@@ -37,7 +37,7 @@
       range: pick(String(p.range), RANGES.map((x) => x[0]), "1.5"), tempo: Math.round(num(p.tempo, 40, 200, 80)),
       sound: pick(p.sound, SOUNDS.map((x) => x[0]), "guitar"), startChord: p.startChord === true, endRoot: p.endRoot !== false,
       drone: p.drone === true, countIn: p.countIn === true, loop: p.loop === true, show: pick(p.show, SHOWS.map((x) => x[0]), "hidden"),
-      kind: p.kind === "chords" ? "chords" : "scale", rep: p.rep === 2 ? 2 : 1, src: pick(p.src, ["type", "roman", "barline"], "type"),
+      ncol: p.ncol === "kd" ? "kd" : "ct", kind: p.kind === "chords" ? "chords" : "scale", rep: p.rep === 2 ? 2 : 1, src: pick(p.src, ["type", "roman", "barline"], "type"),
       typeText: typeof p.typeText === "string" ? p.typeText.slice(0, 2000) : "", romanText: typeof p.romanText === "string" ? p.romanText.slice(0, 2000) : "",
       bl: p.bl && typeof p.bl.id === "string" ? { id: p.bl.id, sec: Math.round(num(p.bl.sec, -1, 99, -1)) } : null,
       comp: p.comp !== false, keyTouched: p.keyTouched === true, modeTouched: p.modeTouched === true,
@@ -90,6 +90,24 @@
     }
     const deg = CHROM[rel], pcn = (sharpish(m) ? SHARPS : FLATS)[((n.m % 12) + 12) % 12];
     return { deg: deg, cls: degClass(deg), alt: true, out: true, name: pcn + (Math.floor(n.m / 12) - 1) };
+  }
+  /* How a note is coloured and labelled. "ct" = its place in the chord sounding under it (or in the key's own 1 3 5 7 stack when there are no chords);
+     "kd" = its degree in the key. Colour is never alone: the label says R 3 5 ♭7 or 1-7 with the accidental. */
+  const CTC = { 1: "d-r", 3: "d-3", 5: "d-5", 7: "d-7" };
+  function nview(m, n) {
+    const inf = noteInfo(m, n);
+    if (prefs.ncol === "kd") {
+      const d = parseInt(String(inf.deg).replace(/[♭♯]/g, ""), 10);
+      return { cls: "k" + (d >= 1 && d <= 7 ? d : 1), ring: inf.out, lab: inf.deg, inf: inf };
+    }
+    const prog = progOf(m);
+    if (!prog) return { cls: inf.cls, ring: inf.out, lab: inf.deg === "1" ? "R" : inf.deg, inf: inf };
+    const tl = prog.tl || (prog.tl = Ch.timeline(prog)), tp = ((n.t % prog.beats) + prog.beats) % prog.beats;
+    let e = tl[tl.length - 1];
+    for (let j = 0; j < tl.length; j++) if (tp >= tl[j].start - 1e-6 && tp < tl[j].end - 1e-6) { e = tl[j]; break; }
+    const tone = e.chord.tones.filter((t) => ((e.chord.root + t.s) % 12 + 12) % 12 === ((n.m % 12) + 12) % 12)[0];
+    const l = tone ? tone.l : Ch.labelOf(e.chord, n.m), b = parseInt(String(l).replace(/[♭♯]/g, ""), 10);
+    return { cls: (tone && CTC[b]) || "d-n", ring: inf.out, lab: l === "1" ? "R" : l, inf: inf };
   }
   const nameOf = (m, midi) => noteInfo(m, { m: midi }).name;
   const slotOf = (m, k) => (k < m.notes.length - 1 ? m.notes[k + 1].t : m.beats) - m.notes[k].t;
@@ -529,6 +547,7 @@
     '<section class="card" id="learn-card"></section>' +
     '<section class="card" id="lib-card"></section>';
 
+  const ncolSeg = () => seg([["ct", "Chord tones"], ["kd", "Key degrees"]], "ncol", prefs.ncol, "Note colours");
   /* player */
   function renderPlayer() {
     const el = $("player");
@@ -536,15 +555,15 @@
     let chips;
     if (!cur) chips = '<span class="nempty">—</span>';
     else {
-      const hv = hvoice(), lab = (inf) => (prefs.show === "degrees" ? inf.deg : prefs.show === "notes" ? inf.name : '<i class="dot"></i>');
+      const hv = hvoice(), lab = (v) => (prefs.show === "degrees" ? v.lab : prefs.show === "notes" ? v.inf.name : '<i class="dot"></i>');
       chips = cur.notes.map((n, k) => {
-        const inf = noteInfo(cur, n), s = slotOf(cur, k);
-        const chip = '<button type="button" class="nchip ' + inf.cls + (inf.alt ? " alt" : "") + (isTarget(cur, n) ? " tg" : "") + (ui.edit && ui.esel === k ? " sel" : "") + '" data-k="' + k + '" style="--s:' + s + '" aria-label="Note ' + (k + 1) + '">' + lab(inf) + "</button>";
+        const inf = nview(cur, n), s = slotOf(cur, k);
+        const chip = '<button type="button" class="nchip ' + inf.cls + (inf.ring ? " alt" : "") + (isTarget(cur, n) ? " tg" : "") + (ui.edit && ui.esel === k ? " sel" : "") + '" data-k="' + k + '" style="--s:' + s + '" aria-label="Note ' + (k + 1) + '">' + lab(inf) + "</button>";
         if (!hv) return chip;
         const end = k < cur.notes.length - 1 ? cur.notes[k + 1].t : 1e9;
         const under = hv.notes.map((h, j) => ({ h: h, j: j })).filter((x) => x.h.t >= n.t - 1e-6 && x.h.t < end - 1e-6 && (k > 0 || x.h.t >= 0)).map((x) => {
-          const hi = noteInfo(cur, x.h);
-          return '<button type="button" class="nchip h ' + hi.cls + (hi.alt ? " alt" : "") + '" data-h="' + x.j + '" aria-label="Harmony note ' + (x.j + 1) + '">' + lab(hi) + "</button>";
+          const hi = nview(cur, x.h);
+          return '<button type="button" class="nchip h ' + hi.cls + (hi.ring ? " alt" : "") + '" data-h="' + x.j + '" aria-label="Harmony note ' + (x.j + 1) + '">' + lab(hi) + "</button>";
         }).join("");
         return '<div class="col">' + chip + '<div class="hcell">' + (under || '<span class="rest"></span>') + "</div></div>";
       }).join("");
@@ -844,10 +863,10 @@
     const by = {};
     cells.forEach((c, k) => { const key = c.s + "/" + c.fr; (by[key] = by[key] || { s: c.s, fr: c.fr, ks: [] }).ks.push(k); });
     Object.keys(by).forEach((key) => {
-      const c = by[key], inf = noteInfo(cur, notes[c.ks[0]]);
+      const c = by[key], inf = nview(cur, notes[c.ks[0]]);
       const cx = c.fr === 0 ? NUT - 13 : xF(c.fr) - FW / 2, cy = yS(c.s), r = Math.min(17, 10 + (c.ks.length - 1) * 3.5);
-      const fill = inf.cls !== "d-n" && !inf.alt;
-      g += '<g class="cell ' + inf.cls + (fill ? " fill" : "") + '" data-ks="' + c.ks.join(" ") + '"><circle cx="' + cx + '" cy="' + cy + '" r="' + r + '"/><text x="' + cx + '" y="' + (cy + 4) + '"' + (c.ks.length > 1 ? ' style="font-size:' + (c.ks.length > 2 ? 8 : 9) + 'px"' : "") + ">" + c.ks.map((k) => k + 1).join(",") + "</text></g>";
+      const fill = inf.cls !== "d-n" && !inf.ring;
+      g += '<g class="cell ' + inf.cls + (fill ? " fill" : "") + '" data-ks="' + c.ks.join(" ") + '"><circle cx="' + cx + '" cy="' + cy + '" r="' + r + '"/><text x="' + cx + '" y="' + (cy + 4) + '"' + (inf.lab.length > 2 ? ' style="font-size:9px"' : "") + ">" + esc(inf.lab) + "</text><title>" + c.ks.map((k) => k + 1).join(", ") + "</title></g>";
     });
     return '<svg class="neck" viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="Fretboard">' + g + "</svg>";
   }
@@ -868,6 +887,7 @@
       const p = ui.pos[ui.sel], gr = guitarRange();
       const visited = { 0: 1 }; visited[cur.oct] = 1; Object.keys(cur.done).forEach((k) => { if (k.indexOf("o:") === 0) visited[k.slice(2)] = 1; });
       const offs = Object.keys(visited).map(Number).sort((a, b) => a - b);
+      html += ncolSeg();
       if (hvoice()) html += seg([["m", "Melody"], ["h", "Harmony"]], "nv", ui.nv, "Voice");
       html += ui.pos.length
         ? '<div class="pos" role="group" aria-label="Position">' + ui.pos.map((q, i) => '<button type="button" class="chip" data-pos="' + i + '" aria-pressed="' + (i === ui.sel) + '">' + q.label + "</button>").join("") + "</div>" +
@@ -981,6 +1001,7 @@
       if (s === "src") { prefs.src = v; ui.err = ""; savePrefs(); renderChords(); updateChordView(true); return; }
       if (s === "ytab" || s === "yq") { prefs[s] = v; savePrefs(); renderYours(); return; }
       if (s === "nv") { ui.nv = v; renderNeck(); return; }
+      if (s === "ncol") { prefs.ncol = v === "kd" ? "kd" : "ct"; savePrefs(); renderPlayer(); renderNeck(); return; }
       if (["hkind", "hpos", "hsp", "hstep", "hsound"].indexOf(s) >= 0) {
         prefs[s] = v; prefs = cleanPrefs(prefs); savePrefs();
         if (s === "hsound") { Snd.load(prefs.hsound); renderHarm(); return; }

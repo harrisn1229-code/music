@@ -75,11 +75,12 @@ function detectPitch(buf, sampleRate) {
   };
   var PATH_NAMES = { major: "Major", minor: "Minor", chromatic: "Chromatic" };
   var SETS = { major: MAJ, minor: MIN, chromatic: ALL };
-  /* Degree colours: 1 / 3 / 5 / 7 follow Library's set (orange, blue, bluish green, pink); 2, 4 and 6 are neutral grey.
-     The altered degrees are a ring of the hue they alter. Order is by semitone, 0..11. */
-  // The colours themselves are tokens in app.css (--c0..--c11), with a light and a dark set.
-  var DCOL = []; for (var ci = 0; ci < 12; ci++) DCOL.push("var(--c" + ci + ")");
-  var DRING = [false, true, false, true, false, false, true, false, true, false, true, false];
+  /* Degree colours: the key-degree tokens of shared/colors.css (--kd-1..7 and -text), by semitone 0..11.
+     Classic is handled there. */
+  var KD = [1, 2, 2, 3, 3, 4, 4, 5, 6, 6, 7, 7];           // semitone -> key degree 1..7 (flat/sharp take their number's colour)
+  var DCOL = [], DTXT = []; for (var ci = 0; ci < 12; ci++) { DCOL.push("var(--kd-" + KD[ci] + ")"); DTXT.push("var(--kd-" + KD[ci] + "-text)"); }
+  var DRING = [false, false, false, false, false, false, false, false, false, false, false, false];
+  var dcs = function (d) { return "--dc:" + DCOL[d] + ";--dct:" + DTXT[d]; };
   var CLOCK_ORDER = [0, 7, 2, 9, 4, 11, 6, 1, 8, 3, 10, 5];     // 1 5 2 6 3 7 #4 b2 b6 b3 b7 4, clockwise from the top
   var DIFF = {
     novice: { min: 2, max: 3, step: [0.8, 0.2, 0] },
@@ -483,7 +484,7 @@ function detectPitch(buf, sampleRate) {
     svg += '<g id="cl-fx"></g>';
     svg += CLOCK_ORDER.map(function (d) {
       var p = POS(d, 150), q = POS(d, 117), b = POS(d, 173), ring = DRING[d];
-      return '<g class="cl-d' + (on[d] ? "" : " off") + '" data-d="' + d + '" style="--dc:' + DCOL[d] + '">' +
+      return '<g class="cl-d' + (on[d] ? "" : " off") + '" data-d="' + d + '" style="' + dcs(d) + '">' +
         '<circle class="cl-tg" cx="' + f1(p[0]) + '" cy="' + f1(p[1]) + '" r="18"/>' +
         '<circle class="cl-mk' + (ring ? " ring" : "") + '" cx="' + f1(p[0]) + '" cy="' + f1(p[1]) + '" r="' + (ring ? 8.5 : 10) + '"/>' +
         '<text class="cl-lab" x="' + f1(q[0]) + '" y="' + f1(q[1] - 7) + '">' + esc(lab(d)) + "</text>" +
@@ -499,7 +500,7 @@ function detectPitch(buf, sampleRate) {
     return '<div class="clock' + (Snd.droneOn() ? " droning" : "") + '" id="clock">' + svg + hits + (o.centre || "") + "</div>";
   }
   var centreBtn = function (a, inner, label, cls) { return '<button type="button" class="cl-centre' + (cls ? " " + cls : "") + '" data-a="' + a + '" aria-label="' + label + '">' + inner + "</button>"; };
-  var bigDeg = function (d) { return '<span class="cl-big" style="--dc:' + DCOL[d] + '">' + esc(lab(d)) + "</span>"; };
+  var bigDeg = function (d) { return '<span class="cl-big" style="' + dcs(d) + '">' + esc(lab(d)) + "</span>"; };
   var Clk = (function () {
     var q = function (sel) { return view.querySelector(sel); };
     var grp = function (d) { return q('.cl-d[data-d="' + d + '"]'); };
@@ -591,7 +592,7 @@ function detectPitch(buf, sampleRate) {
     chev: '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.500 4.500 13 10l-5.500 5.500"/></svg>'
   };
   /* A degree as a small marker: filled in its colour, or a ring when the degree is altered. */
-  var dm = function (d, extra) { return '<span class="dm' + (DRING[d] ? " ring" : "") + (extra ? " " + extra : "") + '" style="--dc:' + DCOL[d] + '">' + esc(lab(d)) + "</span>"; };
+  var dm = function (d, extra) { return '<span class="dm' + (DRING[d] ? " ring" : "") + (extra ? " " + extra : "") + '" style="' + dcs(d) + '">' + esc(lab(d)) + "</span>"; };
   var dchip = dm;
   var inClockOrder = function (set) { return CLOCK_ORDER.filter(function (d) { return set.indexOf(d) >= 0; }); };
   var seg = function (items, attr, cur, name) { return '<div class="seg" role="group" aria-label="' + name + '">' + items.map(function (x) { return '<button type="button" class="sg" ' + attr + ' data-v="' + x[0] + '" aria-pressed="' + (cur === x[0]) + '">' + x[1] + "</button>"; }).join("") + "</div>"; };
@@ -600,7 +601,7 @@ function detectPitch(buf, sampleRate) {
   var dtogs = function (set) {
     return '<div class="dtogs" role="group" aria-label="Degrees">' + CLOCK_ORDER.map(function (d) {
       var on = set.indexOf(d) >= 0;
-      return '<button type="button" class="dtog' + (DRING[d] ? " ring" : "") + '" style="--dc:' + DCOL[d] + '" data-sel="deg" data-v="' + d + '" aria-pressed="' + on + '" aria-label="' + DEG[d][2] + '">' + esc(lab(d)) + "</button>";
+      return '<button type="button" class="dtog' + (DRING[d] ? " ring" : "") + '" style="' + dcs(d) + '" data-sel="deg" data-v="' + d + '" aria-pressed="' + on + '" aria-label="' + DEG[d][2] + '">' + esc(lab(d)) + "</button>";
     }).join("") + "</div>";
   };
   var fmt = function (v) { return String(Math.round(v * 100) / 100); };
@@ -697,11 +698,11 @@ function detectPitch(buf, sampleRate) {
   function frontView() {
     var hint = {
       degrees: '<span class="figs">' + [["major", 4, false], ["minor", 3, true], ["chromatic", 6, true]].map(function (x) {
-        return '<span class="fig' + (x[2] ? " ring" : "") + '" style="--dc:' + DCOL[x[1]] + '" aria-label="' + PATH_NAMES[x[0]] + " level " + unlockedCount(x[0]) + '">' + unlockedCount(x[0]) + "</span>";
+        return '<span class="fig' + (x[2] ? " ring" : "") + '" style="--dc:var(--text);--dct:var(--bg)" aria-label="' + PATH_NAMES[x[0]] + " level " + unlockedCount(x[0]) + '">' + unlockedCount(x[0]) + "</span>";
       }).join("") + "</span>"
     };
     view.innerHTML = '<nav class="rows" aria-label="Exercises">' + TILES.map(function (t) {
-      return '<a class="rowlink" href="#/' + t[0] + '" style="--dc:' + DCOL[t[2]] + '"><span class="gl">' + GLYPH[t[0]] + '</span><span class="nm">' + t[1] + "</span>" + (hint[t[0]] || "") + '<span class="chev">' + ICON.chev + "</span></a>";
+      return '<a class="rowlink" href="#/' + t[0] + '" ><span class="gl">' + GLYPH[t[0]] + '</span><span class="nm">' + t[1] + "</span>" + (hint[t[0]] || "") + '<span class="chev">' + ICON.chev + "</span></a>";
     }).join("") + "</nav>";
   }
   // Every tap makes sure the audio context exists and is running: it has to start inside a gesture.
@@ -941,7 +942,7 @@ function detectPitch(buf, sampleRate) {
       Clk.centre('<span class="pds">' + phrase.map(function (n, k) {
         var st = states[k];
         if (!st) return '<i class="pd' + (k === pos ? " cur" : "") + '"></i>';
-        return '<i class="pd ' + st.cls + '" style="--dc:' + DCOL[st.typed] + '"></i>';
+        return '<i class="pd ' + st.cls + '" ></i>';
       }).join("") + "</span>");
       var c = view.querySelector(".cl-centre"); if (c) c.setAttribute("data-pos", pos + "/" + phrase.length);
       Clk.line(states.map(function (st) { return st.typed; }));
@@ -1422,7 +1423,7 @@ function detectPitch(buf, sampleRate) {
       view.innerHTML = '<h2 class="title">Stats</h2><div class="card"><div class="big-nums"><div><b id="st-rounds">' + prog.rounds + "</b><span>Rounds</span></div><div><b id=\"st-streak\">" + streak() + "</b><span>Days</span></div></div></div>" +
         '<h3 class="sec">Degrees</h3><div class="card"><ul class="bars">' + CLOCK_ORDER.map(function (d) {
           var t = prog.tot[d], w = wkTot[d], p = pct(t), pw = pct(w);
-          return '<li data-deg="' + d + '" style="--dc:' + DCOL[d] + '">' + dm(d) + '<div class="bar2">' + bar(t) + bar(w, true) + '<div class="nums"><span>All <b class="all">' + (t ? (p + "% " + t[0] + "/" + (t[0] + t[1])) : "–") + '</b></span><span>7d <b class="wk">' + (w ? (pw + "% " + w[0] + "/" + (w[0] + w[1])) : "–") + "</b></span></div></div></li>";
+          return '<li data-deg="' + d + '" style="' + dcs(d) + '">' + dm(d) + '<div class="bar2">' + bar(t) + bar(w, true) + '<div class="nums"><span>All <b class="all">' + (t ? (p + "% " + t[0] + "/" + (t[0] + t[1])) : "–") + '</b></span><span>7d <b class="wk">' + (w ? (pw + "% " + w[0] + "/" + (w[0] + w[1])) : "–") + "</b></span></div></div></li>";
         }).join("") + "</ul></div>" +
         '<h3 class="sec">Mixed up</h3><div class="card"><ul class="conf" id="conf">' + (conf.length ? conf.map(function (c) { return "<li>" + dm(c[0]) + "<span>→</span>" + dm(c[1]) + '<span class="x">×' + c[2] + "</span></li>"; }).join("") : '<li class="line">–</li>') + "</ul></div>" +
         '<div class="btns" style="margin-top:1rem">' + (confirmReset ? '<span class="line">Reset all stats?</span><button type="button" class="btn danger" data-a="reset-yes">Reset</button><button type="button" class="btn quiet" data-a="reset-no">Cancel</button>' : '<button type="button" class="btn quiet" data-a="reset">Reset stats</button>') + "</div>";

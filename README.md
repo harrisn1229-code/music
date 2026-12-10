@@ -497,13 +497,43 @@ of hearing a line and then playing it on guitar in one position, another positio
 - Saved and Recent keep the progression (`over`) and the harmony, and reload them.
 - Sound comes from Transcribe's sample packs (`playalong/samples.js`), with a small synth until a pack has loaded. Practice Log: `MusicLog.playing("melody")` while it sounds, `MusicLog.event("melody")` for each new melody.
 
+## Colours (shared/colors.css)
+
+**Chords are coloured by their job, single notes by their degree.** The same line opens Library's Colours page
+(`library/#colours`) and sits under Settings › Key colours on the home screen.
+
+- One palette for every tool: `shared/colors.css`, linked before each tool's own stylesheet. No tool keeps its own degree hexes.
+- Chord tones `--ct-r --ct-3 --ct-5 --ct-7 --ct-n`: a note's place in its chord, for shapes on an instrument (chords,
+  arpeggios, scale and mode shapes, voicings, fretboards), labelled R 3 5 ♭7.
+- Key degrees `--kd-1…7`: a single note's place in the key, coloured by its function family — T 1 3 6 orange, PD 4 2
+  violet, D 5 7 green (1, 4, 5 strongest); ♭/♯ degrees take their number's colour; labelled 1–7 with the accidental.
+- Functions `--fn-t --fn-pd --fn-d` (+ `-soft` lane tint, `-ink` text on it), `--fn-out` for a chord with no job: a chord's
+  job from the analysis, not its root. SD = dashed outline in its target's function colour.
+- Settings › Key colours: Function (default) or Classic (`music:settings.keyColours`; `data-keycolours="classic"` on
+  `<html>`), which brings back the old key colours (1 orange, 3 blue, 5 green, 7 pink, 2 4 6 greys) and each tool's old
+  chord colouring. Chord-tone colours are the same in both.
+- No colour means two things in a note view: selection, playing and status marks are ink; Barline has no violet accent.
+- Where: key degrees in Ear Training, Progressions, Barline's key strip / keyboard / chart (chords by job), Note Cards'
+  degree and feelings decks and Circle's scale; chord tones in Library shapes, Note Cards' shape decks and fretboards; a
+  "Chord tones | Key degrees" switch on Melody's neck and Note Cards' progressions deck.
+- Ear Training: every degree marker, pill and toggle uses `--kd-*` with its `-text`; the accent is ink; result dots and level
+  badges are ink.
+- Melody & Harmony: the Neck card's switch (`melody:prefs.ncol`, default chord tones) recolours the neck and note chips; the
+  analysis rows use ink marks (solid, double, dashed).
+- Barline: chart chords, the key's chords and the song's chord chips by job (Theory's analysis; SD dashed in its target's
+  colour; no job = neutral outline); key strip notes and keyboard dots by degree. Theory's chips, time bar and legend use the
+  function colours. Classic: chart back to root-degree colours, Theory marks back to ink shapes.
+- Note Cards: shape decks (modes, arpeggios, triads, 7ths, intervals from their start note) in chord tones; scale-degree and
+  feelings decks in key degrees; the progressions deck's switch is `shed-deck:v1.progColors`.
+- Circle of Fifths: scale degrees by `--kd-*`; the key's chords (pills, tiles, progression steps) by job with T/PD/D labels.
+
 ### Progressions (Melody & Harmony)
 
 A Melody | Progressions switch sits under the header (`melody:tab`; `melody/#progressions` opens it). Progressions is a routine for
 playing functional progressions in every key and building the habit of the moves.
 
-- Function marks are shapes in ink, never colours, so they can't be confused with the degree colours: T filled,
-  PD tinted, D outlined, SD dashed outline (same in Barline's Theory tab).
+- Chords sit in three lanes (T, PD, D) coloured by function (shared/colors.css); SD sits in the D lane as a dashed
+  tile in its target's colour. Key colours = Classic falls back to neutral tiles with ink-shape chips.
 - Function labels, the same everywhere in Music: **T** tonic (**(T)** for vi, iii, ♭III), **PD** predominant, **D** dominant
   (**(D)** for ♭VII), **SD** secondary dominant, shown with its target (`SD → ii`). A ii of a secondary ii–V is `PD → x`.
 - `prog.js` is pure (also runs in node). `MelodyProg.generate({ minor, len, inc, sev })` walks the key's chords by function
