@@ -300,9 +300,9 @@
   .hints b{color:var(--muted);font-weight:600}
 
   /* theory view */
-  :root{--fn-T:#0F766E;--fn-PD:#2563EB;--fn-D:#B45309;--fn-SD:#9333EA;--fn-C:#8B919C}
-  :root[data-scheme="dark"]{--fn-T:#4FD1BE;--fn-PD:#7FA8FF;--fn-D:#FFB547;--fn-SD:#C792FF;--fn-C:#8D939D}
-  .fn-T{--fc:var(--fn-T)} .fn-PD{--fc:var(--fn-PD)} .fn-D{--fc:var(--fn-D)} .fn-SD{--fc:var(--fn-SD)} .fn-C{--fc:var(--fn-C)}
+  /* Function marks (T, PD, D, SD) are shapes in ink, never hues, so they can't be mistaken for the
+     degree colours (root, 3rd, 5th, 7th) used everywhere else in Music.
+     T filled · PD tinted · D outlined · SD dashed outline · colour chords plain. */
   .th-block{margin-bottom:20px}
   .th-h{margin:0 2px 8px;font-size:12.5px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
   .th-card{background:var(--surface);border-radius:14px;box-shadow:var(--shadow);padding:6px 14px}
@@ -313,16 +313,18 @@
   .th-keyname{font-family:var(--disp);font-size:20px;font-weight:700;letter-spacing:-.01em}
   .th-faint{font-size:13px;color:var(--faint)}
   .th-chips{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
-  .th-chip{font-family:var(--mono);font-size:13.5px;font-weight:600;padding:2px 8px;border-radius:7px;color:var(--fc);background:color-mix(in oklab,var(--fc) 15%,transparent)}
+  .th-chip{font-family:var(--mono);font-size:13.5px;font-weight:600;padding:1px 7px;border-radius:7px;color:var(--ink);border:1.5px solid transparent}
   .th-split{display:flex;height:10px;border-radius:5px;overflow:hidden;gap:2px}
-  .th-split span{flex-basis:0;background:var(--fc);min-width:4px}
+  .th-split span{flex-basis:0;min-width:4px;border-radius:2px}
   .th-legend{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:6px;font-size:12.5px;color:var(--muted)}
-  .th-lg b{color:var(--fc)}
-  .th-fn{font-size:11.5px;font-weight:700;letter-spacing:.03em;padding:1px 7px;border-radius:6px;color:var(--fc);background:color-mix(in oklab,var(--fc) 16%,transparent);white-space:nowrap}
+  .th-lg{display:inline-flex;align-items:center;gap:5px}
+  .th-lg::before{content:"";width:11px;height:11px;border-radius:3px;box-sizing:border-box;border:1.5px solid transparent}
+  .th-lg b{color:var(--ink)}
+  .th-fn{font-size:11.5px;font-weight:700;letter-spacing:.03em;padding:0 6px;border-radius:6px;color:var(--ink);border:1.5px solid transparent;white-space:nowrap}
   .th-fn-none{background:none;color:var(--faint);font-weight:500}
   .th-tag{font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--faint);border:.5px solid var(--rule-strong);border-radius:6px;padding:0 6px}
   .th-chords{display:flex;flex-direction:column;gap:8px}
-  .th-chord{background:var(--surface);border-radius:14px;box-shadow:var(--shadow);padding:10px 14px 11px;border-left:3px solid var(--fc)}
+  .th-chord{background:var(--surface);border-radius:14px;box-shadow:var(--shadow);padding:10px 14px 11px}
   .th-ct{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;margin-bottom:4px}
   .th-sym{font-family:var(--mono);font-size:17px;color:var(--ink)}
   .th-rn{font-family:var(--mono);font-size:12.5px;font-weight:600;color:var(--muted)}
@@ -337,11 +339,21 @@
   .th-bars{flex:1;min-width:0;display:flex;flex-wrap:wrap;gap:6px}
   .th-bar{flex:1 1 62px;min-width:0;display:flex;border:.5px solid var(--rule-strong);border-radius:9px;background:var(--surface-2);overflow:hidden}
   .th-bar.multi{flex-grow:2;flex-basis:110px}
-  .th-bc{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 3px 5px;border-top:3px solid var(--fc)}
+  .th-bc{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 3px 5px}
   .th-bc+.th-bc{border-left:.5px solid var(--rule-strong)}
   .th-bs{font-family:var(--mono);font-size:15px;font-weight:600;color:var(--ink)}
   .th-br{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
-  .th-bc .th-fn{font-size:10.5px;padding:0 5px}
+  .th-bc .th-fn{font-size:10.5px;padding:0 4px}
+  /* the marks: chips (.th-fn inside a .fn-X row or cell, .th-chip.fn-X), time-bar segments and legend swatches */
+  .fn-T .th-fn,.th-chip.fn-T,.th-split .fn-T,.th-lg.fn-T::before{background:var(--ink);color:var(--surface)}
+  .fn-PD .th-fn,.th-chip.fn-PD,.th-split .fn-PD,.th-lg.fn-PD::before{background:color-mix(in oklab,var(--ink) 16%,transparent)}
+  .th-split .fn-PD,.th-lg.fn-PD::before{background:color-mix(in oklab,var(--ink) 38%,transparent)}
+  .fn-D .th-fn,.th-chip.fn-D,.th-lg.fn-D::before{border-color:var(--ink)}
+  .th-split .fn-D{box-shadow:inset 0 0 0 1.5px var(--ink)}
+  .fn-SD .th-fn,.th-chip.fn-SD,.th-lg.fn-SD::before{border-style:dashed;border-color:var(--ink)}
+  .th-split .fn-SD{background:repeating-linear-gradient(135deg,var(--ink) 0 2px,transparent 2px 5px)}
+  .th-chip.fn-C{color:var(--muted)}
+  .th-split .fn-C,.th-lg.fn-C::before{background:color-mix(in oklab,var(--ink) 10%,transparent)}
   .th-empty-bar{flex:1;text-align:center;padding:12px 0;color:var(--faint)}
   .th-ask{margin:4px 0 24px}
   .th-ask svg{width:18px;height:18px}

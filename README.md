@@ -496,6 +496,8 @@ of hearing a line and then playing it on guitar in one position, another positio
 A Melody | Progressions switch sits under the header (`melody:tab`; `melody/#progressions` opens it). Progressions is a routine for
 playing functional progressions in every key and building the habit of the moves.
 
+- Function marks are shapes in ink, never colours, so they can't be confused with the degree colours: T filled,
+  PD tinted, D outlined, SD dashed outline (same in Barline's Theory tab).
 - Function labels, the same everywhere in Music: **T** tonic (**(T)** for vi, iii, ♭III), **PD** predominant, **D** dominant
   (**(D)** for ♭VII), **SD** secondary dominant, shown with its target (`SD → ii`). A ii of a secondary ii–V is `PD → x`.
 - `prog.js` is pure (also runs in node). `MelodyProg.generate({ minor, len, inc, sev })` walks the key's chords by function
