@@ -2369,6 +2369,38 @@ if RES_DIR.exists():
             RES_STATS["unclaimed"].append(
                 f"{_f.name} ({'no lesson on ' + _m.group(1) if _m else 'no date in the filename'})")
 
+# ---------------------------------------------- Bookshelf's printed books (2026-12-11)
+# Nate prints Library's Bookshelf books a part at a time and reads them alongside School, so a
+# course says which part of which book it is and a lesson which chapter and pages. In a class
+# book a part IS a course and a chapter a lesson (the <!-- course --> and <!-- lesson --> markers
+# in library/books/*.md). library/build-pdfs.py prints the books to PDF, writes the pages each
+# part and chapter falls on to library/books/pages.js, and runs this build again whenever a page
+# moves, so the two always agree. A course or lesson no book covers carries nothing.
+BOOKSHELF_PAGES = VAULT.parent / "library" / "books" / "pages.js"
+def _bookshelf_pages():
+    if not BOOKSHELF_PAGES.exists():
+        return {}
+    _s = BOOKSHELF_PAGES.read_text(encoding="utf-8")
+    _m = re.search(r"self\.MUSIC_BOOK_PAGES\s*=\s*", _s)
+    return json.loads(_s[_m.end():].strip().rstrip(";")) if _m else {}
+_bs = [0, 0]
+for _bid, _bk in _bookshelf_pages().items():
+    for _p in _bk.get("parts", []):
+        if _p.get("course") in COURSES:
+            COURSES[_p["course"]]["bookref"] = {"book": _bid, "title": _bk["title"], "part": _p["n"],
+                                                "from": _p["from"], "to": _p["to"], "pdf": _p["pdf"]}
+            _bs[0] += 1
+    for _c in _bk.get("chapters", []):
+        _cid, _, _n = (_c.get("lesson") or "").partition(".")
+        _u = next((u for u in COURSES.get(_cid, {}).get("lessons", [])
+                   if _n.isdigit() and u["n"] == int(_n)), None)
+        if _u:
+            _u["bookref"] = {"book": _bid, "title": _bk["title"], "ch": _c["i"], "num": _c["num"],
+                             "from": _c["from"], "to": _c["to"]}
+            _bs[1] += 1
+if _bs[0] or _bs[1]:
+    print(f"  bookshelf: {_bs[0]} courses and {_bs[1]} lessons cite their pages in the printed books")
+
 # ------------------------------------------------------- book pages -> the bundle
 # Kept OUT of CURRICULUM on purpose: this is megabytes of base64 and the curriculum block
 # is the one a person greps when the page renders something odd. Each course carries its

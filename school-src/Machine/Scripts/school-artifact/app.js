@@ -4418,6 +4418,20 @@ function testSection(c, u) {
       ${g.locked ? '' : runTest(c.id, u.n)}</li></ul></div>`;
 }
 
+/* Bookshelf (2026-12-11) — where a course or lesson is in Library's printed books. Nate prints
+   them a part at a time and reads along, so the pages are the printed ones (build.py reads them
+   from library/books/pages.js). The line opens the book in Bookshelf; on a course, Print opens
+   that part's PDF. */
+const BOOK_ICON = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 3.2c2-.6 3.9-.4 5.5.8v9c-1.6-1.2-3.5-1.4-5.5-.8z"/><path d="M13.5 3.2c-2-.6-3.9-.4-5.5.8v9c1.6-1.2 3.5-1.4 5.5-.8z"/></svg>';
+const bookPages = (r) => r.from === r.to ? `p. ${r.from}` : `pp. ${r.from}–${r.to}`;
+function bookRef(r, course) {
+  if (!r) return '';
+  const where = course ? `Part ${r.part}` : r.num ? `Ch. ${r.num}` : 'Foreword';
+  const href = '../library/books.html#/' + encodeURIComponent(r.book) + (course ? '' : '/' + r.ch);
+  return `<span class="bookref"><a href="${esc(href)}">${BOOK_ICON}${esc(r.title)} · ${where} · ${bookPages(r)}</a>${
+    course && r.pdf ? `<a class="bookref-print" href="../library/books/pdf/${esc(encodeURIComponent(r.pdf))}" target="_blank" rel="noopener">Print</a>` : ''}</span>`;
+}
+
 function lessonBlock(c, u) {
   const s = os(c.id), state = s.lessons_complete >= u.n ? 'done'
     : (s.status === 'enrolled' && s.lessons_complete + 1 === u.n) ? 'current' : 'ahead';
@@ -4526,7 +4540,7 @@ function lessonBlock(c, u) {
      therefore a position as well as a rule, and the two agree on screen. */
   return `<section class="lesson" id="u${u.n}" data-domain="${dom(c)}" data-hw="${hwState}">
     <div class="lesson-h"><span class="u">Lesson ${u.n}</span><h3>${esc(u.title)}</h3></div>
-    ${u.lead ? `<div class="prose">${u.lead}</div>` : ''}${blocks}${testSection(c, u)}${foot}</section>`;
+    ${bookRef(u.bookref, false)}${u.lead ? `<div class="prose">${u.lead}</div>` : ''}${blocks}${testSection(c, u)}${foot}</section>`;
 }
 
 /* The course note's H2 sections must keep their position RELATIVE TO THE LESSONS. Rendering every
@@ -4607,6 +4621,7 @@ function courseView(id) {
       <div class="row" style="color:var(--muted);font-size:13px;gap:14px">
         <span>${s.lessons_complete}/${c.lessons.length} lessons</span>
         ${c.depends_on.length ? `<span>Follows course ${c.depends_on.join(', ')}</span>` : ''}
+        ${bookRef(c.bookref, true)}
       </div>
     </div>
     <div class="readwrap"><div>

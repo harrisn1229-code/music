@@ -22,7 +22,8 @@ Each book is one Markdown file, library/books/<id>.md:
 
 index.js lists the books for the home screen's Library tab and the Bookshelf page
 (library/books.html), which reads each book's file itself when it is opened.
-Run this after adding or changing a book, then raise `version` in apps.js.
+Run this after adding or changing a book, then library/build-pdfs.py (the printed books and
+the pages School cites), then raise `version` in apps.js.
 """
 import json, os, re, sys
 

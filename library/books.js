@@ -9,7 +9,8 @@
 
    Remembered on the device under "library:books:v1" (where you are in each book, the chapters
    finished, the text size and face); with a Music account the "books" document follows you between
-   devices, merged book by book. Time spent reading is counted by the Practice Log like any page
+   devices, merged book by book. Printed, the books are PDFs (books/pdf/, made by build-pdfs.py),
+   with page numbers School cites; the print button opens a part or the whole book. Time spent reading is counted by the Practice Log like any page
    in Library; a chapter read for a while and a chapter finished are noted in it too. */
 (function () {
   "use strict";
@@ -19,6 +20,10 @@
   const BOOKS = (self.MUSIC_BOOKS || []).slice();
   const BY_ID = Object.fromEntries(BOOKS.map((b) => [b.id, b]));
   const SHELF_NAMES = { classes: "Classes", topics: "Topics" };
+  // Where each part and chapter falls in the printed books (books/pages.js, written by build-pdfs.py).
+  const PAGES = self.MUSIC_BOOK_PAGES || {};
+  const pp = (a, z) => (a === z ? "p. " + a : "pp. " + a + "–" + z);
+  const chPages = (id, i) => (PAGES[id] ? PAGES[id].chapters.find((x) => x.i === i) : null);
 
   /* ---------- what's remembered ---------- */
   const KEY = "library:books:v1", SYNCED = "library:books:syncedAt", CLOUD_USER = "library:books:user";
@@ -134,7 +139,9 @@
     $("brand").classList.toggle("small", !!o.small);
     $("find-btn").hidden = !o.find;
     $("aa-btn").hidden = !o.aa;
+    $("print-btn").hidden = !o.print;
     if (!o.aa) closeAa();
+    closePr();
     $("progress").style.width = "0";
     $("progress").hidden = !o.meter;
     const c = o.colour || ["#8A5A2B", "#C99766"];
@@ -226,7 +233,7 @@
   /* ---------- a book: cover and contents ---------- */
   function renderBook(id) {
     const b = BY_ID[id];
-    setBar({ href: seenShelf ? "#/" : "../", back: seenShelf, brand: "Bookshelf", find: true, colour: b.colour });
+    setBar({ href: seenShelf ? "#/" : "../", back: seenShelf, brand: "Bookshelf", find: true, print: !!PAGES[id], colour: b.colour });
     document.title = b.title + " – Bookshelf";
     view.innerHTML = coverHTML(b, null);
     loadBook(id).then((book) => {
@@ -251,7 +258,9 @@
   }
   function tocHTML(b, book) {
     const p = state.books[b.id], at = resumeAt(b, book);
-    const row = (c) => '<li><a class="ch' + (p && p.read[c.i] ? " read" : "") + (at === c.i ? " now" : "") + '" href="#/' + esc(b.id) + "/" + c.i + '"><i>' + (c.num || "") + "</i><span>" + esc(c.title) + "</span>" + (p && p.read[c.i] ? ICON.tick : "") + "</a></li>";
+    const row = (c) => { const pg = chPages(b.id, c.i);
+      return '<li><a class="ch' + (p && p.read[c.i] ? " read" : "") + (at === c.i ? " now" : "") + '" href="#/' + esc(b.id) + "/" + c.i + '"><i>' + (c.num || "") + "</i><span>" + esc(c.title) + "</span>" +
+        (p && p.read[c.i] ? ICON.tick : "") + (pg ? '<small class="pg-n">' + pg.from + "</small>" : "") + "</a></li>"; };
     let h = '<div class="toc">';
     const fore = book.chapters.filter((c) => c.fore);
     if (fore.length) h += '<ul class="rows" style="margin-top:1.25rem">' + fore.map(row).join("") + "</ul>";
@@ -268,7 +277,7 @@
   let reading = null;   // { id, ch, book, c } while a chapter is open
   function renderChapter(id, n) {
     const b = BY_ID[id];
-    setBar({ href: "#/" + id, back: true, brand: b.title, small: true, aa: true, meter: true, colour: b.colour });
+    setBar({ href: "#/" + id, back: true, brand: b.title, small: true, aa: true, print: !!PAGES[id], meter: true, colour: b.colour });
     view.innerHTML = "";
     Promise.all([loadBook(id), needMarked()]).then((x) => {
       const book = x[0], r = parse();
@@ -281,12 +290,19 @@
         h += '<header class="opener"><span class="kicker">Part ' + c.part.n + "</span><h2>" + esc(c.part.title) + "</h2>" +
           (c.part.md ? '<div class="prose">' + md(c.part.md) + "</div>" : "") + "</header>";
       }
-      h += '<header class="ch-head"><span class="kicker">' + (c.fore ? esc(b.title) : "Chapter " + c.num + (c.part && c.part.first !== n ? " · " + esc(c.part.title) : "")) + "</span>" +
+      const where = chPages(id, n);
+      h += '<header class="ch-head"><span class="kicker">' + (c.fore ? esc(b.title) : "Chapter " + c.num + (c.part && c.part.first !== n ? " · " + esc(c.part.title) : "")) +
+        (where ? " · " + pp(where.from, where.to) : "") + "</span>" +
         "<h1>" + esc(c.title) + '</h1></header><div class="prose" id="prose">' + md(c.md) + "</div>";
       h += pagerHTML(b, book, n) + "</article>";
       view.innerHTML = h;
-      dress(view);
       reading = { id: id, ch: n, book: book, c: c };
+      // Notation is drawn after the text, so the place kept is found again once it is in.
+      dress(view).then((drew) => {
+        if (!drew || !reading || reading.c !== c) return;
+        const p = state.books[reading.id];
+        if (p && p.ch === reading.ch && p.y > 0.02) window.scrollTo(0, p.y * maxScroll());
+      });
       const p = place(id), back = p.ch === n && p.y > 0.02 && p.y < 0.98 ? p.y : 0;
       p.ch = n; p.t = Date.now(); if (!back) p.y = 0; save(true);
       requestAnimationFrame(() => requestAnimationFrame(() => { window.scrollTo(0, back ? back * maxScroll() : 0); onScroll(); }));
@@ -307,6 +323,7 @@
   }
   function md(src) { return window.marked ? marked.parse(src, { gfm: true, headerIds: false, mangle: false }) : "<p>" + esc(src) + "</p>"; }
   // Tables scroll sideways, the two callouts get their look, ABC blocks become notation.
+  // Resolves once the notation is drawn (true when there was any).
   function dress(root) {
     root.querySelectorAll(".prose table").forEach((t) => { const w = document.createElement("div"); w.className = "tbl"; t.parentNode.insertBefore(w, t); w.appendChild(t); });
     root.querySelectorAll(".prose blockquote").forEach((q) => {
@@ -316,8 +333,8 @@
     });
     root.querySelectorAll(".prose a[href^='http']").forEach((a) => { a.target = "_blank"; a.rel = "noopener"; });
     const abc = [...root.querySelectorAll("pre > code.language-abc")];
-    if (!abc.length) return;
-    loadScript("../barline/vendor/abcjs-basic-min.js", () => !!window.ABCJS).then(() => {
+    if (!abc.length) return Promise.resolve(false);
+    return loadScript("../barline/vendor/abcjs-basic-min.js", () => !!window.ABCJS).then(() => {
       abc.forEach((code) => {
         // abcjs sizes the element it draws into, so it draws into one inside the padded frame.
         const frame = document.createElement("div"); frame.className = "abc";
@@ -330,8 +347,8 @@
             add_classes: true, paddingtop: 6, paddingbottom: 6, paddingleft: 4, paddingright: 4, foregroundColor: "currentColor" });
         } catch (e) { frame.replaceWith(pre); }
       });
-      if (reading) { const p = state.books[reading.id]; if (p && p.ch === reading.ch && p.y > 0.02) window.scrollTo(0, p.y * maxScroll()); }
-    }).catch(() => {});
+      return true;
+    }).catch(() => false);
   }
 
   /* where you are in the chapter: the line under the bar, the place kept, the chapter finished at its end */
@@ -377,8 +394,10 @@
     const art = view.querySelector(".reader"); if (art) art.classList.toggle("sans", state.prefs.face === "sans");
   }
   function closeAa() { $("aa").hidden = true; $("aa-btn").setAttribute("aria-pressed", "false"); }
+  function closePr() { $("pr").hidden = true; $("print-btn").setAttribute("aria-expanded", "false"); }
   $("aa-btn").addEventListener("click", () => {
     const open = $("aa").hidden;
+    closePr();
     $("aa").hidden = !open; $("aa-btn").setAttribute("aria-pressed", String(open));
   });
   $("aa").addEventListener("click", (e) => {
@@ -391,13 +410,81 @@
     save(false); applyPrefs();
     window.scrollTo(0, f * maxScroll());
   });
-  document.addEventListener("click", (e) => { if (!$("aa").hidden && !e.target.closest("#aa,#aa-btn")) closeAa(); });
+  document.addEventListener("click", (e) => {
+    if (!$("aa").hidden && !e.target.closest("#aa,#aa-btn")) closeAa();
+    if (!$("pr").hidden && !e.target.closest("#pr,#print-btn")) closePr();
+  });
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") closeAa();
+    if (e.key === "Escape") { closeAa(); closePr(); }
     if (parse().view !== "chapter" || e.target.closest("input,textarea") || e.metaKey || e.ctrlKey || e.altKey) return;
     const r = parse(), go = e.key === "ArrowRight" ? r.n + 1 : e.key === "ArrowLeft" ? r.n - 1 : -1;
     if (go >= 0 && reading && reading.book.chapters[go]) location.hash = "#/" + r.id + "/" + go;
   });
+  /* ---------- print: each book as a PDF, whole or a part at a time ----------
+     The printed books are PDFs that library/build-pdfs.py makes from the layout below, so a page
+     number is the same on every device and School can cite it. books/pages.js says where each part
+     and chapter falls and names the PDFs. The print button lists the parts (the one you are in
+     marked) and the whole book; each opens its PDF, which prints from the browser or the phone. */
+  function printList(id, n) {
+    const P = PAGES[id], pdf = (f) => "books/pdf/" + encodeURIComponent(f);
+    const ch = n == null ? null : chPages(id, n);
+    const item = (href, label, pages, here) => '<a' + (here ? ' class="here"' : "") + ' href="' + href + '" target="_blank" rel="noopener"><span>' + label +
+      "</span><small>" + pages + "</small></a>";
+    $("pr-list").innerHTML = P.parts.map((p) => item(pdf(p.pdf), "Part " + p.n + " · " + esc(p.title), p.from + "–" + p.to, ch && ch.part === p.n)).join("") +
+      item(pdf(P.pdf), "Whole book", P.pages + " pages", false);
+  }
+  $("print-btn").addEventListener("click", () => {
+    const r = parse();
+    if (r.view === "shelf" || !PAGES[r.id]) return;
+    const open = $("pr").hidden;
+    closeAa();
+    if (open) printList(r.id, r.view === "chapter" ? r.n : null);
+    $("pr").hidden = !open; $("print-btn").setAttribute("aria-expanded", String(open));
+  });
+  $("pr").addEventListener("click", (e) => { if (e.target.closest("a")) closePr(); });
+
+  /* The page layout the PDFs are printed from (see books.html's print styles): a title page with
+     the cover, the contents, then each chapter on a new page, a part's opener above its first
+     chapter. Headings are nested Contents / Part / Chapter so the PDF's outline reads the same way,
+     and build-pdfs.py finds the pages from that outline. With `pages` (what pages.js holds for the
+     book) the contents carries page numbers. Resolves once the notation is drawn. */
+  const paper = $("print");
+  function layout(id, pages) {
+    const b = BY_ID[id];
+    return Promise.all([loadBook(id), needMarked()]).then((x) => {
+      const book = x[0], at = (i) => (pages ? (pages.chapters.find((c) => c.i === i) || {}).from || "" : "");
+      const item = (c) => "<li><i>" + (c.num || "") + "</i><span>" + esc(c.title) + "</span><b>" + at(c.i) + "</b></li>";
+      let h = '<section class="pp-title">' + (window.MusicCovers ? '<div class="pp-cover">' + MusicCovers.svg(b) + "</div>" : "") +
+        '<div class="pp-name">' + esc(b.title) + "</div>" + (b.subtitle ? '<div class="pp-sub">' + esc(b.subtitle) + "</div>" : "") + "</section>";
+      h += '<section class="pp-toc"><h1>Contents</h1>';
+      const loose = book.chapters.filter((c) => !c.part);
+      if (loose.length) h += '<ol class="pp-list">' + loose.map(item).join("") + "</ol>";
+      book.parts.forEach((part) => {
+        h += "<h3><small>Part " + part.n + "</small>" + esc(part.title) + '</h3><ol class="pp-list">' + book.chapters.filter((c) => c.part === part).map(item).join("") + "</ol>";
+      });
+      h += "</section>";
+      book.chapters.forEach((c) => {
+        h += '<section class="pp-ch" data-ch="' + c.i + '">';
+        if (c.part && c.part.first === c.i) {
+          h += '<header class="pp-part"><span class="pp-k">Part ' + c.part.n + "</span><h1>" + esc(c.part.title) + "</h1>" +
+            (c.part.md ? '<div class="prose">' + md(c.part.md) + "</div>" : "") + "</header>";
+        }
+        const tag = c.part ? "h2" : "h1";
+        h += '<header class="pp-head">' + (c.num ? '<span class="pp-k">Chapter ' + c.num + "</span>" : "") + "<" + tag + ">" + esc(c.title) + "</" + tag + "></header>" +
+          '<div class="prose">' + md(c.md) + "</div></section>";
+      });
+      paper.className = "";
+      paper.innerHTML = h;
+      document.body.classList.add("printing");
+      return dress(paper).then(() => (document.fonts ? document.fonts.ready : null)).then(() => ({
+        // What build-pdfs.py checks the PDF's outline against, in order.
+        parts: book.parts.map((p) => ({ n: p.n, title: p.title, course: p.course })),
+        chapters: book.chapters.map((c) => ({ i: c.i, num: c.num, title: c.title, part: c.part ? c.part.n : 0, lesson: c.lesson || "" }))
+      }));
+    });
+  }
+  self.MusicBookPrint = { layout: layout };
+
   $("find-btn").addEventListener("click", () => { location.hash = "#/"; requestAnimationFrame(() => { const q = $("q"); if (q) q.focus(); }); });
   applyPrefs();
 

@@ -818,6 +818,13 @@ a.btn:hover,a.btn:focus-visible{text-decoration:none;}
   color:var(--faint);margin-bottom:6px;}
 .lesson{border-top:1px solid var(--line);padding-top:22px;margin-top:8px;}
 .lesson-h{display:flex;align-items:baseline;gap:12px;margin-bottom:4px;}
+/* Bookshelf: where the lesson or course is in the printed books (app.js bookRef). */
+.bookref{display:inline-flex;align-items:center;gap:12px;font-family:var(--ui);font-size:13px;font-weight:600;color:var(--muted);}
+.bookref a{display:inline-flex;align-items:center;gap:6px;color:inherit;text-decoration:none;}
+.bookref a:hover{color:var(--ink, inherit);text-decoration:underline;text-underline-offset:2px;}
+.bookref svg{width:15px;height:15px;flex:none;}
+.lesson > .bookref{display:flex;margin:2px 0 10px;}
+.bookref-print{font-weight:700;}
 .lesson-h .u{font-family:var(--ui);font-size:12px;font-weight:700;letter-spacing:.1em;
   text-transform:uppercase;color:var(--faint);}
 .lesson-h h3{margin:0;font-family:var(--read);font-size:23px;font-weight:600;letter-spacing:-.01em;

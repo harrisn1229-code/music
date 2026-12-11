@@ -18,7 +18,7 @@ Live at <https://harrisn1229-code.github.io/music/> (GitHub Pages, deployed from
 | Barline | `barline/` | Chord charts with a click track; a Theory tab breaks down the progression (key, Roman numerals, what each section does) on the device |
 | Note Cards | `note-cards/` | Flashcards for modes, arpeggios, triads and 7th chords, plus scale degrees, intervals and progressions on the neck |
 | Library | `library/` | No tile of its own: its shelves (Modes, Chords, Arpeggios, Chains, Drills, My files) are each a line in the Library tab's menu |
-| Bookshelf | `library/books.html`, `library/books/` | Books written from School's classes and the notes, read a chapter at a time; each book is a line in the Library tab's Bookshelf section |
+| Bookshelf | `library/books.html`, `library/books/` | Books written from School's classes and the notes, read a chapter at a time; each book is a line in the Library tab's Bookshelf section. Printed as PDFs (a part or the whole book), whose page numbers School shows on every course and lesson |
 | School | `school/` | The curriculum and your progress: classes, lessons, quizzes and tests |
 | Melody & Harmony | `melody/` | Melodies over your chords, a second voice in thirds, sixths or counterpoint, and a progressions routine (T / PD / D / SD) in every key |
 | Ear Training | `ear/` | Scale degrees over a drone: degrees, melodies, singing and hands-free listening |
@@ -57,7 +57,7 @@ shared/vendor/         The Supabase browser library, and marked (Markdown for Li
 cloud/setup.sql        One-time database setup for accounts
 barline/               Barline, self-contained
 note-cards/            Note Cards (reads shared/theory.js)
-library/               Library (reads shared/theory.js; chains.json is built from the vault); books.html, books.js and books/ are Bookshelf
+library/               Library (reads shared/theory.js; chains.json is built from the vault); books.html, books.js and books/ are Bookshelf; books/pdf/ the printed books (build-pdfs.py, fonts in print-fonts/)
 ear/                   Ear Training (index.html, app.js, app.css; synthesizes all its sound)
 melody/                Melody & Harmony (index.html, app.js, app.css; gen.js, harmony.js, learn.js and prog.js are pure; routine.js is the Progressions page; sound from playalong/samples.js)
 tuner/                 Tuner (index.html, app.js, app.css; pitch detection in the browser)
@@ -122,6 +122,25 @@ carries its own colours and draws nothing inside a frame. Every page with it mus
 indicator there and shrinks when you switch to that tab. School has no tile on Home (`home: false`
 in `apps.js`) and no home button in its header; the bar is the way between them. `library.html`
 (the Library shelves) is built without it.
+
+## Printed books
+
+Bookshelf's books print as PDFs in `library/books/pdf/`: each whole book, and each part on its own
+(a part is a School course in a class book). They are made, not printed by the browser, so the page
+numbers are the same everywhere and School can cite them: every course shows its book, part and
+pages (with a Print link for that part), every lesson its chapter and pages. Page 1 is the title
+page, so a range School gives is also the range to print from the whole-book PDF.
+
+```
+python3 library/build-pdfs.py
+```
+
+lays each book out (`MusicBookPrint.layout` in `library/books.js`, the print styles in
+`library/books.html`, fonts from `library/print-fonts/`), prints it with Chromium to Letter, reads
+where every part and chapter landed from the PDF's outline, stamps the page numbers, and writes
+`library/books/pages.js`. When any page moved it rebuilds School too and names the books whose pages
+moved (copies printed before no longer match). Run it after `build-books.py` whenever a book
+changes, and after any change to the print layout or fonts. The same input gives the same PDFs.
 
 ## School
 

@@ -15,7 +15,7 @@
    See README.md for what an app's own page needs (home button, shared
    install and offline files). */
 self.MUSIC = {
-  version: "1.72.0",
+  version: "1.73.0",
   // Files more than one app uses. Kept available offline like everything else.
   shared: ["shared/colors.css", "shared/theory.js", "shared/icons.js", "shared/feelings.js", "shared/account.js", "shared/ai.js", "shared/assistant.js", "shared/settings.js", "shared/log.js", "shared/timer.js", "shared/tabbar.js", "shared/cloud-config.js", "shared/cloud.js", "shared/vendor/supabase.js", "shared/vendor/marked.min.js"],
   // The home screen's own tabs along the bottom, besides Home itself (the bar is shared/tabbar.js: Home,
@@ -102,7 +102,8 @@ self.MUSIC = {
       icon: "icon-192.png",
       sync: { at: "library:books:syncedAt", page: "books.html" },   // Bookshelf's reading places
       // Bookshelf's pages are here; the books themselves (books/*.md) are kept once the shelf has been opened.
-      files: ["index.html", "icon.svg", "icon-192.png", "chains.json", "books.html", "books.js", "books/index.js", "covers.js"]
+      // books/pages.js is where each part and chapter falls in the printed PDFs (books/pdf/, opened online to print).
+      files: ["index.html", "icon.svg", "icon-192.png", "chains.json", "books.html", "books.js", "books/index.js", "books/pages.js", "covers.js"]
     },
     {
       id: "barline",                       // folder name, also the link from the home screen
