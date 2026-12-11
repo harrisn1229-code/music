@@ -39,6 +39,15 @@
   --gut-r:max(16px, env(safe-area-inset-right, 0px));
   color-scheme:light;
 }
+/* Chord-tone aliases for this page's .d-* classes. Theme-independent: ../shared/colors.css switches the
+   --ct-* values for light and dark, so these must sit outside the theme blocks. */
+:root{
+  --d-r:var(--ct-r); --d-r-text:var(--ct-r-text);
+  --d-3:var(--ct-3); --d-3-text:var(--ct-3-text);
+  --d-5:var(--ct-5); --d-5-text:var(--ct-5-text);
+  --d-7:var(--ct-7); --d-7-text:var(--ct-7-text);
+  --d-nk:var(--ct-n);
+}
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
     --bg:#0D0E12; --surface:#181A20; --surface-2:#21242C; --surface-3:#2E323D;
@@ -59,11 +68,6 @@
   --mark:#FFFFFF; --mark-edge:#0B0C0F;
   --key-w:#D8DCE4; --key-b:#0B0C0F; --key-edge:#5B6271; --fretline:#4E5666;
   --sh:0 0 0 1px rgb(255 255 255 / .06);
-  --d-r:var(--ct-r); --d-r-text:var(--ct-r-text);
-  --d-3:var(--ct-3); --d-3-text:var(--ct-3-text);
-  --d-5:var(--ct-5); --d-5-text:var(--ct-5-text);
-  --d-7:var(--ct-7); --d-7-text:var(--ct-7-text);
-  --d-nk:var(--ct-n);
   color-scheme:dark;
 }
 /* Fade between the Music home screen and this app instead of a hard page flash. */
