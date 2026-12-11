@@ -88,9 +88,8 @@
   function appName(id) { return (APPS[id] && APPS[id].name) || (id ? id.charAt(0).toUpperCase() + id.slice(1) : "Other"); }
   var APP_I = {};
   ((self.MUSIC && self.MUSIC.apps) || []).forEach(function (a, i) { APP_I[a.id] = i; });
-  // Tools are grey, a ramp by their order in apps.js; hues are for music meaning.
-  function grey(i) { return self.MusicTimer && MusicTimer.grey ? MusicTimer.grey(i) : "#707786"; }
-  function appColor(id) { return grey(APP_I[id] != null ? APP_I[id] : 2); }
+  // Each tool keeps its own colour, the one on its Home icon (apps.js), so every tool is unique.
+  function appColor(id) { return (APPS[id] && APPS[id].color) || "#8A90A0"; }
 
   /* ---------- state ---------- */
   var S = {

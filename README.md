@@ -512,8 +512,11 @@ of hearing a line and then playing it on guitar in one position, another positio
 - Shades: a chord in its job's family is shaded by its root's degree — T: I dark, iii mid, vi light orange; PD: IV strong,
   ii light violet; D: V dark, vii° light green (`s1…s7` class from the root, `--kd-N` fill). A root outside the family
   (♭VI as PD, ♭II7 as D) keeps the job's anchor colour. Function mode only; Classic ignores the shade classes.
-- Time tracking is grey only, so hues always mean music: `shared/timer.js` injects a theme-aware five-step ramp
-  (`--mt-g1…5`) used by timer tags (`MusicTimer.color` / `grey`), Calendar's tools and the plan's kinds.
+- Time tracking has colours of its own, every one unique: `shared/timer.js` injects a theme-aware palette (`--mt-c1…12`,
+  `--mt-on` for text on a fill) picked away from the music hues where there was room — Guitar red, Production lime,
+  Mixing slate, Songwriting fuchsia, Bass gold, Piano cyan, School indigo; tags of your own take the next free extra
+  (brown, navy, olive, maroon, pine) in tag-list order (`MusicTimer.color` / `swatch`). The plan's kinds use the same
+  colours; Calendar's tools keep their Home icon colour (`apps.js`), so each tool is unique too.
 - Settings › Key colours: Function (default) or Classic (`music:settings.keyColours`; `data-keycolours="classic"` on
   `<html>`), which brings back the old key colours (1 orange, 3 blue, 5 green, 7 pink, 2 4 6 greys) and each tool's old
   chord colouring. Chord-tone colours are the same in both.

@@ -51,27 +51,47 @@
 
   /* ---- settings ---- */
   var TAGS = ["Production", "Mixing", "Songwriting", "Guitar", "Bass", "Piano"];
-  /* Time tracking is grey only: hues are kept for music meaning (shared/colors.css). Five steps,
-     darkest to lightest in the light theme and the reverse in the dark one, as --mt-g1..5 (injected
-     below, so every page has them); the fallback is the light value. */
-  var GREYS = ["#2B2F3A", "#4D5360", "#707786", "#939AA8", "#B2B8C4"];
-  var GREYS_DARK = ["#E6E9F0", "#C3C8D3", "#9FA5B3", "#7C8392", "#5E6472"];
-  function grey(i) { i = ((i % 5) + 5) % 5; return "var(--mt-g" + (i + 1) + "," + GREYS[i] + ")"; }
+  /* Time-tracking colours: one per kind of practice, each its own hue, picked away from the music
+     hues in shared/colors.css (orange, violet, green, blue, pink) where there was room, so a tracking
+     colour never reads as a degree or a chord's job. Theme-aware as --mt-c1..12 (injected below, so
+     every page has them; the fallback is the light value); --mt-on is the text on a filled colour.
+     Tags beyond the built-in ones take the next free colour in the order they appear in the
+     Timer's tag list, so they stay unique too. */
+  var TRACK = [
+    ["#C9323D", "#F07079"],   // 1  Guitar       red
+    ["#5A8A0A", "#A3D33C"],   // 2  Production   lime
+    ["#566785", "#A3B2CB"],   // 3  Mixing       slate
+    ["#A32AB0", "#DA7AE3"],   // 4  Songwriting  fuchsia
+    ["#977400", "#E6C23A"],   // 5  Bass         gold
+    ["#08879B", "#43C7DA"],   // 6  Piano        cyan
+    ["#3A4BC8", "#8D99F6"],   // 7  School       indigo
+    ["#7E5536", "#C9A07F"],   // 8  extra        brown
+    ["#2D4A7C", "#86A2D4"],   // 9  extra        navy
+    ["#66661A", "#C7C762"],   // 10 extra        olive
+    ["#8C2F4A", "#E08AA2"],   // 11 extra        maroon
+    ["#1F6B5F", "#7CC9BC"]    // 12 extra        pine
+  ];
+  var TAG_I = { Guitar: 0, Production: 1, Mixing: 2, Songwriting: 3, Bass: 4, Piano: 5, School: 6 };
+  function swatch(i) { i = ((i % TRACK.length) + TRACK.length) % TRACK.length; return "var(--mt-c" + (i + 1) + "," + TRACK[i][0] + ")"; }
   (function () {
-    function vars(a) { return a.map(function (c, i) { return "--mt-g" + (i + 1) + ":" + c; }).join(";"); }
+    function vars(k, on) { return TRACK.map(function (c, i) { return "--mt-c" + (i + 1) + ":" + c[k]; }).join(";") + ";--mt-on:" + on; }
     var s = document.createElement("style");
-    s.textContent = ":root{" + vars(GREYS) + "}" +
-      "@media (prefers-color-scheme:dark){:root:not([data-theme=light]){" + vars(GREYS_DARK) + "}}" +
-      ":root[data-theme=dark]{" + vars(GREYS_DARK) + "}";
+    s.textContent = ":root{" + vars(0, "#FFFFFF") + "}" +
+      "@media (prefers-color-scheme:dark){:root:not([data-theme=light]){" + vars(1, "#0D0E12") + "}}" +
+      ":root[data-theme=dark]{" + vars(1, "#0D0E12") + "}";
     (document.head || document.documentElement).appendChild(s);
   })();
-  var TAG_GREY = { Guitar: 0, Production: 1, Mixing: 2, Songwriting: 3, Bass: 3, Piano: 4 };
   function color(tag) {
-    if (!tag) return grey(2);
-    if (TAG_GREY[tag] != null) return grey(TAG_GREY[tag]);
+    if (!tag) return "var(--mt-c3," + TRACK[2][0] + ")";
+    var k = Object.keys(TAG_I).filter(function (t) { return t.toLowerCase() === String(tag).toLowerCase(); })[0];
+    if (k) return swatch(TAG_I[k]);
+    // A tag of your own: the next unused extra, by its place in the tag list; else a stable hash.
+    var own = prefs().tags.filter(function (t) { return !Object.keys(TAG_I).some(function (b) { return b.toLowerCase() === t.toLowerCase(); }); });
+    var at = own.indexOf(tag), extra = TRACK.length - 7;
+    if (at >= 0 && at < extra) return swatch(7 + at);
     var h = 0;
     for (var i = 0; i < tag.length; i++) h = (h * 31 + tag.toLowerCase().charCodeAt(i)) >>> 0;
-    return grey(h % 5);
+    return swatch(7 + (h % extra));
   }
   function cleanPrefs(p) {
     p = p && typeof p === "object" ? p : {};
@@ -398,17 +418,17 @@
       "background:#fff;color:#14171F;box-shadow:0 0 0 1px rgb(20 24 44/.08),0 1px 2px rgb(22 26 52/.06);text-decoration:none;" +
       "font:700 .9375rem/1 -apple-system,BlinkMacSystemFont,'SF Pro Text',system-ui,Roboto,'Segoe UI',sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap;-webkit-tap-highlight-color:transparent}" +
       ".mt-pill:active{transform:scale(.95)}" +
-      ".mt-dot{width:.55rem;height:.55rem;border-radius:50%;background:#4D5360;flex:none}" +
-      ".mt-pill[data-phase=break] .mt-dot{background:#B2B8C4}" +
+      ".mt-dot{width:.55rem;height:.55rem;border-radius:50%;background:#5B7F12;flex:none}" +
+      ".mt-pill[data-phase=break] .mt-dot{background:#2C7BD6}" +
       ".mt-pill[data-state=paused] .mt-dot,.mt-pill[data-state=waiting] .mt-dot{background:#8A90A0}" +
       ".mt-pill[data-state=paused] .mt-t{opacity:.55}" +
       ".mt-pill.mt-float{position:fixed;z-index:2147483000;left:calc(env(safe-area-inset-left,0px) + .75rem);bottom:calc(var(--tabbar-h, env(safe-area-inset-bottom,0px)) + .75rem)}" +
       "html.mt-has-pill .brand{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}" +
       "@media (max-width:26rem){html.mt-has-pill .bar-in > .logo,html.mt-has-pill .brand > .logo{display:none}}" +
       "@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .mt-pill{background:#21242C;color:#ECEEF4;box-shadow:0 0 0 1px rgb(255 255 255/.08)}" +
-      ":root:not([data-theme=light]) .mt-dot{background:#C3C8D3}:root:not([data-theme=light]) .mt-pill[data-phase=break] .mt-dot{background:#5E6472}}" +
+      ":root:not([data-theme=light]) .mt-dot{background:#9BC25A}:root:not([data-theme=light]) .mt-pill[data-phase=break] .mt-dot{background:#6AA6EA}}" +
       ":root[data-theme=dark] .mt-pill{background:#21242C;color:#ECEEF4;box-shadow:0 0 0 1px rgb(255 255 255/.08)}" +
-      ":root[data-theme=dark] .mt-dot{background:#C3C8D3}:root[data-theme=dark] .mt-pill[data-phase=break] .mt-dot{background:#5E6472}" +
+      ":root[data-theme=dark] .mt-dot{background:#9BC25A}:root[data-theme=dark] .mt-pill[data-phase=break] .mt-dot{background:#6AA6EA}" +
       "@media (prefers-reduced-motion:no-preference){.mt-pill[data-state=waiting] .mt-dot{animation:mt-blink 1.1s ease-in-out infinite}@keyframes mt-blink{50%{opacity:.2}}}";
     var s = document.createElement("style");
     s.textContent = css;
@@ -501,7 +521,7 @@
     notify: notify,
     askNotify: askNotify,
     color: color,
-    grey: grey,
+    swatch: swatch,
     text: text,
     fmt: fmt,
     shown: shown,

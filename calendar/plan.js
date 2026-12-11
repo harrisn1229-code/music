@@ -41,15 +41,16 @@
 (function () {
   "use strict";
   var KEY = "plan:v1", DOC = "plan", PULL_EVERY = 5 * 60e3, KEEP_WEEKS = 16;
-  // Practice kinds are grey: the ramp shared/timer.js defines (--mt-g1..5), with the light grey as fallback.
-  var FALL = ["#2B2F3A", "#4D5360", "#707786", "#939AA8", "#B2B8C4"];
-  function g(i) { return "var(--mt-g" + (i + 1) + "," + FALL[i] + ")"; }
+  // Practice kinds: each its own colour, from the tracking palette in shared/timer.js (--mt-c*),
+  // the same colour as the Timer tag of that name; the light value is the fallback.
+  var FALL = { 1: "#C9323D", 2: "#5A8A0A", 5: "#977400", 6: "#08879B", 7: "#3A4BC8" };
+  function g(n) { return "var(--mt-c" + n + "," + FALL[n] + ")"; }
   var CATS = [
-    { id: "guitar", name: "Guitar", color: g(0), tags: ["guitar"], inst: true, start: "timer/#tag=Guitar" },
-    { id: "production", name: "Production", color: g(1), tags: ["production", "mixing", "songwriting"], start: "timer/#tag=Production" },
-    { id: "school", name: "School", color: g(2), tags: ["school"], start: "school/#overview" },
-    { id: "bass", name: "Bass", color: g(3), tags: ["bass"], inst: true, start: "timer/#tag=Bass" },
-    { id: "piano", name: "Piano", color: g(4), tags: ["piano"], inst: true, start: "timer/#tag=Piano" }
+    { id: "guitar", name: "Guitar", color: g(1), tags: ["guitar"], inst: true, start: "timer/#tag=Guitar" },
+    { id: "production", name: "Production", color: g(2), tags: ["production", "mixing", "songwriting"], start: "timer/#tag=Production" },
+    { id: "school", name: "School", color: g(7), tags: ["school"], start: "school/#overview" },
+    { id: "bass", name: "Bass", color: g(5), tags: ["bass"], inst: true, start: "timer/#tag=Bass" },
+    { id: "piano", name: "Piano", color: g(6), tags: ["piano"], inst: true, start: "timer/#tag=Piano" }
   ];
   var BY = {};
   CATS.forEach(function (c) { BY[c.id] = c; });
