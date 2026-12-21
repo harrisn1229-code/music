@@ -202,7 +202,22 @@
     const m = Math.max.apply(null, out) || 1;
     return out.map((v) => Math.round(v / m * 100) / 100);
   }
-  function nameIt() { const n = (parseInt(lsGet("multitrack:counter"), 10) || 0) + 1; lsSet("multitrack:counter", String(n)); S.song.name = "Song " + n; }
+  /* The song in Originals, Barline and so on that this one is for (shared/songs.js), if any. While nothing
+     is on the tape it is only asked for; the first take or import names the song after it. */
+  const MS = window.MusicSongs, blank = () => !S.saved && !S.song.name && !any();
+  const linked = () => !MS || !S.song ? null : MS.get("multitrack", S.song.id) || (blank() ? MS.asked() : null);
+  function link(s) {
+    if (blank()) { MS.asked(s); emit("song"); return; }
+    const fine = MS.auto(S.song.name, "multitrack", S.song.id);
+    MS.set("multitrack", S.song.id, s);
+    if (s && fine) { S.song.name = MS.title("multitrack", S.song.id) || S.song.name; dirty(); }
+    emit("song");
+  }
+  function nameIt() {
+    const s = MS && MS.asked();
+    if (s) { MS.set("multitrack", S.song.id, s); S.song.name = MS.title("multitrack", S.song.id); MS.asked(null); if (S.song.name) return; }
+    const n = (parseInt(lsGet("multitrack:counter"), 10) || 0) + 1; lsSet("multitrack:counter", String(n)); S.song.name = "Song " + n;
+  }
 
   /* ---------- opening songs ---------- */
   let turn = 0, loadP = Promise.resolve();    // turn: which song was asked for last, so a slow one can't open over it
@@ -247,13 +262,14 @@
     if (me !== turn) return;
     lsSet(DRAFT, "");
     if (!doc) throw new Error("gone");
+    if (MS) MS.asked(null);
     S.saved = true; lsSet("multitrack:current", id);
     await load(doc);
     St.sweep(id, S.song.tracks.map((t) => t.tape)).catch(() => {});
   }
   const list = () => St.songs().then((a) => (a || []).sort((x, y) => y.updated - x.updated));
   function rename(name) { name = String(name || "").trim().slice(0, 60); if (!name || name === S.song.name) return; S.song.name = name; dirty(); emit("song"); }
-  async function remove(id) { if (id === S.song.id) { turn++; await halt(); await St.deleteSong(id); S.saved = false; lsSet("multitrack:current", ""); await load(newDoc(S.song.n)); } else await St.deleteSong(id); }
+  async function remove(id) { if (MS) MS.clean("multitrack", id); if (id === S.song.id) { turn++; await halt(); await St.deleteSong(id); S.saved = false; lsSet("multitrack:current", ""); await load(newDoc(S.song.n)); } else await St.deleteSong(id); }
   function setTracks(n) { if (n === 4 && S.song.tracks.slice(4).some((t) => t.len)) return false; S.song.n = n; if (n === 4) for (let t = 4; t < 8; t++) if (S.arm[t]) arm(t, false); dirty(); emit("song"); return true; }
 
   /* ---------- the input ---------- */
@@ -444,7 +460,7 @@
   function plan() {                            // the song as the renderer wants it
     const d = JSON.parse(JSON.stringify(S.song));
     d.tracks.forEach((x, t) => { if (t >= d.n) x.len = 0; x.peak = S.pk[t].reduce((m, s) => s ? s.reduce((a, b) => Math.max(a, b), m) : m, 0); });
-    d.end = end();
+    d.end = end(); d.link = linked();
     return d;
   }
   async function work(what, fn) {              // one job at a time, with the tape stopped and saved
@@ -508,6 +524,7 @@
     const d = r.doc, doc = mend({ id: id, name: String(d.name || "Song").slice(0, 60), sr: d.sr || 48000, n: d.n, main: d.main, echo: d.echo, click: d.click, loop: d.loop,
       tracks: d.tracks.map((x, t) => ({ name: String(x.name || "").slice(0, 24), k: x.k, mute: !!x.mute, solo: !!x.solo, in: typeof x.in === "string" ? x.in : "", ch: r.tapes[t] ? r.tapes[t].ch : 1, tape: tapes[t], len: r.tapes[t] ? MAX * (d.sr || 48000) : 0 })) });
     turn++; S.saved = true; await load(doc); await save();
+    const k = d.link; if (MS && k && typeof k.id === "string" && /^(original|chart|piece|cover)$/.test(k.k)) MS.set("multitrack", id, { k: k.k, id: k.id, name: String(k.name || "").slice(0, 200), sub: String(k.sub || "").slice(0, 200) });
   }
 
   /* ---------- recording the mix as it plays ---------- */
@@ -606,8 +623,14 @@
     return o;
   }
 
+  // A song's page can open one of its recordings (#s-<id>), or a blank tape for it (#for=…).
+  function arrive() {
+    const m = /^#s-(.+)$/.exec(location.hash);
+    if (m) try { history.replaceState(history.state, "", location.pathname + location.search); } catch (e) {}
+    return m ? decodeURIComponent(m[1]) : "";
+  }
   async function boot() {
-    const id = lsGet("multitrack:current");
+    const id = arrive() || (MS && MS.asked() ? "" : lsGet("multitrack:current"));
     ensure().catch((e) => emitErr(e.user ? e.message : "No audio here"));
     if (id) { try { await ready; await open(id); return; } catch (e) { lsSet("multitrack:current", ""); S.saved = false; } }
     emit("song");
@@ -618,7 +641,7 @@
     play: play, stop: stop, toggle: toggle, rec: rec, locate: locate, home: home, end: end, any: any, bar: bar, beat: beat, MAX: MAX,
     setLoop: setLoop, setClick: setClick, hearClick: hearClick, arm: arm, setInput: setInput, inputOf: inputOf, level: level, mic: () => mic, devices: devices,
     knob: knob, main: main, echo: echo, flag: flag, nameTrack: nameTrack,
-    list: list, newSong: newSong, open: open, rename: rename, remove: remove, setTracks: setTracks, clear: clear, merge: merge,
+    list: list, linked: linked, link: link, arrive: arrive, newSong: newSong, open: open, rename: rename, remove: remove, setTracks: setTracks, clear: clear, merge: merge,
     exportMix: exportMix, exportTracks: exportTracks, exportSong: exportSong, canM4a: canM4a, importFiles: importFiles,
     recordMix: recordMix, mixes: () => St.mixes(S.song.id).then((a) => (a || []).sort((x, y) => y.created - x.created)), deleteMix: (id) => St.deleteMix(id).then(() => emit("mixes")),
     timing: timing, tested: tested, rtl: rtl, setLat: setLat, skipTiming: () => { P.asked[micLabel()] = 1; savePrefs(); },

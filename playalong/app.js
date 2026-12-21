@@ -219,14 +219,17 @@
     });
   }
   function cardMenu(p) {
-    var d = dialog('<div class="sh-h"><h2>' + esc(p.title) + '</h2></div><div class="menu"><button class="btn" id="mRen" type="button">Rename</button>' + (PA.lists ? '<button class="btn" id="mList" type="button">Add to list…</button>' : '') + (p.pages && p.pages.length ? '<button class="btn" id="mAgain" type="button">Transcribe again</button>' : '') + '<button class="btn" id="mDel" type="button" style="color:var(--danger)">Delete</button></div>');
+    var d = dialog('<div class="sh-h"><h2>' + esc(p.title) + '</h2></div><div class="menu"><button class="btn" id="mRen" type="button">Rename</button>' + (PA.lists ? '<button class="btn" id="mList" type="button">Add to list…</button>' : '') + (window.MusicSongs ? '<button class="btn" id="mRecs" type="button">My recordings</button>' : '') + (p.pages && p.pages.length ? '<button class="btn" id="mAgain" type="button">Transcribe again</button>' : '') + '<button class="btn" id="mDel" type="button" style="color:var(--danger)">Delete</button></div>');
     d.querySelector("#mRen").onclick = function () { askText("Rename", p.title, function (v) { p.title = v; p.updated = Date.now(); ST.save(); renderList(); }); };
     if (d.querySelector("#mList")) d.querySelector("#mList").onclick = function () { PA.lists.addTo(p); };
+    if (d.querySelector("#mRecs")) d.querySelector("#mRecs").onclick = function () { closeDlg(); myRecordings(p); };
     if (d.querySelector("#mAgain")) d.querySelector("#mAgain").onclick = function () { closeDlg(); openAdd(p); };
     d.querySelector("#mDel").onclick = function () {
       confirmBox("Delete “" + p.title + "”?", "Delete", function () { deletePiece(p); });
     };
   }
+  // Recordings of this piece made in Voice Memos, Looper or Multitrack (shared/songs.js). Takes made here, over the score, are rec.js's.
+  function myRecordings(p) { MusicSongs.open({ k: "piece", id: p.id, name: p.title }); }
   function deletePiece(p) {
     (p.pages || []).forEach(function (id) { ST.pgDel(id).catch(function () {}); if (thumbUrls[id]) { URL.revokeObjectURL(thumbUrls[id]); delete thumbUrls[id]; } });
     (p.recordings || []).forEach(function (r) { if (r.mediaId) ST.mediaDel(r.mediaId).catch(function () {}); });
@@ -830,7 +833,7 @@
     h += '<div class="row"><span class="lb">Click</span><div class="chips"><button class="chip" id="cClick" type="button" aria-pressed="false">Click</button><button class="chip" id="cCount" type="button" aria-pressed="false">Count-in</button></div></div>';
     h += '<div class="row"><span class="lb">Speed up each loop</span><div class="chips grow" id="cUp">' + [[0, "Off"], [2, "+2"], [5, "+5"], [10, "+10"]].map(function (s) { return chipBtn(s[1], 'data-u="' + s[0] + '"', false); }).join("") + '</div></div>';
     h += '<div class="row" id="rTarget"><span class="lb">Up to</span><div class="chips grow" id="cTarget">' + [80, 90, 100, 120, 150].map(function (s) { return chipBtn(s + "%", 'data-t="' + s + '"', false); }).join("") + "</div></div>";
-    h += '<div class="row"><span class="lb">Tools</span><div class="chips"><button class="chip ic" id="cClip" type="button">' + ICON.clip + 'Save loop</button><button class="chip ic" id="cFull" type="button">' + ICON.full + 'Full screen</button><button class="chip ic" id="cKeys" type="button">' + ICON.help + "Keys</button>" + (PA.notebook ? '<button class="chip ic" id="cBook" type="button">' + ICON.book + "Notebook</button>" : "") + "</div></div>";
+    h += '<div class="row"><span class="lb">Tools</span><div class="chips"><button class="chip ic" id="cClip" type="button">' + ICON.clip + 'Save loop</button><button class="chip ic" id="cFull" type="button">' + ICON.full + 'Full screen</button><button class="chip ic" id="cKeys" type="button">' + ICON.help + "Keys</button>" + (PA.notebook ? '<button class="chip ic" id="cBook" type="button">' + ICON.book + "Notebook</button>" : "") + (window.MusicSongs ? '<button class="chip ic" id="cRecs" type="button">' + MusicSongs.NOTE + "My recordings</button>" : "") + "</div></div>";
     var notes = transNotes();
     if (notes.length) h += '<details><summary>Notes from the transcription</summary><p>' + esc(notes.join("\n")) + "</p></details>";
     m.innerHTML = h;
@@ -844,6 +847,7 @@
     q("#cClip").onclick = saveClip;
     q("#cFull").onclick = toggleFullscreen;
     q("#cKeys").onclick = function () { closePanels(); showShortcuts(); };
+    if (q("#cRecs")) q("#cRecs").onclick = function () { closePanels(); myRecordings(S.piece); };
     if (q("#cBook")) q("#cBook").onclick = function () { closePanels(); PA.notebook.open(); };
   }
   function syncMore() {

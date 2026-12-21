@@ -634,10 +634,25 @@
     });
   }
   function newSid() {
-    var n = (parseInt(lsGet("looper:counter"), 10) || 0) + 1;
-    lsSet("looper:counter", String(n));
-    S.sid = uid(); S.name = "Loop " + n; S.created = Date.now();
+    var ask = MS && MS.asked();
+    S.sid = uid(); S.created = Date.now();
+    if (ask) { MS.set("looper", S.sid, ask); S.name = MS.title("looper", S.sid); MS.asked(null); }
+    if (!ask || !S.name) {
+      var n = (parseInt(lsGet("looper:counter"), 10) || 0) + 1;
+      lsSet("looper:counter", String(n)); S.name = "Loop " + n;
+    }
     lsSet("looper:current", S.sid);
+  }
+  /* The song this loop is for (shared/songs.js), if any. With nothing recorded yet it is only asked for;
+     the loop takes it, and its name, when it is made. */
+  var MS = window.MusicSongs;
+  function songOf() { return !MS ? null : S.sid ? MS.get("looper", S.sid) : MS.asked(); }
+  function setSong(s) {
+    if (!S.sid) { MS.asked(s); changed("layers"); return; }
+    var fine = MS.auto(S.name, "looper", S.sid);
+    MS.set("looper", S.sid, s);
+    if (s && fine) { S.name = MS.title("looper", S.sid) || S.name; dirty(); }
+    changed("layers");
   }
   var saveT = 0, saving = null;
   function dirty() { clearTimeout(saveT); saveT = setTimeout(save, 500); }
@@ -694,6 +709,7 @@
         var by = {}; (takes || []).forEach(function (x) { by[x.id] = x; });
         var ratio = sr / (doc.sr || sr), conv = Math.abs(ratio - 1) > 1e-9;
         S.sid = doc.id; S.name = doc.name; S.created = doc.created;
+        if (MS) MS.asked(null);
         S.N = conv ? Math.round(doc.N * ratio) : doc.N;
         S.bpm = doc.bpm; S.bars = doc.bars; S.beats = doc.beats; S.guessed = !!doc.guessed;
         doc.layers.forEach(function (m) {
@@ -725,6 +741,7 @@
   }
   function deleteSession(id) {
     var cur = id === S.sid;
+    if (MS) MS.clean("looper", id);
     return tx(["sessions", "takes"], "readwrite", function (t) {
       t.objectStore("sessions").delete(id);
       var idx = t.objectStore("takes").index("sid").openCursor(IDBKeyRange.only(id));
@@ -750,7 +767,7 @@
     return { blob: new Blob([D.wav(mix, sr)], { type: "audio/wav" }), secs: mix.length / sr, mix: mix };
   }
   function toMemos(times) {
-    var x = exportWav(times);
+    var x = exportWav(times), id = uid(), song = songOf();
     return new Promise(function (res, rej) {
       var r = indexedDB.open("music-memos", 1);
       r.onupgradeneeded = function () {
@@ -761,8 +778,8 @@
       r.onerror = function () { rej(r.error); };
       r.onsuccess = function () {
         var d = r.result, t = d.transaction("memos", "readwrite");
-        t.objectStore("memos").put({ id: uid(), name: S.name || "Loop", created: Date.now(), duration: Math.round(x.secs * 100) / 100, type: "audio/wav", size: x.blob.size, peaks: D.peaks(x.mix, 120).p, blob: x.blob });
-        t.oncomplete = function () { d.close(); res(); };
+        t.objectStore("memos").put({ id: id, name: S.name || "Loop", created: Date.now(), duration: Math.round(x.secs * 100) / 100, type: "audio/wav", size: x.blob.size, peaks: D.peaks(x.mix, 120).p, blob: x.blob });
+        t.oncomplete = function () { d.close(); if (song) MS.set("memos", id, song); res(); };
         t.onerror = t.onabort = function () { d.close(); rej(t.error); };
       };
     });
@@ -849,8 +866,14 @@
   }
 
   /* ---------- start up ---------- */
+  // A song's page can open one loop (#l-<id>), or a blank one for that song (#for=…).
+  function arrive() {
+    var m = /^#l-(.+)$/.exec(location.hash), id = m && decodeURIComponent(m[1]);
+    if (m) try { history.replaceState(history.state, "", location.pathname + location.search); } catch (e) {}
+    return id || "";
+  }
   function boot() {
-    var id = lsGet("looper:current");
+    var id = arrive() || (MS && MS.asked() ? "" : lsGet("looper:current"));
     if (!id) return Promise.resolve(false);
     return open(id).catch(function () { lsSet("looper:current", ""); return false; });
   }
@@ -865,7 +888,7 @@
     find: find, layerPhase: layerPhase, setRegion: setRegion, seek: seek, setTempo: setTempo,
     calibrate: calibrate, openMic: openMic, devices: devices, mic: function () { return mic; },
     setPref: setPref, view: view, rtl: rtl,
-    list: list, open: open, newSession: newSession, renameSession: renameSession, deleteSession: deleteSession, save: save,
+    list: list, open: open, newSession: newSession, renameSession: renameSession, songOf: songOf, setSong: setSong, arrive: arrive, deleteSession: deleteSession, save: save,
     exportWav: exportWav, toMemos: toMemos, boot: boot,
     _cap: cap, _tick: tick, _rec: function () { return S.rec; }
   };

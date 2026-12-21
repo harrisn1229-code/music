@@ -6067,6 +6067,7 @@ function songPage(song, s, back) {
         <h2 class="vh">${esc(song.title)}</h2>
         ${meta ? `<p class="songhead-m">${esc(meta)}</p>` : ''}</div></div>
     ${chartBlock(song.id)}
+    ${self.MusicSongs ? `<div class="songrecs"><h3>Recordings</h3><div data-recs="${esc(song.id)}"></div></div>` : ''}
     ${secs.length ? `<div class="songnotes">${secs.map(sec).join('')}</div>` : ''}
     ${coverControl(song)}</div>`;
 }
@@ -6848,6 +6849,11 @@ function fillLocal() {
     if (v.closest('details:not([open])')) return;
     const m = FILES.get(v.dataset.fview);
     if (m) mountView(v, {key: m.key, name: m.name, file: m.file});
+  });
+  // Recordings of this song, made in Voice Memos, Looper or Multitrack (music/shared/songs.js).
+  if (self.MusicSongs) app.querySelectorAll('[data-recs]:not([data-filled])').forEach(b => {
+    const s = SONGS[b.dataset.recs]; b.dataset.filled = '1';
+    if (s) self.MusicSongs.panel(b, {k: 'cover', id: s.id, name: s.title, sub: s.artist});
   });
 }
 

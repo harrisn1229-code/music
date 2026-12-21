@@ -211,7 +211,7 @@ dialog.sheet.small{max-width:24rem;border-radius:var(--r-lg);margin:auto}
 .icon-btn[aria-pressed="true"],.icon-btn.sel{background:var(--sel);color:var(--on-sel)}
 .dock-in.wide{max-width:44rem}
 .chip.sm{height:2rem;min-width:2rem;padding:0 .6rem;font-size:.8125rem}
-.chip.ic{gap:.4rem}
+.chip.ic{grid-auto-flow:column;gap:.4rem}
 .chip.ic svg{width:1rem;height:1rem}
 .chip.ico svg{width:1rem;height:1rem}
 select.field.sel{appearance:none;-webkit-appearance:none;padding:0 1.6rem 0 .8rem;background:var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%239BA1B0' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right .7rem center/.6rem}

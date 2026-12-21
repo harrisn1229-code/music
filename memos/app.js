@@ -43,6 +43,18 @@
     lsSet("memos:counter", String(n));
     return "Memo " + n;
   }
+  /* Songs (shared/songs.js): a memo can be connected to one, and a song's page can ask for a memo of it (#for=…). */
+  var MS = window.MusicSongs;
+  function mark(m) {                                  // the note on a connected memo, with the song unless its name already says it
+    var s = MS && MS.get("memos", m.id);
+    return s ? '<i class="sg">' + MS.NOTE + "</i>" + (m.name.toLowerCase().indexOf(s.name.toLowerCase()) < 0 ? "<b>" + esc(s.name) + "</b> · " : "") : "";
+  }
+  function setSong(m, s) {
+    var fine = MS.auto(m.name, "memos", m.id);
+    MS.set("memos", m.id, s);
+    if (s && fine) { m.name = MS.title("memos", m.id) || m.name; dbPut(STORE, m).catch(function () {}); }
+    render();
+  }
   function uid() { return Date.now().toString(36) + Math.random().toString(36).slice(2, 7); }
 
   /* ---------- IndexedDB ---------- */
@@ -143,7 +155,7 @@
       var open = m.id === openId;
       var li = el("li", { class: "item" + (open ? " open" : "") });
       var head = el("button", { class: "head", type: "button", "aria-expanded": open ? "true" : "false", "aria-label": m.name + ", " + fmt(m.duration) });
-      head.innerHTML = '<span class="t"><span class="n">' + esc(m.name) + '</span><span class="m">' + when(m.created) + " · " + fmt(m.duration) + '</span></span>';
+      head.innerHTML = '<span class="t"><span class="n">' + esc(m.name) + '</span><span class="m">' + mark(m) + when(m.created) + " · " + fmt(m.duration) + '</span></span>';
       var c = el("canvas", { "aria-hidden": "true" });
       head.appendChild(c);
       head.addEventListener("click", function () { toggle(m.id); });
@@ -214,7 +226,9 @@
     ren.addEventListener("click", function () { renaming = true; render(); });
     var sh = el("button", { class: "chip", type: "button", "aria-label": "Share" }, ICON.share);
     sh.addEventListener("click", function () { share(m); });
-    acts.appendChild(ren); acts.appendChild(sh); acts.appendChild(el("span", { class: "sp" }));
+    acts.appendChild(ren); acts.appendChild(sh);
+    if (MS) acts.appendChild(MS.button("memos", m.id, { class: "chip song", set: function (s) { setSong(m, s); } }));
+    acts.appendChild(el("span", { class: "sp" }));
     var del = el("button", { class: "chip", type: "button", "aria-label": "Delete" }, ICON.trash), armT = 0;
     del.addEventListener("click", function () {
       if (!del.classList.contains("arm")) {
@@ -319,6 +333,7 @@
   function remove(m) {
     if (cur && cur.id === m.id) stopPlayback();
     dbDel(STORE, m.id).catch(function () {});
+    if (MS) MS.clean("memos", m.id);
     memos = memos.filter(function (x) { return x.id !== m.id; });
     if (openId === m.id) openId = null;
     render();
@@ -347,10 +362,12 @@
       }, function (e) { try { ctx.close(); } catch (x) {} throw e; });
     });
   }
-  function saveMemo(blob, type, secs, created) {
+  function saveMemo(blob, type, secs, created, song) {
     return analyze(blob).catch(function () { return {}; }).then(function (r) {
       var dur = r.duration && isFinite(r.duration) ? r.duration : secs;
-      var m = { id: uid(), name: nextName(), created: created, duration: Math.round(dur * 100) / 100, type: type || blob.type || "", size: blob.size, peaks: r.peaks || null, blob: blob };
+      var id = uid(), name = "";
+      if (MS && song) { MS.set("memos", id, song); name = MS.title("memos", id); }
+      var m = { id: id, name: name || nextName(), created: created, duration: Math.round(dur * 100) / 100, type: type || blob.type || "", size: blob.size, peaks: r.peaks || null, blob: blob };
       return dbPut(STORE, m).then(function () {
         memos.unshift(m); memos.sort(function (a, b) { return b.created - a.created; });
         render(); return m;
@@ -406,7 +423,7 @@
         try { rec = new MediaRecorder(stream); }   // the picked format can fail even when "supported"; let the browser choose
         catch (e2) { stream.getTracks().forEach(function (t) { t.stop(); }); showErr("Couldn't start recording"); return; }
       }
-      var s = S = { stream: stream, rec: rec, type: rec.mimeType || type, chunks: [], acc: 0, since: Date.now(), created: Date.now(), paused: false, levels: [], finishing: false };
+      var s = S = { stream: stream, rec: rec, type: rec.mimeType || type, chunks: [], acc: 0, since: Date.now(), created: Date.now(), paused: false, levels: [], finishing: false, song: MS ? MS.asked() : null };
       rec.ondataavailable = function (e) { if (e.data && e.data.size) s.chunks.push(e.data); };
       try {
         var AC = window.AudioContext || window.webkitAudioContext;
@@ -430,7 +447,7 @@
 
   function saveDraft() {
     if (!S || !S.chunks.length) return Promise.resolve();
-    return dbPut(DRAFT, { id: "draft", chunks: S.chunks.slice(), type: S.type, created: S.created, duration: elapsed() }).catch(function () {});
+    return dbPut(DRAFT, { id: "draft", chunks: S.chunks.slice(), type: S.type, created: S.created, duration: elapsed(), song: S.song }).catch(function () {});
   }
 
   function renderPause() {
@@ -495,7 +512,7 @@
       S = null; setRecUI(false);
       var blob = new Blob(s.chunks, { type: s.type || (s.chunks[0] && s.chunks[0].type) || "audio/webm" });
       if (!blob.size) { dbDel(DRAFT, "draft").catch(function () {}); playing("record", false); return; }
-      return saveMemo(blob, s.type, secs, s.created).then(function (m) {
+      return saveMemo(blob, s.type, secs, s.created, s.song).then(function (m) {
         playing("record", false);
         logEvent("memo", "Recorded " + m.name + " · " + fmt(m.duration));
         return dbDel(DRAFT, "draft");
@@ -514,7 +531,7 @@
     return dbGet(DRAFT, "draft").then(function (d) {
       if (!d || !d.chunks || !d.chunks.length) { if (d) dbDel(DRAFT, "draft"); return; }
       var blob = new Blob(d.chunks, { type: d.type || d.chunks[0].type || "audio/webm" });
-      return saveMemo(blob, d.type, d.duration || 0, d.created || Date.now()).then(function () { return dbDel(DRAFT, "draft"); });
+      return saveMemo(blob, d.type, d.duration || 0, d.created || Date.now(), d.song).then(function () { return dbDel(DRAFT, "draft"); });
     }).catch(function () {});
   }
 
@@ -523,9 +540,29 @@
   pauseBtn.addEventListener("click", togglePause);
   stopBtn.addEventListener("click", function () { stopRecording(); });
 
+  // Opened from a song's page: what is recorded now is connected to it, until its × is tapped.
+  var forEl = $("for");
+  function showFor() {
+    var s = MS && MS.asked();
+    forEl.hidden = !s; forEl.innerHTML = "";
+    if (!s) return;
+    forEl.appendChild(MS.button("memos", "", { class: "chip song", get: function () { return MS.asked(); }, set: function (x) { MS.asked(x); showFor(); } }));
+  }
+  // …and at one memo (#m-<id>), from the song it is connected to.
+  function goTo() {
+    var m = /^#m-(.+)$/.exec(location.hash), id = m && decodeURIComponent(m[1]);
+    if (!id || !memos.some(function (x) { return x.id === id; })) return;
+    if (openId !== id) toggle(id);
+    try { history.replaceState(history.state, "", location.pathname + location.search); } catch (e) {}
+    var li = listEl.querySelector(".item.open"); if (li) li.scrollIntoView({ block: "center" });
+  }
+  window.addEventListener("hashchange", function () { showFor(); goTo(); });
+  if (MS) MS.on(function () { if (!renaming) render(); });
+  showFor();
+
   window.__memosContext = function () {
-    var n = memos.length;
-    return "In Voice Memos: " + n + " recording" + (n === 1 ? "" : "s") + (S ? ", recording now" : "");
+    var n = memos.length, s = MS && MS.asked();
+    return "In Voice Memos: " + n + " recording" + (n === 1 ? "" : "s") + (S ? ", recording now" : "") + (s ? ", for the song " + s.name : "");
   };
 
   try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(function () {}); } catch (e) {}
@@ -533,7 +570,7 @@
   else {
     dbAll().then(function (all) {
       memos = (all || []).sort(function (a, b) { return b.created - a.created; });
-      render();
+      render(); goTo();
     }).catch(function () { render(); showErr("Can't open saved recordings"); })
       .then(recoverDraft);
   }

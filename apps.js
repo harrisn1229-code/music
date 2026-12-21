@@ -15,9 +15,9 @@
    See README.md for what an app's own page needs (home button, shared
    install and offline files). */
 self.MUSIC = {
-  version: "1.74.0",
+  version: "1.75.0",
   // Files more than one app uses. Kept available offline like everything else.
-  shared: ["shared/colors.css", "shared/theory.js", "shared/icons.js", "shared/feelings.js", "shared/account.js", "shared/ai.js", "shared/assistant.js", "shared/settings.js", "shared/log.js", "shared/timer.js", "shared/tabbar.js", "shared/cloud-config.js", "shared/cloud.js", "shared/vendor/supabase.js", "shared/vendor/marked.min.js"],
+  shared: ["shared/colors.css", "shared/theory.js", "shared/icons.js", "shared/feelings.js", "shared/account.js", "shared/ai.js", "shared/assistant.js", "shared/settings.js", "shared/log.js", "shared/timer.js", "shared/songs.js", "shared/tabbar.js", "shared/cloud-config.js", "shared/cloud.js", "shared/vendor/supabase.js", "shared/vendor/marked.min.js"],
   // The home screen's own tabs along the bottom, besides Home itself (the bar is shared/tabbar.js: Home,
   // School, Calendar, Library; School is its own page). A tab here is part of the home page, not an app:
   // index.html loads its files and draws it in place of the tiles. Saved for offline like everything else.
@@ -64,7 +64,9 @@ self.MUSIC = {
       files: ["index.html"]
     },
     {
+      // No tile: time is entered from the Calendar tab, whose + and practice plan open it.
       id: "timer",
+      home: false,
       section: "practice",
       name: "Timer",
       about: "Pomodoro, timer and stopwatch that log their time to the Practice Log",

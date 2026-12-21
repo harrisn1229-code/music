@@ -3,8 +3,8 @@
    One timer for the whole app. Its state lives on the device under "timer:run" as timestamps,
    not a running count, so it keeps time while the phone is locked, the tab is in the background
    or the page is closed. settings.js loads this file on every page, so:
-   - a running timer shows as a small pill in each tool's top bar (on the home screen, on the
-     Timer tile), and tapping it opens the Timer;
+   - a running timer shows as a small pill in the top bar of the home screen and every tool, and
+     tapping it opens the Timer (which has no tile of its own; the Calendar tab's + opens it too);
    - whichever page is open when a block runs out finishes it: a chime, a notification if
      allowed, the block logged, the pomodoro moved on to its break.
 
@@ -41,7 +41,7 @@
   var embedded = false;
   try { embedded = self !== self.top; } catch (e) { embedded = true; }
   if (/[?&]bridge=1/.test(location.search)) embedded = true;
-  var onTimer = page === "timer", onHome = page === "";
+  var onTimer = page === "timer";
 
   function now() { return Date.now(); }
   function lsGet(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
@@ -457,21 +457,10 @@
     if (moved) { moved.style.marginLeft = moved.getAttribute("data-mt-ml"); moved.removeAttribute("data-mt-ml"); }
     if (pillEl) { pillEl.style.marginLeft = ""; if (pillEl.parentNode) pillEl.parentNode.removeChild(pillEl); }
   }
-  function homeTile(r) {
-    var a = document.querySelector('a.tile-open[href="timer/"]');
-    if (!a) return;
-    var n = a.querySelector(".tile-name");
-    if (!n) return;
-    if (!n.hasAttribute("data-name")) n.setAttribute("data-name", n.textContent);
-    n.textContent = r ? shown(r) : n.getAttribute("data-name");
-    n.style.fontVariantNumeric = r ? "tabular-nums" : "";
-    n.style.fontWeight = r ? "700" : "";
-  }
   function pill() {
     if (embedded || onTimer || !document.body) return;
     var r = load();
-    if (onHome) { homeTile(r); }
-    else if (!r) {
+    if (!r) {
       if (pillEl) { unplace(); pillEl = null; document.documentElement.classList.remove("mt-has-pill"); }
     } else {
       style();
@@ -489,7 +478,7 @@
       pillEl.setAttribute("aria-label", "Timer: " + phaseName(r) + (r.tag ? ", " + r.tag : "") + ", " + shown(r) + (r.waiting ? ", waiting" : r.resumedAt ? "" : ", paused"));
     }
     if (r && !pillIvl) pillIvl = setInterval(pill, 1000);
-    else if (!r && pillIvl) { clearInterval(pillIvl); pillIvl = 0; if (onHome) homeTile(null); }
+    else if (!r && pillIvl) { clearInterval(pillIvl); pillIvl = 0; }
   }
 
   /* ---- start up ---- */

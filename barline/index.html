@@ -805,6 +805,7 @@
 <script src="../shared/account.js"></script>
 <script src="../shared/ai.js"></script>
 <script src="../shared/assistant.js"></script>
+<script src="../shared/songs.js"></script>
 <script src="../shared/cloud-config.js"></script>
 <script src="../shared/cloud.js"></script>
 <script>
@@ -844,6 +845,7 @@
     x20: '<svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 5l10 10M15 5L5 15"/></svg>',
     sparkle: '<svg width="21" height="21" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M9 2.5l1.7 4.8 4.8 1.7-4.8 1.7L9 15.5l-1.7-4.8L2.5 9l4.8-1.7z"/><path d="M15.5 12.5l.8 1.9 1.9.8-1.9.8-.8 1.9-.8-1.9-1.9-.8 1.9-.8z"/></svg>',
     sync: '<svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M15.5 8A6 6 0 005 5.5L3.5 7M4.5 12a6 6 0 0010.5 2.5l1.5-1.5"/><path d="M3.5 3.5V7H7M16.5 16.5V13H13"/></svg>',
+    mic: '<svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="7.5" y="2.5" width="5" height="9" rx="2.5"/><path d="M4.800 9.500a5.200 5.200 0 0 0 10.400 0M10 14.700v2.800"/></svg>',
     trash: '<svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 5.5h13M8 5.5V3.5h4v2M5.5 5.5l.8 10.6a1 1 0 001 .9h5.4a1 1 0 001-.9l.8-10.6"/></svg>',
     up: '<svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 16V4M5 9l5-5 5 5"/></svg>',
     down: '<svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4v12M5 11l5 5 5-5"/></svg>',
@@ -1519,9 +1521,10 @@
   function chartActions(id, fromLibrary){
     const c = charts[id];
     if (!c) return;
-    const items = [];
+    const items = [], song = { k: "chart", id: id, name: c.title, sub: c.artist }, n = MusicSongs.count(song);   // recordings made for it (shared/songs.js)
     if (fromLibrary) items.push({ label: "Open", icon: ICON.open, run: () => openChart(id) });
     items.push(
+      { label: "Recordings" + (n ? " (" + n + ")" : ""), icon: ICON.mic, run: () => MusicSongs.open(song) },
       { label: "Share as text", icon: ICON.share, run: () => shareChart(c) },
       { label: "Duplicate", icon: ICON.dup, run: () => duplicateChart(id, !fromLibrary) },
       { label: "Move to folder", icon: ICON.folder, run: () => setTimeout(() => moveSheet(id), 280) },

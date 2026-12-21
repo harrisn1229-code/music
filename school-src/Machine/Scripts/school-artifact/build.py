@@ -2884,6 +2884,10 @@ def emit_app(d):
                 f.unlink()
     (d / "data/curriculum.json").write_text(jdump(cur), encoding="utf-8")
     (d / "data/eartrain.json").write_text(jdump(EARTRAIN), encoding="utf-8")
+    # The songs on the Covers shelf by name alone, for the rest of Music (music/shared/songs.js): the
+    # recording tools list them, and shouldn't have to read the whole curriculum to do it.
+    (d / "data/songs.json").write_text(jdump([{"id": s_["id"], "title": s_["title"], "artist": s_.get("artist") or ""}
+                                              for s_ in SONGS.values() if not s_.get("collection")]), encoding="utf-8")
     (d / "data/bookpages.json").write_text(jdump(BOOKPAGES), encoding="utf-8")
     shutil.copyfile(HERE / "app.js", d / "app.js")
     shutil.copyfile(HERE / "app.css", d / "app.css")

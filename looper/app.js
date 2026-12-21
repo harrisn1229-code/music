@@ -306,6 +306,8 @@
     $("edit-chip").hidden = !(S.layers.length === 1 && S.layers[0].base && !S.layers[0].prov && !S.rec);
     $("edit-chip").innerHTML = ICON.trim + "Trim";
     $("set-dot").hidden = !!P.calibrated || !S.layers.length;
+    var so = L.songOf(), sc = $("song-chip");
+    sc.hidden = !so; if (so) sc.innerHTML = MusicSongs.NOTE + "<span>" + esc(so.name) + "</span>";
     renderSetup(); renderLen(); renderLayers();
   }
   L.on(function (what) {
@@ -318,6 +320,13 @@
   $("click-chip").addEventListener("click", function () { L.setPref("click", !P.click); });
   $("edit-chip").addEventListener("click", openEditor);
   $("tempo-chip").addEventListener("click", openTempo);
+  $("song-chip").addEventListener("click", function () { MusicSongs.pick(L.songOf(), L.setSong); });
+  if (window.MusicSongs) { MusicSongs.on(function () { renderAll(); }); MusicSongs.list().then(function () { renderAll(); }); }
+  window.addEventListener("hashchange", function () {
+    var id = L.arrive();
+    if (id) L.open(id).catch(function () { showErr("Couldn't open"); });
+    else if (window.MusicSongs && MusicSongs.asked() && S.sid) L.newSession();
+  });
 
   /* ---------- the pedal ---------- */
   mainBtn.addEventListener("click", function () { showErr(""); L.main(); });
@@ -488,6 +497,7 @@
         nm.addEventListener("change", function () { L.renameSession(nm.value); });
         nm.addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); nm.blur(); } });
         cur.appendChild(nm);
+        if (window.MusicSongs) cur.appendChild(MusicSongs.button("looper", S.sid, { class: "btn song", get: L.songOf, set: function (s) { L.setSong(s); nm.value = S.name || ""; } }));
         var row = el("div", { class: "row" });
         row.appendChild(seg([[1, "1×"], [2, "2×"], [4, "4×"], [8, "8×"]], expTimes, function (v) { expTimes = v; }, "Times round"));
         cur.appendChild(row);
@@ -706,7 +716,7 @@
   window.__looperContext = function () {
     var v = L.view(), n = S.layers.length;
     if (!n) return "In Looper: no loop yet (first loop mode: " + P.mode + (P.mode === "tempo" ? ", " + P.bpm + " bpm" : "") + ")";
-    return "In Looper: " + (S.name || "a loop") + ", " + n + " layer" + (n === 1 ? "" : "s") + " (" + S.layers.map(function (l) { return l.name + (l.muted ? " muted" : ""); }).join(", ") + "), " +
+    return "In Looper: " + (S.name || "a loop") + (L.songOf() ? " (for the song " + L.songOf().name + ")" : "") + ", " + n + " layer" + (n === 1 ? "" : "s") + " (" + S.layers.map(function (l) { return l.name + (l.muted ? " muted" : ""); }).join(", ") + "), " +
       (v.bpm ? v.bars + " bars at " + Math.round(v.bpm) + " bpm" : fmt1(v.len) + "s") + (v.playing ? ", playing" : ", stopped") + (S.rec ? ", recording" : "");
   };
   matchMedia("(prefers-color-scheme: dark)").addEventListener("change", function () { renderLayers(); });

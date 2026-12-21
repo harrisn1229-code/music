@@ -12,7 +12,7 @@ Live at <https://harrisn1229-code.github.io/music/> (GitHub Pages, deployed from
 | Calendar (Activity) | `calendar/` | The Practice Log: time spent in each tool and what was done, recorded on its own (no timers to start), in the home screen's Calendar tab. `log/` only forwards old links there |
 | Calendar (Timeline) | `calendar/` | School's term ahead, a day at a time to the end of the term, in the Calendar tab's Timeline view (School's Overview no longer draws it) |
 | Plan | `calendar/plan.js`, `calendar/focus.js` | The week's practice as a checklist (Guitar, Production, School, Bass, Piano by day), ticked off by the Practice Log, in the Calendar's Schedule view; type what you're working on and it suggests drills, lessons and more from School and Library |
-| Timer | `timer/` | Pomodoro, timer and stopwatch for time outside the other tools (production sessions), and time added by hand; logs to the Practice Log by activity |
+| Timer | `timer/` | Pomodoro, timer and stopwatch for time outside the other tools (production sessions), and time added by hand; logs to the Practice Log by activity. No tile: opened from the Calendar tab |
 | Originals | `originals/` | Your own songs: ideas, lyrics, a notes thread, Barline charts filed in Originals, and mix sheets built from the vault (a line in the Library tab) |
 | Scratchpad | `scratchpad/` | A daily brain dump; the assistant sorts it into piles and sends song ideas on to Originals |
 | Barline | `barline/` | Chord charts with a click track; a Theory tab breaks down the progression (key, Roman numerals, what each section does) on the device |
@@ -51,6 +51,7 @@ shared/ai.js           The one Claude connection (your Anthropic API key) every 
 shared/assistant.js    The one AI assistant: a sheet opened from the home screen and every tool's top bar
 shared/log.js          The practice log: loaded by settings.js on every page, counts time and records what was done
 shared/timer.js        The Timer's clock: loaded by settings.js on every page, so a running timer shows and finishes anywhere
+shared/songs.js        Songs and their recordings: connects what Voice Memos, Looper and Multitrack record to a song kept elsewhere
 shared/tabbar.js       The bar along the bottom (Home, School, Calendar, Library), on every page
 shared/cloud.js        The one email account: sign-in, saved data, private files
 shared/cloud-config.js Which Supabase project the account lives in (empty = no accounts)
@@ -448,6 +449,9 @@ id, deletions kept). The assistant reads it with `practice_log`.
 
 ## Timer
 
+It has no tile on Home (`home: false` in `apps.js`; Nate, 2026-12-21: he enters time from the Calendar tab). The
+Calendar's + and the practice plan's blocks open it, and so does the pill of a running timer.
+
 For time the other tools can't see: a production session in the DAW, practice away from the
 phone, or a pomodoro around work in other tools. Three modes: Pomodoro (focus, break, a long break
 every few rounds), Timer (a countdown) and Stopwatch. Each block is for an activity (Production,
@@ -455,7 +459,7 @@ Mixing, Songwriting, Guitar, Bass, Piano, or your own), picked from a row of chi
 
 - `shared/timer.js` does the timing, and `settings.js` loads it on every page. The run is saved as
   timestamps under `timer:run`, so it keeps time with the phone locked or the page closed. A running
-  timer shows as a pill in every tool's top bar (on the home screen, on the Timer tile), and
+  timer shows as a pill in the top bar of the home screen and every tool, and
   whichever page is open when a block runs out finishes it: a chime, a notification if turned on, the
   block logged, the pomodoro on to its break. A worker ticks once a second so a background tab on a
   computer finishes on time.
@@ -683,6 +687,26 @@ as pre-rendered in gleitz/midi-js-soundfonts (https://github.com/gleitz/midi-js-
 (https://creativecommons.org/licenses/by/3.0/). Samples were trimmed, resampled to mono 32 kHz, loudness-matched and re-encoded as MP3.
 Guitar Pro files are read with alphaTab (MPL-2.0, `playalong/vendor/alphatab/`).
 
+## Songs and recordings
+
+A recording made in Voice Memos, Looper or Multitrack can be connected to a song kept elsewhere in Music: an
+idea in Originals, a Barline chart, a cover or a Transcribe piece. It is optional, and nothing asks for it.
+`shared/songs.js` (`window.MusicSongs`) does all of it; its first comment is the full description.
+
+- **From the recording:** "Connect a song" (a memo's row of buttons, Looper's Loops sheet, Multitrack's Songs
+  sheet) opens a picker with search. Once connected the same button names the song, opens it or lets it go.
+- **From the song:** Recordings lists what is connected and opens each one in its tool. It is on the page of an
+  original and of a cover, and in a Barline chart's and a Transcribe piece's ⋯ (My recordings there, as Transcribe
+  has recordings of its own). "+ Recording" starts a new one in any of the three tools (`#for=<kind>:<id>:<name>:<artist>`)
+  or connects one already made.
+- A recording still called "Memo 4", "Loop 2" or "Song 1" takes the song's name ("Vienna", then "Vienna 2"). A name
+  that was typed is left alone.
+- Songs with the same title count as one, so an idea and its Barline chart share their recordings, as do a cover and its
+  chart or piece. An original never shares with a cover, or with anything that names an artist.
+- Connections are kept in `music:songlinks:v1`, on the device like the recordings, not inside them. Delete a
+  recording and its connection goes; delete a song and the recording keeps its name. Multitrack's song zip carries it.
+- The Covers list comes from `school/data/songs.json`, which School's build writes (id, title and artist only).
+
 ## Voice Memos
 
 Records with the microphone's raw sound (echo cancelling, noise suppression and auto gain off, so
@@ -691,7 +715,8 @@ the device in IndexedDB (`music-memos`), never in the account. While recording, 
 awake and the take is saved to a draft every few seconds; leaving the page saves it, and a draft
 left behind becomes a memo the next time Voice Memos opens. Playback slows to 0.5× or 0.75×
 without changing pitch, loops, and shares the file. Recording and listening back count in the
-Practice Log.
+Practice Log. A memo can be connected to a song (see Songs and recordings); opened from a song's page, the song
+shows over the record button and every take goes to it until it is let go.
 
 ## Looper
 

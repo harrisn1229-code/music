@@ -65,10 +65,13 @@ body.recording main{padding-bottom:calc(14rem + env(safe-area-inset-bottom, 0px)
 .head .m{color:var(--muted);font-size:.8125rem;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .head canvas{width:5rem;height:2rem;flex:none;display:block}
 .item.open .head canvas{opacity:.35}
+.sg{display:inline-block;vertical-align:-.16em;margin-right:.3rem;color:var(--rec)}
+.sg svg{width:.9rem;height:.9rem;display:block}
+.head .m b{color:var(--text)}
 .empty{text-align:center;color:var(--muted);font-weight:700;padding:3rem 0 1rem}
 
 /* ---------- player ---------- */
-.player{display:grid;gap:.7rem;padding:.1rem .9rem .9rem}
+.player{display:grid;grid-template-columns:minmax(0,1fr);gap:.7rem;padding:.1rem .9rem .9rem}
 .scrub{position:relative;height:4.5rem;border-radius:var(--r-md);background:var(--surface-2);touch-action:none;cursor:pointer;user-select:none;-webkit-user-select:none}
 .scrub canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 .times{display:flex;justify-content:space-between;color:var(--muted);font-size:.8125rem;font-weight:700;font-variant-numeric:tabular-nums;margin-top:-.25rem}
@@ -85,6 +88,10 @@ body.recording main{padding-bottom:calc(14rem + env(safe-area-inset-bottom, 0px)
 .acts .chip{background:var(--surface-2)}
 .acts .chip[aria-pressed="true"]{background:var(--sel)}
 .acts .sp{flex:1}
+.chip.song{display:inline-flex;align-items:center;gap:.4rem;min-width:2.75rem;max-width:100%;overflow:hidden}
+.acts .chip.song{flex:0 1 auto}
+.chip.song[data-on="1"] svg{color:var(--rec)}
+.for{display:flex;justify-content:center;min-width:0}
 .chip.arm{background:var(--rec);color:var(--on-rec);padding:0 1rem}
 .name-in{width:100%;height:2.75rem;padding:0 .9rem;border-radius:999px;border:2px solid var(--sel);background:var(--surface);color:var(--text);font:inherit;font-weight:700}
 

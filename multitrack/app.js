@@ -224,7 +224,7 @@
       s.e.classList.toggle("armed", S.arm[t]); s.e.classList.toggle("quiet", solo ? !x.solo : x.mute);
     });
     EK.concat(MK).forEach((k) => k.draw()); MF.draw(); drawHeads();
-    text($("song-name"), d.name || "New song");
+    text($("song-name"), d.name || (M.linked() || {}).name || "New song");
     $("loop-chip").setAttribute("aria-pressed", String(d.loop.on)); $("start").classList.toggle("loop", d.loop.on);
     $("click-chip").innerHTML = "Click" + (d.click.on ? " " + d.click.bpm : ""); $("click-chip").setAttribute("aria-pressed", String(d.click.on));
     drawBeat();
@@ -544,7 +544,7 @@
       memos().then((all) => {
         if (!all.length || !sh.isConnected) return;
         const m = grp(sh, "Voice Memos"), ul = el("ul", { class: "songs" }); m.appendChild(ul);
-        all.slice(0, 30).forEach((x) => { const li = el("li", { class: "lp" }), o = btn("lp-open", '<span class="lp-t"><span class="lp-n">' + esc(x.name || "Memo") + '</span><span class="lp-m">' + clock(x.duration) + " · " + day(x.created) + "</span></span>", () => bring([new File([x.blob], (x.name || "Memo") + ".wav", { type: x.blob.type || x.type })], t, g, b)); li.appendChild(o); ul.appendChild(li); });
+        all.slice(0, 30).forEach((x) => { const li = el("li", { class: "lp" }), o = btn("lp-open", '<span class="lp-t"><span class="lp-n">' + esc(x.name || "Memo") + '</span><span class="lp-m">' + clock(x.duration) + " · " + day(x.created) + "</span></span>", () => { const s = window.MusicSongs && MusicSongs.get("memos", x.id); if (s && !song().name && !M.linked()) M.link(s); bring([new File([x.blob], (x.name || "Memo") + ".wav", { type: x.blob.type || x.type })], t, g, b); }); li.appendChild(o); ul.appendChild(li); });
       });
     });
   }
@@ -560,6 +560,7 @@
   function songsSheet() {
     sheet("Songs", (sh) => {
       const g = grp(sh), f = field(song().name, "Name", (v) => M.rename(v)); f.placeholder = "Name this song"; g.appendChild(f);
+      if (window.MusicSongs) g.appendChild(MusicSongs.button("multitrack", song().id, { class: "btn song", get: M.linked, set: (s) => { M.link(s); f.value = song().name; } }));
       const n = el("div"), size = () => { n.innerHTML = ""; n.appendChild(seg([[4, "4 tracks"], [8, "8 tracks"]], song().n, (v) => { if (!M.setTracks(v)) { size(); showErr("Tracks 5 to 8 have sound on them"); } }, "Tracks", true)); };
       size(); g.appendChild(n);
       const row = el("div", { class: "row" }); g.appendChild(row);
@@ -671,7 +672,7 @@
 
   window.__multitrackContext = function () {
     const d = song(), e = M.end() / d.sr, on = d.tracks.map((x, t) => t).filter((t) => t < d.n && (d.tracks[t].len || d.tracks[t].name)), tw = (t) => { const x = d.tracks[t], k = x.k, a = []; ORDER.forEach((n) => { if (Math.abs(k[n] - DEFS[n].def) > 0.004) a.push(DEFS[n].name.toLowerCase() + " " + DEFS[n].fmt(k[n])); }); return (t + 1) + " " + (x.name || "unnamed") + (x.len ? "" : " (empty)") + (x.mute ? " muted" : "") + ", level " + DEFS.vol.fmt(k.vol) + (a.length ? ", " + a.join(", ") : ""); };
-    return "In Multitrack (a " + d.n + "-track recorder with no undo): " + (d.name || "a new song") + ", " + clock(e) + " long" + (d.click.on ? ", click " + d.click.bpm + " bpm" : "") + ". Tracks: " + (on.map(tw).join("; ") || "none recorded") + ". Echo: " + ["time", "fb", "echo", "spring"].map((k) => DEFS[k].name.toLowerCase() + " " + DEFS[k].fmt(d.echo[k])).join(", ") + ". Main: push " + DEFS.push.fmt(d.main.push) + ", speed " + DEFS.spd.fmt(d.main.spd) + ". You can't turn the knobs yourself; suggest settings by these names.";
+    return "In Multitrack (a " + d.n + "-track recorder with no undo): " + (d.name || "a new song") + ", " + clock(e) + " long" + (M.linked() ? ", a recording of " + M.linked().name : "") + (d.click.on ? ", click " + d.click.bpm + " bpm" : "") + ". Tracks: " + (on.map(tw).join("; ") || "none recorded") + ". Echo: " + ["time", "fb", "echo", "spring"].map((k) => DEFS[k].name.toLowerCase() + " " + DEFS[k].fmt(d.echo[k])).join(", ") + ". Main: push " + DEFS.push.fmt(d.main.push) + ", speed " + DEFS.spd.fmt(d.main.spd) + ". You can't turn the knobs yourself; suggest settings by these names.";
   };
 
   let rz = 0; const resized = () => { cancelAnimationFrame(rz); rz = requestAnimationFrame(layout); };
@@ -680,4 +681,10 @@
   if (window.MusicSettings) MusicSettings.onChange(() => { waveKey = ""; });
   try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {}); } catch (e) {}
   layout(); requestAnimationFrame(frame); M.boot();
+  if (window.MusicSongs) { MusicSongs.on(redraw); MusicSongs.list().then(() => { if (song()) redraw(); }); }
+  window.addEventListener("hashchange", () => {
+    const id = M.arrive();
+    if (id) M.open(id).then(() => { zoom = null; open("mix"); }, () => showErr("Couldn't open it"));
+    else if (window.MusicSongs && MusicSongs.asked()) M.newSong();
+  });
 })();

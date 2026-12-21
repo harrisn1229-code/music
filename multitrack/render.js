@@ -133,7 +133,7 @@ const jobs = {
   },
   async zip(d) {
     const song = d.song, files = await jobs.tracks({ song: song, how: "dry", raw: true });
-    const doc = { app: "Music Multitrack", v: 1, name: song.name, sr: song.sr, n: song.n, main: song.main, echo: song.echo, click: song.click, loop: song.loop,
+    const doc = { app: "Music Multitrack", v: 1, name: song.name, sr: song.sr, n: song.n, main: song.main, echo: song.echo, click: song.click, loop: song.loop, link: song.link || null,
       tracks: song.tracks.map((tr, t) => { const f = files.find((x) => x.t === t); return { name: tr.name, k: tr.k, mute: tr.mute, solo: tr.solo, in: tr.in, file: f ? f.name : null, gain: f && f.g !== 1 ? 1 / f.g : 1 }; }) };
     return { blob: zip([entry("song.json", new TextEncoder().encode(JSON.stringify(doc, null, 1)))].concat(files)) };
   },

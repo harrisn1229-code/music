@@ -361,6 +361,8 @@
 
   /* ---------- one idea ---------- */
   var editing = null;   // id of the idea whose page is drawn, so redraws from saves don't disturb typing
+  var saveOpen = null;  // saves what is typed on that page; called on the way out of it, and never after
+  function leaveIdea() { var f = saveOpen; saveOpen = null; if (f) f(); }
   function renderIdea(id, fresh) {
     var o = find(load(), id);
     if (!o) { view.innerHTML = '<p class="empty">Not found</p>'; editing = null; return; }
@@ -375,29 +377,33 @@
         mixLink(o) +
         '<div class="box"><h3>Idea</h3><textarea id="f-idea" rows="3" aria-label="Idea"></textarea></div>' +
         '<div class="box"><h3>Lyrics</h3><textarea id="f-lyrics" class="lyr" rows="5" aria-label="Lyrics"></textarea></div>' +
+        (self.MusicSongs ? '<div class="box"><h3>Recordings</h3><div id="recs"></div></div>' : "") +
         '<div class="thread"><h3>Notes</h3><div id="notes" class="thread"></div>' +
           '<form class="add-note" id="note-form"><textarea id="f-note" rows="1" placeholder="Add a note" aria-label="Add a note"></textarea><button type="submit" class="btn">Add</button></form></div>' +
         '<div class="ed-foot"><button type="button" class="btn bad" id="del">Delete</button></div>' +
       "</div>";
     syncFields(o, true);
     drawThread(o);
-    var fields = { title: "f-title", key: "f-key", bpm: "f-bpm", feel: "f-feel", idea: "f-idea", lyrics: "f-lyrics" };
-    var timer = null;
+    if (self.MusicSongs) MusicSongs.panel(document.getElementById("recs"), { k: "original", id: id, name: o.title });
+    // This page's own boxes, held on to: looked up by name later, they could be another song's.
+    var fields = {}, timer = null;
+    [["title", "f-title"], ["key", "f-key"], ["bpm", "f-bpm"], ["feel", "f-feel"], ["idea", "f-idea"], ["lyrics", "f-lyrics"]].forEach(function (f) { fields[f[0]] = document.getElementById(f[1]); });
     var save = function () {
       clearTimeout(timer);
+      if (saveOpen !== save && saveOpen) return;          // another song's page is open now
       var patch = {};
-      Object.keys(fields).forEach(function (k) { patch[k] = document.getElementById(fields[k]).value; });
+      Object.keys(fields).forEach(function (k) { patch[k] = fields[k].value; });
       var cur = find(load(), id);
       if (!cur) return;
       var changed = Object.keys(patch).some(function (k) { return (k === "title" ? (patch[k].trim() || "Untitled idea") : patch[k]) !== cur[k]; });
       if (changed) updateIdea(id, patch, true);
     };
     Object.keys(fields).forEach(function (k) {
-      var el = document.getElementById(fields[k]);
+      var el = fields[k];
       el.addEventListener("input", function () { if (el.tagName === "TEXTAREA") grow(el); clearTimeout(timer); timer = setTimeout(save, 600); });
       el.addEventListener("blur", save);
     });
-    window.addEventListener("pagehide", save, { once: true });
+    saveOpen = save;
     view.querySelectorAll(".st-picks .pick").forEach(function (b) {
       b.addEventListener("click", function () { save(); updateIdea(id, { status: b.dataset.st }, true); syncFields(find(load(), id)); });
     });
@@ -412,7 +418,7 @@
       drawThread(find(load(), id));
     }
     document.getElementById("del").addEventListener("click", function () {
-      save();
+      save(); saveOpen = null;
       var prev = deleteIdea(id);
       location.hash = "#/";
       if (prev) toast("Deleted", function () { restoreIdea(prev); });
@@ -494,8 +500,10 @@
     toastTimer = setTimeout(function () { t.remove(); }, undo ? 5000 : 2200);
   }
 
+  window.addEventListener("pagehide", function () { if (saveOpen) saveOpen(); });
   window.addEventListener("hashchange", function () {
     var was = route;
+    leaveIdea();
     readRoute();
     // A brand-new idea left without a word in it is dropped.
     if (was.view === "idea" && (route.view !== "idea" || route.id !== was.id)) {

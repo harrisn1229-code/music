@@ -191,6 +191,8 @@ main{padding:calc(1.25rem + env(safe-area-inset-top,0px)) max(1.5rem, env(safe-a
 .songpage .songhead-b .vh{font-size:1.5rem;line-height:1.15;}
 .songnotes{display:flex;flex-direction:column;gap:8px;}
 .songsec .rd-b{padding-top:4px;}
+.songrecs{display:flex;flex-direction:column;gap:4px;}
+.songrecs h3{margin:0;font-size:.8125rem;font-weight:700;color:var(--muted);}
 .songpage .songhead-c{margin-top:4px;}
 
 
