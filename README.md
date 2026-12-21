@@ -27,6 +27,7 @@ Live at <https://harrisn1229-code.github.io/music/> (GitHub Pages, deployed from
 | Transcribe | `playalong/` | Photograph sheet music or tab; Claude reads it once, then it plays back with a moving cursor, click, count-in, loop and tempo control |
 | Voice Memos | `memos/` | Record yourself playing and listen back: waveform, slow-down, loop, share |
 | Looper | `looper/` | A loop pedal: record a loop, trim it to time, layer parts on top (overdubs), export the mix |
+| Multitrack | `multitrack/` | A four or eight track recorder in one window: overdub, punch in, loop a section, merge tracks and mix, with a channel strip on every track, one echo and spring reverb, and no undo |
 | Circle of Fifths | `circle/` | The circle with key signatures, scales, diatonic chords and common progressions in any key |
 
 Everything runs in the browser and is saved on the device. Three optional
@@ -66,6 +67,7 @@ timer/                 Timer (index.html, app.js, app.css; the timing itself is 
 playalong/             Transcribe, formerly Play Along (index.html, app.css and score/store/engine/transcribe/views/abc/viz/app/lists/notebook/sync/fix .js; samples, importer; photos in IndexedDB, scores in localStorage)
 memos/                 Voice Memos (index.html, app.js, app.css; recordings kept in IndexedDB on the device)
 looper/                Looper (index.html, app.js, app.css; engine.js, dsp.js, worklet.js; loops kept in IndexedDB on the device)
+multitrack/            Multitrack (index.html, app.js, app.css, engine.js; tape.js, dsp.js and machine.js are the sound, run by worklet.js live and render.js in the background; store.js, files.js; songs kept in IndexedDB on the device)
 circle/                Circle of Fifths (index.html, app.js, app.css; reads shared/theory.js)
 originals/             Originals (index.html, app.js, app.css; owns the assistant's Originals tools); mixes.js is its mix sheets, built from the vault by build-mixes.py
 scratchpad/            Scratchpad (index.html, app.js, app.css; owns the assistant's Scratchpad tools)
@@ -249,7 +251,7 @@ bars filling toward each kind's target, with done/target beside them (`1.5/6h`).
   by hand, skip it, or move it to another day; + beside Practice adds a block to that day. Reset
   week (shown once a week has changes) puts the default back, keeping hand ticks.
 - **What fills a block:** the Timer's blocks by activity (Production, Mixing and Songwriting are
-  Production); School and Ear Training count as School; Originals, Scratchpad and Barline as Production;
+  Production); School and Ear Training count as School; Originals, Scratchpad, Barline and Multitrack as Production;
   the Metronome as the instrument picked at its top (Guitar | Bass | Piano), its time in a session
   shared out by how long it played on each (logged stretches carry `inst`); every other tool as
   Guitar. Bass and Piano also fill from the Timer (tapping one of those blocks opens the Timer on
@@ -725,6 +727,58 @@ Practice Log counts the time looping or recording (`loop`). Files: `dsp.js` (ons
 fit, layer rendering, WAV; plain functions that run in Node too), `engine.js` (`window.Looper`: mic,
 capture, clock, layers, recording, saving), `app.js` (UI).
 
+## Multitrack
+
+A tape-style recorder for songs: four tracks (eight on a computer, or whenever a song is switched to
+eight in Songs). It keeps to a few limits on purpose: one window, no plugins, one echo, and no undo.
+What you record over is gone, clearing clears, merging prints. Everything stays on the device (IndexedDB
+`music-multitrack`); prefs in `multitrack:prefs:v1`, the open song in `multitrack:current`.
+
+- **Recording.** ● arms a track (which opens the microphone; it closes again when nothing is armed) and
+  the red button records, after a count-in if one is set. With nothing armed it takes the first empty track,
+  and a track goes off record by itself after its first take, so the next press never lands on it; one armed by
+  hand to be fixed stays armed. While the tape rolls the red button punches in and out. With an interface,
+  each armed track takes its own input, or a pair makes a stereo track, all at once; with a single
+  microphone only one track is armed at a time.
+- **Loop.** Hold ⏮ (or tap Loop) and drag the blue ends; they snap to bars when the click is on. Recording
+  round a loop keeps going: each pass replaces the last, and a pass stopped before half way leaves the one
+  before it.
+- **Strip.** Low cut, Low, Mid, Freq, High, Drive, Comp, Echo (the send), Pan and the fader; double-tap puts one back.
+  Knobs shape playback, not the recording, until tracks are merged. On a phone, tap a strip's number for its
+  knobs; its ⋯ has the name, input, Import, Merge and Clear.
+- **Echo.** Three playback heads, Repeat (past about 90 it feeds itself), and a spring reverb.
+- **Main.** Push drives the bus, which leans back harder the more it is fed (the amber bar is how
+  hard). Speed runs the tape faster or slower, pitch and all, while playing or recording; Warble is the
+  tape's wander (0 turns it off). Record mix takes the main output down live from the top, fader moves included.
+- **Merge** prints the chosen tracks through their strips onto one stereo track, with their share of the echo if
+  asked, and empties the rest. Speed, Warble and the master are left out, as they still apply afterwards.
+- **Share.** The mix as WAV (or M4A where the browser can make one), the tracks as WAVs that line up from the
+  start, or the whole song as a zip that opens in Multitrack on another device with every knob where it was.
+  Import (Songs, or a track's ⋯) takes sound files, Voice Memos and those zips, starting at the playhead.
+- **Click.** Tempo by typing or tapping, five metres, and what comes before a recording: one or two bars counted in,
+  or the song itself playing into it. The count is on the song's own bars when the click is on.
+- **Timing.** Before the first overdub on an input it offers a test: eight ticks out, listened for coming back.
+  The round trip is kept per input and taken off everything recorded there. (Until then it uses Looper's.)
+- Keys: Space, R, 1-8 to arm, L, K for the click, Home, arrows. A page-turner pedal: page down records, page up
+  plays and stops.
+
+How it is built:
+
+- `tape.js` stores the tracks (16-bit chunks with a scale per 512 samples, so quiet playing keeps its detail; the
+  scales are also the waveform drawn), reads them at any speed, and writes takes onto them with a short crossfade at each end.
+- `dsp.js` is the strip, the echo and springs, the bus and the click. `machine.js` puts them together with
+  the transport. Each input frame is written where the tape was when the player heard it: every frame sent out is
+  noted with its tape position, and a recording looks up the one from a round trip ago. That is what keeps overdubs,
+  punches and loop passes on the sample at any speed.
+- `worklet.js` runs the machine on the audio thread. `render.js` is a worker that runs the same machine faster than
+  real time for mixes, tracks and merges, reading the audio from storage a few seconds at a time.
+- `engine.js` (`window.Multitrack`) is the song, saving, the input and the transport; `store.js` the database;
+  `files.js` WAV, zip and M4A; `app.js` the screen.
+- A track points at its tape by id, so clearing, importing and merging are a new tape and one save: a track is
+  never half replaced. Tapes nothing points at are swept when a song opens.
+
+Practice Log counts the time rolling (`multitrack`), and the plan files it under Production.
+
 ## Accounts
 
 A Music account is an email and a password, and it is one sign-in for the whole app: the cloud
@@ -775,7 +829,7 @@ way it reaches yours (the second time they open it). What is theirs comes from t
 | School's chord charts, album art, book scans (the bucket's shared files) | members can see them | |
 | School progress, Originals, Barline charts, Note Cards ratings, Scratchpad, practice log and plan, Library's practice history, Bookshelf, Transcribe's pieces | | in their account (`app_data`, only ever theirs) |
 | Transcribe's photos and recordings | | their own folder in the bucket |
-| Voice Memos, Looper, settings, the Claude API key | | on each device only |
+| Voice Memos, Looper, Multitrack, settings, the Claude API key | | on each device only |
 
 No GitHub token is needed: the email account is the sync (the gist token in Sync between devices is
 the older way, for devices that never signed in). To bring someone in:

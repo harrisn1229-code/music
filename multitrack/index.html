@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Multitrack</title>
+<meta name="description" content="A four or eight track recorder: record, overdub, punch in, merge and mix. Works offline.">
+<meta name="theme-color" content="#F2F3F6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0D0E12" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Music">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="format-detection" content="telephone=no">
+<!-- Multitrack is one of the apps inside Music, so it installs and works offline through the files one folder up. -->
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<script src="../shared/settings.js"></script>
+<link rel="stylesheet" href="app.css">
+</head>
+<body class="still">
+<script src="../shared/tabbar.js" data-app></script>
+
+<header class="bar">
+  <div class="bar-in">
+    <a class="icon-btn" id="nav" href="../" aria-label="Music home, all apps"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.500 9.200 10 3.600l6.500 5.600"/><path d="M5.200 8.200v7.300h9.600V8.200"/></svg></a>
+    <svg class="logo" viewBox="0 0 512 512" aria-hidden="true"><style>.mlt{fill:#fff;stroke:rgb(20 24 44/.1);stroke-width:8}.mll{stroke:#7A4E2D}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .mlt{fill:#000;stroke:rgb(255 255 255/.14)}:root:not([data-theme="light"]) .mll{stroke:#A28069}}:root[data-theme="dark"] .mlt{fill:#000;stroke:rgb(255 255 255/.14)}:root[data-theme="dark"] .mll{stroke:#A28069}</style><rect class="mlt" x="4" y="4" width="504" height="504" rx="110"/><g class="mll" transform="translate(107.5 107.5) scale(12.04)" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><circle cx="8" cy="11" r="2"/><circle cx="16" cy="11" r="2"/><path d="M10 11h4"/><path d="M6.8 19l1.3-3h7.8l1.3 3"/></g></svg>
+    <button class="title" id="song-btn" type="button" aria-haspopup="dialog"><span class="brand" id="song-name">Multitrack</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4.500 6 7.500 9 4.500"/></svg></button>
+    <span class="bar-sp"></span>
+    <button class="icon-btn" id="share-btn" type="button" aria-label="Share"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 12V3"/><path d="M6.500 6.200 10 2.800l3.500 3.400"/><path d="M4.500 9.500v5.700a1.800 1.800 0 0 0 1.800 1.800h7.400a1.800 1.800 0 0 0 1.800-1.800V9.500"/></svg></button>
+    <button class="icon-btn" id="set-btn" type="button" aria-label="Settings"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3.500 6h6M13.500 6h3M3.500 14h2M9.500 14h7"/><circle cx="11.500" cy="6" r="2"/><circle cx="7.500" cy="14" r="2"/></svg></button>
+    <button class="icon-btn" id="ai-btn" type="button" data-assistant aria-label="Assistant"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M9 2.500l1.700 4.800 4.800 1.700-4.800 1.700L9 15.500l-1.700-4.800L2.500 9l4.800-1.700z"/><path d="M15.500 12.500l.8 1.900 1.900.8-1.900.8-.8 1.900-.8-1.900-1.900-.8 1.900-.8z"/></svg></button>
+  </div>
+</header>
+
+<main class="desk" id="desk">
+  <div class="rack" id="rack">
+    <div class="pager" id="pager" hidden></div>
+    <!-- the strips go here -->
+    <section class="panel echo" id="echo" aria-label="Echo">
+      <h2>Echo</h2>
+      <div class="knobs" id="echo-knobs"></div>
+      <div class="heads" id="heads" role="group" aria-label="Playback heads"></div>
+    </section>
+    <section class="panel beat" id="beat" aria-label="Click">
+      <h2>Click</h2>
+      <div id="beat-in"></div>
+    </section>
+    <section class="panel main" id="mains" aria-label="Main">
+      <button class="p-open" id="main-open" type="button" aria-label="Main">Main</button>
+      <h2>Main</h2>
+      <div class="knobs" id="main-knobs"></div>
+      <div class="s-main">
+        <div class="fader" id="main-fader"></div>
+        <div class="meter" id="main-meter"><i><b><em></em></b><u></u></i><i><b><em></em></b><u></u></i><s aria-hidden="true"><b></b></s></div>
+      </div>
+      <button class="mixrec" id="mixrec" type="button" aria-pressed="false"><i></i>Record mix</button>
+    </section>
+  </div>
+
+  <div class="chips" id="chips">
+    <button class="chip" id="bank" type="button" hidden>5–8</button>
+    <button class="chip" id="echo-chip" type="button" aria-pressed="false">Echo</button>
+    <button class="chip" id="main-chip" type="button" aria-pressed="false">Main</button>
+    <button class="chip" id="click-chip" type="button">Click</button>
+    <button class="chip" id="loop-chip" type="button" aria-pressed="false">Loop</button>
+  </div>
+
+  <section class="tape" id="tape" aria-label="Tape">
+    <div class="t-head"><output class="now" id="now">0:00.0</output><span class="bb" id="bb"></span><span class="left" id="left"></span></div>
+    <div class="reel" id="reel" role="slider" tabindex="0" aria-label="Position" aria-valuemin="0" aria-valuemax="0" aria-valuenow="0">
+      <canvas id="wave" aria-hidden="true"></canvas>
+      <canvas id="live" aria-hidden="true"></canvas>
+      <div class="band" id="band" hidden></div>
+      <div class="head" id="head"></div>
+      <button class="grip a" id="grip-a" type="button" aria-label="Loop start" hidden></button>
+      <button class="grip b" id="grip-b" type="button" aria-label="Loop end" hidden></button>
+    </div>
+  </section>
+
+  <footer class="dock" id="dock">
+    <p class="err" id="err" role="status" hidden></p>
+    <div class="ctl">
+      <button class="side" id="start" type="button" aria-label="Back to the start"></button>
+      <button class="side" id="back" type="button" aria-label="Back"></button>
+      <button class="go" id="play" type="button" aria-label="Play"></button>
+      <button class="side" id="fwd" type="button" aria-label="Forward"></button>
+      <button class="rec" id="rec" type="button" aria-label="Record"><span id="rec-in"></span></button>
+    </div>
+  </footer>
+</main>
+
+<div class="scrim" id="scrim" hidden></div>
+<input type="file" id="file" accept="audio/*,.wav,.mp3,.m4a,.aif,.aiff,.flac,.zip" multiple hidden>
+
+<noscript><p>Multitrack needs JavaScript turned on.</p></noscript>
+<script src="../shared/ai.js"></script>
+<script src="../shared/assistant.js"></script>
+<script src="tape.js"></script>
+<script src="dsp.js"></script>
+<script src="files.js"></script>
+<script src="store.js"></script>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+<script>
+(function () {
+  if (window.MusicAssistant) MusicAssistant.mount({
+    app: "multitrack", button: document.getElementById("ai-btn"),
+    context: function () { return window.__multitrackContext ? window.__multitrackContext() : "In Multitrack."; }
+  });
+  /* offline: Music's shared service worker, one folder up */
+  if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) {
+    window.addEventListener("load", function () { navigator.serviceWorker.register("../sw.js").catch(function () {}); });
+  }
+})();
+</script>
+</body>
+</html>

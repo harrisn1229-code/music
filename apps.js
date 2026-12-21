@@ -15,7 +15,7 @@
    See README.md for what an app's own page needs (home button, shared
    install and offline files). */
 self.MUSIC = {
-  version: "1.73.0",
+  version: "1.74.0",
   // Files more than one app uses. Kept available offline like everything else.
   shared: ["shared/colors.css", "shared/theory.js", "shared/icons.js", "shared/feelings.js", "shared/account.js", "shared/ai.js", "shared/assistant.js", "shared/settings.js", "shared/log.js", "shared/timer.js", "shared/tabbar.js", "shared/cloud-config.js", "shared/cloud.js", "shared/vendor/supabase.js", "shared/vendor/marked.min.js"],
   // The home screen's own tabs along the bottom, besides Home itself (the bar is shared/tabbar.js: Home,
@@ -30,7 +30,7 @@ self.MUSIC = {
   // another tab. Within a section, tiles follow its "order" (ids of apps and shortcuts); any it
   // leaves out follow, in the order below.
   sections: [
-    { id: "apps", name: "Apps", order: ["looper", "playalong", "note-cards", "ear", "melody", "scratchpad", "barline"] },
+    { id: "apps", name: "Apps", order: ["looper", "multitrack", "playalong", "note-cards", "ear", "melody", "scratchpad", "barline"] },
     { id: "practice", name: "Tools" },
     { id: "songs", name: "Songs", tab: "library", order: ["originals", "covers"] },
     { id: "reference", name: "Reference", tab: "library", order: ["circle", "colours", "modes", "chords", "arps", "chains", "drills", "files"] },
@@ -197,6 +197,16 @@ self.MUSIC = {
       color: "#C02D8E",
       icon: "icon-192.png",
       files: ["index.html", "app.js", "app.css", "engine.js", "dsp.js", "worklet.js", "icon.svg", "icon-192.png"]
+    },
+    {
+      id: "multitrack",
+      section: "apps",
+      name: "Multitrack",
+      about: "A four or eight track recorder: overdub, punch in, merge and mix",
+      color: "#7A4E2D",
+      icon: "icon-192.png",
+      // tape.js, dsp.js and machine.js are the sound itself: loaded onto the audio thread with worklet.js, and into render.js, the background worker
+      files: ["index.html", "app.js", "app.css", "engine.js", "store.js", "files.js", "tape.js", "dsp.js", "machine.js", "worklet.js", "render.js", "icon.svg", "icon-192.png"]
     },
     {
       id: "playalong",

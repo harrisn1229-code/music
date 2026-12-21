@@ -47,6 +47,7 @@
     { k: "Tool", t: "Barline", go: "barline/", w: "chart charts changes lead sheet progression form comping standard standards tune tunes" },
     { k: "Tool", t: "Transcribe", go: "playalong/", w: "sheet music notation reading sight read tab tablature play along etude" },
     { k: "Tool", t: "Looper", go: "looper/", w: "loop looping backing track jam improvise improvising improvisation solo soloing" },
+    { k: "Tool", t: "Multitrack", go: "multitrack/", d: "production", w: "record recording overdub overdubs overdubbing layer layers demo demos song songs track tracks multitrack tape bounce mix mixing arrange arranging arrangement harmony harmonies double doubling punch" },
     { k: "Tool", t: "Voice Memos", go: "memos/", w: "record recording yourself listen back" },
     { k: "Tool", t: "Scratchpad", go: "scratchpad/", d: "production", w: "ideas idea lyrics lyric brain dump notes songwriting writing" }
   ];
