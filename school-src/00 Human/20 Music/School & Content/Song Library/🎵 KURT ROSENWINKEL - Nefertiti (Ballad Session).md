@@ -18,6 +18,7 @@ tags:
 progressions: []
 music_enriched: true
 enrich_checked: 2026-09-23
+cover: "https://upload.wikimedia.org/wikipedia/en/0/09/Miles_Davis_-_Nefertiti.jpg"
 ---
 
 ```song-pickup
