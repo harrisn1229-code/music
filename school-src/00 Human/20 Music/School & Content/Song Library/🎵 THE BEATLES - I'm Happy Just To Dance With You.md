@@ -9,7 +9,7 @@ year: 1964
 album: "A Hard Day's Night"
 structure: "Intro + Refrain (second half) · Verse · Verse · Refrain · Verse · Refrain · Verse · Outro (with complete ending)"
 composition: "Recorded 1st March 1964, Abbey Road 2. Released UK 10th July 1964 (LP \"A Hard Day's Night\"); US 26th June 1964 (LP \"A Hard Day's Night\")."
-cover: "https://upload.wikimedia.org/wikipedia/en/thumb/e/e6/HardDayUK.jpg/250px-HardDayUK.jpg"
+cover: "https://upload.wikimedia.org/wikipedia/en/e/e6/HardDayUK.jpg"
 source: pollack notes-on
 tags:
   - rock

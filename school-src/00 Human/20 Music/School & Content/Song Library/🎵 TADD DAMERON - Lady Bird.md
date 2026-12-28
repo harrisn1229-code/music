@@ -11,7 +11,7 @@ instruments: [jazz combo, guitar]
 composition: Composed by Tadd Dameron; several differing lead-sheet melody versions circulate (Larsen notes the older Berklee "real book" version differs from others he's seen). Miles Davis's bebop contrafact "Half Nelson" is written over the same changes. Prized as an early-jazz-repertoire tune because every chord change moves to a harmonically distant/contrasting chord, making the form's location easy to track by ear, and because its turnaround's descending-major-third motion is a compact, low-stakes entry point into "Giant Steps"-style changes.
 year: 1948
 album: "The Fabulous Fats Navarro, Vol. 2"
-cover: https://upload.wikimedia.org/wikipedia/en/thumb/7/7a/The_Fabulous_Fats_Navarro%2C_Vol._2.jpg/250px-The_Fabulous_Fats_Navarro%2C_Vol._2.jpg
+cover: https://upload.wikimedia.org/wikipedia/en/7/7a/The_Fabulous_Fats_Navarro,_Vol._2.jpg
 source: youtube enrichment
 tags: [jazz-standard, guitar, harmonic-analysis, pentatonic, lydian-dominant, altered-scale, triad-pairs, turnaround]
 progressions: [ii-V-I, turnaround]

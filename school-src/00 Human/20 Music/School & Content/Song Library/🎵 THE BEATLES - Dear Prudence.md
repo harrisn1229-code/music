@@ -7,7 +7,7 @@ key: "D major (Mixolydian)"
 year: 1968
 album: "The Beatles (White Album)"
 bpm: 76
-cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/TheBeatles68LP.jpg/250px-TheBeatles68LP.jpg"
+cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/TheBeatles68LP.jpg/500px-TheBeatles68LP.jpg"
 structure: "Intro · Verse · Verse · Bridge · Verse · Verse' · Outro (fade-out)"
 composition: "Recorded 28th-30th August 1968, Trident Studios. Released UK 22nd November 1968 (LP \"White Album\"); US 25th November 1968 (LP \"White Album\")."
 source: pollack notes-on

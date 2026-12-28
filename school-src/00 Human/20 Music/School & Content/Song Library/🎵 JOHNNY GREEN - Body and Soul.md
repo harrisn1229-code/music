@@ -8,7 +8,6 @@ bpm: 100-120
 structure: 32-bar AABA
 year: 1929
 album:
-cover:
 feel: ballad, harmonically dense
 instruments: [tenor saxophone, guitar, jazz combo]
 composition: "Composed 1929 by Johnny Green (lyrics Edward Heyman/Robert Sour/Frank Eyton), written for Gertrude Lawrence. Coleman Hawkins' 1939 recording — largely improvised over the harmony rather than the written melody — is the landmark version, credited with helping establish the tenor sax as a leading jazz voice. One of the most-recorded jazz songs ever (~3,000 versions)."
@@ -18,6 +17,7 @@ progressions: [ii-V-I]
 swept: 2026-08-12
 enrich_checked: 2026-09-02
 enrich_note: "album/cover left blank — the landmark Coleman Hawkins 1939 recording predates the LP era and was released as a single (RCA Bluebird), not on an original album; later compilations all use the 'Body and Soul' title inconsistently, no single canonical album/cover"
+cover: "https://upload.wikimedia.org/wikipedia/en/9/9e/Body_and_Soul_%28Coleman_Hawkins_album%29.jpg"
 ---
 
 ```song-pickup

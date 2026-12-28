@@ -7,7 +7,7 @@ key: "G major"
 bpm: 131
 year: 1963
 album: "Past Masters, Vol. 1"
-cover: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Past_Masters_1.PNG/250px-Past_Masters_1.PNG
+cover: https://upload.wikimedia.org/wikipedia/commons/f/f5/Past_Masters_1.PNG
 structure: "Intro · Verse · Verse · Bridge · Verse · Bridge · Verse · Outro (complete ending)"
 composition: "Recorded 17th October 1963, Abbey Road 2. Released UK 29th November 1963 (A Single / \"This Boy\"); US 26th December 1963 (A Single / \"I Saw Her Standing There\")."
 source: pollack notes-on

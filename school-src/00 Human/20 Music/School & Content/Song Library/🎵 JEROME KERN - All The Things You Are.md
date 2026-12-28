@@ -15,6 +15,7 @@ source: youtube enrichment
 tags: [jazz-standard, guitar, piano, improvisation, modulation, harmonic-analysis]
 progressions: [ii-V-I, turnaround]
 swept: 2026-08-11
+cover: "https://upload.wikimedia.org/wikipedia/en/6/6e/Jazz_at_Massey_Hall.jpg"
 ---
 
 ```song-pickup

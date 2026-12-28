@@ -7,7 +7,7 @@ key: "C minor (Dorian)"
 bpm: 124
 year: 1966
 album: "Revolver"
-cover: https://upload.wikimedia.org/wikipedia/en/thumb/e/ec/Revolver_%28album_cover%29.jpg/250px-Revolver_%28album_cover%29.jpg
+cover: https://upload.wikimedia.org/wikipedia/en/e/ec/Revolver_%28album_cover%29.jpg
 structure: "Intro · Verse / Refrain · Sitar Solo · Verse / Refrain · Outro (fade-out)"
 composition: "Recorded 11th April 1966, Abbey Road 2; 13th April 1966, Abbey Road 3. Released UK 5th August 1966 (LP \"Revolver\"); US 8th August 1966 (LP \"Revolver\")."
 source: pollack notes-on

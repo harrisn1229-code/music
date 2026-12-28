@@ -7,7 +7,7 @@ key: "G major"
 bpm: 184
 year: 1965
 album: "Help!"
-cover: "https://upload.wikimedia.org/wikipedia/en/d/d7/The_Beatles_-_Help%21.png"
+cover: "https://upload.wikimedia.org/wikipedia/en/d/d7/The_Beatles_-_Help!.png"
 structure: "Intro | Verse | Verse' | Refrain | | Verse | Verse' | Refrain | | Verse / Solo (with complete ending)"
 composition: "Recorded 18th February 1965, Abbey Road 2. Released UK 6th August 1965 (LP \"Help!\"); US 13th August 1965 (LP \"Help!\")."
 source: pollack notes-on

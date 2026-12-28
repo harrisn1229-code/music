@@ -9,7 +9,7 @@ year: 1968
 album: "Past Masters, Vol. 2"
 structure: "Intro · Verse · Break · Verse · Break' (with complete ending)"
 composition: "Recorded 12th January 1968, EMI Bombay; 6th February 1968, Abbey Road 1; 8th February 1968, Abbey Road 2. Released UK 15th March 1968 (B Single / \"Lady Madonna\"); US 18th March 1968 (B Single / \"Lady Madonna\")."
-cover: https://en.wikipedia.org/wiki/Special:FilePath/Past_Masters_2.PNG
+cover: https://upload.wikimedia.org/wikipedia/commons/1/1e/Past_Masters_2.PNG
 source: pollack notes-on
 tags:
   - pop

@@ -7,7 +7,7 @@ key: "A major / C major"
 bpm: 125
 year: 1964
 album: "A Hard Day's Night"
-cover: "https://upload.wikimedia.org/wikipedia/en/thumb/e/e6/HardDayUK.jpg/250px-HardDayUK.jpg"
+cover: "https://upload.wikimedia.org/wikipedia/en/e/e6/HardDayUK.jpg"
 structure: "Refrain · Verse · Refrain · Verse · Refrain · Bridge · Verse · Refrain · Outro (with complete ending)"
 composition: "Recorded 2nd June 1964, Abbey Road 2. Released UK 10th July 1964 (LP \"A Hard Day's Night\"); US 20th July 1964 (LP \"Something New\")."
 source: pollack notes-on

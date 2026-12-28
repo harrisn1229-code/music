@@ -7,7 +7,7 @@ key: Eb major
 bpm: 110-120
 year: 1968
 album: The Beatles (White Album)
-cover: https://upload.wikimedia.org/wikipedia/commons/2/20/TheBeatles68LP.jpg
+cover: https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/TheBeatles68LP.jpg/500px-TheBeatles68LP.jpg
 structure: I-V-B-V-B-V
 feel: music hall, playful
 instruments:

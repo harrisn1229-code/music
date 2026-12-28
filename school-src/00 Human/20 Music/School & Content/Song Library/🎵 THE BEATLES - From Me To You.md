@@ -9,7 +9,7 @@ year: 1963
 album: "Past Masters, Vol. 1"
 structure: "Intro · Verse · Verse · Bridge · Verse · Verse (solo) · Bridge · Verse · Outro (with complete ending)"
 composition: "Recorded 5th March 1963, Abbey Road 2. Released UK 11th April 1963 (A Single / \"Thank You Girl\"); US 27th May 1963 (A Single / \"Thank You Girl\")."
-cover: https://en.wikipedia.org/wiki/Special:FilePath/Past_Masters_1.PNG
+cover: https://upload.wikimedia.org/wikipedia/commons/f/f5/Past_Masters_1.PNG
 source: pollack notes-on
 enrich_checked: 2026-09-01
 tags:

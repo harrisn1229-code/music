@@ -7,7 +7,7 @@ key: "G major"
 bpm: 95
 year: 1969
 album: "Yellow Submarine"
-cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/TheBeatles-YellowSubmarinealbumcover.jpg/250px-TheBeatles-YellowSubmarinealbumcover.jpg"
+cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/TheBeatles-YellowSubmarinealbumcover.jpg/500px-TheBeatles-YellowSubmarinealbumcover.jpg"
 structure: "Intro · Verse · Verse · Bridge · Refrain · Verse · Refrain · Refrain · Bridge · Refrain · Refrain · Outro (with complete ending)"
 composition: "Recorded 12th May 1967, Abbey Road 2. Released UK 17th January 1969 (LP \"Yellow Submarine\"); US 13th January 1969 (LP \"Yellow Submarine\")."
 source: pollack notes-on

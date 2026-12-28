@@ -25,6 +25,7 @@ tags:
   - modal
 progressions: [modal-vamp]
 music_enriched: true
+cover: "https://upload.wikimedia.org/wikipedia/en/1/12/Adams_Apple_album.jpg"
 ---
 
 ```song-pickup

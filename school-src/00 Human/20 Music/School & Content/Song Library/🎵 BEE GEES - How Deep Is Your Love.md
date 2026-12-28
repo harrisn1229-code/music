@@ -11,7 +11,7 @@ structure: verse–pre-chorus–chorus pop ballad form (no separate bridge; fina
 feel: soft ballad, falsetto lead vocal, lush strings and electric piano
 instruments: [vocals, piano, strings, guitar, bass, drums]
 composition: "Written by Barry, Robin and Maurice Gibb — reportedly written with Barbra Streisand in mind before the Bee Gees recorded it themselves. From the Saturday Night Fever soundtrack (1977)."
-cover: https://upload.wikimedia.org/wikipedia/en/thumb/e/e1/How_Deep_Is_Your_Love.jpg/250px-How_Deep_Is_Your_Love.jpg
+cover: https://upload.wikimedia.org/wikipedia/en/e/e1/How_Deep_Is_Your_Love.jpg
 source: queued
 liked: true
 tags: [soft-rock, Eb-major, 4-4]

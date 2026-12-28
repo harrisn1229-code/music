@@ -11,7 +11,7 @@ structure:
 feel: folk-rock, driving
 instruments: []
 composition: Written by John & Michelle Phillips; signature 1965 folk-rock hit.
-cover: "https://upload.wikimedia.org/wikipedia/commons/6/61/The_Mamas_%26_the_Papas_-_If_You_Can_Believe_Your_Eyes_and_Ears.png"
+cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/The_Mamas_&_the_Papas_-_If_You_Can_Believe_Your_Eyes_and_Ears.png/500px-The_Mamas_&_the_Papas_-_If_You_Can_Believe_Your_Eyes_and_Ears.png"
 source:
 liked: true
 tags: []

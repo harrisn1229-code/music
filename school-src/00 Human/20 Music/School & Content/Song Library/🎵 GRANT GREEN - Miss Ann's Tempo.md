@@ -7,7 +7,7 @@ key: B♭
 bpm: 125
 year: 1961
 album: Grant's First Stand
-cover: https://upload.wikimedia.org/wikipedia/en/thumb/0/0c/Grant%27s_First_Stand.jpg/250px-Grant%27s_First_Stand.jpg
+cover: https://upload.wikimedia.org/wikipedia/en/0/0c/Grant%27s_First_Stand.jpg
 structure: 12-bar jazz blues (swing)
 feel: swing blues
 instruments:

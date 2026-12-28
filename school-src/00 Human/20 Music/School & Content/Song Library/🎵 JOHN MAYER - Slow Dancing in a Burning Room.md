@@ -11,7 +11,7 @@ instruments: [guitar, vocals, bass, drums, keys]
 composition: "From John Mayer's *Continuum* (2006). This note documents a single detail from the song's arrangement — the IV→I (A→E) plagal-cadence fragment with its signature hammer-on ornament — as taught by Jared Borkowski (Sound Guitar Lessons With Jared), not a full chord chart."
 year: 2006
 album: Continuum
-cover: https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Continuum_by_John_Mayer_%282006%29.jpg/250px-Continuum_by_John_Mayer_%282006%29.jpg
+cover: https://upload.wikimedia.org/wikipedia/commons/0/0e/Continuum_by_John_Mayer_%282006%29.jpg
 source: youtube enrichment
 liked: true
 tags: [blues-rock, guitar, chords, voice-leading, plagal-cadence, triads, john-mayer]

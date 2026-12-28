@@ -7,7 +7,7 @@ key: "G major / E minor"
 bpm: 126
 year: 1963
 album: "With The Beatles"
-cover: "https://upload.wikimedia.org/wikipedia/en/thumb/5/52/With_the_Beatles.png/250px-With_the_Beatles.png"
+cover: "https://upload.wikimedia.org/wikipedia/en/5/52/With_the_Beatles.png"
 enrich_checked: 2026-09-14
 structure: "Verse (initial) · Verse (variant) · Refrain · Refrain (solo) · Verse (initial) · Verse (variant) · Refrain · Outro (fade-out)"
 composition: "Recorded 11th September 1963, Abbey Road 2. Released UK 22nd November 1963 (LP \"With The Beatles\"); US 20th January 1964 (LP \"Meet The Beatles\")."

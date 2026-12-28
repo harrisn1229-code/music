@@ -8,7 +8,7 @@ structure: free time — no time signature or bar lines in the original notation
 bpm: 79
 year: 1890
 album: Trois Gnossiennes
-cover: https://upload.wikimedia.org/wikipedia/commons/7/7d/Trois_Gnossiennes_pour_piano_d%27Erik_Satie%2C_titre.jpg
+cover: https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Trois_Gnossiennes_pour_piano_d%27Erik_Satie,_titre.jpg/500px-Trois_Gnossiennes_pour_piano_d%27Erik_Satie,_titre.jpg
 source:
 enrich_checked: 2026-06-30
 liked: true

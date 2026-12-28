@@ -7,7 +7,7 @@ key: "G major"
 bpm: 103
 year: 1967
 album: "Magical Mystery Tour"
-cover: "https://upload.wikimedia.org/wikipedia/en/thumb/e/e8/MagicalMysteryTourDoubleEPcover.jpg/250px-MagicalMysteryTourDoubleEPcover.jpg"
+cover: "https://upload.wikimedia.org/wikipedia/en/e/e8/MagicalMysteryTourDoubleEPcover.jpg"
 structure: "Intro · Verse · Verse · Verse · Refrain · Verse (guitar solo) · Refrain · Verse · Refrain · Refrain · Outro (fade-out)"
 composition: "Recorded 14th June 1967, Olympic Sound Studios; 19th June 1967, Abbey Road 3; 23rd-25th June 1967, Abbey Road 1; the song was aired on the Eurovision program \"Our World\" on 25.06.1967. Released UK 7th July 1967 (A Single / \"Baby You're A Rich Man\"); US 17th July 1967 (A Single / \"Baby You're A Rich Man\")."
 source: pollack notes-on

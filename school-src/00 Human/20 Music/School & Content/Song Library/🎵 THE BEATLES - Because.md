@@ -7,7 +7,7 @@ key: "C# minor"
 bpm: 81
 year: 1969
 album: "Abbey Road"
-cover: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/The_Beatles_Abbey_Road_album_cover.jpg/250px-The_Beatles_Abbey_Road_album_cover.jpg
+cover: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/The_Beatles_Abbey_Road_album_cover.jpg/500px-The_Beatles_Abbey_Road_album_cover.jpg
 structure: "Intro · Mini bridge · Verse · Full bridge · Verse · Mini bridge · Outro (with complete ending)"
 composition: "Recorded 1th, 4th August 1969, Abbey Road 2; 5th August 1969, Abbey Road 3. Released UK 26th September 1969 (LP \"Abbey Road\"); US 1st October 1969 (LP \"Abbey Road\")."
 source: pollack notes-on

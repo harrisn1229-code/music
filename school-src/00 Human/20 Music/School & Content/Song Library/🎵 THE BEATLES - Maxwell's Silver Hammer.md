@@ -9,7 +9,7 @@ year: 1969
 album: "Abbey Road"
 structure: "Verse · Refrain · Interlude · Verse · Refrain · Refrain (instrumental) · Interlude · Verse · Refrain · Refrain (instrumental) · Interlude/Outro (with complete ending)"
 composition: "Recorded 9th, 10th, 11th July 1969, Abbey Road 2; 6th August 1969, Abbey Road 3. Released UK 26th September 1969 (LP \"Abbey Road\"); US 1st October 1969 (LP \"Abbey Road\")."
-cover: https://en.wikipedia.org/wiki/Special:FilePath/The_Beatles_Abbey_Road_album_cover.jpg
+cover: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/The_Beatles_Abbey_Road_album_cover.jpg/500px-The_Beatles_Abbey_Road_album_cover.jpg
 source: pollack notes-on
 enrich_checked: 2026-09-01
 tags:

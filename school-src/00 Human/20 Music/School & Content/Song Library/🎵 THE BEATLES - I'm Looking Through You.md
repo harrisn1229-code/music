@@ -7,7 +7,7 @@ key: "A♭ major"
 bpm: 86
 year: 1965
 album: "Rubber Soul"
-cover: https://upload.wikimedia.org/wikipedia/en/thumb/5/5b/Rubber_Soul.png/250px-Rubber_Soul.png
+cover: https://upload.wikimedia.org/wikipedia/en/5/5b/Rubber_Soul.png
 structure: "Intro · Verse · Verse · Bridge · Verse · Bridge · Verse · Outro (fade-out)"
 composition: "Recorded 24th October, 6th, 10th, 11th November 1965, Abbey Road 2. Released UK 3rd December 1965 (LP \"Rubber Soul\"); US 6th December 1965 (LP \"Rubber Soul\")."
 source: pollack notes-on

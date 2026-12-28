@@ -7,7 +7,7 @@ key: "A major"
 bpm: 123
 year: 1969
 album: "Abbey Road"
-cover: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/The_Beatles_Abbey_Road_album_cover.jpg/250px-The_Beatles_Abbey_Road_album_cover.jpg
+cover: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/The_Beatles_Abbey_Road_album_cover.jpg/500px-The_Beatles_Abbey_Road_album_cover.jpg
 structure: "Part 1 · Part 2 · Part 3 (Finale) with complete ending"
 composition: "Recorded 23rd July 1969, 5th August 1969, Abbey Road 3; 7th, 8th August 1969, Abbey Road 2; 15th August 1969, Abbey Road 1; 18th August 1969, Abbey Road 2. Released UK 26th September 1969 (LP \"Abbey Road\"); US 1st October 1969 (LP \"Abbey Road\")."
 source: pollack notes-on

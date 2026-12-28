@@ -7,7 +7,7 @@ key: "C♯ (modal, Mixolydian-ish raga)"
 bpm: 124
 year: 1967
 album: "Sgt. Pepper's Lonely Hearts Club Band"
-cover: https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Sgt._Pepper%27s_Lonely_Hearts_Club_Band_album_art.jpg/250px-Sgt._Pepper%27s_Lonely_Hearts_Club_Band_album_art.jpg
+cover: https://upload.wikimedia.org/wikipedia/en/1/1e/Sgt._Pepper%27s_Lonely_Hearts_Club_Band_album_cover.png
 structure: "Intro · Verse · Verse (extended) · Refrain · 2-times Verse (extended) (instrumental) · Intro · Verse (extended) · Refrain (fade-out)"
 composition: "Recorded 15th, 22nd March 1967, Abbey Road 2; 3rd April 1967, Abbey Road 1; 4th April 1967, Abbey Road 2. Released UK 1st June 1967 (LP \"Sgt. Pepper's Lonely Hearts Club Band\"); US 2nd June 1967 (LP \"Sgt. Pepper's Lonely Hearts Club Band\")."
 source: pollack notes-on

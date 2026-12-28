@@ -7,7 +7,7 @@ key: Eb
 bpm: 71
 year: 1962
 album: Modern Sounds in Country and Western Music
-cover: https://upload.wikimedia.org/wikipedia/en/7/74/ModernSoundsInC%26WMusic.jpg
+cover: https://upload.wikimedia.org/wikipedia/en/7/74/ModernSoundsInC&WMusic.jpg
 composition: "Written by Eddy Arnold & Cindy Walker (1955); Ray Charles's arrangement/recording is the version taught here, learned via Jack Ruch's [[A Classic Tune for Learning About Secondary Dominants]] as a vehicle for [[Secondary Dominants]] and a movable diminished-arpeggio soloing lick."
 source:
 liked: true

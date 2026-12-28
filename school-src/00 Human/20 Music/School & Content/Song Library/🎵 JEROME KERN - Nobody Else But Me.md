@@ -7,7 +7,6 @@ key: C major
 bpm: 150-160
 year: 1946
 album: Show Boat (1946 Broadway Revival Cast Recording)
-cover:
 structure: not stated in full by the source video — analyzed bar-by-bar in fragments (measures 6-9, end-of-tune passing diminished run, measure 26, final 3 bars, closing turnaround, measures 9-12)
 feel: standard jazz tempo (comped, not specified further by source)
 instruments: [jazz guitar]
@@ -18,6 +17,7 @@ progressions: [turnaround]
 swept: 2026-08-11
 enrich_checked: 2026-09-02
 enrich_note: "cover left blank — album filled (Columbia's 1946 Show Boat revival cast recording, MM-611, where Jan Clayton introduced this song as Kim), but no Wikipedia/Wikimedia or otherwise verifiable cover-art URL found for this 78rpm-era shellac set"
+cover: "https://upload.wikimedia.org/wikipedia/en/a/af/Nobodyelse_Getz.jpg"
 ---
 
 ```song-pickup

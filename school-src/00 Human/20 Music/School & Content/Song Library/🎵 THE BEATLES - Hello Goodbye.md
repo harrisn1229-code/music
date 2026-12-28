@@ -9,7 +9,7 @@ year: 1967
 album: "Magical Mystery Tour"
 structure: "Verse · Refrain · Verse · Refrain · Verse (half instrumental) · Refrain · Verse · Refrain · First Outro (with complete ending) · Second Outro (fade-out)"
 composition: "Recorded 2nd October 1967, Abbey Road 2; 19th October 1967, Abbey Road 1; 25th October, 2nd November 1967, Abbey Road 2. Released UK 24th November 1967 (A Single / \"I Am The Walrus\"); US 27th November 1967 (A Single / \"I Am The Walrus\")."
-cover: "https://upload.wikimedia.org/wikipedia/en/thumb/e/e8/MagicalMysteryTourDoubleEPcover.jpg/250px-MagicalMysteryTourDoubleEPcover.jpg"
+cover: "https://upload.wikimedia.org/wikipedia/en/e/e8/MagicalMysteryTourDoubleEPcover.jpg"
 source: pollack notes-on
 tags:
   - rock

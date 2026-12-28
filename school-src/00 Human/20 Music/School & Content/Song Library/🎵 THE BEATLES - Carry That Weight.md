@@ -7,7 +7,7 @@ key: C major
 bpm: 90-100
 year: 1969
 album: Abbey Road
-cover: https://upload.wikimedia.org/wikipedia/commons/a/a4/The_Beatles_Abbey_Road_album_cover.jpg
+cover: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/The_Beatles_Abbey_Road_album_cover.jpg/500px-The_Beatles_Abbey_Road_album_cover.jpg
 structure: C-V-C
 feel: anthemic, straight
 instruments:

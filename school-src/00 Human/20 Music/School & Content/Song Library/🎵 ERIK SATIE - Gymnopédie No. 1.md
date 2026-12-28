@@ -8,7 +8,7 @@ structure: no classical form (no development/recapitulation) — three loosely r
 bpm: 66
 year: 1888
 album: Trois Gymnopédies
-cover: https://upload.wikimedia.org/wikipedia/commons/a/aa/Gymnop%C3%A9die_d%27Erik_Satie%2C_titre.jpg
+cover: https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Gymnop%C3%A9die_d%27Erik_Satie,_titre.jpg/500px-Gymnop%C3%A9die_d%27Erik_Satie,_titre.jpg
 source:
 enrich_checked: 2026-06-30
 liked: true

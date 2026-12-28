@@ -11,7 +11,7 @@ instruments: [guitar, jazz combo]
 composition: Music by Johnny Green, lyrics by Edward Heyman, written 1931 for the film *Dixiana*. A jazz standard since the bebop era, recorded widely (Charlie Parker, Clifford Brown, and many others); the version studied here is analyzed by Jens Larsen, inspired by a Jonathan Kreisberg recording.
 year: 1931
 album: "Out of Nowhere" (single, Johnny Green and His Orchestra)
-cover: https://upload.wikimedia.org/wikipedia/en/thumb/0/0e/Out_of_Nowhere_cover.jpg/250px-Out_of_Nowhere_cover.jpg
+cover: https://upload.wikimedia.org/wikipedia/en/0/0e/Out_of_Nowhere_cover.jpg
 source: youtube enrichment
 tags: [jazz-standard, guitar, improvisation, triads, spread-triads, augmented-sixth, modal]
 progressions: [ii-V-I, turnaround]

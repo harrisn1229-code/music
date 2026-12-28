@@ -7,7 +7,7 @@ key: "E major"
 bpm: 154
 year: 1963
 album: "With The Beatles"
-cover: "https://upload.wikimedia.org/wikipedia/en/thumb/5/52/With_the_Beatles.png/250px-With_the_Beatles.png"
+cover: "https://upload.wikimedia.org/wikipedia/en/5/52/With_the_Beatles.png"
 structure: "Verse · Verse · Refrain · Bridge · Verse · Refrain · Outro (with complete ending)"
 composition: "Recorded 30th July 1963, Abbey Road 2. Released UK 22nd November 1963 (LP \"With The Beatles\"); US 20th January 1964 (LP \"Meet The Beatles\")."
 source: pollack notes-on

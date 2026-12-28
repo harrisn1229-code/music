@@ -7,7 +7,7 @@ key: "G major (Mixolydian)"
 bpm: 97
 year: 1967
 album: "Magical Mystery Tour"
-cover: "https://upload.wikimedia.org/wikipedia/en/thumb/e/e8/MagicalMysteryTourDoubleEPcover.jpg/250px-MagicalMysteryTourDoubleEPcover.jpg"
+cover: "https://upload.wikimedia.org/wikipedia/en/e/e8/MagicalMysteryTourDoubleEPcover.jpg"
 structure: "Intro · Verse · Verse · Refrain · Verse · Refrain · Outro (fade-out)"
 composition: "Recorded 11th May 1967, Olympic Sound Studios. Released UK 7th July 1967 (B Single / \"All You Need Is Love\"); US 17th July 1967 (B Single / \"All You Need Is Love\")."
 source: pollack notes-on

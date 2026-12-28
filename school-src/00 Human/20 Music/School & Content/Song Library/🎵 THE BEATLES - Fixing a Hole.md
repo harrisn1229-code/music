@@ -7,7 +7,7 @@ key: F major
 bpm: 100-110
 year: 1967
 album: Sgt. Pepper's Lonely Hearts Club Band
-cover: https://upload.wikimedia.org/wikipedia/commons/5/57/Sgt._Pepper%27s_Lonely_Hearts_Club_Band_album_art.jpg
+cover: https://upload.wikimedia.org/wikipedia/en/1/1e/Sgt._Pepper%27s_Lonely_Hearts_Club_Band_album_cover.png
 structure: I-V-C-V-C-B-C
 feel: laid-back, straight
 instruments:

@@ -7,7 +7,7 @@ key: "C major (modal)"
 bpm: 101
 year: 1967
 album: "Magical Mystery Tour"
-cover: "https://upload.wikimedia.org/wikipedia/en/thumb/e/e8/MagicalMysteryTourDoubleEPcover.jpg/250px-MagicalMysteryTourDoubleEPcover.jpg"
+cover: "https://upload.wikimedia.org/wikipedia/en/e/e8/MagicalMysteryTourDoubleEPcover.jpg"
 structure: "Intro · Verse · Refrain · Verse · Refrain · Verse · Refrain · Refrain · Outro (fade-out)"
 composition: "Recorded 6th, 7th September, 6th October 1967, Abbey Road 2. Released UK 8th December 1967 (2-EP \"Magical Mystery Tour\"); US 27th November 1967 (LP \"Magical Mystery Tour\")."
 source: pollack notes-on

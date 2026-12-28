@@ -9,7 +9,7 @@ year: 1967
 album: "Sgt. Pepper's Lonely Hearts Club Band"
 structure: "Intro · Verse · Verse' · Bridge · Verse · Verse' (guitar solo) · Bridge · Verse · Outro (fade-out)"
 composition: "Recorded 8th February 1967, Abbey Road 2; 16th February 1967, Abbey Road 3; 13th, 28th, 29th March 1967, Abbey Road 2. Released UK 1st June 1967 (LP \"Sgt. Pepper's Lonely Hearts Club Band\"); US 2nd June 1967 (LP \"Sgt. Pepper's Lonely Hearts Club Band\")."
-cover: https://en.wikipedia.org/wiki/Special:FilePath/Sgt._Pepper's_Lonely_Hearts_Club_Band_album_art.jpg
+cover: https://upload.wikimedia.org/wikipedia/en/1/1e/Sgt._Pepper%27s_Lonely_Hearts_Club_Band_album_cover.png
 source: pollack notes-on
 tags:
   - rock

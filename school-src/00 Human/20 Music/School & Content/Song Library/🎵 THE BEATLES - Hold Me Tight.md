@@ -9,7 +9,7 @@ year: 1963
 album: "With The Beatles"
 structure: "Intro · Verse · Verse · Bridge · Verse · Bridge · Verse · Outro (complete ending)"
 composition: "Recorded 11th, 12th September 1963, Abbey Road 2. Released UK 22nd November 1963 (LP \"With The Beatles\"); US 20th January 1964 (LP \"Meet The Beatles\")."
-cover: https://en.wikipedia.org/wiki/Special:FilePath/With_the_Beatles.png
+cover: https://upload.wikimedia.org/wikipedia/en/5/52/With_the_Beatles.png
 source: pollack notes-on
 tags:
   - rock

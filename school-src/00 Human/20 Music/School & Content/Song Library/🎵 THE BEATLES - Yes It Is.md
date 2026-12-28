@@ -9,7 +9,7 @@ year: 1965
 album: "Past Masters, Vol. 1"
 structure: "Intro · Verse · Verse · Bridge · Verse · Bridge · Verse · Outro (with complete ending)"
 composition: "Recorded 16th February 1965, Abbey Road 2. Released UK 9th April 1965 (B Single / \"Ticket To Ride\"); US 19th April 1965 (B Single / \"Ticket To Ride\")."
-cover: https://en.wikipedia.org/wiki/Special:FilePath/Past_Masters_1.PNG
+cover: https://upload.wikimedia.org/wikipedia/commons/f/f5/Past_Masters_1.PNG
 source: pollack notes-on
 tags:
   - pop

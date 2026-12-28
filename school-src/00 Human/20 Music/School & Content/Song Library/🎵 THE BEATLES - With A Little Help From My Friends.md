@@ -7,7 +7,7 @@ key: "E major"
 year: 1967
 album: "Sgt. Pepper's Lonely Hearts Club Band"
 bpm: 112
-cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Sgt._Pepper%27s_Lonely_Hearts_Club_Band_album_art.jpg/250px-Sgt._Pepper%27s_Lonely_Hearts_Club_Band_album_art.jpg"
+cover: "https://upload.wikimedia.org/wikipedia/en/1/1e/Sgt._Pepper%27s_Lonely_Hearts_Club_Band_album_cover.png"
 structure: "Intro · Verse · Refrain · Verse · Refrain · Bridge · Verse · Refrain · Bridge · Refrain · Outro (with complete ending)"
 composition: "Recorded 29th, 30th March 1967, Abbey Road 2. Released UK 1st June 1967 (LP \"Sgt. Pepper's Lonely Hearts Club Band\"); US 2nd June 1967 (LP \"Sgt. Pepper's Lonely Hearts Club Band\")."
 source: pollack notes-on

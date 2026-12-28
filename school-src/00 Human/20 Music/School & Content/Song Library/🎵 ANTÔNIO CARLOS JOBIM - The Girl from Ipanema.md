@@ -8,7 +8,7 @@ bpm: 125-130
 structure: 32-bar AABA (unusually long, harmonically dense B section)
 year: 1962
 album: Getz/Gilberto
-cover: https://upload.wikimedia.org/wikipedia/en/thumb/9/96/Getz-gilberto.jpg/250px-Getz-gilberto.jpg
+cover: https://upload.wikimedia.org/wikipedia/en/9/96/Getz-gilberto.jpg
 feel: bossa nova, floaty, syncopated
 instruments: [guitar, jazz combo]
 composition: "Composed 1962 by Antônio Carlos Jobim (Portuguese lyrics Vinícius de Moraes, English lyrics Norman Gimbel 1964). Global fame via the 1964 Getz/Gilberto recording (Stan Getz, João Gilberto, Astrud Gilberto) — Grammy Album of the Year 1965, Record of the Year for the song. Reportedly the second-most-recorded song in music history after 'Summertime.'"

@@ -11,7 +11,7 @@ instruments: [guitar, jazz combo]
 composition: Written 1931 by John Klenner (music) and Sam M. Lewis (lyrics); a jazz-standard staple, recorded widely across the bebop and post-bop eras.
 year: 1931
 album: Charlie Parker with Strings
-cover: https://upload.wikimedia.org/wikipedia/en/thumb/9/9c/Charlieparkerwithstrings.jpg/250px-Charlieparkerwithstrings.jpg
+cover: https://upload.wikimedia.org/wikipedia/en/9/9c/Charlieparkerwithstrings.jpg
 source: youtube enrichment
 tags: [jazz-standard, guitar, comping, diminished-chords]
 progressions: [ii-V-I, turnaround]

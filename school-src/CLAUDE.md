@@ -37,7 +37,7 @@ Private files go in that bucket. They never go in either repo.
 | --- | --- |
 | A book (`BOOKS` in build.py, not in `PUBLISHABLE_BOOKS`) | the PDF's file name; lessons carry the cited pages |
 | A song's chart | `Song Library/Files/_filenames.txt`, matched to songs by file name |
-| A song's cover | the `![[Images/…]]` embed in the song note |
+| A song's own cover (optional) | the `![[Images/…]]` embed in the song note |
 | Anything else a note embeds | any `![[file]]` whose file is not in the repo |
 
 The join is always the **file name**. To add a new slot, just reference the file from a note (or
@@ -57,12 +57,16 @@ directly. A chart PDF that is in `Song Library/Files/` ships the same way.
 PianoGroove), album art, downloaded videos, video thumbnails and vendor promo art, manuals. Free
 to view is not free to republish. Those stay named slots, filled from the account's private bucket.
 
-**Album covers are looked up, not shipped.** A song with no sleeve of the reader's own gets one
-found by artist and album in the reader's browser: MusicBrainz for the album and the Cover Art
-Archive for its front cover, then the iTunes Search API's artwork if that has none (`coverFind`
-in `app.js`). Only the picture's address is remembered (`school:covers` in localStorage); the
-service worker keeps the pictures for offline use (`school-covers`). A cover the reader adds, or
-one in the account's bucket, is used instead. A song note needs `artist` and `album` for this.
+**Album covers are linked, not shipped.** A song note's `cover:` is the picture's address on
+Wikimedia, and the app shows it from there; build.py gives every song of an album the same one.
+**A new song note should always carry `cover:`** (Wikipedia's article on the album has it: use the
+`upload.wikimedia.org` file itself, not a `Special:FilePath` or article link, and a `500px-` thumb
+if the original is much bigger). A tune with no album of its own shows a well-known recording's
+sleeve. Only when an album has no working address does the app look one up in the reader's browser
+(MusicBrainz and the Cover Art Archive, then iTunes: `coverFind` in `app.js`), which is slow and
+often fails, so do not lean on it; that needs `artist` and `album`. Found addresses are remembered
+in `school:covers` (localStorage) and the service worker keeps the pictures for offline use
+(`school-covers`). A cover the reader adds, or one in the account's bucket, is used instead.
 
 ## Building and publishing
 

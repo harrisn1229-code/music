@@ -12,7 +12,7 @@ instruments:
   - guitar (arr.)
 year: 1976
 album: Eastern Rebellion
-cover: https://upload.wikimedia.org/wikipedia/en/thumb/7/70/Eastern_Rebellion.jpg/250px-Eastern_Rebellion.jpg
+cover: https://upload.wikimedia.org/wikipedia/en/7/70/Eastern_Rebellion.jpg
 composition: "Cedar Walton original — a jazz standard whose changes move through several distinct key centers per section, framed by a G7 vamp at the top and bottom of the form. Melody not covered in the source video (YouTube copyright); this note documents the chord progression and improvisation approach only."
 source:
 liked:

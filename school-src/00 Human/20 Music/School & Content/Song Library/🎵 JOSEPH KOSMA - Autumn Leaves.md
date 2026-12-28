@@ -15,6 +15,7 @@ source: youtube enrichment
 tags: [jazz-standard, guitar, chord-voicings, extensions, drop-2, harmonic-analysis]
 progressions: [ii-V-I]
 swept: 2026-08-11
+cover: "https://upload.wikimedia.org/wikipedia/commons/a/ad/Somethin%E2%80%99_Else.jpg"
 ---
 
 ```song-pickup

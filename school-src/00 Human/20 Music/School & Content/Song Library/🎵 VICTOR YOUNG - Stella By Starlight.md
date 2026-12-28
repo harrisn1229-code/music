@@ -15,6 +15,7 @@ source: youtube enrichment
 tags: [jazz-standard, guitar, piano, improvisation, harmonic-analysis, diminished-chords, secondary-dominants]
 progressions: [ii-V-I]
 swept: 2026-08-11
+cover: "https://upload.wikimedia.org/wikipedia/en/7/7a/MilesDavisMyFunnyValentine.jpg"
 ---
 
 ```song-pickup

@@ -64,15 +64,15 @@ function fromMusic(request) {
   });
 }
 
-// Album covers the page looks up (Cover Art Archive, which hands on to archive.org; iTunes artwork
-// on mzstatic.com). Each is kept the first time it is seen so the song shelf has its sleeves
+// Album covers (Wikimedia, whose addresses come with the songs; and for an album without one, the
+// Cover Art Archive, which hands on to archive.org, or iTunes artwork on mzstatic.com). Each is kept the first time it is seen so the song shelf has its sleeves
 // offline. They are asked for in a way the worker may read (CORS), because a copy it cannot read
 // is charged against the browser's storage at several megabytes apiece; a host that refuses that
 // is simply shown, uncached.
 const COVERS = "school-covers";
 // YouTube's thumbnails are NOT handled here: its image host does not allow the readable (CORS)
 // request this uses, so they are left to the browser, exactly as if there were no worker.
-const COVER_HOST = /(^|\.)(coverartarchive\.org|archive\.org|mzstatic\.com)$/;
+const COVER_HOST = /(^|\.)(upload\.wikimedia\.org|coverartarchive\.org|archive\.org|mzstatic\.com)$/;
 async function cover(request) {
   const cache = await caches.open(COVERS);
   const hit = await cache.match(request.url);

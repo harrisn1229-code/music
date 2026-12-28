@@ -28,6 +28,7 @@ tags:
   - a-flat
 progressions: [ii-V-I, turnaround]
 music_enriched: true
+cover: "https://upload.wikimedia.org/wikipedia/en/1/15/Genius_of_Charlie_Parker.jpg"
 ---
 
 ```song-pickup

@@ -25,6 +25,7 @@ movements:
   - "[[🎵 ERIK SATIE - Gymnopédie No. 3]]"
 date_added: 2026-06-28
 swept: 2026-07-19
+cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Gymnop%C3%A9die_d%27Erik_Satie,_titre.jpg/500px-Gymnop%C3%A9die_d%27Erik_Satie,_titre.jpg"
 ---
 
 ![[Erick Satie - 3 Gymnopedies.pdf]]

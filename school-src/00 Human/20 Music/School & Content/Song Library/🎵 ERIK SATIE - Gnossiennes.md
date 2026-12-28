@@ -25,6 +25,7 @@ movements:
   - "[[🎵 ERIK SATIE - Gnossienne No. 3]]"
 date_added: 2026-06-28
 swept: 2026-07-19
+cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Trois_Gnossiennes_pour_piano_d%27Erik_Satie,_titre.jpg/500px-Trois_Gnossiennes_pour_piano_d%27Erik_Satie,_titre.jpg"
 ---
 
 ![[Erick Satie - Gnossiennes.pdf]]

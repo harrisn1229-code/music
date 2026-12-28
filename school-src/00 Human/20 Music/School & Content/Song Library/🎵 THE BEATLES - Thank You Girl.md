@@ -7,7 +7,7 @@ key: "D major"
 bpm: 138
 year: 1963
 album: "Past Masters, Vol. 1"
-cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Past_Masters_1.PNG/250px-Past_Masters_1.PNG"
+cover: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Past_Masters_1.PNG"
 structure: "Intro · Verse / Refrain · Verse / Refrain · Bridge / Refrain · Intro · Verse / Refrain · Outro (with complete ending)"
 composition: "Recorded 5th, 13th March 1963, Abbey Road 2. Released UK 11th April 1963 (B Single / \"From Me To You\"); US 27th May 1963 (B Single / \"From Me To You\")."
 source: pollack notes-on

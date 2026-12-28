@@ -13,6 +13,7 @@ tags:
   - pop
   - E-major
   - 4-4
+cover: "https://upload.wikimedia.org/wikipedia/en/0/0f/Anthology2cover.jpg"
 ---
 
 ```song-pickup

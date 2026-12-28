@@ -7,7 +7,7 @@ key: "A major"
 bpm: 136
 year: 1965
 album: "Help!"
-cover: https://upload.wikimedia.org/wikipedia/en/thumb/d/d7/The_Beatles_-_Help%21.png/250px-The_Beatles_-_Help%21.png
+cover: https://upload.wikimedia.org/wikipedia/en/d/d7/The_Beatles_-_Help!.png
 structure: "Intro · Verse · Verse · Bridge · Verse · Bridge · Verse · Outro (with complete ending)"
 composition: "Recorded 15th, 16th February 1965, Abbey Road 2. Released UK 6th August 1965 (LP \"Help!\"); US 13th August 1965 (LP \"Help!\")."
 source: pollack notes-on

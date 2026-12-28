@@ -6,7 +6,7 @@ genre: jazz
 key: C minor / E♭ major
 year: 1964
 album: Solid
-cover: https://upload.wikimedia.org/wikipedia/en/thumb/6/6c/Solid-grant.jpg/250px-Solid-grant.jpg
+cover: https://upload.wikimedia.org/wikipedia/en/6/6c/Solid-grant.jpg
 enrich_checked: 2026-09-27
 enrich_checked: 2026-08-26
 structure: AABA-adjacent (A-section vamp + tag, distinct B section)

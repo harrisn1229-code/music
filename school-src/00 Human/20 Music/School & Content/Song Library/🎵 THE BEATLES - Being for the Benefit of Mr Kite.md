@@ -7,7 +7,7 @@ key: C minor
 bpm: 150-160
 year: 1967
 album: Sgt. Pepper's Lonely Hearts Club Band
-cover: https://upload.wikimedia.org/wikipedia/commons/5/57/Sgt._Pepper%27s_Lonely_Hearts_Club_Band_album_art.jpg
+cover: https://upload.wikimedia.org/wikipedia/en/1/1e/Sgt._Pepper%27s_Lonely_Hearts_Club_Band_album_cover.png
 structure: I-V-V-B-V
 feel: waltz, fairground
 instruments:

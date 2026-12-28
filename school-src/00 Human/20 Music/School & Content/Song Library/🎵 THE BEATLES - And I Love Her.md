@@ -7,7 +7,7 @@ key: "E major"
 bpm: 113
 year: 1964
 album: "A Hard Day's Night"
-cover: "https://upload.wikimedia.org/wikipedia/en/thumb/e/e6/HardDayUK.jpg/250px-HardDayUK.jpg"
+cover: "https://upload.wikimedia.org/wikipedia/en/e/e6/HardDayUK.jpg"
 structure: "Intro · Verse · Verse · Bridge · Verse · Verse (instrumental) · Verse · Outro (with complete ending)"
 composition: "Recorded 25th - 27th February 1964, Abbey Road 2. Released UK 10th July 1964 (LP \"A Hard Day's Night\"); US 26th July 1964 (LP \"A Hard Day's Night\")."
 source: pollack notes-on

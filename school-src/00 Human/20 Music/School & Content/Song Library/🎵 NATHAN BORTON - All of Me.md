@@ -14,6 +14,7 @@ progressions: [ii-V-I, turnaround]
 music_enriched: true
 swept: 2026-08-11
 enrich_checked: 2026-08-26
+cover: "https://upload.wikimedia.org/wikipedia/en/5/55/Pres_and_Teddy.jpg"
 ---
 
 ```song-pickup

@@ -9,7 +9,7 @@ year: 1967
 album: "Magical Mystery Tour"
 structure: "Intro · Verse · Refrain · Verse · Refrain · Verse (instrumental) · Refrain · Verse (instrumental) · Refrain · Outro (fade-out)"
 composition: "Recorded 25th-27th September 1967, Abbey Road 2; 20th October 1967, Abbey Road 3. Released UK 8th December 1967 (2-EP \"Magical Mystery Tour\"); US 27th November 1967 (LP \"Magical Mystery Tour\")."
-cover: "https://upload.wikimedia.org/wikipedia/en/thumb/e/e8/MagicalMysteryTourDoubleEPcover.jpg/250px-MagicalMysteryTourDoubleEPcover.jpg"
+cover: "https://upload.wikimedia.org/wikipedia/en/e/e8/MagicalMysteryTourDoubleEPcover.jpg"
 source: pollack notes-on
 tags:
   - pop

@@ -7,7 +7,7 @@ key: A major
 bpm: 100-110
 year: 1970
 album: Let It Be
-cover: https://upload.wikimedia.org/wikipedia/commons/7/7a/The_Beatles_-_Let_It_Be.png
+cover: https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/The_Beatles_-_Let_It_Be.png/500px-The_Beatles_-_Let_It_Be.png
 structure: I-V-C-V-C-B-C
 feel: driving, straight
 instruments:

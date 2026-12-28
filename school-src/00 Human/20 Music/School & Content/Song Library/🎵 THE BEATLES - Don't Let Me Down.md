@@ -7,7 +7,7 @@ key: "E major"
 year: 1969
 album: "Past Masters, Vol. 2"
 bpm: 76
-cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Past_Masters.png/250px-Past_Masters.png"
+cover: "https://upload.wikimedia.org/wikipedia/commons/5/53/Past_Masters.png"
 structure: "Intro · Refrain · Verse · Refrain · Alternate Verse · Refrain · Verse · Refrain · Outro (with complete ending)"
 composition: "Recorded 22nd, 28th, 30th January 1969, Apple Studios. Released UK 11th April 1969 (B Single / \"Get Back\"); US 5th May 1969 (B Single / \"Get Back\")."
 source: pollack notes-on

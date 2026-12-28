@@ -5680,33 +5680,42 @@ function songArt(s, cls) {
   const mine = LOCAL ? coverKey(s) : '';
   if (mine) return `<span class="${cls} has-art"><img data-fthumb="${esc(mine)}" alt="" loading="lazy"></span>`;
   if (LOCAL && cloudHas(s.cover_file)) ensureFile(s.cover_file);            // arrives, then redraws
-  // Otherwise the sleeve is looked up by album (see "album covers, looked up" below). The tile
-  // carries what it needs to turn into the picture when the answer comes, and back into letters
-  // if the picture will not load.
-  const ck = LOCAL && !cloudHas(s.cover_file) ? coverAlbumKey(s) : '';
-  const tag = `${ck ? ` data-cover-k="${esc(ck)}"` : ''} data-init="${esc(songInitials(s))}" style="--h:${songHue(s)}"`;
-  const u = ck ? fetchedCover(ck, s) : '';
+  // Until then, and for good if there is no such copy, the sleeve is shown from the address that
+  // came with the song (`cover_url`); only an album without a working one is looked up (see "album
+  // covers" below). The tile carries what it needs to turn into the picture when an answer comes,
+  // and to try the next thing if the picture will not load.
+  const known = LOCAL && s.cover_url && !coverBad.has(s.cover_url) ? s.cover_url : '';
+  const ck = LOCAL && !known && (!cloudHas(s.cover_file) || fetchFailed(s.cover_file)) ? coverAlbumKey(s) : '';
+  const tag = `${ck ? ` data-cover-k="${esc(ck)}"` : ''}${LOCAL ? ` data-cover-s="${esc(s.id)}"` : ''} style="--h:${songHue(s)}"`;
+  const u = known || (ck ? fetchedCover(ck, s) : '');
   return u
     ? `<span class="${cls} has-art"${tag}><img src="${esc(u)}" data-cover-u="1" alt="" loading="lazy" referrerpolicy="no-referrer"></span>`
     : `<span class="${cls} no-art"${tag}><span>${esc(songInitials(s))}</span></span>`;
 }
 
-/* ------------------------------------------------------------------ album covers, looked up
-   The app ships no album art. A song whose reader has not added a sleeve of their own gets one
-   looked up by artist and album, in the reader's browser, from open catalogues:
+/* ------------------------------------------------------------------ album covers
+   The app ships no album art, only where to see it. In order, a song shows:
 
-     1. MusicBrainz finds the album, and the Cover Art Archive (the Internet Archive's cover
-        collection for MusicBrainz) serves its front cover;
-     2. if that has none, the iTunes Search API's artwork for the album.
+     1. the reader's own copy of the sleeve (this device's, or the account's once it arrives);
+     2. the address in the song's note (`cover:`, on Wikimedia; build.py gives every song of an
+        album the same one). Nothing is looked up, so the whole shelf fills at once;
+     3. for an album without a working address, one found by artist and album in the reader's
+        browser: MusicBrainz finds the album and the Cover Art Archive serves its front cover,
+        and if that has none, the iTunes Search API's artwork;
+     4. the lettered tile.
 
-   Only the picture's ADDRESS is remembered (localStorage `school:covers`, per album, so sixty
-   Beatles songs cost a handful of lookups); the picture itself is shown from where it lives and
-   kept for offline use by the service worker. Nothing is copied into this repo or the account.
-   Lookups run one at a time, a second apart (MusicBrainz asks for that), and a miss is retried
-   after a month. A sleeve the reader adds themselves always wins. */
-const COVER_STORE = 'school:covers', COVER_RETRY = 30 * 864e5, COVER_GAP = 1100;
+   3 is slow (several seconds an album, one at a time, a second apart as MusicBrainz asks) and its
+   servers are often busy. When it was how EVERY sleeve arrived, a visit filled a few tiles, and
+   one slow answer was remembered as "no cover" for a month. So a new song's note should carry
+   `cover:`, and a miss is only remembered for long when every catalogue really answered.
+
+   Only a found picture's ADDRESS is remembered (localStorage `school:covers`, per album); the
+   picture itself is shown from where it lives and kept for offline use by the service worker. */
+const COVER_STORE = 'school:covers', COVER_GAP = 1100;
+const COVER_MISS_DAYS = 30, COVER_UNSURE_DAYS = 1;
 let coverMap = null, coverBusy = false, coverStop = 0;
 const coverQ = [], coverSeen = new Set();
+const coverBad = new Set(), coverTries = new Map();   // addresses given up on this visit; failures so far {n, at}
 const cnormw = t => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
   .replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, ' ').trim().split(' ').filter(Boolean);
 /** "Saturday Night Fever (Original Movie Soundtrack)" is searched as "Saturday Night Fever". */
@@ -5721,8 +5730,10 @@ function coverLoad() {
 }
 function fetchedCover(k, s) {
   const e = coverLoad()[k];
-  if (e && e.u) return e.u;
-  if ((!e || Date.now() - (e.x || 0) > COVER_RETRY) && !coverSeen.has(k)) {
+  if (e && e.u && !coverBad.has(e.u)) return e.u;
+  // `d` is how many days a miss stands. One saved without it is from before misses told a slow
+  // server from a missing cover, so it is not believed.
+  if ((!e || e.u || Date.now() - (e.x || 0) > (e.d || 0) * 864e5) && !coverSeen.has(k)) {
     coverSeen.add(k);
     coverQ.push([k, s.artist, albumCore(s.album)]);
     setTimeout(coverRun, 0);
@@ -5760,10 +5771,12 @@ function jsonp(url) {
     document.head.appendChild(el);
   });
 }
-/** A cover address for one album: a URL, '' when no catalogue has one, null when neither could be reached. */
+/** A cover address for one album: a URL; '' when both catalogues answered and neither has one;
+    undefined when only part of that is known (one was down, or a cover it named would not load);
+    null when neither could be reached. */
 async function coverFind(artist, album) {
   const wa = cnormw(artist), wb = cnormw(album);
-  let reached = false;
+  let mbOK = false, itOK = false, stuck = false;
   /* A jazz standard's note names the COMPOSER as its artist (Jobim) and the record it is learned
      from as its album ("Getz/Gilberto", credited to Stan Getz and João Gilberto), so the artist
      will not match. A title of two or more words that matches exactly, and is not one of the
@@ -5774,6 +5787,7 @@ async function coverFind(artist, album) {
     for (const g of groups.slice(0, 3)) {
       const u = `https://coverartarchive.org/release-group/${g.id}/front-500`;
       if (await imgOK(u)) return u;
+      stuck = true;                           // no cover there, or its server is slow: cannot tell
     }
     return '';
   };
@@ -5781,7 +5795,7 @@ async function coverFind(artist, album) {
     .then(r => r['release-groups'] || []);
   try {
     const got = await mb(`releasegroup:(${wb.join(' ')}) AND artist:(${wa.join(' ')})`);
-    reached = true;
+    mbOK = true;
     const hits = got.filter(g => overlap(wb, cnormw(g.title)) >= 0.75
       && overlap(cnormw(g.title), wb) >= 0.5
       && (g['artist-credit'] || []).some(c => overlap(wa, cnormw((c.artist && c.artist.name) || c.name)) >= 0.5
@@ -5797,7 +5811,7 @@ async function coverFind(artist, album) {
   try {
     const r = await jsonp('https://itunes.apple.com/search?media=music&entity=album&limit=8&term='
       + encodeURIComponent(artist + ' ' + album));
-    reached = true;
+    itOK = true;
     for (const a of (r && r.results) || []) {
       const byArtist = overlap(wb, cnormw(albumCore(a.collectionName))) >= 0.75 && overlap(wa, cnormw(a.artistName)) >= 0.5;
       if (!byArtist && !(loose && same(albumCore(a.collectionName)))) continue;
@@ -5805,7 +5819,7 @@ async function coverFind(artist, album) {
       if (u && await imgOK(u)) return u;
     }
   } catch (e) {}
-  return reached ? '' : null;
+  return !mbOK && !itOK ? null : mbOK && itOK && !stuck ? '' : undefined;
 }
 async function coverRun() {
   if (coverBusy || !coverQ.length || Date.now() < coverStop) return;
@@ -5818,10 +5832,12 @@ async function coverRun() {
       if (u === null) {                         // offline, or both catalogues unreachable: try later
         coverStop = Date.now() + 5 * 60e3;
         coverQ.forEach(q => coverSeen.delete(q[0])); coverQ.length = 0;
+        setTimeout(coverAgain, 5 * 60e3 + 500);
         break;
       }
       coverQ.shift();
-      coverLoad()[k] = u ? {u} : {x: Date.now()};
+      if (u) { coverBad.delete(u); coverTries.delete(u); }
+      coverLoad()[k] = u ? {u} : {x: Date.now(), d: u === '' ? COVER_MISS_DAYS : COVER_UNSURE_DAYS};
       try { localStorage.setItem(COVER_STORE, JSON.stringify(coverMap)); } catch (e) {}
       if (u) coverPaint(k, u);
       if (coverQ.length) await new Promise(r => setTimeout(r, COVER_GAP));
@@ -5836,18 +5852,37 @@ function coverPaint(k, u) {
     el.innerHTML = `<img src="${esc(u)}" data-cover-u="1" alt="" loading="lazy" referrerpolicy="no-referrer">`;
   });
 }
+/** Draw one song's tile again, from whatever is now the best thing to show for it. */
+function coverRedraw(el) {
+  const s = SONGS[el.dataset.coverS];
+  if (s && el.isConnected) el.outerHTML = songArt(s, el.classList[0]);
+}
+/** Back online, or the catalogues' rest is over: forget this visit's failures and look again. */
+function coverAgain() {
+  coverStop = 0; coverBad.clear(); coverTries.clear(); coverSeen.clear();
+  coverQ.forEach(q => coverSeen.add(q[0]));
+  document.querySelectorAll('.no-art[data-cover-s]').forEach(coverRedraw);
+}
 if (LOCAL) {
-  // A looked-up sleeve that will not load (offline before it was ever seen, or the address died)
-  // goes back to the lettered tile rather than showing a broken picture.
+  // A sleeve that will not load shows its letters rather than a broken picture, and is tried again
+  // twice (a busy server refuses a few when a whole shelf asks at once). After that its address is
+  // given up on for this visit and the tile moves on to the next source.
   document.addEventListener('error', e => {
     const img = e.target;
     if (!img || img.tagName !== 'IMG' || !img.dataset.coverU) return;
-    const el = img.parentElement;
-    if (!el) return;
+    const el = img.parentElement, s = el && SONGS[el.dataset.coverS];
+    if (!s) return;
+    const u = img.getAttribute('src');
     el.classList.remove('has-art'); el.classList.add('no-art');
-    el.innerHTML = `<span>${esc(el.dataset.init || '')}</span>`;
+    el.innerHTML = `<span>${esc(songInitials(s))}</span>`;
+    if (navigator.onLine === false) return;              // 'online' below tries them all again
+    // An album's tiles share an address and fail together: that is one failure, not thirty.
+    const now = Date.now(), f = coverTries.get(u) || {n: 0, at: 0};
+    if (now - f.at > 2000) { f.n++; f.at = now; coverTries.set(u, f); }
+    if (f.n > 2) { coverBad.add(u); coverRedraw(el); }
+    else setTimeout(() => coverRedraw(el), f.n * 2500 + Math.random() * 1500);
   }, true);
-  window.addEventListener('online', () => { coverStop = 0; if (route === 'songs' || route.startsWith('song:')) render(); });
+  window.addEventListener('online', coverAgain);
 }
 
 /* Library's search field in the app (a plain input on the artifact page). */

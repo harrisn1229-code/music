@@ -7,7 +7,6 @@ key: E♭ major
 bpm: 160-180
 year: 1942
 album:
-cover:
 structure: ABAC (32 bars — A 8, B 8, A 8, C 8); B and C share their first 3 bars
 feel: medium swing (jam-session standard)
 instruments: [jazz combo, guitar, piano]
@@ -18,6 +17,7 @@ progressions: [ii-V-I, turnaround]
 swept: 2026-08-11
 enrich_checked: 2026-09-02
 enrich_note: "album/cover left blank — first commercial recording (Sammy Kaye w/ Nancy Norman, July 1942, Victor matrix BS-075536) predates the LP era and was issued as a 78rpm shellac single, not on an album; later famous versions (Chet Baker, Nat King Cole) are covers recorded well after the tune's introduction, not the originating release, so no single canonical album/cover exists"
+cover: "https://upload.wikimedia.org/wikipedia/en/6/60/Chet_Baker_Sings.jpg"
 ---
 
 ```song-pickup

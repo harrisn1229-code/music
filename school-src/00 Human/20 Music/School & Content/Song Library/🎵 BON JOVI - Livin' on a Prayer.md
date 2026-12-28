@@ -7,7 +7,7 @@ key: E minor (main riff/verse), modulating up before the final chorus (source vi
 bpm: 122
 year: 1986
 album: Slippery When Wet
-cover: https://upload.wikimedia.org/wikipedia/en/thumb/a/ab/Bon_jovi_slippery_when_wet.jpg/250px-Bon_jovi_slippery_when_wet.jpg
+cover: https://upload.wikimedia.org/wikipedia/en/a/ab/Bon_jovi_slippery_when_wet.jpg
 structure: verse (pedal-point riff), pre-chorus (Em–C–D–Em), chorus (D–G–C), first chorus vs. final chorus contrasted for busyness — as covered by the source video, not a full arrangement chart
 feel: driving arena rock, tension-and-release via pedal point, busyness escalating with the song's intensity
 instruments: [bass, keyboards, guitar, drums, vocals]

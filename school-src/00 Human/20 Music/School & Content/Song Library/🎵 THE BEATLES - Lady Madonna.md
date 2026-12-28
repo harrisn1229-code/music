@@ -7,7 +7,7 @@ key: "A major"
 bpm: 109
 year: 1968
 album: "Past Masters, Vol. 2"
-cover: https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Past_Masters_2.PNG/250px-Past_Masters_2.PNG
+cover: https://upload.wikimedia.org/wikipedia/commons/1/1e/Past_Masters_2.PNG
 structure: "Intro · Verse · Verse · Bridge · Verse · Verse (instrumental) · Bridge (instrumental) · Verse · Verse (instrumental) · Bridge · Verse · Outro (with complete ending)"
 composition: "Recorded 3rd February 1968, Abbey Road 3; 6th February 1968, Abbey Road 1. Released UK 15th March 1968 (A Single / \"The Inner Light\"); US 18th March 1968 (A Single / \"The Inner Light\")."
 source: pollack notes-on

@@ -7,7 +7,7 @@ key: "E major"
 bpm: 160
 year: 1963
 album: "Please Please Me"
-cover: "https://upload.wikimedia.org/wikipedia/en/thumb/2/2e/Please_Please_Me.png/250px-Please_Please_Me.png"
+cover: "https://upload.wikimedia.org/wikipedia/en/2/2e/Please_Please_Me.png"
 enrich_checked: 2026-09-14
 structure: "Intro · Verse · Verse · Bridge · Verse · Verse (solo) · Bridge · Verse · Outro (with complete ending)"
 composition: "Recorded 11th February 1963, Abbey Road 2. Released UK 22nd March 1963 (LP \"Please Please Me\"); US 22nd July 1963 (LP \"Introducing The Beatles\")."

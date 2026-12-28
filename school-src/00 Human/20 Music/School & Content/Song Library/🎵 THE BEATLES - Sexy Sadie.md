@@ -7,7 +7,7 @@ key: "G major"
 bpm: 75
 year: 1968
 album: "The Beatles (White Album)"
-cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/TheBeatles68LP.jpg/250px-TheBeatles68LP.jpg"
+cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/TheBeatles68LP.jpg/500px-TheBeatles68LP.jpg"
 structure: "Intro · Verse · Verse · Bridge · Verse · Verse · Bridge · Outro (fade-out)"
 composition: "Recorded 19th, 24th July, 13th, 21st August 1968, Abbey Road 2. Released UK 22nd November 1968 (LP \"White Album\"); US 25th November 1968 (LP \"White Album\")."
 source: pollack notes-on

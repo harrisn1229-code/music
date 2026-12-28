@@ -7,7 +7,7 @@ key: "D major"
 year: 1963
 album: "Past Masters, Vol. 1"
 bpm: 111
-cover: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Past_Masters.png/250px-Past_Masters.png"
+cover: "https://upload.wikimedia.org/wikipedia/commons/5/53/Past_Masters.png"
 structure: "Intro · Verse · Verse · Bridge · Verse · Outro (fade-out)"
 composition: "Recorded 17th October 1963, Abbey Road 2. Released UK 29th November 1963 (B Single / \"I Want To Hold Your Hand\"); US 20th January 1964 (LP \"Meet The Beatles\")."
 source: pollack notes-on

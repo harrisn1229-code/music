@@ -7,7 +7,7 @@ key: "A major"
 bpm: 95
 year: 1965
 album: "Help!"
-cover: https://upload.wikimedia.org/wikipedia/en/d/d7/The_Beatles_-_Help%21.png
+cover: https://upload.wikimedia.org/wikipedia/en/d/d7/The_Beatles_-_Help!.png
 structure: "Intro · Verse · Refrain · Outro"
 composition: "Recorded 13th April 1965, Abbey Road 2. Released UK 23rd July 1965 (A Single / \"I'm Down\"); US 19th July 1965 (A Single / \"I'm Down\")."
 source: pollack notes-on

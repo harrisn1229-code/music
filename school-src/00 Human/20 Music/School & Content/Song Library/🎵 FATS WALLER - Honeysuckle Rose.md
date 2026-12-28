@@ -17,6 +17,7 @@ source: montgomery-ward research
 liked:
 tags: [jazz-standard, bass, walking-bass, bridge, swing]
 progressions: [montgomery-ward, ii-V-I]
+cover: "https://upload.wikimedia.org/wikipedia/en/8/8c/Album-TheUniqueTheloniousMonk.jpg"
 ---
 
 ```song-pickup

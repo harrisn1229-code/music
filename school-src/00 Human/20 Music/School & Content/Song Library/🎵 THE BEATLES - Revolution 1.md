@@ -7,7 +7,7 @@ key: A major
 bpm: 100-110
 year: 1968
 album: The Beatles (White Album)
-cover: https://upload.wikimedia.org/wikipedia/commons/2/20/TheBeatles68LP.jpg
+cover: https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/TheBeatles68LP.jpg/500px-TheBeatles68LP.jpg
 structure: I-V-C-V-C-B-C-O
 feel: slow, bluesy, laid-back
 instruments:

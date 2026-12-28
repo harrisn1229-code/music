@@ -9,7 +9,7 @@ year: 1965
 album: "Help!"
 structure: "Intro · Verse · Verse · Bridge · Verse · Bridge · Verse · Outro"
 composition: "Recorded 15th, 16th February 1965, Abbey Road 2. Released UK 6th August 1965 (LP \"Help!\"); US 13th August 1965 (LP \"Help!\")."
-cover: https://en.wikipedia.org/wiki/Special:FilePath/HelpUSalbumcover.jpg
+cover: https://upload.wikimedia.org/wikipedia/en/d/d7/The_Beatles_-_Help!.png
 source: pollack notes-on
 enrich_checked: 2026-09-01
 tags:

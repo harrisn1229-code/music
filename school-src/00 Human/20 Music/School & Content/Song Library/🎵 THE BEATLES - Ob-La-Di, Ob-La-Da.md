@@ -9,7 +9,7 @@ year: 1968
 album: "The Beatles (White Album)"
 structure: "Intro · Verse · Refrain · Verse · Refrain · Bridge · Verse · Refrain · Bridge · Verse · Refrain · Outro (with complete ending)"
 composition: "Recorded 3rd-5th July 1968, Abbey Road 2; 9th, 11th July 1968, Abbey Road 3; 15th July 1968, Abbey Road 2. Released UK 22nd November 1968 (LP \"White Album\"); US 25th November 1968 (LP \"White Album\")."
-cover: https://en.wikipedia.org/wiki/Special:FilePath/The_Beatles_album_cover.jpg
+cover: https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/TheBeatles68LP.jpg/500px-TheBeatles68LP.jpg
 source: pollack notes-on
 enrich_checked: 2026-09-01
 tags:

@@ -12,7 +12,7 @@ instruments:
 composition: "Charlie Parker's own head melody to \"Confirmation,\" that Nathan Borton breaks down phrase by phrase as a study in bebop line-building and phrasing — 6th-interval leaps, a minor ii-V lick, blues mixed into bebop, guide-tone connective lines, a 4th-to-3rd-then-altered-tone device, CESH in the B section, and named closing phrases."
 year: 1953
 album: "Now's the Time: the Quartet of Charlie Parker"
-cover: https://upload.wikimedia.org/wikipedia/en/thumb/a/a9/Now%27s_the_Time_the_Quartet_of_Charlie_Parker.jpg/250px-Now%27s_the_Time_the_Quartet_of_Charlie_Parker.jpg
+cover: https://upload.wikimedia.org/wikipedia/en/a/a9/Now%27s_the_Time_the_Quartet_of_Charlie_Parker.jpg
 enrich_checked: 2026-09-27
 source:
 liked: true

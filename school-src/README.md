@@ -28,7 +28,7 @@ backup or of sync.
 | --- | --- |
 | *A Modern Method for Guitar, Vol. 1* (Leavitt, Berklee Press) — courses 25–28 | Each lesson draws the pages it cites from a PDF of the book |
 | Chord-chart and sheet-music PDFs for the song library | Each song shows the chart it expects |
-| Album art | Lettered tile until there is a cover |
+| Album art | Shown from its address on Wikimedia (`cover:` in the song note); a lettered tile if there is none |
 | Screenshots and handouts that notes embed (plugin screens, third-party PDFs) | A slot in the note, by file name |
 | Video transcripts | Not used; notes link to the video |
 | Video thumbnails | Linked from YouTube when online, not copied |

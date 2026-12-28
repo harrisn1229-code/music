@@ -1882,12 +1882,27 @@ for sp in sorted(SONG_DIR.glob("*.md")) if SONG_DIR.exists() else []:
         # The NAME of the sleeve this note embeds. The app shows the reader's own copy of that
         # file if they have added one, and a lettered tile if they have not.
         "cover_file": _m.group(1).strip().split("/")[-1] if _m else "",
+        # Where the album's sleeve can be SEEN (`cover:`, an address on Wikimedia). The picture is
+        # never copied here; the app shows it from there. See the pass below for songs without one.
+        "cover_url": _fm_str(fm, "cover") if _fm_str(fm, "cover").startswith("https://") else "",
         "instruments": _fm_list(fm, "instruments"), "tags": _fm_list(fm, "tags"),
         # The one paragraph on the note that says what the song IS. Present on 112 of 119 and
         # already written for a reader, so the detail page opens on it rather than on a stat strip.
         "about": _fm_str(fm, "composition"),
         "collection": _fm_str(fm, "type") == "song-collection",
     }
+
+# One sleeve per album. A song whose note has no `cover:` takes the one the rest of its album uses,
+# and an album whose notes disagree (a US sleeve on one, a UK sleeve on another) shows the commonest.
+_by_album = {}
+for _s in SONGS.values():
+    if _s["album"] and _s["cover_url"]:
+        _by_album.setdefault((_s["artist"].lower(), _s["album"].lower()), []).append(_s["cover_url"])
+for _s in SONGS.values():
+    _urls = _by_album.get((_s["artist"].lower(), _s["album"].lower())) if _s["album"] else None
+    if _urls:
+        _s["cover_url"] = max(sorted(set(_urls)), key=_urls.count)
+SONG_STATS["no_url"] = sorted(_s["title"] for _s in SONGS.values() if not _s["cover_url"])
 
 COVER_BYTES = sum(len(v) for v in COVERS.values())
 

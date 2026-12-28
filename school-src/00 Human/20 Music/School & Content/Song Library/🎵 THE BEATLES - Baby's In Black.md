@@ -9,7 +9,7 @@ year: 1964
 album: "Beatles For Sale"
 structure: "Intro · Refrain · Verse · Refrain · Verse · Bridge · Refrain · Refrain (guitar solo) · Bridge · Refrain · Verse · Refrain (with complete ending)"
 composition: "Recorded 11th August 1964, Abbey Road 2. Released UK 4th December 1964 (LP \"Beatles For Sale\"); US 15th December 1964 (LP \"Beatles '65\")."
-cover: https://en.wikipedia.org/wiki/Special:FilePath/Beatlesforsale.jpg
+cover: https://upload.wikimedia.org/wikipedia/en/4/40/Beatlesforsale.jpg
 source: pollack notes-on
 tags:
   - rock

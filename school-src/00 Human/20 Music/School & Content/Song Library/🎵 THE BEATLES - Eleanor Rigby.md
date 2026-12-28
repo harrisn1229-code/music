@@ -7,7 +7,7 @@ key: "E minor"
 bpm: 136
 year: 1966
 album: "Revolver"
-cover: "https://upload.wikimedia.org/wikipedia/en/thumb/e/ec/Revolver_%28album_cover%29.jpg/250px-Revolver_%28album_cover%29.jpg"
+cover: "https://upload.wikimedia.org/wikipedia/en/e/ec/Revolver_%28album_cover%29.jpg"
 structure: "Intro · Verse / Refrain · Bridge (intro) · Verse / Refrain · Outro (with complete ending)"
 composition: "Recorded 28th April 1966, Abbey Road 2; 29th April, 6th June 1966, Abbey Road 3. Released UK 5th August 1966 (Double-A Single / \"Yellow Submarine\" and LP \"Revolver\"); US 8th August 1966 (LP \"Revolver\")."
 source: pollack notes-on

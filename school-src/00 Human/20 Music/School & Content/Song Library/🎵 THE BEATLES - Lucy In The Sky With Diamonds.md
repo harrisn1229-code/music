@@ -7,7 +7,7 @@ key: "G major"
 bpm: 138
 year: 1967
 album: "Sgt. Pepper's Lonely Hearts Club Band"
-cover: "https://upload.wikimedia.org/wikipedia/commons/5/57/Sgt._Pepper%27s_Lonely_Hearts_Club_Band_album_art.jpg"
+cover: "https://upload.wikimedia.org/wikipedia/en/1/1e/Sgt._Pepper%27s_Lonely_Hearts_Club_Band_album_cover.png"
 structure: "Intro · Verse · Bridge · Refrain · Verse · Bridge · Refrain · Verse · Refrain / Outro (fade-out)"
 composition: "Recorded 28th February, 1th, 2nd March 1967, Abbey Road 2. Released UK 1st June 1967 (LP \"Sgt. Pepper's Lonely Hearts Club Band\"); US 2nd June 1967 (LP \"Sgt. Pepper's Lonely Hearts Club Band\")."
 source: pollack notes-on

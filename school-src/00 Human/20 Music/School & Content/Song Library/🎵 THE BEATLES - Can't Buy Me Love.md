@@ -9,7 +9,7 @@ year: 1964
 album: "A Hard Day's Night"
 structure: "Intro · Verse · Verse · Refrain · Verse · Verse (guitar solo) · Refrain · Verse · Outro (complete ending)"
 composition: "Recorded 29th January 1964, EMI Pathé Marconi Paris; 25th February 1964, Abbey Road 2. Released UK 20th March 1964 (A Single / \"You Can't Do That\"); US 16th March 1964 (A Single / \"You Can't Do That\")."
-cover: "https://upload.wikimedia.org/wikipedia/en/thumb/e/e6/HardDayUK.jpg/250px-HardDayUK.jpg"
+cover: "https://upload.wikimedia.org/wikipedia/en/e/e6/HardDayUK.jpg"
 source: pollack notes-on
 tags:
   - rock

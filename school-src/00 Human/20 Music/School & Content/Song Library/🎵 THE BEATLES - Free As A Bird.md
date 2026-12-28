@@ -14,6 +14,7 @@ tags:
   - rock
   - A-major
   - 4-4
+cover: "https://upload.wikimedia.org/wikipedia/en/f/f8/Anthology1cover.jpg"
 ---
 
 ```song-pickup

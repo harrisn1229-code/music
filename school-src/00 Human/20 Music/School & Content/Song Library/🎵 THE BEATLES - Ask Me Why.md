@@ -7,7 +7,7 @@ key: "E major"
 bpm: 133
 year: 1963
 album: "Please Please Me"
-cover: "https://upload.wikimedia.org/wikipedia/en/thumb/2/2e/Please_Please_Me.png/250px-Please_Please_Me.png"
+cover: "https://upload.wikimedia.org/wikipedia/en/2/2e/Please_Please_Me.png"
 structure: "Intro · Verse (initial) · Verse (variant 1) · Bridge · Verse (variant 2) · Verse (initial) · Verse (variant 2) · Bridge · Outro (verse variant 2, with complete ending)"
 composition: "Recorded 6th June, 26th November 1962, Abbey Road 2. Released UK 11th January 1963 (B Single / \"Please Please Me\"); US 25th February 1963 (B Single / \"Please Please Me\")."
 source: pollack notes-on

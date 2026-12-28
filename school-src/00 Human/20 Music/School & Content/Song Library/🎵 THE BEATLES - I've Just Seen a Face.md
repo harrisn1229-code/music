@@ -7,7 +7,7 @@ key: A major
 bpm: 110-120
 year: 1965
 album: Help!
-cover: https://upload.wikimedia.org/wikipedia/en/d/d7/The_Beatles_-_Help%21.png
+cover: https://upload.wikimedia.org/wikipedia/en/d/d7/The_Beatles_-_Help!.png
 structure: I-V-C-V-C-B-C
 feel: folk-country, uptempo
 instruments:

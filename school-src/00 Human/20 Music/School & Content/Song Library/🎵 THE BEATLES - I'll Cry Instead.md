@@ -7,7 +7,7 @@ key: "G major"
 bpm: 96
 year: 1964
 album: "A Hard Day's Night"
-cover: "https://upload.wikimedia.org/wikipedia/en/thumb/e/e6/HardDayUK.jpg/250px-HardDayUK.jpg"
+cover: "https://upload.wikimedia.org/wikipedia/en/e/e6/HardDayUK.jpg"
 structure: "Intro · Verse · Verse · Bridge · Verse · Bridge · Verse (with complete ending)"
 composition: "Recorded 1st June 1964, Abbey Road 2. Released UK 10th July 1964 (LP \"A Hard Day's Night\"); US 26th June 1964 (LP \"A Hard Day's Night\")."
 source: pollack notes-on
