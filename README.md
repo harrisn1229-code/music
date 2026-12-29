@@ -73,6 +73,7 @@ circle/                Circle of Fifths (index.html, app.js, app.css; reads shar
 originals/             Originals (index.html, app.js, app.css; owns the assistant's Originals tools); mixes.js is its mix sheets, built from the vault by build-mixes.py
 scratchpad/            Scratchpad (index.html, app.js, app.css; owns the assistant's Scratchpad tools)
 quiz/                  Daily quiz (index.html, pick.js): today's questions from what School says is finished, for Claude Duet to ask
+agenda/                Agenda (index.html, agenda.js): a day of the Calendar as plain text, for Claude Duet to remind from
 school/                School as built by school-src/'s build. Do not edit by hand.
 school-src/            School's source: lesson notes, app code, the build (see School)
 ```
@@ -197,6 +198,26 @@ All go in the same `#` part and combine.
   already sat; nothing that needs sound or a picture; quizzes retired as Automatic only if nothing else is left.
 - Its Practice Log dates come from School's "Course · Lesson 2 done" line (`completeLesson` in School's
   `app.js`) and from passed lesson tests. If that line's wording changes, change it in `pick.js` too.
+
+## Agenda
+
+`agenda/` is the Calendar for Claude Duet, so it can send reminders (Nate, 2026-12-28): one day as plain
+text, with the practice blocks and how much of each is done, what School has due, what is overdue or
+still open, tomorrow, the next 7 days, and the week by kind. Like Daily quiz it has no tile, is not in
+`apps.js`, and uses the same sign-in in Duet's browser. `agenda/#day=YYYY-MM-DD` is another day.
+
+- **It works nothing out itself.** Practice is `MusicPlan.week` (`calendar/plan.js`) on the account's `plan`
+  and `log`; School is `MusicCalendar.readSchool` (`calendar/app.js`), the Calendar's own reading.
+- **It never writes.** Opening School normally saves to the account as it starts, and from a browser that
+  is hours behind that would set newer progress from the phone aside. So School is opened as a peek copy,
+  `school/index.html?bridge=1&peek=1`: School's `boot.js` gives it the account's progress in memory only
+  (`parent.MusicPeek`), and `shared/cloud.js` never signs in on a page with `peek=1`.
+- **Whose day it is.** Duet's browser runs on UTC. `quiz/page.js` reads UTC as Pacific (`tz=` overrides),
+  sets `MUSIC_DAY` for the two calendar files, and the log's times are moved to that zone first.
+- It shows what has reached the account: practice logged on a phone counts once Music's home screen or
+  Calendar has synced it.
+
+`quiz/page.js` and `quiz/page.css` are the frame both pages share: the account, the sign-in form, the look.
 
 ## Calendar
 

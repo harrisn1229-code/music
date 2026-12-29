@@ -12,6 +12,22 @@
 (function () {
   'use strict';
   var KEY = 'school:progress', OLD = 'music-school:';
+  /* ?bridge=1&peek=1, in a frame of agenda/: School drawn from progress the page hands it, to be read
+     and thrown away. Its storage is a copy in memory and shared/cloud.js never signs in, so nothing
+     it does while starting up (releasing quizzes, stamping a save) can reach this device's own
+     progress or the account. The page also says what day it is: it may run in another time zone. */
+  var PEEK = null;
+  try { if (/[?&]peek=1(&|$)/.test(location.search) && window.parent !== window) PEEK = window.parent.MusicPeek || null; } catch (e) {}
+  if (PEEK) {
+    var mem = Object.assign(Object.create(null), PEEK.store), SP = Storage.prototype, RealDate = Date, shift = PEEK.now - Date.now();
+    SP.getItem = function (k) { return k in mem ? mem[k] : null; };
+    SP.setItem = function (k, v) { mem[k] = String(v); };
+    SP.removeItem = function (k) { delete mem[k]; };
+    window.Date = class extends RealDate {
+      constructor() { if (arguments.length) super(...arguments); else super(RealDate.now() + shift); }
+      static now() { return RealDate.now() + shift; }
+    };
+  }
   try {
     if (localStorage.getItem(KEY) === null && localStorage.getItem(OLD + 'progress') !== null) {
       localStorage.setItem(KEY, localStorage.getItem(OLD + 'progress'));
@@ -74,7 +90,7 @@
   /* Offline: School keeps its own service worker (it is far bigger than the other tools, and this
      one updates file by file), registered for this folder only. The rest of Music is looked after
      by ../sw.js. Only on https (or localhost) — that is where browsers allow it. */
-  if ('serviceWorker' in navigator && (location.protocol === 'https:' ||
+  if (!PEEK && 'serviceWorker' in navigator && (location.protocol === 'https:' ||
       location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
     window.addEventListener('load', function () {
       navigator.serviceWorker.register('sw.js').catch(function () {});

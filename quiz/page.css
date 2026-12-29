@@ -1,0 +1,21 @@
+/* The look of the pages Claude Duet reads: quiz/ and agenda/. */
+:root{--bg:#F2F3F6;--card:#fff;--ink:#14171F;--muted:#5F6675;--rule:#E3E6EC;--btn:#14171F;--btn-ink:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#0D0E12;--card:#171920;--ink:#ECEEF4;--muted:#9BA1B0;--rule:#292D38;--btn:#ECEEF4;--btn-ink:#0D0E12}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:40rem;margin:0 auto;padding:max(1.25rem,env(safe-area-inset-top)) 1rem 2rem}
+h1{font-size:1.6rem;line-height:1.2;font-weight:800;margin:.25rem 0 1rem}
+h2{font-size:1rem;font-weight:750;margin:1.5rem 0 .5rem}
+h3{font-size:.8125rem;font-weight:650;color:var(--muted);margin:0 0 .35rem}
+.card{background:var(--card);border-radius:1rem;padding:1rem;margin:0 0 .75rem}
+.t{margin:0;white-space:pre-line;overflow-wrap:anywhere}
+.q{font-weight:600}
+.a{margin-top:.75rem;padding-top:.75rem;border-top:1px solid var(--rule)}
+.m,li{color:var(--muted);font-size:.9375rem}
+ul{margin:0;padding-left:1.1rem}
+label{display:block;font-weight:600;font-size:.9375rem;margin:0 0 .75rem}
+input{display:block;width:100%;margin-top:.3rem;padding:.7rem .8rem;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--rule);border-radius:.75rem}
+button{font:inherit;font-weight:650;min-height:2.75rem;padding:.5rem 1.1rem;border:0;border-radius:99px;background:var(--btn);color:var(--btn-ink);cursor:pointer}
+button:disabled{opacity:.5}
+.row{display:flex;flex-wrap:wrap;gap:.5rem}
+:focus-visible{outline:2px solid #F5A93B;outline-offset:2px}

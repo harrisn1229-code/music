@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Agenda</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F2F3F6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0D0E12" media="(prefers-color-scheme: dark)">
+<!-- A day of the Calendar as plain text, for Claude Duet to read and remind from (README, Agenda).
+     It only reads the account; quiz/page.js says how. -->
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../quiz/page.css">
+</head>
+<body>
+<script src="../shared/tabbar.js" data-app></script>
+<main>
+  <h1 id="title">Agenda</h1>
+  <div id="out" aria-live="polite"><p class="m">Loading</p></div>
+</main>
+<script src="../shared/cloud-config.js"></script>
+<script src="../shared/cloud.js"></script>
+<script src="../calendar/plan.js"></script>
+<script src="../calendar/app.js"></script>
+<script src="../quiz/page.js"></script>
+<script src="agenda.js"></script>
+<script>
+(function () {
+  "use strict";
+  var pg = MusicPage, el = pg.el, school = null;
+
+  /* School works out its own schedule, so it is asked, as the Calendar does: drawn out of sight and
+     read. Here it is a peek copy (boot.js): given the account's progress and the day, with nowhere
+     to save. */
+  function readSchool(saved, day) {
+    var p = day.split("-").map(Number);
+    self.MUSIC_DAY = day;
+    self.MusicPeek = {
+      now: new Date(p[0], p[1] - 1, p[2], 12).getTime(),
+      store: { "school:progress": JSON.stringify((saved && saved.progress) || { user: "me" }), "school:savedAt": (saved && saved.savedAt) || "" }
+    };
+    return new Promise(function (resolve) {
+      var f = document.createElement("iframe"), began = Date.now();
+      f.title = "School schedule"; f.tabIndex = -1; f.setAttribute("aria-hidden", "true");
+      f.style.cssText = "position:absolute;width:0;height:0;border:0;visibility:hidden";
+      function end(r) { clearInterval(t); f.remove(); resolve(r); }
+      var t = setInterval(function () {
+        var doc = null; try { doc = f.contentDocument; } catch (e) {}
+        if (doc && doc.querySelector('#app .ovsec[data-sec="term"]')) {
+          try { end(MusicCalendar.readSchool(doc)); } catch (e) { end(null); }
+        } else if (Date.now() - began > 45000) end(null);
+      }, 200);
+      f.src = "../school/index.html?bridge=1&peek=1#overview";
+      document.body.append(f);
+    });
+  }
+
+  function draw(docs) {
+    var h = pg.hash(), a = MusicAgenda.build({ day: pg.day(h), zone: pg.zone(h), plan: docs.plan, log: docs.log, school: school }), parts = [];
+    pg.title(a.heading);
+    parts.push(el("p", "", a.left ? a.left + " left today" : "Nothing left today"));
+    pg.list(parts, "Practice today", a.practice.length ? a.practice : ["Rest day"]);
+    pg.list(parts, "School today", a.school);
+    pg.list(parts, "Overdue in School", a.overdue);
+    pg.list(parts, "Still open in School", a.open);
+    if (a.more) parts.push(el("p", "m", "+" + a.more + " more in School"));
+    if (!school) parts.push(el("p", "m", "Couldn't read School's schedule."));
+    pg.list(parts, "Tomorrow", a.tomorrow);
+    pg.list(parts, "Next 7 days in School", a.ahead);
+    pg.list(parts, "This week so far", a.week);
+    pg.list(parts, "Missed this week", a.missed);
+    pg.put(parts);
+  }
+  pg.start({
+    docs: ["school", "plan", "log"], again: true,     // another day: School is asked again
+    prepare: async function (docs) { school = await readSchool(docs.school, pg.day(pg.hash())); },
+    draw: draw
+  });
+})();
+</script>
+</body>
+</html>

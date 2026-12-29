@@ -15,7 +15,8 @@
    Tools use `self.MusicCloud`; they never talk to Supabase directly. */
 (function () {
   "use strict";
-  var cfg = self.MUSIC_CLOUD || {};
+  // A page opened with ?peek=1 is a read-only copy (School inside agenda/): it never signs in or syncs.
+  var cfg = /[?&]peek=1(&|$)/.test(location.search) ? {} : self.MUSIC_CLOUD || {};
   var configured = !!(cfg.url && cfg.anonKey);
   var client = null, user = null, listeners = [], membership = null, recovering = false;
 

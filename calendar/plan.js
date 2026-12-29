@@ -68,7 +68,7 @@
   function iso(d) { return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()); }
   function parse(s) { var p = String(s).split("-").map(Number); return new Date(p[0], (p[1] || 1) - 1, p[2] || 1); }
   function add(s, n) { var d = parse(s); d.setDate(d.getDate() + n); return iso(d); }
-  function today() { return iso(new Date()); }
+  function today() { return self.MUSIC_DAY || iso(new Date()); }      // MUSIC_DAY: see calendar/app.js
   function monday(s) { return add(s, -((parse(s).getDay() + 6) % 7)); }
   function uid() { return Math.random().toString(36).slice(2, 8); }
   // Short, as in calendar/app.js: 45m under an hour, then hours to one decimal (1.5h).
@@ -678,7 +678,8 @@
   window.addEventListener("storage", function (e) { if (e.key === KEY) { cache = null; emit(); } });
   self.MusicPlan = {
     CATS: CATS,
-    read: read, week: function (s) { return week(monday(s)); },
+    read: read, clean: clean,
+    week: function (s, p) { return week(monday(s), p); },       // p: a plan to use instead of this device's
     begin: begin, dayHtml: dayHtml, weekHtml: weekHtml, dayState: dayState, recapHtml: recapHtml,
     click: click, context: context, pull: pull, edit: openSheet, mount: mount, busy: busy,
     onChange: function (f) { listeners.push(f); }

@@ -12,28 +12,7 @@
      purpose, so opening it is never counted by the Practice Log. -->
 <link rel="manifest" href="../manifest.webmanifest">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<style>
-:root{--bg:#F2F3F6;--card:#fff;--ink:#14171F;--muted:#5F6675;--rule:#E3E6EC;--btn:#14171F;--btn-ink:#fff}
-@media (prefers-color-scheme:dark){:root{--bg:#0D0E12;--card:#171920;--ink:#ECEEF4;--muted:#9BA1B0;--rule:#292D38;--btn:#ECEEF4;--btn-ink:#0D0E12}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-main{max-width:40rem;margin:0 auto;padding:max(1.25rem,env(safe-area-inset-top)) 1rem 2rem}
-h1{font-size:1.6rem;line-height:1.2;font-weight:800;margin:.25rem 0 1rem}
-h2{font-size:1rem;font-weight:750;margin:1.5rem 0 .5rem}
-h3{font-size:.8125rem;font-weight:650;color:var(--muted);margin:0 0 .35rem}
-.card{background:var(--card);border-radius:1rem;padding:1rem;margin:0 0 .75rem}
-.t{margin:0;white-space:pre-line;overflow-wrap:anywhere}
-.q{font-weight:600}
-.a{margin-top:.75rem;padding-top:.75rem;border-top:1px solid var(--rule)}
-.m,li{color:var(--muted);font-size:.9375rem}
-ul{margin:0;padding-left:1.1rem}
-label{display:block;font-weight:600;font-size:.9375rem;margin:0 0 .75rem}
-input{display:block;width:100%;margin-top:.3rem;padding:.7rem .8rem;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--rule);border-radius:.75rem}
-button{font:inherit;font-weight:650;min-height:2.75rem;padding:.5rem 1.1rem;border:0;border-radius:99px;background:var(--btn);color:var(--btn-ink);cursor:pointer}
-button:disabled{opacity:.5}
-.row{display:flex;flex-wrap:wrap;gap:.5rem}
-:focus-visible{outline:2px solid #F5A93B;outline-offset:2px}
-</style>
+<link rel="stylesheet" href="page.css">
 </head>
 <body>
 <script src="../shared/tabbar.js" data-app></script>
@@ -43,16 +22,17 @@ button:disabled{opacity:.5}
 </main>
 <script src="../shared/cloud-config.js"></script>
 <script src="../shared/cloud.js"></script>
+<script src="page.js"></script>
 <script src="pick.js"></script>
 <script>
 (function () {
   "use strict";
-  var out = document.getElementById("out"), data = null, loading = null;
+  var pg = MusicPage, el = pg.el, button = pg.button, curriculum = null;
   /* #day=2026-12-29&set=2&n=10&about=cadences&only=weak&answers : every part is optional.
      day      whose quiz (today); answers  show them; the rest are pick.js's options. */
   function opts() {
-    var h = new URLSearchParams(location.hash.slice(1)), d = h.get("day") || "";
-    return { day: /^\d{4}-\d{2}-\d{2}$/.test(d) ? d : MusicQuiz.localIso(Date.now()), answers: h.has("answers"),
+    var h = pg.hash();
+    return { day: pg.day(h), zone: pg.zone(h), answers: h.has("answers"),
       set: Math.max(1, parseInt(h.get("set"), 10) || 1), n: parseInt(h.get("n"), 10) || 5, about: (h.get("about") || "").trim(), only: h.get("only") || "" };
   }
   function go(o) {
@@ -63,30 +43,11 @@ button:disabled{opacity:.5}
     if (o.only) h.set("only", o.only);
     location.hash = h + (o.answers ? "&answers" : ""); scrollTo(0, 0);
   }
-  function button(text, act) { var b = el("button", "", text); b.type = "button"; b.addEventListener("click", act); return b; }
-  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
-  function put() { out.replaceChildren.apply(out, arguments); }
-
-  function signIn(message) {
-    var f = el("form", "card"), err = el("p", "m", message || "");
-    function field(name, type, auto) {
-      var l = el("label", "", name), i = document.createElement("input");
-      i.type = type; i.name = type; i.autocomplete = auto; i.required = true; l.append(i); f.append(l); return i;
-    }
-    var email = field("Email", "email", "username"), pw = field("Password", "password", "current-password"), b = el("button", "", "Sign in");
-    b.type = "submit"; f.append(b, err);
-    f.addEventListener("submit", async function (e) {
-      e.preventDefault(); b.disabled = true; err.textContent = "";
-      try { await MusicCloud.signIn(email.value, pw.value); start(); }
-      catch (x) { err.textContent = x.message; b.disabled = false; }
-    });
-    put(el("h2", "", "Sign in to Music"), f);
-  }
 
   var FROM = { "new": "New this week", missed: "Missed on a test", rusty: "Rated Rusty", forgot: "Rated Forgot", review: "Review" };
-  function draw() {
-    var o = opts(), r = MusicQuiz.pick(data.curriculum, data.progress, data.log, o.day, o), parts = [];
-    document.getElementById("title").textContent = "Daily quiz: " + o.day + (r.set > 1 ? " (set " + r.set + ")" : "");
+  function draw(docs) {
+    var school = docs.school || {}, o = opts(), r = MusicQuiz.pick(curriculum, school.progress || {}, docs.log, o.day, o), parts = [];
+    pg.title("Daily quiz: " + o.day + (r.set > 1 ? " (set " + r.set + ")" : ""));
     if (!r.questions.length) parts.push(el("p", "m", o.about ? "Nothing finished matches \u201c" + o.about + "\u201d." : o.only === "new" ? "No lessons finished this week."
       : o.only === "weak" ? "Nothing missed or rusty." : "No finished lessons to quiz yet."));
     r.questions.forEach(function (q, i) {
@@ -105,37 +66,20 @@ button:disabled{opacity:.5}
       row.append(button("Another quiz", function () { o.set = r.set + 1; o.answers = false; go(o); }));
       parts.push(row);
     }
-    function list(title, rows) { if (rows.length) { var u = el("ul"); rows.forEach(function (t) { u.append(el("li", "", t)); }); parts.push(el("h2", "", title), u); } }
-    list("Finished this week", r.recent.map(function (x) { return x.date + ": " + x.course + ", lesson " + x.lesson + (x.title ? ": " + x.title : ""); }));
-    list("Lessons done", r.courses.map(function (x) { return x.name + " " + x.done + "/" + x.of; }));
-    if (data.savedAt) parts.push(el("p", "m", "School last saved " + MusicQuiz.localIso(Date.parse(data.savedAt))));
-    put.apply(null, parts);
+    pg.list(parts, "Finished this week", r.recent.map(function (x) { return x.date + ": " + x.course + ", lesson " + x.lesson + (x.title ? ": " + x.title : ""); }));
+    pg.list(parts, "Lessons done", r.courses.map(function (x) { return x.name + " " + x.done + "/" + x.of; }));
+    if (school.savedAt) parts.push(el("p", "m", "School last saved " + pg.iso(Date.parse(school.savedAt), o.zone)));
+    pg.put(parts);
   }
-
-  async function start() {
-    if (!self.MusicCloud || !MusicCloud.configured) return put(el("p", "m", "Accounts aren't set up for this copy of Music."));
-    await MusicCloud.ready;
-    if (!MusicCloud.user()) { data = null; return signIn(navigator.onLine === false ? "You're offline." : ""); }
-    if (loading) return loading;
-    put(el("p", "m", "Loading"));
-    loading = (async function () {
-      try {
-        var got = await Promise.all([
-          fetch("../school/data/curriculum.json").then(function (r) { if (!r.ok) throw new Error("Couldn't load School's lessons."); return r.json(); }),
-          MusicCloud.load("school"),
-          MusicCloud.load("log").catch(function () { return null; })   // only dates the lessons; the quiz works without it
-        ]);
-        data = { curriculum: got[0], progress: (got[1] && got[1].progress) || {}, savedAt: got[1] && got[1].savedAt, log: got[2] };
-        draw();
-      } catch (e) {
-        put(el("p", "m", (e && e.message) || "Couldn't load."), button("Try again", start));
-      }
-      loading = null;
-    })();
-    return loading;
-  }
-  addEventListener("hashchange", function () { if (data) draw(); });
-  start();
+  pg.start({
+    docs: ["school"], optional: ["log"],            // the log only dates the lessons; the quiz works without it
+    prepare: async function () {
+      var r = await fetch("../school/data/curriculum.json");
+      if (!r.ok) throw new Error("Couldn't load School's lessons.");
+      curriculum = await r.json();
+    },
+    draw: draw
+  });
 })();
 </script>
 </body>

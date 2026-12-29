@@ -9,6 +9,7 @@
           the sets before it asked, until everything has been asked; then it starts over with another
           wording where there is one.
    about  only questions whose class, course, lesson or concept has all these words ("cadences").
+   zone   the time zone the log's times are read in (the browser's if left out).
    only   "new" (lessons finished in the last week) or "weak" (missed, Rusty, Forgot).
 
    The rules follow School's own (school-src/.../app.js):
@@ -28,7 +29,8 @@
 
   function dayNum(iso) { var p = String(iso).split("-").map(Number); return Math.round(Date.UTC(p[0], (p[1] || 1) - 1, p[2] || 1) / 864e5); }
   function hash(s) { var h = 2166136261; for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
-  function localIso(ms) { var d = new Date(ms); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
+  // A moment's calendar day: in a time zone if one is named, else in the browser's.
+  function localIso(ms, zone) { var d = new Date(ms); if (zone) return new Intl.DateTimeFormat("en-CA", { timeZone: zone, year: "numeric", month: "2-digit", day: "2-digit" }).format(d); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); }
 
   var ENT = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " " };
   function text(html) {
@@ -80,7 +82,7 @@
     ((log && log.sessions) || []).forEach(function (s) {
       ((s && s.events) || []).forEach(function (e) {
         var m = e && e.app === "school" && e.key === "lesson" && /^(.*) · Lesson (\d+) done$/.exec(e.text || "");
-        if (m) note(byName[m[1]], +m[2], localIso(e.end || e.t));
+        if (m) note(byName[m[1]], +m[2], localIso(e.end || e.t, o.zone));
       });
     });
     Object.keys(tests).forEach(function (name) {
@@ -173,6 +175,6 @@
     };
   }
 
-  root.MusicQuiz = { pick: pick, text: text, localIso: localIso };
+  root.MusicQuiz = { pick: pick, text: text };
   if (typeof module !== "undefined" && module.exports) module.exports = root.MusicQuiz;
 })(typeof self !== "undefined" ? self : globalThis);

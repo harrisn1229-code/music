@@ -70,7 +70,8 @@
   function parse(s) { var p = String(s).split("-").map(Number); return new Date(p[0], (p[1] || 1) - 1, p[2] || 1); }
   function add(s, n) { var d = parse(s); d.setDate(d.getDate() + n); return iso(d); }
   function diff(a, b) { var x = parse(a), y = parse(b); return Math.round((Date.UTC(x.getFullYear(), x.getMonth(), x.getDate()) - Date.UTC(y.getFullYear(), y.getMonth(), y.getDate())) / 864e5); }
-  function today() { return iso(new Date()); }
+  // agenda/ sets MUSIC_DAY to read a day in the musician's time zone rather than the browser's.
+  function today() { return self.MUSIC_DAY || iso(new Date()); }
   function monthOf(s) { var d = parse(s); return new Date(d.getFullYear(), d.getMonth(), 1); }
   // Short, so nothing looks busy: 45m under an hour, then hours to one decimal (1.3h, 2h).
   function dur(secs) {
@@ -821,5 +822,5 @@
     return out;
   }
 
-  self.MusicCalendar = { mount: mount, show: show, hide: hide, route: route, context: context, refresh: function () { refresh(true); } };
+  self.MusicCalendar = { readSchool: readSchool, KIND: KIND, mount: mount, show: show, hide: hide, route: route, context: context, refresh: function () { refresh(true); } };
 })();
