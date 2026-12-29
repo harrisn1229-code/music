@@ -72,6 +72,7 @@ multitrack/            Multitrack (index.html, app.js, app.css, engine.js; tape.
 circle/                Circle of Fifths (index.html, app.js, app.css; reads shared/theory.js)
 originals/             Originals (index.html, app.js, app.css; owns the assistant's Originals tools); mixes.js is its mix sheets, built from the vault by build-mixes.py
 scratchpad/            Scratchpad (index.html, app.js, app.css; owns the assistant's Scratchpad tools)
+quiz/                  Daily quiz (index.html, pick.js): today's questions from what School says is finished, for Claude Duet to ask
 school/                School as built by school-src/'s build. Do not edit by hand.
 school-src/            School's source: lesson notes, app code, the build (see School)
 ```
@@ -173,6 +174,24 @@ screen's Calendar tab now (Schedule and Timeline). In the app School draws those
 in its bridge copy, the out-of-sight one the Calendar tab opens to read the term and the schedule
 from (`overview()` in `app.js`); the old single-file artifact page still shows them. School's
 Overview is the week band and Today.
+
+## Daily quiz
+
+`quiz/` is a page for Claude Duet rather than a tool: Nate gets a quiz in Duet each day on what he has
+finished in School (2026-12-28). It has no tile and is not in `apps.js`, since it needs a connection and a
+signed-in account. Duet's own browser is signed in to Music and opens `quiz/#day=YYYY-MM-DD&answers`;
+without `answers` the page hides them behind a button.
+
+- **It only reads.** It loads the account's `school` document (and `log`, for the dates lessons were
+  finished) and never saves, so a browser that has never run School cannot push stale progress. It does not
+  load `shared/settings.js`, so opening it is not logged as practice. Answers given in Duet do not change
+  School's ratings or due dates.
+- **`pick.js`** chooses five questions from the date and the progress alone (same day, same quiz): up to two
+  from lessons finished in the last week, up to two weak ones (missed on a test, or rated Rusty or Forgot),
+  the rest review. Only finished lessons of enrolled or completed courses; test questions only from tests
+  already sat; nothing that needs sound or a picture; quizzes retired as Automatic only if nothing else is left.
+- Its Practice Log dates come from School's "Course · Lesson 2 done" line (`completeLesson` in School's
+  `app.js`) and from passed lesson tests. If that line's wording changes, change it in `pick.js` too.
 
 ## Calendar
 
