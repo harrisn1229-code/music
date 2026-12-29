@@ -245,7 +245,7 @@ minutes under an hour, then hours to one decimal (45m, 1.5h).
 
 | File | |
 |---|---|
-| `calendar/app.js` | the tab: reads School, gathers everything into events, taps, the sheet, drag, undo, Activity |
+| `calendar/app.js` | the tab: reads School and the Practice Log, gathers either into events, taps, the sheet, drag, undo, Activity's totals |
 | `calendar/views.js` | lays events out: the months, year, list, agenda and hours; knows nothing about where they come from |
 | `calendar/plan.js`, `focus.js` | the practice week (see Plan) |
 | `calendar/events.js` | your own events and readings, and times given to School's items |
@@ -266,8 +266,10 @@ day). The tab fills the screen with its own bar in place of Home's (`html.cal-on
 The menu at the top right picks one and it is remembered; until then a phone opens on List and a computer on
 Details. **Search** looks through School, your own events and the week's practice. Over the foot of the
 calendar: **Today**, what is **overdue** (the red number, only when there is some) and the week's **practice**
-by kind, with Edit plan. Every event is its colour thinned with its words in it: School by subject, practice by
-kind. Practice missed in weeks gone by is left out (Activity has it).
+by kind, with Edit plan. School and practice look different everywhere, whatever their colour (`look` on an
+event): School is filled in the subject's colour with a cap, practice is pale with a ring that is ticked when
+done, your own events are pale with an edge; as dots, a square, a ring and a disc. Practice missed in weeks gone
+by is left out.
 
 Three years of days are laid out at once and their heights never change; what is on them is filled in for the
 months near the screen (`monthsFill`, `REV`). Later months are added as the end comes near, earlier ones only
@@ -286,25 +288,28 @@ once the scroll has come to rest, because adding above a moving page stops it on
 - Your own events and times are saved under `calendar:events:v1`, and in the account as `calendar`, merged
   item by item. A practice block's time is in the plan (`at`), for one week or every week.
 
-**Activity** is the Practice Log (once a page of its own; `log/` now only forwards to
-`../#activity`, and `log/#day=YYYY-MM-DD` to `../#activity=YYYY-MM-DD`). Each day of the month is
-shaded by how long was practiced (under 15 minutes, 30, an hour, more) with its time on it. Under the
-month, what to add up: **Day** (the one tapped; tapping a day picks Day), **Week** (Sunday to
-Saturday, the week of the day picked), **Month** (the one on screen), **All**, or **Range** (tap the
-first day, then the last; days outside a week or range fade back). For that span:
+**Activity** is the same calendar with the Practice Log on it (Nate, 2026-12-28; once a page of its own, `log/`
+now only forwards to `../#activity`, and `log/#day=YYYY-MM-DD` to `../#activity=YYYY-MM-DD`, that day). Every view,
+gesture and button is Schedule's, and switching keeps the view, the day and the place on screen. In the months
+each day has a line per tool with its time, and is shaded by how long was practiced (under 15 minutes, 30, an
+hour, more), in Year too; in List, Agenda and the hours each session is where it happened. The Agenda goes back in
+time. Tap a session for what was done in it and Delete (tap twice); a Timer line opens in the Timer to change or
+delete (`timer/#edit=<id>&back=calendar`). + adds time by hand, and a tap on an hour gone by adds it there
+(`timer/#add&day=YYYY-MM-DD&at=HH:MM&back=calendar`); either way closing the Timer comes back here.
+
+**Its totals** are a panel at the foot of the calendar, pulled up or tapped open, and always open beside it on a
+wide screen (`totals()`; `WIDE` in `app.js` and the same query in `app.css`). They add up what is on screen, and
+follow it as it scrolls, or a span picked there until the view changes: Day, Week, Month, Year, **All**, or
+**Range** (tap the first day, then the last, in any view, across months). For that span:
 
 - the total, the daily average (over the days of it that have happened) or, for a day, its number of
   sessions, and the streak (days in a row with 5 minutes or more, today not yet counted against it);
-- a chart that fits: a day's timeline midnight to midnight with each session where it happened; a
-  bar per day stacked by tool (a week, a month, a range up to 62 days); a bar per week over longer
-  ranges; and for All, half a year or more of squares, Sunday at the top. Tapping a bar or square
-  opens that day (or week);
+- a chart that fits: a day's timeline midnight to midnight; a bar per day stacked by tool (up to 62 days), per
+  month for a year, per week over longer ranges; and for All, half a year or more of squares, Sunday at the
+  top. Tapping one opens that day, week or month on the calendar;
 - By tool, and Timed (the Timer's blocks by activity, whole blocks): every bar's track is the same
   length (the time has a fixed column beside it) and fills by how much;
-- the sessions, newest first by day: tools with their time and the last few things done; tapping a
-  session shows everything and Delete (tap twice). A Timer line opens in the Timer to change or
-  delete (`timer/#edit=<id>&back=calendar`), and + beside Schedule | Activity adds time by hand
-  (`timer/#add&back=calendar`); either way closing the Timer comes back here.
+- for All and Range, the sessions, newest first.
 
 With an account it merges with the account (`MusicLog.sync`) when Activity opens and at most every 5
 minutes after; the home screen's Sync now does the same, right there (`sync.here` on the `log` entry
@@ -376,7 +381,8 @@ bars filling toward each kind's target, with done/target beside them (`1.5/6h`).
   (`#calendar=<Monday>`). Its header row (switch, total, chevron) folds the card; the state is kept in `music:weekcard` (default open). Home draws it once the log has loaded, again when the log or plan changes,
   and signed in it syncs the log (at most every 5 minutes) and pulls the plan.
 - **Working on:** an opened block has a line for what you're working on in that kind (one per kind,
-  kept until changed, shown under the block's name, saved in the plan). As it is typed,
+  kept until changed, shown under the block's name, saved in the plan). Under **Suggestions**, a fold at the foot of the
+  block's sheet that stays as it was left (`sheetFoot`), as it is typed,
   `calendar/focus.js` (`MusicFocus`) lists what would help: Library's drills, routines, videos and
   methods, School's courses, lessons and concepts, Covers, production chains, your Originals, and the
   tools and reference shelves whose purpose matches ("rushing" finds the Metronome). The kind of block

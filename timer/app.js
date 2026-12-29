@@ -249,7 +249,7 @@
     ui.sheet = null;
     if (ui.back) goBack();
   }
-  /* The Calendar's Activity view (the Practice Log) links here to add time (#add) or change a
+  /* The Calendar's Activity view (the Practice Log) links here to add time (#add, or #add&day=2026-12-27&at=17:00) or change a
      block (#edit=<id>), with back=calendar so closing the sheet goes straight back there. back=log
      is the same (the old Practice Log page, which forwards to it). */
   function route() {
@@ -262,7 +262,7 @@
     // The Calendar's practice plan opens the Timer on a block's activity (#tag=Guitar), ready to
     // start; a block already running keeps its own.
     if (q.tag && !T.run()) { T.setTag(q.tag); render(); }
-    if (q.add) openEntry(null);
+    if (q.add) openEntry(null, q.day ? parseAt(q.day, q.at || hm(Date.now() - 1800e3)) : NaN);
     else if (q.edit && find(q.edit)) openEntry(find(q.edit));
     else if (ui.back) goBack();
   }
@@ -315,7 +315,8 @@
   function qlabel(m) { return m < 60 ? m + "m" : Math.floor(m / 60) + "h" + (m % 60 ? " " + (m % 60) + "m" : ""); }
 
   // e: a logged block to change, or null to add time.
-  function openEntry(e) {
+  // `at` (a moment) starts new time there: the Calendar's day or hour that was tapped.
+  function openEntry(e, at) {
     var isNew = !e, p = T.prefs(), r = T.run();
     var tag = e ? e.tag || p.tag : r ? r.tag : p.tag;
     var secs0 = e ? e.secs : 1800, end = e ? e.end : Date.now();
@@ -347,6 +348,7 @@
         Array.prototype.forEach.call(sh.querySelectorAll("[data-q]"), function (b) { b.setAttribute("aria-pressed", String(+b.dataset.q === m)); });
       };
       follow();
+      if (isNew && isFinite(at)) { $("f-day").value = ymd(at); $("f-at").value = hm(at); timeSet = true; }
       bindPick(sh, function (t) { tag = t; });
       sh.querySelector("[data-close]").onclick = closeSheet;
       ["f-h", "f-m"].forEach(function (id) { $(id).addEventListener("input", function () { durSet = true; follow(); marks(); }); });

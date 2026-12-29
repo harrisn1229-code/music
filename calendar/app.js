@@ -1,17 +1,19 @@
 /* Calendar: the home screen's second tab (index.html loads this file and calls MusicCalendar.mount).
 
-   Two sides, Schedule | Activity.
+   Two sides, Schedule | Activity: the same calendar, with what is planned or with what was done.
+   calendar/views.js draws both; the view, the day and the place on screen stay as they are when you switch.
 
-   Schedule is a calendar like any other (calendar/views.js draws it): List, Day, 3 days, Week or Month,
-   picked from the menu beside the switch and remembered. On it, together:
-     - School: lessons, homework, tests, first quizzes and course starts, coloured by subject;
-     - Practice: the week's blocks (calendar/plan.js, MusicPlan), paler, ticked off by the Practice Log;
-     - your own events and readings (calendar/events.js, MusicEvents).
+   Schedule has, together:
+     - School: lessons, homework, tests, first quizzes and course starts, filled, coloured by subject;
+     - Practice: the week's blocks (calendar/plan.js, MusicPlan), pale with a ring, ticked by the Practice Log;
+     - your own events and readings (calendar/events.js, MusicEvents), pale with an edge.
    Tap one for its sheet: open it, tick it, give it a time, move it. Or drag it (hold first on a phone)
    to another day, or to an hour. + or a tap on an empty hour adds something. What School calls overdue
-   is one line at the top, with Start over from today beside it. Every change has an Undo.
+   is the red number at the foot, with Start over from today. Every change has an Undo.
 
-   Activity is the Practice Log: what was practiced, by day, week, month, all time or a range.
+   Activity has the Practice Log (shared/log.js): each session where it happened, and in the months each
+   tool's time that day, the days shaded by how long. Its totals are in a panel at the foot of the calendar
+   (beside it on a wide screen) that adds up whatever is on screen, or a span picked in it.
 
    School's dates are School's
      School works out its own schedule (school-src/.../app.js), so this tab asks it rather than doing it
@@ -26,7 +28,7 @@
 
    Times are written short: minutes under an hour, then hours to one decimal (45m, 1.5h).
 
-   Saved on this device: calendar:prefs {mode, view, scope}, calendar:school (the last read of School).
+   Saved on this device: calendar:prefs {mode, view, sug (Suggestions left open)}, calendar:school (the last read of School).
    The practice itself is shared/log.js's (log:v1). */
 (function () {
   "use strict";
@@ -69,8 +71,9 @@
   function appName(id) { return (APPS[id] && APPS[id].name) || (id ? id.charAt(0).toUpperCase() + id.slice(1) : "Other"); }
   var APP_I = {};
   ((self.MUSIC && self.MUSIC.apps) || []).forEach(function (a, i) { APP_I[a.id] = i; });
-  // Each tool keeps its own colour, the one on its Home icon (apps.js), so every tool is unique.
-  function appColor(id) { return (APPS[id] && APPS[id].color) || "#8A90A0"; }
+  // Each tool keeps its own colour, the one on its Home icon (apps.js), so every tool is unique; lifted in
+  // the dark theme, where some of them would sink into the page (--cal-lift, app.css).
+  function appColor(id) { return "color-mix(in srgb, " + ((APPS[id] && APPS[id].color) || "#8A90A0") + ", var(--ink) var(--cal-lift))"; }
 
   /* ---------- state ---------- */
   // The view menu, in its groups. A month scrolls on into the next at three densities; List is one month
@@ -82,9 +85,10 @@
   var S = {
     root: null, shown: false,
     month: monthOf(today()), sel: today(),
-    mode: "schedule", scope: "week", range: null, picking: null,   // Activity: what to add up
+    mode: "schedule",
+    scope: null, range: null, picking: null, totals: false,         // Activity: a span picked to add up (null: what is on screen), its panel open
     view: innerWidth < 700 ? "list" : "details", back: "", built: "", ahead: 28, allOpen: false, scroll: null,         // Schedule: which view, how far the list goes
-    open: {}, confirm: null, days: 10,                              // Activity: sessions opened, delete asked, days listed
+    days: 10,                                                       // Activity: days listed under a range
     snap: null, loading: false, failed: false,
     logSyncAt: 0, openedDay: today()
   };
@@ -95,7 +99,7 @@
     else if (p.view === "month") S.view = "details";
     else if (VIEW[p.view] && p.view !== "year") S.view = p.view;
     S.keep = S.view; S.back = monthly(S.view) ? S.view : innerWidth < 700 ? "list" : "details";
-    if (/^(day|week|month|all)$/.test(p.scope)) S.scope = p.scope;
+    S.sug = !!p.sug;
   })();
   (function () { var s = lsJson(SNAP); if (s && s.v === V) S.snap = s; })();
 
@@ -280,13 +284,14 @@
   }
 
   /* ---------- Practice Log (Activity) ----------
-     Everything shared/log.js recorded in every tool: sessions with time per tool and what was
-     done. This used to be the Practice Log page; it is the Calendar's Activity view now. */
+     Everything shared/log.js recorded in every tool: sessions with time per tool and what was done. */
   var PRACTICE_DAY = 5 * 60;          // seconds in a day for it to count toward the streak
   var TIMELINE = { 0: "12 AM", 6: "6 AM", 12: "Noon", 18: "6 PM" };
   function sessTotal(s) { var n = 0; for (var k in s.apps || {}) n += s.apps[k] || 0; return n; }
   function sessShown(s) { return sessTotal(s) >= 60 || (s.events || []).length; }   // what's worth listing
+  var LOG = null, LOGREV = -1;                       // worked out once per drawing
   function logData() {
+    if (LOG && LOGREV === REV) return LOG;
     var list = [], by = {};
     if (self.MusicLog && MusicLog.read) { try { list = (MusicLog.read().sessions || []).filter(sessShown); } catch (e) {} }
     list.sort(function (a, b) { return b.start - a.start; });
@@ -295,7 +300,35 @@
       d.secs += sessTotal(s); d.sessions.push(s);
       for (var a in s.apps) d.apps[a] = (d.apps[a] || 0) + s.apps[a];
     });
-    return { sessions: list, byDay: by, first: list.length ? iso(new Date(list[list.length - 1].start)) : null };
+    LOGREV = REV;
+    return (LOG = { sessions: list, byDay: by, first: list.length ? iso(new Date(list[list.length - 1].start)) : null });
+  }
+  // What a session was made of, longest first: each tool, and for the Timer what its blocks were for.
+  function parts(s) {
+    var out = [], tags = {}, sum = 0;
+    (s.events || []).forEach(function (e) { if (e.app === "timer" && e.secs) { var k = e.tag || "Timer"; tags[k] = (tags[k] || 0) + e.secs; sum += e.secs; } });
+    Object.keys(s.apps || {}).forEach(function (a) {
+      if (a === "timer" && sum) Object.keys(tags).forEach(function (t) { out.push({ name: t, secs: s.apps[a] * tags[t] / sum, color: tagColor(t) }); });
+      else out.push({ name: appName(a), secs: s.apps[a], color: appColor(a), look: a === "school" ? "school" : "" });
+    });
+    out.sort(function (a, b) { return b.secs - a.secs; });
+    var big = out.filter(function (x) { return x.secs >= 30; });
+    return big.length ? big : out.slice(0, 1);
+  }
+  function sessionEvent(s) {
+    var p = parts(s), d = new Date(s.start), at = d.getHours() * 60 + d.getMinutes(), did = [];
+    (s.events || []).slice().reverse().forEach(function (e) { if (e.text && did.length < 3 && did.indexOf(e.text) < 0) did.push(e.text); });
+    return { id: "L|" + s.id, src: "log", sid: s.id, day: iso(d), at: at, min: Math.max(1, Math.min(1440 - at, Math.round((s.end - s.start) / 60000))),
+      title: p.slice(0, 3).map(function (x) { return x.name; }).join(", ") + (p.length > 3 ? " +" + (p.length - 3) : "") || "Session", meta: dur(sessTotal(s)), sub: did.join(" · "),
+      color: p.length ? p[0].color : "var(--cal-act)", look: p.length ? p[0].look : "", state: "" };
+  }
+  // A day in the months: a line for each tool, with its time.
+  function toolEvents(day, list) {
+    var by = {};
+    list.forEach(function (s) { parts(s).forEach(function (x) { var y = by[x.name] || (by[x.name] = { name: x.name, secs: 0, color: x.color, look: x.look }); y.secs += x.secs; }); });
+    return Object.keys(by).map(function (k) { return by[k]; }).sort(function (a, b) { return b.secs - a.secs; }).map(function (x) {
+      return { id: "T|" + day + "|" + x.name, src: "tool", day: day, title: x.name + " " + dur(x.secs), color: x.color, look: x.look || "", state: "" };
+    });
   }
   function secsOn(L, s) { return L.byDay[s] ? L.byDay[s].secs : 0; }
   function streak(L) {
@@ -316,16 +349,17 @@
     return MON[x.getMonth()] + " " + x.getDate() + (x.getFullYear() !== y.getFullYear() ? ", " + x.getFullYear() : "") + " – " + right +
       (y.getFullYear() !== yr || x.getFullYear() !== y.getFullYear() ? ", " + y.getFullYear() : "");
   }
-  // The days the Activity view is adding up: from–to (null for all time) and what to call them.
+  // What the totals add up: a span picked in their panel, else what the view shows.
+  function scopeNow() { return S.scope || { day: "day", "3day": "3day", week: "week", year: "year" }[S.view] || "month"; }
+  // Its days, from–to (null for all time), and what to call them.
   function span() {
-    var s = S.sel;
-    if (S.scope === "day") return { from: s, to: s, label: dayLabel(s) };
-    if (S.scope === "week") { var w = weekOf(s); return { from: w, to: add(w, 6), label: w === weekOf(today()) ? "This week" : spanLabel(w, add(w, 6)) }; }
-    if (S.scope === "month") {
-      var y = S.month.getFullYear(), m = S.month.getMonth();
-      return { from: iso(S.month), to: iso(new Date(y, m + 1, 0)), label: MONTHS[m] + (y !== new Date().getFullYear() ? " " + y : "") };
-    }
-    if (S.scope === "range" && S.range) return { from: S.range.from, to: S.range.to, label: S.range.from === S.range.to ? dayLabel(S.range.from) : spanLabel(S.range.from, S.range.to) };
+    var s = S.sel, sc = scopeNow(), y = S.month.getFullYear(), m = S.month.getMonth();
+    if (sc === "day") return { from: s, to: s, label: dayLabel(s) };
+    if (sc === "3day") return { from: s, to: add(s, 2), label: spanLabel(s, add(s, 2)) };
+    if (sc === "week") { var w = weekOf(s); return { from: w, to: add(w, 6), label: w === weekOf(today()) ? "This week" : spanLabel(w, add(w, 6)) }; }
+    if (sc === "month") return { from: iso(S.month), to: iso(new Date(y, m + 1, 0)), label: MONTHS[m] + (y !== new Date().getFullYear() ? " " + y : "") };
+    if (sc === "year") return { from: y + "-01-01", to: y + "-12-31", label: String(y) };
+    if (sc === "range" && S.range) return { from: S.range.from, to: S.range.to, label: S.range.from === S.range.to ? dayLabel(S.range.from) : spanLabel(S.range.from, S.range.to) };
     return { from: null, to: null, label: "All time" };
   }
   function inSpan(sp, s) { return (!sp.from || s >= sp.from) && (!sp.to || s <= sp.to); }
@@ -373,18 +407,17 @@
   // The first day the hours show: the week's Sunday, the day itself, or three from it.
   function viewFrom() { return S.view === "week" ? weekOf(S.sel) : S.sel; }
   function title() {
-    if (S.mode === "schedule" && SPAN[S.view]) {
+    if (SPAN[S.view]) {
       var a = viewFrom();
       if (S.view === "day") return parse(a).toLocaleDateString([], { weekday: "short", month: "short", day: "numeric" });
       var b = parse(add(a, SPAN[S.view] - 1)), x = parse(a);
       return MON[x.getMonth()] + " " + x.getDate() + " – " + (x.getMonth() === b.getMonth() ? "" : MON[b.getMonth()] + " ") + b.getDate();
     }
-    var m = S.month;
-    return MONTHS[m.getMonth()] + (S.mode === "activity" && m.getFullYear() !== parse(today()).getFullYear() ? " <span>" + m.getFullYear() + "</span>" : "");
+    return MONTHS[S.month.getMonth()];
   }
   /* The tab's frame stays put and only the calendar in it scrolls: a bar (up a level at the left; view,
      search and + at the right), the title with Schedule | Activity, the weekday letters, the calendar,
-     and Today, overdue and practice over its foot. Each part is redrawn only when it changed, so a
+     and Today, overdue and practice over its foot; for Activity, the totals under it all. Each part is redrawn only when it changed, so a
      running timer's pill (shared/timer.js puts it by the assistant button) is left where it is. */
   var P = null;
   function frame() {
@@ -392,65 +425,38 @@
     var ai = document.getElementById("ai-btn");
     S.root.innerHTML = '<div class="cal-bar"><div class="cb-l"></div><button type="button" class="cb-ai" data-assistant aria-label="Assistant">' + (ai ? ai.innerHTML : "") + '</button><div class="cb-r"></div></div>' +
       '<div class="cal-tt"></div><div class="cal-wk" aria-hidden="true">' + ["S", "M", "T", "W", "T", "F", "S"].map(function (d) { return "<span>" + d + "</span>"; }).join("") + "</div>" +
-      '<div class="cal-note" role="status"></div><div class="cal-body"></div><div class="cal-dock"></div>';
+      '<div class="cal-note" role="status"></div><div class="cal-body"></div><div class="cal-dock"></div><section class="cal-an" aria-label="Totals" hidden></section>';
     var q = function (c) { return S.root.querySelector(c); };
-    P = { l: q(".cb-l"), r: q(".cb-r"), t: q(".cal-tt"), dow: q(".cal-wk"), note: q(".cal-note"), body: q(".cal-body"), dock: q(".cal-dock") };
+    P = { l: q(".cb-l"), r: q(".cb-r"), t: q(".cal-tt"), dow: q(".cal-wk"), note: q(".cal-note"), body: q(".cal-body"), dock: q(".cal-dock"), an: q(".cal-an") };
     var tick = 0;
     P.body.addEventListener("scroll", function () {
-      if (!S.shown || S.mode === "activity" || !MONTH[S.view] || tick) return;
-      tick = requestAnimationFrame(function () { tick = 0; scrolled(); });
+      if (!S.shown || !(MONTH[S.view] || S.view === "year") || tick) return;
+      tick = requestAnimationFrame(function () { tick = 0; if (S.view === "year") yearSeen(); else if (MONTH[S.view]) scrolled(); });
     }, { passive: true });
   }
   function put(el, h) { if (el._h !== h) { el._h = h; el.innerHTML = h; } }
   function heads() {
     var act = S.mode === "activity", v = S.view, y = S.month.getFullYear(), m = MONTHS[S.month.getMonth()], late = act ? 0 : overdue().length;
-    var step = act || v === "list" ? "month" : v === "day" ? "day" : v === "3day" ? "3 days" : "week";
-    var arrows = '<div class="cal-arrows' + (act ? "" : " by-mouse") + '"><button class="cb-b" type="button" data-go="prev" aria-label="Previous ' + step + '">' + ICON.prev + '</button><button class="cb-b" type="button" data-go="next" aria-label="Next ' + step + '">' + ICON.next + "</button></div>";
-    S.root.className = "wrap cal v-" + (act ? "activity" : v);
-    put(P.l, act ? arrows : v === "year" ? "" : '<button type="button" class="cb-back" data-go="up" aria-label="' + (monthly(v) ? "Year " + y : "Month, " + m) + '">' + ICON.prev + "<span>" + (monthly(v) ? y : m) + "</span></button>");
-    put(P.r, act ? '<a class="cb-b" href="timer/#add&amp;back=calendar" aria-label="Add time">' + ICON.plus + "</a>"
-      : (v === "year" ? "" : '<button type="button" class="cb-b" data-go="views" aria-haspopup="menu" aria-expanded="' + !!S.menu + '" aria-label="View: ' + VIEW[v] + '">' + vi(v) + "</button>") +
-        '<button type="button" class="cb-b" data-go="find" aria-label="Search">' + ICON.find + '</button><button type="button" class="cb-b" data-go="new" aria-label="Add">' + ICON.plus + "</button>" +
+    var step = v === "list" ? "month" : v === "day" ? "day" : v === "3day" ? "3 days" : "week";
+    var arrows = '<div class="cal-arrows by-mouse"><button class="cb-b" type="button" data-go="prev" aria-label="Previous ' + step + '">' + ICON.prev + '</button><button class="cb-b" type="button" data-go="next" aria-label="Next ' + step + '">' + ICON.next + "</button></div>";
+    S.root.className = "wrap cal v-" + v + (act ? " is-log" : "");
+    put(P.l, v === "year" ? "" : '<button type="button" class="cb-back" data-go="up" aria-label="' + (monthly(v) ? "Year " + y : "Month, " + m) + '">' + ICON.prev + "<span>" + (monthly(v) ? y : m) + "</span></button>");
+    put(P.r, (v === "year" ? "" : '<button type="button" class="cb-b" data-go="views" aria-haspopup="menu" aria-expanded="' + !!S.menu + '" aria-label="View: ' + VIEW[v] + '">' + vi(v) + "</button>") +
+        '<button type="button" class="cb-b" data-go="find" aria-label="Search">' + ICON.find + '</button><button type="button" class="cb-b" data-go="new" aria-label="' + (act ? "Add time" : "Add") + '">' + ICON.plus + "</button>" +
         (S.menu ? '<div class="cal-menu" role="menu">' + VIEWS.map(function (g) {
           return '<div role="group">' + g.map(function (x) { return '<button type="button" role="menuitemradio" aria-checked="' + (v === x[0]) + '" data-go="view" data-view="' + x[0] + '">' + ICON.check + vi(x[0]) + x[1] + "</button>"; }).join("") + "</div>";
         }).join("") + "</div>" : ""));
-    put(P.t, '<h2 class="cal-m">' + title() + "</h2>" + (act || MONTH[v] ? "" : arrows) + '<div class="cal-seg" role="group" aria-label="Show">' + MODES.map(function (x) {
+    put(P.t, '<h2 class="cal-m">' + title() + "</h2>" + (MONTH[v] ? "" : arrows) + '<div class="cal-seg" role="group" aria-label="Show">' + MODES.map(function (x) {
       return '<button type="button" data-go="mode" data-mode="' + x[0] + '" aria-pressed="' + (S.mode === x[0]) + '">' + x[1] + "</button>";
     }).join("") + "</div>");
-    P.t.hidden = !act && v === "year";
-    P.dow.hidden = act || !monthly(v);
+    P.t.hidden = v === "year";
+    P.dow.hidden = !monthly(v);
     var note = act || S.snap ? "" : S.failed ? 'Couldn’t read School. <button type="button" class="ag-retry" data-go="reload">Try again</button>' : "Reading School…";
     put(P.note, note); P.note.hidden = !note;
-    put(P.dock, '<button type="button" class="dk" data-go="today">Today</button>' + (act ? "" : '<div class="dk-r">' +
+    put(P.dock, '<button type="button" class="dk" data-go="today">Today</button><div class="dk-r">' +
       (late ? '<button type="button" class="dk late" data-go="over" aria-label="' + late + ' overdue">' + ICON.late + "<span>" + late + "</span></button>" : "") +
-      (self.MusicPlan ? '<button type="button" class="dk" data-go="practice" aria-label="Practice this week">' + ICON.plan + "</button>" : "") + "</div>"));
-  }
-
-  // Activity's month: each day shaded by how long was practiced, with its time; days outside the chosen
-  // week or range fade back.
-  function grid(L) {
-    var t = today(), sp = span(), fade = (S.scope === "week" || S.scope === "range") && !S.picking;
-    var first = iso(S.month), start = add(first, -S.month.getDay());
-    var last = new Date(S.month.getFullYear(), S.month.getMonth() + 1, 0);
-    var rows = Math.ceil((S.month.getDay() + last.getDate()) / 7);
-    var out = '<div class="cal-grid is-act" role="grid" aria-label="' + MONTHS[S.month.getMonth()] + " " + S.month.getFullYear() + '">';
-    out += '<div class="cal-row cal-dow" role="row">' +
-      ["S", "M", "T", "W", "T", "F", "S"].map(function (d, i) { return '<span class="dh" role="columnheader" aria-label="' + ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"][i] + '">' + d + "</span>"; }).join("") + "</div>";
-    for (var r = 0; r < rows; r++) {
-      out += '<div class="cal-row" role="row">';
-      for (var i = 0; i < 7; i++) {
-        var s = add(start, r * 7 + i), d = parse(s), cls = "cd" + (d.getMonth() !== S.month.getMonth() ? " out" : "") + (s === t ? " today" : ""), label = longDay(s);
-        var picked = S.picking ? S.picking === "to" && S.range && s === S.range.from : S.scope === "day" && s === S.sel, secs = secsOn(L, s), h = heat(secs);
-        if (picked) cls += " sel";
-        if (h) cls += " h" + h;
-        if (fade && !inSpan(sp, s)) cls += " dim";
-        if (secs) label += ", " + dur(secs) + " practiced";
-        out += '<button class="' + cls + '" type="button" role="gridcell" data-day="' + s + '" aria-label="' + esc(label) + '"' + (picked ? ' aria-selected="true"' : "") + (s === t ? ' aria-current="date"' : "") + ">" +
-          '<span class="n">' + d.getDate() + '</span><span class="am">' + (secs ? dur(secs) : "") + "</span></button>";
-      }
-      out += "</div>";
-    }
-    return out + "</div>";
+      (self.MusicPlan ? '<button type="button" class="dk" data-go="practice" aria-label="Practice this week">' + ICON.plan + "</button>" : "") + "</div>");
+    totals();
   }
 
   /* ---------- Schedule: everything on it, as events for calendar/views.js ---------- */
@@ -460,7 +466,7 @@
   function schoolEvent(it, i) {
     var kind = it.label || KIND[it.kind] || "", tm = it.key && self.MusicEvents ? MusicEvents.time(it.key) : null, day = WAIT[it.key] || it.date || "";
     var e = { id: "S|" + (it.key || it.kind + "|" + i + "|" + day), src: "school", key: it.key || "", kind: it.kind, day: day, title: it.name, meta: it.cls || kind, sub: it.sub || "",
-      color: DOM[it.dom] || "var(--muted)", state: it.state === "pending" ? "" : it.state || "", href: "school/#" + encodeURIComponent(it.route || "overview") };
+      look: "school", color: DOM[it.dom] || "var(--muted)", state: it.state === "pending" ? "" : it.state || "", href: "school/#" + encodeURIComponent(it.route || "overview") };
     if (it.kind === "homework" || it.kind === "test" || it.kind === "quiz") e.title = kind + ": " + it.name;
     if (it.kind === "start") e.title = "Starts: " + it.name;
     if (it.kind === "lesson") e.meta = [kind, it.cls].filter(Boolean).join(" · ");
@@ -472,7 +478,7 @@
   function planEvent(b, mon) {
     var c = MusicPlan.CATS.filter(function (x) { return x.id === b.cat; })[0], f = MusicPlan.focus(b.cat);
     return { id: "P|" + mon + "|" + b.id, src: "plan", mon: mon, bid: b.id, cat: b.cat, day: b.day, at: b.at, min: b.min, title: c.name + (b.at == null ? " " + dur(b.min * 60) : ""), name: c.name, len: dur(b.min * 60),
-      meta: b.full ? "Done" : b.secs >= 60 ? dur(b.secs) + " done" : "", sub: f, color: c.color, state: b.full ? "done" : b.state === "missed" ? "missed" : "", added: b.added };
+      meta: b.full ? "Done" : b.secs >= 60 ? dur(b.secs) + " done" : "", sub: f, look: "prac", color: c.color, state: b.full ? "done" : b.state === "missed" ? "missed" : "", added: b.added };
   }
   function ownEvent(x) {
     var book = x.book && (self.MUSIC_BOOKS || []).filter(function (b) { return b.id === x.book; })[0];
@@ -481,10 +487,17 @@
       href: x.kind === "read" ? "library/books.html" + (x.book ? "#/" + encodeURIComponent(x.book) : "") : "" };
   }
   var BYID = {};                                     // every event drawn so far, by the id its line carries
-  function gather(from, to) {
-    var ctx = { today: today(), sel: S.sel, evs: {}, spans: [], narrow: innerWidth < 700, allOpen: S.allOpen, weekNo: function (d) { return termWeek(S.snap && S.snap.term, d); } }, now = new Date();
+  // `how` is "tools" for the months of Activity: a line a tool, not a session.
+  function gather(from, to, how) {
+    var ctx = { none: "Nothing planned", today: today(), sel: S.sel, evs: {}, spans: [], narrow: innerWidth < 700, allOpen: S.allOpen, weekNo: function (d) { return termWeek(S.snap && S.snap.term, d); } }, now = new Date();
     ctx.now = now.getHours() * 60 + now.getMinutes();
     function put(e) { BYID[e.id] = e; if (e.until) { if (e.until >= from && e.day <= to) ctx.spans.push(e); } else if (e.day >= from && e.day <= to) (ctx.evs[e.day] || (ctx.evs[e.day] = [])).push(e); }
+    if (S.mode === "activity") {
+      var L = logData();
+      shade(ctx, L);
+      Object.keys(L.byDay).forEach(function (k) { if (k >= from && k <= to) (how === "tools" ? toolEvents(k, L.byDay[k].sessions) : L.byDay[k].sessions.map(sessionEvent)).forEach(put); });
+      return ctx;
+    }
     // What to see first when a day is full: your own, then School's work, then practice, then quizzes.
     var sc = ((S.snap && S.snap.items) || []).map(schoolEvent).sort(function (a, b) { return (ORDER[a.kind] || 0) - (ORDER[b.kind] || 0); });
     var small = function (e) { return e.kind === "quiz" || e.kind === "retake" || e.kind === "done"; };
@@ -499,6 +512,14 @@
     }
     sc.filter(small).forEach(put);
     ctx.spans.sort(function (a, b) { return a.day < b.day ? -1 : a.day > b.day ? 1 : 0; });
+    return ctx;
+  }
+  function shade(ctx, L) {
+    var sp = S.scope === "range" || S.picking === "to" ? S.range : null;
+    ctx.log = true; ctx.none = "Nothing logged"; ctx.dur = dur; ctx.weekNo = function () { return 0; };
+    ctx.secs = function (d) { return secsOn(L, d); };
+    ctx.heat = function (d) { return heat(secsOn(L, d)); };
+    ctx.inside = function (d) { return !!sp && d >= sp.from && d <= sp.to; };
     return ctx;
   }
   var weeks = {};                                    // practice weeks worked out once per drawing
@@ -538,9 +559,15 @@
       marks(el, S.view);
     }
   }
-  // Put on a month's weeks what is on their days.
+  // Put on a month's weeks what is on their days, and for Activity how long was practiced.
   function marks(el, how) {
-    var first = el.dataset.m + "-01", ctx = gather(first, MusicCalViews.lastOf(first));
+    var first = el.dataset.m + "-01", ctx = gather(first, MusicCalViews.lastOf(first), "tools");
+    el.querySelectorAll(".cm-d").forEach(function (b) {
+      var d = b.dataset.open, h = ctx.log ? ctx.heat(d) : 0;
+      if (h) b.dataset.h = h; else b.removeAttribute("data-h");
+      b.classList.toggle("in", !!ctx.log && ctx.inside(d));
+      b.setAttribute("aria-label", longDay(d) + (h ? ", " + dur(ctx.secs(d)) : ""));
+    });
     el.querySelectorAll(".cm-w").forEach(function (w) {
       w.querySelectorAll(".cm-x,.ce,.cv-more").forEach(function (x) { x.remove(); });
       w.insertAdjacentHTML("beforeend", MusicCalViews.week(ctx, w.dataset.w, +w.dataset.a, +w.dataset.n, how));
@@ -556,7 +583,7 @@
     // Earlier months go in once the scroll has come to rest: adding above a moving page stops it.
     clearTimeout(idle);
     if (y < b.clientHeight * 3) idle = setTimeout(function () {
-      if (!S.shown || !MONTH[S.view] || S.mode === "activity" || !sections().length || (drag && drag.on)) return;
+      if (!S.shown || !MONTH[S.view] || !sections().length || (drag && drag.on)) return;
       var a = parse(sections()[0].dataset.m + "-01"), h = b.scrollHeight, at = b.scrollTop;
       b.firstElementChild.insertAdjacentHTML("afterbegin", run(new Date(a.getFullYear(), a.getMonth() - 12, 1), 12));
       b.scrollTop = at + b.scrollHeight - h;
@@ -567,9 +594,16 @@
     var el = P.body.querySelector('.cy-y[data-y="' + S.month.getFullYear() + '"]');
     if (el) P.body.scrollTo({ top: el.offsetTop, behavior: smooth && !calm() ? "smooth" : "auto" });
   }
+  // The year on screen, for the totals.
+  function yearSeen() {
+    var y = P.body.scrollTop + P.body.clientHeight * 0.4, all = P.body.querySelectorAll(".cy-y"), on = null;
+    for (var i = 0; i < all.length && all[i].offsetTop <= y; i++) on = all[i];
+    if (on && +on.dataset.y !== S.month.getFullYear()) { setMonth(new Date(+on.dataset.y, S.month.getMonth(), 1)); totals(); }
+  }
   function yearsBuild() {
+    var ctx = { today: today() }; if (S.mode === "activity") shade(ctx, logData());
     var t = today(), now = parse(t).getFullYear(), y = S.month.getFullYear(), out = "";
-    for (var i = Math.min(y, now) - 2; i <= Math.max(y, now) + 3; i++) out += '<section class="cy-y" data-y="' + i + '"><h3' + (i === now ? ' class="now"' : "") + ">" + i + "</h3>" + MusicCalViews.year(i, { today: t }) + "</section>";
+    for (var i = Math.min(y, now) - 2; i <= Math.max(y, now) + 3; i++) out += '<section class="cy-y" data-y="' + i + '"><h3' + (i === now ? ' class="now"' : "") + ">" + i + "</h3>" + MusicCalViews.year(i, ctx) + "</section>";
     P.body.innerHTML = out;
     yearTo(false);
   }
@@ -592,13 +626,23 @@
       if (S.scroll == null) S.scroll = V2.scrollFor(ctx, from, n);
       return V2.days(ctx, from, n);
     }
-    var to = add(S.sel, S.ahead - 1);
-    return V2.list(gather(S.sel, to), S.sel, to) + '<button class="cal-pill act-more" type="button" data-go="further">Show more</button>' + completed();
+    // The agenda looks ahead; the log looks back.
+    var act = S.mode === "activity", to = act ? S.sel : add(S.sel, S.ahead - 1);
+    from = act ? add(S.sel, 1 - S.ahead) : S.sel;
+    return V2.list(gather(from, to), from, to) + '<button class="cal-pill act-more" type="button" data-go="further">Show more</button>' + (act ? "" : completed());
   }
-  // Search: School's work, your own events (a repeating one by its next day) and the week's practice.
+  // Search. Activity: every session, by its tools, what was done and when. Schedule: School's work, your own events (a repeating one by its next day) and the week's practice.
   function find(q) {
     var words = q.toLowerCase().split(/\s+/).filter(Boolean), t = today(), out = [];
     if (!words.length) return out;
+    if (S.mode === "activity") {
+      logData().sessions.some(function (s) {
+        var e = sessionEvent(s), text = [e.title, longDay(e.day)].concat(Object.keys(s.apps || {}).map(appName), (s.events || []).map(function (x) { return [x.text, x.tag, x.note].filter(Boolean).join(" "); })).join(" ").toLowerCase();
+        if (words.every(function (w) { return text.indexOf(w) >= 0; })) { BYID[e.id] = e; out.push(e); }
+        return out.length >= 60;
+      });
+      return out;
+    }
     function hit(e) {
       var s = [e.title, e.meta, e.sub, e.day ? longDay(e.day) : "overdue", e.state === "late" ? "overdue" : ""].join(" ").toLowerCase();
       if (words.every(function (w) { return s.indexOf(w) >= 0; })) { BYID[e.id] = e; out.push(e); return true; }
@@ -614,7 +658,7 @@
     return out.sort(function (a, b) { return late(a) - late(b) || (a.day === b.day ? (a.at || 0) - (b.at || 0) : (a.day < b.day ? -1 : 1) * (late(a) === 2 ? -1 : 1)); }).slice(0, 60);
   }
   function row(e, note) {
-    return '<li><button type="button" class="ag-it' + (e.state ? " " + e.state : "") + '" data-ev="' + esc(e.id) + '"><span class="ag-bar" style="background:' + e.color + '" aria-hidden="true"></span><span class="ag-tx">' +
+    return '<li><button type="button" class="ag-it' + (e.state ? " " + e.state : "") + '" data-ev="' + esc(e.id) + '">' + MusicCalViews.mark(e) + '<span class="ag-tx">' +
       (e.meta ? '<span class="ag-k">' + esc(e.meta) + "</span>" : "") + '<span class="ag-t">' + esc(e.title) + "</span>" + (note || e.sub ? '<span class="ag-s">' + esc(note || e.sub) + "</span>" : "") + "</span></button></li>";
   }
   function completed() {
@@ -624,14 +668,40 @@
       '<ul class="ag-list">' + done.map(function (it, i) { var e = schoolEvent(it, "c" + i); BYID[e.id] = e; return row(e, [it.sub, shortDay(it.date)].filter(Boolean).join(" · ")); }).join("") + "</ul></details>";
   }
 
-  /* ---------- drawing: Activity ---------- */
-  var SCOPES = [["day", "Day"], ["week", "Week"], ["month", "Month"], ["all", "All"], ["range", "Range"]];
-  function scopeBar() {
-    if (S.picking) return '<div class="act-pick"><span>' + (S.picking === "from" ? "Tap the first day" : "Tap the last day") + "</span>" +
-      '<button class="cal-pill" type="button" data-go="pick-cancel">Cancel</button></div>';
-    return '<div class="act-scope" role="group" aria-label="Add up">' + SCOPES.map(function (x) {
-      return '<button type="button" data-go="scope" data-scope="' + x[0] + '" aria-pressed="' + (S.scope === x[0]) + '">' + x[1] + "</button>";
-    }).join("") + "</div>";
+  /* ---------- Activity's totals ----------
+     A panel under the calendar: one line with the time, the average and the streak, and (pulled up, or always
+     on a wide screen) charts, time by tool, and which span to add up. */
+  var SCOPES = [["day", "Day"], ["week", "Week"], ["month", "Month"], ["year", "Year"], ["all", "All"], ["range", "Range"]];
+  var WIDE = "(min-width:56rem), (min-width:36rem) and (max-height:34rem)";     // app.css has the same
+  function wide() { return !!self.matchMedia && matchMedia(WIDE).matches; }
+  function totals() {
+    var act = S.mode === "activity", w = wide(), open = w || (S.totals && !S.picking);
+    P.an.hidden = !act;
+    if (!act) return;
+    var L = logData(), sp = span(), sc = scopeNow(), t = today(), total = 0, sessions = 0, by = {}, ndays = 0;
+    Object.keys(L.byDay).forEach(function (k) {
+      if (!inSpan(sp, k)) return;
+      var d = L.byDay[k];
+      total += d.secs; sessions += d.sessions.length;
+      for (var a in d.apps) by[a] = (by[a] || 0) + d.apps[a];
+    });
+    // Average over the days of the span that have happened (all time and a year: since the first one logged).
+    var from = !sp.from || (sc === "year" && L.first && L.first > sp.from) ? L.first : sp.from, to = sp.to && sp.to < t ? sp.to : t;
+    if (from && from <= to) ndays = diff(to, from) + 1;
+    var st = streak(L), was = document.activeElement, key = was && P.an.contains(was) ? (was.dataset.scope ? '[data-scope="' + was.dataset.scope + '"]' : ".an-top") : "", more = P.an.querySelector(".an-more"), y = more ? more.scrollTop : 0;
+    var line = '<span class="an-mix" aria-hidden="true">' + Object.keys(by).sort(function (a, b) { return by[b] - by[a]; }).map(function (a) { return '<i style="flex:' + Math.max(1, Math.round(by[a])) + ";background:" + appColor(a) + '"></i>'; }).join("") + "</span>" +
+      '<span class="an-st big"><small>' + esc(sp.label) + "</small><b>" + dur(total) + "</b></span>" +
+      '<span class="an-st"><small>' + (sc === "day" ? "Sessions" : "Daily avg") + "</small><b>" + (sc === "day" ? sessions : ndays ? dur(total / ndays) : "–") + "</b></span>" +
+      '<span class="an-st"><small>Streak</small><b>' + st + (st === 1 ? " day" : " days") + "</b></span>";
+    put(P.an, (S.picking ? '<div class="an-top an-pick"><span role="status">' + (S.picking === "from" ? "Tap the first day" : "Tap the last day") + '</span><button class="cal-pill" type="button" data-go="pick-cancel">Cancel</button></div>'
+      : w ? '<div class="an-top">' + line + "</div>"
+      : '<button type="button" class="an-top" data-go="totals" aria-expanded="' + open + '"><i class="an-grab"></i>' + line + "</button>") +
+      '<div class="an-more act"><div class="act-scope" role="group" aria-label="Add up">' + SCOPES.map(function (x) {
+        return '<button type="button" data-go="scope" data-scope="' + x[0] + '" aria-pressed="' + (sc === x[0]) + '">' + x[1] + "</button>";
+      }).join("") + "</div>" + '<section class="act-card">' + chart(L, sp, sc) + "</section>" + byTool(by) + timed(L, sp) + (sc === "range" || sc === "all" ? '<div class="act-list">' + sessionList(L, sp) + "</div>" : "") + "</div>");
+    P.an.classList.toggle("open", open);
+    more = P.an.querySelector(".an-more"); more.inert = !open; if (y && more.scrollTop !== y) more.scrollTop = y;
+    if (key && !P.an.contains(document.activeElement)) { was = P.an.querySelector(key); if (was) was.focus({ preventScroll: true }); }
   }
   function stack(apps, secs) {
     return Object.keys(apps).sort(function (a, b) { return apps[b] - apps[a]; }).map(function (a) {
@@ -643,7 +713,7 @@
     max = Math.max(max, 30 * 60);
     return '<div class="act-bars' + (cols.length > 14 ? " thin" : "") + '" style="--n:' + cols.length + '">' + cols.map(function (c, i) {
       var h = c.secs ? Math.max(4, 100 * c.secs / max) : 3;
-      return '<button class="bar' + (c.now ? " now" : "") + (c.on ? " on" : "") + '" type="button" data-' + c.kind + '="' + c.key + '" aria-label="' + esc(c.name + ", " + dur(c.secs)) + '">' +
+      return '<button class="bar' + (c.now ? " now" : "") + '" type="button" data-' + c.kind + '="' + c.key + '" aria-label="' + esc(c.name + ", " + dur(c.secs)) + '">' +
         '<span class="col" style="height:' + h.toFixed(1) + '%">' + (c.secs ? stack(c.apps, c.secs) : "") + "</span>" +
         '<span class="d">' + esc(labelOf(c, i)) + "</span></button>";
     }).join("") + "</div>";
@@ -652,7 +722,7 @@
     var cols = [], t = today();
     for (var s = from; s <= to; s = add(s, 1)) {
       var d = L.byDay[s];
-      cols.push({ kind: "day", key: s, name: longDay(s), secs: d ? d.secs : 0, apps: d ? d.apps : {}, now: s === t, on: S.scope === "day" && s === S.sel });
+      cols.push({ kind: "day", key: s, name: longDay(s), secs: d ? d.secs : 0, apps: d ? d.apps : {}, now: s === t });
     }
     return cols;
   }
@@ -661,6 +731,15 @@
     for (var w = weekOf(from); w <= to; w = add(w, 7)) {
       var c = { kind: "week", key: w, name: "Week of " + shortDay(w), secs: 0, apps: {}, now: w === t };
       for (var i = 0; i < 7; i++) { var d = L.byDay[add(w, i)]; if (d) { c.secs += d.secs; for (var a in d.apps) c.apps[a] = (c.apps[a] || 0) + d.apps[a]; } }
+      cols.push(c);
+    }
+    return cols;
+  }
+  function monthCols(L, y) {
+    var cols = [], t = today().slice(0, 7);
+    for (var m = 0; m < 12; m++) {
+      var k = y + "-" + pad(m + 1), c = { kind: "month", key: k + "-01", name: MONTHS[m], secs: 0, apps: {}, now: k === t };
+      for (var d in L.byDay) if (d.slice(0, 7) === k) { c.secs += L.byDay[d].secs; for (var a in L.byDay[d].apps) c.apps[a] = (c.apps[a] || 0) + L.byDay[d].apps[a]; }
       cols.push(c);
     }
     return cols;
@@ -687,12 +766,17 @@
     return '<div class="act-tl" aria-hidden="true"><div class="act-tl-track">' + blocks + '</div><div class="act-tl-ax">' +
       Object.keys(TIMELINE).map(function (h) { return '<span style="left:' + (100 * h / 24) + '%">' + TIMELINE[h] + "</span>"; }).join("") + "</div></div>";
   }
-  function chart(L, sp) {
-    if (S.scope === "day") return timeline(L, sp.from);
-    if (S.scope === "all") return heatmap(L);
-    var n = diff(sp.to, sp.from) + 1;
+  function chart(L, sp, sc) {
+    if (sc === "day") return timeline(L, sp.from);
+    if (sc === "all") return heatmap(L);
+    var n = diff(sp.to, sp.from) + 1, cols, max = 0;
+    if (sc === "year") {
+      cols = monthCols(L, S.month.getFullYear());
+      cols.forEach(function (c) { max = Math.max(max, c.secs); });
+      return bars(cols, max, function (c, i) { return MONTHS[i].charAt(0); });
+    }
     if (n <= 62) {
-      var cols = dayCols(L, sp.from, sp.to), max = 0;
+      cols = dayCols(L, sp.from, sp.to);
       cols.forEach(function (c) { max = Math.max(max, c.secs); });
       return bars(cols, max, n <= 7
         ? function (c) { return parse(c.key).toLocaleDateString([], { weekday: "narrow" }); }
@@ -700,27 +784,12 @@
           // A date every week; the month's name too where it changes (a range across months).
           if (i % 7 || i > n - 3) return "";
           var d = parse(c.key), prev = i ? parse(cols[i - 7].key) : null;
-          return (S.scope === "range" && (!prev || prev.getMonth() !== d.getMonth()) ? MON[d.getMonth()] + " " : "") + d.getDate();
+          return (sc === "range" && (!prev || prev.getMonth() !== d.getMonth()) ? MON[d.getMonth()] + " " : "") + d.getDate();
         });
     }
     var w = weekCols(L, sp.from, sp.to), mx = 0;
     w.forEach(function (c) { mx = Math.max(mx, c.secs); });
     return bars(w, mx, function (c, i) { return i % 4 === 0 ? MON[parse(c.key).getMonth()] + " " + parse(c.key).getDate() : ""; });
-  }
-  function summary(L, sp) {
-    var t = today(), total = 0, ndays = 0, sessions = 0;
-    Object.keys(L.byDay).forEach(function (k) { if (inSpan(sp, k)) { total += L.byDay[k].secs; sessions += L.byDay[k].sessions.length; } });
-    // Average over the days of the span that have happened (all time: since the first one logged).
-    var from = sp.from || L.first, to = sp.to && sp.to < t ? sp.to : t;
-    if (from && from <= to) ndays = diff(to, from) + 1;
-    var st = streak(L), second = S.scope === "day"
-      ? ["Sessions", String(sessions)]
-      : ["Daily avg", ndays ? dur(total / ndays) : "–"];
-    return '<section class="act-card"><div class="act-stats">' +
-      '<div class="st big"><span class="lbl">' + esc(sp.label) + '</span><span class="num">' + dur(total) + "</span></div>" +
-      '<div class="st-pair"><div class="st"><span class="lbl">' + second[0] + '</span><span class="num">' + second[1] + "</span></div>" +
-      '<div class="st"><span class="lbl">Streak</span><span class="num">' + st + (st === 1 ? " day" : " days") + "</span></div></div>" +
-      "</div>" + chart(L, sp) + "</section>";
   }
   function meter(title, rows) {
     if (!rows.length) return "";
@@ -730,9 +799,7 @@
       return '<div class="tool"><span class="n">' + esc(r.name) + '</span><span class="b"><i style="width:' + (100 * r.secs / max).toFixed(1) + "%;background:" + esc(r.color) + '"></i></span><span class="t">' + dur(r.secs) + "</span></div>";
     }).join("") + "</div></section>";
   }
-  function byTool(L, sp) {
-    var by = {};
-    Object.keys(L.byDay).forEach(function (k) { if (inSpan(sp, k)) { var a = L.byDay[k].apps; for (var id in a) by[id] = (by[id] || 0) + a[id]; } });
+  function byTool(by) {
     return meter("By tool", Object.keys(by).filter(function (a) { return by[a] >= 30; }).sort(function (a, b) { return by[b] - by[a]; })
       .map(function (a) { return { name: appName(a), secs: by[a], color: appColor(a) }; }));
   }
@@ -754,37 +821,29 @@
     if (e.secs != null) bits.push(dur(e.secs));
     return bits.join(" · ").replace(/\s+·/g, " ·").trim();
   }
-  function sessionCard(s) {
-    var open = !!S.open[s.id], evs = s.events || [];
-    var chips = Object.keys(s.apps || {}).filter(function (a) { return s.apps[a] >= 30; }).sort(function (a, b) { return s.apps[b] - s.apps[a]; }).map(function (a) {
-      return '<span class="chip"><i style="--c:' + esc(appColor(a)) + '"></i>' + esc(appName(a)) + ' <span class="m">' + dur(s.apps[a]) + "</span></span>";
-    }).join("");
-    var list = open ? evs : evs.slice(-5), hidden = evs.length - list.length;
-    var lines = list.slice().reverse().map(function (e) {
-      var inner = '<i style="--c:' + esc(e.app === "timer" && e.tag ? tagColor(e.tag) : appColor(e.app)) + '"></i><span class="x">' + esc(e.text) + '</span><span class="r">' + esc(evRight(e)) + "</span>";
+  // One session, whole, for its sheet.
+  function sessionBody(s) {
+    var chips = parts(s).map(function (x) { return '<span class="chip"><i style="--c:' + x.color + '"></i>' + esc(x.name) + ' <span class="m">' + dur(x.secs) + "</span></span>"; }).join("");
+    var lines = (s.events || []).slice().reverse().map(function (e) {
+      var inner = '<i style="--c:' + (e.app === "timer" && e.tag ? tagColor(e.tag) : appColor(e.app)) + '"></i><span class="x">' + esc(e.text) + '</span><span class="r">' + esc(evRight(e)) + "</span>";
       // Timer blocks (and time added by hand) open in the Timer to be changed or deleted.
       if (e.app === "timer" && e.rid) return '<li><a class="ev link" href="timer/#edit=' + encodeURIComponent(e.rid) + '&amp;back=calendar">' + inner + "</a></li>";
       return '<li class="ev">' + inner + "</li>";
-    }).join("") + (hidden ? '<li class="ev more"><span></span><span>+' + hidden + " more</span><span></span></li>" : "");
-    return '<article class="act-sess">' +
-      '<button class="act-top" type="button" data-toggle="' + esc(s.id) + '" aria-expanded="' + open + '"><span class="when">' + esc(clock(s.start) + " – " + clock(s.end)) + '</span><span class="len">' + dur(sessTotal(s)) + "</span></button>" +
-      (chips ? '<div class="chips">' + chips + "</div>" : "") +
-      (lines ? '<ul class="evs">' + lines + "</ul>" : "") +
-      (open ? '<div class="acts"><button class="del" type="button" data-del="' + esc(s.id) + '">' + (S.confirm === s.id ? "Tap again to delete" : "Delete session") + "</button></div>" : "") +
-      "</article>";
+    }).join("");
+    return '<div class="act-sess"><div class="chips">' + chips + "</div>" + (lines ? '<ul class="evs">' + lines + "</ul>" : "") +
+      '<div class="acts"><button class="del" type="button" data-cs="drop">' + (SH.sure ? "Tap again to delete" : "Delete session") + "</button></div></div>";
   }
-  function sessions(L, sp) {
+  // The sessions of a range or of all time, newest first, a list a day.
+  function sessionList(L, sp) {
     var keys = Object.keys(L.byDay).filter(function (k) { return inSpan(sp, k); }).sort().reverse();
     if (!keys.length) return '<p class="ag-empty">' + (L.sessions.length ? "Nothing logged" : "Open any tool and play, or add time with +.") + "</p>";
-    var more = keys.length > S.days;
     return keys.slice(0, S.days).map(function (k) {
       var d = L.byDay[k];
-      return '<div class="act-dh"><h4>' + esc(dayLabel(k)) + "</h4><span>" + dur(d.secs) + "</span></div>" + d.sessions.map(sessionCard).join("");
-    }).join("") + (more ? '<button class="cal-pill act-more" type="button" data-go="more">Show more</button>' : "");
-  }
-  function activity(L) {
-    var sp = span();
-    return scopeBar() + summary(L, sp) + byTool(L, sp) + timed(L, sp) + '<div class="act-list">' + sessions(L, sp) + "</div>";
+      return '<div class="act-dh"><h4>' + esc(dayLabel(k)) + "</h4><span>" + dur(d.secs) + '</span></div><ul class="ag-list">' + d.sessions.map(function (s) {
+        var e = sessionEvent(s); BYID[e.id] = e;
+        return row(e, [MusicCalViews.clock(e.at), e.sub].filter(Boolean).join(" · "));
+      }).join("") + "</ul>";
+    }).join("") + (keys.length > S.days ? '<button class="cal-pill act-more" type="button" data-go="more">Show more</button>' : "");
   }
 
   function render() {
@@ -793,18 +852,16 @@
     frame();
     weeks = {}; REV++;
     if (self.MusicPlan) MusicPlan.begin();
-    var act = S.mode === "activity", v = act ? "activity" : S.view, key = v + "|" + today(), fresh = S.built !== key, body = P.body, y = body.scrollTop;
-    if (!act && v === "list") settle();
+    // Switching Schedule | Activity is not a new view: the same days stay where they are, with other things on them.
+    var v = S.view, key = v + "|" + today(), fresh = S.built !== key, body = P.body, y = body.scrollTop;
+    if (v === "list") settle();
     heads();
     S.built = key;
     if (MONTH[v]) { if (fresh) monthsBuild(); else monthsFill(); }
-    else if (v === "year" && !act) { if (fresh) yearsBuild(); }
+    else if (v === "year") { yearsBuild(); if (!fresh) body.scrollTop = y; }
     else {
-      if (act) { var L = logData(); body.innerHTML = '<section class="cal-card">' + grid(L) + '</section><div class="act">' + activity(L) + "</div>"; }
-      else {
-        body.innerHTML = scheduleView();
-        if (v === "list") { var mm = body.querySelector(".cm"); marks(mm, "compact"); var on = mm.querySelector('[data-open="' + S.sel + '"]'); on.classList.add("sel"); on.setAttribute("aria-pressed", "true"); }
-      }
+      body.innerHTML = scheduleView();
+      if (v === "list") { var mm = body.querySelector(".cm"); marks(mm, "compact"); var on = mm.querySelector('[data-open="' + S.sel + '"]'); on.classList.add("sel"); on.setAttribute("aria-pressed", "true"); }
       body.scrollTop = fresh || S.anim ? 0 : y;
       var box = body.querySelector("[data-scroll]");
       if (box) box.scrollTop = S.scroll || 0;
@@ -815,7 +872,7 @@
   }
 
   /* ---------- moving around ---------- */
-  function savePrefs() { lsSet(PREFS, JSON.stringify({ mode: S.mode, view: S.keep || S.view, scope: S.scope === "range" ? "week" : S.scope })); }
+  function savePrefs() { lsSet(PREFS, JSON.stringify({ mode: S.mode, view: S.keep || S.view, sug: S.sug })); }
   function setHash() {
     if (!S.shown) return;
     try { history.replaceState(history.state, "", S.mode === "activity" ? "#activity" : "#calendar"); } catch (e) {}
@@ -823,7 +880,7 @@
   function setMonth(d) { S.month = new Date(d.getFullYear(), d.getMonth(), 1); }
   function step(n) {
     S.anim = n > 0 ? "next" : "prev";
-    if (S.mode === "schedule" && !monthly(S.view)) {
+    if (!monthly(S.view)) {
       S.sel = add(S.sel, n * (SPAN[S.view] || 7));
       setMonth(monthOf(S.sel));
       render(); return;
@@ -831,72 +888,74 @@
     setMonth(new Date(S.month.getFullYear(), S.month.getMonth() + n, 1));
     // Keep the selected day in view: today if this is today's month, otherwise the 1st.
     S.sel = monthOf(today()).getTime() === S.month.getTime() ? today() : iso(S.month);
-    S.days = 10;
     render();
   }
   function setView(v, day) {
     if (day) { S.sel = day; setMonth(monthOf(day)); }
     else if (monthly(S.view) && !monthly(v)) settle();
-    if (v !== S.view) S.scroll = null;
+    if (v !== S.view) { S.scroll = null; if (!S.picking) S.scope = null; }   // the totals follow the view again
     if (monthly(v)) S.back = v;
     S.view = v; S.menu = false; S.ahead = 28;
     render();
   }
   function goToday() {
     var t = today();
-    S.picking = null; S.scroll = null;
-    if (S.mode === "activity") { pick(t); return; }
+    S.picking = null; S.scroll = null; S.scope = null;
     S.sel = t; setMonth(monthOf(t));
-    if (MONTH[S.view]) { heads(); monthTo(true); }
-    else if (S.view === "year") yearTo(true);
+    if (MONTH[S.view]) { REV++; heads(); monthTo(true); }
+    else if (S.view === "year") { heads(); yearTo(true); }
     else render();
   }
+  // The first and last day of a range to add up.
   function pick(s) {
-    var m = monthOf(s);
-    if (m.getTime() !== S.month.getTime()) setMonth(m);
-    if (S.mode === "activity") {
-      if (S.picking === "from") { S.range = { from: s, to: s }; S.picking = "to"; render(); return; }
-      if (S.picking === "to") {
-        var a = S.range.from;
-        S.range = a <= s ? { from: a, to: s } : { from: s, to: a };
-        S.picking = null; S.scope = "range"; S.sel = S.range.to; S.days = 10;
-        render(); return;
-      }
-      S.scope = "day"; S.days = 10;
+    if (S.picking === "from") { S.range = { from: s, to: s }; S.picking = "to"; }
+    else {
+      var a = S.range.from;
+      S.range = a <= s ? { from: a, to: s } : { from: s, to: a };
+      S.picking = null; S.scope = "range"; S.days = 10; S.totals = true;
     }
-    S.sel = s;
     render();
   }
+  // New time by hand, in the Timer: on the day (and hour) tapped if it has been.
+  function addTime(day, at) {
+    var t = today(), n = new Date();
+    if (at != null && (day > t || (day === t && at > n.getHours() * 60 + n.getMinutes()))) return;
+    location.href = "timer/#add" + (day < t || at != null ? "&day=" + day : "") + (at != null ? "&at=" + hhmm(at) : "") + "&back=calendar";
+  }
+  function openDay(day) { S.totals = false; S.scope = null; setView(S.view === "list" ? "list" : "day", day); }
   function onClick(e) {
     if (Date.now() - dropped < 350) return;                      // the click that ends a drag
-    var b = e.target.closest("[data-ev],[data-plan],[data-day],[data-week],[data-go],[data-toggle],[data-del],[data-open],[data-month],[data-slot],[data-allday]");
+    var b = e.target.closest("[data-ev],[data-plan],[data-day],[data-week],[data-go],[data-open],[data-month],[data-slot],[data-allday]");
     if (S.menu && !(b && /^views?$/.test(b.dataset.go || ""))) { S.menu = false; heads(); return; }   // a tap outside the menu only closes it
+    var log = S.mode === "activity", cell;
+    if (log && S.totals && !wide() && P.body.contains(e.target)) { S.totals = false; totals(); return; }   // a tap on the calendar puts the panel away
     if (!b || !S.root.contains(b)) return;
     var d = b.dataset;
+    if (log && S.picking && P.body.contains(b)) {
+      cell = d.open || ((cell = under(e.clientX, e.clientY)) && cell.dataset.drop);
+      if (cell && !d.month) { pick(cell); return; }
+    }
     if (d.ev) {
       // On a phone a month's lines are too small to aim at: a tap opens the day, as in other calendars.
-      if (S.mode === "schedule" && MONTH[S.view] && innerWidth < 700) { var cell = under(e.clientX, e.clientY); S.anim = "in"; setView("day", (cell && cell.dataset.drop) || BYID[d.ev].day); return; }
+      if (P.body.contains(b) && MONTH[S.view] && innerWidth < 700) { cell = under(e.clientX, e.clientY); S.anim = "in"; setView("day", (cell && cell.dataset.drop) || BYID[d.ev].day); return; }
       openEvent(BYID[d.ev]); return;
     }
     // The plan's own buttons (calendar/plan.js); some carry a day too, so they go first.
     if (d.plan) { if (self.MusicPlan && MusicPlan.click(b) !== false) render(); return; }
-    if (d.month) { S.anim = "in"; setMonth(parse(d.month)); settle(); setView(S.back); return; }
+    if (d.month) { S.totals = false; S.anim = "in"; setMonth(parse(d.month)); settle(); setView(S.back); return; }
     if (d.open) {
       if (S.view === "list" || S.view === "day") { S.sel = d.open; setMonth(monthOf(d.open)); S.scroll = S.view === "day" ? null : S.scroll; render(); return; }
       S.anim = "in"; setView("day", d.open); return;
     }
-    if (d.slot) { var y = e.clientY - b.getBoundingClientRect().top; openNew({ day: d.slot, at: Math.max(0, Math.min(1410, Math.floor(y / MusicCalViews.HOUR * 2) * 30)) }); return; }
-    if (d.allday) { openNew({ day: d.drop }); return; }
-    if (d.day) { pick(d.day); return; }
-    if (d.week) { S.sel = d.week; setMonth(monthOf(S.sel)); S.scope = "week"; S.days = 10; render(); return; }
-    if (d.toggle) { var id = d.toggle; S.open[id] = !S.open[id]; S.confirm = null; render(); return; }
-    if (d.del) {
-      if (S.confirm === d.del) {
-        if (self.MusicLog) { MusicLog.remove(d.del); MusicLog.sync().catch(function () {}); }
-        S.confirm = null; render();
-      } else { S.confirm = d.del; render(); }
+    if (d.slot) {
+      var at = Math.max(0, Math.min(1410, Math.floor((e.clientY - b.getBoundingClientRect().top) / MusicCalViews.HOUR * 2) * 30));
+      if (log) addTime(d.slot, at); else openNew({ day: d.slot, at: at });
       return;
     }
+    if (d.allday) { openNew({ day: d.drop }); return; }
+    // A bar or square of the totals: that day or week on the calendar.
+    if (d.day) { openDay(d.day); return; }
+    if (d.week) { S.totals = false; setView("week", d.week); return; }
     switch (d.go) {
       case "prev": step(-1); break;
       case "next": step(1); break;
@@ -906,7 +965,7 @@
       case "practice": openSheet({ type: "week" }); break;
       case "mode":
         if (S.mode === d.mode) return;
-        S.mode = d.mode; S.picking = null; S.menu = false; savePrefs(); setHash();
+        S.mode = d.mode; S.picking = null; S.menu = false; S.scope = null; S.totals = false; savePrefs(); setHash();
         render();
         syncLog();
         if (S.mode !== "activity") refresh();
@@ -915,16 +974,17 @@
       case "view": S.keep = d.view; setView(d.view); savePrefs(); break;
       case "all": S.allOpen = !S.allOpen; render(); break;
       case "further": S.ahead += 28; render(); break;
-      case "new": openNew({ day: MONTH[S.view] ? settle() : S.view === "year" ? today() : S.sel }); break;
+      case "new": cell = MONTH[S.view] ? settle() : S.view === "year" ? today() : S.sel; if (log) addTime(cell); else openNew({ day: cell }); break;
+      case "totals": S.totals = !S.totals; totals(); break;
       case "over": openOver(); break;
       case "scope":
-        if (d.scope === "range") { S.picking = "from"; render(); break; }
+        if (d.scope === "range") { S.picking = "from"; S.scope = null; S.totals = false; render(); break; }
         // Day, Week and Month go from the day picked (or today) and the month on screen.
         if (d.scope === "day" || d.scope === "week") {
           if (monthOf(S.sel).getTime() !== S.month.getTime()) S.sel = monthOf(today()).getTime() === S.month.getTime() ? today() : iso(S.month);
         }
-        S.scope = d.scope; S.days = 10; savePrefs(); render(); break;
-      case "pick-cancel": S.picking = null; render(); break;
+        S.scope = d.scope; S.days = 10; render(); break;
+      case "pick-cancel": S.picking = null; S.totals = true; render(); break;
       case "more": S.days += 14; render(); break;
       case "reload": refresh(true); break;
     }
@@ -934,18 +994,28 @@
   function swipe(root) {
     var x0 = null, y0 = 0, id = null, both = false;
     root.addEventListener("pointerdown", function (e) {
-      if (!e.target.closest(".cal-grid,.cl-m,.cv-days") || e.pointerType === "mouse") return;
+      if (!e.target.closest(".cl-m,.cv-days") || e.pointerType === "mouse") return;
       both = !!e.target.closest(".cl-m"); x0 = e.clientX; y0 = e.clientY; id = e.pointerId;
     });
     root.addEventListener("pointerup", function (e) {
       if (x0 == null || e.pointerId !== id) return;
       var dx = e.clientX - x0, dy = e.clientY - y0;
       x0 = null;
-      if (Date.now() - dropped < 350) return;
+      if ((drag && drag.on) || Date.now() - dropped < 350) return; // letting go of something dragged is not a swipe
       if (Math.abs(dx) > 60 && Math.abs(dx) > 1.8 * Math.abs(dy)) { dropped = Date.now(); step(dx < 0 ? 1 : -1); }
       else if (both && Math.abs(dy) > 45 && Math.abs(dy) > 1.8 * Math.abs(dx)) { dropped = Date.now(); step(dy < 0 ? 1 : -1); }
     });
     root.addEventListener("pointercancel", function () { x0 = null; });
+    // The totals: pull their line up, push it down, or tap it. Settled as the finger lifts, since a browser
+    // can swallow the click that follows a swipe; onClick has it for the keyboard.
+    var p0 = null;
+    root.addEventListener("pointerdown", function (e) { p0 = !e.button && e.target.closest("button.an-top") ? e.clientY : null; });
+    root.addEventListener("pointercancel", function () { p0 = null; });
+    root.addEventListener("pointerup", function (e) {
+      if (p0 == null) return;
+      var dy = e.clientY - p0; p0 = null; dropped = Date.now();
+      S.totals = Math.abs(dy) > 24 ? dy < 0 : !S.totals; totals();
+    });
   }
 
   /* ---------- changing things: every change says what it did and can be undone ---------- */
@@ -972,7 +1042,7 @@
       });
     }).catch(function (e) { if (after) after(); if (also) also(); render(); toast(e.message); });
   }
-  function movable(e) { return !!e && (e.src !== "school" || (!!e.key && e.state !== "done")); }
+  function movable(e) { return !!e && e.src !== "log" && e.src !== "tool" && (e.src !== "school" || (!!e.key && e.state !== "done")); }
   function lessonOf(key) { var m = /^lesson:([^:]+):(\d+)$/.exec(key || ""); return m && { c: m[1], n: +m[2] }; }
   // Would this lesson land on or past the next one of its course? Then the rest have to go along.
   function passes(e, day) {
@@ -1019,6 +1089,7 @@
       sheet.addEventListener("click", onSheet);
       sheet.addEventListener("change", onSheetChange);
       sheet.addEventListener("input", function (e) { if (SH.type === "find" && e.target.classList.contains("cs-q")) { SH.q = e.target.value; sheet.querySelector(".cs-res").innerHTML = results(); } });
+      sheet.addEventListener("toggle", function (e) { if (e.target.classList && e.target.classList.contains("pl-more") && S.sug !== e.target.open) { S.sug = e.target.open; savePrefs(); } }, true);
       sheet.addEventListener("submit", function (e) { e.preventDefault(); saveSheet(); });
       if (self.MusicPlan) MusicPlan.mount(sheet, function () { render(); });
     }
@@ -1030,6 +1101,8 @@
   function closeSheet() { if (sheet) { if (sheet.close) sheet.close(); else sheet.removeAttribute("open"); } }
   function openEvent(e) {
     if (!e) return;
+    if (e.src === "tool") { S.anim = "in"; openDay(e.day); return; }
+    if (e.src === "log") { openSheet({ type: "session", ev: e }); return; }
     var x = e.src === "own" && MusicEvents.get(e.oid) || {};       // your own: everything the form can change
     openSheet({ type: e.src === "own" ? "own" : "event", ev: e, f: { kind: e.kind, day: e.day, at: e.at == null ? null : e.at, min: e.min || 30, title: x.title || "", book: x.book || "", rep: x.rep || "" } });
   }
@@ -1049,9 +1122,9 @@
     return '<div class="pl-chips cs-quick">' + list.filter(function (x) { return x[1] !== f.day; }).map(function (x) { return '<button type="button" class="pl-chip" data-cs="to" data-to="' + x[1] + '">' + x[0] + "</button>"; }).join("") +
       (f.at != null ? '<button type="button" class="pl-chip" data-cs="anytime">Any time</button>' : "") + "</div>";
   }
-  function sheetHead(t, meta, color) {
+  function sheetHead(t, meta, e) {
     return '<div class="set-head"><h2 id="cs-title">' + esc(t) + '</h2><button class="set-x" type="button" data-cs="close" aria-label="Close">' + ICON.close + "</button></div>" +
-      (meta ? '<p class="cs-meta">' + (color ? '<i style="background:' + color + '"></i>' : "") + esc(meta) + "</p>" : "");
+      (meta ? '<p class="cs-meta">' + (e ? MusicCalViews.mark(e) : "") + esc(meta) + "</p>" : "");
   }
   function bookPick(f) {
     return '<label class="cs-f">Book<select name="book"><option value="">Any</option>' + (self.MUSIC_BOOKS || []).map(function (b) { return '<option value="' + esc(b.id) + '"' + (b.id === f.book ? " selected" : "") + ">" + esc(b.title) + "</option>"; }).join("") + "</select></label>";
@@ -1068,7 +1141,11 @@
       h = sheetHead(list.length + " overdue") + '<ul class="ag-list cs-list">' + list.map(function (x) { return row(x); }).join("") + "</ul>" +
         '<button type="button" class="sheet-done" data-cs="fresh">Start over from today</button>';
     } else if (SH.type === "find") {
-      h = sheetHead("Search") + '<input class="cs-in cs-q" type="search" value="' + esc(SH.q) + '" placeholder="Lessons, practice, events" aria-label="Search the calendar" autocomplete="off" autocapitalize="none" enterkeyhint="search"><div class="cs-res" aria-live="polite">' + results() + "</div>";
+      h = sheetHead("Search") + '<input class="cs-in cs-q" type="search" value="' + esc(SH.q) + '" placeholder="' + (S.mode === "activity" ? "Tools, songs, days" : "Lessons, practice, events") + '" aria-label="Search the calendar" autocomplete="off" autocapitalize="none" enterkeyhint="search"><div class="cs-res" aria-live="polite">' + results() + "</div>";
+    } else if (SH.type === "session") {
+      var sess = logData().sessions.filter(function (s) { return s.id === e.sid; })[0];
+      if (!sess) { closeSheet(); return; }
+      h = sheetHead(e.title, [shortDay(e.day), clock(sess.start) + " – " + clock(sess.end), e.meta].join(" · "), e) + sessionBody(sess);
     } else if (SH.type === "week") {
       if (self.MusicPlan) MusicPlan.begin();
       h = sheetHead("Practice") + MusicPlan.weekHtml(S.view === "year" ? today() : S.sel);
@@ -1083,7 +1160,7 @@
         when(f) + (f.kind === "practice" ? "" : repPick(f)) + '<button type="submit" class="sheet-done">' + (SH.type === "new" ? "Add" : "Save") + "</button></form>";
     } else {
       var practice = e.src === "plan", wd = e.day ? parse(e.day).toLocaleDateString([], { weekday: "long" }) : "";
-      h = sheetHead(e.title, [e.meta, e.state === "late" ? "Overdue" : ""].filter(Boolean).join(" · "), e.color) + (e.sub && !practice ? '<p class="cs-sub">' + esc(e.sub) + "</p>" : "") +
+      h = sheetHead(e.title, [e.meta, e.state === "late" ? "Overdue" : ""].filter(Boolean).join(" · "), e) + (e.sub && !practice ? '<p class="cs-sub">' + esc(e.sub) + "</p>" : "") +
         (practice ? '<div class="pl-acts">' + MusicPlan.sheetPart(e.mon, e.bid) + "</div>" : '<div class="pl-row2"><a class="pl-btn pri" href="' + esc(e.href) + '">Open in School</a></div>');
       if (movable(e)) {
         if (!f.day) f.day = today();
@@ -1092,6 +1169,7 @@
           (practice && !e.added ? '<label class="cs-f">For<select name="every"><option value="">This week</option><option value="1"' + (SH.every ? " selected" : "") + ">Every " + esc(wd) + "</option></select></label>" : "") +
           '<button type="submit" class="sheet-done">Save</button></form>';
       }
+      if (practice) h += MusicPlan.sheetFoot(e.mon, e.bid, S.sug);
     }
     sheet.innerHTML = h;
   }
@@ -1163,6 +1241,10 @@
     switch (b.dataset.cs) {
       case "close": closeSheet(); break;
       case "fresh": closeSheet(); startOver(); break;
+      case "drop":
+        if (!SH.sure) { SH.sure = true; drawSheet(); break; }
+        if (self.MusicLog) { MusicLog.remove(e.sid); MusicLog.sync().catch(function () {}); }
+        closeSheet(); render(); toast("Deleted"); break;
       case "kind": readSheet(); SH.f.kind = b.dataset.kind; drawSheet(); break;
       case "cat": readSheet(); SH.f.cat = b.dataset.cat; drawSheet(); break;
       case "to": readSheet(); SH.every = false; SH.f.day = b.dataset.to; closeSheet(); place(e, { day: b.dataset.to }, { following: SH.following }); break;
@@ -1262,8 +1344,8 @@
     dragging(root);                                               // before swipe: a drop is not a swipe
     swipe(root);
     // Turning a phone, or a window made narrow, changes what fits.
-    var wide = innerWidth < 700;
-    window.addEventListener("resize", function () { if ((innerWidth < 700) !== wide) { wide = innerWidth < 700; S.built = ""; if (S.mode === "schedule") render(); } });
+    var size = innerWidth < 700, side = wide();
+    window.addEventListener("resize", function () { if ((innerWidth < 700) !== size || wide() !== side) { size = innerWidth < 700; side = wide(); S.built = ""; render(); } });
     document.addEventListener("click", function (e) { if (S.menu && S.shown && e.target.isConnected && !root.contains(e.target)) { S.menu = false; heads(); } });
     // shared/log.js arrives a moment after this page (settings.js loads it; until then MusicLog
     // only queues): once it is here, follow its changes and draw what it has.
@@ -1314,7 +1396,8 @@
     var m = /^#activity(?:=(\d{4}-\d\d-\d\d))?$/.exec(h || "");
     if (m) {
       S.mode = "activity"; S.picking = null;
-      if (m[1]) { S.sel = m[1]; S.scope = "day"; setMonth(monthOf(m[1])); S.openedDay = today(); }
+      S.scope = null;
+      if (m[1]) { S.sel = m[1]; setMonth(monthOf(m[1])); S.openedDay = today(); S.scroll = null; S.view = "day"; }
     } else if (/^#calendar(=\d{4}-\d\d-\d\d)?$/.test(h || "")) {
       // #calendar=2026-11-30: that week (the Home screen's week card opens its week this way).
       S.mode = "schedule";
@@ -1331,7 +1414,7 @@
       var L = logData(), sp = span(), total = 0, by = {};
       Object.keys(L.byDay).forEach(function (k) { if (inSpan(sp, k)) { total += L.byDay[k].secs; for (var a in L.byDay[k].apps) by[a] = (by[a] || 0) + L.byDay[k].apps[a]; } });
       var top = Object.keys(by).sort(function (a, b) { return by[b] - by[a]; }).slice(0, 4).map(function (a) { return appName(a) + " " + dur(by[a]); });
-      return "On the Music Calendar's Activity view (the Practice Log), showing " + sp.label + ": " + dur(total) + " practiced" +
+      return "On the Music Calendar's Activity side (the Practice Log, " + VIEW[S.view] + " view), adding up " + sp.label + ": " + dur(total) + " practiced" +
         (top.length ? " (" + top.join(", ") + ")" : "") + ". Streak " + streak(L) + " days.";
     }
     var s = S.sel, items = byDate(S.snap && S.snap.items)[s] || [], own = self.MusicEvents ? MusicEvents.on(s) : [], out = "On the Music Calendar (" + VIEW[S.view] + " view), looking at " + longDay(s) + ".";

@@ -29,9 +29,9 @@
    place() moves it or gives it a time. Edit plan is a sheet of its own.
 
    Working on: an opened block has a line for what you're working on in that kind (one per kind,
-   kept until changed, shown under the block's name). As it is typed, calendar/focus.js lists what
+   kept until changed, shown under the block's name). As it is typed, calendar/focus.js finds what
    in School and Library would help (drills, lessons, concepts, covers, chains, tools), and Ask
-   Claude has Claude pick from them. The line is saved as it is typed; the Calendar draws it once the
+   Claude has Claude pick from them: Suggestions, folded at the foot of the sheet (sheetFoot). The line is saved as it is typed; the Calendar draws it once the
    line is left.
 
    Saved under plan:v1 {v, at, days: {0..6 (Sunday = 0): [{id, cat, min, at}]}, weeks: {Monday
@@ -298,11 +298,17 @@
     var b = find(mon, id);
     if (!b) return "";
     var f = focusOf(b.cat), a = 'data-id="' + esc(b.id) + '" data-mon="' + mon + '"';
-    return '<div class="pl-focus"><input class="pl-in" type="text" data-focus="' + b.cat + '" value="' + esc(f) + '" placeholder="Working on…" aria-label="Working on in ' + esc(BY[b.cat].name) + '" autocomplete="off" autocapitalize="sentences" enterkeyhint="done">' +
-        '<div class="pl-sug" data-sug="' + b.cat + '">' + sugHtml(b.cat, f) + "</div></div>" +
+    return '<div class="pl-focus"><input class="pl-in" type="text" data-focus="' + b.cat + '" value="' + esc(f) + '" placeholder="Working on…" aria-label="Working on in ' + esc(BY[b.cat].name) + '" autocomplete="off" autocapitalize="sentences" enterkeyhint="done"></div>' +
       '<div class="pl-row2">' + startLink(b) +
         '<button type="button" class="pl-btn" data-plan="tick" ' + a + ">" + (b.hand ? "Untick" : "Tick") + "</button>" +
         '<button type="button" class="pl-btn" data-plan="' + (b.added ? "remove" : "skip") + '" ' + a + ">" + (b.added ? "Remove" : "Skip") + "</button></div>";
+  }
+  // The foot of the sheet: what in School and Library would help, folded away until it is wanted.
+  function sheetFoot(mon, id, open) {
+    var b = find(mon, id);
+    if (!b) return "";
+    var f = focusOf(b.cat);
+    return '<details class="pl-more"' + (open ? " open" : "") + (f.trim() ? "" : " hidden") + '><summary>Suggestions</summary><div class="pl-sug" data-sug="' + b.cat + '">' + sugHtml(b.cat, f) + "</div></details>";
   }
   function homeOf(p, mon, id) {
     for (var i = 0; i < 7; i++) { var d = add(mon, i), x = (p.days[parse(d).getDay()] || []).filter(function (y) { return y.id === id; })[0]; if (x) return { day: d, b: x }; }
@@ -573,7 +579,9 @@
   function refreshSug() {
     Array.prototype.forEach.call(document.querySelectorAll(".pl-sug[data-sug]"), function (box) {
       var cat = box.dataset.sug, inp = document.querySelector('.pl-in[data-focus="' + cat + '"]');
-      box.innerHTML = sugHtml(cat, inp ? inp.value : focusOf(cat));
+      var text = inp ? inp.value : focusOf(cat), fold = box.closest(".pl-more");
+      box.innerHTML = sugHtml(cat, text);
+      if (fold) fold.hidden = !text.trim();
     });
   }
   var redraw = null, typing = false, dirty = false, sugT = 0;
@@ -639,7 +647,7 @@
     read: read, clean: clean,
     week: function (s, p) { return week(monday(s), p); },       // p: a plan to use instead of this device's
     begin: begin, weekHtml: weekHtml, recapHtml: recapHtml, monday: monday,
-    find: find, sheetPart: sheetPart, place: place, add: addBlock, focus: focusOf,
+    find: find, sheetPart: sheetPart, sheetFoot: sheetFoot, place: place, add: addBlock, focus: focusOf,
     snapshot: function () { return JSON.stringify(read()); },
     restore: function (j) { var was = clean(JSON.parse(j)); write(function (p) { p.days = was.days; p.weeks = was.weeks; p.focus = was.focus; }); },
     click: click, context: context, pull: pull, edit: openSheet, mount: mount,

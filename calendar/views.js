@@ -2,14 +2,19 @@
    months that run on into each other at three densities (dots, bars, titles), one month over a day's list,
    1, 3 or 7 days with an hour grid, and an agenda.
 
-   It knows nothing about where events come from. calendar/app.js gathers them (School, the practice
-   plan, your own events) and handles every tap, scroll and drag; this file only lays them out. An event:
-     { id, day, until, at, min, title, name, meta, sub, color, state, src }
+   It knows nothing about where events come from. calendar/app.js gathers them (for Schedule: School, the
+   practice plan, your own events; for Activity: the Practice Log) and handles every tap, scroll and drag;
+   this file only lays them out, the same way for both. An event:
+     { id, day, until, at, min, title, name, len, meta, sub, color, state, look }
    `until` (a later day) makes it a bar across days; `at` (minutes from midnight) puts it on the hour
    grid, and without one it sits in the row along the top, like an all-day event.
+   `look` tells kinds apart whatever their colour: "school" is filled, with a cap; "prac" is pale, with a
+   ring that is ticked when done; anything else is pale with an edge.
 
    ctx: { today, sel, evs (day -> its events), spans (events with until), weekNo(day) -> 0 or a number,
-          narrow, allOpen, now (minutes) } */
+          narrow, allOpen, now (minutes), none (what an empty day says) }
+   and for Activity: log (true: no row for what has no time, newest first in the agenda), secs(day),
+   dur(secs), heat(day) -> 0 to 4, inside(day) -> in the range being added up. */
 (function () {
   "use strict";
   var HOUR = 48;                       // px an hour; .cv-hours in app.css draws its lines from --hour
@@ -24,7 +29,9 @@
   // 6 PM, 6:30 PM: minutes only when there are some.
   function clock(m) { return new Date(2000, 0, 1, 0, m).toLocaleTimeString([], m % 60 ? { hour: "numeric", minute: "2-digit" } : { hour: "numeric" }); }
 
-  function cls(e) { return "ce" + (e.state ? " " + e.state : "") + (e.src === "plan" ? " soft" : ""); }
+  function cls(e) { return "ce" + (e.look ? " lk-" + e.look : "") + (e.state ? " " + e.state : ""); }
+  // The mark beside a line in a list: School's cap, practice's ring, or a bar.
+  function mark(e) { return '<i class="mk' + (e.look ? " mk-" + e.look : "") + (e.state === "done" ? " done" : "") + '" style="--c:' + e.color + '" aria-hidden="true"></i>'; }
   function chip(e, extra, style, inner) {
     return '<button type="button" class="' + cls(e) + (extra || "") + '" data-ev="' + esc(e.id) + '" style="--c:' + e.color + (style ? ";" + style : "") + '" aria-label="' +
       esc([e.title, e.meta, e.at != null ? clock(e.at) : "", e.state].filter(Boolean).join(", ")) + '">' + (inner || '<span class="t">' + (e.at != null && !extra ? "<b>" + clock(e.at) + "</b> " : "") + esc(e.title) + "</span>") + "</button>";
@@ -92,21 +99,24 @@
     var days = [], i; for (i = 0; i < n; i++) days.push(add(from, i));
     if (how === "compact") return days.map(function (d, k) {
       var by = {}, all = ctx.spans.filter(function (e) { return e.day <= d && d <= e.until; }).concat(ctx.evs[d] || []);
-      all.forEach(function (e) { by[e.color] = by[e.color] || e.state !== "done"; });
-      var cs = Object.keys(by).slice(0, 3);
-      return cs.length ? '<span class="cm-x cm-dots" style="grid-column:' + (a + k + 1) + '">' + cs.map(function (c) { return '<i style="background:' + c + '"' + (by[c] ? "" : ' class="done"') + "></i>"; }).join("") + "</span>" : "";
+      all.forEach(function (e) { var q = (e.look || "") + "|" + e.color; by[q] = by[q] || { e: e }; by[q].on = by[q].on || e.state !== "done"; });
+      var cs = Object.keys(by).slice(0, 3).map(function (q) { return by[q]; });
+      return cs.length ? '<span class="cm-x cm-dots" style="grid-column:' + (a + k + 1) + '">' + cs.map(function (x) { return '<i class="' + (x.e.look || "") + (x.on ? "" : " done") + '" style="--c:' + x.e.color + '"></i>'; }).join("") + "</span>" : "";
     }).join("");
     var L = lanes(ctx, days, 4);
     if (how === "details") return bars(L, 4, a, 1);
     return L.shown.map(function (x) {
-      return '<i class="cm-x cm-b' + (x.e.state === "done" ? " done" : "") + (x.l ? " cut-l" : "") + (x.r ? " cut-r" : "") + '" style="background:' + x.e.color + ";grid-column:" + (x.a + 1 + a) + "/" + (x.b + 2 + a) + ";grid-row:" + (x.row + 2) + '"></i>';
+      return '<i class="cm-x cm-b' + (x.e.look ? " " + x.e.look : "") + (x.e.state === "done" ? " done" : "") + (x.l ? " cut-l" : "") + (x.r ? " cut-r" : "") + '" style="--c:' + x.e.color + ";grid-column:" + (x.a + 1 + a) + "/" + (x.b + 2 + a) + ";grid-row:" + (x.row + 2) + '"></i>';
     }).join("") + L.more.map(function (m, k) { return m ? '<i class="cm-x cm-b more" style="grid-column:' + (k + 1 + a) + ';grid-row:5"></i>' : ""; }).join("");
   }
   function year(y, ctx) {
     var out = '<div class="cy">';
     for (var m = 0; m < 12; m++) {
       var first = iso(new Date(y, m, 1)), n = parse(lastOf(first)).getDate(), at = parse(first).getDay(), now = first.slice(0, 7) === ctx.today.slice(0, 7), days = "";
-      for (var i = 1; i <= n; i++) days += "<i" + (i === 1 ? ' style="grid-column:' + (at + 1) + '"' : "") + (now && i === parse(ctx.today).getDate() ? ' class="today"' : "") + ">" + i + "</i>";
+      for (var i = 1; i <= n; i++) {
+        var d = first.slice(0, 8) + pad(i), h = ctx.heat ? ctx.heat(d) : 0, c = (now && d === ctx.today ? "today" : "") + (h ? " h" + h : "") + (ctx.inside && ctx.inside(d) ? " in" : "");
+        days += "<i" + (i === 1 ? ' style="grid-column:' + (at + 1) + '"' : "") + (c ? ' class="' + c.trim() + '"' : "") + ">" + i + "</i>";
+      }
       out += '<button type="button" class="cy-m' + (now ? " now" : "") + '" data-month="' + first + '" aria-label="' + esc(fmt(first, { month: "long", year: "numeric" })) + '"><b>' + esc(fmt(first, { month: "short" })) + '</b><span class="cy-g" aria-hidden="true">' + days + "</span></button>";
     }
     return out + "</div>";
@@ -114,10 +124,11 @@
   // The day picked, under its month: a line each, with its time at the right.
   function dayList(ctx, day) {
     var its = ctx.spans.filter(function (e) { return e.day <= day && day <= e.until; }).concat((ctx.evs[day] || []).slice().sort(function (a, b) { return (a.at == null ? -1 : a.at) - (b.at == null ? -1 : b.at); }));
-    if (!its.length) return '<p class="cl-none">Nothing planned</p>';
-    return '<div class="cl">' + its.map(function (e) {
+    var head = ctx.log ? '<div class="cl-h"><b>' + esc(day === ctx.today ? "Today" : fmt(day, { weekday: "short", month: "short", day: "numeric" })) + "</b><span>" + ctx.dur(ctx.secs(day)) + "</span></div>" : "";
+    if (!its.length) return head + '<p class="cl-none">' + ctx.none + "</p>";
+    return head + '<div class="cl">' + its.map(function (e) {
       var w = e.at != null ? [clock(e.at), clock((e.at + e.min) % 1440)] : e.until ? ["Until", fmt(e.until, { month: "short", day: "numeric" })] : [e.len || "", ""], sub = [e.meta, e.sub].filter(Boolean).join(" · ");
-      return '<button type="button" class="cl-r' + (e.state ? " " + e.state : "") + '" data-ev="' + esc(e.id) + '" style="--c:' + e.color + '"><i></i><span class="x"><b>' + esc(e.at == null && e.len ? e.name : e.title) + "</b>" + (sub ? "<small>" + esc(sub) + "</small>" : "") + "</span>" +
+      return '<button type="button" class="cl-r' + (e.state ? " " + e.state : "") + '" data-ev="' + esc(e.id) + '" style="--c:' + e.color + '">' + mark(e) + '<span class="x"><b>' + esc(e.at == null && e.len ? e.name : e.title) + "</b>" + (sub ? "<small>" + esc(sub) + "</small>" : "") + "</span>" +
         (w[0] ? '<span class="w"><b>' + esc(w[0]) + "</b>" + (w[1] ? "<small>" + esc(w[1]) + "</small>" : "") + "</span>" : "") + "</button>";
     }).join("") + "</div>";
   }
@@ -144,9 +155,9 @@
     var tops = list; if (n === 1) { tops = []; for (i = 0; i < 7; i++) tops.push(add(from, i - parse(from).getDay())); }
     var head = '<div class="' + (n === 1 ? "cv-strip" : "cv-heads") + '">' + (n === 1 ? "" : '<span class="cv-corner"></span>') + tops.map(function (d) {
       return '<button type="button" class="cv-head' + (d === ctx.today ? " today" : "") + (n === 1 && d === from ? " sel" : "") + (parse(d).getDay() % 6 ? "" : " we") + '" data-open="' + d + '" aria-label="' + esc(long(d)) + '"' + (n === 1 && d === from ? ' aria-current="true"' : "") + '><span class="w">' +
-        esc(fmt(d, { weekday: n === 1 || (n === 7 && ctx.narrow) ? "narrow" : "short" })) + '</span><span class="n">' + parse(d).getDate() + "</span></button>";
+        esc(fmt(d, { weekday: n === 1 || (n === 7 && ctx.narrow) ? "narrow" : "short" })) + '</span><span class="n">' + parse(d).getDate() + "</span>" + (ctx.log ? '<span class="s">' + (ctx.secs(d) ? ctx.dur(ctx.secs(d)) : "") + "</span>" : "") + "</button>";
     }).join("") + "</div>";
-    var all = '<div class="cv-all" style="--r:' + Math.max(1, L.rows) + '"><span class="cv-corner">' + (any || ctx.allOpen ? '<button type="button" class="cv-fold" data-go="all" aria-expanded="' + !!ctx.allOpen + '" aria-label="' + (ctx.allOpen ? "Show less" : "Show all") + '"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg></button>' : "") + "</span>" +
+    var all = ctx.log ? '<div class="cv-line"></div>' : '<div class="cv-all" style="--r:' + Math.max(1, L.rows) + '"><span class="cv-corner">' + (any || ctx.allOpen ? '<button type="button" class="cv-fold" data-go="all" aria-expanded="' + !!ctx.allOpen + '" aria-label="' + (ctx.allOpen ? "Show less" : "Show all") + '"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg></button>' : "") + "</span>" +
       list.map(function (d, i) { return '<i class="cv-drop" style="grid-column:' + (i + 2) + '" data-drop="' + d + '" data-allday="1"></i>'; }).join("") + bars(L, max, 1, 0) + "</div>";
     var hours = "", cols = "";
     for (var h = 1; h < 24; h++) hours += '<span style="top:' + h * HOUR + 'px">' + clock(h * 60) + "</span>";
@@ -169,10 +180,10 @@
     return Math.max(0, (first - 60) * HOUR / 60);
   }
 
-  /* ---------- Agenda: day by day, only the days with something on them (and today) ---------- */
+  /* ---------- Agenda: day by day, only the days with something on them (and today); the log newest first ---------- */
   function list(ctx, from, to) {
     var out = "", wk = "";
-    for (var d = from; d <= to; d = add(d, 1)) {
+    for (var d = ctx.log ? to : from; d >= from && d <= to; d = add(d, ctx.log ? -1 : 1)) {
       var its = (ctx.evs[d] || []).slice(), start = d === from;
       ctx.spans.forEach(function (e) { if (e.day === d || (start && e.day < d && e.until >= d)) its.unshift(e); });
       if (!its.length && d !== ctx.today) continue;
@@ -187,10 +198,10 @@
         '<div class="cv-lits">' + (its.length ? its.map(function (e) {
           var when = e.at != null ? clock(e.at) + " – " + clock((e.at + e.min) % 1440) : e.until ? "Until " + fmt(e.until, { weekday: "short", month: "short", day: "numeric" }) : "";
           return chip(e, " wide", "", '<span class="t">' + esc(e.title) + '</span><span class="s">' + esc([when, e.meta, e.sub].filter(Boolean).join(" · ")) + "</span>");
-        }).join("") : '<p class="cv-none">Nothing planned</p>') + "</div></section>";
+        }).join("") : '<p class="cv-none">' + ctx.none + "</p>") + "</div></section>";
     }
     return '<div class="cv-list">' + out + "</div>";
   }
 
-  self.MusicCalViews = { HOUR: HOUR, lastOf: lastOf, month: month, week: week, year: year, dayList: dayList, days: days, list: list, scrollFor: scrollFor, clock: clock };
+  self.MusicCalViews = { HOUR: HOUR, lastOf: lastOf, month: month, week: week, year: year, dayList: dayList, days: days, list: list, scrollFor: scrollFor, clock: clock, mark: mark };
 })();
