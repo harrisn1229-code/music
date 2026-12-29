@@ -64,6 +64,7 @@ img{max-width:100%}
   --st-rusty:#B5522B; --st-solid:#4A6283; --st-nailed:#8A6300;
   --sf-rusty:#D9764C; --sf-solid:#7F97B8; --sf-nailed:#E8B23A; --sf-new:#E3E6EE;
   /* decks: icon tile, card wash, tag text */
+  --k-keys:#7A8F14;     --w-keys:#EFF3D8;     --tt-keys:#566608;
   --k-modes:#15A06B;    --w-modes:#DDF4EA;    --tt-modes:#0B7149;
   --k-arps:#2F7BEA;     --w-arps:#E0ECFD;     --tt-arps:#1D58B8;
   --k-triads:#F0941A;   --w-triads:#FDEDD6;   --tt-triads:#975400;
@@ -93,6 +94,7 @@ img{max-width:100%}
     --dot-edge:rgb(0 0 0 / .4); --mark:#FFFFFF; --mark-edge:#0B0C0F;
     --st-rusty:#EE9670; --st-solid:#A3B8D4; --st-nailed:#F2C557;
     --sf-rusty:#D9764C; --sf-solid:#7F97B8; --sf-nailed:#E9B840; --sf-new:#2E3240;
+    --k-keys:#93AB22; --w-keys:#262B10; --tt-keys:#CDE070;
     --k-modes:#1AAE75; --w-modes:#132E24; --tt-modes:#6BDDAC;
     --k-arps:#3B82F0; --w-arps:#14243F; --tt-arps:#93BBFF;
     --k-triads:#EF9420; --w-triads:#33250F; --tt-triads:#FFC46B;
@@ -114,6 +116,7 @@ img{max-width:100%}
   --dot-edge:rgb(0 0 0 / .4); --mark:#FFFFFF; --mark-edge:#0B0C0F;
   --st-rusty:#EE9670; --st-solid:#A3B8D4; --st-nailed:#F2C557;
   --sf-rusty:#D9764C; --sf-solid:#7F97B8; --sf-nailed:#E9B840; --sf-new:#2E3240;
+  --k-keys:#93AB22; --w-keys:#262B10; --tt-keys:#CDE070;
   --k-modes:#1AAE75; --w-modes:#132E24; --tt-modes:#6BDDAC;
   --k-arps:#3B82F0; --w-arps:#14243F; --tt-arps:#93BBFF;
   --k-triads:#EF9420; --w-triads:#33250F; --tt-triads:#FFC46B;
@@ -193,6 +196,7 @@ button{font:inherit;color:inherit;-webkit-user-select:none;user-select:none;touc
 .stat[aria-pressed="false"]::after{background:transparent;box-shadow:inset 0 0 0 1.5px var(--muted);opacity:.6}
 .decks{display:grid;gap:.75rem}
 .deck{background:var(--surface);border-radius:var(--r-lg);box-shadow:var(--sh-card);overflow:hidden}
+.deck[data-deck="keys"],.icard[data-deck="keys"]{--k:var(--k-keys);--w:var(--w-keys);--tt:var(--tt-keys)}
 .deck[data-deck="modes"],.icard[data-deck="modes"]{--k:var(--k-modes);--w:var(--w-modes);--tt:var(--tt-modes)}
 .deck[data-deck="arps"],.icard[data-deck="arps"]{--k:var(--k-arps);--w:var(--w-arps);--tt:var(--tt-arps)}
 .deck[data-deck="triads"],.icard[data-deck="triads"]{--k:var(--k-triads);--w:var(--w-triads);--tt:var(--tt-triads)}
@@ -417,6 +421,11 @@ button{font:inherit;color:inherit;-webkit-user-select:none;user-select:none;touc
 .yours{display:inline-block;vertical-align:.12em;margin-left:.5rem;padding:.12rem .55rem;border-radius:999px;font-size:.6875rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--tt);background:var(--w)}
 .fedit{justify-self:start;font-size:.875rem;font-weight:700;color:var(--muted);text-decoration:underline;text-underline-offset:3px;padding:.3rem 0}
 .fedit:hover{color:var(--accent-text)}
+.kans{font-size:1.625rem;font-weight:800;letter-spacing:-.02em;line-height:1.15;color:var(--text)}
+.staff{width:15rem;max-width:100%;height:auto;color:var(--text)}
+.staff .ln{stroke:var(--muted);stroke-width:1;opacity:.8}
+.pfig .staff{width:min(19rem, 74vw)}
+.ptitle[hidden],.pfig[hidden]{display:none}
 .facts{display:grid;grid-template-columns:max-content 1fr;gap:.45rem 1rem;margin:0;align-items:center}
 .facts div{display:contents}
 .facts dt{color:var(--muted);font-size:.9375rem}
@@ -502,6 +511,28 @@ button{font:inherit;color:inherit;-webkit-user-select:none;user-select:none;touc
 .actions-in{max-width:44rem;margin:0 auto;display:grid;grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"reveal rate skip";gap:.5rem;pointer-events:auto}
 #reveal{grid-area:reveal}
 #next{grid-area:skip}
+/* timed: Got it, then Missed or Right (its colour is the grade), or Next when time is up */
+.recall{grid-area:rate;display:none;gap:.5rem;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}
+.recall [hidden]{display:none}
+#practice[data-timed] .recall{display:grid}
+#practice[data-timed] .rate,#practice[data-timed] #reveal,#practice[data-timed] .if-not,#practice:not([data-timed]) .if-timed{display:none}
+#practice[data-timed] .actions-in{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"rate skip"}
+.recall:not([data-now="run"]){grid-column:1 / -1}
+/* the front gives way to the answer, so it is all on screen to check at a glance */
+.icard[data-flipped] .icard-front{min-height:0}
+.icard[data-flipped] .icard-body{padding-block:1rem 1.25rem}
+.icard[data-flipped] .pfig .staff{width:13rem}
+.recall .btn,.recall .rate-btn{min-height:3.75rem;font-size:1.125rem}
+.recall .rate-btn span{display:grid;line-height:1.15}
+.recall .rate-btn small{font-size:.8125rem;font-weight:700;font-variant-numeric:tabular-nums}
+.clock{flex:none;min-width:3.4rem;text-align:right;font-size:1.375rem;font-weight:800;font-variant-numeric:tabular-nums;line-height:1;color:var(--sc)}
+.startrow{display:flex;gap:.5rem}
+#timed{flex:none;min-height:3.6rem;border-radius:18px;gap:.4rem;padding-inline:1rem;color:var(--muted)}
+#timed svg{width:1.25rem;height:1.25rem}
+#timed[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent-text)}
+.stats.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.stats.three .stat{cursor:default} .stats.three .stat::after{display:none}
+.slow{flex:none;font-weight:800;font-variant-numeric:tabular-nums;color:var(--sc)}
 .rate{grid-area:rate;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem}
 .rate-btn{display:flex;align-items:center;justify-content:center;gap:.45rem;min-width:0;min-height:3.25rem;border-radius:var(--r-md);border:0;
   background:color-mix(in srgb, var(--sc) 13%, var(--surface));color:var(--sc);font-weight:800;font-size:1.0625rem;line-height:1.2;padding:.8rem .5rem;cursor:pointer;
@@ -581,24 +612,31 @@ button{font:inherit;color:inherit;-webkit-user-select:none;user-select:none;touc
         <article class="icard" id="card" aria-live="polite">
           <div class="icard-front" id="front" title="Tap to show or hide the notes">
             <div class="fuse" aria-hidden="true"><i id="fuse"></i></div>
-            <div class="icard-head"><span class="head-l"><span class="tag" id="tag">Triads</span><span class="spill s-new" id="spill"></span></span></div>
+            <div class="icard-head"><span class="head-l"><span class="tag" id="tag">Triads</span><span class="spill s-new" id="spill"></span></span><span class="clock" id="clock" role="timer" aria-live="off" hidden></span></div>
             <div class="icard-body">
+              <div class="pfig" id="pfig" hidden></div>
               <h2 class="ptitle" id="ptitle">C major</h2>
               <p class="psub" id="psub" hidden></p>
               <div class="plines" id="plines"></div>
             </div>
-            <p class="taphint" id="taphint"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8a5 5 0 1 1-1.5-3.6M13.2 2.2v2.6h-2.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Play it, then tap to flip</p>
+            <p class="taphint" id="taphint"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13 8a5 5 0 1 1-1.5-3.6M13.2 2.2v2.6h-2.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="taptext">Play it, then tap to flip</span></p>
             <div class="stampmark" id="stampmark" aria-hidden="true"></div>
           </div>
           <div class="answer" id="answer" hidden></div>
         </article>
       </div>
-      <p class="hint"><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> rate &nbsp; <kbd>Space</kbd> skip &nbsp; <kbd>R</kbd> show notes &nbsp; <kbd>G</kbd> next guitar shape &nbsp; <kbd>P</kbd> play &nbsp; <kbd>Esc</kbd> back to decks</p>
+      <p class="hint"><span class="if-timed"><kbd>Space</kbd> got it, then right &nbsp; <kbd>X</kbd> missed &nbsp; <kbd>→</kbd> skip</span><span class="if-not"><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> rate &nbsp; <kbd>Space</kbd> skip &nbsp; <kbd>R</kbd> show notes</span> &nbsp; <kbd>G</kbd> next guitar shape &nbsp; <kbd>P</kbd> play &nbsp; <kbd>Esc</kbd> back to decks</p>
     </div>
     <div class="actions">
       <div class="actions-in">
         <button class="btn btn-secondary" id="reveal" type="button" aria-expanded="false" aria-controls="answer">Show notes</button>
         <div class="rate" role="group" aria-label="Rate how it went and go to the next card" id="rate"></div>
+        <div class="recall" id="recall">
+          <button class="btn btn-primary" id="got" type="button">Got it</button>
+          <button class="rate-btn s-rusty" id="miss" type="button">Missed</button>
+          <button class="rate-btn" id="right" type="button"></button>
+          <button class="rate-btn s-rusty" id="late" type="button">Next</button>
+        </div>
         <button class="btn btn-quiet" id="next" type="button">Skip<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h9.5M8.5 3.5 13 8l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
       </div>
     </div>
@@ -609,7 +647,8 @@ button{font:inherit;color:inherit;-webkit-user-select:none;user-select:none;touc
 <div class="startbar" id="startbar">
   <div class="startbar-inner">
     <p class="total" id="total" hidden>No cards selected. Turn on a deck or pick at least one option in each row.</p>
-    <button class="btn btn-primary btn-block" id="start" type="button"><span>Start practice</span><span class="start-n" id="start-n">0</span></button>
+    <div class="startrow"><button class="btn btn-secondary" id="timed" type="button" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 7.5V11l2.2 1.6M8 2.5h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Timed</button>
+    <button class="btn btn-primary btn-block" id="start" type="button"><span>Start practice</span><span class="start-n" id="start-n">0</span></button></div>
   </div>
 </div>
 
@@ -640,7 +679,8 @@ button{font:inherit;color:inherit;-webkit-user-select:none;user-select:none;touc
       <ol class="steps">
         <li><span><b>Pick your cards.</b> Turn decks on and open one to choose keys, qualities and voicings.</span></li>
         <li><span><b>Play what comes up.</b> Tap the card to flip it and check the notes, shapes and sound.</span></li>
-        <li><span><b>Rate it</b> Nailed, Solid or Rusty. Ratings collect on the home screen so you can aim practice at what still needs work.</span></li>
+        <li><span><b>Timed:</b> tap the moment you know it. Your speed is the grade.</span></li>
+        <li><span><b>Not timed:</b> rate it Nailed, Solid or Rusty. Ratings collect on the home screen so you can aim practice at what still needs work.</span></li>
       </ol>
     </section>
   </div>
@@ -659,9 +699,19 @@ button{font:inherit;color:inherit;-webkit-user-select:none;user-select:none;touc
 <dialog class="sheet" id="timer-sheet" aria-labelledby="timer-title">
   <div class="sheet-in">
     <span class="grab" aria-hidden="true"></span>
-    <div class="sheet-head"><h2 class="sheet-title" id="timer-title">Auto-next</h2><button class="icon-btn" type="button" data-close aria-label="Close"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 5.5l9 9m0-9-9 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
-    <p class="sheet-text">Auto-deals the next card. The top bar counts down and pauses while the notes show.</p>
+    <div class="sheet-head"><h2 class="sheet-title" id="timer-title">Timer</h2><button class="icon-btn" type="button" data-close aria-label="Close"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 5.5l9 9m0-9-9 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
     <div class="list" role="radiogroup" aria-labelledby="timer-title" id="timer-seg"></div>
+    <div class="group" id="fast-group"><div class="group-head"><span class="group-label" id="gl-fast">Nailed within</span></div>
+      <div class="chips" role="group" aria-labelledby="gl-fast" id="fast-seg"></div>
+      <p class="sheet-text small">Longer for chords, modes and progressions.</p></div>
+  </div>
+</dialog>
+
+<dialog class="sheet" id="recall-sheet" aria-labelledby="recall-title">
+  <div class="sheet-in">
+    <span class="grab" aria-hidden="true"></span>
+    <div class="sheet-head"><h2 class="sheet-title" id="recall-title">Recall</h2><button class="icon-btn" type="button" data-close aria-label="Close"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5.5 5.5l9 9m0-9-9 9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
+    <div class="sheet-sec" id="recall-body"></div>
   </div>
 </dialog>
 
@@ -693,7 +743,28 @@ const INT_CARDS = INTERVALS.flatMap(iv => ['up', 'down'].map(dir => ({
 const PROG_CARDS = PROGRESSIONS.flatMap(p => ['tri', 'sev'].map(t => ({
   key: 'prog-' + p.id + '-' + t, deck: 'progs', tags: { id: p.id, style: p.style, t },
   title: progTitle(p), sub: '', lines: p.nick && p.nick !== progTitle(p) ? [p.nick] : [], notes: [], gaps: [] })));
-const CARDS = buildCards().concat(FEEL_CARDS, DEG_CARDS, INT_CARDS, PROG_CARDS);
+// Keys: the key a signature belongs to, the signature a key has, and the key that shares it. One signature
+// from six flats to six sharps (n: sharps up, flats down), asked six ways.
+const KEY_MAJ = ['G♭','D♭','A♭','E♭','B♭','F','C','G','D','A','E','B','F♯'], KEY_MIN = ['E♭','B♭','F','C','G','D','A','E','B','F♯','C♯','G♯','D♯'];
+const SIG_SHARPS = ['F','C','G','D','A','E','B'], SIG_FLATS = ['B','E','A','D','G','C','F'];
+const SIGS = KEY_MAJ.map((_, i) => i - 6);
+const sigId = n => n < 0 ? 'f' + -n : n > 0 ? 's' + n : '0';
+const sigLabel = n => n === 0 ? 'None' : Math.abs(n) + (n > 0 ? '♯' : '♭');
+const sigWords = n => n === 0 ? 'No sharps or flats' : Math.abs(n) + (n > 0 ? ' sharp' : ' flat') + (Math.abs(n) > 1 ? 's' : '');
+const sigNotes = n => (n > 0 ? SIG_SHARPS : SIG_FLATS).slice(0, Math.abs(n)).map(l => l + (n > 0 ? '♯' : '♭'));
+const keyTonic = (n, side) => (side === 'maj' ? KEY_MAJ : KEY_MIN)[n + 6];
+const keyName = (n, side) => keyTonic(n, side) + (side === 'maj' ? ' major' : ' minor');
+const KEY_ASKS = [{ id:'sig', label:'Key from signature' }, { id:'acc', label:'Signature from key' }, { id:'rel', label:'Relative key' }];
+const other = side => side === 'maj' ? 'min' : 'maj';
+const KEY_CARDS = SIGS.flatMap(n => ['maj', 'min'].flatMap(side => {
+  const t = keyTonic(n, side), root = { l: LETTERS.indexOf(t[0]), a: t[1] === '♯' ? 1 : t[1] === '♭' ? -1 : 0 };
+  const pc = (((NAT[root.l] + root.a) % 12) + 12) % 12, base = (pc <= 5 ? 60 : 48) + pc, semis = side === 'maj' ? [0,2,4,5,7,9,11] : [0,2,3,5,7,8,10];
+  const notes = semis.map((se, j) => ({ name: spell(root, j, se), deg: degLabel(j, se), midi: base + se })).concat({ name: t, deg: '1', midi: base + 12, octave: true });
+  return KEY_ASKS.map(a => ({ key: 'key-' + a.id + '-' + sigId(n) + '-' + side, deck: 'keys', tags: { n, side, ask: a.id },
+    title: a.id === 'sig' ? '' : keyName(n, side), sub: a.id === 'sig' ? (side === 'maj' ? 'Which major key?' : 'Which minor key?') : a.id === 'acc' ? 'Sharps or flats?' : 'Relative ' + (side === 'maj' ? 'minor?' : 'major?'),
+    lines: [], notes, gaps: [] }));
+}));
+const CARDS = buildCards().concat(KEY_CARDS, FEEL_CARDS, DEG_CARDS, INT_CARDS, PROG_CARDS);
 const BY_KEY = Object.fromEntries(CARDS.map(c => [c.key, c]));
 const TRIAD_VOICINGS = VOICINGS.filter(v => !(v.minVoices > 3));
 const TRIAD_INV = INVERSIONS.slice(0, 3);
@@ -702,7 +773,7 @@ const fmt = n => n.toLocaleString('en-US');
 // Neck positions (fret windows) for the degree, interval and progression decks. They never filter cards: one is dealt with each card.
 const POSITIONS = [{id:'p0',label:'Open',lo:0,hi:4},{id:'p3',label:'3rd fret',lo:3,hi:7},{id:'p5',label:'5th fret',lo:5,hi:9},{id:'p7',label:'7th fret',lo:7,hi:11},{id:'p10',label:'10th fret',lo:10,hi:14},{id:'p12',label:'12th fret',lo:12,hi:16}];
 const POS_ITEMS = POSITIONS.map(p => ({ id:p.id, label:p.label }));
-const isLine = c => c.deck === 'modes' || c.deck === 'arps'; // played one note at a time
+const isLine = c => c.deck === 'modes' || c.deck === 'arps' || c.deck === 'keys'; // played one note at a time
 
 // Progress: how you last rated each card. Cards you haven't rated count as new.
 const STATUSES = [
@@ -715,6 +786,14 @@ const STATUS_GROUP = { key:'status', label:'Include cards marked',
   items: [...STATUSES.map(s => ({ id:s.id, label:s.label, st:s.id })), { id:'new', label:'New', st:'new' }] };
 
 const DECKS = [
+  { id:'keys', label:'Keys', tag:'Keys',
+    blurb:'Key signatures and relative keys.',
+    groups:[
+      { key:'keyAsk',  label:'Ask for',        items: KEY_ASKS },
+      { key:'keySide', label:'Key',            items:[{ id:'maj', label:'Major' }, { id:'min', label:'Minor' }] },
+      { key:'keySig',  label:'Sharps & flats', items: SIGS.slice().sort((a, b) => Math.abs(a) - Math.abs(b) || b - a).map(n => ({ id: sigId(n), label: sigLabel(n) })) },
+    ],
+    match:(c, s) => s.keyAsk.includes(c.tags.ask) && s.keySide.includes(c.tags.side) && s.keySig.includes(sigId(c.tags.n)) },
   { id:'modes', label:'Modes', tag:'Modes',
     blurb:'All 12 keys. Flip for notes, steps and parent major. Colour tone marked ◆.',
     groups:[
@@ -783,6 +862,10 @@ const DECKS = [
 ];
 const DECK = Object.fromEntries(DECKS.map(d => [d.id, d]));
 const TIMERS = [0, 5, 10, 15, 30];
+/* Timed: a clock on every card, and the speed is the grade. Stop it the moment you know (within FAST seconds:
+   Nailed; within SLOW times that: Solid; past it the card turns itself: Rusty), then say if you were right.
+   Cards with more in them get longer: FAST is multiplied by the deck's PACE. */
+const FASTS = [2, 3, 5], SLOW = 3, PACE = { keys:1, feelings:1, degrees:1, intervals:1, triads:1.5, sevenths:2, modes:2, arps:2, progs:4 };
 
 // ---------- settings (this browser only: deck choices, timer, diagrams) ----------
 const STORE = 'shed-deck:v1'; // storage keys keep the old name so saved settings and ratings carry over
@@ -790,7 +873,7 @@ const OPTIONS = { status: STATUS_GROUP.items.map(it => it.id) };
 DECKS.forEach(d => d.groups.forEach(g => { OPTIONS[g.key] = g.items.map(it => it.id); }));
 const DEFAULTS = Object.assign({}, OPTIONS, { triadQ: ['maj','min','aug','dim'], sevInv: ['root'], arpStart: ['s1'], degScales: ['ionian'], intDir: ['up'] });
 function load() {
-  const st = { on: { modes:true, arps:true, triads:true, sevenths:true, feelings:true, degrees:true, intervals:true, progs:true }, timer: 0, show: { guitar:true, piano:true }, progColors: 'ct' };
+  const st = { on: { keys:true, modes:true, arps:true, triads:true, sevenths:true, feelings:true, degrees:true, intervals:true, progs:true }, timer: 0, recall: null, fast: 3, show: { guitar:true, piano:true }, progColors: 'ct' };
   for (const k in OPTIONS) st[k] = DEFAULTS[k].slice();
   try {
     const s = JSON.parse(localStorage.getItem(STORE) || 'null');
@@ -799,9 +882,13 @@ function load() {
       if (s.on && typeof s.on === 'object') { for (const d in st.on) { if (typeof s.on[d] === 'boolean') st.on[d] = s.on[d]; } }
       if (s.show && typeof s.show === 'object') { for (const d in st.show) { if (typeof s.show[d] === 'boolean') st.show[d] = s.show[d]; } }
       if (TIMERS.includes(s.timer)) st.timer = s.timer;
+      if (typeof s.recall === 'boolean') st.recall = s.recall;
+      if (FASTS.includes(s.fast)) st.fast = s.fast;
       if (s.progColors === 'kd') st.progColors = 'kd';
     }
   } catch (e) {}
+  if (st.recall === null) st.recall = !st.timer;   // on until turned off, unless Auto-next was in use
+  if (st.recall) st.timer = 0;
   return st;
 }
 function save() { try { localStorage.setItem(STORE, JSON.stringify(state)); } catch (e) {} }
@@ -814,7 +901,8 @@ const esc = s => String(s).replace(/[&<>"]/g, ch => ({ '&':'&amp;', '<':'&lt;', 
 // Ratings are saved on this device first. With sync on, they are also merged into a secret gist
 // on your GitHub account that every connected device reads and writes (see the sync section).
 const PROGRESS_KEY = 'shed-deck:progress:v1';
-const SAVED = new Map();    // card key -> { s, t }
+const SAVED = new Map();    // card key -> { s, t, ms }: the grade, when, and how long it took if it was timed and right
+const clean = e => Object.assign({ s: e.s, t: Number(e.t) || 0 }, e.ms > 0 && isFinite(e.ms) ? { ms: Math.round(e.ms) } : null);
 const PENDING = new Map();  // ratings not yet written to this device
 const entryOf = key => PENDING.get(key) || SAVED.get(key) || null;
 const statusOf = key => { const e = entryOf(key); return e ? e.s : 'new'; };
@@ -824,7 +912,7 @@ function loadProgress() {
   try {
     const raw = JSON.parse(localStorage.getItem(PROGRESS_KEY) || 'null');
     if (raw && typeof raw === 'object') {
-      for (const k in raw) { const e = raw[k]; if (BY_KEY[k] && e && STATUS[e.s]) SAVED.set(k, { s: e.s, t: Number(e.t) || 0 }); }
+      for (const k in raw) { const e = raw[k]; if (BY_KEY[k] && e && STATUS[e.s]) SAVED.set(k, clean(e)); }
     }
   } catch (e) {}
 }
@@ -930,7 +1018,7 @@ function mergeRemote(remote) {
     const e = rp[k];
     if (!BY_KEY[k] || !e || !STATUS[e.s]) continue;
     const t = Number(e.t) || 0, have = SAVED.get(k);
-    if (!have || t > have.t) { SAVED.set(k, { s: e.s, t }); localChanged = true; }
+    if (!have || t > have.t) { SAVED.set(k, clean(e)); localChanged = true; }
   }
   SAVED.forEach((e, k) => { const r = rp[k]; if (!r || r.s !== e.s || (Number(r.t) || 0) !== e.t) remoteStale = true; });
   if (localChanged) { saveProgress(); progressChanged(); }
@@ -1063,7 +1151,7 @@ function importRatings(file) {
     for (const k in src) {
       const e = src[k];
       if (!BY_KEY[k] || !e || !STATUS[e.s]) continue;
-      const entry = { s: e.s, t: Number(e.t) || 0 }, have = SAVED.get(k);
+      const entry = clean(e), have = SAVED.get(k);
       if (!have) { SAVED.set(k, entry); added++; }
       else if (entry.t > have.t) { SAVED.set(k, entry); updated++; }
       else continue;
@@ -1093,6 +1181,7 @@ const DECK_ICON = {
   feelings: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-7l-4.5 3.5V16.5H5a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M7.5 10.5c1.3-2.2 2.7-2.2 4 0s2.7 2.2 4 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>',
   sevenths: '<svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="19.5" rx="3.8" ry="2.7" fill="currentColor"/><ellipse cx="12" cy="14.5" rx="3.8" ry="2.7" fill="currentColor"/><ellipse cx="12" cy="9.5" rx="3.8" ry="2.7" fill="currentColor"/><ellipse cx="12" cy="4.5" rx="3.8" ry="2.7" fill="currentColor"/></svg>',
 };
+DECK_ICON.keys = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 4.5v16M15 3.500v16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M5.500 10.300 19 7M5.500 17 19 13.700" fill="none" stroke="currentColor" stroke-width="3.200" stroke-linecap="round"/></svg>';
 DECK_ICON.degrees = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2" opacity=".6"/><circle cx="12" cy="12" r="4.4" fill="currentColor"/></svg>';
 DECK_ICON.intervals = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 17.5C5.5 10 11 6.5 18.5 6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity=".6"/><circle cx="5.5" cy="17.5" r="3" fill="currentColor"/><circle cx="18.5" cy="6.5" r="3" fill="currentColor"/></svg>';
 DECK_ICON.progs = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="3.5" width="5.5" height="9" rx="1.6" fill="currentColor"/><rect x="9.25" y="3.5" width="5.5" height="9" rx="1.6" fill="currentColor"/><rect x="16" y="3.5" width="5.5" height="9" rx="1.6" fill="currentColor"/><path d="M3.5 18.5h16M15.5 14.8l4 3.7-4 3.7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
@@ -1142,11 +1231,12 @@ const blank = () => ({ new: 0, rusty: 0, solid: 0, nailed: 0 });
 // Cards that match each deck's choices, broken down by status (the status filter decides which of them you drill).
 function tally() {
   const t = { decks: {}, all: blank(), total: 0 };
-  DECKS.forEach(d => { t.decks[d.id] = { by: blank(), pick: 0 }; });
+  DECKS.forEach(d => { t.decks[d.id] = { by: blank(), pick: 0, ms: 0, timed: 0 }; });
   for (const c of CARDS) {
     if (!DECK[c.deck].match(c, state)) continue;
-    const st = statusOf(c.key), r = t.decks[c.deck], take = state.status.includes(st);
+    const e = entryOf(c.key), st = e ? e.s : 'new', r = t.decks[c.deck], take = state.status.includes(st);
     r.by[st]++;
+    if (e && e.ms) { r.ms += e.ms; r.timed++; }
     if (take) r.pick++;
     if (state.on[c.deck]) { t.all[st]++; if (take) t.total++; }
   }
@@ -1174,11 +1264,12 @@ function renderRing(by) {
   $('ring').setAttribute('aria-label', byLabel(by));
   $('hero-big').innerHTML = `<b>${fmt(rated)} <span>of ${fmt(sum)}</span></b>${sum === 1 ? 'card' : 'cards'} rated`;
 }
+const secs = ms => (ms / 1000).toFixed(1) + 's';
 function updateCounts() {
   const t = tally();
   for (const d of DECKS) {
     const r = t.decks[d.id];
-    $('count-' + d.id).textContent = state.on[d.id] ? (r.pick === 1 ? '1 card' : fmt(r.pick) + ' cards') : 'Off';
+    $('count-' + d.id).textContent = state.on[d.id] ? (r.pick === 1 ? '1 card' : fmt(r.pick) + ' cards') + (r.timed ? ' · ' + secs(r.ms / r.timed) : '') : 'Off';
     renderBar($('sbar-' + d.id), r.by);
   }
   renderRing(t.all);
@@ -1231,11 +1322,12 @@ $('library').addEventListener('click', e => {
   }
 });
 
-// ---------- sheets (menu, auto-next) ----------
+// ---------- sheets (menu, timer, recall) ----------
 function openSheet(id) {
   const d = $(id);
   if (d.open) return;
   if (timerAnim) timerAnim.pause();
+  pauseClock();
   if (d.showModal) d.showModal(); else d.setAttribute('open', '');
 }
 function closeSheet(d) {
@@ -1245,7 +1337,7 @@ function closeSheet(d) {
 document.querySelectorAll('dialog.sheet').forEach(d => {
   // Tap outside the sheet (on the backdrop) or on a close button to dismiss it.
   d.addEventListener('click', e => { if (e.target === d || e.target.closest('[data-close]')) closeSheet(d); });
-  d.addEventListener('close', () => { if (timerAnim && !revealed && view === 'practice') timerAnim.play(); });
+  d.addEventListener('close', () => { if (timerAnim && !revealed && view === 'practice') timerAnim.play(); resumeClock(); });
 });
 $('menu-btn').addEventListener('click', () => { renderSyncUI(); renderInstall(); setSyncState(sync.state); openSheet('menu'); });
 $('timer-btn').addEventListener('click', () => openSheet('timer-sheet'));
@@ -1424,15 +1516,19 @@ function showView(v) {
 function startSession() {
   const keys = pool();
   if (!keys.length) return;
-  session = { pool: keys, order: shuffle(keys.slice()), pos: 0, round: 1 };
+  begin(keys);
+}
+function begin(keys) {
+  session = { pool: keys, order: shuffle(keys.slice()), pos: 0, round: 1, tally: [] };
   showView('practice');
   renderCard(); startTimer();
-  $('next').focus({ preventScroll: true });
+  $(state.recall ? 'got' : 'next').focus({ preventScroll: true });
 }
 function back() {
   stopTimer(); stopProg();
   showView('library');
   updateCounts();
+  showRecall();
 }
 function advance() {
   session.pos++;
@@ -1463,6 +1559,7 @@ function nextCard() {
 }
 // Practice log: deck label, plus the key (and mode) when the filter narrows to exactly one.
 function logRating(c, id) {
+  if (c.deck === 'keys') { MusicLog.count('cards', 'Keys · ' + KEY_ASKS.find(a => a.id === c.tags.ask).label, { unit: 'cards', ok: id !== 'rusty' }); return; }
   const d = DECK[c.deck], one = g => { const a = state[g]; return a && a.length === 1 && OPTIONS[g].length > 1 ? a[0] : null; };
   if (deal && DEALT[c.deck]) {
     const x = deal;
@@ -1478,19 +1575,20 @@ function logRating(c, id) {
   MusicLog.count('cards', text, { unit: 'cards', ok: id !== 'rusty' });
 }
 // Rate the card, stamp it, then deal the next one.
-function rate(id) {
+function rate(id, ms, over) {
   const c = current();
   if (!c || busy || !STATUS[id]) return;
   busy = true;
   stopTimer();
-  const entry = { s: id, t: Date.now() };
+  const entry = clean({ s: id, t: Date.now(), ms });
+  if (state.recall && session.tally) session.tally.push({ key: c.key, name: cardName(c), s: id, ms: entry.ms || 0, over });
   try { logRating(c, id); } catch (e) {}
   PENDING.set(c.key, entry);
   persist(c, entry);
   renderStatus();
   const st = $('stampmark');
   st.className = 'stampmark on s-' + id;
-  st.innerHTML = LVL(STATUS[id].level) + esc(STATUS[id].label);
+  st.innerHTML = LVL(STATUS[id].level) + esc(STATUS[id].label) + (ms ? ' ' + secs(ms) : '');
   if (!reduceMotion() && st.animate) {
     st.animate([{ transform:'rotate(-6deg) scale(1.4)', opacity:0 }, { transform:'rotate(-6deg) scale(1)', opacity:1 }],
       { duration:160, easing:'cubic-bezier(.2,.9,.25,1)' });
@@ -1514,7 +1612,7 @@ function renderStatus() {
   const e = entryOf(c.key), pill = $('spill');
   if (e) {
     pill.className = 'spill s-' + e.s;
-    pill.innerHTML = `${LVL(STATUS[e.s].level)}${STATUS[e.s].label}<span class="when">· ${esc(ago(e.t))}</span>`;
+    pill.innerHTML = `${LVL(STATUS[e.s].level)}${STATUS[e.s].label}${e.ms ? ' ' + secs(e.ms) : ''}<span class="when">· ${esc(ago(e.t))}</span>`;
   } else {
     pill.className = 'spill s-new';
     pill.textContent = 'New';
@@ -1654,6 +1752,33 @@ function guitarHTML(c) {
 
 // ---------- card ----------
 const feelBadge = semi => { const d = MusicFeelings.by[semi]; return `<span class="deg ${kdClass(d.label)}" title="${esc(d.name)}">${esc(d.label)}</span>`; };
+// A key signature on a treble staff, sharps and flats in their usual places (drawn as on Circle of Fifths).
+function staffHTML(n) {
+  const W = 172, X = 'stroke="currentColor" fill="none" ', SY = [20,35,15,30,45,25,40], FY = [40,25,45,30,50,35,55];
+  let h = `<svg class="staff" viewBox="0 0 ${W} 84" role="img" aria-label="Key signature: ${sigWords(n).toLowerCase()}">`;
+  for (let i = 0; i < 5; i++) h += `<line class="ln" x1="3" x2="${W - 3}" y1="${20 + i * 10}" y2="${20 + i * 10}"/>`;
+  h += `<path d="M21 70c0 7-9 7-9 1 0-4 5-4 6-1M20 66 25 22c1.6-9 7-14 8-6 .8 7-6 15-13 22-8 8-6 20 5 20 9 0 11-12 3-13-6-1-9 5-5 8" ${X}stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>`;
+  for (let i = 0; i < Math.abs(n); i++) {
+    const x = 46 + i * 15, y = (n > 0 ? SY : FY)[i];
+    h += n > 0 ? `<path d="M${x - 2.5} ${y - 9}v18M${x + 2.5} ${y - 10}v18" ${X}stroke-width="1.3"/><path d="M${x - 5.5} ${y - 2}L${x + 5.5} ${y - 5}M${x - 5.5} ${y + 4.5}L${x + 5.5} ${y + 1.5}" ${X}stroke-width="2.6"/>`
+      : `<path d="M${x - 3} ${y - 14}V${y + 4}M${x - 3} ${y + 4}C${x + 7} ${y - 1} ${x + 6} ${y - 9} ${x - 3} ${y - 3.5}" ${X}stroke-width="1.7" stroke-linecap="round"/>`;
+  }
+  return h + '</svg>';
+}
+function keyHTML(c) {
+  const { n, side, ask } = c.tags, says = ask === 'sig' ? keyName(n, side) : ask === 'acc' ? sigWords(n) : keyName(n, other(side));
+  return `
+    <div class="ahead">
+      <span class="kans">${esc(says)}</span>
+      <div class="atools"><button class="ghost small play" type="button" id="play" data-play>${SPEAKER}<span>Play</span></button></div>
+    </div>
+    ${ask === 'sig' ? '' : `<div class="ksig">${staffHTML(n)}</div>`}
+    <dl class="facts">
+      ${n ? `<div><dt>Signature</dt><dd>${sigNotes(n).join(' ')}</dd></div>` : ''}
+      ${ask === 'rel' ? '' : `<div><dt>Relative ${side === 'maj' ? 'minor' : 'major'}</dt><dd>${esc(keyName(n, other(side)))}</dd></div>`}
+      <div><dt>${esc(keyTonic(n, side) + (side === 'maj' ? ' major' : ' minor'))}</dt><dd>${c.notes.slice(0, 7).map(x => esc(x.name)).join(' ')}</dd></div>
+    </dl>`;
+}
 function feelingHTML(c) {
   const d = MusicFeelings.by[c.tags.deg], mine = MusicFeelings.edited(d.semitone);
   return `
@@ -1752,6 +1877,7 @@ function progsHTML() {
       keyboard(...kbRange(ch.tones.map(t => t.midi)), ch.tones.map(t => ({ name: t.name, midi: t.midi, ...tag(t.chordDeg, t.keyDeg) }))));
 }
 function answerHTML(c) {
+  if (c.deck === 'keys') return keyHTML(c);
   if (c.deck === 'feelings') return feelingHTML(c);
   if (c.deck === 'degrees') return degreesHTML();
   if (c.deck === 'intervals') return intervalsHTML();
@@ -1794,6 +1920,9 @@ function renderCard() {
   stopProg();
   let front = c;
   if (DEALT[c.deck]) { deal = makeDeal(c); front = dealFront(c); } else deal = null;
+  $('pfig').hidden = !(c.deck === 'keys' && c.tags.ask === 'sig');
+  $('pfig').innerHTML = $('pfig').hidden ? '' : staffHTML(c.tags.n);
+  $('ptitle').hidden = !front.title;
   $('ptitle').textContent = front.title;
   $('ptitle').className = 'ptitle' + (c.deck === 'feelings' || c.deck === 'degrees' ? ' ' + kdClass(front.title) : '');
   $('psub').textContent = front.sub;
@@ -1807,13 +1936,16 @@ function renderCard() {
 function setRevealed(on) {
   revealed = on;
   $('answer').hidden = !on;
+  $('card').toggleAttribute('data-flipped', on && state.recall);
   $('reveal').textContent = on ? 'Hide notes' : 'Show notes';
   $('taphint').hidden = on;
   $('reveal').setAttribute('aria-expanded', on);
   if (timerAnim) { if (on) timerAnim.pause(); else timerAnim.play(); }
+  paintRecall();
 }
 function toggleReveal() {
   if (!session) return;
+  if (state.recall) { if (clock && clock.run) gotIt(); return; }     // timed: a tap stops the clock
   setRevealed(!revealed);
   if (revealed && !reduceMotion() && $('answer').animate) {
     $('answer').animate([{ opacity:0, transform:'translateY(-6px)' }, { opacity:1, transform:'none' }], { duration:180, easing:'ease-out' });
@@ -1830,18 +1962,122 @@ function cycleShape(dir) {
 
 // ---------- timer (the red line burns down) ----------
 const CHECK = '<svg class="row-check" viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 10.5 8.3 14 15.5 6.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-$('timer-seg').innerHTML = TIMERS.map(t => `<button class="row" type="button" role="radio" id="t-${t}" data-t="${t}" aria-checked="false"><span class="row-t"><b>${t ? t + ' seconds' : 'Off'}</b><small>${t ? 'Next card after ' + t + 's' : 'Move on when you rate or skip'}</small></span>${CHECK}</button>`).join('');
+const MODES_T = [['0', 'Off', 'Rate each card yourself'], ['recall', 'Timed', 'Your speed is the grade']].concat(TIMERS.slice(1).map(t => [String(t), 'Next card after ' + t + 's', '']));
+$('timer-seg').innerHTML = MODES_T.map(([t, name, sub]) => `<button class="row" type="button" role="radio" id="t-${t}" data-t="${t}" aria-checked="false"><span class="row-t"><b>${name}</b>${sub ? `<small>${sub}</small>` : ''}</span>${CHECK}</button>`).join('');
+$('fast-seg').innerHTML = FASTS.map(f => `<button class="chip" type="button" data-fast="${f}">${f}s</button>`).join('');
 function renderTimerSeg() {
-  $('timer-seg').querySelectorAll('button').forEach(b => b.setAttribute('aria-checked', Number(b.dataset.t) === state.timer));
-  $('timer-val').textContent = state.timer ? state.timer + 's' : 'Off';
-  $('timer-btn').toggleAttribute('data-on', !!state.timer);
-  $('timer-btn').setAttribute('aria-label', 'Auto-next: ' + (state.timer ? state.timer + ' seconds' : 'off'));
+  const on = state.recall ? 'recall' : String(state.timer);
+  $('timer-seg').querySelectorAll('button').forEach(b => b.setAttribute('aria-checked', b.dataset.t === on));
+  $('fast-seg').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', Number(b.dataset.fast) === state.fast));
+  $('fast-group').hidden = !state.recall;
+  $('timed').setAttribute('aria-pressed', state.recall);
+  $('timer-val').textContent = state.recall ? 'Timed' : state.timer ? state.timer + 's' : 'Off';
+  $('timer-btn').toggleAttribute('data-on', state.recall || !!state.timer);
+  $('timer-btn').setAttribute('aria-label', 'Timer: ' + (state.recall ? 'timed' : state.timer ? 'next card after ' + state.timer + ' seconds' : 'off'));
+  $('practice').toggleAttribute('data-timed', state.recall);
+  $('taptext').textContent = state.recall ? 'Tap the moment you know it' : 'Play it, then tap to flip';
 }
+
+// ---------- timed: how fast you know it ----------
+let clock = null;    // { acc, from, run, fast, raf, ms, end }: ms once stopped; end 'done' or 'late'
+const elapsed = () => clock.acc + (clock.run && clock.from != null ? performance.now() - clock.from : 0);
+const gradeOf = (ms, fast) => ms <= fast ? 'nailed' : ms < fast * SLOW ? 'solid' : 'rusty';
+function startClock() {
+  const c = current();
+  if (!c) return;
+  clock = { acc: 0, from: null, run: true, fast: Math.round(state.fast * PACE[c.deck]) * 1000, raf: 0, ms: 0, end: '' };
+  paintRecall();
+  resumeClock();
+}
+function dropClock() { if (clock) cancelAnimationFrame(clock.raf); clock = null; $('clock').hidden = true; $('fuse').style.cssText = ''; }
+function pauseClock() { if (clock && clock.run && clock.from != null) { clock.acc = elapsed(); clock.from = null; cancelAnimationFrame(clock.raf); } }
+function resumeClock() {
+  if (!clock || !clock.run || clock.from != null || view !== 'practice' || document.hidden || document.querySelector('dialog[open]')) return;
+  clock.from = performance.now();
+  (function draw() {
+    if (!clock || !clock.run) return;
+    const ms = elapsed(), f = clock.fast, quick = ms <= f;
+    if (ms >= f * SLOW) { stopClock(f * SLOW, 'late'); return; }
+    $('clock').hidden = false;
+    $('clock').textContent = (Math.floor(ms / 100) / 10).toFixed(1);
+    $('clock').className = 'clock s-' + (quick ? 'nailed' : 'solid');
+    $('fuse').style.cssText = 'background:var(--sf-' + (quick ? 'nailed' : 'solid') + ');transform:scaleX(' + (quick ? 1 - ms / f : 1 - (ms - f) / (f * (SLOW - 1))).toFixed(4) + ')';
+    clock.raf = requestAnimationFrame(draw);
+  })();
+}
+function stopClock(ms, end) {
+  cancelAnimationFrame(clock.raf);
+  clock.run = false; clock.ms = ms; clock.end = end; clock.at = Date.now();
+  $('fuse').style.cssText = '';
+  $('clock').textContent = end === 'late' ? 'Time' : (ms / 1000).toFixed(1);
+  $('clock').className = 'clock s-' + gradeOf(ms, clock.fast);
+  setRevealed(true);
+}
+function gotIt() { if (clock && clock.run && !busy) stopClock(elapsed(), 'done'); }
+// The buttons under the card: Got it while the clock runs, then Missed or Right, or just Next once time is up.
+function paintRecall() {
+  if (!state.recall) return;
+  const now = !clock || clock.run ? 'run' : clock.end, g = clock && clock.ms ? gradeOf(clock.ms, clock.fast) : 'nailed';
+  $('recall').dataset.now = now;
+  $('got').hidden = $('next').hidden = now !== 'run';
+  $('miss').hidden = $('right').hidden = now !== 'done';
+  $('late').hidden = now !== 'late';
+  if (now === 'done') { $('right').className = 'rate-btn s-' + g; $('right').innerHTML = `${LVL(STATUS[g].level)}<span>Right<small>${STATUS[g].label} ${secs(clock.ms)}</small></span>`; }
+}
+// A second tap in the same place, a moment after the one that stopped the clock, answers nothing.
+function answered(right) {
+  if (!clock || clock.run || busy || Date.now() - clock.at < 250) return;
+  const ms = clock.ms, late = clock.end === 'late';
+  if (right && !late) rate(gradeOf(ms, clock.fast), ms); else rate('rusty', 0, late ? ms : 0);
+}
+$('got').addEventListener('click', gotIt);
+$('right').addEventListener('click', () => answered(true));
+$('miss').addEventListener('click', () => answered(false));
+$('late').addEventListener('click', () => answered(false));
+document.addEventListener('visibilitychange', () => { if (document.hidden) pauseClock(); else resumeClock(); });
+// What a card is called in the results: the front, with what it asked for.
+function cardName(c) {
+  if (c.deck === 'keys') return c.tags.ask === 'sig' ? sigLabel(c.tags.n).replace('None', 'No ♯ or ♭') + ' → ' + (c.tags.side === 'maj' ? 'major' : 'minor') : c.title + ' → ' + (c.tags.ask === 'acc' ? 'signature' : 'relative');
+  const f = DEALT[c.deck] && deal ? dealFront(c) : c;
+  return [f.title, f.sub].concat(c.deck === 'triads' || c.deck === 'sevenths' ? c.lines : []).filter(Boolean).join(' · ');
+}
+// On the way out of a timed run: how fast, what grades, and the ones to do again.
+function showRecall() {
+  const all = session && session.tally || [];
+  if (!all.length) return;
+  const right = all.filter(x => x.ms), by = id => all.filter(x => x.s === id).length, last = new Map(all.map(x => [x.key, x]));
+  const again = [...last.values()].filter(x => x.s !== 'nailed').sort((a, b) => (b.ms ? b.ms : 1e9) - (a.ms ? a.ms : 1e9));
+  session.tally = [];
+  $('recall-body').innerHTML = `
+    <p class="hero-big"><b>${right.length ? secs(right.reduce((n, x) => n + x.ms, 0) / right.length) + ' <span>average</span>' : '–'}</b>${right.length} of ${all.length} right</p>
+    <div class="stats three">${STATUSES.map(g => `<div class="stat s-${g.id}">${LVL(g.level)}<span class="stat-n">${by(g.id)}</span><span class="stat-l">${g.label}</span></div>`).join('')}</div>
+    ${again.length ? `<h3 class="sheet-sub">Slowest</h3><div class="list">${again.slice(0, 6).map(x => `<div class="row static"><span class="row-t"><b>${esc(x.name)}</b></span><span class="slow s-${x.s}">${x.ms ? secs(x.ms) : x.over ? 'Over ' + x.over / 1000 + 's' : 'Missed'}</span></div>`).join('')}</div>
+    <button class="btn btn-primary btn-block" type="button" id="again">Again: ${again.length === 1 ? 'that one' : 'these ' + again.length}</button>` : ''}`;
+  if (again.length) $('again').onclick = () => { closeSheet($('recall-sheet')); begin(again.map(x => x.key)); };
+  openSheet('recall-sheet');
+}
+$('timed').addEventListener('click', () => setMode(state.recall ? '0' : 'recall'));
+function setMode(t) {
+  const was = state.recall;
+  state.recall = t === 'recall'; state.timer = state.recall ? 0 : Number(t);
+  save(); renderTimerSeg();
+  if (!state.recall) $('next').hidden = false;
+  if (view !== 'practice') return;
+  stopTimer();
+  if (was !== state.recall) renderCard();
+  startTimer();
+}
+$('fast-seg').addEventListener('click', e => {
+  const b = e.target.closest('[data-fast]');
+  if (b) { state.fast = Number(b.dataset.fast); save(); renderTimerSeg(); if (clock && clock.run) { stopTimer(); startTimer(); } }
+});
 function stopTimer() {
   if (timerAnim) { timerAnim.onfinish = null; timerAnim.cancel(); timerAnim = null; }
+  dropClock();
 }
 function startTimer() {
   stopTimer();
+  if (state.recall && view === 'practice') { startClock(); return; }
   if (!state.timer || view !== 'practice' || !$('fuse').animate) return;
   timerAnim = $('fuse').animate([{ transform:'scaleX(1)' }, { transform:'scaleX(0)' }],
     { duration: state.timer * 1000, easing:'linear', fill:'forwards' });
@@ -1851,10 +2087,8 @@ function startTimer() {
 $('timer-seg').addEventListener('click', e => {
   const b = e.target.closest('button[data-t]');
   if (!b) return;
-  state.timer = Number(b.dataset.t);
-  save(); renderTimerSeg();
-  closeSheet($('timer-sheet'));
-  startTimer();
+  setMode(b.dataset.t);
+  if (!state.recall) closeSheet($('timer-sheet'));             // Timed has a speed to pick under it
 });
 
 // ---------- sound ----------
@@ -1985,6 +2219,12 @@ $('answer').addEventListener('click', e => {
 document.addEventListener('keydown', e => {
   if (view !== 'practice' || e.metaKey || e.ctrlKey || e.altKey || document.querySelector('dialog[open]')) return;
   const k = e.key;
+  if (state.recall && clock) {
+    if (k === ' ') { e.preventDefault(); if (clock.run) gotIt(); else answered(true); return; }
+    if (/^[xXmM]$/.test(k)) { e.preventDefault(); answered(false); return; }
+    if (k === 'ArrowRight' && !clock.run) { e.preventDefault(); return; }
+    if (/^[123rR]$/.test(k)) return;
+  }
   if (k === ' ' || k === 'ArrowRight') { e.preventDefault(); nextCard(); }
   else if (k === '1' || k === '2' || k === '3') { e.preventDefault(); rate(STATUSES[Number(k) - 1].id); }
   else if (k === 'r' || k === 'R') { e.preventDefault(); toggleReveal(); }
@@ -2013,7 +2253,7 @@ if (window.MusicAssistant) MusicAssistant.mount({
   app: 'note-cards', button: [$('ai-btn'), $('ai-btn2')],
   context: () => {
     const c = view === 'practice' ? current() : null;
-    return c ? 'In Note Cards, practising the ' + (DECK[c.deck] ? DECK[c.deck].label : c.deck) + ' deck. Card on screen: ' + c.title + (c.sub ? ' (' + c.sub + ')' : '') + (revealed ? ', flipped' : '') + '.'
+    return c ? 'In Note Cards, practising the ' + (DECK[c.deck] ? DECK[c.deck].label : c.deck) + ' deck. Card on screen: ' + c.title + (c.sub ? ' (' + c.sub + ')' : '') + (revealed ? ', flipped' : '') + '.' + (state.recall ? ' Timed: their speed is the grade (Nailed within ' + state.fast * PACE[c.deck] + 's).' : '')
              : 'In Note Cards, on the deck list.';
   }
 });

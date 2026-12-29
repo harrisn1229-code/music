@@ -495,13 +495,13 @@
   }
   async function cardsStats() {
     var prog = lsJson("shed-deck:progress:v1");
-    var decks = { modes: "modes", arps: "arps", triads: "triads", sevenths: "sevenths", feel: "feelings", deg: "degrees", int: "intervals", prog: "progs" };
+    var decks = { key: "keys", modes: "modes", arps: "arps", triads: "triads", sevenths: "sevenths", feel: "feelings", deg: "degrees", int: "intervals", prog: "progs" };
     var out = {}, wk = Date.now() - 7 * 864e5, totals = {};
     try {
       var C = await getCards();
       Object.keys(C.cards).forEach(function (k) { var d = decks[k.split("-")[0]]; if (d) totals[d] = (totals[d] || 0) + 1; });
       totals.feelings = (totals.feelings || 0) + 12;
-      totals.degrees = 12; totals.intervals = 24; totals.progs = C.th.PROGRESSIONS ? C.th.PROGRESSIONS.length * 2 : null;
+      totals.keys = 78; totals.degrees = 12; totals.intervals = 24; totals.progs = C.th.PROGRESSIONS ? C.th.PROGRESSIONS.length * 2 : null;
     } catch (e) { totals = null; }
     Object.keys(decks).forEach(function (pre) {
       var d = decks[pre];
@@ -513,9 +513,11 @@
       if (!d || !e || ["nailed", "solid", "rusty"].indexOf(e.s) < 0) return;
       out[d][e.s]++; rated++;
       if (Number(e.t) >= wk) out[d].rated_last_7_days++;
+      if (e.ms > 0) { var tm = out[d]; tm.timed_right = (tm.timed_right || 0) + 1; tm.ms = (tm.ms || 0) + e.ms; }
     });
     Object.keys(out).forEach(function (d) {
       var o = out[d];
+      if (o.ms) { o.average_recall_seconds = Math.round(o.ms / o.timed_right / 100) / 10; delete o.ms; }   // timed cards got right
       if (totals && totals[d] != null) { o.cards = totals[d]; o.new = Math.max(0, totals[d] - o.nailed - o.solid - o.rusty); }
     });
     return { started: rated > 0, cards_rated: rated, decks: out };

@@ -16,7 +16,7 @@ Live at <https://harrisn1229-code.github.io/music/> (GitHub Pages, deployed from
 | Originals | `originals/` | Your own songs: ideas, lyrics, a notes thread, Barline charts filed in Originals, and mix sheets built from the vault (a line in the Library tab) |
 | Scratchpad | `scratchpad/` | A daily brain dump; the assistant sorts it into piles and sends song ideas on to Originals |
 | Barline | `barline/` | Chord charts with a click track; a Theory tab breaks down the progression (key, Roman numerals, what each section does) on the device |
-| Note Cards | `note-cards/` | Flashcards for modes, arpeggios, triads and 7th chords, plus scale degrees, intervals and progressions on the neck |
+| Note Cards | `note-cards/` | Flashcards for keys, modes, arpeggios, triads and 7th chords, plus scale degrees, intervals and progressions on the neck; timed, so how fast you know one is its grade |
 | Library | `library/` | No tile of its own: its shelves (Modes, Chords, Arpeggios, Chains, Drills, My files) are each a line in the Library tab's menu |
 | Bookshelf | `library/books.html`, `library/books/` | Books written from School's classes and the notes, read a chapter at a time; each book is a line in the Library tab's Bookshelf section. Printed as PDFs (a part or the whole book), whose page numbers School shows on every course and lesson |
 | School | `school/` | The curriculum and your progress: classes, lessons, quizzes and tests |
@@ -669,6 +669,21 @@ of hearing a line and then playing it on guitar in one position, another positio
 - Note Cards: shape decks (modes, arpeggios, triads, 7ths, intervals from their start note) in chord tones; scale-degree and
   feelings decks in key degrees; the progressions deck's switch is `shed-deck:v1.progColors`.
 - Circle of Fifths: scale degrees by `--kd-*`; the key's chords (pills, tiles, progression steps) by job with T/PD/D labels.
+
+### Note Cards
+
+- **Timed** (Nate, 2026-12-28: he knows things when he thinks about them and wants to know them at once): a clock on
+  every card, and the speed is the grade. Tap the moment you know; the answer shows, then **Right** or **Missed**.
+  Within the limit is Nailed, up to three times it Solid; past that the card turns itself and is Rusty, as is Missed.
+  The limit is 2, 3 or 5 seconds (Timer, at the top of a card), times the deck's `PACE` (chords, modes and
+  progressions have more to them). The clock stops while a sheet is open or the page is hidden.
+- A rating keeps its time (`ms` beside `s` and `t`, only when timed and right), so a card shows its last time and a
+  deck its average; it syncs, backs up and imports with the rating, and the assistant reads the averages.
+- Leaving a timed run shows its average, grades and slowest cards, with **Again** for those not Nailed.
+- Timed is on until turned off (the switch by Start practice, or Timer). Off is the old way, rating each card
+  yourself; **Next card after 5 to 30s** (`timer`) is the old Auto-next.
+- **Keys** is a deck of its own: which key a signature is, which signature a key has, and its relative, for the 13
+  signatures from six flats to six sharps (`KEY_CARDS`; the staff is drawn as on Circle of Fifths).
 
 ### Progressions (Melody & Harmony)
 

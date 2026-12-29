@@ -15,7 +15,7 @@
    See README.md for what an app's own page needs (home button, shared
    install and offline files). */
 self.MUSIC = {
-  version: "1.82.0",
+  version: "1.83.0",
   // Files more than one app uses. Kept available offline like everything else.
   shared: ["shared/colors.css", "shared/theory.js", "shared/icons.js", "shared/feelings.js", "shared/account.js", "shared/ai.js", "shared/assistant.js", "shared/settings.js", "shared/log.js", "shared/timer.js", "shared/songs.js", "shared/tabbar.js", "shared/cloud-config.js", "shared/cloud.js", "shared/vendor/supabase.js", "shared/vendor/marked.min.js"],
   // The home screen's own tabs along the bottom, besides Home itself (the bar is shared/tabbar.js: Home,
@@ -123,7 +123,7 @@ self.MUSIC = {
       id: "note-cards",
       section: "apps",
       name: "Note Cards",
-      about: "Flashcards for modes, arpeggios, triads and 7th chords",
+      about: "Flashcards for keys, modes, arpeggios and chords, timed for instant recall",
       color: "#4D45E3",
       icon: "icon-192.png",
       sync: { at: "shed-deck:syncedAt", gist: "shed-deck:gistId" },
