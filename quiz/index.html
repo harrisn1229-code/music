@@ -31,6 +31,7 @@ label{display:block;font-weight:600;font-size:.9375rem;margin:0 0 .75rem}
 input{display:block;width:100%;margin-top:.3rem;padding:.7rem .8rem;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--rule);border-radius:.75rem}
 button{font:inherit;font-weight:650;min-height:2.75rem;padding:.5rem 1.1rem;border:0;border-radius:99px;background:var(--btn);color:var(--btn-ink);cursor:pointer}
 button:disabled{opacity:.5}
+.row{display:flex;flex-wrap:wrap;gap:.5rem}
 :focus-visible{outline:2px solid #F5A93B;outline-offset:2px}
 </style>
 </head>
@@ -47,11 +48,22 @@ button:disabled{opacity:.5}
 (function () {
   "use strict";
   var out = document.getElementById("out"), data = null, loading = null;
-  // #day=2026-12-29&answers : a given day's quiz, with its answers. Both parts are optional.
+  /* #day=2026-12-29&set=2&n=10&about=cadences&only=weak&answers : every part is optional.
+     day      whose quiz (today); answers  show them; the rest are pick.js's options. */
   function opts() {
     var h = new URLSearchParams(location.hash.slice(1)), d = h.get("day") || "";
-    return { day: /^\d{4}-\d{2}-\d{2}$/.test(d) ? d : MusicQuiz.localIso(Date.now()), answers: h.has("answers") };
+    return { day: /^\d{4}-\d{2}-\d{2}$/.test(d) ? d : MusicQuiz.localIso(Date.now()), answers: h.has("answers"),
+      set: Math.max(1, parseInt(h.get("set"), 10) || 1), n: parseInt(h.get("n"), 10) || 5, about: (h.get("about") || "").trim(), only: h.get("only") || "" };
   }
+  function go(o) {
+    var h = new URLSearchParams({ day: o.day });
+    if (o.set > 1) h.set("set", o.set);
+    if (o.n !== 5) h.set("n", o.n);
+    if (o.about) h.set("about", o.about);
+    if (o.only) h.set("only", o.only);
+    location.hash = h + (o.answers ? "&answers" : ""); scrollTo(0, 0);
+  }
+  function button(text, act) { var b = el("button", "", text); b.type = "button"; b.addEventListener("click", act); return b; }
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function put() { out.replaceChildren.apply(out, arguments); }
 
@@ -73,9 +85,10 @@ button:disabled{opacity:.5}
 
   var FROM = { "new": "New this week", missed: "Missed on a test", rusty: "Rated Rusty", forgot: "Rated Forgot", review: "Review" };
   function draw() {
-    var o = opts(), r = MusicQuiz.pick(data.curriculum, data.progress, data.log, o.day, 5), parts = [];
-    document.getElementById("title").textContent = "Daily quiz: " + o.day;
-    if (!r.questions.length) parts.push(el("p", "m", "No finished lessons to quiz yet."));
+    var o = opts(), r = MusicQuiz.pick(data.curriculum, data.progress, data.log, o.day, o), parts = [];
+    document.getElementById("title").textContent = "Daily quiz: " + o.day + (r.set > 1 ? " (set " + r.set + ")" : "");
+    if (!r.questions.length) parts.push(el("p", "m", o.about ? "Nothing finished matches \u201c" + o.about + "\u201d." : o.only === "new" ? "No lessons finished this week."
+      : o.only === "weak" ? "Nothing missed or rusty." : "No finished lessons to quiz yet."));
     r.questions.forEach(function (q, i) {
       var c = el("section", "card");
       c.append(el("h3", "", (i + 1) + ". " + [q.course + (q.lesson ? ", lesson " + q.lesson : ""), FROM[q.from]].filter(Boolean).join(" · ")), el("p", "t q", q.q));
@@ -86,10 +99,11 @@ button:disabled{opacity:.5}
       }
       parts.push(c);
     });
-    if (r.questions.length && !o.answers) {
-      var b = el("button", "", "Show answers"); b.type = "button";
-      b.addEventListener("click", function () { location.hash = "day=" + o.day + "&answers"; });
-      parts.push(b);
+    if (r.questions.length) {
+      var row = el("div", "row");
+      if (!o.answers) row.append(button("Show answers", function () { o.answers = true; go(o); }));
+      row.append(button("Another quiz", function () { o.set = r.set + 1; o.answers = false; go(o); }));
+      parts.push(row);
     }
     function list(title, rows) { if (rows.length) { var u = el("ul"); rows.forEach(function (t) { u.append(el("li", "", t)); }); parts.push(el("h2", "", title), u); } }
     list("Finished this week", r.recent.map(function (x) { return x.date + ": " + x.course + ", lesson " + x.lesson + (x.title ? ": " + x.title : ""); }));
@@ -114,8 +128,7 @@ button:disabled{opacity:.5}
         data = { curriculum: got[0], progress: (got[1] && got[1].progress) || {}, savedAt: got[1] && got[1].savedAt, log: got[2] };
         draw();
       } catch (e) {
-        var b = el("button", "", "Try again"); b.type = "button"; b.addEventListener("click", start);
-        put(el("p", "m", (e && e.message) || "Couldn't load."), b);
+        put(el("p", "m", (e && e.message) || "Couldn't load."), button("Try again", start));
       }
       loading = null;
     })();

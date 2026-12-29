@@ -182,11 +182,16 @@ finished in School (2026-12-28). It has no tile and is not in `apps.js`, since i
 signed-in account. Duet's own browser is signed in to Music and opens `quiz/#day=YYYY-MM-DD&answers`;
 without `answers` the page hides them behind a button.
 
+More quizzes can be asked for at any time (Nate, 2026-12-28), in Duet or with the page's own Another quiz
+button: `set=2`, `3`… is a further quiz for the same day that leaves out what the earlier sets asked;
+`about=cadences` keeps to a class, course, lesson or concept; `only=new` or `only=weak`; `n=10` for length.
+All go in the same `#` part and combine.
+
 - **It only reads.** It loads the account's `school` document (and `log`, for the dates lessons were
   finished) and never saves, so a browser that has never run School cannot push stale progress. It does not
   load `shared/settings.js`, so opening it is not logged as practice. Answers given in Duet do not change
   School's ratings or due dates.
-- **`pick.js`** chooses five questions from the date and the progress alone (same day, same quiz): up to two
+- **`pick.js`** chooses the questions (five by default) from the date, those options and the progress alone (same address, same quiz): up to two
   from lessons finished in the last week, up to two weak ones (missed on a test, or rated Rusty or Forgot),
   the rest review. Only finished lessons of enrolled or completed courses; test questions only from tests
   already sat; nothing that needs sound or a picture; quizzes retired as Automatic only if nothing else is left.
