@@ -830,7 +830,30 @@ function daysLessons(c) {
   return out.filter(x => x.n > s.lessons_complete);
 }
 const plannedLessons = () => schedule().rows.flatMap(rowLessons)
-  .concat(Object.values(COURSES).filter(c => os(c.id).days).flatMap(daysLessons));
+  .concat(Object.values(COURSES).filter(c => os(c.id).days).flatMap(daysLessons))
+  .map(x => { const d = setDay(`lesson:${x.c.id}:${x.n}`); return d === undefined ? x : Object.assign({}, x, {due: d}); });
+
+/* 2026-12-28 — DATES SET BY HAND. Nate: "Can I edit due dates easily in the calendar", and "reset my
+   school schedule to have all the things I haven't done start in the schedule again. So there's no
+   overdue." Until now every date here was worked out and none was stored, so nothing could be moved,
+   and work left undone could only go red.
+
+   `P.dates` holds the exceptions, "what:which" -> "YYYY-MM-DD":
+     lesson:01:3 · homework:01:3 · test:01:3    a course's lesson, and the work it sets
+     start:05                                   a course that has not begun
+     quiz:<concept id>                          a quiz not sat yet (reconcileReleases() honours it)
+     ext:<lesson id>                            homework from a teacher
+   Anything with no entry is worked out exactly as before. A retake keeps its date where it always
+   has (`P.misses[k].due`), and so does a quiz that has been sat (`sr_due`): spaced repetition owns
+   those, and moving one is the same as it having come back on another day.
+
+   Only lessons are really placed. Homework and tests follow the NEXT lesson (workDueMap()), so moving
+   a lesson moves the work due before it, unless that work has a date of its own. The Calendar tab is
+   the editor: it calls `SchoolDates` (end of this section) on the bridge copy. */
+const setDay = key => {
+  const v = (P.dates || {})[key];
+  return typeof v === 'string' && /^\d{4}-\d\d-\d\d$/.test(v) ? dayOf(v) : undefined;
+};
 
 /* `schedule().weeks` only counts LANE-paced courses — a course on custom days (daysLessons())
    lives outside the lane entirely (trackLessons() excludes it) and contributes nothing to it.
@@ -933,7 +956,8 @@ function workDueMap() {
        for this feature was "it wont be overdue until lesson 2 starts"; for the final lesson the
        analogue is "until lesson 3 would have started". Lane-paced courses have no pattern to step
        and are untouched — nextDayStep returns undefined and the old next-course boundary stands. */
-    rows.forEach((x, i) => m.set(x.n, i + 1 < rows.length ? rows[i + 1].due - 1
+    // Never before the lesson itself: two lessons moved onto one day would make the first one's work a day late.
+    rows.forEach((x, i) => m.set(x.n, i + 1 < rows.length ? Math.max(x.due, rows[i + 1].due - 1)
       : (() => { const step = nextDayStep(c0, x.due);
                  return step !== undefined ? step - 1
                       : nextStart !== undefined ? nextStart - 1 : x.due; })()));
@@ -956,7 +980,7 @@ const workDueFor = (courseId, n) => { const m = workDueMap()[courseId]; return m
    turn-in still has to be visible somewhere. */
 const hwPlan = () => { const map = workDueMap();
   return plannedLessons().map(x => ({c: x.c, n: x.n, title: x.title,
-    due: (map[x.c.id] && map[x.c.id].get(x.n)) ?? x.due,
+    due: setDay(`homework:${x.c.id}:${x.n}`) ?? (map[x.c.id] && map[x.c.id].get(x.n)) ?? x.due,
     done: turnedIn(x.c.id, x.n)})); };
 const hwDueList  = () => hwPlan().filter(x => !x.done && x.due <= dayOf(TODAY));
 const hwSoonList = () => hwPlan().filter(x => !x.done && x.due >  dayOf(TODAY));
@@ -1028,7 +1052,7 @@ const extHomeworkDue = () => extAll().reduce((n, l) =>
 const datedExtHomework = () => extAll()
   .filter(l => (l.homework || []).length && l.next_date)
   .map(l => ({
-    l, due: dayOf(l.next_date) - 1,
+    l, due: setDay('ext:' + l.id) ?? dayOf(l.next_date) - 1,
     done: (l.homework || []).filter(h => !!P.homework[h.id]).length,
     total: (l.homework || []).length,
   }));
@@ -1283,7 +1307,11 @@ function rateMiss(k, r) {
  *  remain on the timeline but show that its turned in - make like how quizzes are handled."
  *  homeworkItem() draws the done state; the `.done` flag rides straight through from
  *  hwPlan(), which already carries it. */
+/* Homework from a lesson already passed is not in the plan, so it has no date and never drew here; one
+   given a date (by hand, or by starting over from today) does, until it is turned in. */
 const datedHomework = () => hwPlan()
+  .concat(hwLeftBehind().map(x => ({c: x.c, n: x.n, title: x.title, done: false, due: setDay(`homework:${x.c.id}:${x.n}`)}))
+    .filter(x => x.due !== undefined))
   .filter(x => hwTasksOf(lessonOf(x.c.id, x.n)).length > 0);
 
 /* Nate: "when i enroll in a class i want its courses to populate on the timeline so i know
@@ -1341,6 +1369,12 @@ function courseStarts() {
     if (ownLessons.length) cursor = Math.max(cursor, Math.max(...ownLessons.map(x => x.due)) + COURSE_GAP_DAYS);
     for (const id of notStarted) {
       const c = COURSES[id];
+      const own = setDay('start:' + id);                 // a start set by hand; the ones after it follow on
+      if (own !== undefined && own >= dayOf(TODAY)) {
+        out.push({c, due: own});
+        cursor = own + Math.max(1, Math.ceil(c.lessons.length / (PACE[dom(c)] || 1))) * 7 + (COURSE_GAP_DAYS - 1);
+        continue;
+      }
       if (days) {
         cursor = snapToDays(cursor, days);
         out.push({c, due: cursor});
@@ -1399,7 +1433,7 @@ const datedTests = () => {
     .filter(c => !c.standing && os(c.id).status === 'enrolled')
     .flatMap(c => c.lessons
       .filter(u => u.n <= os(c.id).lessons_complete + 1)
-      .map(u => ({c, n: u.n, t: testTaskOf(u), due: map[c.id] && map[c.id].get(u.n)})))
+      .map(u => ({c, n: u.n, t: testTaskOf(u), due: setDay(`test:${c.id}:${u.n}`) ?? (map[c.id] && map[c.id].get(u.n))})))
     .filter(x => x.t && x.due !== undefined && !P.homework[x.t.id]);
 };
 
@@ -1463,9 +1497,10 @@ function reconcileReleases() {
          boot, and re-dated a trailing lesson to yesterday on every open — which dirtied the doc and
          autosaved, republishing the artifact daily from a page nobody had touched. A due date in
          the past for work just handed to you is never the honest answer. */
-      const iso = (day === undefined || dayIso(day) < TODAY) ? TODAY : dayIso(day);
+      const plan = (day === undefined || dayIso(day) < TODAY) ? TODAY : dayIso(day);
       lessonConcepts(c.id, n).forEach(k => {
-        const s = cs(k);
+        const s = cs(k), own = (P.dates || {})['quiz:' + k];
+        const iso = own && own >= TODAY ? own : plan;     // a date set by hand, until it passes
         if (s.status === 'queued') { setC(k, {status:'learning', sr_interval:0, sr_due:iso}); changed = true; }
         /* PATCH-137 (C1) — only a `learning` quiz gets re-dated. Without the status guard a
            `retired` entry written by hand with no rating matched the same test and had a plan date
@@ -1475,6 +1510,16 @@ function reconcileReleases() {
     }
   });
   return changed;
+}
+/* 2026-12-28 — the reconcile that runs by itself (on opening, on a new day) must not SAVE. setC() marks
+   the page dirty, so it did: a device that was a day behind opened, re-dated its unsat quizzes, stamped
+   its old progress as just saved, and sync then took it for the newest copy and put the other device's
+   real progress aside. The dates are worked out again on every open, so nothing is lost by keeping
+   them in memory until something is really changed. */
+function reconcileQuietly() {
+  const was = pending;
+  reconcileReleases();
+  if (LOCAL && !was && pending) { clearTimeout(saveTimer); pending = false; }
 }
 /** `days`, Nate's day-picker: two weekday numbers (dowOf() convention), asked once at a TRUE
  *  first start (the "Start" flow in courseView() gates the picker on `!os(id).started`) and
@@ -1522,6 +1567,10 @@ function enrollCourse(id, days) {
      everything from `lessons_complete`, and is the one the page already trusts on every load; so
      it is now the only path, called from the events too. `releaseLesson` remains for the one thing
      reconcile cannot express: releasing a lesson the counter does not yet consider open. */
+  /* 2026-12-28 — and its lessons are dealt from today and keep those dates. A resumed course used to
+     come back with every lesson dated from the day it was first started, and one on the lane's pace was
+     dealt from the term's first week however long ago that was: both opened overdue. */
+  if (LOCAL && !c.standing) dealFromToday([c]);
   reconcileReleases();
   const k = c.class_id;
   if (k && ks(k).status === 'available') setK(k, {status:'enrolled'});
@@ -1562,6 +1611,8 @@ function resetCourse(id) {
      course happened to be the surface you logged it from, and stopping a course is not a
      claim that the practice never happened. */
   Object.keys(P.assignments).forEach(k => { if (k.startsWith(pre)) delete P.assignments[k]; });
+  Object.keys(P.dates || {}).forEach(k => { if (dateCourse(k) === id) delete P.dates[k]; });
+  invalidateSchedule();
   dirty();
 }
 /* PATCH-082 — un-enrolling a class takes its courses with it, and RESETS them rather than
@@ -1595,6 +1646,7 @@ function snapshotClass(id) {
     assignments: pick(P.assignments, key => ids.includes(String(key).split(':')[0])),
     homework:    pick(P.homework,    key => ids.includes(String(key).split(':')[0])),
     classes:     pick(P.classes,     key => key === id),
+    dates:       pick(P.dates,       key => ids.includes(dateCourse(key))),
     /* PATCH-137 (F5) — misses are deleted by the reset this snapshot precedes, so they must be in
        it or Recall silently restores a course without the retakes it owed. */
     misses:      pick(P.misses,      key => {
@@ -1631,6 +1683,8 @@ function recallUndo(at) {
   Object.entries(u.homework).forEach(([k2, v]) => { P.homework[k2] = v; });
   Object.entries(u.classes).forEach(([k2, v]) => { P.classes[k2] = v; });
   Object.entries(u.misses || {}).forEach(([k2, v]) => { P.misses[k2] = v; });   // PATCH-137 (F5)
+  if (u.dates && Object.keys(u.dates).length) P.dates = Object.assign({}, P.dates, u.dates);
+  invalidateSchedule();
   P.undo = undoAll().filter((_, n) => n !== i);
   dirty();
   toast(`Recalled ${u.class_short} — ${undoSize(u)} entries restored.`);
@@ -1645,6 +1699,130 @@ function completeLesson(id, n) {
   toast(n + 1 <= c.lessons.length ? `Lesson ${n} completed — lesson ${n+1} is open.`
         : c.reps ? `Lesson ${n} completed — that was the last one.`
                  : `Lesson ${n} completed. Course final next.`);
+}
+/* ---------------------------------------------------------------- dates set by hand (see setDay)
+   Everything that writes `P.dates`, and what the Calendar tab calls. */
+function dateCourse(key) {
+  const m = /^(?:lesson|homework|test):([^:]+):\d+$/.exec(key) || /^start:(.+)$/.exec(key);
+  if (m) return m[1];
+  const q = /^quiz:(.+)$/.exec(key), c = q && CONCEPTS[q[1]];
+  return c ? c.course : '';
+}
+const putDate = (key, day) => { (P.dates = P.dates || {})[key] = dayIso(day); invalidateSchedule(); };
+/** The term moved: what was dated by hand moves with it. */
+function shiftDates(by) {
+  if (by) Object.keys(P.dates || {}).forEach(k => { const d = setDay(k); if (d !== undefined && !k.startsWith('ext:')) putDate(k, d + by); });
+  invalidateSchedule();
+}
+/** Lessons already passed that still owe something, oldest first. */
+const leftovers = c => c.lessons
+  .filter(u => u.n <= os(c.id).lessons_complete && !lessonSettled(c, u))
+  .map(u => { const t = testTaskOf(u); return {n: u.n,
+    hw: hwTasksOf(u).length > 0 && !turnedIn(c.id, u.n), test: !!t && !P.homework[t.id],
+    quizzes: lessonConcepts(c.id, u.n).filter(k => cs(k).status !== 'retired' && !quizTaken(cs(k)))}; })
+  .filter(x => x.hw || x.test || x.quizzes.length);
+/* Give every unfinished thing in these courses a date from today on, in the school's own order and at
+   its own pace, and keep it. First what is still owed on lessons already passed, one lesson every other
+   day (every day when there are many); then the lessons to come, on the course's chosen weekdays or at
+   the lane's pace, once that course's debts are cleared. */
+function dealFromToday(courses) {
+  const t = dayOf(TODAY), ids = new Set(courses.map(c => c.id)), after = {};
+  Object.keys(P.dates || {}).forEach(k => { if (ids.has(dateCourse(k))) delete P.dates[k]; });
+  courses.forEach(c => {
+    const owed = leftovers(c), every = owed.length > 4 ? 1 : 2;
+    owed.forEach((x, i) => {
+      const day = t + 1 + i * every;
+      if (x.hw) putDate(`homework:${c.id}:${x.n}`, day);
+      if (x.test) putDate(`test:${c.id}:${x.n}`, day);
+      x.quizzes.forEach(k => putDate('quiz:' + k, day));
+      after[c.id] = day + 1 - t;
+    });
+  });
+  const kept = P.semester_start;
+  P.semester_start = TODAY; invalidateSchedule();
+  const paced = _schedule().rows.flatMap(rowLessons).filter(x => ids.has(x.c.id));
+  if (kept) P.semester_start = kept; else delete P.semester_start;
+  paced.forEach(x => putDate(`lesson:${x.c.id}:${x.n}`, x.due + (after[x.c.id] || 0)));
+  courses.filter(c => os(c.id).days && courseDays(c).length).forEach(c => {
+    const on = new Set(courseDays(c));
+    let day = t + (after[c.id] || 0);
+    c.lessons.filter(u => u.n > os(c.id).lessons_complete).forEach(u => {
+      day = snapToDays(day, on);
+      putDate(`lesson:${c.id}:${u.n}`, day++);
+    });
+  });
+  invalidateSchedule();
+}
+/** What an undo needs: the dates as they stood. Ratings and progress are never touched by a move. */
+function datesNow() {
+  const copy = {dates: JSON.parse(JSON.stringify(P.dates || {})), start: P.semester_start, sr: {}, miss: {}};
+  Object.keys(P.concepts).forEach(k => { if (P.concepts[k].sr_due) copy.sr[k] = P.concepts[k].sr_due; });
+  Object.keys(P.misses || {}).forEach(k => { copy.miss[k] = P.misses[k].due; });
+  return copy;
+}
+/** Start over: nothing is overdue, everything unfinished is ahead of you. Nothing done is undone. */
+function startOver() {
+  const t = dayOf(TODAY), per = Math.max(1, CFG.daily_drip || 3);
+  Object.keys(P.dates || {}).forEach(k => { if (k.startsWith('start:')) delete P.dates[k]; });
+  dealFromToday(Object.values(COURSES).filter(c => !c.standing && os(c.id).status === 'enrolled'));
+  P.semester_start = dayIso(t - dowOf(t));               // week 1 is this week, Sunday on
+  invalidateSchedule();
+  reconcileReleases();
+  // Reviews that piled up come back a few a day, the shakiest first.
+  const shaky = {forgot: 0, rusty: 1};
+  Object.keys(P.concepts).filter(k => CONCEPTS[k] && !coursePaused(k) && cs(k).status !== 'retired' && cs(k).sr_due && cs(k).sr_due < TODAY)
+    .sort((a, b) => (shaky[cs(a).sr_last_rating] ?? 2) - (shaky[cs(b).sr_last_rating] ?? 2) || cs(a).sr_due.localeCompare(cs(b).sr_due))
+    .forEach((k, i) => setC(k, {sr_due: dayIso(t + Math.floor(i / per))}));
+  missAll().filter(k => (missOf(k).due || '') < TODAY).sort()
+    .forEach((k, i) => { P.misses[k] = Object.assign({}, P.misses[k], {due: dayIso(t + Math.floor(i / 2))}); });
+  datedExtHomework().filter(x => x.due < t && x.done < x.total).forEach((x, i) => putDate('ext:' + x.l.id, t + 1 + i));
+}
+/** Move one thing. `following`: a lesson takes the rest of its course along by the same number of days. */
+function moveDate(key, to, following) {
+  const day = dayOf(to), m = /^(\w+):(.+)$/.exec(key), kind = m && m[1], which = m && m[2];
+  if (!m || !/^\d{4}-\d\d-\d\d$/.test(to)) return false;
+  if (kind === 'miss') { if (!P.misses[which]) return false; P.misses[which] = Object.assign({}, P.misses[which], {due: to}); }
+  else if (kind === 'quiz') {
+    if (!CONCEPTS[which]) return false;
+    if (!quizTaken(cs(which))) putDate(key, day);
+    setC(which, {sr_due: to});
+  }
+  else if (kind === 'lesson' && following) {
+    const [cid, n] = which.split(':'), rest = plannedLessons().filter(x => x.c.id === cid && x.n >= +n), me = rest.find(x => x.n === +n);
+    if (!me) return false;
+    const by = day - me.due;
+    Object.keys(P.dates || {}).forEach(k => {
+      const w = /^(?:homework|test):([^:]+):(\d+)$/.exec(k);
+      if (w && w[1] === cid && +w[2] >= +n) putDate(k, setDay(k) + by);
+    });
+    rest.forEach(x => putDate(`lesson:${cid}:${x.n}`, x.due + by));
+  }
+  else if (/^(lesson|homework|test|start|ext)$/.test(kind)) putDate(key, day);
+  else return false;
+  return true;
+}
+if (LOCAL && !LIBMODE) {
+  const keep = () => { invalidateSchedule(); reconcileReleases(); pending = true; saveLocal(); syncSoon(500); render(); };
+  window.SchoolDates = {
+    /* Resolves once this copy holds the account's latest progress, so a change is never made on top of
+       an old one. Bringing in newer progress reloads the page: that copy never resolves. */
+    settled: async () => {
+      if (CLOUD) {
+        await CLOUD.ready;
+        if (who()) { for (let i = 0; syncState.busy && i < 100; i++) await new Promise(r => setTimeout(r, 100)); await syncNow(false); }
+      }
+      if (adopting) await new Promise(() => {});
+    },
+    now: datesNow,
+    move: (key, to, following) => { const ok = moveDate(key, to, following); if (ok) keep(); return ok; },
+    startOver: () => { startOver(); SLOG('event', 'dates', 'Started the schedule over from today'); keep(); },
+    restore: was => {
+      P.dates = was.dates; if (was.start) P.semester_start = was.start; else delete P.semester_start;
+      Object.keys(was.sr).forEach(k => { if (P.concepts[k] && P.concepts[k].sr_due) P.concepts[k] = Object.assign({}, P.concepts[k], {sr_due: was.sr[k]}); });
+      Object.keys(was.miss).forEach(k => { if (P.misses[k]) P.misses[k] = Object.assign({}, P.misses[k], {due: was.miss[k]}); });
+      keep();
+    }
+  };
 }
 /* PATCH-114 — Nate: "if a pop quiz is nailed, retire it from the pop quiz pipeline."
    `automatic` is now terminal. It used to graduate a quiz to `maintenance` and grow the interval,
@@ -2825,7 +3003,7 @@ function timelineBlock() {
 
   /* Overdue collects everything whose day has passed, capped so a bad month cannot bury the
      fortnight underneath it — the counts still say how far behind you actually are. */
-  const CAP = 6;
+  const CAP = BRIDGE ? 1e4 : 6;           // the Calendar reads (and can move) every one of them
   /* PATCH-123 emptied lateQ for the same reason it emptied the day rows. PATCH-149 refills it from
      the same first-sitting set: a never-taken quiz whose day has passed is owed work, and dropping
      it here while drawing it one row down would make it vanish off the schedule the moment it went
@@ -2979,7 +3157,7 @@ function timelineBlock() {
     // why they were withheld from Overdue above: done work belongs on its day, not in a debt list.
     const dx = extHw.filter(x => x.due === d && !(x.due < t0 && x.done < x.total));
     const dxl = extLes.filter(x => x.due === d);
-    const shown = dq.slice(0, 5), more = dq.length - shown.length;
+    const shown = dq.slice(0, BRIDGE ? 1e4 : 5), more = dq.length - shown.length;
     const empty = !dl.length && !dq.length && !dt.length && !dh.length && !ds.length
                   && !dm.length && !dx.length && !dxl.length && !laneActive;
     /* data-date is for READERS OF THE DOM, not for the screen — /school sync reconciles the
@@ -7143,7 +7321,9 @@ function syncSoon(ms) {
   syncTimer = setTimeout(() => syncNow(false), ms === undefined ? 4000 : ms);
 }
 /** Replace this device's progress with `prog` and start again from it. */
+let adopting = false;
 function adoptProgress(prog, at) {
+  adopting = true;
   lsSet(LS_KEY, JSON.stringify(prog)); lsSet(LS_AT, at);
   pending = false;
   try { sessionStorage.setItem(ROUTE_KEY, route); } catch (e) {}
@@ -7989,7 +8169,7 @@ app.addEventListener('click', e => {
   }
   if (d.editstart) { editStart = true; return render(); }
   if (d.startdone) { editStart = false; return render(); }
-  if (d.startreset) { delete P.semester_start; dirty(); return render(); }
+  if (d.startreset) { const was = semStart(); delete P.semester_start; shiftDates(semStart() - was); dirty(); return render(); }
   if (d.daypickCancel) { pickingDays = null; pickedDays = []; return render(); }
   if (d.daypickStart) {
     // Unreachable for a read-only viewer today — d.courseToggle's own readonly gate (below)
@@ -8266,7 +8446,9 @@ app.addEventListener('change', e => {
   if (e.target.dataset.startdate !== undefined) {
     if (readonly) return;
     const v = e.target.value;
+    const was = semStart();
     if (v) P.semester_start = v; else delete P.semester_start;
+    shiftDates(semStart() - was);
     dirty(); return render();
   }
   if (e.target.dataset.day !== undefined) {
@@ -8352,7 +8534,7 @@ app.addEventListener('input', e => {
    without waiting for a date rollover. The reconcile still runs and still feeds the first render;
    its writes are derived and are recomputed next boot, so leaving them unsaved loses nothing and
    they ride along with the next real edit. */
-reconcileReleases();
+reconcileQuietly();
 if (practiceMoved) dirty();   // School's progress, saved without the practice history it handed to Library
 render();
 const s = sessionStorage.getItem('hms.scroll');
@@ -8414,7 +8596,7 @@ document.addEventListener('visibilitychange', () => {
 
      This does NOT rescue a tab already open on an older bundle — that one runs the old code and
      has to be closed. It stops every bundle from here on from being able to do this. */
-  reconcileReleases();
+  reconcileQuietly();
   render();
 });
 

@@ -10,8 +10,8 @@ Live at <https://harrisn1229-code.github.io/music/> (GitHub Pages, deployed from
 | Tool | Folder | What it does |
 | --- | --- | --- |
 | Calendar (Activity) | `calendar/` | The Practice Log: time spent in each tool and what was done, recorded on its own (no timers to start), in the home screen's Calendar tab. `log/` only forwards old links there |
-| Calendar (Timeline) | `calendar/` | School's term ahead, a day at a time to the end of the term, in the Calendar tab's Timeline view (School's Overview no longer draws it) |
-| Plan | `calendar/plan.js`, `calendar/focus.js` | The week's practice as a checklist (Guitar, Production, School, Bass, Piano by day), ticked off by the Practice Log, in the Calendar's Schedule view; type what you're working on and it suggests drills, lessons and more from School and Library |
+| Calendar (Schedule) | `calendar/` | School, practice and your own events on one calendar: list, day, 3 days, week or month; tap or drag to change a date or time |
+| Plan | `calendar/plan.js`, `calendar/focus.js` | The week's practice as a checklist (Guitar, Production, School, Bass, Piano by day), ticked off by the Practice Log, on the Calendar's Schedule; type what you're working on and it suggests drills, lessons and more from School and Library |
 | Timer | `timer/` | Pomodoro, timer and stopwatch for time outside the other tools (production sessions), and time added by hand; logs to the Practice Log by activity. No tile: opened from the Calendar tab |
 | Originals | `originals/` | Your own songs: ideas, lyrics, a notes thread, Barline charts filed in Originals, and mix sheets built from the vault (a line in the Library tab) |
 | Scratchpad | `scratchpad/` | A daily brain dump; the assistant sorts it into piles and sends song ideas on to Originals |
@@ -39,7 +39,7 @@ older GitHub sync on devices that have not signed in yet.
 
 ```
 index.html             Home screen: one app icon per tool, in the sections of apps.js, and its Calendar and Library tabs (Library is a plain menu, one line per shelf)
-calendar/              The home screen's Calendar tab (app.js, app.css), loaded into index.html
+calendar/              The home screen's Calendar tab (app.js, views.js, plan.js, focus.js, events.js, app.css), loaded into index.html
 apps.js                The list of tools (read by the home screen and by sw.js)
 sw.js                  Service worker: keeps every file available offline
 manifest.webmanifest   Name, icon and shortcuts for the installed app
@@ -171,7 +171,7 @@ alone, and the home screen starts School's worker in the background so School is
 offline use as well. School does not need `version` raised when only `school/` changes.
 
 School's Overview no longer shows its calendar or its Schedule timeline: both are the home
-screen's Calendar tab now (Schedule and Timeline). In the app School draws those two sections only
+screen's Calendar tab now. In the app School draws those two sections only
 in its bridge copy, the out-of-sight one the Calendar tab opens to read the term and the schedule
 from (`overview()` in `app.js`); the old single-file artifact page still shows them. School's
 Overview is the week band and Today.
@@ -202,12 +202,12 @@ All go in the same `#` part and combine.
 ## Agenda
 
 `agenda/` is the Calendar for Claude Duet, so it can send reminders (Nate, 2026-12-28): one day as plain
-text, with the practice blocks and how much of each is done, what School has due, what is overdue or
+text, with the practice blocks and how much of each is done, your own events, what School has due, what is overdue or
 still open, tomorrow, the next 7 days, and the week by kind. Like Daily quiz it has no tile, is not in
 `apps.js`, and uses the same sign-in in Duet's browser. `agenda/#day=YYYY-MM-DD` is another day.
 
 - **It works nothing out itself.** Practice is `MusicPlan.week` (`calendar/plan.js`) on the account's `plan`
-  and `log`; School is `MusicCalendar.readSchool` (`calendar/app.js`), the Calendar's own reading.
+  and `log`; your own events and times are `MusicEvents.on` (`calendar/events.js`) on `calendar`; School is `MusicCalendar.readSchool` (`calendar/app.js`), the Calendar's own reading.
 - **It never writes.** Opening School normally saves to the account as it starts, and from a browser that
   is hours behind that would set newer progress from the phone aside. So School is opened as a peek copy,
   `school/index.html?bridge=1&peek=1`: School's `boot.js` gives it the account's progress in memory only
@@ -221,27 +221,37 @@ still open, tomorrow, the next 7 days, and the week by kind. Like Daily quiz it 
 
 ## Calendar
 
-The home screen's second tab (`calendar/app.js`, `calendar/app.css`; listed under `tabs` in
-`apps.js` so they are kept offline). Three views, picked under the heading: Schedule, Timeline or
-Activity (remembered in `calendar:prefs`, and in the address: `#calendar`, `#timeline` or
-`#activity`; `#calendar=YYYY-MM-DD` opens Schedule on that day). Schedule and Activity are a month at a time, Sunday first. Times are written short
-everywhere in the tab: minutes under an hour, then hours to one decimal (45m, 1.5h).
+The home screen's second tab (listed under `tabs` in `apps.js` so it is kept offline). Two sides, switched
+under the heading and remembered in `calendar:prefs`: **Schedule** and **Activity** (`#calendar`, `#activity`;
+`#calendar=YYYY-MM-DD` opens that week, `#timeline` the list). Times are written short everywhere in the tab:
+minutes under an hour, then hours to one decimal (45m, 1.5h).
 
-**Schedule** is School's: the School term tinted, its
-school weeks numbered down the side and the current week in bold, today filled in. Days carry a dot
-for each thing School has on them (colour = theory, instrument, production or teacher; a ring = a
-lesson finished that day). Tapping a day lists them under the month, and each opens in School
-(`school/#course:25`, `#homework:01:4`, `#drill`). Today also has School's Overdue, folded to one line.
-Instrument lessons that stay open for the week show under "Still open" until they close.
+| File | |
+|---|---|
+| `calendar/app.js` | the tab: reads School, gathers everything into events, taps, the sheet, drag, undo, Activity |
+| `calendar/views.js` | lays events out: list, day, 3 days, week, month; knows nothing about where they come from |
+| `calendar/plan.js`, `focus.js` | the practice week (see Plan) |
+| `calendar/events.js` | your own events and readings, and times given to School's items |
 
-**Timeline** is School's term ahead, the Schedule timeline School's Overview used to draw: from
-today (or the term's first day, if that is more than a fortnight out) to the end of the term, or
-to whatever School has furthest out. The heading is the school week ("Week 3 of 12"). A card per
-week (school weeks, numbered; outside the term, Sunday to Saturday), a row per day with what School
-has on it, each opening in School. Instrument lessons that stay open for days are a bar down the
-side from the day they open to the day they close (up to three side by side, lowest free lane
-first). Overdue folds at the top, Completed (lessons finished, newest first) at the end. It is
-drawn from the same read of School as Schedule (`calendar:school`), so it costs nothing more.
+**Schedule** looks and works like Google Calendar (Nate, 2026-12-28; the old Timeline tab is its List view).
+The menu beside the switch picks **List, Day, 3 days, Week or Month**; until one is picked a phone opens on
+List and a computer on Week. Together on it: School's items in solid subject colours, practice blocks tinted
+with an edge, your own events and readings. What has no time sits in the row above the hours; a lesson open
+for several days is a bar across them. School weeks are numbered at the side of the month and in the list.
+Practice missed in weeks gone by is left out (Activity has it).
+
+- **Tap** something for its sheet: open it, tick it, change its date, time and length. On a phone a tap in
+  Month opens the day. **+**, or a tap on an empty hour, adds an Event, a **Read** (tied to a Bookshelf book,
+  which it opens) or a practice block. Events can repeat; each day is ticked, skipped or moved by itself.
+- **Drag** to another day, onto the hours (sets a time, by the quarter hour) or back to the row above them
+  (takes it off). A finger holds first. Swiping sideways goes to the next days.
+- **Lessons:** Move later lessons too shifts the rest of the course by as many days. Moving one onto or past
+  the next takes the rest along by itself, so lessons never end up out of order.
+- **Overdue** is one line at the top: tap the count for the list, or **Start over from today** to give
+  everything unfinished a new date (see School's dates).
+- Every change shows a line with **Undo**.
+- Your own events and times are saved under `calendar:events:v1`, and in the account as `calendar`, merged
+  item by item. A practice block's time is in the plan (`at`), for one week or every week.
 
 **Activity** is the Practice Log (once a page of its own; `log/` now only forwards to
 `../#activity`, and `log/#day=YYYY-MM-DD` to `../#activity=YYYY-MM-DD`). Each day of the month is
@@ -271,19 +281,34 @@ School works out its own schedule, so the Calendar asks School instead of doing 
 it opens `school/index.html?bridge=1#overview` out of sight (School's bridge mode: no history, no
 change to the page School reopens on, never counted by the Practice Log) and reads what the Overview
 draws, the same contract School's Google Calendar sync relies on: Schedule rows
-`.tl > .tl-d[data-date]` and their chips (kind from the chip's data attributes, `open through` from a
+`.tl > .tl-d[data-date]` and their chips (kind and key from the chip's data attributes, `open through` from a
 lane's title), the Overdue band `.tl > .tl-late`, Completed lessons `.tl-done .tl-drow`, and the term
-from the month grids `.cal .cmo` (in-term days are `.in`), which School draws only in that bridge copy. The result is kept under `calendar:school`
-and read again when `school:progress` changes, on a new day, after 3 hours, or with Try again. Signed
-in, School may pull newer progress after it first draws, so the frame is read again on each redraw
-for 8 seconds.
+from the month grids `.cal .cmo` (in-term days are `.in`), which School draws only in that bridge copy. The
+result is kept under `calendar:school` and read again when `school:progress` changes, on a new day or after
+3 hours. The copy stays open while the tab is up and is read again each time it redraws.
+
+### School's dates
+
+School places lessons by itself and dates homework, quizzes and tests from them (due the day before the next
+lesson). `P.dates` in School's progress holds the exceptions (`lesson:01:3`, `homework:…`, `test:…`, `start:05`,
+`quiz:…`, `ext:…` → a day); `setDay` in School's `app.js` describes them. The Calendar changes them through
+`SchoolDates` on its bridge copy:
+
+- `move(key, day, following)`; `restore(now())` undoes it.
+- `startOver()`: nothing overdue, everything unfinished ahead. What is still owed on lessons already passed comes
+  first, a lesson every other day; then the lessons to come, on the course's weekdays or at the usual pace;
+  piled-up reviews come back three a day, the shakiest first. The term restarts this week. No rating, tick or
+  result changes. Starting or resuming a course deals its lessons from today the same way.
+- `settled()` is awaited first, so a change is made on the account's latest progress.
+
+School no longer saves when it only re-dates quizzes on opening (`reconcileQuietly`). It used to, which let a
+device that was behind overwrite newer progress from another one.
 
 ### Plan
 
 The week's practice, as a checklist the Practice Log ticks off on its own (`calendar/plan.js`,
-`MusicPlan`). Drawn in the Schedule view: the picked day's blocks above School's items (a ring that
-fills, a tick when done, Missed for a day gone by), the week's totals by kind under the day, and a
-tick under each day of the month whose blocks were all done. The week's totals are same-length
+`MusicPlan`). Drawn on the Schedule with everything else (struck through when done, outlined when missed
+this week), with the week's totals by kind under it. The week's totals are same-length
 bars filling toward each kind's target, with done/target beside them (`1.5/6h`).
 
 - **Edit plan** opens on the week being looked at (Week), Monday to Sunday with dates and arrows to
@@ -294,7 +319,8 @@ bars filling toward each kind's target, with done/target beside them (`1.5/6h`).
   (Guitar, Production, School, Bass, Piano) and a length. It starts as 17 hours, Guitar and
   Production 6 each. Weeks run Monday to Sunday, so the weekend can catch up.
 - **This week only:** tap a block to open the Timer on its activity (School opens School), tick it
-  by hand, skip it, or move it to another day; + beside Practice adds a block to that day. Reset
+  by hand, skip it, give it a time or move it (to another week too); + adds a block. A time and length can
+  be for this week or for every week. Reset
   week (shown once a week has changes) puts the default back, keeping hand ticks.
 - **What fills a block:** the Timer's blocks by activity (Production, Mixing and Songwriting are
   Production); School and Ear Training count as School; Originals, Scratchpad, Barline and Multitrack as Production;

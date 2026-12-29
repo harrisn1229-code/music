@@ -22,6 +22,7 @@
 <script src="../shared/cloud-config.js"></script>
 <script src="../shared/cloud.js"></script>
 <script src="../calendar/plan.js"></script>
+<script src="../calendar/events.js"></script>
 <script src="../calendar/app.js"></script>
 <script src="../quiz/page.js"></script>
 <script src="agenda.js"></script>
@@ -57,23 +58,24 @@
   }
 
   function draw(docs) {
-    var h = pg.hash(), a = MusicAgenda.build({ day: pg.day(h), zone: pg.zone(h), plan: docs.plan, log: docs.log, school: school }), parts = [];
+    var h = pg.hash(), a = MusicAgenda.build({ day: pg.day(h), zone: pg.zone(h), plan: docs.plan, log: docs.log, own: docs.calendar, school: school }), parts = [];
     pg.title(a.heading);
     parts.push(el("p", "", a.left ? a.left + " left today" : "Nothing left today"));
     pg.list(parts, "Practice today", a.practice.length ? a.practice : ["Rest day"]);
+    pg.list(parts, "On the calendar today", a.own);
     pg.list(parts, "School today", a.school);
     pg.list(parts, "Overdue in School", a.overdue);
     pg.list(parts, "Still open in School", a.open);
     if (a.more) parts.push(el("p", "m", "+" + a.more + " more in School"));
     if (!school) parts.push(el("p", "m", "Couldn't read School's schedule."));
     pg.list(parts, "Tomorrow", a.tomorrow);
-    pg.list(parts, "Next 7 days in School", a.ahead);
+    pg.list(parts, "Next 7 days", a.ahead);
     pg.list(parts, "This week so far", a.week);
     pg.list(parts, "Missed this week", a.missed);
     pg.put(parts);
   }
   pg.start({
-    docs: ["school", "plan", "log"], again: true,     // another day: School is asked again
+    docs: ["school", "plan", "log", "calendar"], again: true,     // another day: School is asked again
     prepare: async function (docs) { school = await readSchool(docs.school, pg.day(pg.hash())); },
     draw: draw
   });
