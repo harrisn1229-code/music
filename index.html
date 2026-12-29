@@ -436,9 +436,9 @@ dialog h2{margin:0 0 .75rem;font:800 1.75rem/1 var(--display)}
      (shared/tabbar.js); School is its own page, which shows the same bar. The address carries
      #calendar (or #activity, for the Calendar's other side) while Calendar is showing, and
      #library while Library is (replaced, not pushed: switching tabs is not a step back can undo),
-     so a reload or a link to ../#calendar, ../#timeline (Calendar's list), ../#activity, ../#activity=2026-11-21 or ../#library opens
+     so a reload or a link to ../#calendar, ../#timeline (Calendar's agenda), ../#activity, ../#activity=2026-11-21 or ../#library opens
      on it (../#tab=calendar, School's Calendar tab, opens it in whichever view was used last).
-     Tapping the tab you are on goes back to the top. Calendar draws itself and keeps the address in
+     Tapping the tab you are on goes back to the top (Calendar: to today). Calendar draws itself and keeps the address in
      step with its view (calendar/app.js). An app opened from a tile and left by its Home button (a
      plain link to ../) comes back to the tab its tile was on: the tile notes it for that one return. */
   const TABS = ["home", "calendar", "library"];
@@ -449,7 +449,7 @@ dialog h2{margin:0 0 .75rem;font:800 1.75rem/1 var(--display)}
   if (cal) cal.mount($("cal"));
   function showTab(id) {
     if (TABS.indexOf(id) < 0) id = "home";
-    if (id === tab) { window.scrollTo({ top: 0, behavior: "smooth" }); return; }
+    if (id === tab) { if (id === "calendar" && cal && cal.top) cal.top(); else window.scrollTo({ top: 0, behavior: "smooth" }); return; }
     tabScroll[tab] = window.scrollY;
     tab = id;
     TABS.forEach((t) => { $("view-" + t).hidden = t !== id; });

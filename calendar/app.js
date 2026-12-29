@@ -73,14 +73,17 @@
   function appColor(id) { return (APPS[id] && APPS[id].color) || "#8A90A0"; }
 
   /* ---------- state ---------- */
-  var VIEWS = [["list", "List"], ["day", "Day"], ["3day", "3 days"], ["week", "Week"], ["month", "Month"]], VIEW = {};
-  VIEWS.forEach(function (v) { VIEW[v[0]] = v[1]; });
-  var SPAN = { day: 1, "3day": 3, week: 7 };
+  // The view menu, in its groups. A month scrolls on into the next at three densities; List is one month
+  // over the day picked; Year (above them all) and a tapped day are reached from there.
+  var VIEWS = [[["compact", "Compact"], ["stacked", "Stacked"], ["details", "Details"]], [["list", "List"], ["agenda", "Agenda"]], [["day", "Day"], ["3day", "3 days"], ["week", "Week"]]], VIEW = { year: "Year" };
+  VIEWS.forEach(function (g) { g.forEach(function (v) { VIEW[v[0]] = v[1]; }); });
+  var SPAN = { day: 1, "3day": 3, week: 7 }, MONTH = { compact: 1, stacked: 1, details: 1 };
+  function monthly(v) { return !!MONTH[v] || v === "list"; }
   var S = {
     root: null, shown: false,
     month: monthOf(today()), sel: today(),
     mode: "schedule", scope: "week", range: null, picking: null,   // Activity: what to add up
-    view: innerWidth < 700 ? "list" : "week", ahead: 28, allOpen: false, scroll: null,         // Schedule: which view, how far the list goes
+    view: innerWidth < 700 ? "list" : "details", back: "", built: "", ahead: 28, allOpen: false, scroll: null,         // Schedule: which view, how far the list goes
     open: {}, confirm: null, days: 10,                              // Activity: sessions opened, delete asked, days listed
     snap: null, loading: false, failed: false,
     logSyncAt: 0, openedDay: today()
@@ -88,8 +91,10 @@
   (function () {
     var p = lsJson(PREFS) || {};
     S.mode = p.mode === "activity" ? "activity" : "schedule";
-    if (VIEW[p.view]) S.view = p.view;
-    else if (p.mode === "timeline") S.view = "list";             // the Timeline tab became the List view
+    if (p.mode === "timeline") S.view = "agenda";                // the Timeline tab became the Agenda view
+    else if (p.view === "month") S.view = "details";
+    else if (VIEW[p.view] && p.view !== "year") S.view = p.view;
+    S.keep = S.view; S.back = monthly(S.view) ? S.view : innerWidth < 700 ? "list" : "details";
     if (/^(day|week|month|all)$/.test(p.scope)) S.scope = p.scope;
   })();
   (function () { var s = lsJson(SNAP); if (s && s.v === V) S.snap = s; })();
@@ -345,39 +350,80 @@
     prev: '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="m12 4.5-5.5 5.5 5.5 5.5"/></svg>',
     next: '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="m8 4.5 5.5 5.5L8 15.5"/></svg>',
     close: '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"/></svg>',
-    plus: '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4.5v11M4.5 10h11"/></svg>'
+    plus: '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 4.5v11M4.5 10h11"/></svg>',
+    find: '<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.8" cy="8.8" r="5.200"/><path d="m12.800 12.800 4 4"/></svg>',
+    late: '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3 2.800 16.200h14.400z"/><path d="M10 8v3.600M10 13.900v.01"/></svg>',
+    plan: '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="m3 5.500 1.300 1.300L6.600 4.300M3 13.200l1.300 1.300 2.300-2.500M9.500 5.800H17M9.500 13.500H17"/></svg>',
+    check: '<svg class="ck" viewBox="0 0 20 20" aria-hidden="true"><path d="m4.500 10.500 3.600 3.600 7.400-8.200"/></svg>'
   };
+  // The view menu's drawings: what a week looks like in each.
+  var VI = {
+    compact: '<path d="M3 6.500h14M3 13.500h14"/><path d="M5.500 10h.01M10 10h.01M14.500 10h.01" stroke-width="2.400"/>',
+    stacked: '<path d="M3 4.500h14M3 15.500h14"/><path d="M4 8.500h7M9 11.700h7" stroke-width="2.200"/>',
+    details: '<path d="M3 4h14M3 16h14"/><rect x="4" y="7" width="12" height="6" rx="1.500"/><path d="M6.500 10h5"/>',
+    list: '<rect x="3.500" y="3" width="13" height="7" rx="1.500"/><path d="M3.500 13.500h.01M6.500 13.500h10M3.500 17h.01M6.500 17h10"/>',
+    agenda: '<path d="M3.500 5h.01M3.500 10h.01M3.500 15h.01" stroke-width="2.400"/><path d="M7 5h10M7 10h10M7 15h10"/>',
+    day: '<rect x="5" y="3.500" width="10" height="13" rx="1.500"/><path d="M5 8h10"/>',
+    "3day": '<rect x="3" y="3.500" width="14" height="13" rx="1.500"/><path d="M7.700 3.500v13M12.300 3.500v13"/>',
+    week: '<rect x="2.500" y="3.500" width="15" height="13" rx="1.500"/><path d="M2.500 7.500h15M6.200 7.500v9M10 7.500v9M13.800 7.500v9"/>'
+  };
+  function vi(v) { return '<svg viewBox="0 0 20 20" aria-hidden="true">' + VI[v] + "</svg>"; }
 
   var MODES = [["schedule", "Schedule"], ["activity", "Activity"]];
-  // The first day a view shows: the week's Sunday, the day itself, or three from it.
+  // The first day the hours show: the week's Sunday, the day itself, or three from it.
   function viewFrom() { return S.view === "week" ? weekOf(S.sel) : S.sel; }
   function title() {
-    var t = today(), yr = parse(t).getFullYear();
     if (S.mode === "schedule" && SPAN[S.view]) {
       var a = viewFrom();
       if (S.view === "day") return parse(a).toLocaleDateString([], { weekday: "short", month: "short", day: "numeric" });
       var b = parse(add(a, SPAN[S.view] - 1)), x = parse(a);
       return MON[x.getMonth()] + " " + x.getDate() + " – " + (x.getMonth() === b.getMonth() ? "" : MON[b.getMonth()] + " ") + b.getDate();
     }
-    var m = S.mode === "schedule" && S.view === "list" ? parse(S.sel) : S.month;
-    return MONTHS[m.getMonth()] + (m.getFullYear() !== yr ? " <span>" + m.getFullYear() + "</span>" : "");
+    var m = S.month;
+    return MONTHS[m.getMonth()] + (S.mode === "activity" && m.getFullYear() !== parse(today()).getFullYear() ? " <span>" + m.getFullYear() + "</span>" : "");
   }
-  function head() {
-    var t = today(), act = S.mode === "activity", what = act || S.view === "month" ? "month" : S.view === "day" ? "day" : S.view === "3day" ? "3 days" : "week";
-    var here = act || S.view === "month" ? S.sel === t && S.month.getTime() === monthOf(t).getTime() : S.view === "list" || S.view === "day" || S.view === "3day" ? S.sel === t : weekOf(S.sel) === weekOf(t);
-    return '<div class="cal-top"><h2 class="cal-m">' + title() + "</h2>" +
-        (here ? "" : '<button class="cal-pill" type="button" data-go="today">Today</button>') +
-        '<div class="cal-arrows"><button class="cal-arr" type="button" data-go="prev" aria-label="Previous ' + what + '">' + ICON.prev + "</button>" +
-        '<button class="cal-arr" type="button" data-go="next" aria-label="Next ' + what + '">' + ICON.next + "</button></div></div>" +
-      '<div class="cal-opts"><div class="cal-seg" role="group" aria-label="Show">' + MODES.map(function (x) {
-        return '<button type="button" data-go="mode" data-mode="' + x[0] + '" aria-pressed="' + (S.mode === x[0]) + '">' + x[1] + "</button>";
-      }).join("") + "</div>" +
-      (act ? '<a class="cal-arr cal-add" href="timer/#add&amp;back=calendar" aria-label="Add time">' + ICON.plus + "</a>"
-        : '<div class="cal-view"><button class="cal-pill" type="button" data-go="views" aria-haspopup="menu" aria-expanded="' + !!S.menu + '">' + VIEW[S.view] + '<svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5.500 8 4.500 4.500L14.500 8"/></svg></button>' +
-          (S.menu ? '<div class="cal-menu" role="menu">' + VIEWS.map(function (v) {
-            return '<button type="button" role="menuitemradio" aria-checked="' + (S.view === v[0]) + '" data-go="view" data-view="' + v[0] + '">' + v[1] + "</button>";
-          }).join("") + "</div>" : "") + "</div>") +
-      "</div>";
+  /* The tab's frame stays put and only the calendar in it scrolls: a bar (up a level at the left; view,
+     search and + at the right), the title with Schedule | Activity, the weekday letters, the calendar,
+     and Today, overdue and practice over its foot. Each part is redrawn only when it changed, so a
+     running timer's pill (shared/timer.js puts it by the assistant button) is left where it is. */
+  var P = null;
+  function frame() {
+    if (P) return;
+    var ai = document.getElementById("ai-btn");
+    S.root.innerHTML = '<div class="cal-bar"><div class="cb-l"></div><button type="button" class="cb-ai" data-assistant aria-label="Assistant">' + (ai ? ai.innerHTML : "") + '</button><div class="cb-r"></div></div>' +
+      '<div class="cal-tt"></div><div class="cal-wk" aria-hidden="true">' + ["S", "M", "T", "W", "T", "F", "S"].map(function (d) { return "<span>" + d + "</span>"; }).join("") + "</div>" +
+      '<div class="cal-note" role="status"></div><div class="cal-body"></div><div class="cal-dock"></div>';
+    var q = function (c) { return S.root.querySelector(c); };
+    P = { l: q(".cb-l"), r: q(".cb-r"), t: q(".cal-tt"), dow: q(".cal-wk"), note: q(".cal-note"), body: q(".cal-body"), dock: q(".cal-dock") };
+    var tick = 0;
+    P.body.addEventListener("scroll", function () {
+      if (!S.shown || S.mode === "activity" || !MONTH[S.view] || tick) return;
+      tick = requestAnimationFrame(function () { tick = 0; scrolled(); });
+    }, { passive: true });
+  }
+  function put(el, h) { if (el._h !== h) { el._h = h; el.innerHTML = h; } }
+  function heads() {
+    var act = S.mode === "activity", v = S.view, y = S.month.getFullYear(), m = MONTHS[S.month.getMonth()], late = act ? 0 : overdue().length;
+    var step = act || v === "list" ? "month" : v === "day" ? "day" : v === "3day" ? "3 days" : "week";
+    var arrows = '<div class="cal-arrows' + (act ? "" : " by-mouse") + '"><button class="cb-b" type="button" data-go="prev" aria-label="Previous ' + step + '">' + ICON.prev + '</button><button class="cb-b" type="button" data-go="next" aria-label="Next ' + step + '">' + ICON.next + "</button></div>";
+    S.root.className = "wrap cal v-" + (act ? "activity" : v);
+    put(P.l, act ? arrows : v === "year" ? "" : '<button type="button" class="cb-back" data-go="up" aria-label="' + (monthly(v) ? "Year " + y : "Month, " + m) + '">' + ICON.prev + "<span>" + (monthly(v) ? y : m) + "</span></button>");
+    put(P.r, act ? '<a class="cb-b" href="timer/#add&amp;back=calendar" aria-label="Add time">' + ICON.plus + "</a>"
+      : (v === "year" ? "" : '<button type="button" class="cb-b" data-go="views" aria-haspopup="menu" aria-expanded="' + !!S.menu + '" aria-label="View: ' + VIEW[v] + '">' + vi(v) + "</button>") +
+        '<button type="button" class="cb-b" data-go="find" aria-label="Search">' + ICON.find + '</button><button type="button" class="cb-b" data-go="new" aria-label="Add">' + ICON.plus + "</button>" +
+        (S.menu ? '<div class="cal-menu" role="menu">' + VIEWS.map(function (g) {
+          return '<div role="group">' + g.map(function (x) { return '<button type="button" role="menuitemradio" aria-checked="' + (v === x[0]) + '" data-go="view" data-view="' + x[0] + '">' + ICON.check + vi(x[0]) + x[1] + "</button>"; }).join("") + "</div>";
+        }).join("") + "</div>" : ""));
+    put(P.t, '<h2 class="cal-m">' + title() + "</h2>" + (act || MONTH[v] ? "" : arrows) + '<div class="cal-seg" role="group" aria-label="Show">' + MODES.map(function (x) {
+      return '<button type="button" data-go="mode" data-mode="' + x[0] + '" aria-pressed="' + (S.mode === x[0]) + '">' + x[1] + "</button>";
+    }).join("") + "</div>");
+    P.t.hidden = !act && v === "year";
+    P.dow.hidden = act || !monthly(v);
+    var note = act || S.snap ? "" : S.failed ? 'Couldn’t read School. <button type="button" class="ag-retry" data-go="reload">Try again</button>' : "Reading School…";
+    put(P.note, note); P.note.hidden = !note;
+    put(P.dock, '<button type="button" class="dk" data-go="today">Today</button>' + (act ? "" : '<div class="dk-r">' +
+      (late ? '<button type="button" class="dk late" data-go="over" aria-label="' + late + ' overdue">' + ICON.late + "<span>" + late + "</span></button>" : "") +
+      (self.MusicPlan ? '<button type="button" class="dk" data-go="practice" aria-label="Practice this week">' + ICON.plan + "</button>" : "") + "</div>"));
   }
 
   // Activity's month: each day shaded by how long was practiced, with its time; days outside the chosen
@@ -425,7 +471,7 @@
   }
   function planEvent(b, mon) {
     var c = MusicPlan.CATS.filter(function (x) { return x.id === b.cat; })[0], f = MusicPlan.focus(b.cat);
-    return { id: "P|" + mon + "|" + b.id, src: "plan", mon: mon, bid: b.id, cat: b.cat, day: b.day, at: b.at, min: b.min, title: c.name + (b.at == null ? " " + dur(b.min * 60) : ""),
+    return { id: "P|" + mon + "|" + b.id, src: "plan", mon: mon, bid: b.id, cat: b.cat, day: b.day, at: b.at, min: b.min, title: c.name + (b.at == null ? " " + dur(b.min * 60) : ""), name: c.name, len: dur(b.min * 60),
       meta: b.full ? "Done" : b.secs >= 60 ? dur(b.secs) + " done" : "", sub: f, color: c.color, state: b.full ? "done" : b.state === "missed" ? "missed" : "", added: b.added };
   }
   function ownEvent(x) {
@@ -434,11 +480,10 @@
       meta: x.kind === "read" ? "Reading" : "", sub: book && book.title !== x.title ? book.title : "", color: x.kind === "read" ? "var(--cal-read)" : "var(--cal-own)", state: x.done ? "done" : "",
       href: x.kind === "read" ? "library/books.html" + (x.book ? "#/" + encodeURIComponent(x.book) : "") : "" };
   }
-  var BYID = {};
+  var BYID = {};                                     // every event drawn so far, by the id its line carries
   function gather(from, to) {
     var ctx = { today: today(), sel: S.sel, evs: {}, spans: [], narrow: innerWidth < 700, allOpen: S.allOpen, weekNo: function (d) { return termWeek(S.snap && S.snap.term, d); } }, now = new Date();
     ctx.now = now.getHours() * 60 + now.getMinutes();
-    BYID = {};
     function put(e) { BYID[e.id] = e; if (e.until) { if (e.until >= from && e.day <= to) ctx.spans.push(e); } else if (e.day >= from && e.day <= to) (ctx.evs[e.day] || (ctx.evs[e.day] = [])).push(e); }
     // What to see first when a day is full: your own, then School's work, then practice, then quizzes.
     var sc = ((S.snap && S.snap.items) || []).map(schoolEvent).sort(function (a, b) { return (ORDER[a.kind] || 0) - (ORDER[b.kind] || 0); });
@@ -458,25 +503,115 @@
   }
   var weeks = {};                                    // practice weeks worked out once per drawing
   function overdue() { return ((S.snap && S.snap.overdue) || []).filter(function (it) { return !WAIT[it.key]; }); }
+  /* ---------- months that scroll into each other ----------
+     Three years of days are laid out at once (their heights never change, so nothing jumps); what is
+     on them is filled in for the months near the screen, and again after a change (REV). */
+  var REV = 0;
+  function calm() { return !self.matchMedia || matchMedia("(prefers-reduced-motion: reduce)").matches; }
+  function run(from, n) {
+    var ctx = { today: today(), sel: "" }, out = "";
+    for (var i = 0; i < n; i++) out += MusicCalViews.month(iso(new Date(from.getFullYear(), from.getMonth() + i, 1)), ctx, true);
+    return out;
+  }
+  function sections() { return P.body.firstElementChild ? P.body.firstElementChild.children : []; }
+  function monthsBuild() {
+    P.body.innerHTML = '<div class="cm-all ' + S.view + '">' + run(new Date(S.month.getFullYear(), S.month.getMonth() - 12, 1), 37) + "</div>";
+    monthTo(false);
+  }
+  // Bring S.month to the top, its label just out of sight; if today is in it and too low to see, down to today.
+  function monthTo(smooth) {
+    var at = iso(S.month).slice(0, 7), el = P.body.querySelector('.cm[data-m="' + at + '"]');
+    if (!el) { monthsBuild(); return; }
+    var top = el.offsetTop + el.firstElementChild.offsetHeight + 1, now = el.querySelector(".cm-d.today"), room = P.body.clientHeight - 76;
+    if (now) { var w = now.parentNode; top = Math.max(top, w.offsetTop + w.offsetHeight - room); }
+    smooth = smooth && !calm() && Math.abs(top - P.body.scrollTop) < 4000;
+    P.body.scrollTo({ top: top, behavior: smooth ? "smooth" : "auto" });
+    monthsFill();
+  }
+  function monthsFill() {
+    var y = P.body.scrollTop, h = P.body.clientHeight, list = sections();
+    for (var i = 0; i < list.length; i++) {
+      var el = list[i], a = el.offsetTop;
+      if (a > y + h * 2) break;
+      if (a + el.offsetHeight < y - h || +el.dataset.rev === REV) continue;
+      el.dataset.rev = REV;
+      marks(el, S.view);
+    }
+  }
+  // Put on a month's weeks what is on their days.
+  function marks(el, how) {
+    var first = el.dataset.m + "-01", ctx = gather(first, MusicCalViews.lastOf(first));
+    el.querySelectorAll(".cm-w").forEach(function (w) {
+      w.querySelectorAll(".cm-x,.ce,.cv-more").forEach(function (x) { x.remove(); });
+      w.insertAdjacentHTML("beforeend", MusicCalViews.week(ctx, w.dataset.w, +w.dataset.a, +w.dataset.n, how));
+    });
+  }
+  var idle = 0;
+  function scrolled() {
+    var b = P.body, y = b.scrollTop, list = sections(), row = list.length ? list[0].lastElementChild.offsetHeight * 0.9 : 60, el = null;
+    for (var i = 0; i < list.length && list[i].offsetTop + list[i].firstElementChild.offsetHeight <= y + row; i++) el = list[i];
+    if (el && el.dataset.m !== iso(S.month).slice(0, 7)) { setMonth(parse(el.dataset.m + "-01")); heads(); }
+    monthsFill();
+    if (y + b.clientHeight * 3 > b.scrollHeight) { var z = parse(list[list.length - 1].dataset.m + "-01"); b.firstElementChild.insertAdjacentHTML("beforeend", run(new Date(z.getFullYear(), z.getMonth() + 1, 1), 12)); }
+    // Earlier months go in once the scroll has come to rest: adding above a moving page stops it.
+    clearTimeout(idle);
+    if (y < b.clientHeight * 3) idle = setTimeout(function () {
+      if (!S.shown || !MONTH[S.view] || S.mode === "activity" || !sections().length || (drag && drag.on)) return;
+      var a = parse(sections()[0].dataset.m + "-01"), h = b.scrollHeight, at = b.scrollTop;
+      b.firstElementChild.insertAdjacentHTML("afterbegin", run(new Date(a.getFullYear(), a.getMonth() - 12, 1), 12));
+      b.scrollTop = at + b.scrollHeight - h;
+      monthsFill();
+    }, 160);
+  }
+  function yearTo(smooth) {
+    var el = P.body.querySelector('.cy-y[data-y="' + S.month.getFullYear() + '"]');
+    if (el) P.body.scrollTo({ top: el.offsetTop, behavior: smooth && !calm() ? "smooth" : "auto" });
+  }
+  function yearsBuild() {
+    var t = today(), now = parse(t).getFullYear(), y = S.month.getFullYear(), out = "";
+    for (var i = Math.min(y, now) - 2; i <= Math.max(y, now) + 3; i++) out += '<section class="cy-y" data-y="' + i + '"><h3' + (i === now ? ' class="now"' : "") + ">" + i + "</h3>" + MusicCalViews.year(i, { today: t }) + "</section>";
+    P.body.innerHTML = out;
+    yearTo(false);
+  }
+  // The day a month view stands on: the one picked if it is in the month on screen, else today or the 1st.
+  function settle() {
+    var m = iso(S.month).slice(0, 7);
+    if (S.sel.slice(0, 7) !== m) S.sel = today().slice(0, 7) === m ? today() : iso(S.month);
+    return S.sel;
+  }
   function scheduleView() {
-    weeks = {};
-    var V2 = self.MusicCalViews, over = overdue(), out = "", from, n = SPAN[S.view];
-    if (over.length) out += '<div class="cal-over"><button type="button" class="n" data-go="over">' + over.length + ' overdue</button><button type="button" class="cal-pill" data-go="fresh">Start over from today</button></div>';
-    if (S.view === "month") {
-      from = add(iso(S.month), -S.month.getDay());
-      out += V2.month(gather(from, add(from, 41)), iso(S.month));
-    } else if (n) {
+    var V2 = self.MusicCalViews, from, n = SPAN[S.view];
+    if (S.view === "list") {
+      settle();
+      var first = iso(S.month), all = gather(first, V2.lastOf(first));
+      return '<div class="cl-wrap"><div class="cl-m compact">' + V2.month(first, all, false) + '</div><div class="cl-day" aria-label="' + esc(longDay(S.sel)) + '">' + V2.dayList(all, S.sel) + "</div></div>";
+    }
+    if (n) {
       from = viewFrom();
       var ctx = gather(from, add(from, n - 1));
       if (S.scroll == null) S.scroll = V2.scrollFor(ctx, from, n);
-      out += V2.days(ctx, from, n);
-    } else {
-      var to = add(S.sel, S.ahead - 1);
-      out += V2.list(gather(S.sel, to), S.sel, to) + '<button class="cal-pill act-more" type="button" data-go="further">Show more</button>' + completed();
+      return V2.days(ctx, from, n);
     }
-    if (!S.snap) out += '<p class="ag-empty">' + (S.failed ? 'Couldn’t read School. <button type="button" class="ag-retry" data-go="reload">Try again</button>' : "Reading School…") + "</p>";
-    return out + (self.MusicPlan ? MusicPlan.weekHtml(S.view === "month" && S.sel.slice(0, 7) !== iso(S.month).slice(0, 7) ? iso(S.month) : S.sel) : "") +
-      '<button type="button" class="cal-fab" data-go="new" aria-label="Add">' + ICON.plus + "</button>";
+    var to = add(S.sel, S.ahead - 1);
+    return V2.list(gather(S.sel, to), S.sel, to) + '<button class="cal-pill act-more" type="button" data-go="further">Show more</button>' + completed();
+  }
+  // Search: School's work, your own events (a repeating one by its next day) and the week's practice.
+  function find(q) {
+    var words = q.toLowerCase().split(/\s+/).filter(Boolean), t = today(), out = [];
+    if (!words.length) return out;
+    function hit(e) {
+      var s = [e.title, e.meta, e.sub, e.day ? longDay(e.day) : "overdue", e.state === "late" ? "overdue" : ""].join(" ").toLowerCase();
+      if (words.every(function (w) { return s.indexOf(w) >= 0; })) { BYID[e.id] = e; out.push(e); return true; }
+    }
+    if (S.snap) (S.snap.overdue || []).concat(S.snap.items || []).map(function (it, i) { return schoolEvent(it, "f" + i); }).forEach(hit);
+    var days = []; for (var i = 0; i < 7; i++) days.push(add(t, i));
+    if (self.MusicEvents) MusicEvents.all().forEach(function (x) {
+      var list = x.rep ? days : [x.day];
+      for (var i = 0; i < list.length; i++) { var o = MusicEvents.on(list[i]).filter(function (y) { return y.id === x.id; })[0]; if (o) { hit(ownEvent(o)); break; } }
+    });
+    if (self.MusicPlan) days.forEach(function (d) { (MusicPlan.week(d).days[d] || []).forEach(function (b) { hit(planEvent(b, MusicPlan.monday(d))); }); });
+    var late = function (e) { return !e.day || e.state === "late" ? 0 : e.day >= t ? 1 : 2; };
+    return out.sort(function (a, b) { return late(a) - late(b) || (a.day === b.day ? (a.at || 0) - (b.at || 0) : (a.day < b.day ? -1 : 1) * (late(a) === 2 ? -1 : 1)); }).slice(0, 60);
   }
   function row(e, note) {
     return '<li><button type="button" class="ag-it' + (e.state ? " " + e.state : "") + '" data-ev="' + esc(e.id) + '"><span class="ag-bar" style="background:' + e.color + '" aria-hidden="true"></span><span class="ag-tx">' +
@@ -655,13 +790,28 @@
   function render() {
     if (!S.root || !S.shown) return;
     if (drag && drag.on) { drag.late = true; return; }           // drawn when it is dropped
-    var act = S.mode === "activity";
-    S.root.classList.toggle("sched", !act);
+    frame();
+    weeks = {}; REV++;
     if (self.MusicPlan) MusicPlan.begin();
-    if (act) { var L = logData(); S.root.innerHTML = head() + '<section class="cal-card">' + grid(L) + '</section><div class="act">' + activity(L) + "</div>"; return; }
-    S.root.innerHTML = head() + scheduleView();
-    var box = S.root.querySelector("[data-scroll]");
-    if (box) box.scrollTop = S.scroll || 0;
+    var act = S.mode === "activity", v = act ? "activity" : S.view, key = v + "|" + today(), fresh = S.built !== key, body = P.body, y = body.scrollTop;
+    if (!act && v === "list") settle();
+    heads();
+    S.built = key;
+    if (MONTH[v]) { if (fresh) monthsBuild(); else monthsFill(); }
+    else if (v === "year" && !act) { if (fresh) yearsBuild(); }
+    else {
+      if (act) { var L = logData(); body.innerHTML = '<section class="cal-card">' + grid(L) + '</section><div class="act">' + activity(L) + "</div>"; }
+      else {
+        body.innerHTML = scheduleView();
+        if (v === "list") { var mm = body.querySelector(".cm"); marks(mm, "compact"); var on = mm.querySelector('[data-open="' + S.sel + '"]'); on.classList.add("sel"); on.setAttribute("aria-pressed", "true"); }
+      }
+      body.scrollTop = fresh || S.anim ? 0 : y;
+      var box = body.querySelector("[data-scroll]");
+      if (box) box.scrollTop = S.scroll || 0;
+    }
+    var el = v === "year" || MONTH[v] ? body : body.querySelector(".cl-m,.cv-days") || body;
+    if (S.anim && !calm()) { el.classList.remove("an-next", "an-prev", "an-in", "an-out"); void el.offsetWidth; el.classList.add("an-" + S.anim); }
+    S.anim = "";
   }
 
   /* ---------- moving around ---------- */
@@ -672,23 +822,34 @@
   }
   function setMonth(d) { S.month = new Date(d.getFullYear(), d.getMonth(), 1); }
   function step(n) {
-    if (S.mode === "schedule" && S.view !== "month") {
+    S.anim = n > 0 ? "next" : "prev";
+    if (S.mode === "schedule" && !monthly(S.view)) {
       S.sel = add(S.sel, n * (SPAN[S.view] || 7));
       setMonth(monthOf(S.sel));
       render(); return;
     }
     setMonth(new Date(S.month.getFullYear(), S.month.getMonth() + n, 1));
     // Keep the selected day in view: today if this is today's month, otherwise the 1st.
-    var t = today(), tm = monthOf(t);
-    S.sel = tm.getTime() === S.month.getTime() ? t : iso(S.month);
+    S.sel = monthOf(today()).getTime() === S.month.getTime() ? today() : iso(S.month);
     S.days = 10;
     render();
   }
   function setView(v, day) {
     if (day) { S.sel = day; setMonth(monthOf(day)); }
+    else if (monthly(S.view) && !monthly(v)) settle();
     if (v !== S.view) S.scroll = null;
+    if (monthly(v)) S.back = v;
     S.view = v; S.menu = false; S.ahead = 28;
     render();
+  }
+  function goToday() {
+    var t = today();
+    S.picking = null; S.scroll = null;
+    if (S.mode === "activity") { pick(t); return; }
+    S.sel = t; setMonth(monthOf(t));
+    if (MONTH[S.view]) { heads(); monthTo(true); }
+    else if (S.view === "year") yearTo(true);
+    else render();
   }
   function pick(s) {
     var m = monthOf(s);
@@ -708,18 +869,22 @@
   }
   function onClick(e) {
     if (Date.now() - dropped < 350) return;                      // the click that ends a drag
-    var b = e.target.closest("[data-ev],[data-plan],[data-day],[data-week],[data-go],[data-toggle],[data-del],[data-open],[data-slot],[data-allday]");
-    if (S.menu && !(b && /^views?$/.test(b.dataset.go || ""))) { S.menu = false; if (!b) { render(); return; } }
+    var b = e.target.closest("[data-ev],[data-plan],[data-day],[data-week],[data-go],[data-toggle],[data-del],[data-open],[data-month],[data-slot],[data-allday]");
+    if (S.menu && !(b && /^views?$/.test(b.dataset.go || ""))) { S.menu = false; heads(); return; }   // a tap outside the menu only closes it
     if (!b || !S.root.contains(b)) return;
     var d = b.dataset;
     if (d.ev) {
       // On a phone a month's lines are too small to aim at: a tap opens the day, as in other calendars.
-      if (S.view === "month" && innerWidth < 700) { var cell = under(e.clientX, e.clientY); setView("day", (cell && cell.dataset.drop) || BYID[d.ev].day); return; }
+      if (S.mode === "schedule" && MONTH[S.view] && innerWidth < 700) { var cell = under(e.clientX, e.clientY); S.anim = "in"; setView("day", (cell && cell.dataset.drop) || BYID[d.ev].day); return; }
       openEvent(BYID[d.ev]); return;
     }
     // The plan's own buttons (calendar/plan.js); some carry a day too, so they go first.
     if (d.plan) { if (self.MusicPlan && MusicPlan.click(b) !== false) render(); return; }
-    if (d.open) { setView("day", d.open); return; }
+    if (d.month) { S.anim = "in"; setMonth(parse(d.month)); settle(); setView(S.back); return; }
+    if (d.open) {
+      if (S.view === "list" || S.view === "day") { S.sel = d.open; setMonth(monthOf(d.open)); S.scroll = S.view === "day" ? null : S.scroll; render(); return; }
+      S.anim = "in"; setView("day", d.open); return;
+    }
     if (d.slot) { var y = e.clientY - b.getBoundingClientRect().top; openNew({ day: d.slot, at: Math.max(0, Math.min(1410, Math.floor(y / MusicCalViews.HOUR * 2) * 30)) }); return; }
     if (d.allday) { openNew({ day: d.drop }); return; }
     if (d.day) { pick(d.day); return; }
@@ -735,7 +900,10 @@
     switch (d.go) {
       case "prev": step(-1); break;
       case "next": step(1); break;
-      case "today": S.picking = null; S.scroll = null; pick(today()); break;
+      case "today": goToday(); break;
+      case "up": S.anim = "out"; setView(monthly(S.view) ? "year" : S.back); break;
+      case "find": openSheet({ type: "find", q: "" }); break;
+      case "practice": openSheet({ type: "week" }); break;
       case "mode":
         if (S.mode === d.mode) return;
         S.mode = d.mode; S.picking = null; S.menu = false; savePrefs(); setHash();
@@ -743,13 +911,12 @@
         syncLog();
         if (S.mode !== "activity") refresh();
         break;
-      case "views": S.menu = !S.menu; render(); break;
+      case "views": S.menu = !S.menu; heads(); break;
       case "view": S.keep = d.view; setView(d.view); savePrefs(); break;
       case "all": S.allOpen = !S.allOpen; render(); break;
       case "further": S.ahead += 28; render(); break;
-      case "new": openNew({ day: S.view === "month" && S.sel.slice(0, 7) !== iso(S.month).slice(0, 7) ? iso(S.month) : S.sel }); break;
+      case "new": openNew({ day: MONTH[S.view] ? settle() : S.view === "year" ? today() : S.sel }); break;
       case "over": openOver(); break;
-      case "fresh": startOver(b); break;
       case "scope":
         if (d.scope === "range") { S.picking = "from"; render(); break; }
         // Day, Week and Month go from the day picked (or today) and the month on screen.
@@ -762,12 +929,13 @@
       case "reload": refresh(true); break;
     }
   }
-  // Swipe a month, a week or a day sideways to change it; vertical scrolling is left alone.
+  // Swipe a month, a week or a day sideways to change it (List's month up and down too); other vertical
+  // scrolling is left alone.
   function swipe(root) {
-    var x0 = null, y0 = 0, id = null;
+    var x0 = null, y0 = 0, id = null, both = false;
     root.addEventListener("pointerdown", function (e) {
-      if (!e.target.closest(".cal-grid,.cv-month,.cv-days") || e.pointerType === "mouse") return;
-      x0 = e.clientX; y0 = e.clientY; id = e.pointerId;
+      if (!e.target.closest(".cal-grid,.cl-m,.cv-days") || e.pointerType === "mouse") return;
+      both = !!e.target.closest(".cl-m"); x0 = e.clientX; y0 = e.clientY; id = e.pointerId;
     });
     root.addEventListener("pointerup", function (e) {
       if (x0 == null || e.pointerId !== id) return;
@@ -775,6 +943,7 @@
       x0 = null;
       if (Date.now() - dropped < 350) return;
       if (Math.abs(dx) > 60 && Math.abs(dx) > 1.8 * Math.abs(dy)) { dropped = Date.now(); step(dx < 0 ? 1 : -1); }
+      else if (both && Math.abs(dy) > 45 && Math.abs(dy) > 1.8 * Math.abs(dx)) { dropped = Date.now(); step(dy < 0 ? 1 : -1); }
     });
     root.addEventListener("pointercancel", function () { x0 = null; });
   }
@@ -835,8 +1004,7 @@
     WAIT[e.key] = day; render();
     schoolChange(function (api) { return api.move(e.key, day, all); }, all ? text + ", with later lessons" : text, timed ? back : null, function () { delete WAIT[e.key]; });
   }
-  function startOver(b) {
-    if (b) { b.disabled = true; b.textContent = "Rescheduling…"; }
+  function startOver() {
     schoolChange(function (api) { api.startOver(); }, "Rescheduled from today");
   }
 
@@ -850,15 +1018,21 @@
       document.body.appendChild(sheet);
       sheet.addEventListener("click", onSheet);
       sheet.addEventListener("change", onSheetChange);
+      sheet.addEventListener("input", function (e) { if (SH.type === "find" && e.target.classList.contains("cs-q")) { SH.q = e.target.value; sheet.querySelector(".cs-res").innerHTML = results(); } });
       sheet.addEventListener("submit", function (e) { e.preventDefault(); saveSheet(); });
       if (self.MusicPlan) MusicPlan.mount(sheet, function () { render(); });
     }
     drawSheet();
     if (!sheet.open) { if (sheet.showModal) sheet.showModal(); else sheet.setAttribute("open", ""); }
     sheet.scrollTop = 0;
+    if (st.type === "find") sheet.querySelector(".cs-q").focus();
   }
   function closeSheet() { if (sheet) { if (sheet.close) sheet.close(); else sheet.removeAttribute("open"); } }
-  function openEvent(e) { if (e) openSheet({ type: e.src === "own" ? "own" : "event", ev: e, f: { kind: e.kind, day: e.day, at: e.at == null ? null : e.at, min: e.min || 30 } }); }
+  function openEvent(e) {
+    if (!e) return;
+    var x = e.src === "own" && MusicEvents.get(e.oid) || {};       // your own: everything the form can change
+    openSheet({ type: e.src === "own" ? "own" : "event", ev: e, f: { kind: e.kind, day: e.day, at: e.at == null ? null : e.at, min: e.min || 30, title: x.title || "", book: x.book || "", rep: x.rep || "" } });
+  }
   function openNew(o) { openSheet({ type: "new", f: { kind: S.lastKind || "event", day: o.day, at: o.at == null ? null : o.at, min: 60, rep: "", title: "", book: "", cat: "guitar" } }); }
   function openOver() { openSheet({ type: "over" }); }
 
@@ -893,6 +1067,11 @@
       if (!list.length) { closeSheet(); return; }
       h = sheetHead(list.length + " overdue") + '<ul class="ag-list cs-list">' + list.map(function (x) { return row(x); }).join("") + "</ul>" +
         '<button type="button" class="sheet-done" data-cs="fresh">Start over from today</button>';
+    } else if (SH.type === "find") {
+      h = sheetHead("Search") + '<input class="cs-in cs-q" type="search" value="' + esc(SH.q) + '" placeholder="Lessons, practice, events" aria-label="Search the calendar" autocomplete="off" autocapitalize="none" enterkeyhint="search"><div class="cs-res" aria-live="polite">' + results() + "</div>";
+    } else if (SH.type === "week") {
+      if (self.MusicPlan) MusicPlan.begin();
+      h = sheetHead("Practice") + MusicPlan.weekHtml(S.view === "year" ? today() : S.sel);
     } else if (SH.type === "new" || SH.type === "own") {
       var kinds = [["event", "Event"], ["read", "Read"]].concat(SH.type === "new" && self.MusicPlan ? [["practice", "Practice"]] : []);
       h = sheetHead(SH.type === "new" ? "Add" : "Edit") + '<form><div class="pl-seg cs-kind" role="group" aria-label="Kind">' + kinds.map(function (k) { return '<button type="button" data-cs="kind" data-kind="' + k[0] + '" aria-pressed="' + (f.kind === k[0]) + '">' + k[1] + "</button>"; }).join("") + "</div>" +
@@ -915,6 +1094,11 @@
       }
     }
     sheet.innerHTML = h;
+  }
+  function results() {
+    var list = find(SH.q);
+    if (!list.length) return SH.q.trim() ? '<p class="cl-none">No results</p>' : "";
+    return '<ul class="ag-list cs-list">' + list.map(function (e) { return row(e, [e.day && e.state !== "late" ? shortDay(e.day) : "Overdue", e.at != null ? MusicCalViews.clock(e.at) : "", e.sub].filter(Boolean).join(" · ")); }).join("") + "</ul>";
   }
   // What the fields say now, kept so a redraw of the sheet loses nothing.
   function readSheet() {
@@ -965,6 +1149,10 @@
     var b = ev.target.closest("[data-cs],[data-ev],[data-plan]"), e = SH.ev, was;
     if (!b || !sheet.contains(b)) return;
     if (b.dataset.ev) { openEvent(BYID[b.dataset.ev]); return; }
+    if (b.dataset.plan && SH.type === "week") {                    // the week's own buttons: Edit plan, Reset week
+      if (MusicPlan.click(b) === false) closeSheet(); else { render(); drawSheet(); }
+      return;
+    }
     if (b.dataset.plan) {
       was = MusicPlan.snapshot();
       if (MusicPlan.click(b) === false) return;
@@ -974,7 +1162,7 @@
     }
     switch (b.dataset.cs) {
       case "close": closeSheet(); break;
-      case "fresh": closeSheet(); startOver(S.root.querySelector('[data-go="fresh"]')); break;
+      case "fresh": closeSheet(); startOver(); break;
       case "kind": readSheet(); SH.f.kind = b.dataset.kind; drawSheet(); break;
       case "cat": readSheet(); SH.f.cat = b.dataset.cat; drawSheet(); break;
       case "to": readSheet(); SH.every = false; SH.f.day = b.dataset.to; closeSheet(); place(e, { day: b.dataset.to }, { following: SH.following }); break;
@@ -1006,10 +1194,10 @@
     drag.tick = setInterval(function () { if (drag && drag.way) track(); }, 30);
   }
   function track() {
-    var g = drag.ghost, box = S.root.querySelector("[data-scroll]"), n = under(drag.x, drag.y), note = "";
+    var g = drag.ghost, hours = P.body.querySelector("[data-scroll]"), box = hours || (MONTH[S.view] ? P.body : null), n = under(drag.x, drag.y), note = "";
     g.style.transform = "translate(" + (drag.x - drag.dx) + "px," + (drag.y - Math.min(drag.dy, 50)) + "px)";
-    if (box) {                                                     // held near the top or bottom of the hours: scroll them
-      var r = box.getBoundingClientRect(), way = !n || !n.dataset.slot ? 0 : drag.y < r.top + 36 ? -1 : drag.y > r.bottom - 36 ? 1 : 0;
+    if (box) {                                                     // held near the top or bottom: scroll the hours, or on to the next month
+      var r = box.getBoundingClientRect(), way = hours && (!n || !n.dataset.slot) ? 0 : drag.y < r.top + 36 ? -1 : drag.y > r.bottom - 36 ? 1 : 0;
       if (way !== drag.way) { drag.way = way; drag.wayAt = Date.now(); }
       if (way && Date.now() - drag.wayAt > 350) box.scrollTop += way * 8;
     }
@@ -1055,7 +1243,7 @@
     });
     window.addEventListener("pointerup", function (e) { if (drag && e.pointerId === drag.id) endDrag(true); });
     window.addEventListener("pointercancel", function (e) { if (drag && e.pointerId === drag.id) endDrag(false); });
-    window.addEventListener("keydown", function (e) { if (e.key === "Escape") { if (drag) endDrag(false); else if (S.menu) { S.menu = false; render(); } } });
+    window.addEventListener("keydown", function (e) { if (e.key === "Escape") { if (drag) endDrag(false); else if (S.menu) { S.menu = false; heads(); } } });
     root.addEventListener("touchmove", function (e) { if (drag && drag.on) e.preventDefault(); }, { passive: false });
     root.addEventListener("contextmenu", function (e) { if (drag && drag.touch) e.preventDefault(); });
     root.addEventListener("dragstart", function (e) { e.preventDefault(); });
@@ -1075,8 +1263,8 @@
     swipe(root);
     // Turning a phone, or a window made narrow, changes what fits.
     var wide = innerWidth < 700;
-    window.addEventListener("resize", function () { if ((innerWidth < 700) !== wide) { wide = innerWidth < 700; if (S.mode === "schedule") render(); } });
-    document.addEventListener("click", function (e) { if (S.menu && S.shown && e.target.isConnected && !root.contains(e.target)) { S.menu = false; render(); } });
+    window.addEventListener("resize", function () { if ((innerWidth < 700) !== wide) { wide = innerWidth < 700; S.built = ""; if (S.mode === "schedule") render(); } });
+    document.addEventListener("click", function (e) { if (S.menu && S.shown && e.target.isConnected && !root.contains(e.target)) { S.menu = false; heads(); } });
     // shared/log.js arrives a moment after this page (settings.js loads it; until then MusicLog
     // only queues): once it is here, follow its changes and draw what it has.
     (function waitLog(n) {
@@ -1095,7 +1283,9 @@
   }
   function show() {
     if (!S.root) return;
+    if (!S.shown) S.built = "";                                  // hidden, its scroll was lost: lay it out again
     S.shown = true;
+    document.documentElement.classList.add("cal-on");            // its own bar takes the place of Home's
     // A new day since the tab was last looked at: start from it.
     var t = today();
     if (S.openedDay !== t) { S.openedDay = t; S.sel = t; setMonth(monthOf(t)); }
@@ -1108,6 +1298,7 @@
   }
   function hide() {
     S.shown = false; S.menu = false;
+    document.documentElement.classList.remove("cal-on");
     // School's copy goes a little after the tab does, so a change just made reaches the account.
     if (sch) { clearTimeout(sch.gone); sch.gone = setTimeout(function () { if (!S.shown) closeSchool(); }, 12000); }
   }
@@ -1117,7 +1308,7 @@
     if (!S.root || S.shown || sch || !S.snap || S.snap.sig === progressSig()) return;
     refresh(); hide();
   }
-  // Links into the tab: #calendar (Schedule), #calendar=2026-11-30 (that week), #timeline (its List view),
+  // Links into the tab: #calendar (Schedule), #calendar=2026-11-30 (that week), #timeline (its Agenda),
   // #activity, #activity=2026-11-21 (that day's practice).
   function route(h) {
     var m = /^#activity(?:=(\d{4}-\d\d-\d\d))?$/.exec(h || "");
@@ -1128,9 +1319,9 @@
       // #calendar=2026-11-30: that week (the Home screen's week card opens its week this way).
       S.mode = "schedule";
       var d = (h.split("=")[1]) || "";
-      if (d) { S.sel = d; setMonth(monthOf(d)); S.openedDay = today(); S.view = "week"; }
+      if (d) { S.sel = d; setMonth(monthOf(d)); S.openedDay = today(); S.scroll = null; S.view = "week"; }
     }
-    else if (h === "#timeline") { S.mode = "schedule"; S.view = "list"; }
+    else if (h === "#timeline") { S.mode = "schedule"; S.view = S.keep = "agenda"; }
     savePrefs();
   }
 
@@ -1153,5 +1344,5 @@
     return out;
   }
 
-  self.MusicCalendar = { readSchool: readSchool, KIND: KIND, mount: mount, show: show, hide: hide, route: route, context: context, refresh: function () { refresh(true); }, school: function () { return S.snap; }, peek: peek };
+  self.MusicCalendar = { readSchool: readSchool, KIND: KIND, mount: mount, show: show, hide: hide, route: route, context: context, top: function () { if (S.shown) goToday(); }, refresh: function () { refresh(true); }, school: function () { return S.snap; }, peek: peek };
 })();

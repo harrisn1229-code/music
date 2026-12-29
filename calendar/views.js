@@ -1,8 +1,10 @@
-/* Calendar views: draws a set of events as a month, as 1, 3 or 7 days with an hour grid, or as a list.
+/* Calendar views: draws a set of events. Laid out the way a phone's calendar is: a year of small months,
+   months that run on into each other at three densities (dots, bars, titles), one month over a day's list,
+   1, 3 or 7 days with an hour grid, and an agenda.
 
    It knows nothing about where events come from. calendar/app.js gathers them (School, the practice
-   plan, your own events) and handles every tap and drag; this file only lays them out. An event:
-     { id, day, until, at, min, title, meta, sub, color, state, src }
+   plan, your own events) and handles every tap, scroll and drag; this file only lays them out. An event:
+     { id, day, until, at, min, title, name, meta, sub, color, state, src }
    `until` (a later day) makes it a bar across days; `at` (minutes from midnight) puts it on the hour
    grid, and without one it sits in the row along the top, like an all-day event.
 
@@ -11,7 +13,6 @@
 (function () {
   "use strict";
   var HOUR = 48;                       // px an hour; .cv-hours in app.css draws its lines from --hour
-  var DOW = ["S", "M", "T", "W", "T", "F", "S"];
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function pad(n) { return (n < 10 ? "0" : "") + n; }
   function iso(d) { return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()); }
@@ -67,23 +68,58 @@
     }).join("");
   }
 
-  /* ---------- Month ---------- */
-  function month(ctx, first) {
-    var d0 = parse(first), start = add(first, -d0.getDay()), len = new Date(d0.getFullYear(), d0.getMonth() + 1, 0).getDate();
-    var weeks = Math.ceil((d0.getDay() + len) / 7), max = ctx.narrow ? (weeks > 5 ? 3 : 4) : 5, gut = 0;
-    for (var g = 0; g < weeks; g++) if (ctx.weekNo(add(start, 7 * g + 6))) gut = 1;
-    var out = '<div class="cv-month' + (gut ? " gut" : "") + '" style="--rows:' + max + '"><div class="cv-dow" aria-hidden="true">' + (gut ? "<i></i>" : "") +
-      DOW.map(function (x, i) { return "<span>" + (ctx.narrow ? x : ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"][i]) + "</span>"; }).join("") + "</div>";
-    for (var w = 0; w < weeks; w++) {
-      var days = []; for (var i = 0; i < 7; i++) days.push(add(start, 7 * w + i));
-      var L = lanes(ctx, days, max), wn = ctx.weekNo(days[6]);
-      out += '<div class="cv-week">' + (gut ? '<span class="cv-wn" title="School week">' + (wn || "") + "</span>" : "") + days.map(function (d, i) {
-        var n = (ctx.evs[d] || []).length;
-        return '<button type="button" class="cv-cell' + (d.slice(0, 7) !== first.slice(0, 7) ? " out" : "") + (d === ctx.today ? " today" : "") + (d === ctx.sel ? " sel" : "") + '" style="grid-column:' + (i + 1 + gut) + '" data-open="' + d + '" data-drop="' + d + '" aria-label="' +
-          esc(long(d) + (n ? ", " + n + (n === 1 ? " thing" : " things") : "")) + '"><span class="n">' + parse(d).getDate() + "</span></button>";
-      }).join("") + bars(L, max, gut, 1) + "</div>";
+  /* ---------- Months ----------
+     A month is a stack of weeks that hold only its own days, so one month ends and the next begins in
+     the middle of a line, with its name over its 1st. The days (month) are drawn once; what is on them
+     (week) is filled in as a month comes near the screen, and again when something changes. */
+  function lastOf(first) { var d = parse(first); return iso(new Date(d.getFullYear(), d.getMonth() + 1, 0)); }
+  function month(first, ctx, named) {
+    var end = lastOf(first), out = '<section class="cm" data-m="' + first.slice(0, 7) + '" aria-label="' + esc(fmt(first, { month: "long", year: "numeric" })) + '">', d = first;
+    if (named) out += '<h3 class="cm-l" style="--at:' + parse(first).getDay() + '">' + esc(fmt(first, { month: "short" })) + "</h3>";
+    while (d <= end) {
+      var a = parse(d).getDay(), w = d, cells = "";
+      do {
+        var k = parse(d).getDay();
+        cells += '<button type="button" class="cm-d' + (k % 6 ? "" : " we") + (d === ctx.today ? " today" : "") + (d === ctx.sel ? " sel" : "") + '" style="grid-column:' + (k + 1) + '" data-open="' + d + '" data-drop="' + d + '" aria-label="' + esc(long(d)) + '"><span class="n">' + parse(d).getDate() + "</span></button>";
+        d = add(d, 1);
+      } while (d <= end && parse(d).getDay());
+      out += '<div class="cm-w" data-w="' + w + '" data-a="' + a + '" data-n="' + diff(d, w) + '" style="--a:' + a + ";--n:" + diff(d, w) + '">' + cells + "</div>";
+    }
+    return out + "</section>";
+  }
+  // What goes on one of those weeks: how = compact (dots), stacked (bars) or details (titles).
+  function week(ctx, from, a, n, how) {
+    var days = [], i; for (i = 0; i < n; i++) days.push(add(from, i));
+    if (how === "compact") return days.map(function (d, k) {
+      var by = {}, all = ctx.spans.filter(function (e) { return e.day <= d && d <= e.until; }).concat(ctx.evs[d] || []);
+      all.forEach(function (e) { by[e.color] = by[e.color] || e.state !== "done"; });
+      var cs = Object.keys(by).slice(0, 3);
+      return cs.length ? '<span class="cm-x cm-dots" style="grid-column:' + (a + k + 1) + '">' + cs.map(function (c) { return '<i style="background:' + c + '"' + (by[c] ? "" : ' class="done"') + "></i>"; }).join("") + "</span>" : "";
+    }).join("");
+    var L = lanes(ctx, days, 4);
+    if (how === "details") return bars(L, 4, a, 1);
+    return L.shown.map(function (x) {
+      return '<i class="cm-x cm-b' + (x.e.state === "done" ? " done" : "") + (x.l ? " cut-l" : "") + (x.r ? " cut-r" : "") + '" style="background:' + x.e.color + ";grid-column:" + (x.a + 1 + a) + "/" + (x.b + 2 + a) + ";grid-row:" + (x.row + 2) + '"></i>';
+    }).join("") + L.more.map(function (m, k) { return m ? '<i class="cm-x cm-b more" style="grid-column:' + (k + 1 + a) + ';grid-row:5"></i>' : ""; }).join("");
+  }
+  function year(y, ctx) {
+    var out = '<div class="cy">';
+    for (var m = 0; m < 12; m++) {
+      var first = iso(new Date(y, m, 1)), n = parse(lastOf(first)).getDate(), at = parse(first).getDay(), now = first.slice(0, 7) === ctx.today.slice(0, 7), days = "";
+      for (var i = 1; i <= n; i++) days += "<i" + (i === 1 ? ' style="grid-column:' + (at + 1) + '"' : "") + (now && i === parse(ctx.today).getDate() ? ' class="today"' : "") + ">" + i + "</i>";
+      out += '<button type="button" class="cy-m' + (now ? " now" : "") + '" data-month="' + first + '" aria-label="' + esc(fmt(first, { month: "long", year: "numeric" })) + '"><b>' + esc(fmt(first, { month: "short" })) + '</b><span class="cy-g" aria-hidden="true">' + days + "</span></button>";
     }
     return out + "</div>";
+  }
+  // The day picked, under its month: a line each, with its time at the right.
+  function dayList(ctx, day) {
+    var its = ctx.spans.filter(function (e) { return e.day <= day && day <= e.until; }).concat((ctx.evs[day] || []).slice().sort(function (a, b) { return (a.at == null ? -1 : a.at) - (b.at == null ? -1 : b.at); }));
+    if (!its.length) return '<p class="cl-none">Nothing planned</p>';
+    return '<div class="cl">' + its.map(function (e) {
+      var w = e.at != null ? [clock(e.at), clock((e.at + e.min) % 1440)] : e.until ? ["Until", fmt(e.until, { month: "short", day: "numeric" })] : [e.len || "", ""], sub = [e.meta, e.sub].filter(Boolean).join(" · ");
+      return '<button type="button" class="cl-r' + (e.state ? " " + e.state : "") + '" data-ev="' + esc(e.id) + '" style="--c:' + e.color + '"><i></i><span class="x"><b>' + esc(e.at == null && e.len ? e.name : e.title) + "</b>" + (sub ? "<small>" + esc(sub) + "</small>" : "") + "</span>" +
+        (w[0] ? '<span class="w"><b>' + esc(w[0]) + "</b>" + (w[1] ? "<small>" + esc(w[1]) + "</small>" : "") + "</span>" : "") + "</button>";
+    }).join("") + "</div>";
   }
 
   /* ---------- Day, 3 days, Week: a row for what has no time, then the hours ---------- */
@@ -104,9 +140,11 @@
   function days(ctx, from, n) {
     var list = []; for (var i = 0; i < n; i++) list.push(add(from, i));
     var max = ctx.allOpen ? 60 : n === 1 ? 8 : 5, L = lanes(ctx, list, max, true), any = L.more.some(Boolean);
-    var head = '<div class="cv-heads"><span class="cv-corner"></span>' + list.map(function (d) {
-      return '<button type="button" class="cv-head' + (d === ctx.today ? " today" : "") + '" data-open="' + d + '" aria-label="' + esc(long(d)) + '"><span class="w">' +
-        esc(fmt(d, { weekday: n === 7 && ctx.narrow ? "narrow" : "short" })) + '</span><span class="n">' + parse(d).getDate() + "</span></button>";
+    // One day shows the week it is in, to step along; several show their own names.
+    var tops = list; if (n === 1) { tops = []; for (i = 0; i < 7; i++) tops.push(add(from, i - parse(from).getDay())); }
+    var head = '<div class="' + (n === 1 ? "cv-strip" : "cv-heads") + '">' + (n === 1 ? "" : '<span class="cv-corner"></span>') + tops.map(function (d) {
+      return '<button type="button" class="cv-head' + (d === ctx.today ? " today" : "") + (n === 1 && d === from ? " sel" : "") + (parse(d).getDay() % 6 ? "" : " we") + '" data-open="' + d + '" aria-label="' + esc(long(d)) + '"' + (n === 1 && d === from ? ' aria-current="true"' : "") + '><span class="w">' +
+        esc(fmt(d, { weekday: n === 1 || (n === 7 && ctx.narrow) ? "narrow" : "short" })) + '</span><span class="n">' + parse(d).getDate() + "</span></button>";
     }).join("") + "</div>";
     var all = '<div class="cv-all" style="--r:' + Math.max(1, L.rows) + '"><span class="cv-corner">' + (any || ctx.allOpen ? '<button type="button" class="cv-fold" data-go="all" aria-expanded="' + !!ctx.allOpen + '" aria-label="' + (ctx.allOpen ? "Show less" : "Show all") + '"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 8 5 5 5-5"/></svg></button>' : "") + "</span>" +
       list.map(function (d, i) { return '<i class="cv-drop" style="grid-column:' + (i + 2) + '" data-drop="' + d + '" data-allday="1"></i>'; }).join("") + bars(L, max, 1, 0) + "</div>";
@@ -131,7 +169,7 @@
     return Math.max(0, (first - 60) * HOUR / 60);
   }
 
-  /* ---------- List: day by day, only the days with something on them (and today) ---------- */
+  /* ---------- Agenda: day by day, only the days with something on them (and today) ---------- */
   function list(ctx, from, to) {
     var out = "", wk = "";
     for (var d = from; d <= to; d = add(d, 1)) {
@@ -154,5 +192,5 @@
     return '<div class="cv-list">' + out + "</div>";
   }
 
-  self.MusicCalViews = { HOUR: HOUR, month: month, days: days, list: list, scrollFor: scrollFor, clock: clock };
+  self.MusicCalViews = { HOUR: HOUR, lastOf: lastOf, month: month, week: week, year: year, dayList: dayList, days: days, list: list, scrollFor: scrollFor, clock: clock };
 })();

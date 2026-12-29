@@ -10,7 +10,7 @@ Live at <https://harrisn1229-code.github.io/music/> (GitHub Pages, deployed from
 | Tool | Folder | What it does |
 | --- | --- | --- |
 | Calendar (Activity) | `calendar/` | The Practice Log: time spent in each tool and what was done, recorded on its own (no timers to start), in the home screen's Calendar tab. `log/` only forwards old links there |
-| Calendar (Schedule) | `calendar/` | School, practice and your own events on one calendar: list, day, 3 days, week or month; tap or drag to change a date or time |
+| Calendar (Schedule) | `calendar/` | School, practice and your own events on one calendar: a year of months, months at three densities, list, agenda, day, 3 days, week; tap or drag to change a date or time |
 | Plan | `calendar/plan.js`, `calendar/focus.js` | The week's practice as a checklist (Guitar, Production, School, Bass, Piano by day), ticked off by the Practice Log, on the Calendar's Schedule; type what you're working on and it suggests drills, lessons and more from School and Library |
 | Timer | `timer/` | Pomodoro, timer and stopwatch for time outside the other tools (production sessions), and time added by hand; logs to the Practice Log by activity. No tile: opened from the Calendar tab |
 | Originals | `originals/` | Your own songs: ideas, lyrics, a notes thread, Barline charts filed in Originals, and mix sheets built from the vault (a line in the Library tab) |
@@ -240,33 +240,48 @@ is not in this repo; this is Music's half of it (Nate, 2026-12-28).
 
 The home screen's second tab (listed under `tabs` in `apps.js` so it is kept offline). Two sides, switched
 under the heading and remembered in `calendar:prefs`: **Schedule** and **Activity** (`#calendar`, `#activity`;
-`#calendar=YYYY-MM-DD` opens that week, `#timeline` the list). Times are written short everywhere in the tab:
+`#calendar=YYYY-MM-DD` opens that week, `#timeline` the agenda). Times are written short everywhere in the tab:
 minutes under an hour, then hours to one decimal (45m, 1.5h).
 
 | File | |
 |---|---|
 | `calendar/app.js` | the tab: reads School, gathers everything into events, taps, the sheet, drag, undo, Activity |
-| `calendar/views.js` | lays events out: list, day, 3 days, week, month; knows nothing about where they come from |
+| `calendar/views.js` | lays events out: the months, year, list, agenda and hours; knows nothing about where they come from |
 | `calendar/plan.js`, `focus.js` | the practice week (see Plan) |
 | `calendar/events.js` | your own events and readings, and times given to School's items |
 | `calendar/widget.js` | what is on, by name, for the iPhone widget (see Widget) |
 
-**Schedule** looks and works like Google Calendar (Nate, 2026-12-28; the old Timeline tab is its List view).
-The menu beside the switch picks **List, Day, 3 days, Week or Month**; until one is picked a phone opens on
-List and a computer on Week. Together on it: School's items in solid subject colours, practice blocks tinted
-with an edge, your own events and readings. What has no time sits in the row above the hours; a lesson open
-for several days is a bar across them. School weeks are numbered at the side of the month and in the list.
-Practice missed in weeks gone by is left out (Activity has it).
+**Schedule** works like the calendar on an iPhone (Nate, 2026-12-29, from his screenshots), in Music's own
+look: levels you go down into by tapping and back up from with the button at the top left (Year, a month, a
+day). The tab fills the screen with its own bar in place of Home's (`html.cal-on`), and only `.cal-body` scrolls.
+
+| View | |
+|---|---|
+| Compact, Stacked, Details | months that run on into each other, with dots, bars or titles under each day |
+| List | one month, and the day picked under it (beside it on a computer); swipe for another month |
+| Agenda | day by day, only the days with something on them; Completed at the end (once the Timeline tab) |
+| Day, 3 days, Week | the hours, under a row for what has no time; Day has its week along the top |
+| Year | twelve small months, year after year; tap one to open it |
+
+The menu at the top right picks one and it is remembered; until then a phone opens on List and a computer on
+Details. **Search** looks through School, your own events and the week's practice. Over the foot of the
+calendar: **Today**, what is **overdue** (the red number, only when there is some) and the week's **practice**
+by kind, with Edit plan. Every event is its colour thinned with its words in it: School by subject, practice by
+kind. Practice missed in weeks gone by is left out (Activity has it).
+
+Three years of days are laid out at once and their heights never change; what is on them is filled in for the
+months near the screen (`monthsFill`, `REV`). Later months are added as the end comes near, earlier ones only
+once the scroll has come to rest, because adding above a moving page stops it on an iPhone.
 
 - **Tap** something for its sheet: open it, tick it, change its date, time and length. On a phone a tap in
-  Month opens the day. **+**, or a tap on an empty hour, adds an Event, a **Read** (tied to a Bookshelf book,
+  a month opens the day. **+**, or a tap on an empty hour, adds an Event, a **Read** (tied to a Bookshelf book,
   which it opens) or a practice block. Events can repeat; each day is ticked, skipped or moved by itself.
 - **Drag** to another day, onto the hours (sets a time, by the quarter hour) or back to the row above them
-  (takes it off). A finger holds first. Swiping sideways goes to the next days.
+  (takes it off). Held at the top or bottom of a month it scrolls on. A finger holds first. Swiping sideways goes to the next days.
 - **Lessons:** Move later lessons too shifts the rest of the course by as many days. Moving one onto or past
   the next takes the rest along by itself, so lessons never end up out of order.
-- **Overdue** is one line at the top: tap the count for the list, or **Start over from today** to give
-  everything unfinished a new date (see School's dates).
+- **Overdue** opens the list, with **Start over from today** to give everything unfinished a new date (see
+  School's dates).
 - Every change shows a line with **Undo**.
 - Your own events and times are saved under `calendar:events:v1`, and in the account as `calendar`, merged
   item by item. A practice block's time is in the plan (`at`), for one week or every week.

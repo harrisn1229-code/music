@@ -94,6 +94,7 @@
 
   self.MusicEvents = {
     REPS: REPS, clean: clean, on: on, add: add,
+    all: function () { var d = data(); return Object.keys(d.items).map(function (k) { return d.items[k]; }); },
     get: function (id) { var x = data().items[id]; return x ? JSON.parse(JSON.stringify(x)) : null; },
     // Add one (no id) or change one; returns its id.
     save: function (x) {
