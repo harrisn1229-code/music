@@ -57,6 +57,7 @@ shared/cloud.js        The one email account: sign-in, saved data, private files
 shared/cloud-config.js Which Supabase project the account lives in (empty = no accounts)
 shared/vendor/         The Supabase browser library, and marked (Markdown for Library's chain notes)
 cloud/setup.sql        One-time database setup for accounts
+cloud/widget.sql       The iPhone garden widget's read-only way in (see Widget)
 barline/               Barline, self-contained
 note-cards/            Note Cards (reads shared/theory.js)
 library/               Library (reads shared/theory.js; chains.json is built from the vault); books.html, books.js and books/ are Bookshelf; books/pdf/ the printed books (build-pdfs.py, fonts in print-fonts/)
@@ -219,6 +220,22 @@ still open, tomorrow, the next 7 days, and the week by kind. Like Daily quiz it 
 
 `quiz/page.js` and `quiz/page.css` are the frame both pages share: the account, the sign-in form, the look.
 
+## Widget
+
+Nate's iPhone widget is a garden with a flower for everything on the Calendar that day: practice blocks,
+your own events, and what School has due, one flower a kind ("2 quizzes"). It is a Claude widget, so its code
+is not in this repo; this is Music's half of it (Nate, 2026-12-28).
+
+- **What it gets.** `calendar/widget.js` keeps the account's `widget` document: for yesterday and the next
+  14 days, each flower's name and whether it is done. No times, minutes or School titles. It is written when
+  the plan, the log, your events or School's reading change, once other devices' practice has come in.
+- **When.** The home page writes it, so practice counts there once Music's Home or Calendar has been opened after
+  it. If School's progress changed since the Calendar last read it, Home reads School once, out of sight.
+- **How it is reached.** A widget can't sign in. `cloud/widget.sql` adds feeds: a random id that stands for an
+  account, and a function, `widget_days`, that gives whoever has the id those days and nothing else, read only.
+  An account with no feed can't be reached this way. The id is private: never commit it.
+- A flower tapped on the phone blooms there only; the Calendar is not told.
+
 ## Calendar
 
 The home screen's second tab (listed under `tabs` in `apps.js` so it is kept offline). Two sides, switched
@@ -232,6 +249,7 @@ minutes under an hour, then hours to one decimal (45m, 1.5h).
 | `calendar/views.js` | lays events out: list, day, 3 days, week, month; knows nothing about where they come from |
 | `calendar/plan.js`, `focus.js` | the practice week (see Plan) |
 | `calendar/events.js` | your own events and readings, and times given to School's items |
+| `calendar/widget.js` | what is on, by name, for the iPhone widget (see Widget) |
 
 **Schedule** looks and works like Google Calendar (Nate, 2026-12-28; the old Timeline tab is its List view).
 The menu beside the switch picks **List, Day, 3 days, Week or Month**; until one is picked a phone opens on
@@ -911,7 +929,7 @@ the rules `setup.sql` puts on the database. Never put the `service_role` key any
 An owner fills the files bucket from inside School: sign in, open My files, add a folder. Each
 file that matches a slot is kept on the device and sent to the account.
 
-`setup.sql` is safe to run again, and should be after it changes: the 2026-12-04 version gave each
+`widget.sql` is only for the iPhone widget (see Widget). `setup.sql` is safe to run again, and should be after it changes: the 2026-12-04 version gave each
 person their own folder in the bucket and stopped members reading Transcribe's older shared folder.
 
 ### Sharing Music with someone else

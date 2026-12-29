@@ -205,6 +205,7 @@
     lsSet(SNAP, JSON.stringify(S.snap));
     S.loading = false; S.failed = false;
     if (was !== now) render();
+    if (self.MusicWidget) MusicWidget.changed();
     return true;
   }
   function openSchool() {
@@ -1110,6 +1111,12 @@
     // School's copy goes a little after the tab does, so a change just made reaches the account.
     if (sch) { clearTimeout(sch.gone); sch.gone = setTimeout(function () { if (!S.shown) closeSchool(); }, 12000); }
   }
+  // School's progress changed since it was last read and the tab isn't up: read it once, out of sight, for
+  // the widget (calendar/widget.js). hide() closes the copy again.
+  function peek() {
+    if (!S.root || S.shown || sch || !S.snap || S.snap.sig === progressSig()) return;
+    refresh(); hide();
+  }
   // Links into the tab: #calendar (Schedule), #calendar=2026-11-30 (that week), #timeline (its List view),
   // #activity, #activity=2026-11-21 (that day's practice).
   function route(h) {
@@ -1146,5 +1153,5 @@
     return out;
   }
 
-  self.MusicCalendar = { readSchool: readSchool, KIND: KIND, mount: mount, show: show, hide: hide, route: route, context: context, refresh: function () { refresh(true); } };
+  self.MusicCalendar = { readSchool: readSchool, KIND: KIND, mount: mount, show: show, hide: hide, route: route, context: context, refresh: function () { refresh(true); }, school: function () { return S.snap; }, peek: peek };
 })();
