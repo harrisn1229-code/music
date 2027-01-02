@@ -834,6 +834,10 @@ idea in Originals, a Barline chart, a cover or a Transcribe piece. It is optiona
 
 ## Voice Memos
 
+Anything that opens the microphone sets `navigator.audioSession.type = "play-and-record"` first and
+`"playback"` after. iOS refuses the mic while it is `"playback"`, which the sound engines set, and that
+carries over from page to page.
+
 Records with the microphone's raw sound (echo cancelling, noise suppression and auto gain off, so
 an instrument sounds like itself), as `audio/mp4` on iPhone and WebM elsewhere. Recordings stay on
 the device in IndexedDB (`music-memos`), never in the account. While recording, the screen is kept

@@ -408,20 +408,26 @@
     if (n === "NotAllowedError" || n === "SecurityError") return "Mic blocked — allow it in Settings";
     if (n === "NotFoundError" || n === "OverconstrainedError") return "No mic found";
     if (n === "NotReadableError" || n === "AbortError") return "Mic is busy — close other apps using it";
-    return "Couldn't start recording";
+    return "Couldn't start recording" + (n ? " (" + n + ")" : "");
   }
+
+  // An iPhone refuses the microphone (InvalidStateError) while the audio session is "playback", which most of
+  // Music sets to sound through the silent switch, and which outlives the page that set it. So: switch before
+  // asking for the mic, and back after, which also gives the phone its full sound again.
+  function setSession(type) { try { if (navigator.audioSession) navigator.audioSession.type = type; } catch (e) {} }
 
   function startRecording() {
     if (S) return;
     showErr("");
     if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || !window.MediaRecorder) { showErr(noMicMsg()); return; }
     stopPlayback(); syncPlayerUI();
+    setSession("play-and-record");
     navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } }).then(function (stream) {
       var type = pickType(), rec;
       try { rec = type ? new MediaRecorder(stream, { mimeType: type }) : new MediaRecorder(stream); }
       catch (e) {
         try { rec = new MediaRecorder(stream); }   // the picked format can fail even when "supported"; let the browser choose
-        catch (e2) { stream.getTracks().forEach(function (t) { t.stop(); }); showErr("Couldn't start recording"); return; }
+        catch (e2) { stream.getTracks().forEach(function (t) { t.stop(); }); setSession("playback"); showErr(micErrMsg(e2)); return; }
       }
       var s = S = { stream: stream, rec: rec, type: rec.mimeType || type, chunks: [], acc: 0, since: Date.now(), created: Date.now(), paused: false, levels: [], finishing: false, song: MS ? MS.asked() : null };
       rec.ondataavailable = function (e) { if (e.data && e.data.size) s.chunks.push(e.data); };
@@ -431,7 +437,12 @@
         s.ctx.createMediaStreamSource(stream).connect(s.an);
         s.buf = new Uint8Array(s.an.fftSize);
       } catch (e) { s.an = null; }
-      rec.start(1000);
+      try { rec.start(1000); }
+      catch (e) {
+        S = null; stream.getTracks().forEach(function (t) { t.stop(); });
+        try { s.ctx && s.ctx.close(); } catch (x) {}
+        setSession("playback"); showErr(micErrMsg(e)); return;
+      }
       setRecUI(true); renderPause();
       s.clockT = setInterval(function () { clockEl.textContent = fmt(elapsed()); }, 250);
       clockEl.textContent = "0:00";
@@ -441,6 +452,7 @@
       getWake();
       playing("record", true, { text: "Recording" });
     }, function (e) {
+      setSession("playback");
       showErr(micErrMsg(e));
     });
   }
@@ -507,6 +519,7 @@
       clearInterval(s.clockT); clearInterval(s.draftT); cancelAnimationFrame(s.raf);
       s.stream.getTracks().forEach(function (t) { t.stop(); });
       try { s.ctx && s.ctx.close(); } catch (e) {}
+      setSession("playback");
       dropWake();
       var wasOn = !s.paused;
       S = null; setRecUI(false);

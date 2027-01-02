@@ -341,11 +341,15 @@
     if (n === "NotAllowedError" || n === "SecurityError" || /denied|permission/i.test((e && e.message) || "")) return "Mic blocked — allow it in Settings";
     if (n === "NotFoundError" || n === "OverconstrainedError") return "No mic found";
     if (n === "NotReadableError" || n === "AbortError") return "Mic is busy — close other apps using it";
-    return (e && e.message && !e.name) ? e.message : "Couldn't start recording";
+    return (e && e.message && !e.name) ? e.message : "Couldn't start recording" + (n ? " (" + n + ")" : "");
   }
   function supportsRecording() {
     return !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder);
   }
+  // An iPhone refuses the microphone (InvalidStateError) while the audio session is "playback", which most of
+  // Music sets to sound through the silent switch, and which outlives the page that set it. So: switch before
+  // asking for the mic, and back after, which also gives the phone its full sound again.
+  function setSession(type) { try { if (navigator.audioSession) navigator.audioSession.type = type; } catch (e) {} }
   function recorder() {
     var r = { mime: pickType() }, stream = null, rec = null, ctx = null, proc = null, src = null, chunks = [], lvl = 0, started = false, cancelled = false;
     function cleanup() {
@@ -354,12 +358,14 @@
       try { if (ctx && ctx.close) ctx.close(); } catch (e) {}
       if (stream) stream.getTracks().forEach(function (t) { t.stop(); });
       proc = src = ctx = stream = null; lvl = 0;
+      setSession("playback");
     }
     r.level = function () { return lvl; };
     r.start = function () {
       if (!supportsRecording()) return Promise.reject(new Error(noMicMsg()));
       var AC = window.AudioContext || window.webkitAudioContext;
       if (AC) { try { ctx = new AC(); if (ctx.resume) ctx.resume(); } catch (e) { ctx = null; } }   // created inside the tap for iOS
+      setSession("play-and-record");
       return navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } }).then(function (s) {
         if (cancelled) { s.getTracks().forEach(function (t) { t.stop(); }); cleanup(); throw new Error("cancelled"); }
         stream = s;

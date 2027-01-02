@@ -156,12 +156,17 @@
   }
 
   /* ---------- microphone ---------- */
+  // An iPhone refuses the microphone (InvalidStateError) while the audio session is "playback", which most of
+  // Music sets to sound through the silent switch, and which outlives the page that set it. So: switch before
+  // asking for the mic, and back after, which also gives the phone its full sound again.
+  function setSession(type) { try { if (navigator.audioSession) navigator.audioSession.type = type; } catch (e) {} }
   function mic(o) {
     o = o || {};
     var AC = window.AudioContext || window.webkitAudioContext;
     if (!AC || !navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) return Promise.reject(new Error("Microphone isn't available here"));
     var ctx = new AC();
     if (ctx.resume) ctx.resume();                    // inside the tap, before the permission prompt
+    setSession("play-and-record");
     return navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } }).then(function (stream) {
       if (ctx.resume) ctx.resume();
       var src = ctx.createMediaStreamSource(stream), proc = ctx.createScriptProcessor(1024, 1, 1), mute = ctx.createGain(), stopped = false;
@@ -181,9 +186,10 @@
           try { proc.onaudioprocess = null; proc.disconnect(); src.disconnect(); } catch (x) {}
           stream.getTracks().forEach(function (t) { t.stop(); });
           try { ctx.close(); } catch (x) {}
+          setSession("playback");
         }
       };
-    }, function (e) { try { ctx.close(); } catch (x) {} throw e; });
+    }, function (e) { try { ctx.close(); } catch (x) {} setSession("playback"); throw e; });
   }
 
   /* ---------- Web MIDI ---------- */
